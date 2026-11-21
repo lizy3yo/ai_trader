@@ -1,0 +1,66 @@
+{
+ "strategy": "lt_pullback",
+ "family": "lt_pullback",
+ "markets": [
+  "EURUSD",
+  "GBPUSD",
+  "USDJPY",
+  "USDCHF",
+  "USDCAD",
+  "AUDUSD",
+  "NZDUSD"
+ ],
+ "timeframes": [
+  "M1",
+  "M5",
+  "M15",
+  "M30",
+  "H1",
+  "H4",
+  "D1"
+ ],
+ "grid": {
+  "trig": [
+   "nlow"
+  ],
+  "n": [
+   3,
+   5,
+   10
+  ],
+  "side": [
+   "both"
+  ],
+  "exit": [
+   "rec"
+  ],
+  "exit_n": [
+   5,
+   10
+  ],
+  "cfg.ema_trend": [
+   200
+  ],
+  "cfg.atr_sl_mult": [
+   3.0
+  ],
+  "cfg.atr_tp_mult": [
+   20.0
+  ],
+  "cfg.max_hold_bars": [
+   20
+  ],
+  "cfg.cooldown_bars": [
+   0
+  ]
+ },
+ "dir": "both",
+ "trend": 1,
+ "exit_from_strategy": true,
+ "max_bars": 99999,
+ "max_bars_tf": {
+  "H4": 40000,
+  "D1": 6900
+ },
+ "source_study": "lt_pb_nlow_both"
+}

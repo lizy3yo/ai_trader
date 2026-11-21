@@ -1,0 +1,186 @@
+# I Ranked The Most Popular Trading Indicators
+# duration 9.3 min
+
+[00:00] Indicators.
+[00:01] You love em, you hate em, some of them work, some of them don't.
+[00:04] The reality is, not all indicators are created equal.
+[00:07] And most traders are using indicators that are literally designed to lose nowadays.
+[00:12] Not necessarily designed to be wrong, designed to be late.
+[00:15] And I can prove it.
+[00:17] I've ranked every major trading indicator out there.
+[00:20] S tier down to F tier.
+[00:21] Based on one thing, does it actually make you money?
+[00:24] I mean, that's what we all care about, right?
+[00:26] And the one that lands at the very top, it's probably not what you think.
+[00:30] Stay with me.
+[00:31] MACD.
+[00:32] Ooh, MACD.
+[00:33] F tier.
+[00:34] There it is.
+[00:35] I said it.
+[00:36] MACD is a lagging indicator.
+[00:37] Built on top of another lagging indicator.
+[00:39] You're literally watching a delayed signal of a delayed signal.
+[00:43] Think of your grandma Dolores.
+[00:45] That's the MACD.
+[00:46] Sorry, Dolores.
+[00:47] In the 2022 bear market, MACD crossover signals were late by an average of 11 days.
+[00:53] 11 days.
+[00:54] And the market crashed for 11 days before the MACD signal told you to sell.
+[00:59] Yeah, pretty useful.
+[01:00] Do you know the amount of drawdown that could occur in 11 days?
+[01:04] The answer, a lot.
+[01:06] A lot can happen in 11 days.
+[01:08] But here's the thing.
+[01:09] The problem isn't just the MACD.
+[01:11] There's a lot of indicators on this list with flaws.
+[01:14] All of them besides one.
+[01:17] Next, simple moving averages.
+[01:19] A tier.
+[01:20] Specifically talking about the higher timeframe moving averages.
+[01:23] Like the 50 and 200 day or the 50 and 200 week moving averages.
+[01:27] I want to be extremely clear about why these work.
+[01:31] It's not because the math of the indicator is so sophisticated.
+[01:34] It's actually quite the opposite.
+[01:36] It works because it's taking into account actual averages of the market.
+[01:40] And data based on averages is actually pretty useful when it comes to trading.
+[01:45] Every single major institution uses these in some type of way.
+[01:49] Pension funds, CTAs, hedge funds.
+[01:52] When price hits the 200 day moving average, everyone sees it.
+[01:56] That collective attention creates real buying or selling pressure.
+[01:59] Charlie Munger, arguably one of the best traders to ever live, even said if all you ever did
+[02:05] was buy high quality stocks on the 200 week moving average, you would beat the S&P 500
+[02:10] by a large margin over time.
+[02:13] That strategy has been statistically proven to work.
+[02:16] The problem is, few people have that kind of discipline to wait for price to actually
+[02:21] hit the 200 week moving average.
+[02:23] I actually made a complete guide on how I use moving averages in my own personal strategy
+[02:29] and it's been working amazing.
+[02:30] I just posted it in my telegram, it's open to everyone and completely free to join.
+[02:35] I made it for the sole purpose of helping out my viewers.
+[02:38] So yeah, I'll leave a link in my description if you want to check that out.
+[02:42] But I use these every single week in my trading analysis and I'd highly recommend you do
+[02:47] as well.
+[02:48] Onto the next.
+[02:49] Stochastics, D tier.
+[02:50] This is basically MACD with some extra noise turned on.
+[02:53] In a trending market, the Stochastics indicator pins to the ceiling and stays there, which
+[02:58] basically tells you nothing.
+[03:00] In a choppy market, it boomerings you in and out of your positions until your account
+[03:04] balance looks like this.
+[03:08] Stochastics actually worked very well in the 1980s, when humans were literally yelling at
+[03:13] each other in the stock pit like a bunch of monkeys.
+[03:16] Now 70% of trading is algorithmic.
+[03:19] That math that made Stochastics work in the 1980s doesn't necessarily work in today's
+[03:24] market, because that math is being arbitraged away in milliseconds by automatic algorithms.
+[03:30] Not that useful.
+[03:31] Next.
+[03:32] RSI.
+[03:33] C tier.
+[03:34] I like the RSI because it actually has some relative value.
+[03:36] RSI measures momentum.
+[03:38] That's it.
+[03:39] The problem is, most traders are taught to use it completely wrong.
+[03:42] If I had to guess, you were probably told to use the RSI as follows.
+[03:46] Buy when the RSI goes below the oversold area, sell when the RSI goes above the overbought
+[03:53] area.
+[03:54] Which, if you've actually used it like this, you'd probably quickly figure out it doesn't
+[03:59] work very well.
+[04:00] Just because the RSI indicator is in the overbought doesn't really mean anything.
+[04:05] It just means the chart has high momentum.
+[04:07] Which even if the RSI is quote on quote overbought, the chart can easily keep going
+[04:12] up.
+[04:13] To say 2022 for example, crude oil stayed overbought on the RSI for 34 consecutive days,
+[04:20] while the price just kept climbing.
+[04:22] 34 days.
+[04:24] Meaning if you shorted crude oil just because the RSI said overbought, you'd get absolutely
+[04:30] obliterated for 34 days.
+[04:32] The only place RSI adds real value in my humble opinion is if you use it for divergence.
+[04:38] For example, when price is making higher highs, but RSI is making lower highs, that's a signal
+[04:45] worth paying attention to.
+[04:46] This shows the chart is losing momentum, even though the price is still going up, which
+[04:51] can often lead to price crashing.
+[04:54] Just like it did here.
+[04:55] So if you use RSI divergences, it can be pretty useful, otherwise I'm not touching
+[05:00] it.
+[05:01] Next, Bollinger Bands.
+[05:02] B tier.
+[05:03] Great indicator, but here's where people get it wrong.
+[05:05] Bollinger Bands don't tell you direction.
+[05:07] They tell you volatility.
+[05:09] They tell you when to start paying attention.
+[05:11] You can almost think of them like a smoke alarm.
+[05:15] That alarm going off doesn't tell you where the fire is, but it tells you the fire exists.
+[05:20] You still need another signal to tell you which direction to run, but at least you know
+[05:25] there's a fire.
+[05:26] I said oh lord jesus is a fire.
+[05:28] And then there's Donchian Channels.
+[05:30] A tier baby, this is the highest high and the lowest low over the last 20 trading sessions.
+[05:36] It's as simple as that.
+[05:37] When price breaks out of a Donchian channel, it means the market is doing something it
+[05:41] hasn't done in a full month.
+[05:44] That's a signal worth paying attention to.
+[05:46] Whenever this happens, it probably means there's significant news, volatility, or something
+[05:51] major is happening.
+[05:52] Simple, clean, and if you use it correctly, can be extremely powerful.
+[05:57] As my grandmother Dolores said, simple is always better.
+[06:00] Always.
+[06:01] Fibonacci.
+[06:02] How could I forget Fibonacci?
+[06:03] B tier.
+[06:04] Zero economic justification for why Fibonacci levels should hold.
+[06:08] None.
+[06:09] The math behind it is not connected to market fundamentals in any rigorous way.
+[06:14] And yet the levels still hold.
+[06:15] Why?
+[06:16] Because patterns.
+[06:17] The Fibonacci sequence is a mathematical equation found all over in everyday life.
+[06:22] Flower petals, sunflowers, hurricanes, the universe, and even your ear.
+[06:27] Which a lot of people believe these same patterns are involved with human psychology
+[06:32] around charts.
+[06:33] My favorite way of using it, pause the video, copy these exact levels.
+[06:37] This will leave you with this zone, which I like to call the golden zone.
+[06:44] Find a trend, grab your Fibonacci tool, mark from the low of the trend to the high of
+[06:48] the trend.
+[06:49] Once marked, it'll leave the golden zone.
+[06:52] More often than not, price will retrace back to the golden zone and reverse at this exact
+[06:56] point.
+[06:57] It's actually pretty astonishing at how often this works.
+[07:00] I'm telling you, go check it out for yourself, great indicator.
+[07:03] And in the moment you've all been waiting for, the only indicator to hit S tier on the
+[07:08] tier list, volume.
+[07:10] And honestly, it's not even close.
+[07:12] Here's why volume is in a completely different category from every other indicator on this
+[07:17] list.
+[07:18] Every other indicator is just repackaging price data.
+[07:20] They're all downstream of the same input.
+[07:23] MACD, RSI, Stochastics, they're all lagging indicators.
+[07:27] Volume is the only indicator that measures something different entirely.
+[07:31] It measures actual conviction, it measures participation, but most importantly, it shows
+[07:36] you in real time.
+[07:38] See, if we look at this chart, price is moving upwards.
+[07:41] We're making higher highs and higher lows.
+[07:43] So if you're a price action trader and looking at price action and price action alone,
+[07:49] you'd be sitting there thinking this is a very strong uptrend.
+[07:52] But the moment we look at the volume, it tells us a completely different story.
+[07:57] Even though the price is going up, the volume is getting weaker.
+[08:01] With every new high that price is making, there is less and less transactions happening.
+[08:06] And the volume is getting smaller, which shows weakness.
+[08:10] With this weakness, you could easily predict the price is about to fall because of the
+[08:15] lack of volume, which is exactly what happens.
+[08:18] The same exact thinking goes for the opposite scenario.
+[08:21] If we have a strong downtrend, price making lower lows and lower highs, but we look at
+[08:25] the volume and the volume is getting weaker as well, this is showing the sellers are
+[08:30] getting exhausted.
+[08:31] Each drop in price has less and less transactions, which means the selling is getting
+[08:37] weaker, which often signals a bottom is forming, which again is exactly what
+[08:41] happened. So the real takeaway from this video isn't the rankings, it's this.
+[08:46] Most retail traders are layering indicator on top of indicator, all derived from the
+[08:50] same data, all giving them slightly different versions of the same wrong delayed
+[08:55] answer. It's purely just noise, in my opinion.
+[08:57] Now you know which indicators to trust, the harder question is knowing how to read
+[09:02] them. If you want to know how I use indicators on the top of this tier list, I
+[09:06] explain it in my telegram.
+[09:08] Just click the link in my description.
+[09:10] It's completely free to join.
+[09:12] I'll see you in there.

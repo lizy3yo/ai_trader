@@ -1,0 +1,655 @@
+# The ICT Silver Bullet Strategy They Dont Want You To See
+# duration 29.9 min
+
+[00:00] In the month of May alone, I made over 543k live trading
+[00:05] and the best part is every single trade was documented live on my second channel, Bread Trades
+[00:11] Alright, so there we have it guys, today we made about 206k on this trade itself
+[00:16] So in this video, I want to break down one very specific entry model
+[00:22] one very specific strategy that a lot of traders use to make a lot of money
+[00:27] in the market just like what I've done for myself
+[00:29] Now a lot of you who trade ICT concepts probably know this as the civil bullet strategy
+[00:35] the holy grail of trading
+[00:38] But I'm not here to repeat the basic textbook version
+[00:42] What I'm gonna do in this video is to break down through my own lens
+[00:46] based on my own trading experience, based on the data that I've collected
+[00:50] based on the way that I personally think about liquidity, timing and execution
+[00:55] So I guess you can call it the golden bullet strategy?
+[00:59] The golden bullet strategy? Yes, yes
+[01:01] Alright, the golden bullet strategy, let's go
+[01:04] Okay, so first of all, what exactly is the civil bullet strategy?
+[01:07] Right, it sounds so fancy, it sounds so phenomenal
+[01:10] but is it as good as it sounds?
+[01:12] Well, the civil bullet strategy is basically a time-based intraday trading model
+[01:17] that is built around liquidity, structure and displacement
+[01:22] So quite simply put, it allows you to enter at the best place, at the best time
+[01:28] so that you can catch high-reach three-rot trade setups
+[01:32] So to make things even more simple, just understand that the civil bullet strategy
+[01:36] allows you to make a lot of money in this market itself
+[01:38] It's proven, it allows you to get sniper entries, right?
+[01:41] Like, it's awesome, okay?
+[01:44] So it pretty much comprises of five steps
+[01:46] The first step is that price of liquidity
+[01:49] Remember, liquidity is essentially the fuel that the market needs
+[01:53] in order for it to drive price up or down significantly
+[01:57] Right, so it has to sweep some form of liquidity
+[02:00] So that's the first step
+[02:01] And usually there's going to be liquidity sitting above swing highs and below swing lows
+[02:06] Right, so in a civil bullet strategy, we're expecting price to go up there
+[02:10] and sweep the prior high that was established during the previous trading session
+[02:16] So basically, we want to see price take out an obvious high or low
+[02:19] Right, so in this case, if you are trading forex, ideally we want to see price take out
+[02:24] the London high or London low, right?
+[02:27] Which is the previous session high or low
+[02:30] Right, so if you're trading the New York session, then guess what?
+[02:33] London session came before New York session
+[02:35] So we want to wait for price to sweep the high
+[02:37] that was established during the London session
+[02:40] And then once they swept that high, then we are looking to short it down
+[02:43] And then if it was an uptrend, then we want to see price sweep the low
+[02:47] and then once price sweep the low, then we are expecting price to move up
+[02:50] The idea here is very simple
+[02:52] Before we get the real move, we want to see price scrap liquidity from one side of the market
+[02:58] and then we can look to short it down or long it all the way up
+[03:02] The next step is price shift market structure
+[03:05] Right, so obviously we want to see a confirmation that tells us
+[03:08] that the trend direction has officially shifted
+[03:12] The trend has officially shifted from bullish to bearish
+[03:15] So this means that in an uptrend just like this, we want to see price take out the last low
+[03:21] If price take out the last low, this tells us that we got a market shift
+[03:24] The trend is reversing from bullish to bearish
+[03:27] Okay, so once again, if price sweep the high, we want to see price take out the low
+[03:32] If price sweep the low, then we want to see price take out the most recent high
+[03:36] giving us a market shift to confirm to us that smart money is indeed
+[03:40] using all the available liquidity that it has just gathered to fuel the price
+[03:44] to cause price to move in that opposite direction
+[03:48] This shift in structure tells us that the momentum is changing
+[03:51] The next step is that price have to create displacement
+[03:54] Right, what displacement basically means is a lot of momentum
+[03:59] a lot of pressure, a lot of volume in the market itself
+[04:03] Right, so after the market shift itself, we want to see price just go down
+[04:08] very, very aggressively
+[04:10] Right, so we do not want to see small tiny candlestick right here
+[04:14] We don't want to see slow price action
+[04:16] No, we want to see strong displacement
+[04:19] We want to see a lot of selling pressure, a lot of selling momentum
+[04:22] which really tells us that hey, smart money is actually using all of this fuel right here
+[04:27] to cause price to move down very significantly
+[04:30] Once again, confirming to us that supply has exceeded demand
+[04:35] sellers has overwhelmed the buyers
+[04:37] and right now the sellers have to take back control of price
+[04:40] So we want to see clean displacement, strong momentum
+[04:43] because displacement tells us that one side of the market has take back control of price
+[04:48] Then the next step is that we want to see price pull back to an entry model
+[04:52] Right, this is so that we can get a much more optimal entry
+[04:56] Because if we enter for a sell position right here
+[04:59] we will have to pace our stop loss at the last high
+[05:01] which is quite far away, right?
+[05:03] So it's not going to be an intelligent reach to reward position
+[05:06] So ideally, we want to wait for price to pull back to an entry model, a point of interest
+[05:12] so that we can enter right there, pace our stop loss above that point of interest
+[05:16] get a much more tighter stop loss
+[05:18] and just limit our downside and just have a much more greater upside
+[05:22] Right, which is why the next step is to just very patiently wait for price
+[05:26] to pull back into an entry model after the displacement has occurred
+[05:30] Now in terms of your entry model, there's a few entry models that you can use
+[05:33] There's a fair value gap, there's your order blocks
+[05:36] There's your demand zone, there's your flip zones
+[05:39] Right, you basically just want to wait for price to pull back to an area
+[05:42] where smart money, institutions, big banks are most likely going to enter into the market again
+[05:48] and then try to ride the move before it actually happens
+[05:52] Okay, so yeah, I've done a lot of videos about this
+[05:55] So if you want to find out videos on fair value gap, order blocks or whatever
+[05:59] you can just go and search that term plus the trading gig, right?
+[06:02] So fair value gate, the trading gig on YouTube, you'll find a tutorial
+[06:05] where I teach you how to use these entry models itself
+[06:08] But yeah, for simplicity's sake, in this video we are just going to assume that
+[06:12] the entry model that we're going to be using is either going to be a fair value gap
+[06:15] or an order block or some form of demand zone or supply zone
+[06:19] Right, so I'm just going to wait for price to pull back to a zone
+[06:21] in which institutions are getting involved
+[06:23] and then I'm just looking to trade from there
+[06:25] The final step is price targets the opposite side, liquidity
+[06:29] Right, so you must understand that the market is always seeking liquidity
+[06:33] because that's the fuel it needs to actually move price
+[06:37] Right, so in this case, if you are looking for short right here
+[06:40] we are going to be targeting the opposing liquidity
+[06:43] Right, so I'm most likely going to be targeting the next low
+[06:46] Right, because we know that there is available liquidity sitting below this low right here
+[06:50] So this is where I can enter for sale right here, target this low over here
+[06:54] and then perhaps when price comes down to this low
+[06:56] it can sweep this liquidity and reverse
+[06:58] and guess what, we will get out of that trade
+[07:00] with a very profitable, with some money basically
+[07:04] Right, but because of the fact that there is liquidity below this low right here
+[07:08] we do not know whether price is going to reverse at this area
+[07:11] or it's going to continue going down
+[07:13] That is why we place our tech profit right there
+[07:14] because that's the area where price is most likely going to reverse
+[07:19] after sweeping that liquidity
+[07:21] So ideally you want to target the opposite side liquidity
+[07:24] So basically if price sweeps the high, shift bearish
+[07:28] and give you a short entry
+[07:30] you want to be targeting the most recent low
+[07:33] Right, you look at the left hand side
+[07:34] see the most recent low that was established
+[07:36] and that's your target
+[07:38] and then if it's an uptrend right
+[07:39] and price comes down, sweep the low
+[07:42] and give you an opportunity to look for a long position
+[07:45] then ideally you want to be targeting the most recent high
+[07:49] because that's the opposing liquidity
+[07:51] So yeah, that's pretty much the entire silver bullet strategy
+[07:54] in a very simple format
+[07:56] it comprises of five simple steps just like this
+[07:59] Now before we go into the charts and apply what we've just learned
+[08:02] where I show you the exact rules of the entire silver bullet strategy
+[08:06] I want you to understand one thing
+[08:08] Timing matters way more than most traders think
+[08:12] Yes, it's about developing the right trade idea
+[08:15] you know, determining where to buy, where to sell
+[08:18] Yes, it's about marking your charts with market structures
+[08:21] supply and demand zones, identifying the fair value gap
+[08:24] all this stuff
+[08:25] Right, just really making sure that you have done your analysis
+[08:27] preparation and research
+[08:29] Like all of that stuff matters
+[08:32] But a good trade idea that is executed at the wrong time will still fail
+[08:38] Right, so you need to have the right trade idea present itself at the right time
+[08:42] which is why the next piece of the buzzer to the silver bullet strategy
+[08:45] is the timing
+[08:47] Right, it's what time are you going to be looking for the entry model?
+[08:51] What time are you going to be analysing the charts?
+[08:54] What time should you be looking for this pattern itself?
+[08:57] Understand that just because the market is open 24 hours a day
+[09:00] does not necessarily mean that your edge is present in the market for 24 hours a day
+[09:05] There are going to be certain times in the market
+[09:08] where there is more opportunities than usual
+[09:10] There are going to be certain times in the market where your strategy performs battle
+[09:15] or price moves cleaner
+[09:16] There's going to be times, there are certain times where there is the perfect amount of volatility
+[09:22] liquidity, volume and momentum
+[09:25] and those are the times that you want to be trading
+[09:27] Now I was telling my students this analogy that I came up with a few days ago
+[09:31] doing one of my coaching call
+[09:33] I told them that trading is kind of like archery, right?
+[09:36] And imagine you are archery, you have a bow and an arrow
+[09:39] and then there's a target ball right in front of you
+[09:41] You want to get a bull's eye, right?
+[09:42] You want to shoot the arrow into the target ball
+[09:45] But you can even make it easy for yourself
+[09:49] or make it difficult for yourself to hit the target ball
+[09:51] And what I mean by that is that if you trade within your queue zone
+[09:55] which is the best time to trade, right?
+[09:57] which is the perfect trading window
+[09:59] It's as though the target ball is only 10 meters away
+[10:03] But if you trade outside of the trading window
+[10:06] as if that the target ball is 10 kilometer away
+[10:10] So it's like you can pull the string, you can aim at it properly
+[10:13] you can do your preparation and training properly
+[10:17] But because of the fact that the target ball is so damn far away
+[10:22] your shot might just be missed because of the wind
+[10:25] because of a lot of other variables
+[10:27] and all because of the fact that you just didn't trade during the right window
+[10:32] Yeah, so basically what I'm trying to say is that you can do the same preparation
+[10:36] the same analysis, the same research, right?
+[10:39] the same chart markups, the same trade plan
+[10:42] but because you trade at a different time
+[10:46] now you get a completely different result
+[10:49] Now you're playing a game that has a completely different difficulty level
+[10:53] So yeah, there's a very important nuance about the stupid bullet strategy
+[10:57] and that's what makes it so powerful
+[10:59] because it doesn't just tell you what to trade
+[11:00] but it also tells you when exactly to trade
+[11:03] Like hey, trade during this window, right?
+[11:05] Yeah, because if you trade during this window
+[11:07] this is where there is a higher chance for your setup to actually play out
+[11:11] and if the setup appears outside of this window right here
+[11:14] it's none of my business
+[11:16] I'm more than happy to pass on the trade idea itself
+[11:18] So ideally I want to see the setup appear within this window itself
+[11:22] Alright, with that being said let's go on to the charts
+[11:24] where I'm going to show you how to apply this stupid bullet strategy
+[11:28] to both forex and indices
+[11:31] Right, so I'm going to show you how to do it on forex first
+[11:33] and then later we can go on to indices like NASDAQ
+[11:36] Okay, so first of all these are the steps right here
+[11:38] I'll place it on the screen for you to like just go and follow step by step
+[11:41] The first thing we do is to really just make sure that we mark up
+[11:44] the Asia or London high and low, right?
+[11:47] Because remember the first step is to always get the liquidity sweep
+[11:50] but before we can get the liquidity sweep
+[11:52] we have to identify where is the available liquidity
+[11:56] So if I'm trading during the New York session
+[11:57] this is where I'm looking at the left hand side
+[11:59] to identify where is the low or the high
+[12:02] that was established during the London session itself
+[12:04] and ideally I want to see price sweep that low or high
+[12:07] Okay, so in this case itself
+[12:08] right now we are in the New York session
+[12:11] and if I look at the left hand side
+[12:12] I can see that this was the low that was established
+[12:15] during the London session
+[12:16] and then the high is somewhere up here
+[12:18] Okay, since price is so far away from the high right now
+[12:21] and we are officially already in the New York session
+[12:24] there's a very low chance that price will come up there
+[12:27] and sweep this liquidity right here
+[12:29] Instead, price is actually near the low right here
+[12:31] near the London low
+[12:32] So this is where I'm expecting price to sweep that low right here
+[12:35] So this is where I'll take a line to
+[12:37] and I'll just mark that up as available liquidity
+[12:40] So I know that hey, maybe later
+[12:42] over the next few hours
+[12:44] over the next few minutes
+[12:45] price can come down there and sweep that low itself
+[12:48] Right, so in that case
+[12:49] first step done
+[12:50] is to just mark up the London high or the London low
+[12:54] Right, so in this case
+[12:54] I'm not even going to bother to mark up the Asia high or low
+[12:57] because the London low was so much more lower
+[13:00] than the Asia low
+[13:01] Right, so this means that sometime during the London session
+[13:05] price has already swept the Asia low itself
+[13:07] Right, so that's not really relevant to me anymore
+[13:10] So I'm just going to mark up the London low
+[13:12] and like I said
+[13:13] I didn't mark up the London high
+[13:14] because price is already all the way down here
+[13:16] and it's most likely going to gravitate
+[13:19] towards the nearest structural low
+[13:22] to grab that liquidity and reverse
+[13:24] So yeah, this is where I'm targeting
+[13:26] or this is where I'm expecting there to be
+[13:28] some form of liquidity sweep
+[13:31] Next thing is to just do nothing until that gets swept
+[13:35] Right, so in this case do nothing
+[13:36] until price comes down,
+[13:38] The minute price comes down swept that low
+[13:41] this is where I'm getting intrigued
+[13:42] Right, this is where I'm getting interested
+[13:45] as to like what price will potentially be doing
+[13:48] Alright, and then if you guys recall
+[13:49] step two is basically to just wait for the market structure
+[13:52] to shift after the liquidity sweep
+[13:55] Right, so in this case price of liquidity
+[13:57] Right, step one done
+[13:59] Next we wait for price to shift market structure
+[14:01] to tell me that Swamani is indeed using this liquidity
+[14:03] to cause price to move to the upside
+[14:05] and then this is where perhaps we can jump down
+[14:07] to the one-minute time frame to look for our entry
+[14:09] Right, so I'm not going to dive too deep
+[14:11] into like the top-down analysis
+[14:12] and how to map out your supply and demand zones
+[14:14] and do your multi-time frame analysis in this video
+[14:18] because once again I have separate videos on this
+[14:20] This video is just going to be fully focused
+[14:22] on this entire entry model, this entire strategy
+[14:25] Right, but if you guys want to learn
+[14:26] about how I analyze the charts from top to bottom
+[14:29] you can check out like my free mentorship series
+[14:31] link in the description
+[14:32] But anyways, back to the video itself
+[14:34] Right, this is where I'm waiting
+[14:36] for price to shift market structure
+[14:38] Right, so if you look at the market structure right now
+[14:40] what we have was price goes down
+[14:41] Pools back, comes down, pulls back
+[14:44] and then goes down even further
+[14:46] Right, so this becomes the most recent low
+[14:49] I mean the most recent lower high
+[14:51] So if price comes down
+[14:52] take out this recent lower high
+[14:54] This is an indicator that tells us
+[14:56] that the market structure is officially shifting bullish
+[14:58] Right, so I'm not doing anything
+[14:59] until price take out that high
+[15:02] Boom, begin to take out that high right here
+[15:04] Step two, down
+[15:05] Right, so this is where we literally saw price
+[15:08] create a very sharp V shape reaction just like this
+[15:10] after sweeping the liquidity on the left hand side right now
+[15:13] And then we also see price coming up there
+[15:15] and taking out this last structure or lower high right here
+[15:18] giving us a market shift just like this
+[15:22] When we have a market shift
+[15:23] the next step is that we want to have
+[15:25] a very strong momentum, strong displacement
+[15:28] Right, we want to see a lot of buying pressure
+[15:30] a lot of buying momentum
+[15:32] So observe the candlesticks that's from right here
+[15:34] Right, so after the market shift
+[15:35] price goes up very aggressively
+[15:38] Okay, so this is what I see
+[15:39] I don't want to see choppy price action
+[15:41] I don't want to see slow price action
+[15:43] I don't want to see small candlesticks
+[15:44] I want to see big momentum stepping into the market
+[15:48] really just displacing the freaking sellers
+[15:52] Right, really just show us
+[15:53] that the demand has indeed overpowered the supply
+[15:56] So at this point of time we got a displacement
+[15:58] and guess what?
+[15:59] We are pretty much done with like the first three steps
+[16:02] So price of liquidity, price shift market structure
+[16:05] price creates displacement right here
+[16:07] Cool, happy days
+[16:08] Now the next step is to just wait for price to pull back into that entry model
+[16:14] Right, so this is where we are starting to look for our entry
+[16:18] Okay, now where exactly are we looking for the entry?
+[16:21] Remember we only want to enter when price pull back
+[16:26] Not in this initial phase when it's breaking out
+[16:29] No, we only want to enter when it pull back
+[16:31] Okay, so once again for simplicity sake
+[16:34] we are just going to be using either the fair value gap
+[16:37] or the auto block in this video right here
+[16:39] So for the fair value gap
+[16:41] it's basically going to be an imbalance in price
+[16:44] Right, so what I mean by that is that you want to be identifying a gap
+[16:48] where there was a strong amount of buying momentum or selling momentum
+[16:53] In this case since price is bullish after the liquidity shift
+[16:56] we want to identify like the place where there's a lot of buying momentum
+[17:00] and try to find that gap
+[17:02] Right, so in this case if you zoom in over here you can see
+[17:04] after here the price comes up liquidity
+[17:06] price reverse very aggressively and hit back up just like this
+[17:09] So this is where I'm looking for the gap right
+[17:11] And what I'm searching for is a very strong big bullish candlestick
+[17:16] and what I want to see is price leaving a gap just like this
+[17:20] Okay, so you can look at this candlestick right here
+[17:23] Right, this is where we got three very bullish candlestick
+[17:27] and this is where you look at the first candlestick
+[17:29] and the third candlestick of the sequence
+[17:31] and you map out the high of the first candlestick
+[17:34] and the low of the third candlestick
+[17:36] and if you do that you can see there is a gap right here
+[17:39] Right, this becomes our fair value gap or becomes our imbalance
+[17:43] Once again I did a video that is really covering this entire concept
+[17:46] of fair value gap and imbalance
+[17:48] You can just find it inside my YouTube channel
+[17:50] Right, if you want to learn more about this
+[17:52] learn about the different nuances
+[17:54] But for now once again just to keep things simple
+[17:56] just know that this is the fair value gap
+[17:58] and ideally we will map that up as like a box just like this
+[18:03] and we want to see price pull back to this area right here
+[18:07] and then this is where we can look for our entry
+[18:09] and then we can try to target the opposite side liquidity
+[18:13] Okay, so yeah once again we do nothing until price comes down to the fair value gap
+[18:20] Alright, so this is where you'll be tapping to the trade itself
+[18:22] Once price have mitigated the fair value gap
+[18:25] and this is where you're going to be placing a stop loss below
+[18:28] the fair value gap itself
+[18:29] and you're going to be placing a take profit at the opposite side liquidity
+[18:33] Now where can you find the opposite side liquidity?
+[18:36] Like I said earlier if you are looking for longs
+[18:38] you want to be targeting the nearest highs
+[18:40] If you are looking for shorts you want to be targeting the nearest lows
+[18:44] Right, so in this case since we are looking for longs
+[18:47] we want to ask ourselves okay where is the nearest swing high
+[18:50] because that's where we are going to be targeting
+[18:52] Okay, so if I'm looking at this chart right here
+[18:54] What happens is that price comes down, pulls back, comes down, pulls back
+[19:00] Right, so this becomes the nearest high
+[19:02] So ideally we should be targeting somewhere around here
+[19:06] Right, because we know that it's going to be available liquidity above this high
+[19:10] So what can potentially happen is that price can come out there,
+[19:12] shift the liquidity and then start going down
+[19:15] Okay, so to keep things very simple, keep things very mechanical
+[19:19] I'm just going to be targeting this high right here
+[19:21] Okay, so yeah that's where I'm going to be targeting
+[19:24] I'm going to be targeting the opposite side of liquidity
+[19:26] I'm going to be managing my expectation when it comes to this trade itself
+[19:29] I'm not targeting the moon
+[19:30] I'm not like trying to target all the way like up here or something
+[19:33] I'm just going to be targeting this opposing liquidity right here
+[19:35] because I'm expecting price to move toward that area here
+[19:39] and shift the liquidity above this high
+[19:42] and then when that happens I don't know what's going to happen next
+[19:45] Right, I don't know whether price is going to reverse against me
+[19:48] or like just continue going up
+[19:51] but I do know that price is going to be moving toward that area
+[19:54] because that's where there's going to be the next available liquidity
+[19:57] Right, so that's where I'm going to be targeting right there
+[20:00] and just as expected price went all the way up there
+[20:02] and smashed our TV literally as simple as that
+[20:06] and just observe what happens next
+[20:08] Right, price later on continued consolidating
+[20:11] and then started going down
+[20:13] and when it go down, why did it go down right?
+[20:16] Price went down because it swept all the available liquidity above this swing high
+[20:20] which is why once again we targeted that high
+[20:23] and then come all the way down here
+[20:24] and then when price come all the way down here
+[20:26] where did it go down to?
+[20:27] Well it go down to
+[20:28] sweep all the low that was established right here
+[20:31] all the available liquidity below these lows right here
+[20:33] and then started reversing and heading back up
+[20:36] Right, so yeah
+[20:37] in this case you can see
+[20:38] if you apply the same sort of strategy again
+[20:41] this is where we can perhaps see price came down
+[20:44] sweep the available liquidity below this low here
+[20:48] and then give us a fractal market shift right here
+[20:52] and after we got a market shift
+[20:53] we got a shift in market structure
+[20:55] price create a strong displacement just like this
+[20:57] and then this is where
+[20:58] perhaps you wait for price to pull back to your entry model itself
+[21:01] and then if that is available liquidity
+[21:03] then price will continue going up
+[21:05] if that's not enough liquidity price is just going to go down
+[21:08] Right, so in this case what happens is that
+[21:10] price later on came down here
+[21:12] there was not enough liquidity for price to continue going up
+[21:15] Okay so this is where price came all the way down here
+[21:17] after the fractal market shift
+[21:18] not enough liquidity
+[21:19] guess what price will go down here
+[21:20] grab more liquidity
+[21:21] and where is it going to go down and grab liquidity from?
+[21:23] Well perhaps below this low right here
+[21:25] so after you come down here
+[21:26] grab the liquidity below this low
+[21:28] then guess what
+[21:29] price of liquidity
+[21:30] later on price shift market structure
+[21:32] price take out the last lower high
+[21:34] right here price creates a strong displacement just like this
+[21:37] and this is where perhaps you can wait for price
+[21:39] to pull back to our entry model
+[21:41] fair value gap, order block
+[21:43] and then this is where you can look for longs
+[21:44] and target the opposite side liquidity
+[21:47] as simple as that
+[21:48] Alright next up we are going to look at NASDAQ
+[21:51] Right, so this right here is how you can apply the super bullet strategy to NASDAQ
+[21:56] or for indices in general
+[21:59] The first thing you want to make sure is that you are trading at the right time
+[22:03] Right, so like I said timing is so important
+[22:06] ideally if you're trading NASDAQ or any other indices
+[22:09] the best time to trade it will probably be sometime during the New York session
+[22:13] right sometime after the New York stock exchange has opened
+[22:17] Okay, so yeah first step first
+[22:19] if you are planning to use this strategy
+[22:21] you want to make sure that you mark the 9am hourly candle high and low
+[22:25] once the candle closes at 10am eastern standard time
+[22:29] Okay, so this is the New York time zone
+[22:31] you want to make sure that you are just defining the range
+[22:35] where price is most likely going to shift the liquidity
+[22:37] Okay, so in this case this is 9.25 right so it haven't been like 10am yet
+[22:43] so let's wait until like 10am
+[22:45] and then once 10am has appeared right somewhere around here
+[22:49] this is where you will start to see the one hour candlestick has closed
+[22:52] Okay, so if I go out here and I can see right here
+[22:55] this entire one hour candlestick has closed right here
+[22:59] so this is where perhaps you can mark up the high
+[23:01] and the low of this candlestick itself
+[23:03] and ideally you want to see price either shift the high
+[23:07] or the low
+[23:08] and then you can act accordingly
+[23:10] Right, so what I basically mean by that is that if price shift the high
+[23:14] then you can look for shots
+[23:16] if price shift the low
+[23:17] then you can look for longs
+[23:18] it's really just as simple as that
+[23:21] This is where I take a line to just like this
+[23:23] and mark up the high of the candlestick
+[23:25] and also the low of the candlestick just like this
+[23:29] Okay, so once again this is our hourly candle
+[23:33] among the one hour time frame
+[23:34] and the candlestick has just closed at 10am eastern standard time
+[23:39] The next step is to watch for a sweep from right now
+[23:43] all the way until 11am eastern standard time
+[23:45] to see whether price actually shift the high or the low
+[23:47] and then act accordingly
+[23:49] So let me jump back down to the lower time frame itself
+[23:51] Right, so once again this is the range that we have defined
+[23:54] So let's see what happens next
+[23:56] Okay, cool
+[23:57] Price has literally just went up there and swept the high
+[24:00] Alright, so let me just play back a little bit
+[24:02] so you guys can see exactly what happened
+[24:05] Right, so this was around like 10.05
+[24:07] Okay, around 10.05 right here
+[24:09] Remember we have marked the high and the low on the one hour candlestick
+[24:14] and we have also mentioned that if price swept the high
+[24:16] we are looking for shots
+[24:18] If price swept the low we are looking for longs
+[24:20] as simple as that
+[24:21] So in this case let's see which one price actually swept
+[24:24] Alright, later on price went up there
+[24:25] Okay, seems like sweeping the high
+[24:27] Okay, continue going up
+[24:29] Continue going up
+[24:30] swept the high right there and then start calming down
+[24:33] Alright, so this is where you can look for shots
+[24:35] If you are aggressive you can even just like look for a shot here
+[24:39] Right, you don't even need to wait for price to pull back
+[24:42] You can just look for a shot right here
+[24:43] and then just try to trade it all the way down
+[24:45] you know place your stopwatch above the high
+[24:47] target opposing side liquidity which is going to be below
+[24:50] the most recent lows maybe somewhere around here
+[24:52] If you are aggressive
+[24:54] Okay, and also another evidence that we can use to like support this shot
+[24:59] is if you look at the left hand side what do we have?
+[25:01] Well, we got price going up there
+[25:04] Pull back goes up right
+[25:05] This is our break of structure which means that this becomes our market shift
+[25:08] Okay, so we got a market shift right here
+[25:10] Very cool
+[25:11] And we also got perhaps some form of liquidity sweep
+[25:15] Right, where price actually came up there and swept the available liquidity
+[25:19] maybe above this high right here
+[25:21] or maybe above some prior highs that was established a few hours ago
+[25:26] Right, so once again if you apply the same silver bullet framework
+[25:29] you will see that hey we got a liquidity sweep
+[25:32] we got a market shift
+[25:33] and right now we are just waiting for price to pull back to a fair value gap
+[25:37] and where's the fair value gap?
+[25:38] Well, it's somewhere around here
+[25:39] Right, so if you actually look at it closely
+[25:42] you'll realize that it's kind of like the same sort of framework
+[25:46] where if you were trading during 9am to 10am
+[25:50] perhaps this is where you were first entered into the trade itself
+[25:54] But if you are already trading after 10am
+[25:57] which means like you follow this framework right here
+[25:59] you have missed out on this opportunity to look for short
+[26:03] This is where your second window of opportunity has opened
+[26:07] where you could have entered for a sell right here
+[26:10] if you were trading during the New York session
+[26:12] but because you have to do so
+[26:14] now you just wait for price to sweep the hourly, candle, high and low
+[26:19] Okay, so this is where you wait for price to sweep the hourly, candle, high
+[26:22] which is this high right here
+[26:23] Okay, sweep that high right here
+[26:25] Okay, cool, there you look for shots
+[26:26] Right, and then you can see
+[26:27] the minute you look for shots
+[26:28] price just collapse very, very aggressively to the downside itself
+[26:34] And once again, where is it moving towards next?
+[26:36] It's moving towards to the most recent low right here
+[26:40] to sweep that liquidity before price goes up even further
+[26:45] So yeah, and if you observe what price that's next
+[26:47] price started like consolidating around here
+[26:50] because once again, it has already swept the liquidity below this low
+[26:53] and right now that is just not enough selling pressure
+[26:58] not enough selling momentum for a price to continue going down
+[27:00] so as a result it's going to consolidate here a little bit
+[27:03] swept more liquidity before price going down even further
+[27:06] So yeah, that's pretty much how we can use like the same sort of concept
+[27:09] right, so when it comes to indices
+[27:11] once again, there is two ways in which you can approach this super bullet strategy
+[27:15] the first way is what we just covered on Forex
+[27:18] you just do the exact same thing at your trading window
+[27:21] so when New York session opens
+[27:23] when it's time for you to look for your trading opportunity
+[27:25] you follow the five steps
+[27:27] you look for your liquidity sweep
+[27:29] you look for your market shift
+[27:30] you wait for price to pull back to like the fair value gap
+[27:34] or order block whatever after the strong displacement
+[27:37] and then you look to shot it from there
+[27:38] Now the second way for you to apply this super bullet strategy
+[27:41] into NASDAQ or indices in general
+[27:44] is to like just mark the 9am hourly candle high and low
+[27:48] like what I've done right there
+[27:50] like hourly candle high and low just like this
+[27:53] once the candle has closed at 10am
+[27:54] and then you just wait for a sweep to happen
+[27:58] from 10am to 11am instant at a time
+[28:00] and if price is high, you look for short
+[28:02] if price is low, you look for longs
+[28:04] right, so it's a much more simpler approach
+[28:07] once again, I'll leave it up for you to like
+[28:09] just test it out to see which one works better for you
+[28:12] I personally just prefer the first method
+[28:14] because it's a lot more mechanical
+[28:15] it's a lot more systematic
+[28:17] and it's like much more predictable to a certain degree to me
+[28:20] right, maybe because I'm so used to doing that
+[28:22] where I'm just waiting for extra confirmation
+[28:24] before I look for my entry
+[28:25] but yeah, you can just test out which version works better for you
+[28:28] if you're trading indices
+[28:30] and then just based on data alone, go and roll out
+[28:33] and just use that particular version that works the best for you
+[28:36] So that's it for the entire super bullet strategy
+[28:38] I hope that this was a huge game changer
+[28:40] because it was for me
+[28:41] when I really understood how to combine liquidity sweep
+[28:44] market structure, fair value gaps
+[28:46] to determine like a proper trade bias
+[28:48] and also like just overall combining
+[28:50] with the right time to trade
+[28:52] such a game changer for me
+[28:54] anyways, if you have to learn more about market mechanics
+[28:56] right, you can just join my free mentorship
+[28:59] link in the description
+[29:00] I have nothing to sell you
+[29:02] right, there is no upsell, no up-ins
+[29:04] it's a free 33-day market mechanics mentorship series
+[29:08] that I've actually hosted
+[29:10] right, not hosting
+[29:11] actually hosted where I literally mentor you
+[29:15] for free for 33 days straight
+[29:17] where I teach you everything I wish I knew about trading
+[29:21] seven years ago
+[29:21] right, so yeah, you can go and check out that playlist
+[29:23] link in the description
+[29:25] right, trust me, it's going to be a huge paradigm shift
+[29:29] because you are going to really just change the way
+[29:31] you perceive the market
+[29:32] and when you change the way you perceive the market
+[29:34] you change your trading results
+[29:36] so yeah, click the first link in the description
+[29:39] or actually just check out like this playlist right here
+[29:42] I'm going to pin it like probably somewhere around here
+[29:44] you get my point, alright
+[29:45] so go and check out my free course
+[29:47] and with that being said
+[29:48] remember you're just one trade away

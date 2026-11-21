@@ -13,7 +13,8 @@ Study file (JSON):
     "dir": "long" | "short" | "both",        # random baseline side
     "trend": 0 | 1,                          # baseline uses the EMA filter
     "exit_from_strategy": false,             # baseline reuses the strategy's exit_signal
-    "max_bars": 60000                        # most recent bars per timeframe
+    "max_bars": 60000,                       # most recent bars per timeframe
+    "max_bars_tf": {"D1": 6900}              # optional per-timeframe override
   }
 
 Checks (automatic; the locked TEST split is never touched here):
@@ -193,10 +194,14 @@ def main() -> None:
     markets = [m for m in markets if Path(MARKETS[m]).exists()]
     tfs = st["timeframes"]
     max_bars = int(st.get("max_bars", 60000))
+    mb_tf = {k.upper(): int(v) for k, v in st.get("max_bars_tf", {}).items()}
+
+    def mb(tf: str) -> int:
+        return mb_tf.get(tf.upper(), max_bars)
     combos = [dict(zip(grid, v)) for v in itertools.product(*grid.values())] or [{}]
     if len(combos) > MAX_COMBOS:
         raise SystemExit(f"{len(combos)} combos > {MAX_COMBOS}: shrink the grid")
-    jobs = [(strategy, mk, tf, c, max_bars) for mk in markets for tf in tfs for c in combos
+    jobs = [(strategy, mk, tf, c, mb(tf)) for mk in markets for tf in tfs for c in combos
             if Path(f"data/{mk.lower()}_{tf.lower()}.csv").exists()]
     print(f"[factory] {strategy}: {len(combos)} settings x {len(markets)} markets x {len(tfs)} TFs "
           f"= {len(jobs)} configurations | workers {args.workers}")
@@ -223,7 +228,7 @@ def main() -> None:
             nb = [x for x in nb if x is not None]
             ok = sum(1 for x in nb if pos(x))
             neigh_ok = f"{ok}/{len(nb)}"
-            shortlist.append((strategy, mk, tf, r["params"], max_bars, st.get("dir", "long"),
+            shortlist.append((strategy, mk, tf, r["params"], mb(tf), st.get("dir", "long"),
                               int(st.get("trend", 0)), bool(st.get("exit_from_strategy", False)), neigh_ok))
     print(f"[factory] {len(shortlist)} configurations shortlisted for checks 3-5")
     with ProcessPoolExecutor(args.workers) as ex:

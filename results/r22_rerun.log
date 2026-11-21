@@ -1,0 +1,91 @@
+[r22] US100Cash done (3067 rows)
+[r22] US500Cash done (6152 rows)
+[r22] GOLD done (9829 rows)
+[r22] BTCUSD done (12829 rows)
+[r22] EURUSD done (16945 rows)
+[r22] GBPUSD done (21061 rows)
+[r22] USDJPY done (25030 rows)
+[r22] USDCHF done (28893 rows)
+[r22] USDCAD done (32929 rows)
+[r22] AUDUSD done (36954 rows)
+[r22] NZDUSD done (40872 rows)
+ROUND 22 - Trading Lab videos, exact rules (A = video stop/target, B = usual exits: 1.5 ATR stop,
+2R target, EMA200 direction). Real spread + swap, stop-first. coin = random side, same geometry.
+
+== PD_SUPPLY  ($100 -> $10k: premium supply + liquidity, RR>=2.5)  [M15]
+   A video exits:  8628 trades  win  13%  avg -0.326R  t -15.3  total -2811.7R  | 1st half -0.331 2nd half -0.321 | markets + 0/11
+   B usual exits:  5779 trades  win  28%  avg -0.173R  t  -9.8  total -1001.1R  | 1st half -0.167 2nd half -0.180 | markets + 1/11
+   coin flip on the same entries: -0.293R | median reward:risk 4.49 | median spread 0.34R | 2022-08 -> 2026-11
+   best market (video exits): US500Cash -0.094R on 799 trades; worst: NZDUSD -0.644R
+
+== PD_SUPPLY  ($100 -> $10k: premium supply + liquidity, RR>=2.5)  [H1]
+   A video exits:  7868 trades  win  17%  avg -0.063R  t  -2.3  total  -494.2R  | 1st half -0.062 2nd half -0.064 | markets + 3/11
+   B usual exits:  5412 trades  win  33%  avg -0.009R  t  -0.5  total   -47.5R  | 1st half +0.016 2nd half -0.034 | markets + 5/11
+   coin flip on the same entries: -0.085R | median reward:risk 4.88 | median spread 0.18R | 2001-10 -> 2026-11
+   best market (video exits): GOLD +0.213R on 650 trades; worst: NZDUSD -0.250R
+
+== EQL_SWEEP  (Secret to TA: equal-lows sweep + demand)  [M15]
+   A video exits:   537 trades  win  15%  avg -0.421R  t  -6.0  total  -226.3R  | 1st half -0.460 2nd half -0.383 | markets + 2/11
+   B usual exits:   536 trades  win  22%  avg -0.353R  t  -6.6  total  -189.1R  | 1st half -0.368 2nd half -0.337 | markets + 0/11
+   coin flip on the same entries: -0.372R | median reward:risk 3.44 | median spread 0.37R | 2022-08 -> 2026-11
+   best market (video exits): GOLD +0.212R on 45 trades; worst: NZDUSD -0.798R
+
+== EQL_SWEEP  (Secret to TA: equal-lows sweep + demand)  [H1]
+   A video exits:   475 trades  win  23%  avg -0.174R  t  -2.0  total   -82.5R  | 1st half -0.138 2nd half -0.209 | markets + 4/11
+   B usual exits:   473 trades  win  27%  avg -0.202R  t  -3.3  total   -95.6R  | 1st half -0.188 2nd half -0.216 | markets + 2/11
+   coin flip on the same entries: -0.112R | median reward:risk 3.14 | median spread 0.15R | 2010-11 -> 2026-11
+   best market (video exits): BTCUSD +0.583R on 31 trades; worst: NZDUSD -0.866R
+
+== EQL_SWEEP  (Secret to TA: equal-lows sweep + demand)  [H4]
+   A video exits:   104 trades  win  25%  avg -0.182R  t  -0.8  total   -18.9R  | 1st half -0.519 2nd half +0.155 | markets + 6/11
+   B usual exits:   103 trades  win  32%  avg -0.136R  t  -0.9  total   -14.0R  | 1st half -0.445 2nd half +0.167 | markets + 6/11
+   coin flip on the same entries: -0.117R | median reward:risk 3.38 | median spread 0.07R | 1973-10 -> 2026-09
+
+== SD_FILTER  (Day Trade Beginner: BOS, no inducement, no FVG)  [H1]
+   A video exits:  3768 trades  win  20%  avg -0.221R  t  -7.2  total  -831.4R  | 1st half -0.233 2nd half -0.209 | markets + 1/11
+   B usual exits:  3768 trades  win  29%  avg -0.138R  t  -6.2  total  -519.3R  | 1st half -0.140 2nd half -0.135 | markets + 1/11
+   coin flip on the same entries: -0.051R | median reward:risk 3.56 | median spread 0.19R | 2002-01 -> 2026-11
+   best market (video exits): US500Cash +0.001R on 230 trades; worst: AUDUSD -0.316R
+
+== SD_FILTER  (Day Trade Beginner: BOS, no inducement, no FVG)  [H4]
+   A video exits:  1181 trades  win  18%  avg -0.125R  t  -1.8  total  -147.8R  | 1st half -0.064 2nd half -0.186 | markets + 2/11
+   B usual exits:  1181 trades  win  31%  avg -0.107R  t  -2.7  total  -126.0R  | 1st half -0.116 2nd half -0.098 | markets + 2/11
+   coin flip on the same entries: +0.089R | median reward:risk 4.57 | median spread 0.12R | 1973-01 -> 2026-11
+   best market (video exits): AUDUSD +0.176R on 137 trades; worst: GOLD -0.438R
+
+== CANDLE_SD  (Candlesticks: control shift + strength at zone)  [M15]
+   A video exits:  2518 trades  win  28%  avg -0.418R  t -18.2  total -1052.2R  | 1st half -0.441 2nd half -0.395 | markets + 0/11
+   B usual exits:  1510 trades  win  23%  avg -0.330R  t  -9.9  total  -498.0R  | 1st half -0.327 2nd half -0.333 | markets + 1/11
+   coin flip on the same entries: -0.408R | median reward:risk 1.37 | median spread 0.30R | 2022-08 -> 2026-11
+   best market (video exits): US500Cash -0.021R on 229 trades; worst: NZDUSD -0.715R
+
+== CANDLE_SD  (Candlesticks: control shift + strength at zone)  [H1]
+   A video exits:  1901 trades  win  39%  avg -0.230R  t  -8.5  total  -436.5R  | 1st half -0.243 2nd half -0.216 | markets + 1/11
+   B usual exits:  1187 trades  win  28%  avg -0.191R  t  -4.9  total  -227.1R  | 1st half -0.241 2nd half -0.142 | markets + 1/11
+   coin flip on the same entries: -0.229R | median reward:risk 1.30 | median spread 0.15R | 2002-03 -> 2026-11
+   best market (video exits): US500Cash +0.061R on 113 trades; worst: NZDUSD -0.377R
+
+== ZONE_H4    (Instantly Profitable: plain H4 zone)  [H4]
+   A video exits:  6699 trades  win  22%  avg -0.098R  t  -4.0  total  -654.0R  | 1st half -0.123 2nd half -0.072 | markets + 2/11
+   B usual exits:  6029 trades  win  30%  avg -0.102R  t  -5.7  total  -612.5R  | 1st half -0.096 2nd half -0.107 | markets + 1/11
+   coin flip on the same entries: +0.009R | median reward:risk 4.04 | median spread 0.12R | 2001-10 -> 2026-11
+   best market (video exits): GOLD +0.105R on 644 trades; worst: NZDUSD -0.217R
+
+== ZONE_REFINED (Instantly Profitable: H1-refined zone)  [H4>H1]
+   A video exits:  6215 trades  win  13%  avg -0.179R  t  -5.5  total -1112.7R  | 1st half -0.242 2nd half -0.116 | markets + 2/11
+   B usual exits:  5542 trades  win  30%  avg -0.115R  t  -6.2  total  -635.8R  | 1st half -0.100 2nd half -0.130 | markets + 1/11
+   coin flip on the same entries: +0.069R | median reward:risk 7.08 | median spread 0.19R | 2001-10 -> 2026-11
+   best market (video exits): US500Cash +0.217R on 481 trades; worst: USDCHF -0.405R
+
+== MILLION    ($1.4M: NY-open AMD + inverse FVG, half at 50%, BE)  [M5]
+   A video exits:   714 trades  win  38%  avg -0.313R  t  -8.5  total  -223.6R  | 1st half -0.282 2nd half -0.345 | markets + 1/11
+   B usual exits:   123 trades  win  23%  avg -0.363R  t  -3.4  total   -44.7R  | 1st half -0.169 2nd half -0.555 | markets + 3/11
+   coin flip on the same entries: -0.328R | median reward:risk 0.96 | median spread 0.26R | 2023-04 -> 2026-11
+   best market (video exits): US500Cash +0.038R on 58 trades; worst: NZDUSD -0.688R
+
+== ORDERFLOW  (proxy: absorption + initiation + CVD divergence)  [M15]
+   A video exits:   264 trades  win  33%  avg -0.303R  t  -3.4  total   -79.9R  | 1st half -0.291 2nd half -0.314 | markets + 1/7
+   B usual exits:   142 trades  win  26%  avg -0.224R  t  -2.0  total   -31.8R  | 1st half -0.237 2nd half -0.211 | markets + 1/7
+   coin flip on the same entries: -0.245R | median reward:risk 1.57 | median spread 0.16R | 2026-06 -> 2026-11
+   best market (video exits): US100Cash +0.156R on 39 trades; worst: EURUSD -0.573R
+

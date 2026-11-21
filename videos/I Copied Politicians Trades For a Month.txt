@@ -1,0 +1,129 @@
+# I Copied Politicians Trades For a Month
+# duration 6.8 min
+
+[00:00] These are some of the wealthiest people on the planet, with networks of hundreds of millions
+[00:05] of dollars.
+[00:06] But how did they get so rich?
+[00:07] Well, what if I told you these were politicians?
+[00:10] Now, you may think they made their money honorably, being highly productive citizens
+[00:14] and providing actual value to their communities, making all of their money from an honest yearly
+[00:20] salary.
+[00:21] Of course you don't think that, because they don't.
+[00:22] Most of these politicians are lawmakers, and being a lawmaker, you can intentionally
+[00:27] create laws to benefit the stocks you trade, or gain important insider information before
+[00:33] the public does.
+[00:34] For example, on June 3rd, 2021, Nancy Pelosi made a trade on NVIDIA, and a couple days
+[00:40] later, pretty interesting, right?
+[00:42] I'm sure Nancy Pelosi didn't somehow know the stock was going to go up by knowing which
+[00:47] government laws were going to get passed to benefit NVIDIA.
+[00:50] The stock is up 637% as of today.
+[00:53] Yeah, 637%.
+[00:55] So it gave me a thought, a really stupid, potentially genius thought.
+[01:00] While all of this was happening, the internet is foaming at the mouth about how corrupt and
+[01:04] evil this whole thing is.
+[01:05] And while yes, lawmakers being able to make money off the laws they create, does sound
+[01:10] a bit corrupt.
+[01:11] Actually, it sounds really corrupt, but I figured, if you can't beat them, join them.
+[01:15] So that's exactly what I did, I'm just going to straight up copy them.
+[01:18] No seriously, I'm copying every trade a politician takes for a month.
+[01:21] But if I was going to do this, I needed to do it right.
+[01:24] So I had to make some rules for this video.
+[01:26] I had to find high performing politicians, not just your average Joe politician, ones
+[01:33] with high win rates, historically good trades, and most importantly, high profits.
+[01:38] To get the best out of this experiment, I'll be using a trading balance of $10,000.
+[01:42] I had to copy every single trade these politicians made for a full month.
+[01:46] No analysis, no second guessing, just pure unfiltered copying.
+[01:50] A senator shorts Tesla, I short Tesla.
+[01:53] Congresswoman buys Nvidia, I buy Nvidia.
+[01:56] Some random lawmaker buys a random toaster company, I'm buying the goddamn toaster company.
+[02:01] Will I get rich by doing this, or will I willingly be throwing away $10,000?
+[02:06] Well, let's find out.
+[02:08] So here's the plan.
+[02:09] First, we need to find what politicians we're going to be copying.
+[02:12] After we find said politicians, we need to find a way to see all of their trades in
+[02:16] real time.
+[02:17] Once we find that, we'll then proceed to blindly copy all of their trades.
+[02:21] Speaking of copying trades, let me show you something.
+[02:23] Now this is an ad, so don't get mad at me, but it actually may help you out.
+[02:28] So I recently found this website, and it lets you copy trades of professional traders.
+[02:33] Just sort the traders by win rate, select the best performing one, then simply click
+[02:37] copy.
+[02:38] Henker Trade will then proceed to automatically take all the same trades as the trader
+[02:43] you were following, so when their balance goes up, your balance goes up.
+[02:47] So if you followed a high performing analyst that wins consistently, you could make some
+[02:52] pretty decent gains.
+[02:54] Actually, you could make some really good gains.
+[02:56] If you're interested in checking this out, just click the Henker Trade link in my description
+[03:01] and check out the copy trading feature.
+[03:03] Alright, back to the video.
+[03:04] So we completed all the steps to copy these politicians.
+[03:07] Then we do the final task, which is print money.
+[03:10] Sounds pretty simple, right?
+[03:14] Well there's a tiny, microscopic, absolutely massive problem we have.
+[03:19] While politicians legally do have to disclose all the trades they take, they don't necessarily
+[03:24] have to disclose them immediately.
+[03:25] Actually, they don't have to disclose them for up to 45 days.
+[03:29] Yeah, that sounds like a big problem.
+[03:31] If we get the trade alert for some of our trades 45 days later after the politician
+[03:35] entered, we could potentially be entering at the worst possible time, as we could be
+[03:39] entering extremely late, like really late, and would essentially be entering after the
+[03:44] catalyst has already happened, meaning we'd be catching a falling knife.
+[03:48] So yeah, that's a problem.
+[03:50] So I did some research, and not all politicians take 45 days to disclose their trades.
+[03:55] Some do it a day after they take their trades, some do it a week or two after.
+[03:59] Could this be a big enough problem to where it would mess up our whole strategy?
+[04:02] Or would it just be a minor road bump in the process?
+[04:05] So first, I needed to find the most profitable politicians.
+[04:08] The dirtiest, wealthiest, grimiest motherfuckers out there.
+[04:12] So I can copy them.
+[04:13] I went on chatgpt and simply asked it to give me the top 10 performing politicians based
+[04:18] on their win rate and profitability.
+[04:20] It then proceeded to spit out all the names of politicians I should be tracking,
+[04:24] their name, and how much the portfolio increased in the last 12 months.
+[04:27] Well, that was easy.
+[04:29] So now we have a list of all the names of the most profitable traders in Congress
+[04:33] and can sort them chronologically by their profit rate.
+[04:40] I think I'm in love.
+[04:42] Next, we need to find a way to see what specific stocks these politicians are trading.
+[04:46] So I did a simple Google search and found this site.
+[04:49] To test it, I posted a politician's name in the search bar and voila,
+[04:53] it gave me all their most recent trades they've taken and it posts in real time.
+[04:57] It posts the company name, how much they entered in with,
+[05:00] when the transaction was filled and when the politician personally entered into the trade.
+[05:05] Next, we needed to copy these fuckers.
+[05:07] So this is what we're going to do.
+[05:08] I'm going to wake up an hour before the market opens, check the website
+[05:12] and look through the 10 politicians we are tracking.
+[05:14] I'll check to see if they made any recent trades,
+[05:16] make a spreadsheet of that day's trades and enter into each and every single one of them.
+[05:21] Also, I did some thinking in the shower this morning.
+[05:23] I don't know why I thought of this in the shower.
+[05:25] Kind of weird, but moving on.
+[05:26] I had an idea of implementing a small rule that I think could benefit this strategy just an antsy tiny bit.
+[05:33] I added a one month filter for the filing of the stocks we're trading.
+[05:36] So if a politician didn't file their stock trade in less than a month,
+[05:39] I wouldn't take that trade.
+[05:41] That way I was only trading semi recently taken trades.
+[05:44] Then buy and sell based off that info.
+[05:47] Now that I'm thinking about it, doing all this work is going to really suck.
+[05:50] This is just the beginning.
+[05:51] I want to make this a full video series where I copy politicians and show everything that happens.
+[05:56] All the winning trades and all the losing ones.
+[05:59] But why am I doing this?
+[06:00] To answer the age old question, can copying politicians actually be a profitable trading strategy?
+[06:06] Or am I just lighting my money on fire?
+[06:08] Now, I figured some of you would want to follow along in real time.
+[06:11] So I made a free newsletter.
+[06:13] Just click the link in my description, enter your email,
+[06:15] and I'll send you all the trades I'm copying from these politicians for free.
+[06:19] But here's the thing.
+[06:20] I've already started this experiment.
+[06:22] And let's just say things are escalating.
+[06:24] Will this be a genius move or a huge mistake?
+[06:27] Find out next on Trading Lab News.
+[06:30] Well, by that I mean the second video that's coming out.
+[06:32] This is a series, not a news channel.
+[06:35] I always f*** up these outros.
+[06:38] My name is Joe Biden and I love ice cream.
+[06:40] You all think I'm kidding, I'm not.
+[06:42] I eat more ice cream than the three other people you'd like to be with.

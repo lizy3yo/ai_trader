@@ -1,0 +1,71 @@
+{
+ "strategy": "lt_mtf",
+ "family": "lt_mtf",
+ "markets": [
+  "EURUSD",
+  "GBPUSD",
+  "USDJPY",
+  "USDCHF",
+  "USDCAD",
+  "AUDUSD",
+  "NZDUSD"
+ ],
+ "timeframes": [
+  "M1",
+  "M5",
+  "M15",
+  "M30",
+  "H1"
+ ],
+ "grid": {
+  "d_mode": [
+   "sma"
+  ],
+  "d_n": [
+   50
+  ],
+  "trig": [
+   "pb"
+  ],
+  "n": [
+   2,
+   4
+  ],
+  "thr": [
+   10,
+   20,
+   30
+  ],
+  "side": [
+   "long"
+  ],
+  "exit": [
+   "rec",
+   "fixed"
+  ],
+  "exit_n": [
+   10
+  ],
+  "cfg.ema_trend": [
+   1150
+  ],
+  "cfg.atr_sl_mult": [
+   3.0
+  ],
+  "cfg.atr_tp_mult": [
+   3.0
+  ],
+  "cfg.max_hold_bars": [
+   48
+  ]
+ },
+ "dir": "long",
+ "trend": 1,
+ "exit_from_strategy": true,
+ "max_bars": 99999,
+ "max_bars_tf": {
+  "H4": 40000,
+  "D1": 6900
+ },
+ "source_study": "lt_mtf_pb_h1_long"
+}

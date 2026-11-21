@@ -1,0 +1,453 @@
+<title>Strategy Report Card</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap">
+<style>
+/* Layout: one reading column; each strategy is a ticket-style record with a status stripe, rules on the left, numbers on the right */
+:root {
+  --bg: #f3f5f2;
+  --surface: #ffffff;
+  --ink: #18221d;
+  --muted: #5b675f;
+  --line: #d9dfd9;
+  --accent: #1f6b4f;
+  --pass: #1f7a4d;   --pass-bg: #e3f2e9;
+  --likely: #9a6b00; --likely-bg: #fbf1d6;
+  --weak: #a24f12;   --weak-bg: #fbe6d6;
+  --open: #3c5a99;   --open-bg: #e3eaf8;
+  --fail: #a3302a;   --fail-bg: #f8e2e0;
+  --f-display: "Archivo", "Helvetica Neue", Arial, sans-serif;
+  --f-body: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --f-mono: "JetBrains Mono", ui-monospace, Consolas, monospace;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #111814; --surface: #18211c; --ink: #e6ece7; --muted: #9aa79e; --line: #2b3830; --accent: #5fc39a;
+    --pass: #6fd39e; --pass-bg: #173326; --likely: #e6b84a; --likely-bg: #33290f;
+    --weak: #ee9a5c; --weak-bg: #3a2414; --open: #8fb0ef; --open-bg: #1c2740;
+    --fail: #f08a82; --fail-bg: #3b1d1b; color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #111814; --surface: #18211c; --ink: #e6ece7; --muted: #9aa79e; --line: #2b3830; --accent: #5fc39a;
+  --pass: #6fd39e; --pass-bg: #173326; --likely: #e6b84a; --likely-bg: #33290f;
+  --weak: #ee9a5c; --weak-bg: #3a2414; --open: #8fb0ef; --open-bg: #1c2740;
+  --fail: #f08a82; --fail-bg: #3b1d1b; color-scheme: dark;
+}
+* { box-sizing: border-box; }
+body {
+  background: var(--bg); color: var(--ink); font-family: var(--f-body); font-size: 15px; line-height: 1.55;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  padding-block: 32px 64px;
+}
+.wrap { max-width: 980px; margin: 0 auto; display: grid; gap: 28px; }
+h1, h2, h3 { font-family: var(--f-display); text-wrap: balance; margin: 0; letter-spacing: -0.01em; }
+h1 { font-size: clamp(28px, 5vw, 40px); font-weight: 800; }
+h2 { font-size: 21px; font-weight: 700; }
+h3 { font-size: 18px; font-weight: 700; }
+p { margin: 0; max-width: 68ch; }
+.muted { color: var(--muted); }
+.mono, td.num, .num { font-family: var(--f-mono); font-variant-numeric: tabular-nums; }
+.eyebrow { font-size: 12px; text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); font-weight: 600; }
+header { display: grid; gap: 10px; }
+.updated { font-family: var(--f-mono); font-size: 12px; color: var(--muted); }
+
+/* summary */
+.summary { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 10px; }
+.sum { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; display: grid; gap: 4px; min-width: 0; }
+.sum b { font-family: var(--f-display); font-size: 15px; }
+.sum span { font-size: 13px; color: var(--muted); }
+
+.pill { display: inline-flex; align-items: center; gap: 6px; font-size: 12px; font-weight: 600; padding: 3px 10px; border-radius: 999px; white-space: nowrap; }
+.pill::before { content: ""; width: 7px; height: 7px; border-radius: 50%; background: currentColor; }
+.s-pass { color: var(--pass); background: var(--pass-bg); }
+.s-likely { color: var(--likely); background: var(--likely-bg); }
+.s-weak { color: var(--weak); background: var(--weak-bg); }
+.s-open { color: var(--open); background: var(--open-bg); }
+.s-fail { color: var(--fail); background: var(--fail-bg); }
+
+/* pass mark pipeline */
+.pipe { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; font-size: 13px; }
+.pipe span { background: var(--surface); border: 1px solid var(--line); padding: 4px 10px; border-radius: 6px; }
+.pipe i { color: var(--muted); font-style: normal; }
+.pipe .final { border-color: var(--accent); color: var(--accent); font-weight: 600; }
+
+/* strategy records */
+.rec { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; overflow: hidden; display: grid; grid-template-columns: 6px 1fr; }
+.stripe { background: var(--pass); }
+.rec.likely .stripe { background: var(--likely); } .rec.weak .stripe { background: var(--weak); } .rec.open .stripe { background: var(--open); }
+.rec-body { padding: 18px 20px; display: grid; gap: 14px; min-width: 0; }
+.rec-head { display: flex; flex-wrap: wrap; gap: 8px 12px; align-items: center; justify-content: space-between; }
+.rec-head .meta { font-family: var(--f-mono); font-size: 12px; color: var(--muted); }
+.cols { display: grid; grid-template-columns: 1.1fr 1fr; gap: 18px; }
+@media (max-width: 720px) { .cols { grid-template-columns: 1fr; } }
+.rules { display: grid; gap: 6px; margin: 0; padding: 0; list-style: none; }
+.rules li { display: grid; grid-template-columns: 64px 1fr; gap: 8px; font-size: 14px; }
+.rules li b { font-size: 12px; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); padding-top: 2px; }
+.stats { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; align-content: start; }
+.stat { border: 1px solid var(--line); border-radius: 8px; padding: 8px 10px; min-width: 0; }
+.stat .k { font-size: 12px; color: var(--muted); }
+.stat .v { font-family: var(--f-mono); font-size: 16px; font-weight: 600; font-variant-numeric: tabular-nums; }
+.mini table { font-size: 13px; }
+.mini th, .mini td { padding: 7px 10px; white-space: nowrap; }
+.stat.win .v { color: var(--pass); }
+.stat.loss .v { color: var(--fail); }
+.note { font-size: 13.5px; border-top: 1px dashed var(--line); padding-top: 10px; color: var(--muted); }
+.note b { color: var(--ink); }
+
+/* tables */
+.tbl { overflow-x: auto; background: var(--surface); border: 1px solid var(--line); border-radius: 10px; }
+table { border-collapse: collapse; width: 100%; font-size: 14px; }
+th, td { text-align: left; padding: 9px 12px; border-bottom: 1px solid var(--line); vertical-align: top; }
+th { font-size: 12px; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); font-weight: 600; }
+tr:last-child td { border-bottom: 0; }
+section { display: grid; gap: 12px; }
+footer { font-size: 13px; color: var(--muted); border-top: 1px solid var(--line); padding-top: 14px; display: grid; gap: 6px; }
+code { font-family: var(--f-mono); font-size: 0.92em; }
+</style>
+
+<div class="wrap">
+  <header>
+    <div class="eyebrow">AI_Trading · XM real costs · backtests</div>
+    <h1>Strategy Report Card</h1>
+    <p class="muted">Every strategy and investing plan that passed testing, out of 50,000+ setups and about 35 YouTube videos. Each one shows its rules, its numbers, its weak spots and the account size it needs at 2% risk per trade. This is information from backtests, not financial advice.</p>
+    <div class="updated">Last updated 2026-11-19 · after research round 22</div>
+  </header>
+
+  <div class="summary" aria-label="Summary">
+    <div class="sum"><span class="pill s-pass">Proven</span><b>S&amp;P 500 dip-buyer</b><span>Passed the final exam</span></div>
+    <div class="sum"><span class="pill s-likely">Likely</span><b>Gold trend breakout</b><span>Passed every check, no clean exam</span></div>
+    <div class="sum"><span class="pill s-weak">Weak pass</span><b>Japan 225 pullback</b><span>Exam passed on 11 trades</span></div>
+    <div class="sum"><span class="pill s-open">Unproven lead</span><b>Nasdaq scalp lead</b><span>4 months of data, needs a demo test</span></div>
+    <div class="sum"><span class="pill s-pass">Works</span><b>Monthly index investing</b><span>Investing, not trading</span></div>
+  </div>
+
+  <section>
+    <h2>The pass mark</h2>
+    <p class="muted">A strategy only counts if it clears every step, in order. The last step is a single try on recent data the search never looked at.</p>
+    <div class="pipe">
+      <span>Practice years profitable</span><i>→</i><span>Quiz years profitable</span><i>→</i><span>Luck score (t) ≥ 3</span><i>→</i><span>Beats random entries</span><i>→</i><span>Survives +50% spread</span><i>→</i><span>Nearby settings also work</span><i>→</i><span class="final">Final exam on hidden data</span>
+    </div>
+  </section>
+
+  <section>
+    <h2>Trading strategies</h2>
+    <p class="muted">Dollar amounts are for a <b>$1,000 account at 2% risk</b>, so 1R (one full stop-out) = $20. For another account size, scale them: $5,000 = 5×.</p>
+
+    <article class="rec">
+      <div class="stripe"></div>
+      <div class="rec-body">
+        <div class="rec-head"><h3>S&amp;P 500 daily dip-buyer</h3><span class="pill s-pass">Proven</span></div>
+        <div class="meta mono muted">config_us500_rsi2.yaml · US500Cash · daily chart · longs only</div>
+        <div class="cols">
+          <ul class="rules">
+            <li><b>Entry</b><span>Buy when RSI(2) drops below 15 (a sharp short dip in the S&amp;P).</span></li>
+            <li><b>Exit</b><span>Close above the 3-day average, or RSI(2) above 70, or after 10 days.</span></li>
+            <li><b>Stop</b><span>3 × ATR disaster stop.</span></li>
+            <li><b>Pace</b><span>About 1–2 trades a month, held 1–10 days.</span></li>
+          </ul>
+          <div class="stats">
+            <div class="stat"><div class="k">Final exam (2023-09 → 2026-11)</div><div class="v">PASS · t 3.05</div></div>
+            <div class="stat"><div class="k">Exam trades / avg</div><div class="v">65 · +0.108R</div></div>
+            <div class="stat"><div class="k">2011–2026 trades</div><div class="v">292</div></div>
+            <div class="stat"><div class="k">Win rate</div><div class="v">73%</div></div>
+            <div class="stat"><div class="k">Profit factor</div><div class="v">1.88</div></div>
+            <div class="stat"><div class="k">Account needed at 2%</div><div class="v">~$830</div></div>
+            <div class="stat win"><div class="k">Biggest win · +0.81R</div><div class="v">+$16 (+1.6%)</div></div>
+            <div class="stat loss"><div class="k">Biggest loss · −1.04R</div><div class="v">−$21 (−2.1%)</div></div>
+            <div class="stat"><div class="k">Losses in a row (most)</div><div class="v">3</div></div>
+            <div class="stat loss"><div class="k">Worst drawdown · 4.3R</div><div class="v">−$86 (−8.6%)</div></div>
+            <div class="stat win"><div class="k">Best month · +1.5R</div><div class="v">+$30 (+3.0%)</div></div>
+            <div class="stat loss"><div class="k">Worst month · −2.0R</div><div class="v">−$40 (−4.0%)</div></div>
+          </div>
+        </div>
+        <div class="tbl mini">
+          <table>
+            <thead><tr><th>Start with</th><th>Lot size today</th><th>Risk per trade</th><th>Compounded 2011 → 2026 (15.2 yrs)</th><th>Per year</th><th>Worst drop</th></tr></thead>
+            <tbody>
+              <tr><td class="num">$1,000</td><td class="num">0.1 (minimum)</td><td class="num">$25</td><td class="num">$1,000 → $1,421</td><td class="num">2.3%</td><td class="num">8.2%</td></tr>
+              <tr><td class="num">$2,500</td><td class="num">0.2</td><td class="num">$50</td><td class="num">$2,500 → $3,849</td><td class="num">2.9%</td><td class="num">7.7%</td></tr>
+              <tr><td class="num">$5,000</td><td class="num">0.4</td><td class="num">$99</td><td class="num">$5,000 → $7,919</td><td class="num">3.1%</td><td class="num">8.2%</td></tr>
+              <tr><td class="num">$10,000</td><td class="num">0.8</td><td class="num">$199</td><td class="num">$10,000 → $16,046</td><td class="num">3.2%</td><td class="num">8.3%</td></tr>
+              <tr><td class="num">$25,000</td><td class="num">2.0</td><td class="num">$497</td><td class="num">$25,000 → $40,402</td><td class="num">3.2%</td><td class="num">8.4%</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="note"><b>Weak spots:</b> a losing year in 2018, flat in 2020 and 2022. Works only on the US S&amp;P 500: the same rule failed on 10 other stock indices.</p>
+      </div>
+    </article>
+
+    <article class="rec likely">
+      <div class="stripe"></div>
+      <div class="rec-body">
+        <div class="rec-head"><h3>Gold trend breakout</h3><span class="pill s-likely">Likely</span></div>
+        <div class="meta mono muted">config.yaml · GOLD · 1-hour chart · longs only · 09:00–23:00 server time</div>
+        <div class="cols">
+          <ul class="rules">
+            <li><b>Entry</b><span>Buy when price breaks the highest high of the last 360 hours (about 3 weeks), only above EMA(400).</span></li>
+            <li><b>Exit</b><span>Target 5 × ATR.</span></li>
+            <li><b>Stop</b><span>3 × ATR.</span></li>
+            <li><b>Pace</b><span>A few trades a month, held days to weeks.</span></li>
+          </ul>
+          <div class="stats">
+            <div class="stat"><div class="k">Luck score (train + quiz)</div><div class="v">t 3.17</div></div>
+            <div class="stat"><div class="k">Beats random entries</div><div class="v">p 0.000</div></div>
+            <div class="stat"><div class="k">Profit factor (train / quiz / 25 yrs)</div><div class="v">1.6 / 2.0 / 2.15</div></div>
+            <div class="stat"><div class="k">Win rate</div><div class="v">~48%</div></div>
+            <div class="stat"><div class="k">Final exam</div><div class="v">none (years seen)</div></div>
+            <div class="stat"><div class="k">Account needed at 2%</div><div class="v">~$1,620</div></div>
+            <div class="stat win"><div class="k">Biggest win · +1.67R</div><div class="v">+$33 (+3.3%)</div></div>
+            <div class="stat loss"><div class="k">Biggest loss · −1.47R</div><div class="v">−$29 (−2.9%)</div></div>
+            <div class="stat"><div class="k">Losses in a row (most)</div><div class="v">6</div></div>
+            <div class="stat loss"><div class="k">Worst drawdown · 9.0R</div><div class="v">−$180 (−18%)</div></div>
+            <div class="stat win"><div class="k">Best month · +9.7R</div><div class="v">+$194 (+19%)</div></div>
+            <div class="stat loss"><div class="k">Worst month · −3.1R</div><div class="v">−$62 (−6.2%)</div></div>
+          </div>
+        </div>
+        <div class="tbl mini">
+          <table>
+            <thead><tr><th>Start with</th><th>Lot size today</th><th>Risk per trade</th><th>Compounded 2013 → 2026 (13.4 yrs)</th><th>Per year</th><th>Worst drop</th></tr></thead>
+            <tbody>
+              <tr><td class="num">$1,000</td><td class="num">skipped*</td><td class="num">—</td><td class="num">$1,000 → $2,602</td><td class="num">7.4%</td><td class="num">12.8%</td></tr>
+              <tr><td class="num">$2,500</td><td class="num">0.01</td><td class="num">$49</td><td class="num">$2,500 → $7,319</td><td class="num">8.3%</td><td class="num">16.1%</td></tr>
+              <tr><td class="num">$5,000</td><td class="num">0.02</td><td class="num">$97</td><td class="num">$5,000 → $15,889</td><td class="num">9.0%</td><td class="num">16.3%</td></tr>
+              <tr><td class="num">$10,000</td><td class="num">0.04</td><td class="num">$194</td><td class="num">$10,000 → $32,453</td><td class="num">9.2%</td><td class="num">16.6%</td></tr>
+              <tr><td class="num">$25,000</td><td class="num">0.10</td><td class="num">$485</td><td class="num">$25,000 → $82,085</td><td class="num">9.3%</td><td class="num">17.0%</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="note">* At today's gold price the minimum 0.01 lot risks about $49, more than 1.5 × $20, so a $1,000 account skips the trade today. In 2013–2019 gold was cheaper, which is why the $1,000 history still traded.</p>
+        <p class="note"><b>Weak spots:</b> most of the profit comes from big gold rallies (2020, 2024, 2025); flat from 2021 to 2024. Its test years were already looked at in an earlier round, so it never got a clean final exam.</p>
+      </div>
+    </article>
+
+    <article class="rec weak">
+      <div class="stripe"></div>
+      <div class="rec-body">
+        <div class="rec-head"><h3>Japan 225 daily pullback</h3><span class="pill s-weak">Weak pass</span></div>
+        <div class="meta mono muted">config_jp225_pullback.yaml · JP225Cash · daily chart · longs only</div>
+        <div class="cols">
+          <ul class="rules">
+            <li><b>Entry</b><span>Buy when RSI(3) drops below 10 while price is above EMA(200).</span></li>
+            <li><b>Exit</b><span>Close back above the 5-day average, or after 20 days.</span></li>
+            <li><b>Stop</b><span>3 × ATR disaster stop.</span></li>
+            <li><b>Pace</b><span>A few trades a year.</span></li>
+          </ul>
+          <div class="stats">
+            <div class="stat"><div class="k">Final exam (2023-09 → 2026-11)</div><div class="v">PASS (weak)</div></div>
+            <div class="stat"><div class="k">Exam trades / avg</div><div class="v">11 · +0.161R</div></div>
+            <div class="stat"><div class="k">Exam luck score</div><div class="v">t 1.27</div></div>
+            <div class="stat"><div class="k">Beats random entries</div><div class="v">p 0.033</div></div>
+            <div class="stat"><div class="k">Account needed at 2%</div><div class="v">~$100</div></div>
+            <div class="stat win"><div class="k">Biggest win · +1.88R</div><div class="v">+$38 (+3.8%)</div></div>
+            <div class="stat loss"><div class="k">Biggest loss · −1.02R</div><div class="v">−$20 (−2.0%)</div></div>
+            <div class="stat"><div class="k">Losses in a row (most)</div><div class="v">2</div></div>
+            <div class="stat loss"><div class="k">Worst drawdown · 1.4R</div><div class="v">−$28 (−2.8%)</div></div>
+            <div class="stat win"><div class="k">Best month · +1.9R</div><div class="v">+$38 (+3.8%)</div></div>
+            <div class="stat loss"><div class="k">Worst month · −1.0R</div><div class="v">−$20 (−2.0%)</div></div>
+          </div>
+        </div>
+        <div class="tbl mini">
+          <table>
+            <thead><tr><th>Start with</th><th>Lot size today</th><th>Risk per trade</th><th>Compounded 2010 → 2026 (16.2 yrs)</th><th>Per year</th><th>Worst drop</th></tr></thead>
+            <tbody>
+              <tr><td class="num">$1,000</td><td class="num">0.6</td><td class="num">$18</td><td class="num">$1,000 → $1,225</td><td class="num">1.3%</td><td class="num">2.8%</td></tr>
+              <tr><td class="num">$2,500</td><td class="num">1.6</td><td class="num">$48</td><td class="num">$2,500 → $3,071</td><td class="num">1.3%</td><td class="num">2.8%</td></tr>
+              <tr><td class="num">$5,000</td><td class="num">3.3</td><td class="num">$98</td><td class="num">$5,000 → $6,146</td><td class="num">1.3%</td><td class="num">2.8%</td></tr>
+              <tr><td class="num">$10,000</td><td class="num">6.7</td><td class="num">$199</td><td class="num">$10,000 → $12,297</td><td class="num">1.3%</td><td class="num">2.8%</td></tr>
+              <tr><td class="num">$25,000</td><td class="num">16.8</td><td class="num">$500</td><td class="num">$25,000 → $30,748</td><td class="num">1.3%</td><td class="num">2.8%</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="note"><b>Weak spots:</b> 11 exam trades are too few to be sure. It barely moves with the S&amp;P or gold strategies (correlation ~0), so it mainly helps as a diversifier.</p>
+      </div>
+    </article>
+
+    <article class="rec open">
+      <div class="stripe"></div>
+      <div class="rec-body">
+        <div class="rec-head"><h3>Nasdaq scalp lead</h3><span class="pill s-open">Unproven lead</span></div>
+        <div class="meta mono muted">tools/video_usual_test.py · US100Cash · 1-minute entry, 15-minute stop · day trade</div>
+        <div class="cols">
+          <ul class="rules">
+            <li><b>Entry</b><span>"Gold Scalping" video entry: 1-hour + 15-minute trend, 15-minute zone, 1-minute sweep and close back inside.</span></li>
+            <li><b>Filter</b><span>Only in the direction of the 1-hour EMA(200).</span></li>
+            <li><b>Stop</b><span>1.5 × ATR of 15-minute bars.</span></li>
+            <li><b>Exit</b><span>Target 1.5 × the stop, or flat at 16:00 New York.</span></li>
+          </ul>
+          <div class="stats">
+            <div class="stat"><div class="k">Trades (Jul → Nov 2026)</div><div class="v">341</div></div>
+            <div class="stat"><div class="k">Average per trade</div><div class="v">+0.223R</div></div>
+            <div class="stat"><div class="k">Luck score</div><div class="v">t 3.4</div></div>
+            <div class="stat"><div class="k">Coin flip, same entries</div><div class="v">+0.022R</div></div>
+            <div class="stat"><div class="k">Account needed at 2%</div><div class="v">~$420</div></div>
+            <div class="stat win"><div class="k">Biggest win · +1.5R</div><div class="v">+$30 (+3.0%)</div></div>
+            <div class="stat loss"><div class="k">Biggest loss · −1.0R</div><div class="v">−$20 (−2.0%)</div></div>
+            <div class="stat"><div class="k">Losses in a row (most)</div><div class="v">9</div></div>
+            <div class="stat loss"><div class="k">Worst drawdown · 17.1R</div><div class="v">−$342 (−34%)</div></div>
+            <div class="stat win"><div class="k">Best month · +24.4R</div><div class="v">+$488 (+49%)</div></div>
+            <div class="stat"><div class="k">Worst month · +6.2R</div><div class="v">+$124 (+12%)</div></div>
+          </div>
+        </div>
+        <div class="tbl mini">
+          <table>
+            <thead><tr><th>Start with</th><th>Lot size today</th><th>Risk per trade</th><th>Compounded Jul → Nov 2026 (4 months)</th><th>Worst drop</th></tr></thead>
+            <tbody>
+              <tr><td class="num">$1,000</td><td class="num">0.1</td><td class="num">$13</td><td class="num">$1,000 → $4,145</td><td class="num">29.6%</td></tr>
+              <tr><td class="num">$2,500</td><td class="num">0.3</td><td class="num">$38</td><td class="num">$2,500 → $10,364</td><td class="num">29.6%</td></tr>
+              <tr><td class="num">$5,000</td><td class="num">0.7</td><td class="num">$88</td><td class="num">$5,000 → $20,727</td><td class="num">29.6%</td></tr>
+              <tr><td class="num">$10,000</td><td class="num">1.5</td><td class="num">$189</td><td class="num">$10,000 → $41,454</td><td class="num">29.6%</td></tr>
+              <tr><td class="num">$25,000</td><td class="num">3.9</td><td class="num">$492</td><td class="num">$25,000 → $103,636</td><td class="num">29.6%</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="note">These 4-month numbers come from one short, lucky-looking stretch and the best of about 900 settings. Do not expect them to repeat; a demo test will show the real number.</p>
+        <p class="note"><b>Weak spots:</b> only 4 months of data, picked as the best of about 900 combinations, and the same rule loses on the S&amp;P 500. It is the only YouTube-derived lead and needs a demo forward test before it counts.</p>
+      </div>
+    </article>
+  </section>
+
+  <section>
+    <h2>Biggest win and biggest risk</h2>
+    <p class="muted">Every trade in each backtest, real costs. 1R is the amount you risk on one trade. At 2% risk, 1R = 2% of the account, which is $20 on a $1,000 account.</p>
+    <div class="tbl">
+      <table>
+        <thead><tr><th>Strategy</th><th>Biggest win (one trade)</th><th>Biggest loss (one trade)</th><th>Most losses in a row</th><th>Worst drawdown</th><th>Best month</th><th>Worst month</th><th>Worst year</th></tr></thead>
+        <tbody>
+          <tr><td><span class="pill s-pass">S&amp;P dip-buyer</span><div class="muted mono" style="font-size:12px">292 trades, 2011–2026</div></td>
+            <td class="num">+0.81R<br>+1.6% · $16</td><td class="num">−1.04R<br>−2.1% · $21</td><td class="num">3</td>
+            <td class="num">4.3R<br>−$86 · −8.6%</td><td class="num">+1.5R<br>+$30 · +3.0%</td><td class="num">−2.0R<br>−$40 · −4.0%</td><td class="num">2018<br>−3.0R · −$60 · −6%</td></tr>
+          <tr><td><span class="pill s-likely">Gold trend</span><div class="muted mono" style="font-size:12px">231 trades, 2013–2026</div></td>
+            <td class="num">+1.67R<br>+3.3% · $33</td><td class="num">−1.47R<br>−2.9% · $29</td><td class="num">6</td>
+            <td class="num">9.0R<br>−$180 · −18%</td><td class="num">+9.7R<br>+$194 · +19%</td><td class="num">−3.1R<br>−$62 · −6.2%</td><td class="num">2014<br>−4.8R · −$96 · −9.6%</td></tr>
+          <tr><td><span class="pill s-weak">Japan 225</span><div class="muted mono" style="font-size:12px">43 trades, 2012–2026</div></td>
+            <td class="num">+1.88R<br>+3.8% · $38</td><td class="num">−1.02R<br>−2.0% · $20</td><td class="num">2</td>
+            <td class="num">1.4R<br>−$28 · −2.8%</td><td class="num">+1.9R<br>+$38 · +3.8%</td><td class="num">−1.0R<br>−$20 · −2.0%</td><td class="num">2023<br>−0.3R · −$6 · −0.6%</td></tr>
+          <tr><td><span class="pill s-open">Nasdaq lead</span><div class="muted mono" style="font-size:12px">341 trades, Jul–Nov 2026</div></td>
+            <td class="num">+1.5R<br>+3.0% · $30</td><td class="num">−1.0R<br>−2.0% · $20</td><td class="num">9</td>
+            <td class="num">17.1R<br>−$342 · −34%</td><td class="num">+24.4R<br>+$488 · +49%</td><td class="num">+6.2R<br>+$124 · +12%</td><td class="num">only 4 months</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="tbl">
+      <table>
+        <thead><tr><th>Index investing (S&amp;P 500, 2011–2026)</th><th>Best month</th><th>Worst month</th><th>Best year</th><th>Worst year</th><th>Biggest fall from a peak</th></tr></thead>
+        <tbody>
+          <tr><td><span class="pill s-pass">Monthly investing</span><div class="muted mono" style="font-size:12px">per $1,000 invested</div></td><td class="num">Apr 2020<br>+$123 · +12.3%</td><td class="num">Mar 2020<br>−$134 · −13.4%</td><td class="num">2013<br>+$294 · +29.4%</td><td class="num">2022<br>−$195 · −19.5%</td><td class="num">−$342 · −34%</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="note"><b>How to read it:</b> a loss can be a little bigger than 1R when price jumps past the stop (a weekend or news gap), as gold's −1.47R did. The S&amp;P dip-buyer's wins are small (best +0.81R) because it sells on the first bounce; its edge is winning often, not winning big. Gold trend wins bigger but loses more often in a row. The Nasdaq lead's −34% drawdown came from many trades in a short time, and the drawdowns at 2% assume no compounding.</p>
+  </section>
+
+  <section>
+    <h2>Investing</h2>
+    <article class="rec">
+      <div class="stripe"></div>
+      <div class="rec-body">
+        <div class="rec-head"><h3>Monthly S&amp;P 500 index investing</h3><span class="pill s-pass">Works</span></div>
+        <div class="meta mono muted">tools/video_r21_invest.py · US500 price history Aug 2011 → Nov 2026 · dividends not included</div>
+        <div class="cols">
+          <ul class="rules">
+            <li><b>Plan</b><span>Put the same amount into an S&amp;P 500 index fund every month and never sell.</span></li>
+            <li><b>Skill</b><span>None. No charts, no strategy, no screen time.</span></li>
+            <li><b>Rule</b><span>Keep buying through drops.</span></li>
+          </ul>
+          <div class="stats">
+            <div class="stat"><div class="k">$200 / month: paid in</div><div class="v">$36,800</div></div>
+            <div class="stat"><div class="k">$200 / month: worth now</div><div class="v">~$102,000</div></div>
+            <div class="stat"><div class="k">Index growth</div><div class="v">13.2% / yr</div></div>
+            <div class="stat"><div class="k">Worst drop on the way</div><div class="v">−34%</div></div>
+            <div class="stat win"><div class="k">Best month (Apr 2020), per $1,000</div><div class="v">+$123 (+12.3%)</div></div>
+            <div class="stat loss"><div class="k">Worst month (Mar 2020), per $1,000</div><div class="v">−$134 (−13.4%)</div></div>
+            <div class="stat win"><div class="k">Best year (2013), per $1,000</div><div class="v">+$294 (+29.4%)</div></div>
+            <div class="stat loss"><div class="k">Worst year (2022), per $1,000</div><div class="v">−$195 (−19.5%)</div></div>
+          </div>
+        </div>
+        <div class="tbl mini">
+          <table>
+            <thead><tr><th>Put in once (Aug 2011)</th><th>Worth in Nov 2026 (15.3 yrs, price only)</th><th>Per year</th><th>Worst drop</th></tr></thead>
+            <tbody>
+              <tr><td class="num">$1,000</td><td class="num">$6,633</td><td class="num">13.2%</td><td class="num">34%</td></tr>
+              <tr><td class="num">$2,500</td><td class="num">$16,581</td><td class="num">13.2%</td><td class="num">34%</td></tr>
+              <tr><td class="num">$5,000</td><td class="num">$33,163</td><td class="num">13.2%</td><td class="num">34%</td></tr>
+              <tr><td class="num">$10,000</td><td class="num">$66,325</td><td class="num">13.2%</td><td class="num">34%</td></tr>
+              <tr><td class="num">$25,000</td><td class="num">$165,813</td><td class="num">13.2%</td><td class="num">34%</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="note"><b>Note:</b> long-run S&amp;P history averages about 10% a year; 2011–2026 was better than average. Timing it with the presidential cycle made less than just holding (+97% vs +188%, 2014–2024).</p>
+      </div>
+    </article>
+  </section>
+
+  <section>
+    <h2>Compounding: $10,000 side by side</h2>
+    <p class="muted">Same $10,000, profits reinvested, 2% risk per trade, real costs and the bot's own lot rules. Lots grow as the account grows, so later trades risk more dollars.</p>
+    <div class="tbl">
+      <table>
+        <thead><tr><th>Plan</th><th>Period</th><th>$10,000 became</th><th>Per year</th><th>Worst drop</th></tr></thead>
+        <tbody>
+          <tr><td><span class="pill s-pass">Index investing (buy and hold)</span></td><td class="num">2011 → 2026</td><td class="num">$66,325</td><td class="num">13.2%</td><td class="num">34%</td></tr>
+          <tr><td><span class="pill s-likely">Gold trend</span></td><td class="num">2013 → 2026</td><td class="num">$32,453</td><td class="num">9.2%</td><td class="num">16.6%</td></tr>
+          <tr><td><span class="pill s-pass">S&amp;P dip-buyer</span></td><td class="num">2011 → 2026</td><td class="num">$16,046</td><td class="num">3.2%</td><td class="num">8.3%</td></tr>
+          <tr><td><span class="pill s-weak">Japan 225</span></td><td class="num">2010 → 2026</td><td class="num">$12,297</td><td class="num">1.3%</td><td class="num">2.8%</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="note"><b>What this shows:</b> at a safe 2% risk, the trading strategies grow slower than simply holding the index. Their advantage is smaller drops (8–17% instead of 34%), not bigger profits. Risking more per trade grows them faster, but the risk table below shows how quickly that leads to deep losses.</p>
+  </section>
+
+  <section>
+    <h2>Running them together</h2>
+    <p class="muted">Monthly results of the three passed strategies barely move together (correlations −0.16 to 0.03), so combining them smooths the ride. Whole history, in-sample, so use it for sizing only.</p>
+    <div class="tbl">
+      <table>
+        <thead><tr><th>Combination</th><th>Average per month</th><th>Account for $500 / month at 2% risk</th><th>Worst drawdown at 2%</th></tr></thead>
+        <tbody>
+          <tr><td>S&amp;P dip-buyer only</td><td class="num">0.126R</td><td class="num">~$198,000</td><td class="num">9%</td></tr>
+          <tr><td>S&amp;P + gold trend</td><td class="num">0.543R</td><td class="num">~$46,000</td><td class="num">12%</td></tr>
+          <tr><td>S&amp;P + Japan 225 + gold trend</td><td class="num">0.598R</td><td class="num">~$42,000</td><td class="num">14%</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section>
+    <h2>Why risk per trade matters</h2>
+    <p class="muted">Simulation of the S&amp;P dip-buyer's real edge (73% wins, +0.084R per trade): $100 start, 500 trades, 5,000 runs. The bots are now set to a flat 2%.</p>
+    <div class="tbl">
+      <table>
+        <thead><tr><th>Risk per trade</th><th>Median final balance</th><th>Median worst drawdown</th><th>Chance of a 50%+ drop</th></tr></thead>
+        <tbody>
+          <tr><td><span class="pill s-pass">2% (current)</span></td><td class="num">$227</td><td class="num">18%</td><td class="num">0%</td></tr>
+          <tr><td>5%</td><td class="num">$628</td><td class="num">41%</td><td class="num">22%</td></tr>
+          <tr><td>10%</td><td class="num">$1,941</td><td class="num">69%</td><td class="num">96%</td></tr>
+          <tr><td>20%</td><td class="num">$1,790</td><td class="num">95%</td><td class="num">100%</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section>
+    <h2>Tested and failed</h2>
+    <p class="muted">For reference. All lost money with real spreads and swaps; none is on this card.</p>
+    <div class="tbl">
+      <table>
+        <thead><tr><th>Group</th><th>What</th><th>Result</th></tr></thead>
+        <tbody>
+          <tr><td>YouTube strategies</td><td>ICT Silver Bullet, TJR, First Candle Rule, Gold Scalping, SMC, supply &amp; demand, order blocks, FVG, liquidity sweeps, Fibonacci, volume and volume profile, order flow, candlesticks, "$1.4 Million", "$100 into $10k"</td><td><span class="pill s-fail">All lose</span></td></tr>
+          <tr><td>Your framework</td><td>Trend + entry + ATR stop + RR ≥ 1.5 on 22 entry types</td><td><span class="pill s-fail">All lose</span></td></tr>
+          <tr><td>Forex majors</td><td>27,580 setups on 7 pairs, 1-minute to daily</td><td><span class="pill s-fail">0 passed</span></td></tr>
+          <tr><td>Fast trading</td><td>Every scalping, 1-minute, 5-minute and tick strategy</td><td><span class="pill s-fail">Costs win</span></td></tr>
+          <tr><td>Other bots</td><td>Gold opening range (M15), gold fast channel (M30), gold Asia RSI (M30)</td><td><span class="pill s-fail">No edge</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <footer>
+    <p>Sources in the project: <code>results/WHAT_WORKS.md</code>, <code>results/ROUND5_SUMMARY.md</code>, <code>results/ROUND6_SUMMARY.md</code>, <code>results/LOT_CHECK.md</code>, <code>results/video_r21/</code>, <code>results/video_r22/</code>.</p>
+    <p>Next step for any strategy here: run it on the demo account for 1–2 months and compare live trades with these numbers before using real money.</p>
+  </footer>
+</div>

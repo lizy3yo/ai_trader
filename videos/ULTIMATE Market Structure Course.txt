@@ -1,0 +1,1064 @@
+# ULTIMATE Market Structure Course
+# duration 37.7 min
+
+[00:00] If you only ever watch one market structure course, make it this one.
+[00:04] Because if you can't read market structure, you can't trade.
+[00:07] It's really that simple.
+[00:09] You can have the best trading strategy in the entire world,
+[00:12] but if you don't understand who's actually in control of price,
+[00:15] you're going to keep entering at the wrong time, getting stopped out,
+[00:19] and wondering why the markets always seem to be going against you.
+[00:23] Now, I know this because when I first started trading,
+[00:25] I blew seven accounts making those exact mistakes.
+[00:28] But after seven years of trading and over $3 million in trading profits,
+[00:32] I've learned that reading market structure doesn't have to be complicated.
+[00:37] In fact, just yesterday, I made about $310,000 trading that London session,
+[00:42] taking both buy and sell positions using the same market structure
+[00:46] principles I'm about to teach you today.
+[00:48] So in this video, I'm going to break down everything you need to know about
+[00:51] market structure from identifying swing highs and lows
+[00:55] to understanding break of structure, market shift,
+[00:58] internal structure, and liquidity.
+[01:00] But more importantly, I will show you how to put everything together
+[01:03] using real trades that I've taken, including my winning trades,
+[01:07] my losing trades, and the exact setups that I look for.
+[01:10] Now, before I teach you anything,
+[01:11] let me show you the trades that you're going to see in this video.
+[01:13] So the first trade is a long position on GU,
+[01:17] which I made 170k in less than 12 minutes.
+[01:20] Absolutely diabolical.
+[01:22] The second trade was on GU again, right,
+[01:24] which is pretty much a sell position.
+[01:27] The first trade was like a buy position on GU.
+[01:29] After I exited that one, I actually went in again
+[01:32] and went for a sell position because I realized that the market
+[01:35] was actually continuing its bearish structure.
+[01:38] So I entered for a sell, made 140k,
+[01:41] and this one was in around 15 minutes, right?
+[01:44] So if you add up both trades, technically, I kind of made like 310k in an hour.
+[01:49] Once again, both of these trades have been documented
+[01:52] live from entry to exit on my second channel, Brett Trades.
+[01:55] So if you want to receive, go and check out that YouTube channel.
+[01:58] By the end of this video,
+[01:59] you will see exactly how I read market structure
+[02:02] to identify both selling and buying opportunities,
+[02:05] just like what I've done right here.
+[02:06] Now, one of the biggest reasons traders lose money
+[02:09] is because they don't know how to read market structure properly.
+[02:12] You can understand support and resistance levels,
+[02:15] liquidity, and even have the perfect entry model.
+[02:19] But none of that shit matters if you can't identify
+[02:22] who's actually in control of price.
+[02:25] That's why market structure is the foundation
+[02:27] of everything I do as a trader.
+[02:30] Before I even think about entering a trade,
+[02:32] I need to understand what the market is telling me.
+[02:35] I need to understand the heartbeat of the market.
+[02:37] I need to see the skeleton of the market.
+[02:39] But here's where most traders get confused, right?
+[02:42] Because when you learn market structure,
+[02:43] you are usually shown these perfect textbook examples of,
+[02:47] in the uptrend, price will create higher highs and higher lows.
+[02:51] In the downtrend, price is creating lower highs and lower lows.
+[02:54] But then when you open a real chart,
+[02:56] just like what you can see on the screen right now,
+[02:58] it's nowhere near that simple.
+[03:00] Because in this case, price actually went down,
+[03:02] pulls back, goes down.
+[03:03] But then it starts creating higher highs and higher lows right here
+[03:06] before I continue going down even further.
+[03:09] So if that's the case, is this the uptrend
+[03:11] or is this the downtrend?
+[03:12] This is where a lot of people get confused,
+[03:15] because of the fact that price is just not as easy
+[03:18] as it seems on the textbooks.
+[03:20] Price is messy.
+[03:21] There are pullbacks, there are fake breakouts,
+[03:24] there are consolidation,
+[03:26] there are conflicting signals everywhere.
+[03:29] And that's exactly why you need a mechanical set of rules.
+[03:32] Because once again, the goal isn't to see what you want to see on a chart,
+[03:35] it's to have a repeatable framework that tells you
+[03:38] what price is actually doing regardless of the market conditions.
+[03:41] So to simplify everything,
+[03:43] you just gotta understand that the market can only move in three ways.
+[03:46] It can only do three things, right?
+[03:48] It can either go up, go down, or go sideways.
+[03:52] But as we all know,
+[03:52] price doesn't just go up in a straight line
+[03:54] like you're just gonna bim stock, right?
+[03:56] Price has to go up, pulls back, goes up, pulls back, and then goes up.
+[03:59] Same thing when price is going down.
+[04:01] It doesn't go down in a straight line.
+[04:03] It has to go down, pull back, get more fewer,
+[04:06] go down, pull back, and then go down, right?
+[04:08] That is why in traditional market structure sense,
+[04:11] we say that in a downtrend,
+[04:12] price is creating your lower highs and lower lows.
+[04:14] In uptrend, price is creating your higher highs and higher lows,
+[04:18] which is pretty much like an indicator that the next high
+[04:20] is higher than the previous high,
+[04:21] the next low is higher than the previous low,
+[04:23] which means price than uptrend.
+[04:24] That's really the theory, right?
+[04:26] It's really just as simple as that.
+[04:27] And then when price is in the consolidation,
+[04:29] when it's just doing like a sideways,
+[04:31] when no structural highs is being formed,
+[04:35] or structural lows is being formed,
+[04:37] like there is no break of structure whatsoever.
+[04:40] It's neither a uptrend nor a downtrend, right?
+[04:42] Which means this is a period of uncertainty,
+[04:45] where the buyers and sellers haven't decided
+[04:47] who's in control.
+[04:48] So yeah, market structure is pretty much
+[04:50] the way price forms highs and lows over time.
+[04:54] That's all market structure is.
+[04:56] And by identifying the patterns,
+[04:58] we are able to see whether the buyers
+[05:00] or the sellers are in control of price.
+[05:02] So in this case on MQ, the NASDAQ,
+[05:05] we can see price is pretty much creating
+[05:07] your lower highs and lower lows, right?
+[05:09] Because this high is lower than the previous high,
+[05:11] this low is lower than the previous low,
+[05:13] which indicate to us that price in the downtrend,
+[05:16] which means sellers are in control of price.
+[05:18] In this other example,
+[05:20] where price is creating a higher highs and higher lows,
+[05:23] this indicate to us that price in the uptrend,
+[05:25] and this tells us that the buyers
+[05:27] are in control of price.
+[05:29] But then when we see a consolidation just like this,
+[05:31] where the market is going sideways,
+[05:33] this means that we just don't know, right?
+[05:35] The buyers and the sellers,
+[05:36] they are tight right now.
+[05:38] What matters is what happens after the consolidation
+[05:41] because that determines who has taken back control of price.
+[05:44] So in this case, after the consolidation,
+[05:46] price broke out to the upside
+[05:48] and continue creating higher highs and higher lows,
+[05:50] indicating that the buyers have took control of price.
+[05:53] Now, by the end of this video,
+[05:54] I want you to be able to answer these four questions
+[05:57] with a lot of confidence.
+[05:59] Is the market trending up, down, or sideways?
+[06:01] Where are the swing highs and lows?
+[06:04] Is this a pullback or a reversal?
+[06:06] And last but not least, who is in control of price?
+[06:09] Those are the four questions.
+[06:11] Every section from now on will answer each one of them.
+[06:14] So now you really kind of know
+[06:15] whether the market is trending up, down, or sideways,
+[06:18] which means the first question is done.
+[06:19] Let's talk about the second question,
+[06:21] which is where are the swing highs and the swing lows?
+[06:23] Because this determines the range
+[06:25] which we should pay attention to.
+[06:26] So now allow me to show you the one rule
+[06:28] everything else in this video is built on.
+[06:31] And that's how to identify the correct swing highs
+[06:34] and swing lows that actually matter.
+[06:36] Now, most traders just draw every high and low they can see.
+[06:40] Like, they look at a blank chart just like this,
+[06:42] and they assume that, oh, this is a high,
+[06:44] this is also a high, this is also a high,
+[06:46] and this is also a high.
+[06:47] Oh, and this is also a low, and this is also a low.
+[06:50] And then they wonder why that chart looks like a mess, right?
+[06:53] It's like, if you identify all of these
+[06:55] as swing highs and swing lows,
+[06:57] then ultimately you will not be able to find out
+[06:59] what is the area where you should really pay attention to.
+[07:02] I personally don't do that.
+[07:04] I've got one mechanical rule for finding the swing highs
+[07:07] and lows that actually matter.
+[07:09] So basically what I want to do
+[07:10] is to map out my break of structure first.
+[07:13] So when I see price creating these lower highs
+[07:16] and lower lows, I start from the left.
+[07:18] I try to map out every single break of structure I can see.
+[07:21] So price goes down, pulls back, creates a lower high,
+[07:24] and it comes down and take out this last high right here.
+[07:27] Very obvious sort of break of structure
+[07:29] that we have down here.
+[07:30] So in this particular instance,
+[07:32] I can map that out as my bearish break of structure.
+[07:35] All right, and then the down price goes down,
+[07:37] pulls back, creates a new lower high, comes down,
+[07:39] take out the low right here again.
+[07:40] Another bearish break of structure right here.
+[07:43] Now that I've marked up my most recent break of structure,
+[07:47] which is really where price took out the last low
+[07:50] in this downtrend,
+[07:52] this is where we can start to identify our swing high
+[07:55] and our swing low.
+[07:56] So our swing high is always going to be the highest point
+[08:00] that led to the break of structure itself.
+[08:02] So in this case, price went up here,
+[08:04] pulls back, goes up, pulls back, goes up,
+[08:07] pulls back, goes up, pulls back, goes up,
+[08:09] and then later on comes down,
+[08:10] pulls back, goes down and breaks structure.
+[08:11] So over here, this is where a lot of traders get confused.
+[08:14] Like, oh, is this a swing high?
+[08:16] Is this a swing high?
+[08:17] Is this a swing high?
+[08:17] Or is this a swing high?
+[08:19] There's so many different highs right here.
+[08:21] So I define the swing high as the highest point
+[08:25] that led to the break of structure.
+[08:27] So in this case, you wanna ask yourself,
+[08:28] which one of this high is the highest point?
+[08:31] That's always gonna be my mechanical rule
+[08:33] to identify my swing high.
+[08:35] So is this higher than this one?
+[08:36] Yes, it is.
+[08:37] Is this higher than this one?
+[08:38] Yes, it is, right?
+[08:39] Is this the highest among all of these peaks right here,
+[08:42] all of these little highs that we can see right here?
+[08:45] Yes, it is, okay, cool.
+[08:46] Then that becomes a swing high.
+[08:48] So this is where I'll mark this right here
+[08:50] as my one hour swing high.
+[08:53] Now, what about the swing low, right?
+[08:54] Because now that we have identified the swing high,
+[08:56] which is really just half of the equation,
+[08:58] we need to identify the swing low
+[08:59] in order to define our swing range,
+[09:02] which is once again the area where we wanna focus on.
+[09:05] So this is where I'm looking at the price action
+[09:07] that we have right here
+[09:08] that happened after the break of structure,
+[09:11] because you can't identify the swing low
+[09:13] somewhere around here
+[09:14] since price has literally taken out the last swing low,
+[09:16] which means it gotta be below
+[09:18] where the swing low was previously at right now.
+[09:20] So it gotta be somewhere around here.
+[09:22] And my mechanical rule is where is the lowest point
+[09:26] that led to the pullback itself?
+[09:28] So in this case, this is where price comes down,
+[09:31] take out the last low, starts consolidating,
+[09:33] and then starts pulling back, right?
+[09:35] So where is the lowest low
+[09:37] that led to the pullback itself, right?
+[09:39] So we come down here.
+[09:40] Once again, we are analyzing the market structure
+[09:43] that we have down here,
+[09:44] and you can see the price action
+[09:45] is making something like this.
+[09:46] There's multiple lows being formed right here.
+[09:49] I want to find the lowest low
+[09:51] that cost prices start pulling back.
+[09:53] So in this case, the lowest low
+[09:54] is most likely gonna be this low right here.
+[09:57] Really just as simple as that, guys.
+[09:59] I pretty much managed to identify my swing high
+[10:02] and swing low just by using the mechanical rules I have
+[10:05] to analyze market structure.
+[10:07] Once I'm done with that,
+[10:08] then now I can clearly define that,
+[10:10] hey, this is actually my swing range right here,
+[10:13] which means I'm only going to pay attention
+[10:16] to what price does in this range.
+[10:18] This also means that I'm not gonna pay attention
+[10:20] to what price does here, here, here, here.
+[10:23] None of this shit matters to me, right?
+[10:25] All of this is just noise.
+[10:27] This is what actually matters.
+[10:29] When you actually do this,
+[10:30] now you're able to focus on the present movement.
+[10:32] Now you're able to focus on the current market conditions
+[10:36] instead of getting distracted by all of this bullshit noise
+[10:39] that you can see on the left-hand side.
+[10:40] Now, what if price is somewhere around here?
+[10:45] So price haven't broken the structural low right here.
+[10:48] So if this is the case,
+[10:50] we cannot put this as the swing high
+[10:53] because the rule for the swing high
+[10:54] is that it's gotta be the highest high
+[10:57] that led to a break of structure.
+[10:59] So in this case, this is the highest high,
+[11:01] but did it lead to a break of structure?
+[11:03] No, not yet, right?
+[11:05] So if that's the case,
+[11:07] the swing high is gonna be at the previous highest high
+[11:10] that led to the break of structure,
+[11:11] which is gonna be this one right here.
+[11:12] And then in this case,
+[11:13] the swing low is going to be this low right here, right?
+[11:17] Which is the lowest point
+[11:18] that led to the putback itself.
+[11:20] So now fast forward to where price is going at right now,
+[11:22] let's move our swing high back in where it should be.
+[11:25] And this is where we can see clear state that,
+[11:29] all right, this is the new swing range.
+[11:32] And in the downtrend,
+[11:33] we are expecting price to create a new lower high right here
+[11:36] for price to continue going down and break structure, right?
+[11:39] And this is where you can see price is just creating
+[11:42] that lower highs and low, low dynamic
+[11:43] that we have established at the start of the video itself.
+[11:46] Now, basically the thing that confirms a swing high or low
+[11:50] is the break of structure.
+[11:52] So let's take a closer look
+[11:54] at exactly what counts as a break, right?
+[11:57] Because once again,
+[11:58] this is where a lot of traders get faked out.
+[12:01] So I like to define terms, right?
+[12:02] Because a lot of people start getting confused
+[12:04] and start to over complicate things.
+[12:06] And next thing you know,
+[12:07] they're just making face noises.
+[12:09] So what is a break of structure?
+[12:11] A break of structure is how you know
+[12:13] the trend is actually continuing.
+[12:15] It's the point where price took up the last low
+[12:19] in the downtrend.
+[12:20] And where price took up the last high in the uptrend.
+[12:23] So in this case, this is the break of structure.
+[12:25] Now, once again, like I said,
+[12:27] a lot of traders get faked out right here
+[12:29] because not everything that looks like a break is a break.
+[12:33] Here's what I mean.
+[12:34] In this example right here,
+[12:36] we can see that this is the swing low.
+[12:39] So we are pretty much expecting price
+[12:41] to take up that swing low in a downtrend.
+[12:43] So let's continue to monitor what price does right here.
+[12:46] Price goes down
+[12:47] and this is where it peers right through
+[12:50] that swing low right here.
+[12:52] Now, in this case,
+[12:53] I would not count that as a break of structure
+[12:56] even though it took out the last low.
+[12:58] Reason being the candlestick that took out the last low
+[13:01] did not close below that low, right?
+[13:04] You can see this candlestick right here.
+[13:05] It opened around here.
+[13:07] It went all the way down here,
+[13:09] created the low of the candlestick
+[13:11] and then it left a trail behind,
+[13:12] ended up closing above right here.
+[13:15] So this is the closing price.
+[13:17] So it closed right here
+[13:19] and this is where the previous low is at over here.
+[13:23] So you can see,
+[13:24] the close is actually above where price is currently at.
+[13:27] So I try to be as mechanical as possible
+[13:30] so that there's no room for guesswork whatsoever.
+[13:32] So this is where I wouldn't constitute this
+[13:35] as a valid break of structure
+[13:37] since it's just a weak break
+[13:38] and it's not a candlestick body close.
+[13:40] Because a lot of times,
+[13:42] this could just be a liquidity sweep
+[13:44] where price pretty much came down here.
+[13:46] Take out this low
+[13:47] and then just reverse and hit back up, right?
+[13:50] So if that's the case,
+[13:51] it's a false breakout.
+[13:52] It's not actually a valid break of structure.
+[13:55] So if you are looking for a sell right here,
+[13:57] you place a stop loss,
+[13:58] you would have gotten stopped up just like this
+[14:01] that you can see on the screen right here.
+[14:03] So what we want to see
+[14:04] is ideally a candlestick body close
+[14:07] like what we have right here.
+[14:09] So after the weak break,
+[14:10] price retraced, right?
+[14:11] Retraced over here
+[14:13] and then later on it came down here
+[14:14] and took out that last low,
+[14:16] give us a huge bearish candlestick right here.
+[14:20] And look at where this candlestick actually close.
+[14:22] It close around here.
+[14:23] And you can see this is very low,
+[14:26] right, I mean that is significantly lower
+[14:28] than the previous low, right?
+[14:29] So this is where we can count this now
+[14:31] as a valid break of structure
+[14:33] because now the candlestick body
+[14:35] has finally closed below the low.
+[14:37] So in the uptrend,
+[14:39] it's pretty much the same thing.
+[14:40] Like in this case,
+[14:41] let's say this is the high right here.
+[14:43] And in this case,
+[14:45] price pierce past this high
+[14:48] and the candlestick body close
+[14:49] above the high right here.
+[14:51] So this means that this right here
+[14:52] is a valid break of structure.
+[14:54] And in this other example
+[14:56] where price went up there
+[14:57] and tried to take out this high right here,
+[14:59] you can see the candlestick body
+[15:00] did not close above the high.
+[15:02] So this does not count
+[15:03] as a valid break of structure.
+[15:05] This could just be a liquidity sweep.
+[15:07] And you can see what happened
+[15:08] after the sweep,
+[15:09] price continue coming down here.
+[15:10] Now, once again,
+[15:11] it's very important for you guys
+[15:12] to actually understand this, right?
+[15:14] Because this allow you to discern
+[15:16] what is a valid break of structure
+[15:18] and what is a false breakout.
+[15:19] Now back to the example
+[15:21] that we have went through
+[15:21] at the start of this video.
+[15:23] Remember what I mentioned
+[15:24] when I say that price
+[15:25] is pretty much gonna be creating
+[15:27] lower highs, lower lows,
+[15:28] higher highs and higher lows.
+[15:29] It will never ever move
+[15:30] in a straight line.
+[15:31] Well, it's because of the concept
+[15:33] of imbalance and balance.
+[15:35] The market will never ever move up
+[15:37] in a straight line
+[15:38] because it will never have
+[15:39] like this imbalance move
+[15:41] where it just sustained forever.
+[15:43] It has to find balance, right?
+[15:45] Before it can have imbalance again
+[15:47] and then it have to find balance
+[15:48] and before it can imbalance again.
+[15:49] That's just the nature of the market.
+[15:51] That's just how and why price move
+[15:54] because of the fact that
+[15:55] there's just not enough orders
+[15:56] that can cause prices to sustain
+[15:59] and just keep on pumping up
+[16:00] like a freaking rocket, right?
+[16:01] At some part of time,
+[16:03] it has to stop,
+[16:04] get more fuel
+[16:05] and then it can continue going up, right?
+[16:07] So we define this as imbalance
+[16:09] and then this move as balance
+[16:11] and then this next explosive move
+[16:14] as imbalance
+[16:15] and then followed by balance
+[16:16] and then imbalance again.
+[16:17] So balance is pretty much the pullback
+[16:20] that tends to happen
+[16:21] after the imbalance move.
+[16:23] So applying the same concept
+[16:24] to what we can see right now
+[16:26] on the charts,
+[16:27] you can see price just start collapsing
+[16:29] very aggressively.
+[16:30] Lots of selling momentum,
+[16:31] lots of selling pressure
+[16:32] and price just collapse right here.
+[16:34] And we all know that
+[16:36] this move does not happen forever.
+[16:38] Price can't just keep on falling down
+[16:40] to like $0, all right?
+[16:42] Maybe some penny stocks does that
+[16:44] but not big indexes,
+[16:46] not currency pairs
+[16:47] unless the economy is going to s***.
+[16:48] So this means that
+[16:50] what we can expect after a huge
+[16:51] continuation move,
+[16:52] a huge imbalance move
+[16:54] is the balance phase
+[16:55] where we can expect
+[16:56] prices start pulling back.
+[16:57] So the cycle goes like this.
+[16:59] Inbalance,
+[17:00] pullback to balance itself out.
+[17:02] Inbalance again,
+[17:03] pullback to balance itself out.
+[17:05] Inbalance again,
+[17:06] pullback to balance itself out
+[17:08] and you can guess the next phase
+[17:09] which is the imbalance phase again.
+[17:11] So basically,
+[17:12] after a break of structure,
+[17:14] you should anticipate a pullback, right?
+[17:16] You should pretty much expect
+[17:17] a pullback to start to happen.
+[17:19] And this is where you can either
+[17:20] trade the pullback, right?
+[17:21] You can trade the counter trend
+[17:22] and trade this mini uptrend
+[17:23] as being formed right here.
+[17:25] Or you can trade the continuation
+[17:26] which means try to sell
+[17:28] and be part of the next
+[17:29] imbalance move to the downside.
+[17:31] Now, once again,
+[17:32] a pullback just like this
+[17:34] where you can see
+[17:34] price start shifting bullish
+[17:36] in the short term,
+[17:37] it doesn't mean that
+[17:38] the downtrend is over.
+[17:40] It just means that
+[17:42] price is finding a new balance.
+[17:44] So yeah, that's the concept
+[17:45] of balance and imbalance.
+[17:46] Once you understand
+[17:47] balance and imbalance,
+[17:49] you will start seeing
+[17:50] the same pattern
+[17:51] play out over and over again.
+[17:53] And that is the concept of autoflow.
+[17:56] I call them the four
+[17:57] phases of autoflow.
+[17:58] And once you see them,
+[17:59] you can't unsee them.
+[18:01] So remember just now
+[18:02] when we talk about how
+[18:03] there's imbalance,
+[18:04] balance and the imbalance again.
+[18:06] So let's zoom in
+[18:07] at what happens
+[18:08] during the balance phase.
+[18:10] So during the balance phase,
+[18:11] this is what price tend to do.
+[18:13] It starts ranging,
+[18:14] right, starts consolidating,
+[18:16] right, this is where
+[18:17] the market is going sideways
+[18:18] and buyers and sellers
+[18:20] are fighting it out.
+[18:21] So like I said,
+[18:22] they are playing the tug of war.
+[18:23] But then later,
+[18:24] what happens is that
+[18:26] eventually one side gains control,
+[18:29] either the buyers or the sellers.
+[18:31] And this leads to the initiation phase
+[18:34] where price break out
+[18:35] of the consolidation
+[18:37] and create the imbalance move
+[18:38] that we talked about earlier.
+[18:39] But after the imbalance,
+[18:41] price doesn't just like
+[18:42] go up straight and straight
+[18:44] and just go to the booth
+[18:45] just like this.
+[18:45] No, before that has to happen,
+[18:48] price will move on to the next phase,
+[18:50] which is the mitigation phase,
+[18:52] which means price comes back
+[18:53] to the zone, right,
+[18:54] the consolidation usually,
+[18:56] mitigate it, fill up the remaining
+[18:58] buy orders that
+[19:00] won't fill the first time
+[19:01] round during the breakout.
+[19:02] And then now they have
+[19:04] all the orders they need
+[19:05] to push price out,
+[19:06] which brings us to the final phase
+[19:08] of auto flow,
+[19:09] which is continuation phase,
+[19:11] where price carries on
+[19:13] in the direction of the breakout, right?
+[19:15] So this is range,
+[19:16] initiation,
+[19:17] mitigation,
+[19:19] and continuation.
+[19:20] And this is how we draw
+[19:21] our supply and demand zones.
+[19:22] So in this case,
+[19:23] where price break to the upside,
+[19:25] this is actually our demand zone, right?
+[19:27] So this is a demand zone,
+[19:29] which means when price
+[19:30] pull back to this demand zone,
+[19:32] it's gonna fill up more buy orders
+[19:33] and that give the fuel,
+[19:34] the market needs to continue going up.
+[19:37] So if price break to the downside, right,
+[19:40] this is where now we have a supply zone
+[19:42] and we can expect price to mitigate
+[19:43] that supply zone
+[19:44] and continue to the downside.
+[19:46] Now, very, very important thing to note,
+[19:48] after price move to the downside,
+[19:50] it has to break structure.
+[19:52] If it doesn't break structure,
+[19:54] it's not a valid zone.
+[19:55] So in this case,
+[19:57] after price break up to the downside,
+[20:00] it came down
+[20:01] and took out that last lower right here,
+[20:03] giving us a break of structure.
+[20:05] So this means that this is a valid supply zone.
+[20:08] However, if it didn't break structure whatsoever, right?
+[20:11] Like let's say price is just like this
+[20:13] and there's a supply zone right here,
+[20:15] this cannot be counted as a valid zone yet, right?
+[20:18] Because we want to see
+[20:19] that break of structure right here.
+[20:21] So when it comes to drawing a supply and demand zone,
+[20:23] you basically just wanna draw it
+[20:24] from the highest point of the consolidation
+[20:26] to the lowest point of the consolidation,
+[20:29] including the wicks itself, right?
+[20:31] Just like what I've done right here.
+[20:33] Okay, so you can see this becomes the entire demand zone.
+[20:36] And as you can see,
+[20:37] this is a very clear representation of auto flow.
+[20:40] Where price consolidate,
+[20:41] creating the range phase,
+[20:42] initiation phase,
+[20:44] mitigation phase,
+[20:45] and continuation phase itself.
+[20:48] And this is the demand zone
+[20:49] and notice where price pull back to.
+[20:51] It pull back to this demand,
+[20:52] fill up more buy orders
+[20:53] before it can continue going up.
+[20:55] So yeah, if you are trying to trade this
+[20:57] and you are trying to trade the breakout
+[20:59] and you fail to trade the breakout,
+[21:01] do not enter right here.
+[21:02] Do not try to chase price.
+[21:04] You're gonna let price come to you.
+[21:06] Wait for the mitigation phase.
+[21:08] And then this is where you can search
+[21:09] for another one of your trading opportunity, right?
+[21:12] To trade the continuation itself.
+[21:14] So this chart that you can see on the screen right now
+[21:16] is pretty much the chart that I've used
+[21:18] to make 310K live trading
+[21:21] GVUSD yesterday in an hour or so, right?
+[21:25] So you can see right here,
+[21:27] this is the trade which I entered for a buy position,
+[21:30] made me 170K,
+[21:32] and this is the one where I entered for a sell position later on
+[21:34] and made me 140K itself.
+[21:37] And once again, I pretty much applied
+[21:39] the same market structure principles
+[21:41] that I taught you guys throughout this entire video.
+[21:43] Now, before I walk you through both of these trades,
+[21:45] I got something important to announce.
+[21:47] The rules that I just covered are the easy part,
+[21:50] but spotting them live while price is moving
+[21:53] is a completely different skill.
+[21:55] That's exactly what I'll be doing with you
+[21:58] live on real charts at my upcoming live trading bootcamp,
+[22:02] the Market Mechanics Summit from November 36th, 38th.
+[22:05] So make sure you grab your spot
+[22:07] with the first link in the description
+[22:09] because we're gonna cover a lot more than market structure.
+[22:12] We're gonna go through the entire mechanical trading system
+[22:15] that I've used to make millions of dollars.
+[22:17] Now let's get back to the charts.
+[22:18] So on this trade, as you can see right now,
+[22:20] we are in a 15 minute timeframe itself.
+[22:22] We just gotten a brick of structure, right?
+[22:25] Which means at any given moment,
+[22:26] price can start pulling back
+[22:28] to create like the new lower high.
+[22:31] So I was pretty much anticipating
+[22:33] that price is gonna pull back
+[22:34] because of the imbalance and balancing
+[22:37] that just talked to you guys about, right?
+[22:38] After a brick of structure right here,
+[22:41] we are anticipating price to start pulling back.
+[22:43] So I opened a lot of charts and I realized that,
+[22:46] hey, we are in London session,
+[22:48] price will start pulling back right now.
+[22:50] But then I was looking for more confluences
+[22:52] that will pretty much allow me to enter for a buy.
+[22:55] So I zoomed out and I saw that,
+[22:56] hey, price is pretty much approaching
+[22:57] this demand zone that we have right here.
+[22:59] And we know that whenever you approach the demand zone,
+[23:02] there's gonna be buy orders in the market itself, right?
+[23:04] So I went down to my lower timeframes
+[23:07] and this is where things started
+[23:09] to get a lot more clearer.
+[23:10] You can see after this brick of structure right here,
+[23:13] price shifted bullish to facilitate the pullback
+[23:16] to this last high that we have right here.
+[23:19] So I was like, if I know that to be true,
+[23:21] let's enter for a buy position.
+[23:23] But instead of entering for a buy right here or right here,
+[23:27] I waited for price to create a pullback
+[23:29] and then waited for confirmation
+[23:31] to tell me that it's gonna continue going up
+[23:34] and this is where I entered for a buy right here.
+[23:36] And notice where I targeted.
+[23:37] I targeted the nearest lower high, right?
+[23:40] The nearest supply zone because this is where price
+[23:43] is potentially gonna go to before it starts reversing.
+[23:46] And literally on the dot right after I exited the trade,
+[23:51] price started reversing against me, right?
+[23:53] So if I were just a minute late or five minutes late,
+[23:56] I would potentially still be in the trade itself
+[23:59] or maybe even end up losing the trade itself, right?
+[24:02] If I place my tech profit at the wrong place
+[24:04] or if I enter at the wrong timing.
+[24:06] So this is why understanding market structure
+[24:08] is so important because it allows you to understand
+[24:11] where to enter and where to target next.
+[24:13] Now to show you the next trade that I have taken
+[24:16] right here, this was like an hour or so
+[24:19] or rather 30 minutes after I exited the first trade.
+[24:23] This is where I set myself down
+[24:25] and I reevaluated the market conditions, right?
+[24:27] I started continue looking for trading opportunities
+[24:30] and I was like, okay, this is an interesting one
+[24:34] because after this has happened, right?
+[24:36] We can see that now this becomes the new lower high
+[24:40] or rather it's potentially gonna be the new lower high.
+[24:43] I cannot confirm yet, but hey, potentially
+[24:46] it's gonna be the new lower highs
+[24:47] since this high is pretty much lower
+[24:49] than the previous high itself right here.
+[24:52] This is where later on price went up there,
+[24:55] pulls back and it broke structure, right?
+[24:58] So this kind of gave it away where price came down here
+[25:01] and took out this low right here
+[25:04] giving us a proper internal fractal market shift right here.
+[25:09] Pretty much just a market shift that indicate to us
+[25:11] that this uptrend is over, this pullback is over
+[25:14] and right now we are shooting to the downside.
+[25:16] Now I entered for a sell right here
+[25:18] because of something which I call the fractal market shift.
+[25:21] This is where price took out the last fractal structure, right?
+[25:25] So in this case price took out this fractal structure
+[25:28] and that's why I entered for a sell right here.
+[25:30] So this is more of like an advanced concept
+[25:32] that I tend to go through with my students
+[25:34] in the 1% club itself.
+[25:36] So I'm not gonna go through it here
+[25:37] because it might make things a little bit more confusing
+[25:39] that it usually is.
+[25:41] But basically what happened is that after price took out
+[25:44] this low right here, I was pretty much anticipating
+[25:46] for price to start going down
+[25:48] and the next continuation phase to happen.
+[25:52] And you can see this is where I entered for a sell over here
+[25:54] and notice what price does on a micro level.
+[25:57] Price pretty much repeated that same sort of market structure,
+[26:01] that same sort of auto flow pattern that I've explained
+[26:04] where price pretty much did the range
+[26:06] and then initiation, mitigation and continuation.
+[26:11] Same thing right here, range again, initiation,
+[26:14] mitigation and then continuation.
+[26:17] In this case there was some liquidity soup here and there
+[26:20] which is something once again a little bit more advanced
+[26:23] so I don't really wanna cover it in this video itself
+[26:25] but you can see what happened is that
+[26:27] it pretty much followed the same sort of
+[26:29] market structure pattern and it created your lower highs,
+[26:33] lower lows and you can see it slowly but surely
+[26:36] it went down there and smashed our TP right here
+[26:38] after creating one, two break of structure right here.
+[26:44] No, three break of structure right here,
+[26:46] multiple break of structure.
+[26:48] So it's that lower high and lower low dynamic right here.
+[26:51] And once again I targeted this previous high right here
+[26:53] because objectively speaking,
+[26:55] this is where price is gravitating to it
+[26:58] because this is where we can potentially expect
+[27:01] some form of buy orders in the market.
+[27:03] And notice what price does once again,
+[27:06] right after we exited the trade,
+[27:07] price started reverse and go back up here.
+[27:10] So if we were just a little bit late,
+[27:12] we would have actually got caught
+[27:14] in this little move right here.
+[27:16] Now, this is all done on the one minute timeframe
+[27:19] which is why it happened so fast.
+[27:21] Like you can see this one took about less than 30 minutes.
+[27:25] This one took about less than an hour or so.
+[27:29] Now you must understand that price is fractal
+[27:31] which means that whatever patterns you see
+[27:33] on the one minute timeframe,
+[27:35] you will see there's exact same patterns
+[27:36] on a one hour, four hour daily, weekly timeframe
+[27:40] which means whatever market structure principles
+[27:43] I've taught you in this video,
+[27:45] not only does it work across all timeframes
+[27:47] but it also work across all asset classes,
+[27:50] be it stocks, futures,
+[27:52] crypto, commodities, options,
+[27:55] whatever you name it,
+[27:56] as long as it has like a financial chart,
+[27:58] like a financial market,
+[28:00] as long as like an asset with a bid and ask price,
+[28:02] you can apply these principles.
+[28:04] Now, one tip that I have for you guys
+[28:06] is that you want to trade from strong structure
+[28:09] and target weak structure.
+[28:11] What I basically mean by that
+[28:12] is that we know that in a downtrend,
+[28:14] price is creating these lower highs and lower lows.
+[28:17] What you want to do is to trade from the strong highs.
+[28:20] So in a downtrend, the highs are strong
+[28:23] and the lows are weak.
+[28:24] So this is a strong high and this is a weak low.
+[28:26] We call it strong because it literally has the power,
+[28:29] the strength to take out the previous low.
+[28:32] So that is why we call it weak.
+[28:33] It's just a terminology to just tell us
+[28:36] who's in control of price.
+[28:37] And in the uptrend, price is creating a strong lows
+[28:40] and weak highs.
+[28:41] So we are expecting price to take out the highs.
+[28:43] So what you want to do is to trade from strong structure
+[28:47] and target weak structure.
+[28:49] So in a downtrend, you want to trade from the strong highs.
+[28:52] So you want to sell the strong highs
+[28:55] and you want to target the weak lows.
+[28:56] And in the uptrend, you want to buy at the strong lows
+[28:59] and target the weak highs, right?
+[29:01] So in this particular example
+[29:02] that you can see on the screen right here,
+[29:04] what I've done is that I have entered for a buy
+[29:06] at the strong low
+[29:07] and I pretty much targeted the next high.
+[29:11] And when I entered for a sell right here,
+[29:13] I pretty much targeted the next low, right?
+[29:16] You can see this is the next low right here.
+[29:19] Obviously on a micro level,
+[29:21] you can see all of this little internal break of structure
+[29:24] on the one minute timeframe.
+[29:25] In this case, you could potentially trade
+[29:27] from the strong highs
+[29:29] and target the weak lows right here.
+[29:31] Trade from another strong high,
+[29:33] like maybe somewhere around here
+[29:35] and target this weak low right here.
+[29:37] So yeah, that's pretty much how you trade market structure.
+[29:40] Now that's kind of all you need to know
+[29:41] about market structure.
+[29:42] One thing that I kind of forgot to mention is market shift,
+[29:45] right?
+[29:46] So like I said, market shift is pretty much
+[29:48] where price took out the strong structure,
+[29:51] the last strong structure causing a reversal
+[29:54] in the trend direction, right?
+[29:56] So if price is creating a higher highs and higher lows
+[29:59] just like this,
+[30:01] we are pretty much expecting price to continue
+[30:03] higher highs and higher lows.
+[30:04] But eventually the sellers will take control of price
+[30:07] and this is where price will come down
+[30:08] and take out a strong low.
+[30:10] So when price take out a strong low,
+[30:12] this is where we got a market shift,
+[30:14] which is pretty much a shift in structure,
+[30:16] a shift in trend direction,
+[30:18] which tells us that it's going for uptrend to a downtrend.
+[30:21] And then now we can expect price to create
+[30:22] your lower highs and lower lows, right?
+[30:24] So a market shift is pretty much a break of structure
+[30:27] where price break a strong structure
+[30:29] and right now the trend direction is changing.
+[30:32] So yeah, in the example that you guys can see
+[30:34] previously on NQ,
+[30:35] this is pretty much that last swing high
+[30:38] that we have established right here.
+[30:40] So in order for us to see that the market structure
+[30:43] for NQ has shifting from bearish to bullish
+[30:47] from downtrend to uptrend,
+[30:48] what must happen is that price must come up here
+[30:51] and take out this last strong low high, right?
+[30:53] The last swing high
+[30:55] and remember we got to get a candlestick body
+[30:57] closing above the high, right?
+[30:59] So you've got a market shift
+[31:00] and now we can expect price to create that higher highs
+[31:02] and higher lows
+[31:03] and shifting from a downtrend to uptrend.
+[31:06] So if you're trading with the trend,
+[31:07] you can go from shifting a position from sell to buy
+[31:12] to trade with the direction.
+[31:13] Now the last tip I'll give you guys
+[31:15] is to make sure that you understand
+[31:17] how to trade using multiple timeframes.
+[31:20] Now one of the biggest reasons traders stay confused
+[31:23] is because they keep switching timeframes
+[31:26] without knowing what each one is supposed to do.
+[31:28] So let me just make this really, really simple for you.
+[31:31] You always wanna start off with the higher timeframe, right?
+[31:34] So in this case, I started off with the one hour timeframe.
+[31:38] Once you're done with that,
+[31:39] then you can go to the 15 minute timeframe
+[31:41] and then slowly you can work your way down
+[31:43] to the five minute timeframe when you look for your entry.
+[31:46] Now I personally will recommend you to make about
+[31:48] your market structure on the higher timeframe first, right?
+[31:51] Identify your trend direction,
+[31:52] map out your break of structure,
+[31:54] identify your swing high and your swing low.
+[31:56] Once you're done with that,
+[31:57] you should also map out the same sort of things, right?
+[32:00] Like apply the same principles on the medium timeframe.
+[32:03] So in this case, I did it on a one hour timeframe.
+[32:05] Next I'm doing it on a five minute timeframe.
+[32:07] I'm applying the exact same principles.
+[32:09] When you go and do that, you start from top to bottom.
+[32:13] What you tend to do is that you are able
+[32:15] to make better decisions, right?
+[32:17] Because now you are able to actually figure out
+[32:20] who's actually in control of price
+[32:22] rather than guessing that whether the 15 minute
+[32:25] is bullish or bearish,
+[32:27] now you can actually apply the same principles
+[32:29] on all the different timeframes
+[32:30] and figure out a proper bias.
+[32:32] So remember, every single timeframe
+[32:34] should serve a different purpose.
+[32:36] The higher timeframe should allow you
+[32:37] to understand the trend direction,
+[32:39] who's in control of price.
+[32:41] The medium timeframe should allow you
+[32:42] to have the location,
+[32:43] which is where to map out your supply and demand zones
+[32:46] and also identify the sort of like the internal structure
+[32:50] and the lower timeframe should tell you when to enter.
+[32:53] And like I said earlier,
+[32:54] remember price is fractal,
+[32:55] which means all the patterns you see
+[32:56] on the lower timeframe exists on the higher timeframe.
+[33:00] And that also means that
+[33:01] the price have to shift,
+[33:02] has to change trend on the lower timeframe first
+[33:06] before it can change trend on the higher timeframe.
+[33:09] So in this particular instance right here,
+[33:11] before price can took out the swing high on the one hour,
+[33:14] it has to get a market shift over here
+[33:17] on the 15 minute timeframe first.
+[33:19] That's just the nature of the market.
+[33:20] Now let's talk about the most common mistakes
+[33:23] that my students tend to make.
+[33:24] I'm gonna be honest,
+[33:25] I've made pretty much every single
+[33:27] one of these mistakes myself.
+[33:29] And I see my students make them all the time.
+[33:31] And honestly, none of these mistakes
+[33:34] are about not knowing the rules.
+[33:36] They happen when you know the rules,
+[33:37] but you're impatient, you're emotional,
+[33:40] you're looking at the wrong timeframe.
+[33:42] And every single one of these stupid mistake
+[33:44] costs you money.
+[33:45] So let's just quickly go through each one of them.
+[33:47] Now the first mistake is starting your analysis
+[33:51] on the lower timeframe,
+[33:53] like the five minute or the one minute timeframe.
+[33:55] A lot of people tend to do this
+[33:56] because they don't make money fast.
+[33:57] But the more you try to rush your process,
+[34:00] the longer it will take, right?
+[34:02] So what you want to do is that
+[34:04] you want to always start with the higher timeframe.
+[34:07] And if you look at a five minute timeframe
+[34:08] and you are confused as to like where price is going,
+[34:11] just zoom back out, right?
+[34:13] I always like to say when in doubt, just zoom out,
+[34:16] zoom back out to the higher timeframe itself.
+[34:18] Mistake number two is switching timeframes
+[34:21] without knowing what each one is supposed to do, right?
+[34:24] Like I mentioned earlier,
+[34:25] every single timeframe should serve a different purpose.
+[34:27] So make sure you use that timeframe
+[34:30] for that specific purpose.
+[34:32] Make the timeframe serve you,
+[34:34] not use of the timeframe.
+[34:35] And a third mistake is trading consolidations, right?
+[34:39] I personally would just recommend you guys
+[34:41] not to trade consolidations,
+[34:43] not to trade sideways market
+[34:45] because you can try to sell here or buy here.
+[34:47] But end of the day, you don't know for sure
+[34:50] whether price is gonna come down to the low
+[34:52] or price is gonna go up to the high.
+[34:53] A lot of times it could just be stuck
+[34:55] in a messy meter itself
+[34:56] and you are just gonna lose a lot of money.
+[34:58] Mistake number four is treating a weak break
+[35:01] as a valid break of structure.
+[35:03] Like I said earlier, when you get a candlestick weak break,
+[35:06] it's not a break of structure yet.
+[35:08] You has to wait for the candlestick body to close.
+[35:11] A lot of my students, what they tend to do,
+[35:13] if they are beginner, if they're just starting out,
+[35:15] they will enter for a sell
+[35:17] right after price take out that last high,
+[35:19] even though there's only a weak break.
+[35:21] And then they will see a price goes up against them
+[35:23] just to realize later on that is actually a liquidity swing.
+[35:26] So you wanna be very patient,
+[35:28] wait for the candlestick body
+[35:29] to close below that previous low.
+[35:30] So, and the last mistake
+[35:32] is trading your belief about the market.
+[35:34] I like to say that most traders don't trade the market,
+[35:37] they trade their belief of the market.
+[35:39] They trade what they think will happen
+[35:41] instead of what price is actually doing.
+[35:43] What you want to be doing as a professional trader
+[35:45] is to trade what price is currently doing, right?
+[35:48] Not what you hope or wish it would do.
+[35:50] No, what price is currently doing.
+[35:53] You wanna be as objective as too many possible.
+[35:55] Put your bias aside, right?
+[35:56] Put your perception aside and just focus on price.
+[36:00] And you're able to do that
+[36:01] if you really map out your market structure properly.
+[36:03] So yeah, if you catch yourself
+[36:04] doing any of those stupid mistakes,
+[36:06] just stop, take a pass, take a breather,
+[36:08] zoom out and always come back to your mechanical rules.
+[36:12] So that's everything you need to know
+[36:14] about market structure.
+[36:15] To be honest, that's kinda like the tip of the iceberg,
+[36:17] there's a lot more stuff
+[36:19] that I didn't really go through
+[36:20] like internal structure and fractal structure.
+[36:23] Because if I go through those stuff,
+[36:25] this video will end up being like five hours long
+[36:28] or 5,000 hours long.
+[36:30] But yeah, I didn't wanted to confuse you guys too much.
+[36:32] Overarm you guys with too much concepts.
+[36:34] Consider how this is like
+[36:36] the first market structure masterclass.
+[36:38] If you guys want a part two, part three,
+[36:40] comment down below and just let me know.
+[36:42] Now, you can take all of these concepts
+[36:44] and start marking out your charts today.
+[36:46] But knowing how to analyze the market
+[36:48] and knowing how to trade the market
+[36:50] are two completely different things.
+[36:53] If your entry is off, if your risk management is off,
+[36:56] if the timing of your trade is off,
+[36:59] all of this analysis is absolutely useless.
+[37:01] And that's exactly what we'll fix together
+[37:03] live at my upcoming live trading bootcamp,
+[37:06] the Market Mechanics Summit from November 26th to the 28th.
+[37:10] I'm gonna go through all my market mechanics concepts with you.
+[37:13] I'm gonna help you build a mechanical trading system live.
+[37:17] I'm gonna show you my complete trading routine.
+[37:19] I'm gonna walk you through advanced market mechanics concepts
+[37:22] and just give you everything you need to get funded,
+[37:25] become a profitable trader.
+[37:27] So if you're interested,
+[37:28] click the first link in the description
+[37:30] and go and reserve your spot right now, right?
+[37:32] Because the tickets are getting sold out very, very fast
+[37:35] and you definitely don't want to miss your spot.
+[37:37] So yeah, with that being said,
+[37:38] grab your ticket right now.
+[37:39] And as always, remember, you're just one trade away.

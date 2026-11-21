@@ -1,0 +1,54 @@
+{
+ "strategy": "fvg_retrace",
+ "family": "ict",
+ "markets": [
+  "EURUSD",
+  "GBPUSD",
+  "USDJPY",
+  "USDCHF",
+  "USDCAD",
+  "AUDUSD",
+  "NZDUSD"
+ ],
+ "timeframes": [
+  "M1",
+  "M5",
+  "M15",
+  "M30",
+  "H1"
+ ],
+ "grid": {
+  "mode": [
+   "cont",
+   "fade"
+  ],
+  "min_gap_atr": [
+   0.3,
+   0.6
+  ],
+  "confirm": [
+   0,
+   1
+  ],
+  "max_age": [
+   24
+  ],
+  "session.window": [
+   "10:00-23:00"
+  ],
+  "cfg.atr_sl_mult": [
+   1.5
+  ],
+  "cfg.atr_tp_mult": [
+   2.25
+  ]
+ },
+ "dir": "both",
+ "trend": 0,
+ "max_bars": 99999,
+ "max_bars_tf": {
+  "H4": 40000,
+  "D1": 6900
+ },
+ "source_study": "ls_ict_fvg"
+}

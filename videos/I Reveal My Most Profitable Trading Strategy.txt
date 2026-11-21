@@ -1,0 +1,207 @@
+# I Reveal My Most Profitable Trading Strategy
+# duration 7.9 min
+
+[00:00] And I didn't use any fancy indicators,
+[00:02] no random trend lines, just pure price action, baby.
+[00:06] See, every single day, something very specific happens
+[00:09] at the open and close of the market.
+[00:11] And if you get good at spotting it,
+[00:13] you can make a ton of money.
+[00:16] Step one, first, you need to get on a charting platform.
+[00:18] If you don't yet have one, I like to use TradingView.
+[00:21] I'll leave a link in the description.
+[00:23] Once you're on your charting platform,
+[00:24] go to the one hour timeframe.
+[00:26] Next, you're gonna mark out the previous trading day.
+[00:28] On this chart, this whole area was yesterday's price action.
+[00:32] Next, you're gonna mark the previous day's low
+[00:34] and the previous day's high.
+[00:35] The reason why we're doing this
+[00:37] is because there's lots of liquidity
+[00:39] resting above and below these areas.
+[00:41] To understand liquidity, you can think of it
+[00:44] as areas with large open orders in the market.
+[00:47] It's basically just an area
+[00:48] with a lot of stop losses and buy orders.
+[00:51] In other words, lots of money.
+[00:53] There will naturally be a lot of stop losses
+[00:55] right here at the previous day's low,
+[00:57] and there will naturally be a lot of take profits
+[01:00] at the previous day's high.
+[01:01] That's just a given.
+[01:02] One of the greatest lessons I've learned
+[01:04] in my 10 years of trading
+[01:06] is in order to be successful at trading,
+[01:08] you need to be entering where most people are exiting.
+[01:11] In essence, liquidity is just that.
+[01:14] So when trading, you basically wanna try to trap buyers
+[01:17] or sellers and use their stop losses as fuel
+[01:20] to drive the price in the opposite direction.
+[01:23] All the algorithms in the market are doing just this,
+[01:26] targeting highs and lows
+[01:28] because it wants to target the liquidity.
+[01:30] It wants to target the orders.
+[01:31] It wants to target the money
+[01:33] naturally sitting in the market.
+[01:34] And once it does, they'll naturally wanna trade
+[01:37] in the opposite direction.
+[01:38] So often when price targets these highs and lows,
+[01:41] this is where price will most likely reverse
+[01:44] because of what I just taught you.
+[01:46] So if price ever breaks highs,
+[01:48] you should look for confluences to enter a short trade.
+[01:51] If price ever breaks lows,
+[01:53] you should look for confluences to enter long trades.
+[01:56] So going back to our example,
+[01:58] we have a previous day's high and a previous day's low.
+[02:01] And again, naturally lots of resting liquidity
+[02:03] will be above and below these areas.
+[02:05] Price can do anything from here.
+[02:07] We aren't trying to predict price, we're trying to read it.
+[02:10] So in this example, price breaks the previous day's low.
+[02:14] Which brings us to step number two.
+[02:16] Once price is broken, the previous day's high or low,
+[02:19] you're gonna go from the one hour timeframe
+[02:22] to the five minute timeframe.
+[02:23] If price broke the previous day's low,
+[02:25] you would be looking for longs.
+[02:27] If price breaks the previous day's high,
+[02:29] you would be looking for shorts.
+[02:31] In this case, price broke the previous day's low.
+[02:33] So we'll be looking for long trade.
+[02:35] Now we don't wanna simply enter a long trade
+[02:38] just because it broke the low.
+[02:39] We first want confirmation.
+[02:42] Once price breaks the previous day's low,
+[02:44] you want it to immediately do a break of structure
+[02:47] to the upside, which is just a break of the previous high.
+[02:50] But an important step,
+[02:52] you have to make sure this break of structure
+[02:54] occurs above the liquidity.
+[02:56] If it did something like this
+[02:58] where it did a break of structure,
+[02:59] but it was below the liquidity, this would not count.
+[03:03] It has to do the break of structure above the liquidity.
+[03:06] Another important note,
+[03:07] when it does this break of structure,
+[03:09] a candle must close above the previous high.
+[03:12] If it just wicks above it like this,
+[03:14] this would also not count.
+[03:16] So just to make it extremely clear,
+[03:18] for step number two, you must get a break of structure
+[03:21] that not only occurs above the liquidity,
+[03:24] but also a candle that closes above the previous high,
+[03:28] which in this case, it does both of those.
+[03:30] Now we need a place to enter the trade,
+[03:33] which brings us to step number three.
+[03:35] Before we get into the next step, let me show you something.
+[03:38] So one of my biggest partners, Hancertrade,
+[03:40] just released a mobile app,
+[03:42] and it's actually insane what you can do with it.
+[03:44] The moment you log in, you see your balance,
+[03:47] win rate, the amount of trades, profit factor,
+[03:49] and a lot of track trading analytics,
+[03:51] which is cool, but nothing special.
+[03:54] But look how cool this is.
+[03:56] They added an AI assistant right on your trading dashboard.
+[04:00] You can ask it anything about your trading analytics.
+[04:03] For example, what patterns does it see in your daily P&L?
+[04:06] It will then give you a complete breakdown
+[04:08] of your trades and risk analysis from your own accounts data.
+[04:13] So you basically have your own personalized mentor
+[04:15] in your broker.
+[04:16] This is huge because you're not using
+[04:19] a generic AI like chat GPT.
+[04:21] You're using an AI that has access
+[04:23] to all of your trades and analytics.
+[04:26] They even added a P&L calendar
+[04:28] so you can see which specific days you are in profit
+[04:31] and which days you are read.
+[04:32] If you're looking for a new broker
+[04:34] and want to actually find ways to improve your trading,
+[04:36] go check out Hancertrade and try their new AI assistant.
+[04:40] It's actually insane the amount of value you can get from.
+[04:43] I'll leave a link in the description,
+[04:44] which brings us to step number three.
+[04:46] Usually while price does this break of structure,
+[04:48] it'll leave behind a fair value gap.
+[04:50] Now, I've explained what a fair value gap is
+[04:53] like 72,000 times in previous videos.
+[04:56] So I'm going to assume you know what that is.
+[04:59] If you don't know what it is,
+[05:00] simply just search on YouTube, Trading Lab, Fair Value Gap,
+[05:03] and you'll get a full in-depth explanation
+[05:05] of what a fair value gap is in that video.
+[05:08] But for now, I'll just assume you know what it is.
+[05:11] While price did the break of structure,
+[05:13] it left behind a bullish fair value gap.
+[05:15] Wait for price to come down to this fair value gap
+[05:18] and once price gets here, we move to the next step.
+[05:22] Enter the trade, stop loss below the lows,
+[05:24] and you're going to set your take profit
+[05:26] at the previous day's high we marked before.
+[05:28] And just like that, we got a winning trade.
+[05:31] So here we have our one hour price action.
+[05:33] We mark out the previous day's low
+[05:34] and the previous day's high.
+[05:36] We know there'll be lots of resting liquidity
+[05:38] above and below these areas.
+[05:40] Step two, we move from the one hour timeframe
+[05:43] to the five minute timeframe.
+[05:44] We wait for price to break in either direction.
+[05:47] This time, we broke above the previous day's high.
+[05:50] So this time, we'll look for shorts.
+[05:52] Step number three, wait for a break of structure
+[05:55] directly after the liquidity graph.
+[05:57] In this case, the break of structure
+[05:59] must happen below the liquidity,
+[06:01] and again, the candle must close
+[06:04] below the break of structure.
+[06:05] Next, we mark out our bear's fair value gap.
+[06:07] Wait for price to come back up to it,
+[06:09] set her stop loss above the highs,
+[06:12] set her take profit at the previous day's low
+[06:14] we marked out before.
+[06:15] And again, we got an easy winning trade.
+[06:18] So now that you guys understand the strategy,
+[06:20] I'm gonna show you some bonus tips
+[06:22] to not only make this strategy easier,
+[06:24] but also perform better.
+[06:26] Bonus tip number one,
+[06:27] remember how we mark out the previous day's high
+[06:29] and the previous day's low?
+[06:31] Well, what if I told you
+[06:32] there's a way to do it automatically?
+[06:34] Go on trading view, go to the indicators,
+[06:37] search previous day's highs and lows.
+[06:39] I personally like this one by this guy.
+[06:42] Now, instead of having to mark out the previous day's high
+[06:44] and lows manually, this indicator does it for you.
+[06:48] The green line is the previous day's high,
+[06:50] the red line is the previous day's low, pretty neat.
+[06:53] That's pretty neat.
+[06:53] Bonus tip number two,
+[06:55] one of the reasons this strategy works so well
+[06:58] is because every time you use it,
+[07:00] the risk to reward is normally pretty good.
+[07:02] Meaning your losses are super small when you do lose,
+[07:06] but your wins are super big when you win.
+[07:08] That's the entire edge.
+[07:10] To make this edge even greater, I have a rule.
+[07:13] If the risk to reward is not better than 2.5 to one,
+[07:17] I do not take the trade.
+[07:19] Meaning your take profit should be 2.5 times bigger
+[07:22] than your stop loss every time.
+[07:25] If it's anything less than that,
+[07:26] you should not be taking the trade.
+[07:28] To easily figure this out, go to the left-hand side,
+[07:31] choose this icon, click long position,
+[07:33] mark out your take profit and your stop loss.
+[07:36] This risk to reward ratio number should be bigger than 2.5.
+[07:40] If you got all the previous steps done right,
+[07:42] but the risk to reward is under 2.5,
+[07:45] you do not take the trade.
+[07:47] Well, that's the strategy.
+[07:48] Go try it out and let me know how it works for you.
+[07:51] See you next time.
+[07:52] That's pretty neat.

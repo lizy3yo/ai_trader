@@ -1,0 +1,51 @@
+{
+ "strategy": "ls_dlvl",
+ "family": "volatility",
+ "markets": [
+  "EURUSD",
+  "GBPUSD",
+  "USDJPY",
+  "USDCHF",
+  "USDCAD",
+  "AUDUSD",
+  "NZDUSD"
+ ],
+ "timeframes": [
+  "M1",
+  "M5",
+  "M15",
+  "M30",
+  "H1"
+ ],
+ "grid": {
+  "level": [
+   "open_k"
+  ],
+  "k": [
+   0.3,
+   0.5,
+   0.8
+  ],
+  "entry_min": [
+   1380
+  ],
+  "session.flat_at": [
+   "23:30"
+  ],
+  "cfg.atr_sl_mult": [
+   1.5,
+   3.0
+  ],
+  "cfg.atr_tp_mult": [
+   8.0
+  ]
+ },
+ "dir": "both",
+ "trend": 0,
+ "max_bars": 99999,
+ "max_bars_tf": {
+  "H4": 40000,
+  "D1": 6900
+ },
+ "source_study": "ls_dlvl_wvb"
+}

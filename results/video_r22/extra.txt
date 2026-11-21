@@ -1,0 +1,19 @@
+BITCOIN POWER-LAW CORRIDOR (expanding fit, buy bottom 10% / sell top 10% of residuals)
+  BUY  2015-01-01 at $308
+  SELL 2017-05-23 at $2,259
+  $1 from 2015-01 -> $7.33 (still OUT) | buy-and-hold $1 -> $245.62
+  -> 1 buys in ~12 years: far too few to call it proven.
+
+RISK MONTE CARLO (start $100, 500 trades, 5,000 runs)
+  video edge 60% win, 2:1:
+    risk    2%: median final $       226,578 | max drawdown median  13%, worst  28% | chance of a 50%+ drop   0%
+    risk    5%: median final $ 9,173,321,302 | max drawdown median  30%, worst  59% | chance of a 50%+ drop   0%
+    risk   10%: median final $40,075,200,343,557,448 | max drawdown median  52%, worst  85% | chance of a 50%+ drop  55%
+    risk   20%: median final $286,027,705,256,094,433,013,661,696 | max drawdown median  79%, worst  98% | chance of a 50%+ drop 100%
+    risk   50%: median final $126,765,060,022,822,940,149,670,320,537,600 | max drawdown median 100%, worst 100% | chance of a 50%+ drop 100%
+  OUR S&P edge 73% win, +0.084R:
+    risk    2%: median final $           227 | max drawdown median  18%, worst  49% | chance of a 50%+ drop   0%
+    risk    5%: median final $           628 | max drawdown median  41%, worst  88% | chance of a 50%+ drop  22%
+    risk   10%: median final $         1,941 | max drawdown median  69%, worst  99% | chance of a 50%+ drop  96%
+    risk   20%: median final $         1,790 | max drawdown median  95%, worst 100% | chance of a 50%+ drop 100%
+    risk   50%: median final $             0 | max drawdown median 100%, worst 100% | chance of a 50%+ drop 100%

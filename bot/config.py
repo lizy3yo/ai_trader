@@ -29,9 +29,9 @@ class CapitalCfg:
 
 @dataclass
 class RiskCfg:
-    base_risk_pct: float = 5.0
-    max_risk_pct: float = 10.0
-    step_up_pct: float = 1.0
+    base_risk_pct: float = 2.0     # flat 2% (2026-11-18, Monte Carlo of the real edge)
+    max_risk_pct: float = 2.0
+    step_up_pct: float = 0.0
     step_up_after_wins: int = 3
     drop_to_base_on_loss: bool = True
     daily_loss_limit: float = 200.0

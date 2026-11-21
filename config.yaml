@@ -28,9 +28,9 @@ capital:
 
 risk:
   # --- per-trade risk (adaptive, compounding) ---
-  base_risk_pct: 5.0       # % of bot equity risked per trade (your "start small at 5%")
-  max_risk_pct: 10.0       # ceiling for the gradual increase
-  step_up_pct: 1.0         # add this after every `step_up_after_wins` consecutive wins
+  base_risk_pct: 2.0      # 2% per trade (2026-11-18: Monte Carlo, 5-10% = 22-96% chance of a 50% drawdown)
+  max_risk_pct: 2.0       # no step-up: flat 2%
+  step_up_pct: 0.0        # step-up disabled
   step_up_after_wins: 3    # consecutive wins needed before risk steps up
   drop_to_base_on_loss: true   # one loss -> back to base_risk_pct (safest)
 

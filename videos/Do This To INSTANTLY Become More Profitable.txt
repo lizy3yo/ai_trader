@@ -1,0 +1,292 @@
+# Do This To INSTANTLY Become More Profitable
+# duration 10.1 min
+
+[00:00] but oddly enough, never pay really much attention to it.
+[00:03] That is, until now.
+[00:04] What if I told you, all you had to do
+[00:06] was apply one simple tweak to your current strategy
+[00:09] that would instantly boost your trading profit.
+[00:11] Like, actually, implementing this trick
+[00:13] on any trading strategy has been statistically proven
+[00:17] to generate better profit.
+[00:18] Once you apply this tweak, your take profits will grow,
+[00:21] your risk will shrink, and it'll take you
+[00:23] from this average-looking setup
+[00:25] to this sniper-looking entry with jaw-dropping profits.
+[00:29] But what's the secret trick?
+[00:31] Well, first things first, we need to go on a chart.
+[00:33] Go to the four-hour timeframe.
+[00:34] This is important.
+[00:36] Next, we first need to implement our areas of supply
+[00:39] and our areas of demand.
+[00:40] If you don't know, demand is the start
+[00:42] of a strong move upwards,
+[00:43] supply is the start of a strong move downward.
+[00:46] For example, if we had this move
+[00:48] where there was a strong impulse to the upside,
+[00:51] we would find the candle that started this move.
+[00:53] So, this one.
+[00:54] Grab our little rectangle tool on the side
+[00:56] and mark from the lower wick
+[00:58] to the higher wick of the candle that started this move.
+[01:01] This is our area of demand.
+[01:02] Pretty easy, right?
+[01:03] This area is where large institutional orders
+[01:06] started coming in.
+[01:07] Often times, price will come back down
+[01:09] to this area of demand.
+[01:10] Traders will then proceed to have the exact same mindset,
+[01:13] enter here, and then proceed to make some juicy profits.
+[01:16] The exact same thing with supply.
+[01:18] Find the start of a strong move downwards,
+[01:20] grab your little rectangle tool,
+[01:22] mark from the lower wick
+[01:23] to the higher wick of the candle that started that move.
+[01:25] Wait for price to come back up to the area of supply again,
+[01:28] enter a short, proceed to make millions of dollars.
+[01:31] But we ran into a major problem.
+[01:33] So, if we're purely going off
+[01:34] the whole supply and demand strategy,
+[01:37] we might get a setup that looks like this.
+[01:39] Where we have the start of a strong move upwards,
+[01:41] we mark our area of demand
+[01:43] by marking the first candle of said move.
+[01:45] We would then wait for price
+[01:46] to come back down to our area of demand.
+[01:48] Now, if we're entering into this position normally,
+[01:50] we would enter as soon as price entered
+[01:53] into our area of demand.
+[01:54] We would set our stop loss below the area of demand,
+[01:56] and for a take profit,
+[01:58] it would really only make sense for us
+[01:59] to target the recent highs for the most probable outcome.
+[02:02] But this is exactly where the problem resides.
+[02:05] This risk-reward setup is absolute poop.
+[02:08] Like, really poop.
+[02:09] To be a bit more specific,
+[02:11] this exact trade had a 2.14 risk-reward ratio.
+[02:15] Meaning if we're risking $100,
+[02:17] we are only potentially getting back $214.
+[02:20] Which may not sound bad to some.
+[02:23] If you use this exact same strategy,
+[02:25] you would probably still be profitable.
+[02:27] But with that said,
+[02:28] what if somehow, some way,
+[02:30] we could raise this risk-reward number
+[02:32] to where we would still be following
+[02:34] the exact same strategy,
+[02:36] but we would be risking even less
+[02:38] and profiting even more.
+[02:40] That would be pretty good, right?
+[02:41] Actually, I just got an idea.
+[02:43] Let's test out this new Siri-based audio editing software
+[02:46] I just got.
+[02:47] Hey Siri,
+[02:49] play classical music.
+[02:51] Sorry, I didn't quite get that.
+[02:54] Um, can you play some classical music?
+[02:59] Sure, playing rock music now.
+[03:03] Rock?
+[03:04] No, no, Siri, stop.
+[03:07] Play classical music.
+[03:09] Did you say how to double your money?
+[03:11] How to double my money?
+[03:13] What?
+[03:13] That doesn't even sound similar to what I-
+[03:15] F***!
+[03:17] Yes, you heard her right.
+[03:18] You can double your money.
+[03:19] How do I do that?
+[03:21] Well, there's a Forex broker out there
+[03:23] that I personally use
+[03:24] and their name is Hankertrade.
+[03:26] If you use the link in my description
+[03:27] and it's your first time depositing,
+[03:29] they will match whatever you first deposit.
+[03:31] So say if you first deposit $69,
+[03:34] they will match that and give you $69.
+[03:37] That's pretty cool.
+[03:38] If you need a new Forex broker
+[03:40] and want that deposit bonus,
+[03:41] use the link in my description.
+[03:43] All right, now let's go over
+[03:44] how to get a better risk-reward.
+[03:46] To do this, we're gonna go over
+[03:48] a little topic called zone refinement.
+[03:50] Zone refinement is pretty simple actually.
+[03:52] For example, here we have two screenshots
+[03:55] of the exact same chart.
+[03:56] One on the four hour timeframe
+[03:58] and one on the one hour timeframe.
+[03:59] Just like before,
+[04:00] we have the start of a strong move upwards,
+[04:03] so we'll mark our area of demand
+[04:04] on the four hour timeframe,
+[04:06] just like we did before.
+[04:07] But instead of entering
+[04:09] as soon as price hits our area of demand
+[04:11] on the four hour timeframe,
+[04:13] we're gonna move to a smaller timeframe
+[04:14] to refine our zone even more.
+[04:17] So here on the one hour timeframe,
+[04:18] our four hour zone is right here.
+[04:21] But if we look closely,
+[04:22] our one hour demand zone is within the zone
+[04:25] but is much smaller.
+[04:26] So we'll mark out this one too.
+[04:28] So now we have a refined one hour zone
+[04:31] within our four hour zone.
+[04:33] Instead of entering as soon as price hits our demand zone
+[04:36] on the four hour timeframe,
+[04:38] we're gonna enter at a refined zone
+[04:40] on the one hour timeframe.
+[04:41] So we wait for price to come to our one hour zone,
+[04:44] enter here.
+[04:45] We're still gonna set our stop loss
+[04:47] below the one hour demand zone
+[04:49] and set our take profit at the recent highs,
+[04:51] just like we did before.
+[04:52] But look at the key differences.
+[04:54] The picture on the left
+[04:55] where we didn't refine our entry,
+[04:57] our stop loss is bigger,
+[04:59] our entry is worse,
+[05:00] and our take profit is smaller.
+[05:02] And we have a risk to reward of 5.15.
+[05:05] But if you look at the picture on the right,
+[05:07] we have a way better entry,
+[05:09] our stop loss is smaller,
+[05:10] meaning we're risking less,
+[05:12] and our take profit is bigger,
+[05:13] meaning we have the potential to make more money.
+[05:16] And we have a risk to reward of 11.12.
+[05:19] Both are using the exact same strategy,
+[05:22] but one is just more redefined.
+[05:24] I think you can see the obvious better choice,
+[05:27] the one where the math is on our side.
+[05:29] But this is just the idea.
+[05:31] Let's jump into an actual trade example.
+[05:33] First things first,
+[05:34] we do a first step and hop on the four hour timeframe.
+[05:37] Here we have a pretty strong downtrend,
+[05:39] but price is starting to show signs
+[05:41] that it wants to do a reversal.
+[05:43] How I can tell it wants to reverse
+[05:45] is it just started to shift in trend direction
+[05:47] and has made a break of structure right here.
+[05:50] So we'll keep that in mind.
+[05:51] To start us off with this trade setup,
+[05:53] we're gonna first mark our area of demand.
+[05:55] To do this,
+[05:56] we find the first candle that started the strong move
+[05:59] to the upside.
+[06:00] In this scenario,
+[06:01] that would be this candle right here.
+[06:03] So we grab our little rectangle tool on the left
+[06:05] and mark from the lower wick
+[06:07] to the higher wick of this candle.
+[06:09] This is our demand zone.
+[06:13] So if we were to plan this trade out normally,
+[06:15] we would wait for price to come to our area of demand.
+[06:18] We would enter as soon as it does
+[06:20] and set our stop loss right below it.
+[06:21] We would then target the most recent high,
+[06:24] which is this high right here.
+[06:26] So if we use these exact parameters,
+[06:28] our risk-reward would be 5.23,
+[06:31] which in the end isn't really a bad trade at all.
+[06:34] Hell, I take a 5.23 risk-reward all day.
+[06:37] That's actually pretty good.
+[06:39] But as my grandma used to say,
+[06:40] why settle for a low risk-reward
+[06:42] when you can get a better one?
+[06:43] To do this, we're gonna switch to the one hour timeframe
+[06:46] to refine our demand zone even more.
+[06:49] So now that we're on the one hour,
+[06:50] we can instantly see we have more candles now.
+[06:53] We still have the exact same setup,
+[06:55] just more candles in our view.
+[06:56] Our four hour demand zone is still here,
+[06:59] but if we look closely,
+[07:01] our one hour demand zone would actually be right here
+[07:04] at the candle that started this trend.
+[07:07] So by doing this one simple trick,
+[07:09] this one simple change,
+[07:11] we can do what every hedge fund manager dreams of doing,
+[07:15] we can do this.
+[07:20] Now look, this may not seem like much,
+[07:22] but we improved our risk-reward ratio
+[07:25] from just a measly 5.23 to a whopping 7.6
+[07:30] by simply dropping to a lower timeframe
+[07:33] and refining our zones.
+[07:34] That's it, that quick and simple easy trick
+[07:37] just improved our risk-reward by 2.4,
+[07:40] meaning we're risking less now
+[07:42] and we have the potential to gain even more money.
+[07:45] And who doesn't want more money?
+[07:46] So now that we have it set up,
+[07:48] we're gonna go to the four hour timeframe
+[07:50] and rather of entering up here at this high,
+[07:53] we're now entering at a more discounted price
+[07:55] in a refined area,
+[07:57] which is gonna give us the best risk-reward for this trade.
+[08:00] Let's see what happens.
+[08:02] Price comes down to a refined zone.
+[08:04] We enter as soon as it does.
+[08:06] The market proceeds to push up
+[08:08] with huge amounts of strain
+[08:09] and beautifully hits our target.
+[08:11] Even though this strategy is great,
+[08:13] we've ran into a major problem.
+[08:15] You see, I'm sure you've had this thought already.
+[08:17] Well, if I can get a better entry
+[08:19] from going to the four hour to the one hour,
+[08:22] that also means I can get an even better entry
+[08:24] from going into the one hour to the 30 minute,
+[08:27] then the 30 to the 15, then the five,
+[08:29] and then continuously go all the way down
+[08:32] to the very millisecond.
+[08:33] And that, my friends,
+[08:34] is what I'm gonna call over refinement.
+[08:37] Over refinement is a problem simply because of this reason.
+[08:40] Say if we went to the five minute timeframe
+[08:43] for this specific trade,
+[08:44] we would have to zoom all the way down
+[08:46] to this five minute demand candle.
+[08:48] And the problem with that is,
+[08:50] sure, we now have an amazing risk-reward
+[08:52] and an even better one than we did before.
+[08:55] But since we've narrowed it down so much,
+[08:57] if we zoom back out,
+[08:59] price never came down to our five minute demand zone.
+[09:02] Don't over refine and don't zoom in too much
+[09:04] because you'll end up with mispositions
+[09:07] just like this one.
+[09:08] To make sure you don't over refine,
+[09:10] just follow what I call the two steps downward.
+[09:13] So if you're on the daily timeframe,
+[09:15] you can only refine down to the four hour
+[09:18] and then the one hour timeframe.
+[09:19] If you're on the four hour to start out with,
+[09:21] you can only go down to the one hour
+[09:23] and then the 30 minute.
+[09:24] If you're starting off with a 30 minute timeframe,
+[09:26] you can go down to the 15 minute
+[09:28] and then the five minute.
+[09:29] My point being,
+[09:30] you can only go down two steps
+[09:32] from the original timeframe you started on.
+[09:34] This will make it so you don't over refine
+[09:37] and end up with a misposition.
+[09:38] Add this trick to your arsenal
+[09:40] to any of your trading strategies
+[09:42] and it'll help you get more sniper entries.
+[09:44] Try it out, let me know how it works for you
+[09:46] and DM me on Instagram with the results.
+[09:49] Thanks for watching and I'll see you guys next time.
+[09:52] Also, I've been getting a lot of comments
+[09:54] saying I need to post more
+[09:56] and you're probably right.
+[09:58] I'm kind of slacking recently.
+[10:00] I'll try to do better.
+[10:01] Maybe, we'll see.

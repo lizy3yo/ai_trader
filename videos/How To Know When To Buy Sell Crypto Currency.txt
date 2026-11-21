@@ -1,0 +1,229 @@
+# How To Know When To Buy Sell Crypto Currency
+# duration 9.5 min
+
+[00:00] This tool has predicted the exact bottom of Bitcoin every single time.
+[00:04] And if you followed just this one tool for the past five years on Bitcoin,
+[00:08] meaning you bought when it said to buy and sold when it said to sell,
+[00:11] you would have made 5142 percent.
+[00:15] Not only that, but I'll be sharing three secret tools that I use on a daily basis
+[00:20] to know exactly when to buy and sell Bitcoin.
+[00:23] Let's jump straight into it.
+[00:25] Let me paint you a picture.
+[00:26] Imagine a tool that could track all the wallets on the crypto network.
+[00:29] Every single one.
+[00:31] And while tracking all these wallets,
+[00:33] it could see exactly when the majority of people were trading for a profit
+[00:36] and when the majority of people were trading for a loss.
+[00:39] Don't you think that could be some useful information?
+[00:41] You see, fear and greed run the markets on a day-to-day basis.
+[00:45] When the majority of people are trading for a profit in a specific asset,
+[00:49] like Bitcoin, that's a pretty good indication
+[00:52] that specific level is filled with greed and will likely be the top of Bitcoin.
+[00:56] As it's inevitable that people will start taking profits and start selling,
+[01:01] creating a snowball effect to the downside.
+[01:03] Same goes for purchasing Bitcoin.
+[01:05] For a majority of the time,
+[01:06] it's a pretty good idea to be purchasing Bitcoin
+[01:09] when the majority of people are trading for a loss.
+[01:12] If only there was a tool that could track all of this for you
+[01:15] and give you the exact statistics in real time
+[01:18] so you wouldn't have to look them up yourself
+[01:20] and have to do all of that work.
+[01:21] There is. There is a tool.
+[01:23] Introducing our first tool, the MBRV Z-Score on Glassnode.
+[01:28] First step, go to the description of the video, click this Glassnode link.
+[01:31] That'll bring you to this website, go up here and click Charts.
+[01:35] On the left-hand side, there should be a category called Market.
+[01:37] Click it.
+[01:38] Scroll down till you see the subcategory, MBRV, click that.
+[01:42] Then finally, click the MBRV Z-Score tool.
+[01:45] It'll bring up a chart that looks like this.
+[01:49] The black line is Bitcoin's price.
+[01:51] The orange line is the market value, realized value of Bitcoin,
+[01:54] which is basically just fancy talk for the profit ratio of long-term holders of Bitcoin.
+[02:00] Historically speaking, these long-term holders tend to take profits at the right time
+[02:05] while the short-term holders are the ones who get stuck with the bag and take the loss.
+[02:09] So statistically speaking, we should be doing the same as the long-term holders.
+[02:14] So if we take a closer look at this chart, you'll see a red zone and a green zone.
+[02:18] Whenever we enter into this red zone,
+[02:20] that means long-term holders are an extreme profit.
+[02:23] When we enter into this green zone,
+[02:25] that means the majority of people are trading for a loss.
+[02:28] So this tool is pretty simple to use actually.
+[02:30] While looking at this chart, we can more or less just completely ignore this black line.
+[02:35] What we are more interested in is the MBRV, which is the orange line.
+[02:39] As you can see from looking at this chart,
+[02:41] whenever this orange line goes into this red zone,
+[02:44] it has been the absolute top of the Bitcoin cycle,
+[02:47] as this is where the majority of greed is taking place.
+[02:50] Same thing goes for the opposite direction.
+[02:52] Whenever the orange line has touched this green zone,
+[02:55] it has been the absolute bottom of the Bitcoin cycle.
+[02:58] And just look how accurate this tool has been in the past.
+[03:01] Orange line comes down to this green zone,
+[03:03] goes up, comes back down to this green zone,
+[03:05] goes up, comes back down to this green zone, goes up.
+[03:07] Every time price has come down to this zone,
+[03:10] it has been the absolute bottom of the Bitcoin cycle and Bitcoin goes up afterwards.
+[03:15] So to use this indicator, it's pretty simple.
+[03:17] You want to be buying as much Bitcoin as humanly possible
+[03:21] when this orange line comes down to this green zone,
+[03:23] as every single cycle bottom has started to reverse at this green zone.
+[03:28] Whenever the orange line comes to this red zone,
+[03:30] you should start looking to close your positions
+[03:32] as this is where greed starts to kick in
+[03:35] and will likely be the top of the cycle.
+[03:37] So yes, this is more of a long-term indicator.
+[03:40] Price isn't going to go to this green and red zone very often.
+[03:43] But with that said, it's definitely important to know,
+[03:46] so when it does happen, you know exactly how to capitalize on it.
+[03:50] Also, you don't even need to use just Bitcoin for this tool.
+[03:53] You can use this tool for Ethereum, Solana, Tron,
+[03:57] or basically any token for that matter.
+[03:59] Great tool to know, moving on.
+[04:01] Next tool.
+[04:02] But before that, how does 10% sound?
+[04:04] 10% for what, you might be asking?
+[04:06] I want you to imagine something.
+[04:07] Imagine going out to dinner and getting a big old hefty bill.
+[04:10] You got the surf and turf, so it's pretty pricey.
+[04:13] You pull your card out your wallet, but not just any card,
+[04:15] the new Bybit card.
+[04:17] Yes, believe it or not, Bybit has came out with a debit card.
+[04:20] And to top it off, you get 10% cash back with it.
+[04:24] 10% percent.
+[04:26] The norm for credit cards these days is like 2%.
+[04:28] You get 10% with this bad boy.
+[04:31] And you can choose whether you get your cash back
+[04:33] in Bitcoin, USDT, or Ethereum.
+[04:36] You can spend this puppy at any place that accepts MasterCard,
+[04:39] which is basically everywhere.
+[04:41] It's pretty simple.
+[04:42] The funds are just deducted from your Bybit account
+[04:44] automatically with seamless conversion from crypto to fiat.
+[04:48] So you can literally spend crypto and easily convert it
+[04:51] to real world money basically anywhere.
+[04:53] Not only that, but the more you use it,
+[04:55] the more points you get.
+[04:56] And with these points, you can buy crypto airdrops,
+[04:59] gift cards, and a ton of other things.
+[05:02] If you use crypto at all and don't have this card,
+[05:05] what are you doing?
+[05:05] If you're interested in getting this card and trying it out,
+[05:08] I'll leave a link in my description.
+[05:10] I mean, 10% cash back.
+[05:11] How can you beat that?
+[05:12] Okay, back to the video.
+[05:13] Next tool.
+[05:14] Go to my description and click this link by trading view.
+[05:16] It'll bring you to this website.
+[05:18] Click products, then super chart.
+[05:20] First things first, we want to do our analysis on Bitcoin.
+[05:23] So come up here to the search bar and type in Bitcoin
+[05:26] and click this first result.
+[05:28] Next, go to your indicators tab and search Bitcoin Power Log
+[05:31] Corridor.
+[05:32] Make sure you choose this one by this guy.
+[05:34] When you first add it to your chart,
+[05:36] it should look something like this.
+[05:37] Next, go to the bottom right hand corner of your chart
+[05:40] and click this little hexagon tool.
+[05:42] You're going to want to switch from regular to logarithmic.
+[05:45] So now we're viewing the Bitcoin chart
+[05:47] as a logarithmic function.
+[05:48] And if we look at the full history of Bitcoin,
+[05:51] you can see just how accurate this tool has been in the past.
+[05:54] Every time Bitcoin has come down to this bottom green line,
+[05:58] it has been the absolute bottom of the cycle
+[06:00] and Bitcoin skyrocketed afterward.
+[06:03] Same goes for the other direction.
+[06:04] Whenever Bitcoin has touched this red line,
+[06:07] it has been the absolute top and Bitcoin crashed afterward.
+[06:10] So knowing this, how can we use this tool
+[06:13] to benefit our trading?
+[06:14] So how I personally will use it is like this.
+[06:17] If I'm currently in any crypto positions,
+[06:20] I will start to get more and more wary
+[06:22] as price gets closer and closer to this red line.
+[06:25] It's the exact opposite for this green line.
+[06:27] If price ever comes down and touches this green line,
+[06:30] you should be looking to buy as much Bitcoin
+[06:32] as humanly possible.
+[06:34] As you're pretty likely to be buying Bitcoin
+[06:36] at a huge discount if it ever comes down to this area.
+[06:39] And again, just look how accurate this tool has been in the past.
+[06:43] It uses this green line beautifully as a strong support.
+[06:46] Then once we start getting closer to this red line,
+[06:48] it starts to reverse.
+[06:50] Now we shouldn't use this red line
+[06:51] as a telltale sign for a take profit.
+[06:54] As it's not guaranteed that Bitcoin will even reach
+[06:57] all the way up to this red line in the first place.
+[06:59] For example, back in 2021, Bitcoin came close to this red line,
+[07:03] but didn't fully reach it and fell anyway.
+[07:06] So you shouldn't use it as an exact take profit indicator,
+[07:09] but more or less use it as an indicator
+[07:12] to know when to start getting wary
+[07:14] and start looking to sell
+[07:15] or when you should start looking to get excited to buy.
+[07:18] Very useful indicator.
+[07:19] Now, like I said before,
+[07:21] the one major drawback of the indicator we just went over
+[07:24] is that it's pretty good at telling you
+[07:26] exactly when to buy Bitcoin.
+[07:28] But when it comes to selling,
+[07:29] it can really happen anywhere in this red zone.
+[07:32] If only there was an indicator
+[07:33] that could tell you exactly when the top was occurring.
+[07:36] Well, there is.
+[07:38] Go to the indicators tab on trading view,
+[07:41] type in Bitcoin cycle master,
+[07:43] click this one by this guy.
+[07:45] Next, go to the settings of the indicator
+[07:47] and uncheck all of these boxes
+[07:49] besides plot terminal price.
+[07:51] I will also be changing the color of this indicator to yellow.
+[07:54] While using this indicator,
+[07:56] I like to use it in conjunction
+[07:57] with the Bitcoin power lock corridor indicator
+[08:00] we just went over.
+[08:01] It's pretty similar in the sense
+[08:03] that every time Bitcoin reaches this yellow line,
+[08:06] it's most likely the top
+[08:08] and Bitcoin is likely to fall afterwards.
+[08:10] And remember how I was saying back in 2021,
+[08:13] the Bitcoin power lock corridor
+[08:15] didn't catch the exact top of this move.
+[08:17] Well, this Bitcoin cycle master indicator
+[08:19] caught it absolutely perfect.
+[08:21] And if we zoom out,
+[08:23] just look how accurate this indicator has been in the past.
+[08:26] Every single time Bitcoin has reached this yellow line,
+[08:28] it has been the absolute top of Bitcoin
+[08:31] and the price fell directly afterward.
+[08:33] If you use this in combination
+[08:35] with the Bitcoin power lock corridor,
+[08:37] it can give you some absolute beautiful setups
+[08:40] for your future trade.
+[08:41] So yes, all of these indicators
+[08:42] are more long-term indicators.
+[08:44] And I know it doesn't fit the whole
+[08:46] make money fast scheme
+[08:47] that the majority of YouTubers
+[08:49] pump out on a daily basis.
+[08:50] Sure, price may only come down
+[08:52] to this green zone once every three years,
+[08:55] or it may only touch this yellow line
+[08:57] once every two years.
+[08:58] But if you truly want to be profitable in trading,
+[09:01] these tools will give you
+[09:02] the absolute best chance to do so.
+[09:05] And you're way more likely
+[09:06] to not only buy in very highly discounted zones,
+[09:09] but also sell in areas
+[09:11] where price is most likely to be overextended.
+[09:14] So yeah, these indicators
+[09:15] don't give signals very often.
+[09:17] But now that you watch this video,
+[09:19] when it does happen,
+[09:20] you'll be ready to capitalize on.

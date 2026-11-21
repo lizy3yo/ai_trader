@@ -1,0 +1,67 @@
+{
+ "strategy": "lm_meanrev",
+ "family": "mean_reversion",
+ "markets": [
+  "EURUSD",
+  "GBPUSD",
+  "USDJPY",
+  "USDCHF",
+  "USDCAD",
+  "AUDUSD",
+  "NZDUSD"
+ ],
+ "timeframes": [
+  "M1",
+  "M5",
+  "M15",
+  "M30",
+  "H1",
+  "H4",
+  "D1"
+ ],
+ "grid": {
+  "mode": [
+   "ibs"
+  ],
+  "ibs_th": [
+   0.1,
+   0.2,
+   0.3
+  ],
+  "ibs_exit": [
+   0.5,
+   0.7,
+   0.9
+  ],
+  "max_hold": [
+   5
+  ],
+  "side": [
+   "long"
+  ],
+  "trend": [
+   1
+  ],
+  "cfg.atr_sl_mult": [
+   3.0
+  ],
+  "cfg.atr_tp_mult": [
+   20.0
+  ],
+  "cfg.cooldown_bars": [
+   0
+  ],
+  "cfg.ema_trend": [
+   200
+  ]
+ },
+ "dir": "long",
+ "trend": 1,
+ "exit_from_strategy": true,
+ "max_bars": 99999,
+ "max_bars_tf": {
+  "H4": 40000,
+  "D1": 6900
+ },
+ "source_study": "lm_mr_ibs_trend_d1"
+}

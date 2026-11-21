@@ -1,0 +1,57 @@
+{
+ "strategy": "lt_donch",
+ "family": "lt_trend_breakout",
+ "markets": [
+  "EURUSD",
+  "GBPUSD",
+  "USDJPY",
+  "USDCHF",
+  "USDCAD",
+  "AUDUSD",
+  "NZDUSD"
+ ],
+ "timeframes": [
+  "M1",
+  "M5",
+  "M15",
+  "M30",
+  "H1",
+  "H4",
+  "D1"
+ ],
+ "grid": {
+  "n": [
+   120,
+   240,
+   360,
+   480
+  ],
+  "side": [
+   "long"
+  ],
+  "trend": [
+   1
+  ],
+  "exit": [
+   "fixed"
+  ],
+  "cfg.ema_trend": [
+   400
+  ],
+  "cfg.atr_sl_mult": [
+   3.0
+  ],
+  "cfg.atr_tp_mult": [
+   5.0
+  ]
+ },
+ "dir": "long",
+ "trend": 1,
+ "exit_from_strategy": false,
+ "max_bars": 99999,
+ "max_bars_tf": {
+  "H4": 40000,
+  "D1": 6900
+ },
+ "source_study": "lt_donch_h1_long"
+}

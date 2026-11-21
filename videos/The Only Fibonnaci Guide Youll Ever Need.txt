@@ -1,0 +1,149 @@
+# The Only Fibonnaci Guide Youll Ever Need
+# duration 8.1 min
+
+[00:00] I found a strategy so good that if you use it correctly, it can not only predict the exact point where price is going to reverse
+[00:07] Like it did here here here here, but it can also find the perfect places to set your take profit
+[00:14] And all of this is done by using the Fibonacci retracement tool
+[00:18] Yeah, you probably have heard of it, but unfortunately most traders use it completely wrong
+[00:23] I'm gonna show you how to use it correctly and give you my secret settings that I use for it
+[00:28] And on top of that give you a strategy that will give you sniper entries with tight stop losses and huge take prop
+[00:34] First you're gonna go to trading view if you don't yet have it
+[00:36] I'll leave a link in my description you're gonna go to the left category bar click the second icon
+[00:41] This will give you the Fibonacci tool place it on your chart
+[00:44] Go to the settings change the values to zero zero point seven. Oh six zero point six one eight one and zero point seven nine
+[00:51] This will give you three main levels that look like this these levels are what's called
+[00:56] Or where price has the highest probability of pulling back to and reversing
+[01:04] So in essence you would normally use the Fibonacci as follows you grab your Fibonacci tool
+[01:08] You mark from the low of the trend to the high of the trend this will mark out your level price will often come back
+[01:14] Down and have the highest probability of reversing at the golden zone set your stop-loss below the golden zone
+[01:21] Set your take profit at the highs and now you have a trading strategy that works pretty decent
+[01:27] This strategy is nice and all and if you test it it does work pretty often
+[01:32] But you will also quickly figure out it doesn't work all the time and sometimes price will just break the golden zone
+[01:38] And you're left with a losing trade that hit your stop block
+[01:41] So we need to figure out a way to raise the probability of our setup
+[01:45] So the golden zone holds way more often and we get way more winning trades to do this
+[01:51] I've created a five-step strategy
+[01:52] Don't make the Fibonacci tool work so good and once you replicate this strategy on your charts
+[01:58] You will instantly see why I made a video about to start us off
+[02:02] We're gonna start with the first step which is finding a high interest area
+[02:06] Now there are multiple ways to find a high interest area
+[02:09] But this is my favorite way of doing it first
+[02:11] You want to go on a higher time frame like the four hour or daily time frame for this example
+[02:16] We'll be using the four hour next you're gonna find a fair value gap
+[02:20] You can have bullish fair value gaps and bearish fair value gaps
+[02:23] Fair value gap is simply a three candle formation where price moves up or down an insane amount
+[02:29] Creating a huge candle
+[02:31] In this example the price moved up so quickly that it didn't give sellers enough time to counteract the movement
+[02:37] Creating an imbalance in the market
+[02:40] Naturally sellers will want to retest this zone
+[02:43] You can mark a fair value gap by simply marking the candles top wick before the big move
+[02:47] To the candles lower wick after the big move
+[02:50] This zone is the fair value gap itself
+[02:52] If you open up your chart you will see these gaps everywhere
+[02:55] Oftentimes especially on higher time frames
+[02:58] Price will retrace back down to the zone
+[03:00] Fill the imbalance and retrace back up to test the highs again
+[03:04] Which if you're thinking like I'm thinking
+[03:06] We can use this to our advantage and profit solely from this idea
+[03:10] I am the chosen one
+[03:11] So what you want to do go on the four hour time frame
+[03:14] And simply find a high interest zone or in other words find a fair value gap
+[03:19] This is just an example but usually the gap will be somewhere in this area
+[03:23] While price comes down to this gap it'll normally do something that looks like this
+[03:27] Creating lower lows and lower highs
+[03:30] Brings us to step number two of our five step formula
+[03:33] Binding liquidity on a lower time frame
+[03:36] This is where price sweeps a low before entering our gap
+[03:39] Liquidity is basically just open orders in the market
+[03:42] Naturally there will be a lot of stop losses below these lows
+[03:46] Which in return provides liquidity and we can take advantage of the losers in the market
+[03:53] So after you find your high interest area
+[03:55] You're going to go to the 30 minute time frame
+[03:57] Price should be breaking a low to provide liquidity before entering into our high interest zone
+[04:03] Something like this
+[04:04] Where price breaks this low before entering into our zone
+[04:08] Once it does that it should hit our high interest zone
+[04:11] And we move to step three which is finding a change of character
+[04:14] We want to confirm that our high interest zone is strong
+[04:17] And the best way to do that is we want price to bounce exactly at our zone
+[04:22] And then break the previous high
+[04:24] This will give us our change of character
+[04:26] And confirms that our high interest zone is valid
+[04:29] And bullish momentum is starting to occur
+[04:31] Once we get that we move to step number four
+[04:34] Which is actually placing our Fibonacci tool
+[04:37] You're going to mark from the low in the high interest zone
+[04:39] To the high of where the change of character is
+[04:42] This will mark out our Fibonacci sequence
+[04:45] But even more importantly it'll mark our golden zone
+[04:48] Which gives us the most optimal area for a potential reversal
+[04:51] We want to wait for price to come back down to our golden zone
+[04:54] And then we move to the final step which is entering the trade
+[04:58] Once price hits our golden zone we can set our stop loss and take profit
+[05:02] What I like to do is enter right at the 71% level
+[05:06] Set my stop loss below the most recent low
+[05:08] And set my take profit at the top of the range
+[05:11] Now this is the beginner way of doing things
+[05:13] I do have a secret trick where we can optimize or take profit even more
+[05:17] To get better take profit levels
+[05:19] And increase our risk to reward
+[05:21] But we'll get to that in a little bit
+[05:23] Let's do an actual real life chart example using this strategy
+[05:27] So first things first
+[05:28] First go to the four hour time frame
+[05:30] We want to find an uptrend something that looks like this
+[05:33] During this uptrend there should be a high interest area or a fair value gap
+[05:38] Here there's a beautiful fair value gap right here
+[05:41] So we'll mark it on our chart
+[05:42] Next move to a smaller time frame
+[05:44] I personally like the 15 minute for this
+[05:46] As you can see we have a fair value gap still printed from the higher time frame
+[05:50] As price comes down it creates a nice liquidity point right here
+[05:54] Price breaks this liquidity and enters into our gap
+[05:57] When price is in our gap we need it to break the previous high giving a change of character
+[06:02] Let's see what it does
+[06:03] It does end up breaking the high
+[06:04] Confirming that our fair value gap from the four hour time frame
+[06:08] Is strong
+[06:09] Once this happens grab your Fibonacci tool
+[06:11] Mark from the low where it swept the liquidity to the high that created the change of character
+[06:16] This will mark our golden zone where we want price to retrace to
+[06:20] You're going to want to enter as soon as price reaches our golden zone
+[06:23] Set your take profit at the high of where the change of character happened
+[06:27] And set your stop loss below the low of where it bounced at the fair value gap
+[06:31] And just like we expected it bounced perfectly at our golden zone and hit our take profit
+[06:36] That's the power of this strategy
+[06:38] I really want you to notice how price bounced exactly when it hit our golden zone
+[06:42] That's the power of this Fibonacci tool
+[06:44] Let's do one more example so you really get a feel for this strategy
+[06:48] We go on the four hour time frame
+[06:49] First find an uptrend then find a fair value gap in that uptrend
+[06:53] Once you find that move to a smaller time frame
+[06:55] As price starts coming down to our gap it creates this low
+[06:58] Or in other words our liquidity before the gap
+[07:01] Price ends up grabbing this liquidity before entering our gap
+[07:04] Then it enters our gap
+[07:06] Next we want to see a change of character to prove our gap is strong and will hold
+[07:10] Which is exactly what happens by price breaking this high
+[07:14] Once that happens we grab our Fibonacci tool marked from the low
+[07:17] And our fair value gap to the high of where the change of character is
+[07:20] This will provide us with our golden zone
+[07:23] Wait for price to come to our golden zone
+[07:25] Set your take profit at the high
+[07:26] Set your stop loss below the low
+[07:28] Boom we got another winning trade
+[07:30] And again notice how price bounced exactly when it hit our golden zone
+[07:34] God I love this Fibonacci tool
+[07:36] It might be my new favorite tool
+[07:37] But one thing that I really want you to notice
+[07:39] If we go back to our example you can see our take profit and stop loss
+[07:43] In this specific example we only had a 2 to 1 risk to reward ratio
+[07:48] Which is good but it's not great
+[07:50] Do you want to see my secret trick on how I improve my risk to reward
+[07:54] With this specific strategy
+[07:55] So we get huge wins just like this one
+[07:58] Click the link in my pinned comments
+[07:59] And I'll send you a complete PDF guide on how to do it
+[08:03] Well that's how you use the Fibonacci tool
+[08:04] Try it out let me know how it works for you
+[08:06] See you next time

@@ -1,0 +1,116 @@
+[usual] collecting video entries ...
+[usual] simulating ...
+VIDEO ENTRY + USUAL EXITS (trend = H1 EMA200, stop = k x ATR15, target = RR x stop, flat 16:00 NY)
+Each line: trades, win %, avg R per trade, t, total R, coin-flip avg R on the same entries, markets positive.
+
+== SB_LDN (Silver Bullet, London)
+   stop 1.0xATR  RR 1.5    118 trades  win  31%  avg -0.221R  t  -2.0  total   -26.0R  | coin -0.318R  | spread 0.39R | markets + 3/11
+   stop 1.0xATR  RR 2.0    118 trades  win  27%  avg -0.197R  t  -1.6  total   -23.2R  | coin -0.335R  | spread 0.39R | markets + 2/11
+   stop 1.0xATR  RR 3.0    118 trades  win  22%  avg -0.143R  t  -0.9  total   -16.8R  | coin -0.383R  | spread 0.39R | markets + 3/11
+   stop 1.5xATR  RR 1.5    118 trades  win  38%  avg -0.071R  t  -0.6  total    -8.4R  | coin -0.243R  | spread 0.26R | markets + 3/11
+   stop 1.5xATR  RR 2.0    118 trades  win  34%  avg -0.053R  t  -0.4  total    -6.3R  | coin -0.279R  | spread 0.26R | markets + 4/11
+   stop 1.5xATR  RR 3.0    118 trades  win  28%  avg -0.139R  t  -1.0  total   -16.4R  | coin -0.289R  | spread 0.26R | markets + 4/11
+   stop 2.0xATR  RR 1.5    118 trades  win  40%  avg -0.056R  t  -0.5  total    -6.6R  | coin -0.207R  | spread 0.19R | markets + 3/11
+   stop 2.0xATR  RR 2.0    118 trades  win  35%  avg -0.105R  t  -0.9  total   -12.3R  | coin -0.213R  | spread 0.19R | markets + 3/11
+   stop 2.0xATR  RR 3.0    118 trades  win  33%  avg -0.155R  t  -1.3  total   -18.3R  | coin -0.250R  | spread 0.19R | markets + 2/11
+
+== SB_9AM (Silver Bullet, 9am NY)
+   stop 1.0xATR  RR 1.5     94 trades  win  31%  avg -0.252R  t  -2.1  total   -23.7R  | coin -0.356R  | spread 0.34R | markets + 1/11
+   stop 1.0xATR  RR 2.0     94 trades  win  30%  avg -0.172R  t  -1.2  total   -16.2R  | coin -0.300R  | spread 0.34R | markets + 4/11
+   stop 1.0xATR  RR 3.0     94 trades  win  23%  avg -0.240R  t  -1.6  total   -22.5R  | coin -0.308R  | spread 0.34R | markets + 4/11
+   stop 1.5xATR  RR 1.5     94 trades  win  41%  avg -0.054R  t  -0.5  total    -5.0R  | coin -0.141R  | spread 0.23R | markets + 3/11
+   stop 1.5xATR  RR 2.0     94 trades  win  37%  avg -0.110R  t  -0.9  total   -10.3R  | coin -0.151R  | spread 0.23R | markets + 4/11
+   stop 1.5xATR  RR 3.0     94 trades  win  36%  avg -0.140R  t  -1.2  total   -13.2R  | coin -0.181R  | spread 0.23R | markets + 3/11
+   stop 2.0xATR  RR 1.5     94 trades  win  41%  avg -0.111R  t  -1.1  total   -10.5R  | coin -0.142R  | spread 0.17R | markets + 4/11
+   stop 2.0xATR  RR 2.0     94 trades  win  40%  avg -0.128R  t  -1.3  total   -12.1R  | coin -0.163R  | spread 0.17R | markets + 3/11
+   stop 2.0xATR  RR 3.0     94 trades  win  40%  avg -0.137R  t  -1.3  total   -12.8R  | coin -0.171R  | spread 0.17R | markets + 3/11
+
+== GOLD_SCALP (Gold Scalping / Liquidity)
+   stop 1.0xATR  RR 1.5   3909 trades  win  24%  avg -0.431R  t -25.9  total -1685.8R  | coin -0.430R  | spread 0.35R | markets + 1/11
+   stop 1.0xATR  RR 2.0   3909 trades  win  21%  avg -0.422R  t -22.8  total -1649.1R  | coin -0.414R  | spread 0.35R | markets + 1/11
+   stop 1.0xATR  RR 3.0   3909 trades  win  18%  avg -0.427R  t -20.1  total -1667.4R  | coin -0.405R  | spread 0.35R | markets + 1/11
+   stop 1.5xATR  RR 1.5   3909 trades  win  30%  avg -0.270R  t -15.8  total -1055.0R  | coin -0.261R  | spread 0.23R | markets + 1/11
+   stop 1.5xATR  RR 2.0   3909 trades  win  27%  avg -0.271R  t -14.4  total -1059.1R  | coin -0.253R  | spread 0.23R | markets + 1/11
+   stop 1.5xATR  RR 3.0   3909 trades  win  23%  avg -0.267R  t -12.2  total -1044.3R  | coin -0.249R  | spread 0.23R | markets + 1/11
+   stop 2.0xATR  RR 1.5   3909 trades  win  33%  avg -0.213R  t -12.7  total  -834.2R  | coin -0.199R  | spread 0.17R | markets + 1/11
+   stop 2.0xATR  RR 2.0   3909 trades  win  29%  avg -0.221R  t -12.0  total  -863.8R  | coin -0.207R  | spread 0.17R | markets + 1/11
+   stop 2.0xATR  RR 3.0   3909 trades  win  27%  avg -0.188R  t  -8.7  total  -735.3R  | coin -0.173R  | spread 0.17R | markets + 1/11
+
+== MS_PULLBACK (Market Structure course)
+   stop 1.0xATR  RR 1.5    473 trades  win  28%  avg -0.397R  t  -7.0  total  -187.7R  | coin -0.516R  | spread 0.37R | markets + 3/11
+   stop 1.0xATR  RR 2.0    473 trades  win  24%  avg -0.385R  t  -6.2  total  -181.9R  | coin -0.496R  | spread 0.37R | markets + 2/11
+   stop 1.0xATR  RR 3.0    473 trades  win  21%  avg -0.332R  t  -4.5  total  -157.2R  | coin -0.462R  | spread 0.37R | markets + 3/11
+   stop 1.5xATR  RR 1.5    473 trades  win  32%  avg -0.266R  t  -5.0  total  -125.6R  | coin -0.354R  | spread 0.25R | markets + 2/11
+   stop 1.5xATR  RR 2.0    473 trades  win  29%  avg -0.252R  t  -4.2  total  -119.3R  | coin -0.340R  | spread 0.25R | markets + 3/11
+   stop 1.5xATR  RR 3.0    473 trades  win  25%  avg -0.238R  t  -3.5  total  -112.8R  | coin -0.326R  | spread 0.25R | markets + 2/11
+   stop 2.0xATR  RR 1.5    473 trades  win  38%  avg -0.135R  t  -2.5  total   -63.7R  | coin -0.237R  | spread 0.19R | markets + 4/11
+   stop 2.0xATR  RR 2.0    473 trades  win  34%  avg -0.133R  t  -2.3  total   -62.9R  | coin -0.243R  | spread 0.19R | markets + 3/11
+   stop 2.0xATR  RR 3.0    473 trades  win  30%  avg -0.122R  t  -1.8  total   -57.5R  | coin -0.227R  | spread 0.19R | markets + 4/11
+
+== TJR (no SMT)
+   stop 1.0xATR  RR 1.5     88 trades  win  22%  avg -0.479R  t  -4.5  total   -42.2R  | coin -0.316R  | spread 0.25R | markets + 1/11
+   stop 1.0xATR  RR 2.0     88 trades  win  19%  avg -0.461R  t  -3.9  total   -40.6R  | coin -0.325R  | spread 0.25R | markets + 1/11
+   stop 1.0xATR  RR 3.0     88 trades  win  18%  avg -0.405R  t  -2.9  total   -35.7R  | coin -0.285R  | spread 0.25R | markets + 2/11
+   stop 1.5xATR  RR 1.5     88 trades  win  26%  avg -0.358R  t  -3.3  total   -31.5R  | coin -0.243R  | spread 0.17R | markets + 2/11
+   stop 1.5xATR  RR 2.0     88 trades  win  26%  avg -0.293R  t  -2.4  total   -25.8R  | coin -0.226R  | spread 0.17R | markets + 3/11
+   stop 1.5xATR  RR 3.0     88 trades  win  24%  avg -0.354R  t  -2.9  total   -31.2R  | coin -0.208R  | spread 0.17R | markets + 3/11
+   stop 2.0xATR  RR 1.5     88 trades  win  36%  avg -0.189R  t  -1.8  total   -16.7R  | coin -0.130R  | spread 0.13R | markets + 2/11
+   stop 2.0xATR  RR 2.0     88 trades  win  34%  avg -0.247R  t  -2.4  total   -21.7R  | coin -0.133R  | spread 0.13R | markets + 3/11
+   stop 2.0xATR  RR 3.0     88 trades  win  34%  avg -0.225R  t  -2.1  total   -19.8R  | coin -0.106R  | spread 0.13R | markets + 2/11
+
+== FC_RETEST5 (First Candle 5m retest)
+   stop 1.0xATR  RR 1.5   1310 trades  win  27%  avg -0.336R  t -11.1  total  -440.4R  | coin -0.284R  | spread 0.26R | markets + 2/11
+   stop 1.0xATR  RR 2.0   1310 trades  win  24%  avg -0.316R  t  -9.2  total  -413.9R  | coin -0.265R  | spread 0.26R | markets + 2/11
+   stop 1.0xATR  RR 3.0   1310 trades  win  21%  avg -0.305R  t  -7.8  total  -399.7R  | coin -0.254R  | spread 0.26R | markets + 2/11
+   stop 1.5xATR  RR 1.5   1310 trades  win  32%  avg -0.238R  t  -7.8  total  -311.7R  | coin -0.181R  | spread 0.18R | markets + 1/11
+   stop 1.5xATR  RR 2.0   1310 trades  win  30%  avg -0.232R  t  -7.0  total  -304.1R  | coin -0.180R  | spread 0.18R | markets + 1/11
+   stop 1.5xATR  RR 3.0   1310 trades  win  28%  avg -0.242R  t  -6.8  total  -317.0R  | coin -0.183R  | spread 0.18R | markets + 1/11
+   stop 2.0xATR  RR 1.5   1310 trades  win  36%  avg -0.194R  t  -6.8  total  -253.6R  | coin -0.141R  | spread 0.13R | markets + 1/11
+   stop 2.0xATR  RR 2.0   1310 trades  win  34%  avg -0.207R  t  -6.9  total  -270.9R  | coin -0.146R  | spread 0.13R | markets + 1/11
+   stop 2.0xATR  RR 3.0   1310 trades  win  33%  avg -0.193R  t  -6.0  total  -253.3R  | coin -0.142R  | spread 0.13R | markets + 1/11
+
+== FC_FVG15 (First Candle 15m + M5 gap)
+   stop 1.0xATR  RR 1.5   1369 trades  win  28%  avg -0.318R  t -11.0  total  -436.0R  | coin -0.258R  | spread 0.24R | markets + 0/11
+   stop 1.0xATR  RR 2.0   1369 trades  win  25%  avg -0.316R  t  -9.9  total  -432.5R  | coin -0.242R  | spread 0.24R | markets + 1/11
+   stop 1.0xATR  RR 3.0   1369 trades  win  23%  avg -0.304R  t  -8.5  total  -416.6R  | coin -0.230R  | spread 0.24R | markets + 1/11
+   stop 1.5xATR  RR 1.5   1369 trades  win  35%  avg -0.202R  t  -7.2  total  -276.7R  | coin -0.159R  | spread 0.16R | markets + 1/11
+   stop 1.5xATR  RR 2.0   1369 trades  win  34%  avg -0.209R  t  -7.0  total  -285.9R  | coin -0.163R  | spread 0.16R | markets + 1/11
+   stop 1.5xATR  RR 3.0   1369 trades  win  33%  avg -0.194R  t  -6.1  total  -266.0R  | coin -0.139R  | spread 0.16R | markets + 3/11
+   stop 2.0xATR  RR 1.5   1369 trades  win  39%  avg -0.172R  t  -6.8  total  -235.0R  | coin -0.134R  | spread 0.12R | markets + 2/11
+   stop 2.0xATR  RR 2.0   1369 trades  win  38%  avg -0.161R  t  -6.0  total  -220.0R  | coin -0.122R  | spread 0.12R | markets + 1/11
+   stop 2.0xATR  RR 3.0   1369 trades  win  38%  avg -0.147R  t  -5.2  total  -200.8R  | coin -0.108R  | spread 0.12R | markets + 1/11
+
+== FC_FVG5M1 (First Candle 5m + M1 gap)
+   stop 1.0xATR  RR 1.5    322 trades  win  28%  avg -0.313R  t  -5.0  total  -100.8R  | coin -0.307R  | spread 0.32R | markets + 2/11
+   stop 1.0xATR  RR 2.0    322 trades  win  23%  avg -0.336R  t  -4.9  total  -108.1R  | coin -0.327R  | spread 0.32R | markets + 1/11
+   stop 1.0xATR  RR 3.0    322 trades  win  19%  avg -0.323R  t  -4.0  total  -104.0R  | coin -0.309R  | spread 0.32R | markets + 2/11
+   stop 1.5xATR  RR 1.5    322 trades  win  30%  avg -0.255R  t  -4.1  total   -82.2R  | coin -0.238R  | spread 0.21R | markets + 2/11
+   stop 1.5xATR  RR 2.0    322 trades  win  28%  avg -0.246R  t  -3.6  total   -79.2R  | coin -0.225R  | spread 0.21R | markets + 1/11
+   stop 1.5xATR  RR 3.0    322 trades  win  25%  avg -0.256R  t  -3.3  total   -82.4R  | coin -0.204R  | spread 0.21R | markets + 1/11
+   stop 2.0xATR  RR 1.5    322 trades  win  37%  avg -0.154R  t  -2.5  total   -49.6R  | coin -0.184R  | spread 0.16R | markets + 2/11
+   stop 2.0xATR  RR 2.0    322 trades  win  34%  avg -0.151R  t  -2.3  total   -48.5R  | coin -0.167R  | spread 0.16R | markets + 2/11
+   stop 2.0xATR  RR 3.0    322 trades  win  31%  avg -0.160R  t  -2.2  total   -51.4R  | coin -0.196R  | spread 0.16R | markets + 2/11
+
+== FC_ORB30 (First Candle 30m break+retest)
+   stop 1.0xATR  RR 1.5    762 trades  win  29%  avg -0.283R  t  -7.0  total  -215.7R  | coin -0.264R  | spread 0.25R | markets + 1/11
+   stop 1.0xATR  RR 2.0    762 trades  win  26%  avg -0.276R  t  -6.2  total  -210.1R  | coin -0.260R  | spread 0.25R | markets + 1/11
+   stop 1.0xATR  RR 3.0    762 trades  win  23%  avg -0.296R  t  -6.0  total  -225.4R  | coin -0.249R  | spread 0.25R | markets + 3/11
+   stop 1.5xATR  RR 1.5    762 trades  win  35%  avg -0.196R  t  -5.1  total  -149.5R  | coin -0.189R  | spread 0.17R | markets + 2/11
+   stop 1.5xATR  RR 2.0    762 trades  win  33%  avg -0.190R  t  -4.6  total  -144.8R  | coin -0.164R  | spread 0.17R | markets + 2/11
+   stop 1.5xATR  RR 3.0    762 trades  win  32%  avg -0.177R  t  -4.0  total  -134.8R  | coin -0.156R  | spread 0.17R | markets + 2/11
+   stop 2.0xATR  RR 1.5    762 trades  win  40%  avg -0.135R  t  -3.8  total  -103.1R  | coin -0.129R  | spread 0.13R | markets + 3/11
+   stop 2.0xATR  RR 2.0    762 trades  win  39%  avg -0.134R  t  -3.7  total  -102.4R  | coin -0.120R  | spread 0.13R | markets + 3/11
+   stop 2.0xATR  RR 3.0    762 trades  win  38%  avg -0.131R  t  -3.4  total  -100.0R  | coin -0.123R  | spread 0.13R | markets + 2/11
+
+== best single market per rule (trend on; cherry-picked, so expect luck)
+   FC_FVG15 (First Candle 15m + M5 gap)       US100Cash  stop 2.0xATR RR 3.0: 128 trades avg +0.053R t +0.5
+   FC_FVG5M1 (First Candle 5m + M1 gap)       GOLD       stop 1.5xATR RR 1.5: 34 trades avg +0.582R t +2.9
+   FC_ORB30 (First Candle 30m break+retest)   GOLD       stop 1.0xATR RR 3.0: 82 trades avg +0.193R t +1.1
+   FC_RETEST5 (First Candle 5m retest)        GOLD       stop 1.5xATR RR 1.5: 129 trades avg +0.212R t +2.0
+   GOLD_SCALP (Gold Scalping / Liquidity)     US100Cash  stop 1.5xATR RR 1.5: 341 trades avg +0.223R t +3.4
+   MS_PULLBACK (Market Structure course)      US100Cash  stop 1.0xATR RR 2.0: 46 trades avg +0.332R t +1.5
+   SB_9AM (Silver Bullet, 9am NY)             BTCUSD     stop 1.5xATR RR 3.0: 20 trades avg -0.067R t -0.2
+
+== does the trend filter help? (all rules and settings pooled)
+   trend filter ON :  76005 trade-settings  avg -0.263R  coin -0.246R
+   trend filter OFF: 137826 trade-settings  avg -0.281R  coin -0.260R

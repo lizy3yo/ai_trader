@@ -1,0 +1,171 @@
+# Candlestick Patterns Dont Work Unless You Do This
+# duration 9.7 min
+
+[00:00] This is a candlestick, and if formed in a specific formation, it can tell you a story of what the market is planning to do next.
+[00:07] But what if I told you everything you know about candlestick patterns is a lot?
+[00:12] Hammers, dojis, engulfing candles, all of it.
+[00:15] None of this will work unless you pair it with this secret trick.
+[00:18] You see, most retail traders treat candlestick patterns like cheat codes.
+[00:22] They grab their little candlestick pattern mousepads that they bought on Amazon and blindly look at trades with the same chart pattern.
+[00:28] And while yes, candlestick patterns can be used for predicting price, a lot of people use them completely wrong.
+[00:34] They see a bullish engulfing candle, and they think, great, what a great time to buy.
+[00:38] But then, the price tanks.
+[00:40] But what if I told you there's a strategy you can execute in order to know when this was about to happen?
+[00:45] Every candle you see is one of these three types of candles.
+[00:49] Indecision candles, control shift candles, and strength candles.
+[00:52] Let's start with the most powerful one, the strength candle.
+[00:55] These candles have large bodies and small wicks.
+[00:58] This is a strength candle, and shows that buyers or sellers are in complete control at this time.
+[01:04] But this candle can get even stronger.
+[01:06] Oh my god.
+[01:08] If a strength candle is printed with a large body and no upper wick for a bullish candle,
+[01:13] this is an extremely strong candle, as it's showing that buyers had absolutely no resistance from sellers at this point.
+[01:20] It's the exact opposite for bearish candles.
+[01:22] If the candle has a large red body with no lower wick, that shows sellers had no resistance from buyers at this point.
+[01:29] Now, these candles are pretty rare in the market, but if seen, it shows extreme buyer or seller control.
+[01:35] But just like most things in life, size matters.
+[01:37] For example, you could get this strength candle in different sizes.
+[01:41] Here we have four examples, and all of these examples are strength candles with uninterrupted buying.
+[01:46] But the largest strength candle is the strongest, and the best indication that buyers are in control.
+[01:51] Even though candle number four is still a strength candle, it's a lot weaker indication than candle number one.
+[01:58] Large strength candles show massive buying.
+[02:00] Small strength candles show less aggressive buying.
+[02:02] But what happens when that control suddenly shifts?
+[02:05] That brings us to candle number two.
+[02:07] This candle shows who's losing the battle, and who's about to take over.
+[02:11] These are also called control shift, or reversal candle.
+[02:14] Candle wicks show rejected price action.
+[02:16] So if you have a large upper wick that shows buyers try to move the price up but got rejected,
+[02:21] and sellers took over and brought the price down.
+[02:24] These control shift candles have long wicks with small body.
+[02:27] For this candle, the body of the candle is pretty irrelevant.
+[02:30] It doesn't matter if the candle's green or red.
+[02:33] What tells you the real story is the wick.
+[02:35] So oftentimes, these candles can show reversal points.
+[02:38] With candles showing large lower wicks, we can expect price to move up.
+[02:42] If we see candles showing large upper wicks, we can expect price to move down.
+[02:46] Now, when no one's in charge, the candle looks very different.
+[02:50] That brings us to candle number three.
+[02:54] This candle means no one's in control.
+[02:56] An indecision candle looks like this.
+[02:59] They have wicks on both sides with small bodies.
+[03:01] They show equal effort from both buyers and sellers, but no real progress.
+[03:06] Now, there's a lot of different ways this can look.
+[03:08] It could look like this, this, this, or this.
+[03:11] All of these are indecision candles.
+[03:13] Main thing you have to remember is there's a small body with equal wicks on either side.
+[03:18] People often call these dojis, but these candles usually appear before major breakouts or reversals.
+[03:24] Because the market is trying to decide what it wants to do next,
+[03:27] but hasn't completely decided on which way it wants to go yet.
+[03:30] You should never trade purely based off these candles,
+[03:33] because this candle doesn't tell us who's in control.
+[03:36] But when paired with this next candle, that completely changes everything.
+[03:40] For example, if an indecision candle is printed,
+[03:43] but then directly after control shift candles printed,
+[03:46] this shows us that buyers have won in the indecision battle.
+[03:50] And we can wait for price to do a pullback to this indecision candle and enter here.
+[03:55] You can also use it as a clear reversal point.
+[03:57] For example, price drops strong down to this area of demand.
+[04:00] But right when it reaches it, some indecision candles showed up,
+[04:04] showing that price is hesitating.
+[04:06] And if paired with a strength candle, it can show buyers are starting to step in.
+[04:10] But all of this began with the indecision candle showing signs of slowing down the sellers.
+[04:15] So let's put all we've learned to the test and do a real live chart exam.
+[04:20] But before we get into that, let me show you something.
+[04:22] I found a new broker, TripleAFX.com.
+[04:25] And this is no ordinary broker.
+[04:28] They offer forex, stocks, and crypto.
+[04:30] Yes, a three for one.
+[04:32] So no matter what silly little thing you trade, they have it.
+[04:35] Best part is they have zero percent commissions.
+[04:38] Yes, you heard me right.
+[04:39] Zero percent commissions for all of your trades.
+[04:42] So unlike most brokers where you have to pay fees for every single trade you take,
+[04:47] I mean really sit down and think about it.
+[04:49] If you're taking hundreds of trades, those fees can really add up to where you're paying hundreds,
+[04:54] if not thousands of dollars.
+[04:56] On here, it's absolutely free.
+[04:58] Plus they're available in 176 different countries and fully regulated.
+[05:02] If you want to try them out, use the link in my description
+[05:05] and you will get unlimited zero percent commissions if you use my link.
+[05:09] You're welcome.
+[05:10] Now, let's take all three candle types and drop them into a real trading example.
+[05:14] So here we have some price action forming.
+[05:16] We started with a slight downtrend, but if you look closely,
+[05:19] something very interesting is happening.
+[05:21] During this downtrend, we got three indecision candles showing price is hesitating at this price
+[05:27] and doesn't know whether it wants to go up or down from here.
+[05:30] One key thing to note though, is that this red candle has a large lower width,
+[05:34] meaning sellers try to get the price lower, but buyers stepped in and brought the price back up,
+[05:39] which means buyers are showing interest at this price level.
+[05:43] After this, price prints a strength candle showing buyers are showing massive interest now.
+[05:47] So we can expect price to start heading upwards from here.
+[05:50] Price does exactly as we expect and does a sharp upwards move, printing multiple strength candles.
+[05:56] Another key thing to note, if you take a close look,
+[05:58] it took a while for sellers to get the price down to here.
+[06:01] But when the buyer stepped in, they erased all of that work that the sellers did within a couple of candles.
+[06:06] So in essence, it took sellers 22 candles to get down to this point,
+[06:10] while the buyers did the same amount of work within four candles.
+[06:14] So that's very important to understand.
+[06:17] So knowing that buyers are showing more strength,
+[06:19] we can expect the buyers to continue this control and keep moving the price upward,
+[06:24] which is exactly what happened.
+[06:25] Since price started a strong upwards move from this point,
+[06:28] we can call this area our area of demand.
+[06:31] We can mark this area of demand by marking the low of the candle that started that move to the high of that same candle.
+[06:38] This is our area of demand and shows buyers are starting to get interested once price reaches this area.
+[06:43] So we'll also keep that in mind for later.
+[06:46] The price ends up moving up a bit more and then this candle gets printed.
+[06:50] A red control shift candle with a large upper width.
+[06:53] This is saying buyers try to raise the price higher,
+[06:56] but sellers came in and brought the price back down,
+[06:59] showing sellers have control up here.
+[07:01] Directly after that, we have a red strength candle,
+[07:04] meaning sellers are confident at this price and are ready to bring the price back down,
+[07:08] which is exactly what happens.
+[07:10] Now that we have a strong move to the downside,
+[07:12] we can mark our area of supply.
+[07:14] To do this, we find the start of a strong move downwards
+[07:17] and mark the low to the high of the candle that started this move.
+[07:21] This is our area of supply and shows that sellers started to take control once price reaches this area.
+[07:27] So we'll also keep that in mind for later.
+[07:29] Price continues to move down a bit from here.
+[07:31] So now we have this setup and this chart is telling a very clear and interesting story.
+[07:36] First, look at the speed the buyers got the price up.
+[07:39] They got the price up extremely quick and within only a couple of candles.
+[07:43] While the sellers still got the price back down,
+[07:45] but the move is much slower and took them a lot of candles to get the price back down.
+[07:50] So right off the rip, we can see the buyers have more control during this time.
+[07:54] Another key thing to note, price has just hit our area of demand,
+[07:57] which like I said before, a massive amount of buyers stepped into this area before
+[08:02] and we can expect them to do the same thing here.
+[08:05] Another key point is while touching this area of demand,
+[08:07] a green control shift candle was printed,
+[08:10] meaning sellers try to drive the price down, be lower area of demand,
+[08:13] but just like before, buyers stepped in by the masses and took control and drove the price back up.
+[08:19] Not only that, but after this control shift candle was printed,
+[08:22] a green strength candle was printed directly after,
+[08:25] showing even more signs of buyer momentum.
+[08:28] So now it's pretty clear that buyers have complete control.
+[08:31] So now we have to take advantage of this and find a place to enter.
+[08:35] To do this, we're going to wait for price to come back down to our control shift candle,
+[08:39] which is exactly what happened.
+[08:40] Not only that, it printed another control shift candle,
+[08:44] which is another great sign.
+[08:45] We enter once price hits our control shift candles,
+[08:48] set our take profit at the area of supply where sellers started to take control,
+[08:52] then set our stop loss right below our original area of demand.
+[08:55] With this setup, there's no guessing.
+[08:57] We have analyzed the chart and found areas where buyers and sellers have complete control.
+[09:02] And just like that, price hits our take profit just like we expected.
+[09:05] But with all that said, there's a key thing you should understand.
+[09:09] You should never enter purely based on a candle.
+[09:11] For example, you shouldn't enter purely just because you see a green strength candle.
+[09:16] That will not work in the long run.
+[09:18] Instead, use these candles as like a book telling a story.
+[09:21] You need to find multiple correlations
+[09:23] and find areas where buyers and sellers show complete control based off their candlestick.
+[09:28] Once you find that, you can easily identify the zones where buyers are likely to win
+[09:33] and where sellers are likely to win.
+[09:35] Implement this in your trading
+[09:36] and you will instantly see your take profits getting hit way more often.

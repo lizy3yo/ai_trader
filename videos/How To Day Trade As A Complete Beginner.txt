@@ -1,0 +1,190 @@
+# How To Day Trade As A Complete Beginner
+# duration 10.4 min
+
+[00:00] This exact strategy is what I use on a day-to-day basis and has been back-tested thousands of times.
+[00:05] And every month that I tested it, it has been profitable in the long term.
+[00:09] The core of this strategy uses supply and demand.
+[00:12] Demand is the start of a strong move upwards.
+[00:14] Supply is the start of a strong move downwards.
+[00:17] The idea is pretty simple.
+[00:18] You want to buy from zones where institutional buying and selling is occurring.
+[00:22] You know, where the big bank boys are entering.
+[00:24] Now finding these levels is extremely easy.
+[00:27] You simply find the candle before the strong move and mark the low to the high of that specific candle.
+[00:33] You then wait for price to come back to that zone, enter your position, then proceed to make millions of dollars.
+[00:39] But there's a huge problem.
+[00:40] For example, if we look at this chart, there's an area of demand here, here, and here.
+[00:45] So, which one do we use?
+[00:47] Well, if you don't know the answer to that question, it could be the difference of you losing a trade and you winning one.
+[00:53] So, going back to our example, we had three different demand zones.
+[00:56] Zones 1 and 2 are fake demand zones, persuading traders to enter there.
+[01:01] When, in reality, they just become the liquidity and help move price to the real zone, zone 3, and that's where price actually reverses.
+[01:09] Now, you might be sitting there thinking, okay, cool.
+[01:11] So, you basically just want to pick the lowest zone and that's the one that has the highest probability of going up.
+[01:17] Well, yes, lower prices is usually a good thing when trading.
+[01:21] The lowest zone isn't always necessarily the best one.
+[01:24] For example, here on this chart, we have two zones.
+[01:27] If we waited for price to come to this lower zone, we would have never gotten into the trade.
+[01:31] Because price came down to the strong zone, zone 1, and it went upwards from here.
+[01:37] So, how do we decipher which zones to choose?
+[01:40] The answer?
+[01:41] Indusement.
+[01:44] If you go on Google and search the word inducement, you will find the definition, a thing that persuades or influences someone to do something.
+[01:52] If we find inducement on our chart, it will raise the probability of finding the strongest zone.
+[01:57] The easiest way to do that is by finding liquidity.
+[01:59] The simplest form of liquidity is just equal highs or equal lows.
+[02:04] Whenever there's equal lows like this, there will naturally be loads of stop losses below this level.
+[02:09] The market is programmed to take out these stop losses and then proceed to do the actual move and go up afterwards.
+[02:15] So, if we go to this example, we have two demand zones.
+[02:18] At zone 1, we see right before the strong upwards move, price consolidated and made equal highs and equal lows.
+[02:25] Meaning, there's tons of resting liquidity below this demand zone.
+[02:29] So, as price comes down to the zone, lots of traders will enter as they think this is a strong zone.
+[02:35] Then proceed to set their stop losses below these loads.
+[02:38] So, oftentimes, price will do a little upwards move from here, but then we'll want to proceed to take out liquidity.
+[02:44] And where better to do that other than these equal loads?
+[02:47] So, price will end up breaking this inducement zone and move to the real zone, zone number 2.
+[02:52] But, you may not always be lucky enough to get a clear example like this.
+[02:57] Sometimes, it'll be a little bit more tricky to identify the true zone.
+[03:00] Another way to find the strongest zone is by identifying breaks of structure.
+[03:05] So, in this example, zone 2 had so much strength that it broke the previous high.
+[03:10] Meaning, there's tons of buying power from this demand zone to give it strength to break the previous high.
+[03:15] So, we can identify this as a strong zone.
+[03:18] But, that would completely change if we had a scenario like this.
+[03:22] In this scenario, zone 2 actually didn't have enough strength to break the structure of the previous high.
+[03:28] And actually failed while doing so.
+[03:30] Well, zone 1 was the zone that actually had the institutional backing, giving it the power to break the previous high.
+[03:37] So, in this example, despite zone 1 being the higher demand zone,
+[03:41] zone 1 is actually the stronger zone and is the one we would choose to enter a trade.
+[03:46] The third trick in finding the true zone is fair value gaps.
+[03:49] A fair value gap is simply just a three-candle formation,
+[03:52] where price spikes up or down extremely fast and is untested by any wigs.
+[03:57] The fair value gap is just the zone where price is untested, so, right here.
+[04:02] Price will eventually want to test the zone again, then move back up afterwards.
+[04:06] So, knowing this, we can use it to our advantage.
+[04:09] For example, here we have two different demand zones.
+[04:12] So, again, we're forced to answer the age-old question.
+[04:15] Which zone do we choose?
+[04:16] If we look closely, there is a fair value gap formed right above zone 2.
+[04:21] And, like I said before, price is naturally attracted to fair value gaps and will want to go to them.
+[04:27] In order to do that, it would have to break through zone 1.
+[04:30] So, we can instantly remove the idea of zone 1 being a strong zone.
+[04:35] As price will naturally want to come to this fair value gap, and in order to do that, it has to break through zone 1.
+[04:41] So, now we have crafted a formula for finding powerful zones.
+[04:44] Finding inducement zones made with equal highs and equal lows to generate liquidity,
+[04:49] zones that have strength from breaking structure,
+[04:51] and finding inducement zones based off fair value gaps.
+[04:54] If we combine all of these tricks, we will raise the probability of finding the best possible setups.
+[05:00] So, let's put all we've learned to the test and do a real-life chart exam.
+[05:04] But before we get into that, let me show you something.
+[05:07] I found a new broker, TripleAFX.com, and this is no ordinary broker.
+[05:12] They offer forex, stocks, and crypto.
+[05:15] Yes, a 3-for-1.
+[05:16] So, no matter what silly little thing you trade, they have it.
+[05:19] Best part is, they have 0% commissions.
+[05:22] Yes, you heard me right, 0% commissions for all of your trades.
+[05:27] So, unlike most brokers where you have to pay fees for every single trade you take,
+[05:31] I mean, really sit down and think about it.
+[05:33] If you're taking hundreds of trades, those fees can really add up to where you're paying hundreds,
+[05:38] if not thousands of dollars.
+[05:40] On here, it's absolutely free.
+[05:42] Plus, they're available in 176 different countries and fully regulated.
+[05:47] If you want to try them out, use the link in my description
+[05:49] and you will get unlimited 0% commissions if you use my link.
+[05:53] You're welcome.
+[05:54] Now, this strategy will work for all timeframes,
+[05:57] but I personally like to use it for the one hour or daily timeframe,
+[06:01] as those supply and demand zones tend to hold the strongest.
+[06:04] Here in this example, we have a clear uptrend with price making higher highs and higher lows.
+[06:08] So, since we're in an uptrend, we only look for areas of demand.
+[06:12] To find our areas of demand, we need to find the start of moves with strong impulses.
+[06:17] So, there's an area of demand here, here, and here.
+[06:20] So, we now have all of our potential demand zones, but not all of them are valid.
+[06:25] If you were trading this chart, which one would you choose?
+[06:28] Would it be zone 1, 2, or 3?
+[06:30] Now, right away, we can remove zone 1.
+[06:33] The reason being is there's a fair value gap right above zone 2.
+[06:37] And like I said before, price will naturally want to come to this fair value gap.
+[06:41] And in order to do that, it'll have to break through zone 1.
+[06:44] So, we can instantly remove this as an option.
+[06:47] That leaves us with two zones to choose from.
+[06:49] Now, which one do you think we should trade from?
+[06:51] You may be thinking it's zone 3.
+[06:53] Considering what I just said, there's also a fair value gap down here,
+[06:57] meaning price would have to break through zone 2 in order to get to that.
+[07:01] But if we look closely at our chart, something interesting is happening.
+[07:04] As you can see, our previous high is marked out right here.
+[07:07] And if we look closely, zone 3 didn't add the strength to break this high.
+[07:12] The zone that did end up breaking this high was zone 2,
+[07:15] meaning zone 2 is actually our stronger zone.
+[07:18] We then proceed to wait for price to come to the zone,
+[07:21] enter as soon as it does,
+[07:23] put your stop loss below the demand zone and set your take profit at the recent high.
+[07:28] Let the trade play out and zone 2 was indeed our strongest zone.
+[07:32] Here's another example.
+[07:33] Here we have the start of a reversal to the downside.
+[07:35] So, this time we'll look for short trades and areas of supply.
+[07:39] Now, while looking at this chart, I immediately see two areas of supply.
+[07:44] One right here and one right here.
+[07:46] Which one should we use?
+[07:47] Well, both of these zones broke the previous structure.
+[07:50] So, both of them passed that test.
+[07:52] Zone 2, before creating its strong downwards move, made these equal highs.
+[07:57] And, like I said before, whenever there's consolidation or equal highs,
+[08:01] that will create liquidity above these equal highs.
+[08:04] As traders will set their stop losses above them,
+[08:07] and price will naturally want to take out these equal highs.
+[08:11] Also, there's a fair value gap above by zone 1.
+[08:14] So, that's a whole nother reason on why not to use zone 2.
+[08:18] So, we choose zone 1.
+[08:20] We see what price does.
+[08:21] It hesitates at zone 2, because all these traders think this is the correct zone.
+[08:26] But, for the reasons I mentioned before, we know it's an inducement zone.
+[08:30] Price then proceeds to break all these equal highs,
+[08:33] grab all of this liquidity,
+[08:34] we enter a short trade,
+[08:36] set our stop loss above the area of supply,
+[08:38] set our take profit at the lows,
+[08:40] and get a beautiful winning trade.
+[08:42] Let's do one last final example.
+[08:44] Here we have a downtrend.
+[08:46] Since we're in a downtrend, we'll look for areas of supply.
+[08:48] Right when I look at this, I see an area of supply right here,
+[08:51] here, here, and here.
+[08:53] So, we have a total of 4 areas of supply.
+[08:56] But, which one do we choose?
+[08:58] All of them created a break of structure,
+[09:00] so we're good in that regard.
+[09:01] When first looking at this, I see something very interesting.
+[09:04] We see equal highs at this area of supply,
+[09:06] so we can instantly remove zone 1.
+[09:09] As price will want to naturally take out this easy liquidity at these equal highs,
+[09:13] and in order to do that, it has to break through zone 1.
+[09:16] Zone 2 is an inducement zone.
+[09:18] Lots of traders will enter here thinking this is the correct zone.
+[09:22] But, like I said before, there's equal highs here.
+[09:24] And since this is an inducement zone,
+[09:26] it'll add even more liquidity.
+[09:28] So, we'll take out zone 2.
+[09:30] That leaves us with 2 zones.
+[09:32] Which one do you think it is?
+[09:33] If you guessed zone 3, you would be absolutely wrong.
+[09:36] As again, there are equal highs here,
+[09:39] creating natural liquidity,
+[09:40] making zone 3 an inducement zone.
+[09:42] So now we know zone 4 is the real zone.
+[09:45] Let's see what price does.
+[09:47] It breaks through zone 1 instantly.
+[09:49] Coming to zone 2, the inducement zone hesitates,
+[09:52] then proceeds to grab all the liquidity,
+[09:54] giving it fuel to head higher.
+[09:56] It then goes to zone 3,
+[09:58] grabs even more liquidity,
+[09:59] then moves to the real zone, zone 4.
+[10:02] We enter a short trade,
+[10:03] set our stop loss above the supply zone,
+[10:05] set our take profit at the low.
+[10:07] Watch the trade play out,
+[10:09] and we get another winning trade.
+[10:10] Liquidity breaks the structure in fair value gaps.
+[10:14] Implement this in your trading,
+[10:15] and watch your trading balance grow.

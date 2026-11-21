@@ -1,0 +1,37 @@
+# RESEARCH base config for USDCAD (FX round, 2026-11-14). Not for live trading.
+# Fixed 1% risk on $100k, real XM costs (data/usdcad_econ.json exported 2026-11-14).
+# Spread floor = 1.3x median recorded M1 spread, last 30 days (real tick median is lower).
+symbol: "USDCAD"
+magic: 999104
+capital:
+  allocated: 100000.0
+  hard_max: 100000.0
+risk:
+  base_risk_pct: 1.0
+  max_risk_pct: 1.0
+  step_up_pct: 0.0
+  step_up_after_wins: 3
+  drop_to_base_on_loss: true
+  daily_loss_limit: 100000.0
+  close_positions_on_limit: true
+  max_open_positions: 1
+  max_spread_points: 36      # = 3.6 pips
+  min_equity_stop: 100.0
+strategy:
+  name: "trend_donchian"
+  timeframe: "H1"
+session:
+  trade_start: "00:00"
+  trade_end: "23:59"
+  friday_close: "23:59"
+  weekends: false
+backtest:
+  spread_points: 36      # = 3.6 pips
+  use_bar_spread: true
+  spread_ref_price: 1.42045
+  commission_per_lot: 0.0
+  swap_long_points: 2.26   # $1.58 / $-7.03 per lot per night
+  swap_short_points: -10.03
+  swap_triple_weekday: 2
+  swap_ref_price: 1.42045
+  swap_every_day: false

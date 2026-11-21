@@ -38,9 +38,9 @@ capital:
   hard_max: 500.0
 
 risk:
-  base_risk_pct: 5.0
-  max_risk_pct: 10.0
-  step_up_pct: 1.0
+  base_risk_pct: 2.0      # 2% per trade (2026-11-18: Monte Carlo, 5-10% = 22-96% chance of a 50% drawdown)
+  max_risk_pct: 2.0       # no step-up: flat 2%
+  step_up_pct: 0.0        # step-up disabled
   step_up_after_wins: 3
   drop_to_base_on_loss: true
   daily_loss_limit: 200.0

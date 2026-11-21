@@ -1,0 +1,5 @@
+FINAL EXAM lm_meanrev EURUSD H1  window 2023-08-17 17:00:00 -> 2026-11-06 22:00:00
+  trades 18  avgR +0.086  t +0.63  PF 1.451  posM 62.0%  maxDD 2565  swap -319
+  random entries on the same window: mean -0.111, 95th pct +0.003, p_random 0.033
+  VERDICT: PASS
+PROTOCOL VERDICT: FAIL (t +0.63 < 2.0 required by results/FX_SEARCH_PROTOCOL.md; tool's PASS checks only avgR and p_random)

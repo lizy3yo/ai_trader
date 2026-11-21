@@ -1,0 +1,106 @@
+# The Only Liquidity Guide Youll EVER NEED
+# duration 7.9 min
+
+[00:01] The algorithm I started focusing on the algorithms a very long time ago
+[00:07] They're written by a programmer and they have to be written to go somewhere
+[00:11] Okay, where are they written to go these technical areas that we're putting out those algorithms are going to that as sure as we're having
+[00:17] This conversation. There's no doubt. They want to shake out the longs and they want to get people short
+[00:23] But what are the smart people do that are on the bottom of these algorithms that are scooping this stuff up
+[00:28] They're feeding into these people. That's what algorithms say
+[00:31] So I'm able to take advantage of what they've given me and keep printing a money man. That's what we do and
+[00:38] We do it every day
+[00:40] hundreds of times
+[00:43] Did I spend too much time on that intro
+[00:46] Probably hedge funds spend around on average
+[00:50] $90,000 on training per analyst and training them on basic trading psychology
+[00:55] And once you realize how they look at the market and more specifically what they look for you will instantly see your trading portfolio
+[01:03] Start to grow alongside with them. But what do they look for? You see for every winner in the market
+[01:08] There's a loser and for every loser in the market. There's a winner
+[01:12] It's basically a 1v1 on rust and call of duty
+[01:15] But just on a bigger scale and if your trading strategy doesn't take advantage of you profiting from the loser
+[01:21] It's probably not a good strategy
+[01:24] So what is a strategy that takes advantage of you profiting from the people that are wrong?
+[01:30] Price is rising creating higher highs and higher lows time and time again
+[01:35] But what happens when that narrative suddenly shifts lows get broken?
+[01:40] The majority of traders would now see this break as the start of a structure shift meaning the majority of traders would see this move
+[01:47] As a break of structure in the start of a reversal to the downside
+[01:51] And they would now expect to see price continue this downwards momentum and keep heading lower, but they're wrong
+[01:58] But how can you identify this happening before it even happens in order to understand this technique?
+[02:04] We first need to understand consolidating markets
+[02:07] Consolidation explained simply is just sideways price movement where price just stays in a range moving sideways without really any
+[02:15] Volatile moves now the majority of people would tell you not to trade in consolidating markets
+[02:20] Hell, I even made a video on how to avoid consolidating markets
+[02:24] But the more I've learned as a trader the more I've realized consolidating markets present the most opportunity
+[02:30] The reasoning behind that is liquidity to understand liquidity
+[02:34] You can just think of it as areas with large open orders in the market
+[02:38] It's basically just an area where there are a lot of stop losses and buy orders or in other words lots of money
+[02:44] Whenever you have consolidating sideways price action
+[02:47] It makes the liquidity points very very obvious
+[02:51] There will naturally be a lot of stop losses right here for people entering long trades
+[02:56] And there will naturally be a lot of stop losses right here for people entering short trades
+[03:01] That's just to give it now one of the greatest lessons
+[03:03] I've learned as a trader is in order to be successful at trading
+[03:07] You need to be entering where most people are exiting that is because of this simple little trick if price breaks these equal highs
+[03:15] That means a lot of people will now see this as the start of an uptrend and will enter a long trade here
+[03:21] So they will most likely enter in a position like this placing their take profit and putting their stop loss either here or here
+[03:28] If price does a fake out
+[03:30] It'll hit all these trader stop losses that just entered for a long opportunity and when it hits these traders stop losses
+[03:36] It'll give price fuel to keep heading lower
+[03:39] So in essence stop losses make the market move
+[03:43] So when trading you basically want to try to trap buyers or sellers and use their stop losses as fuel to drive price in the direction
+[03:52] You are trading the markets algorithm will naturally be drawn to highs and lows of this range because it's targeting liquidity
+[03:59] It's targeting orders. It's targeting money and when price targets these highs and lows
+[04:04] This is where price will most likely reverse because of what I just taught you
+[04:08] So if price ever breaks equal highs
+[04:11] You should be looking to short if price ever breaks equal lows
+[04:14] You should be looking to enter long one of my favorite quotes in trading is from the legendary David Paul
+[04:20] And then you write down a piece of paper where you're going to buy and where you're going to put your stop loss
+[04:24] Don't buy it but put an order in
+[04:28] To buy it at where you're going to put your stop loss and then just watch how many times the market goes to your order
+[04:34] You should be putting your entry where others are putting their stop loss
+[04:38] If you do that, you will instantly see how often it works because you are taking advantage of the losers in the market
+[04:45] Just like the algorithm is trying to do to prove my point even more. Here's a chart
+[04:49] You can see the market was trending making higher highs and higher lows
+[04:53] Then all of a sudden it dumps then price starts to consolidate with sideways price movement
+[04:59] This sideways price movement is the market trying to say this area is fair value for this particular asset at this very moment
+[05:07] So what we do is we mark the highs and lows of this range
+[05:11] Now the algorithm is going to try to push price outside this range to trigger stop losses and create liquidity
+[05:19] So what you do is pretty simple when price breaks this range, you will look to trade in the opposite direction
+[05:25] So price breaks this upper end of the range
+[05:27] Now the thing behind this is simple as stated before the market targets liquidity
+[05:31] There are two obvious points of liquidity for the market to target next one right here
+[05:37] And one right here
+[05:38] Now since the market is consolidating here
+[05:40] It is way more likely that the algorithm will target the closer liquidity because it's a lot easier to get to
+[05:47] And on top of that by the market consolidating here
+[05:49] It's saying this range is fair value at the moment for this specific asset
+[05:54] So that's another reason why this bottom liquidity point is more likely to be targeted
+[05:59] So once price breaks this upper end of liquidity you enter a short target
+[06:03] The next liquidity point makes some easy profits
+[06:05] But wait, we're not done
+[06:07] Price broke this lower liquidity point
+[06:09] So now we can target the upper liquidity point
+[06:11] We enter a long, set or take profit at the upper liquidity, easy profits
+[06:16] But wait, we're still not done
+[06:17] Price broke this upper liquidity point
+[06:19] We enter a short targeting the lower liquidity, easy profits
+[06:23] But wait, we're still not done
+[06:25] Price broke this lower liquidity
+[06:26] We target the higher liquidity
+[06:28] Price hits it, easy profits
+[06:30] But wait, we're still not done
+[06:33] Price broke this upper liquidity
+[06:34] we target the lower liquidity, easy profits. That's the power of this strategy. The market will
+[06:40] always target liquidity, and with consolidating price movement, it makes it very obvious I'm
+[06:45] where that liquidity is. Now sure, just because price breaks outside of a range, that doesn't
+[06:51] necessarily mean it will always reverse and target liquidity in the opposite direction. Sometimes it
+[06:57] breaks and just keeps heading in the same original direction. So I'm not saying by any means
+[07:02] liquidity should be your one and only signal to enter a trade. But what I am saying though,
+[07:08] is that your strategy should incorporate liquidity somehow. Because like I said before,
+[07:13] you need to take advantage of the losers in the market to make money in the market. So to do that,
+[07:19] incorporate liquidity. You can pair it with supply and demand, order flow, fair value gaps,
+[07:24] indicators, whatever. But the algorithm is literally programmed to make the market move,
+[07:30] and the best way to do that is to target liquidity and stop losses. So next time you look at your
+[07:36] chart, think of the obvious place of where you'd place your stop loss if you entered into the trade
+[07:42] right now. And instead of placing your stop loss there, place your entry there
+[07:46] instead. And just look how often it works out in your favor.

@@ -1,0 +1,49 @@
+[config] WARNING: daily_loss_limit $200 is 40% of allocated capital. That allows losing the account in a few bad days. Consider 5-10% ($25-50).
+[mt5] connected: account 316249993 (DEMO) | balance 294.44 USD | equity 294.44 | leverage 1:100
+economics => data\gbpusd_econ.json
+M15: 99999 bars 2022-11-01 11:30:00 -> 2026-11-13 18:00:00  => data\gbpusd_m15.csv
+M30: 99999 bars 2018-10-24 22:30:00 -> 2026-11-13 17:30:00  => data\gbpusd_m30.csv
+H1: 99999 bars 2010-10-01 05:00:00 -> 2026-11-13 17:00:00  => data\gbpusd_h1.csv
+H4: 44858 bars 1993-05-12 00:00:00 -> 2026-11-13 12:00:00  => data\gbpusd_h4.csv
+D1: 8745 bars 1993-05-12 00:00:00 -> 2026-11-12 00:00:00  => data\gbpusd_d1.csv
+[config] WARNING: daily_loss_limit $200 is 40% of allocated capital. That allows losing the account in a few bad days. Consider 5-10% ($25-50).
+[mt5] connected: account 316249993 (DEMO) | balance 294.44 USD | equity 294.44 | leverage 1:100
+economics => data\usdchf_econ.json
+M15: 99999 bars 2022-11-01 10:15:00 -> 2026-11-13 18:00:00  => data\usdchf_m15.csv
+M30: 99999 bars 2018-10-24 22:00:00 -> 2026-11-13 17:30:00  => data\usdchf_m30.csv
+H1: 99999 bars 2010-10-01 12:00:00 -> 2026-11-13 17:00:00  => data\usdchf_h1.csv
+H4: 50509 bars 1971-01-04 00:00:00 -> 2026-11-13 12:00:00  => data\usdchf_h4.csv
+D1: 14397 bars 1971-01-04 00:00:00 -> 2026-11-12 00:00:00  => data\usdchf_d1.csv
+[config] WARNING: daily_loss_limit $200 is 40% of allocated capital. That allows losing the account in a few bad days. Consider 5-10% ($25-50).
+[mt5] connected: account 316249993 (DEMO) | balance 294.44 USD | equity 294.44 | leverage 1:100
+economics => data\usdcad_econ.json
+M15: 99999 bars 2022-11-01 10:30:00 -> 2026-11-13 18:00:00  => data\usdcad_m15.csv
+M30: 99999 bars 2018-10-24 22:30:00 -> 2026-11-13 17:30:00  => data\usdcad_m30.csv
+H1: 99999 bars 2010-10-01 19:00:00 -> 2026-11-13 17:00:00  => data\usdcad_h1.csv
+H4: 44870 bars 1993-04-28 00:00:00 -> 2026-11-13 12:00:00  => data\usdcad_h4.csv
+D1: 8757 bars 1993-04-28 00:00:00 -> 2026-11-12 00:00:00  => data\usdcad_d1.csv
+[config] WARNING: daily_loss_limit $200 is 40% of allocated capital. That allows losing the account in a few bad days. Consider 5-10% ($25-50).
+[mt5] connected: account 316249993 (DEMO) | balance 294.44 USD | equity 294.44 | leverage 1:100
+economics => data\audusd_econ.json
+M15: 99999 bars 2022-11-01 12:00:00 -> 2026-11-13 18:00:00  => data\audusd_m15.csv
+M30: 99999 bars 2018-10-24 22:30:00 -> 2026-11-13 17:30:00  => data\audusd_m30.csv
+H1: 99999 bars 2010-10-01 15:00:00 -> 2026-11-13 17:00:00  => data\audusd_h1.csv
+H4: 44857 bars 1993-04-27 00:00:00 -> 2026-11-13 12:00:00  => data\audusd_h4.csv
+D1: 8754 bars 1993-04-27 00:00:00 -> 2026-11-12 00:00:00  => data\audusd_d1.csv
+[config] WARNING: daily_loss_limit $200 is 40% of allocated capital. That allows losing the account in a few bad days. Consider 5-10% ($25-50).
+[mt5] connected: account 316249993 (DEMO) | balance 294.44 USD | equity 294.44 | leverage 1:100
+economics => data\nzdusd_econ.json
+M15: 99999 bars 2022-11-01 04:15:00 -> 2026-11-13 18:00:00  => data\nzdusd_m15.csv
+M30: 99999 bars 2018-10-24 20:00:00 -> 2026-11-13 17:30:00  => data\nzdusd_m30.csv
+H1: 99999 bars 2010-09-30 21:00:00 -> 2026-11-13 17:00:00  => data\nzdusd_h1.csv
+H4: 43366 bars 1994-02-01 00:00:00 -> 2026-11-13 12:00:00  => data\nzdusd_h4.csv
+D1: 8560 bars 1994-02-01 00:00:00 -> 2026-11-12 00:00:00  => data\nzdusd_d1.csv
+[config] WARNING: daily_loss_limit $200 is 40% of allocated capital. That allows losing the account in a few bad days. Consider 5-10% ($25-50).
+[mt5] connected: account 316249993 (DEMO) | balance 294.44 USD | equity 294.44 | leverage 1:100
+economics => data\usdjpy_econ.json
+M15: 99999 bars 2022-11-01 11:00:00 -> 2026-11-13 18:00:00  => data\usdjpy_m15.csv
+M30: 99999 bars 2018-10-24 22:30:00 -> 2026-11-13 17:30:00  => data\usdjpy_m30.csv
+[config] WARNING: daily_loss_limit $200 is 40% of allocated capital. That allows losing the account in a few bad days. Consider 5-10% ($25-50).
+[mt5] connected: account 316249993 (DEMO) | balance 294.44 USD | equity 294.44 | leverage 1:100
+economics => data\eurusd_econ.json
+H4: 50537 bars 1971-01-04 00:00:00 -> 2026-11-13 12:00:00  => data\eurusd_h4.csv

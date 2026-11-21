@@ -1,0 +1,657 @@
+# My UPDATED Day Trading Strategy 2026.mp4
+# duration 58.7 min
+
+[00:00] what's up guys this is my updated strategy video i have made over seven hundred thousand dollars
+[00:05] from this strategy alone from this year so i decided i haven't made one of these in a while
+[00:11] might as well go over my exact strategy step by step bar for bar and back test it with you guys
+[00:16] so you guys can understand it completely first what i want to do is before we get on the charts
+[00:21] show you guys proof so this here is trade zella as we can see this was from january 1st of 2026
+[00:28] to june 1st of 2026 um in the month of january i made around 41 000 in the month of february i made
+[00:36] 148 000 in the month of march i made 293 000 it actually could have been a lot more had i not
+[00:46] upped the risk at the end i was doing really well at the start of this month but
+[00:50] and then in april made around 230 000 and then finally this was last month i didn't do the best
+[00:59] last month uh but i made around 34 000 and i know what you guys are saying you guys are probably
+[01:03] saying oh well trade zella trade zella you can manually input trades well this is actually
+[01:09] directly connected to my broker so whenever i take a trade it automatically gets uploaded
+[01:14] to trade zella but i can go ahead and go on here and show you guys on this account boom
+[01:21] this is a live account as you guys can see down here okay and if we see this year i've made
+[01:30] eight hundred seventy four thousand seven hundred and eighty two dollars and you're probably saying
+[01:34] well oh those numbers are different than what was on trade zella well that's right because on trade
+[01:39] zella it subtracts the fees and the swaps so if you subtract the fees from the broker and you
+[01:45] subtract the swap then you get the exact same amount that i have made on trade zella so again
+[01:52] literally every single one of these trades are directly uploaded to trade zella trade zella is just
+[01:58] the journaling platform that helps me see it in a little bit of a cleaner way and it also helps me
+[02:02] see my win rate and my average risk to reward which as we can see here if we look at my overall
+[02:09] win rate and my average risk to reward my daily win rate is around 64 percent or 64.29 percent and
+[02:15] my average risk to reward on a trade is a one two three point three which is pretty good so pretty
+[02:21] much every single winning trade i'm making on average 22 000 and every single losing trade
+[02:26] i'm losing around sixteen thousand dollars and actually this win rate should be a little bit
+[02:32] higher um because some of the break-even trades i'll show you guys the most recent one
+[02:39] this trade got stopped out at break-even but sometimes break-even trades end up being a
+[02:45] loss so it counts it as a loss because again i didn't lose or i did lose 780 bucks on this
+[02:52] but this was technically me getting stopped out at break-even you know you take this
+[02:57] plus the fee you're getting a negative one uh one thousand one hundred eighty dollars in pnl so it
+[03:03] counts it as a loss so my win rate is actually a little bit higher than what it says on here
+[03:10] the risk to reward is pretty on on on target but as we can see this year i've been trading
+[03:16] incredible um i haven't had a single losing month oops that goes into june but i haven't
+[03:23] had a single losing month i have had some months where you know it's been a little bit rickety
+[03:28] you know like in january i only made 41 000 in february i did good march i did good april
+[03:35] i did good and then this past month of may i didn't um didn't trade the best it was kind
+[03:39] of back and forth i honestly thought i was going to end the month red but i'm still yet to
+[03:44] have a red month this year so with all of that being said i'm going to explain to you guys
+[03:49] the strategy that i use throughout trading this entire year and this is pretty much pretty
+[03:55] similar to what i've been trading um historically it's using all of the same concepts but
+[04:03] i do think that there's a couple tweaks that i should let you guys know about um that has
+[04:10] just made my strategy in my opinion safer more efficient and has helped me actually take less
+[04:16] trades i know you guys are probably thinking we don't want to take less trades we want to take
+[04:21] more trades and that's actually not what you guys want to do um in fact if you guys end up taking
+[04:28] less trades uh it just means that you're protecting yourself from more losses i'm sure a lot of you
+[04:33] guys have probably taken a lot of losses in trading and you guys realize that the more you
+[04:38] trade the more you lose so strategy i'm going to break down essentially what our trading strategy
+[04:44] is supposed to be um before we get into actually breaking everything down step by step because i think
+[04:50] that's super important so first of all we need to break down what is trading like what is trading
+[04:55] supposed to be and in my head trading is supposed to be getting onto the markets every single day
+[05:02] over a long period of time and accurately predicting where price wants to go with a high
+[05:06] probability on a daily basis so let's break that down if we get into the markets and we're able
+[05:13] to accurately predict where this little price movement wants to go with a high probability
+[05:20] on a daily basis we are going to end up making money now what does our strategy help us do
+[05:26] does our strategy help us predict where price wants to go yes to an extent but what does our
+[05:32] strategy actually help us most in it helps us not take low probability trade it's because
+[05:39] there's a trade to be taken every single second i could say hey i want to buy this right now and
+[05:43] then price could go down and then boom i lost that trade technically there's an opportunity to trade
+[05:49] from 9 30 a.m in the morning eastern time all the way until five until market closes
+[05:54] so what does the strategy actually help us do it helps us not to take trades and it helps us
+[06:00] give us i guess you could say signals of when we are actually going to get a high probability
+[06:07] trade now you're probably saying well how do we know it's a high probability trade well
+[06:12] we collect data so that's exactly why i showed you guys this at the beginning of the video because
+[06:18] i have data backing my strategy so i have proven that over just from this year up until now
+[06:27] that my strategy when i take the trades following my step-by-step strategy it gives me around a
+[06:33] little bit over a 64 percent win rate and when i win i'm making around one to one point three three
+[06:40] risk to reward ratio meaning my wins are going to be bigger than my losses and also meaning
+[06:45] i'm going to win more than i lose so imagine trading is like a coin flip okay so we have a coin
+[06:53] and you know obviously the coin is either going to land on heads or tails you're going to have
+[06:57] pretty much a 50-50 chance of whether it's going to land on heads or tails that's what
+[07:01] trading is without a strategy if you're trading without a strategy you're pretty much just taking
+[07:06] a guess of hey i think price is going to go up or price is going to go down you have no edge
+[07:11] you have no probability you have no data backing whether or not this is actually going to be the
+[07:15] case but when we have a strategy we have a coin that is weighted on our side doesn't mean we
+[07:22] are going to win every single time no of course not because anybody that says they have a 100
+[07:27] percent win rate strategy is just straight up lying to you but what we do know is when i execute on
+[07:34] this strategy and when i follow my strategy to a t i know that probability is on my side meaning i'm
+[07:40] going to win more than i lose and when i do win i'm going to make more money than when i do lose
+[07:47] so i win more than when i lose and i make more money when i win than when i lose so those are
+[07:53] two probabilities that i'm personally going to want to take every single time i see my strategy
+[07:58] present itself so when i see my strategy present itself you guys are probably saying you know
+[08:04] obviously psychology plays a lot into this where people are like oh man like how do you have the
+[08:12] confidence to take a trade the confidence is in the data so if you guys haven't connected either
+[08:18] your demo account to some sort of trading platform and you don't even have to use you don't even have
+[08:23] to use tradezella the tradezella just does it for you it just connects to the broker and then every
+[08:27] time you take a trade it just boom syncs it up and gives you spits out this data for you
+[08:31] but you guys can use a spreadsheet if your broker offers it awesome then you guys can look
+[08:37] at that but you need to be collecting data on your strategy because if you guys aren't collecting
+[08:42] data then your strategy very well could be like a 30 win rate with a zero one two zero point five
+[08:50] risk to reward ratio and that means well one you suck at trading and two why are you using
+[08:58] that strategy because the data isn't backing it you're you're going to lose more than you win
+[09:02] and when you lose you're losing more money than when you when you win the trade so obviously
+[09:07] you're not going to be profitable long term so we need to understand all of these things before
+[09:13] actually establishing our strategy now for me i've already established this and i kind of did the
+[09:19] dirty work for you guys but if you guys watch this video i by all means i don't want you guys
+[09:24] to watch this video and just say like yeah tjr strategy he already back tested it for me so
+[09:29] it's going to work for me you know i mean i did do the dirty work and i've been doing this for
+[09:35] a really long time but i highly recommend you guys do your own due diligence and just
+[09:42] back test whatever strategy you guys are planning on using and finding the actual data behind it
+[09:49] whether you guys are putting it into a spreadsheet whatever you guys need to do to know for a fact
+[09:55] that the math is going to end up over a long period of time you are going to be green right
+[10:01] because if if we just say oh yeah i found this strategy online and i watch this youtube video and
+[10:08] this youtube video in the thumbnail it says like 80 win rate and then you just like blindly follow
+[10:13] it but then you go back and you look at the stats and then you see oh damn when i follow
+[10:17] this strategy i end up losing more than i win and my win rate sucks and my risk to reward
+[10:23] sucks then obviously you shouldn't be trading that strategy so i wanted to clarify all of
+[10:28] that before we get into this because i think a lot of people will get one like just a little bit
+[10:37] discouraged because they'll take a couple trades learning this new strategy that they learned
+[10:43] online from a youtube video and they just are blindly following it because they see this
+[10:49] person is making x amount of dollars or is like doing great for themselves and then they're just
+[10:54] like oh yeah this should work for me but if it doesn't work for you then you need to find a
+[10:58] strategy that actually does work for you so again in this video i'm going to be going over
+[11:05] my strategy which works for me but it might not work for you i mean granted i have the data
+[11:11] backing that my strategy works for me and if you guys follow it to a tee which i do for the most
+[11:17] part you guys should be able to get similar results but you guys should do your own due
+[11:23] diligence and back test this and actually like upload all of that information to some sort of
+[11:28] tracker some sort of spreadsheet for you guys to be able to see the data yourself and then
+[11:33] that leads me into the last thing that i want to go over before we actually start talking about
+[11:37] the strategy is a lot of people deal with psychological issues this video isn't about
+[11:41] psychology but this is something that i will say about trading psychology a lot of people have fear
+[11:48] in the markets and then a lot of people people will lack confidence in the markets
+[11:52] the only way to remove that fear and the only way to actually gain confidence in the markets
+[11:58] it's not by watching a youtube video like this it's by actually practicing and getting those
+[12:03] shots or getting those repetitions up yourself so obviously i have the confidence to take the trades
+[12:09] that i do not only because i have the data backing it but also because i've been doing
+[12:16] this for a long time and i've taken these trades so many times to the point where i know over a
+[12:21] long period of time i'm going to make money in the market but if you guys just watch a youtube video
+[12:28] and say okay tjr told me this is a fact but you guys haven't gotten any reps in and then you
+[12:33] guys immediately start risking your own money you guys are probably going to be pretty scared about
+[12:38] risking your own money why because you guys haven't felt you guys haven't felt that before
+[12:43] you guys haven't actually put risk on the table using a strategy before so that's something
+[12:48] that you guys need to break in and then the last thing that i want to tell you guys is again when
+[12:53] it comes to fear in the markets you guys will have no fear in the markets when you guys have data
+[12:58] backing your strategy so again that's why i'm able to take the trades that i do without any fear
+[13:04] and that's why i'm also able to take losses that i do because i know hey when i take a loss awesome
+[13:09] that's just a drop in my probability bucket of my win rate or that's just going to be a drop
+[13:14] in my probability bucket of my risk to reward and i know that over a longer period of time like
+[13:21] if we look back at this month of march right i didn't insane first trading week a great second
+[13:29] trading week not the best third trading week and then not the best fourth trading week but i still
+[13:35] ended up green on the month so when we look at this what a lot of people miss miss concept
+[13:43] what trading is like they think trading is just like green day green day green day green day but
+[13:47] what trading actually is is like green week green week red week red week still green on the month
+[13:53] and then let me look at or we can even just look at this month the month of may so this month
+[14:00] the month of may right this was like a very back and forth back and forth month where i made
+[14:06] money the first week i lost 10k the second week and then i lost 70k the the third week and then i made
+[14:12] 84k the fourth week but what a lot of people will do is they'll focus on the day-to-day outcomes
+[14:19] or those just say like oh i've had two losing weeks in a row this strategy doesn't work i need
+[14:26] to stop everything and i need to go look at another strategy but what will help you stay
+[14:31] away from doing something like that is again when you have the data backing that hey these two
+[14:37] losing weeks should mean nothing to you because we know that even if i lose two weeks in a row does
+[14:43] that mean i need to change anything no it's just a drop in our probability bucket of hey i know i'm
+[14:49] going to lose trades using this strategy there's no strategy that gives me a 100 win rate and i
+[14:54] know that when i do lose i'm losing less than what i make when i win trades and i know that
+[14:59] when i lose i know that over time i'm going to win more than that and i know over time i'm going to
+[15:05] win more than when i lose so if i have two losing weeks i'm not sweating it i'm not scared about
+[15:11] it whatsoever because i know that my strategy is giving me this probability in the market
+[15:19] so again a lot of people get super super caught up or like they're so focused on the individual
+[15:25] outcomes they'll lose one trade and they'll just be like oh that's it the strategy doesn't work i
+[15:29] quit and it's like no that's not the case and some people will have a losing week and just be like i
+[15:36] must be doing something wrong and you know i could show you guys um freaking million losing weeks
+[15:42] i had a losing week here losing week here but i still ended the month very green i had a losing
+[15:46] week here losing week here still ended the month green i had a losing week here still ended the
+[15:54] month green losing week losing week and then boom back to back winning weeks and i still ended the
+[15:58] month green so what you guys need to do is you guys need to zoom out on the long timeline of
+[16:06] what your trading journey is and you guys need to understand that losing weeks are just a part
+[16:10] of trading just like point blank period they are a part of trading and once you guys can accept
+[16:15] that and you guys can accept just that trading is a game of probabilities your goal is to win
+[16:21] more than you lose and when you do win the goal is for that dollar amount to be more than the dollar
+[16:27] amount than when you lose and if you get both of those things correct you got a strategy that works
+[16:32] for you and you are going to be able to consistently make money from the markets over a long period
+[16:36] of time so with that being said we are going to jump into this strategy video so i'm going to
+[16:43] write down essentially what i'm looking for within my strategy before showing it on the chart so
+[16:51] step number one i'm looking for draws on liquidity so draws on liquidity are essentially going to be
+[17:01] session highs session lows one hour highs one hour lows four hour highs four hour lows so
+[17:06] we have session highs or we'll just do sesh one hour four hour
+[17:16] highs and lows okay so i need an area that price is going to want to draw towards in
+[17:22] order for that to be my target and i also need draws on liquidity for me to be able to enter into
+[17:27] a trade so i'm looking for draws on liquidity for price to take out a draw on liquidity
+[17:33] and then from there i'm looking for price to manipulate and then reverse off of that so
+[17:38] we're looking to manipulate these draws on liquidity and then reverse off of it so draws on liquidity
+[17:43] are just high time frame highs and lows what lies above high time frame highs and lows
+[17:48] resting orders so when we have highs and lows in the market let's just imagine there's just
+[17:53] a bunch of buy orders sitting above highs and a bunch of sell orders sitting below lows now
+[18:00] occasionally what the market will do when it wants to reverse which is typically the trades
+[18:04] that i'm trying to catch is it will push above a high and it will activate all of these buy orders
+[18:10] why because there's people during this move down that were selling or shorting the market and
+[18:16] their stop loss is above this high so when price pushes above this high what happens they get stopped
+[18:20] out and they get forced to buy back that stock or whatever the asset is for a higher price they
+[18:27] lose that trade so that's some people buying and then also if we're in an uptrend and we push
+[18:32] past this high what also is that causing people to do it's causing people to buy because they
+[18:36] say hey we're in an uptrend we just push past a high so we're going to continue higher so
+[18:41] they're entering into the market right here now what does that give the market the opportunity
+[18:47] to do emphasis on the word opportunity because price doesn't always just push above a high
+[18:53] and then instantly reverse but it does give the market the opportunity because there's a massive
+[18:58] amount of buy orders getting filled right here it gives the market the opportunity to fill a
+[19:03] massive amount of sell orders why because we think back to just basic economics if i want to
+[19:10] buy a stock there has to be somebody that is willing to sell it to me for that same exact price
+[19:15] so when the market is moving how can it reverse price it will have to push price above a high to
+[19:21] enter a whole bunch of people into buy positions so that it can fill their massive amounts of sell
+[19:26] orders to then reverse the market okay so same thing to the downside okay when we push underneath
+[19:33] the low what is happening during this point in time there are people who are buying on this
+[19:38] move up who have their stop losses underneath this low so when price pushes underneath this low
+[19:43] all the people that were pressing buy throughout this move up are getting stopped out now also
+[19:48] what are people doing when we push underneath this low people are shorting the market people
+[19:52] are pressing sell so when we push underneath this low what does that give the market the
+[19:56] opportunity to do it gives the market the opportunity to fill a massive amount of buy
+[20:01] orders to then push price higher okay so that's why we want draws on liquidity because we know
+[20:07] that that gives the market the opportunity to fill orders that is step number one now
+[20:12] step number two what am i looking for i'm looking for potential for orders to get to get filled which
+[20:18] is what sitting above highs and lows in the market i'm looking for a higher a low to get
+[20:23] pushed above or below in order to potentially fill orders then what am i looking for i'm looking
+[20:29] for confirmation that those orders were filled through a change in trend so what does that
+[20:35] typically look like i'm looking for a five minute break of structure or a five minute inverse fair
+[20:42] value gap and i'll show you guys examples of what that looks like on the chart if you guys aren't
+[20:46] familiar with those two confluences so again if we think think to the two steps right now we
+[20:52] have a high and we have a low in the market let's say the market boom pushes above a high
+[20:57] what does that give the market the opportunity to do fill orders fill their sell orders to push
+[21:03] price to the downside so awesome we have the opportunity to do that with step number one
+[21:09] then i'm looking for confirmation that price actually is going to do that so i'm going to
+[21:13] be looking for a break of structure to the downside on the five minute time frame to
+[21:18] show confirmation that hey we had the opportunity to fill orders to push price lower and now we're
+[21:24] actually seeing a change in trend to the downside okay same thing with lows so when we put when
+[21:31] price pushes underneath a low in the market what does that give the market the opportunity to do
+[21:37] fill buy orders how do i know that buy orders have been filled by seeing a change in trend
+[21:42] to the upside so i'm looking for either a break of structure or an inverse fair value gap to the
+[21:47] upside from there what am i looking for is that just going to be boom green bean enter the
+[21:55] market no i'm looking for actual confirmation that this trend is going to continue okay so
+[22:01] step number three is going to be a five minute continuation confluence which is either going to be
+[22:07] equilibrium or a fair value gap getting filled okay so if we go back to our drawing one more time
+[22:13] we have opportunity to fill orders above here price comes up and then it does what it takes
+[22:18] advantage of that opportunity and says hey we actually want to go lower so awesome we get step
+[22:23] one step two we push above a draw on liquidity then we got to break the structure to the
+[22:27] downside then what am i looking for i'm looking for continuation of this trend so i'm going to
+[22:33] mark out fair value gaps or i'm going to mark out equilibrium on the five minute chart to see price
+[22:41] push into that continuation confluence and then continue the trend lower because that is going to
+[22:47] signal three different things to me one price had the opportunity to reverse that's step number one
+[22:54] step number two price actually took that opportunity and is changing the trend on the low time frame
+[23:01] then step number three price is actually continuing that trend on the low time frame and that is
+[23:06] going to give me a high conviction to be able to place that trade so that's step one step two
+[23:13] step three the last step is actually when we are within these confluences to help us get a better
+[23:18] entry is we are going to scale down to the one minute time frame and we're going to look for
+[23:24] a break of structure to the downside or an inverse for value gap to show confirmation that hey we're
+[23:29] actually going to continue continue down and i'll just show you guys examples of step number four
+[23:34] on the charts because it'll make more sense more sense when i'm explaining it on the charts then
+[23:39] just trying to put it on the drawings and you guys are probably sick of the drawings by now
+[23:44] so let's go on the chart so today we actually didn't get an opportunity that's why you guys
+[23:51] can see today i didn't make any money i didn't place any trades but if we go to previous day's
+[24:01] price action well today's monday so we'll have to go over to friday's price action
+[24:11] we'll see if we got anything here yeah so this this was perfect friday's price action was perfect
+[24:28] so where are we at so this this was literally like step by step absolutely perfect so
+[24:37] what do we see price do off rip okay we see market open let me just move this to like right here
+[24:46] okay so market opens what do we what do we do boom we rip to the upside step one manipulation
+[24:53] right we push above london session highs on the smp 500 we push above london session highs okay so
+[24:59] on both the indexes we push above session highs that's step number one what does price have the
+[25:05] opportunity to do fill sell orders so now we're looking for confirmation that those sell orders
+[25:10] were actually filled so we see move up that's step number one we got the manipulation step
+[25:15] number two what are we looking for we're either looking for a break of structure to the downside
+[25:20] whoa we're either looking for a breaking structure to the downside or an inverse fair value gap to the
+[25:26] downside what do we see right here what does price do on this five minute gap again we're looking
+[25:32] on the five minute we inverse this bullish gap to the downside awesome what do we do on nasdaq
+[25:41] we inverse this five minute gap to the downside beautiful so we get manipulation step number one
+[25:49] we get reversal step number two now what are we looking for we're looking for some form of a
+[25:55] continuation of this trend so i'm not just going to enter right here when i see the inverse fair
+[26:04] value gap no i want to see some form of a retrace and in this case we see a five minute retrace so
+[26:11] i want to see a five minute retrace right so how can we how can we tell when we're getting a
+[26:15] five minute retrace we scale down to the one minute time frame on the one minute time frame
+[26:21] what i like to do is i like to classify five minute retraces as a break of structure to the
+[26:26] upside on the one minute because if you guys remember step number four we need a break of
+[26:31] structure or an inverse fair value gap back in this case down towards the direction that we want
+[26:37] to be that we want to favor so in order for that to happen we in order for us to be looking
+[26:43] for a break of structure down we need to look for a break of structure up because why would we be
+[26:49] looking for a break of structure down if we're already in a downtrend breaking structure to the
+[26:53] downside while we're already in a downtrend that just doesn't it that that's like not even a real
+[26:58] thing because we're not actually breaking structure we would just be continuing the trend so what we
+[27:03] want to look for is a break of structure to the upside where do we get that break of structure to
+[27:08] the upside on the one minute we get it right here okay so we break one minute structure to
+[27:13] the upside what's a break of structure a break of structure is when we are in a current trend so
+[27:19] let's say we're in an uptrend and we close underneath the most recent love that's a break
+[27:26] of structure to the downside if we're looking for a break of structure to the upside we are in a
+[27:31] current downtrend and we want to see a candlestick closure above the most recent high so a break of
+[27:39] structure to the upside is a candlestick closure above the most recent high that was made within
+[27:44] the market and then a break of structure to the downside is when we see a candle closure underneath
+[27:50] the most recent low and before we get into the actual entry let me explain inverse for value
+[27:57] gaps really quick and why that's actually important so break of structure is pretty simple
+[28:04] right break of structure is just how do trends move trends move in uptrends higher highs and
+[28:10] higher lows when does that trend or structure get broken when we end up closing underneath
+[28:16] one of the lows because then that breaks the trend that breaks the market structure that we're
+[28:20] in and then that puts us in a downtrend in a downtrend we're moving from higher or sorry from
+[28:28] lower highs to lower lows so we have a high then we have a low then we have a lower high
+[28:33] then we have a lower low what would be a break of this structure if we push up and close above
+[28:39] this high why is that a break of structure because we just broke the current trend that we're in
+[28:43] so when we come down we're going to end up pushing higher why because we broke out of this
+[28:48] downtrend that we're in simple break of structure an inverse fair value gap is i have plenty video
+[28:55] plenty of videos on fair value gaps if you guys want to look at them on my channel but
+[29:00] so i don't really want to like get super super deep into this but it's essentially a fair value
+[29:05] gap that gets disrespected so in this case we see this is the lowest fair value gap that price
+[29:11] could push to to continue this bullish trend what does price do to it we close underneath it
+[29:18] so whoa so had this trend wanted to maintain its bullish structure it should have just pushed
+[29:26] into this and then pushed higher but did it do that no it closed underneath it disrespecting the
+[29:33] the current order flow and the current market structure of price action right because if it
+[29:41] wanted to push higher this is a bullish confluence right if price wanted to push higher it would have
+[29:48] filled this gap and it would have pushed price higher but it did it it closed underneath the
+[29:53] gap pretty much signaling to us that hey we want price to go lower so awesome we have an inverse
+[30:00] gap to the downside if we go over our strategy one more time we got manipulation to the upside
+[30:06] potential for sell orders to get filled boom a whole bunch of sell orders how do we know the
+[30:10] sell orders were filled because we disrespected bullish market structure with this inverse fair
+[30:16] value gap now what are we looking for we are looking for continuation of this five minute
+[30:23] downtrend that we just got ourselves into so in order for us to see a continuation of the five
+[30:28] minute downtrend we need to see a five minute retrace meaning a one minute break of structure
+[30:34] to the upside and then for the one minute then for the one minute to break back down confirming
+[30:42] that we are going to go lower so in this case we can see on the smp 500 we get manipulation
+[30:50] inverse of the fair value gap awesome a lot of people will probably enter here but that's going
+[30:54] to cause you guys to get a horrible entry and probably get you guys scared when we end up making
+[30:59] this retrace that's not what we want we want to get optimal entries okay so what do we see
+[31:06] we see that happen we say awesome now i want to wait for a five minute retrace how can i see a
+[31:11] five minute retrace by a one minute break of structure to the upside okay we see the one minute
+[31:16] break to the upside right here then we say boom five minute retrace complete what am i now looking
+[31:24] for step number four is a break of structure back down to the downside to confirm that this
+[31:34] five minute trend is going to continue so again manipulation reversal then i'm looking for
+[31:41] continuation of the trend so we see price broke structure to the upside and then boom price break
+[31:46] structure to the downside that is where i would have entered short and i'm pretty sure i took
+[31:51] this exact same trade i took this on the smp 500 and then where do we target we target our other
+[31:57] draws on liquidity so again if you guys remember on step number one we're looking at draws on
+[32:03] liquidity okay this is a pretty bad risk to reward ratio but it's still a good example of
+[32:07] the trade right so because we had a massive candlestick closure to the downside on this
+[32:12] breaker structure to the downside but still this shows our strategy winning winning and
+[32:18] executing perfectly um but what was i saying on step number one we understood that hey
+[32:27] not only does price have the opportunity to manipulate price and fill orders to the upside
+[32:32] but also price is going to draw towards these session lows in these hourly highs and lows
+[32:40] once it fills those orders because if we filled sell orders up here
+[32:45] we are also going to be looking for a spot to be able to get rid of these sell orders or be able to
+[32:51] make a profit off of these sell orders so if the market filled sell orders up here it needs to push
+[32:58] price down to an area where it can liquidate and where it can get rid of those sell orders so
+[33:05] where is that going to be a good spot the same exact spot that the same exact the same exact
+[33:11] the same exact the same exact highs and lows that we were looking for an entry
+[33:15] that's going to be our exits so we have a session low right here we have a session low right here
+[33:20] we probably add some hourly lows within here okay so when we're looking for entries off of
+[33:28] these manipulations and then we're also looking for exits off of these draws on liquidity as
+[33:34] draws on liquidities as well because just like how we were able to fill our massive amounts
+[33:39] of sell orders up here we also need to push price down to an area where it can empty off
+[33:45] and it can take profit off of those sell orders so it needs to push price towards a draw on liquidity
+[33:51] where down here what are people going to be doing they're going to be selling right so people
+[33:56] are going to be pressing the sell button when we push underneath these session lows
+[34:00] so if we're in sell orders up here and we're trying to buy back the sell orders
+[34:08] for a lower price which is how you make money on a short
+[34:14] where is price going to want to push it's going to want to push to where a whole bunch of sell
+[34:19] orders are why because if if the market entered into a short up here it's going to want to buy
+[34:24] back those orders for a lower price and if it filled a massive amount of orders up here
+[34:28] where's the next spot that price has the opportunity to be able to buy back a bunch of orders
+[34:36] when a bunch of people are looking for sells it's going to be underneath these lows so our exit
+[34:42] and our entries are based off of the same exact thing and that's why we need to set take
+[34:48] profits based off of these draws on liquidity okay so that is a good example i'll show you guys on
+[34:57] the nasdaq really quickly same exact thing happened we got manipulation to the upside
+[35:03] we inverse this five minute gap we go down to the one minute time frame let's look okay do we get an
+[35:11] actual solid breaking structure the upside right here yes we do awesome then when do we get the
+[35:17] breaking structure to the downside right here we get a closure underneath the low this is where we
+[35:22] want to short awesome we can put our stop above the second high and then we can target boom
+[35:28] really any of these lows within here boom this is a really good risk-reward ratio this is a one to
+[35:32] three three one to three point four risk-reward ratio boom we have an hourly low right here boom
+[35:37] we have some lows right here and then we also have london lows asia lows all of these lows
+[35:42] that we can look for partial profits throughout the way okay super super simple again if we
+[35:49] think about our strategy we're looking for a liquidity sweep meaning a higher low that gets
+[35:55] a high or a low that gets pushed above or below then we're looking for a five minute break of
+[36:01] structure or an inverse fair value gap then we're looking for a five minute equilibrium or fair
+[36:07] value gap getting filled or just i mean we can even make this even simpler instead of just saying
+[36:14] oh yeah i want equilibrium or a fair value gap getting filled we can just say we want a one
+[36:18] minute break of structure to the upside or to the downside so we can look for a one minute
+[36:22] break of structure or an inverse fair value gap to the upside or the downside and then we just want
+[36:26] to look for the same exact thing in the direction in the direction that we're looking to push price
+[36:35] super simple we're looking for a liquidity sweep five minute break of structure then we're looking
+[36:40] for a one minute break of structure to the upside and then one minute break of structure to the
+[36:43] downside awesome we're entering right there and then we're using our other draws on liquidity
+[36:48] as targets to be able to exit super super simple let me show you guys maybe one or two more examples
+[36:54] of this all right let's see so on this we didn't really we didn't really get too much i mean i
+[37:35] actually i did take longs here on nasdaq so i can go over this but i mean it's decent so
+[37:42] again what are we looking for we get market opens we're looking for some form of form of
+[37:47] manipulation price comes down manipulates these lows awesome that's step number one
+[37:54] okay we get boom push down on es we don't take out these lows but on nasdaq we do so awesome as long
+[38:02] as one of the indexes is doing it for us that's all we need okay so we get boom manipulation then
+[38:09] what are we looking for we're looking for a change in order flow either a break of structure
+[38:13] or an inverse for value gap where to the upside because we manipulated to the downside right we had
+[38:20] a whole bunch of sell orders getting filled underneath here so what does that give the market
+[38:25] the opportunity to do fill buy orders okay so price pushes underneath a low then from there
+[38:33] what am i looking for i'm either looking for a break of structure to the upside
+[38:37] or an inverse for value gap in this case we get the inverse for value gap first
+[38:42] okay we inverse this top gap to the upside step one and step two done we got manipulation
+[38:49] then we got confirmation that those orders were filled now what do we need to see we need to see
+[38:55] a continuation so how do we see a continuation well we can just scale down to the one minute
+[39:00] time frame look for a break of structure the downside then look for a break back up
+[39:06] so in this case and also in this case we have a five minute fair value gap that gets filled
+[39:11] again you guys can use either just the one minute break to the downside
+[39:15] or you guys can actually look for these these confluences confluences to get filled we do have
+[39:20] this five minute gap right here that ends up getting filled but right here okay we get one
+[39:27] minute move down move up and then awesome where do we break structure to the downside boom
+[39:32] right here we get a candlestick closure from there my eyes light up why because we got
+[39:37] manipulation boom reversal now i'm looking for this trend to continue okay so price broke
+[39:44] structure to the downside now what am i looking for price to break structure back to the upside
+[39:50] or give us a fair value gap inverse for value gap right to confirm that price is going to move higher
+[39:57] so where do we get that well there's a couple opportunities here is this a gap this is a tiny
+[40:02] tiny tiny little gap so we're going to want to mark this one out it's like literally the tiniest
+[40:07] bullish gap ever created but boom so we do have that bullish gap right there
+[40:14] but we end up inversing this gap and breaking structure on the same exact candle which is
+[40:20] going to be this one right here okay so we get manipulation reversal continuation and then boom
+[40:32] this right here we get a break of structure to the upside awesome i want to long that i want
+[40:36] my stops underneath the second low and then what can we look for we can look for our other draws on
+[40:41] liquidity to the upside that price is probably going to want to take out so in this case we had
+[40:46] these highs that were all the way up here do i really want to sit and wait 10 freaking years
+[40:51] for these highs to get taken out no i don't the the highs ended up getting taken out on the on
+[40:57] the following trading day but realistically am i going to want to do that no so i'll look
+[41:02] for intermediate highs that can be taken out we have these highs right here for an approximate
+[41:06] one to one risk reward ratio we have highs right here good risk reward we have highs right here
+[41:12] we have this big gap that we could get filled all the way through here regardless price moves up
+[41:18] and in our direction for another winning trade okay we can look at the same exact thing on the
+[41:24] s&p 500 i'll kind of i'll just super super skim through this okay even though we didn't get the
+[41:33] manipulation on es that's why i actually took the trade on nasdaq i guess can actually show you
+[41:39] guys that i took this trade we can see these were my buys on nasdaq so let's see what day was this
+[41:48] this was on the 28th so i entered buys on nasdaq i can't remember how much i made on this day
+[41:55] but as we can see oops i'm covering it up but right here this was on the 28th of may okay so i
+[42:03] entered buys on nasdaq boom we bought nasdaq and as you can see we made money on these buy orders
+[42:09] on nasdaq and actually i can even show you guys on the freaking chart that i took the trade
+[42:19] okay so as you guys can see i took the exact trade that i just showed you guys
+[42:24] i took the exact same trade that i showed you guys and i took profit here took profit here
+[42:31] and took profit all the way up here okay so again i'm telling you guys this strategy because
+[42:37] it's actually what i fucking use and again i have the data fucking backing it it's for a reason
+[42:43] okay so again i took the same exact trade on nasdaq and exited like all throughout here and
+[42:49] then ended up finally exiting for my full take profit all the way up here and made money on the
+[42:53] day um es it was similar situation so even though es didn't get the manipulation nasdaq did um but es
+[43:02] ends up breaking five minute structure to the upside right here es comes down fills this gap
+[43:07] and then ends up pushing higher simple all right we'll do one more example now again i just went
+[43:18] back to the past two trading days it worked it worked perfectly the past the past two trading days
+[43:24] okay and again when you guys are watching this you guys are like probably like holy shit this is
+[43:28] the best strategy in the world i'm going to have a 100 win rate understand that that is not the
+[43:33] case okay there are losing days that are involved with this sometimes we lose okay sometimes we lose
+[43:40] so even though the last two days that we went over were winning days i would honestly like to
+[43:45] find a losing day so that i can show you that losing is a part of this um let's see so that
+[43:51] was thursday let's go and see wednesday okay yeah wednesday worked too so i mean i'm trying to find
+[44:22] an example where this doesn't end up happening but in this case i mean this is a good example
+[44:26] to go over in this case we get the manipulation during pre-market right so we see boom massive
+[44:33] legs up manipulating these highs during pre-market and then we see the reversal start happening
+[44:38] during pre-market do we want to be entering during pre-market the answer is always going
+[44:42] to be no i want to wait until price actually until market actually opens and like gives us
+[44:48] some real volume okay so we get manipulation we get the reversal so really all i'm going to be
+[44:55] looking for is going to be our continuation confluence okay on nazdak if we go in here again
+[45:03] what are we looking for we're looking for a one minute break of structure or an inverse
+[45:06] virality gap to the upside i mean this should be this should be clockwork to you guys at this
+[45:12] point when we get the break of structure to the upside we get it right here now what are we
+[45:16] waiting for we're waiting for a break of structure to the downside okay when do we get that boom
+[45:21] right here this is where we want to short boom stops above this high come on bro there we go
+[45:32] stops above this high and then you guys can target these lows i think i took this trade as well
+[45:42] so it's proof in the freaking pudding i took the same exact trade that i showed you guys and i
+[45:48] exited at the same exact spot we can see i entered right here and then boom exited right here
+[45:54] so again it's clear that i'm using this strategy and we just went over three days
+[45:58] back to back to back where this has where this played out in our favor again we get boom
+[46:04] manipulation we get reversal what are we looking for we're looking for the gap to get filled and
+[46:09] then boom we end up getting the break of structure to the downside right here awesome that's where
+[46:13] we're looking to enter and then we're looking to exit underneath hourly draws on liquidity
+[46:18] four hour draws on liquidity all of that this is obviously a significant low so this is where i'm
+[46:23] going to want to take some profit at i did have extended take profits at this daily low and then
+[46:28] at these lows down here but i took my first profit and then i moved my stop loss to break even
+[46:33] obviously the rest got stopped out at break even but still won we still won and we still made money
+[46:39] on the debt so i mean let's let's keep trying to find like a losing day so i can
+[46:47] like convince you guys that this shit isn't just like a 100 hit rate
+[46:52] um i'm literally i'm literally just going back over the days um just unfortunately the past
+[46:59] three days or maybe i'll show you guys today's price action on how there wasn't a trade
+[47:04] well well let's see if tuesday was a losing day um let's see if tuesday was a losing day
+[47:17] i'm like trying to convince you guys god fucking damn it it was a winning day
+[47:21] all right this strategy is good i guess the strategy is good um yes oh my god it's too good
+[47:31] the strategy is good the strategy um it clearly works what like we'll skim through this but
+[47:40] it works um okay mark it open what do we do we manipulate these hourly lows then what we get
+[47:46] this five minute inverse for value gap to the upside then what we get the five minute for
+[47:50] value gap fill and then there's the net there's the entry okay within here target these draws
+[47:57] and liquidity you would have won you would have won on that day as well so we need to find a losing
+[48:07] day let me just show you guys today's price action because i didn't take a trade today
+[48:11] and our strategy didn't present itself so i can like like maybe just make myself seem worse um
+[48:17] um okay today's price action today's price action bad bad bad bad bad okay
+[48:26] why is it bad bad bad bad bad so let's look at this we have boom this is market open
+[48:34] this is market open okay we get market open do we get any sort of manipulation yes awesome we get
+[48:42] manipulation to the downside boom price comes down manipulates this and awesome we get a
+[48:47] break of structure to the upside on the five minute time frame right here right on nasdaq on
+[48:52] the smp 500 though do we get a break of structure to the upside no no we don't get a break of
+[49:01] structure to the upside this is something thank you perfect we found a bad day to trade so i can
+[49:07] remember this okay i do not like and i would highly recommend you guys don't take trades when
+[49:15] the two indexes are not aligned so what does that mean i forgot i forgot about this okay
+[49:23] when the two indexes are not aligned like if es is bullish on the five minute
+[49:31] bullshit bullshit balls balls okay if es is both bullish and nasdaq is bearish
+[49:43] bear she bear bear am i high bearish bearish i don't want to take the trade okay now
+[49:52] why is that because if both the indexes are telling us two different things then the market
+[49:57] is probably indecisive okay so if we look at today right es is maintaining bearish order flow
+[50:04] right we get a big move down but do we get a break of structure to the upside on the five
+[50:07] minute no on nasdaq we get a big move down and then we do get a break of structure to
+[50:11] the upside on the five minute so what index is right if es is bearish but nasdaq is bullish how
+[50:18] do we decide which one to trade well that's the awesome thing remember what i was telling you guys
+[50:23] what i was telling you guys at the start of this video jeez what i was telling you guys at the
+[50:28] start of this video is that less trades are better so even though we just went over three
+[50:34] or like four trading days where this ended up working out and you guys are like oh my gosh
+[50:38] this is the best strategy ever sometimes there's going to be days where we don't want to trade and
+[50:44] today is a perfect example of that where es was bearish and nasdaq was bullish on the five minute
+[50:49] time frame meaning the market is indecisive the market does not know where it wants to go
+[50:55] and until these two indexes are correlated meaning both es is in either a five minute uptrend
+[51:04] and nasdaq is in a five minute uptrend or nasdaq is in a five minute downtrend and es is in a five
+[51:10] minute downtrend i don't want to take a trade because if es is telling us one thing and nasdaq
+[51:15] is telling us another thing and nasdaq is saying hey we want to go down but the smp 500 is saying
+[51:20] hey we want to go up cue the larp song we could go up right so if if both of the indexes are
+[51:27] telling us two different things then why should we take a trade if es is saying hey we want to
+[51:33] go higher and nasdaq is saying hey we want to go lower we should not be taking a trade
+[51:38] under these market circumstances until both of them can be aligned okay so in this case es was
+[51:45] it bullish no we didn't get a five minute break of structure to the upside on nasdaq where we
+[51:49] bullish yes so nasdaq is bullish but es is bearish okay so i don't want anything to do with this
+[51:56] today why because we we don't get we don't get we we okay neither of the indexes are aligned
+[52:06] so let's just say like awesome if the indexes weren't aligned at the start at the start of
+[52:10] the session that's fine they can still get aligned later in the session so let's look for it
+[52:15] awesome nasdaq gets a break of structure to the downside at 950 beautiful okay at 950 awesome
+[52:21] nasdaq break structure to the downside and es is still in its downtrend beautiful we can potentially
+[52:27] look for a trade here right wrong nasdaq dumps all the way down and doesn't give us the opportunity
+[52:34] to be able to enter into any sort of continuation trade right it just moves all the way down we
+[52:41] don't get any sort of a five minute retrace we don't get any sort of a one minute break of
+[52:45] structure to the upside but then you're probably saying well tjr we broke one minute
+[52:49] structure to the upside right here at 1007 okay you're right i'll let you win okay we got a one
+[52:56] minute break of structure to the upside at 1007 and awesome we got draws on liquidity to the downside
+[53:02] we got boom we got all of these lows stacked up perfect right looks like great draws on liquidity
+[53:07] but what do we need we need the one minute to break structure back down to the downside
+[53:11] do we see that happen no this is the low that we're looking at nope this is the low that
+[53:15] we're looking at nope this is the low that we're looking at nope this is the low that
+[53:18] that we're looking at.
+[53:19] And then before you freaking know it,
+[53:22] what has NASDAQ done?
+[53:23] It has broken five minute structure back to the upside.
+[53:27] And at this point in time, it's 10.20.
+[53:30] By 10.30, I'm done for the freaking day.
+[53:33] If neither of the indexes are aligned
+[53:35] and it's 10.20 on the freaking timer
+[53:38] on the eastern time zone, call it a freaking day
+[53:41] because we're going to have a whole bunch
+[53:43] of bullshit going on.
+[53:44] And as you can see following that,
+[53:46] what did we have?
+[53:47] A whole bunch of bullshit, right?
+[53:49] Nobody wants to be trading this price action.
+[53:50] This is ugly, ugly, ugly, ugly.
+[53:53] On the S&P 500, does anybody want to be trading this?
+[53:56] No, this looks like piano keys across our freaking board.
+[54:01] Okay, nobody wants to be trading this.
+[54:02] This is not optimal price action whatsoever.
+[54:06] So we just call it a day.
+[54:09] All right, that was good that we went over today
+[54:12] because if the S&P 500 and the NASDAQ
+[54:16] on the five minute are not aligned,
+[54:18] I do not want to be taking a trade, okay?
+[54:21] If the S&P 500 and the NASDAQ are not aligned,
+[54:25] I do not want to be taking a trade, okay?
+[54:28] So on the five minute,
+[54:29] even though NASDAQ broke structure to the upside,
+[54:32] ES did not.
+[54:33] So I'm not looking for longs
+[54:35] until ES can actually break structure to the upside.
+[54:38] And it doesn't end up doing that
+[54:40] all the way until like right here.
+[54:42] And I mean, technically, when was this?
+[54:45] This was 1105.
+[54:47] I mean, yeah, technically at 1105,
+[54:51] boom, we were already in a bullish trend
+[54:53] on the five minute on NASDAQ
+[54:55] because we broke structure to the upside.
+[54:56] Sure, at 1105, if you're able to find a freaking entry,
+[55:01] awesome, go for it.
+[55:02] We get a freaking one minute break of structure
+[55:05] to the downside right here
+[55:06] and then we end up breaking to the upside,
+[55:09] boom, that's your freaking entry.
+[55:10] Your stops are underneath here
+[55:12] and then you end up targeting whatever,
+[55:14] all of these highs that are throughout here.
+[55:15] Boom, high right here, high right here,
+[55:17] high right here, high right here.
+[55:18] And it ends up working out in your favor.
+[55:21] But do you really want to be sitting on the chart
+[55:23] for that freaking long?
+[55:24] Personally, I do not.
+[55:26] We can see, when was this?
+[55:28] This is 1105.
+[55:29] This is when we get the break to the upside.
+[55:32] Awesome, we inverse this gap to the downside
+[55:34] and then boom, we get the break of structure to the upside.
+[55:36] So yeah, this would technically be
+[55:38] when you would want to enter using our strategy.
+[55:42] And sure, sure, we can target these highs
+[55:45] for like a one-to-one risk-to-reward ratio, sure.
+[55:48] It played, sure, it played out in our favor.
+[55:52] But me personally, I'm not willing to sit through
+[55:54] all of this chop and all of this BS
+[55:57] to take this trade at 1120.
+[56:00] And more often than not, you're just,
+[56:03] again, the less trades the better
+[56:05] because if we think back to what our strategy does,
+[56:08] our strategy helps us,
+[56:10] it steps to help us not take bad trades.
+[56:14] Our strategy is less about what trade to take
+[56:17] and more about what trades it stops us from taking.
+[56:21] Holy fucking bar, holy bars.
+[56:25] If you guys made it this far in the video,
+[56:27] drop a freaking subscribe for that absolute bar of a trading.
+[56:32] Wow, I'm gonna make a TikTok on that literally right now.
+[56:39] Your strategy is, hold on, hold on, let me redo this.
+[56:42] You guys are seeing this happen in real time.
+[56:46] Your strategy is less, ugh, sorry.
+[56:49] You guys are seeing this happen in real time.
+[56:51] What was it?
+[56:52] Your strategy is less about telling, oh yeah.
+[56:55] Your strategy is less about telling you guys
+[56:58] what trade to take and more about telling you guys
+[57:01] what trades not to take.
+[57:06] I don't really know what else I'm going to say
+[57:08] in this TikTok, to be completely honest.
+[57:10] I just thought that was smart.
+[57:11] Okay, I'll finish it later.
+[57:12] But anyways, long story short,
+[57:14] your strategy is preventing you guys.
+[57:16] Because again, within our strategy,
+[57:18] there's a lot of steps that we need to get through.
+[57:21] And I mean, on this day,
+[57:24] this is a perfect example, right?
+[57:26] If we didn't have our strategy,
+[57:28] we would have seen manipulation, awesome,
+[57:30] five minute breaking structure to the upside.
+[57:32] If we just had those two steps,
+[57:34] boom, we would have gotten crushed, okay?
+[57:37] We would have gotten stopped out on this trade, okay?
+[57:41] So our strategy has these steps built in
+[57:45] to help give us probability in the market, okay?
+[57:49] Because without probability,
+[57:51] trading is literally nothing
+[57:52] and you guys literally are better off hitting the casino.
+[57:56] I mean, it sounds lit, to be honest.
+[57:58] Like I would much rather just like take the trading day
+[58:01] off and just spin that shit, you know?
+[58:03] Like if I don't trade, awesome.
+[58:05] You know exactly where I'm going, bro,
+[58:06] because I need to get my fill.
+[58:08] But if the strategy does present itself,
+[58:10] you know that probability is on your side,
+[58:12] so you might as well take that risk.
+[58:15] That's going to wrap it up for today's video.
+[58:17] We went literally a whole freaking hour
+[58:19] dissecting my strategy
+[58:20] that has given me probability in the markets
+[58:23] and has continued to help me make money
+[58:26] from trading over the past couple years now.
+[58:28] So if you guys enjoyed this,
+[58:31] drop a freaking like or whatever the heck
+[58:33] is involved with that.
+[58:34] Give me a freaking subscribe button.
+[58:36] I love and appreciate you guys.
+[58:38] I'll catch you guys in the next one.
+[58:39] Peace out.

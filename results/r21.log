@@ -1,0 +1,199 @@
+=== r21_donch_t0 02:21:46
+[factory] vid_r21: 2 settings x 11 markets x 3 TFs = 66 configurations | workers 9
+[factory] 0 configurations shortlisted for checks 3-5
+[factory] logged 66 configurations -> C:\00-SideProject\AI_Trading\results\registry_r21\r21_donch_t0.csv
+[factory] FINALISTS: 0
+=== r21_donch_t1 02:22:02
+[factory] vid_r21: 2 settings x 11 markets x 3 TFs = 66 configurations | workers 9
+[factory] 0 configurations shortlisted for checks 3-5
+[factory] logged 66 configurations -> C:\00-SideProject\AI_Trading\results\registry_r21\r21_donch_t1.csv
+[factory] FINALISTS: 0
+=== r21_macd_t0 02:22:20
+[factory] vid_r21: 2 settings x 11 markets x 3 TFs = 66 configurations | workers 9
+[factory] 0 configurations shortlisted for checks 3-5
+[factory] logged 66 configurations -> C:\00-SideProject\AI_Trading\results\registry_r21\r21_macd_t0.csv
+[factory] FINALISTS: 0
+=== r21_macd_t1 02:22:35
+[factory] vid_r21: 2 settings x 11 markets x 3 TFs = 66 configurations | workers 9
+[factory] 0 configurations shortlisted for checks 3-5
+[factory] logged 66 configurations -> C:\00-SideProject\AI_Trading\results\registry_r21\r21_macd_t1.csv
+[factory] FINALISTS: 0
+=== r21_rsi_div_t0 02:22:53
+[factory] vid_r21: 2 settings x 11 markets x 3 TFs = 66 configurations | workers 9
+[factory] 5 configurations shortlisted for checks 3-5
+[factory] logged 66 configurations -> C:\00-SideProject\AI_Trading\results\registry_r21\r21_rsi_div_t0.csv
+[factory] FINALISTS: 0
+=== r21_rsi_div_t1 02:23:19
+[factory] vid_r21: 2 settings x 11 markets x 3 TFs = 66 configurations | workers 9
+[factory] 2 configurations shortlisted for checks 3-5
+[factory] logged 66 configurations -> C:\00-SideProject\AI_Trading\results\registry_r21\r21_rsi_div_t1.csv
+[factory] FINALISTS: 0
+=== r21_rsi_obos_t0 02:23:57
+[factory] vid_r21: 2 settings x 11 markets x 3 TFs = 66 configurations | workers 9
+[factory] 0 configurations shortlisted for checks 3-5
+[factory] logged 66 configurations -> C:\00-SideProject\AI_Trading\results\registry_r21\r21_rsi_obos_t0.csv
+[factory] FINALISTS: 0
+=== r21_rsi_obos_t1 02:24:14
+[factory] vid_r21: 2 settings x 11 markets x 3 TFs = 66 configurations | workers 9
+[factory] 1 configurations shortlisted for checks 3-5
+[factory] logged 66 configurations -> C:\00-SideProject\AI_Trading\results\registry_r21\r21_rsi_obos_t1.csv
+[factory] FINALISTS: 0
+=== r21_sma200_touch_t0 02:24:41
+[factory] vid_r21: 2 settings x 11 markets x 3 TFs = 66 configurations | workers 9
+[factory] 1 configurations shortlisted for checks 3-5
+[factory] logged 66 configurations -> C:\00-SideProject\AI_Trading\results\registry_r21\r21_sma200_touch_t0.csv
+[factory] FINALISTS: 0
+=== r21_sma200_touch_t1 02:25:07
+[factory] vid_r21: 2 settings x 11 markets x 3 TFs = 66 configurations | workers 9
+[factory] 0 configurations shortlisted for checks 3-5
+[factory] logged 66 configurations -> C:\00-SideProject\AI_Trading\results\registry_r21\r21_sma200_touch_t1.csv
+[factory] FINALISTS: 0
+=== r21_sma_cross_t0 02:25:32
+[factory] vid_r21: 2 settings x 11 markets x 3 TFs = 66 configurations | workers 9
+[factory] 4 configurations shortlisted for checks 3-5
+[factory] logged 66 configurations -> C:\00-SideProject\AI_Trading\results\registry_r21\r21_sma_cross_t0.csv
+[factory] FINALISTS: 0
+=== r21_sma_cross_t1 02:26:03
+[factory] vid_r21: 2 settings x 11 markets x 3 TFs = 66 configurations | workers 9
+[factory] 4 configurations shortlisted for checks 3-5
+[factory] logged 66 configurations -> C:\00-SideProject\AI_Trading\results\registry_r21\r21_sma_cross_t1.csv
+[factory] FINALISTS: 0
+=== r21_stoch_t0 02:26:34
+[factory] vid_r21: 2 settings x 11 markets x 3 TFs = 66 configurations | workers 9
+[factory] 2 configurations shortlisted for checks 3-5
+[factory] logged 66 configurations -> C:\00-SideProject\AI_Trading\results\registry_r21\r21_stoch_t0.csv
+[factory] FINALISTS: 0
+=== r21_stoch_t1 02:26:49
+[factory] vid_r21: 2 settings x 11 markets x 3 TFs = 66 configurations | workers 9
+[factory] 2 configurations shortlisted for checks 3-5
+[factory] logged 66 configurations -> C:\00-SideProject\AI_Trading\results\registry_r21\r21_stoch_t1.csv
+[factory] FINALISTS: 0
+=== r21_vol_absorb_t0 02:27:11
+[factory] vid_r21: 2 settings x 11 markets x 3 TFs = 66 configurations | workers 9
+[factory] 0 configurations shortlisted for checks 3-5
+[factory] logged 66 configurations -> C:\00-SideProject\AI_Trading\results\registry_r21\r21_vol_absorb_t0.csv
+[factory] FINALISTS: 0
+=== r21_vol_absorb_t1 02:27:42
+[factory] vid_r21: 2 settings x 11 markets x 3 TFs = 66 configurations | workers 9
+[factory] 0 configurations shortlisted for checks 3-5
+[factory] logged 66 configurations -> C:\00-SideProject\AI_Trading\results\registry_r21\r21_vol_absorb_t1.csv
+[factory] FINALISTS: 0
+=== r21_vol_div_t0 02:28:10
+[factory] vid_r21: 2 settings x 11 markets x 3 TFs = 66 configurations | workers 9
+[factory] 1 configurations shortlisted for checks 3-5
+[factory] logged 66 configurations -> C:\00-SideProject\AI_Trading\results\registry_r21\r21_vol_div_t0.csv
+[factory] FINALISTS: 0
+=== r21_vol_div_t1 02:28:40
+[factory] vid_r21: 2 settings x 11 markets x 3 TFs = 66 configurations | workers 9
+[factory] 0 configurations shortlisted for checks 3-5
+[factory] logged 66 configurations -> C:\00-SideProject\AI_Trading\results\registry_r21\r21_vol_div_t1.csv
+[factory] FINALISTS: 0
+=== r21_vol_thrust_t0 02:29:09
+[factory] vid_r21: 2 settings x 11 markets x 3 TFs = 66 configurations | workers 9
+[factory] 1 configurations shortlisted for checks 3-5
+[factory] logged 66 configurations -> C:\00-SideProject\AI_Trading\results\registry_r21\r21_vol_thrust_t0.csv
+[factory] FINALISTS: 0
+=== r21_vol_thrust_t1 02:29:35
+[factory] vid_r21: 2 settings x 11 markets x 3 TFs = 66 configurations | workers 9
+[factory] 4 configurations shortlisted for checks 3-5
+[factory] logged 66 configurations -> C:\00-SideProject\AI_Trading\results\registry_r21\r21_vol_thrust_t1.csv
+[factory] FINALISTS: 0
+=== r21_vprofile_t0 02:30:01
+[factory] vid_r21: 4 settings x 11 markets x 3 TFs = 132 configurations | workers 9
+[factory] 0 configurations shortlisted for checks 3-5
+[factory] logged 132 configurations -> C:\00-SideProject\AI_Trading\results\registry_r21\r21_vprofile_t0.csv
+[factory] FINALISTS: 0
+=== r21_vprofile_t1 02:32:09
+[factory] vid_r21: 4 settings x 11 markets x 3 TFs = 132 configurations | workers 9
+[factory] 3 configurations shortlisted for checks 3-5
+[factory] logged 132 configurations -> C:\00-SideProject\AI_Trading\results\registry_r21\r21_vprofile_t1.csv
+[factory] FINALISTS: 0
+=== FACTORY DONE 02:36:30
+[r21] LIQ_RANGE  (Liquidity Guide: fade range breaks) m15 done (15246 rows)
+[r21] LIQ_RANGE  (Liquidity Guide: fade range breaks) h1 done (25912 rows)
+[r21] LIQ_RANGE  (Liquidity Guide: fade range breaks) h4 done (30401 rows)
+[r21] LIQ_SUPPLY (Day Trading Explained: sweep + supply zone) h4 done (31518 rows)
+[r21] LIQ_SUPPLY (Day Trading Explained: sweep + supply zone) h1 done (34855 rows)
+[r21] PULLBACK   (Pullback system: valid-low break + zone) h4 done (36276 rows)
+[r21] PULLBACK   (Pullback system: valid-low break + zone) h1 done (40656 rows)
+[r21] FIB_GZ     (Top 3 #3: golden zone + FVG) h1 done (51449 rows)
+[r21] FIB_GZ     (Top 3 #3: golden zone + FVG) m15 done (64621 rows)
+[r21] PDH_FVG    (Most Profitable: PDH/PDL sweep + BOS + FVG, RR>=2.5) m5 done (66208 rows)
+[r21] ONE_CANDLE (Top 3 #2: prior daily candle open sweep) m15 done (66530 rows)
+[r21] FIB_FVG done
+ROUND 21 - Trading Lab videos, exact rules (A = video stop/target, B = usual exits:
+1.5 ATR stop, 2R target, EMA200 direction). Real spread + swap, stop-first. coin = random side, same geometry.
+
+== LIQ_RANGE  (Liquidity Guide: fade range breaks)  [M15]
+   A video exits: 15246 trades  win  16%  avg -0.468R  t -39.2  total -7140.1R  | 1st half -0.477 2nd half -0.459 | markets + 0/11
+   B usual exits:  5574 trades  win  25%  avg -0.297R  t -17.7  total -1656.3R  | 1st half -0.310 2nd half -0.284 | markets + 0/11
+   coin flip on the same entries: -0.499R | median reward:risk 3.23 | median spread 0.45R | 2022-08 -> 2026-11
+   best market (video exits): US500Cash -0.163R on 1522 trades; worst: NZDUSD -0.727R
+
+== LIQ_RANGE  (Liquidity Guide: fade range breaks)  [H1]
+   A video exits: 10666 trades  win  19%  avg -0.333R  t -20.7  total -3556.0R  | 1st half -0.320 2nd half -0.346 | markets + 1/11
+   B usual exits:  4214 trades  win  29%  avg -0.160R  t  -7.7  total  -675.7R  | 1st half -0.150 2nd half -0.171 | markets + 1/11
+   coin flip on the same entries: -0.340R | median reward:risk 3.48 | median spread 0.26R | 2001-07 -> 2026-11
+   best market (video exits): US100Cash +0.004R on 479 trades; worst: NZDUSD -0.546R
+
+== LIQ_RANGE  (Liquidity Guide: fade range breaks)  [H4]
+   A video exits:  4489 trades  win  21%  avg -0.167R  t  -5.8  total  -750.0R  | 1st half -0.180 2nd half -0.155 | markets + 1/11
+   B usual exits:  1695 trades  win  34%  avg -0.035R  t  -1.0  total   -58.7R  | 1st half +0.001 2nd half -0.070 | markets + 5/11
+   coin flip on the same entries: -0.178R | median reward:risk 3.82 | median spread 0.14R | 1971-08 -> 2026-11
+   best market (video exits): US100Cash +0.281R on 100 trades; worst: USDJPY -0.302R
+
+== LIQ_SUPPLY (Day Trading Explained: sweep + supply zone)  [H4]
+   A video exits:  1117 trades  win  45%  avg -0.102R  t  -3.1  total  -114.0R  | 1st half -0.046 2nd half -0.158 | markets + 2/11
+   B usual exits:   393 trades  win  27%  avg -0.227R  t  -3.4  total   -89.0R  | 1st half -0.239 2nd half -0.214 | markets + 1/11
+   coin flip on the same entries: -0.080R | median reward:risk 1.08 | median spread 0.06R | 1987-02 -> 2026-10
+   best market (video exits): EURUSD +0.009R on 124 trades; worst: USDCHF -0.245R
+
+== LIQ_SUPPLY (Day Trading Explained: sweep + supply zone)  [H1]
+   A video exits:  3337 trades  win  44%  avg -0.168R  t  -9.0  total  -561.4R  | 1st half -0.178 2nd half -0.158 | markets + 0/11
+   B usual exits:  1365 trades  win  27%  avg -0.203R  t  -5.6  total  -277.2R  | 1st half -0.239 2nd half -0.168 | markets + 0/11
+   coin flip on the same entries: -0.187R | median reward:risk 0.93 | median spread 0.12R | 2003-08 -> 2026-11
+   best market (video exits): EURUSD -0.047R on 358 trades; worst: USDCAD -0.266R
+
+== PULLBACK   (Pullback system: valid-low break + zone)  [H4]
+   A video exits:  1421 trades  win  47%  avg -0.149R  t  -5.2  total  -212.1R  | 1st half -0.142 2nd half -0.157 | markets + 0/11
+   B usual exits:   600 trades  win  29%  avg -0.162R  t  -2.9  total   -97.1R  | 1st half -0.180 2nd half -0.144 | markets + 2/11
+   coin flip on the same entries: -0.089R | median reward:risk 0.98 | median spread 0.05R | 1971-02 -> 2026-11
+   best market (video exits): USDJPY -0.007R on 158 trades; worst: BTCUSD -0.321R
+
+== PULLBACK   (Pullback system: valid-low break + zone)  [H1]
+   A video exits:  4380 trades  win  45%  avg -0.182R  t -10.9  total  -797.8R  | 1st half -0.170 2nd half -0.195 | markets + 0/11
+   B usual exits:  2071 trades  win  29%  avg -0.139R  t  -4.7  total  -287.8R  | 1st half -0.121 2nd half -0.157 | markets + 1/11
+   coin flip on the same entries: -0.157R | median reward:risk 0.95 | median spread 0.10R | 2002-07 -> 2026-11
+   best market (video exits): EURUSD -0.085R on 472 trades; worst: BTCUSD -0.367R
+
+== FIB_GZ     (Top 3 #3: golden zone + FVG)  [H1]
+   A video exits: 10793 trades  win  14%  avg -0.375R  t -23.0  total -4050.1R  | 1st half -0.405 2nd half -0.345 | markets + 0/11
+   B usual exits: 10793 trades  win  28%  avg -0.173R  t -13.2  total -1863.6R  | 1st half -0.177 2nd half -0.168 | markets + 0/11
+   coin flip on the same entries: -0.239R | median reward:risk 3.30 | median spread 0.25R | 2002-10 -> 2026-11
+   best market (video exits): US100Cash -0.152R on 629 trades; worst: NZDUSD -0.566R
+
+== FIB_GZ     (Top 3 #3: golden zone + FVG)  [M15]
+   A video exits: 13172 trades  win  10%  avg -0.540R  t -42.8  total -7113.9R  | 1st half -0.559 2nd half -0.521 | markets + 0/11
+   B usual exits: 13172 trades  win  23%  avg -0.315R  t -28.4  total -4148.0R  | 1st half -0.327 2nd half -0.303 | markets + 0/11
+   coin flip on the same entries: -0.464R | median reward:risk 3.29 | median spread 0.51R | 2022-08 -> 2026-11
+   best market (video exits): US100Cash -0.178R on 1082 trades; worst: NZDUSD -0.880R
+
+== PDH_FVG    (Most Profitable: PDH/PDL sweep + BOS + FVG, RR>=2.5)  [M5]
+   A video exits:  1587 trades  win  18%  avg -0.403R  t -10.0  total  -640.1R  | 1st half -0.394 2nd half -0.413 | markets + 0/11
+   B usual exits:   132 trades  win  17%  avg -0.515R  t  -5.5  total   -68.0R  | 1st half -0.493 2nd half -0.538 | markets + 0/11
+   coin flip on the same entries: -0.326R | median reward:risk 5.88 | median spread 0.25R | 2023-04 -> 2026-11
+   best market (video exits): BTCUSD -0.043R on 126 trades; worst: NZDUSD -0.868R
+
+== ONE_CANDLE (Top 3 #2: prior daily candle open sweep)  [30MIN]
+   A video exits:   322 trades  win  42%  avg -0.219R  t  -5.6  total   -70.6R  | 1st half -0.214 2nd half -0.225 | markets + 0/11
+   B usual exits:   189 trades  win  32%  avg -0.240R  t  -3.3  total   -45.3R  | 1st half -0.182 2nd half -0.297 | markets + 1/11
+   coin flip on the same entries: -0.210R | median reward:risk 0.80 | median spread 0.11R | 2022-08 -> 2026-11
+   best market (video exits): BTCUSD -0.077R on 35 trades; worst: USDCAD -0.396R
+
+== FIB_FVG    (Fibonacci Guide: H4 FVG + M15 sweep/ChoCH + 0.706)  [M15]
+   A video exits:  2831 trades  win  21%  avg -0.294R  t -11.4  total  -831.1R  | 1st half -0.294 2nd half -0.293 | markets + 0/11
+   B usual exits:  2320 trades  win  25%  avg -0.253R  t  -9.3  total  -586.3R  | 1st half -0.257 2nd half -0.249 | markets + 0/11
+   coin flip on the same entries: -0.280R | median reward:risk 2.40 | median spread 0.27R | 2022-08 -> 2026-11
+   best market (video exits): US500Cash -0.027R on 309 trades; worst: AUDUSD -0.553R
+
+=== ALL DONE 02:37:39

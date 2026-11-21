@@ -1,0 +1,119 @@
+# Volume Doesnt Work Unless You Do This
+# duration 10.9 min
+
+[00:00] The big players can easily manipulate price, but they can't manipulate volume that easily.
+[00:05] Volume feed is very useful. You can actually tell from price and volume relationships whether
+[00:10] somebody's playing with you or not. Let's get straight to the point. The markets are
+[00:14] constantly manipulated against you. Every single day the market is manipulated in some type of
+[00:20] fashion by big hedge funds, institutions, and big money who can artificially drive the price up
+[00:26] and artificially drive the price down. And it's meant to do just one thing. To take advantage of
+[00:31] the average retail investor like you and me, scare us out of our positions, and use us as liquidity.
+[00:38] I even posted a guide on how to spot this manipulation in my telegram, which is absolutely
+[00:44] free to join. To prove my point even more, here's an interview with an ex hedge fund manager Jim
+[00:50] Cramer. I know, Jim Cramer. He kind of has a reputation. But everything he is saying in
+[00:55] this interview is actually happening on a day-to-day basis in the markets.
+[01:25] And it's a very quick way to make money and very satisfying.
+[01:29] Your sole strategy just uses price action and price action alone. I can guarantee you that
+[01:36] strategy will not work in the long run because this manipulation tactic they use will falsely
+[01:41] exit you out of your positions. But here's the good news. While yes, the big players can easily
+[01:46] manipulate price, they can't so easily manipulate volume, which is exactly why we need to add it
+[01:52] to our current strategy. You see, when talking about charts, you can look at two things. Price,
+[01:57] did it go up, down, or sideways? But price is limited because it just shows you the outcome
+[02:02] of what happened. And as we proved before, that outcome can be manipulated. The second way of
+[02:08] looking at a chart is by looking at the volume. Volume shows you how much conviction was actually
+[02:14] behind that movement. How many traders participated, how much money was injected into the market to
+[02:19] make that move happen? You can almost think of it like an election. Price is the equivalent of
+[02:24] the president who won. So again, you are just seeing the outcome. But volume shows you the
+[02:29] amount of voters each side had. For example, say if we just had two people vote for the next
+[02:35] president, your uncle George and your aunt Boniqua. The result wouldn't really mean anything.
+[02:40] Two people voting is not enough people to get a good consensus on who's going to win the next
+[02:46] election. But if you had a hundred million people show up and vote, well now that's a different
+[02:51] story. It's the same thing with trading. If you have a big green candle with low volume,
+[02:56] that's pretty suspicious. If you have a big green candle with high amounts of volume,
+[03:00] that's conviction. So you shouldn't be asking where did price go, you should be asking how much
+[03:07] money did it take for price to get to that point. Now I know, when first using the volume
+[03:12] indicator, it can be super confusing. You don't really know what to look for. Should you be buying
+[03:17] when it's green, selling when it's red, big, small? What do I do? To help you out with this,
+[03:22] I have a simple blueprint to simplify everything. There are only three scenarios that you really
+[03:27] need to know. The first scenario is the healthy scenario, which is what you want to see. In this
+[03:33] scenario, you have a big green candle with high volume showing the large amounts of money is
+[03:38] supporting this move. Lots of money coming in and the chart agrees with that. This is exactly what you
+[03:44] want to see, but that all changes if this scenario happens. If you have a small candle with large
+[03:50] amounts of volume, this is a huge red flag. You see, whenever you have a small candle with large
+[03:56] amounts of volume, that is showing large amounts of money is coming into the market, but the price
+[04:02] isn't moving, which means the money is being absorbed. The buyers are pushing hard, but there's
+[04:08] an invisible wall, or in other words, a large seller absorbing the buyer. So here there's a
+[04:14] small candle, but if we look at the volume, there was a ton of volume showing the buyers are being
+[04:19] absorbed by a big seller. And look what happens. Price falls shortly after. Okay, so both of the
+[04:26] previous examples, the volume was high. But what happens if the volume is low? Well, if the
+[04:31] volume is low showing there isn't a lot of activity, yet the chart is still going up,
+[04:36] this just shows that there is no supply. Or in other words, the sellers are absent and there's
+[04:41] no friction against the buyers. So the buyers can push up the price easily because there's
+[04:46] no competition. Now I know what some of you are thinking. What if the volume bar is red? Or
+[04:50] what if the volume bar is green? Then what? To answer that question, let's do an episode of
+[04:55] MythBusters. A super common misconception about volume is green volume means buying and
+[05:02] red volume means selling, which is completely not true. You see, every trade requires a buyer
+[05:08] and a seller. So if you bought 69 shares, that means someone out there sold you 69 shares. For
+[05:14] every buyer, there's a seller, no exception. Volume is simply the amount of transactions that
+[05:20] took place, not who's winning. So a common misconception that I see the majority of
+[05:25] traders make is they see a red volume bar and they instantly think there is more selling activity,
+[05:30] which is not always the case. The color of the volume bar is simply just matching the color of
+[05:35] the candle above it. So if we go to our chart, you can see we have a red candle. And if we look
+[05:40] directly below that, we have a red volume bar. We have another red candle, we have another red
+[05:44] volume bar. We have a green candle, we have a green volume bar. The point I'm trying to get
+[05:49] in your head, the color of the volume bar has nothing to do with who is buying and who is
+[05:54] selling. It just shows if price closed above or below from where it opened. So in reality,
+[06:00] for the most part, the color of the volume bar is pretty irrelevant. All we care about is the size
+[06:05] of the volume bar. So putting all of this together, we can make a pretty good strategy for predicting
+[06:10] what price is about to do based on the volume. If price is going up and the volume is going up,
+[06:16] that is showing a strong uptrend. If price is going down and the volume is going down,
+[06:21] that is showing the sellers are getting weaker. That's pretty obvious. But when they start moving
+[06:26] opposite of each other, that's when the true signals start revealing themselves. And the best
+[06:31] part is, this strategy isn't just for one market. The volume concept works for every market out
+[06:36] there. Crypto, stocks, gold, whatever. Volume is in every market. And if you trade multiple
+[06:42] markets, it doesn't really make sense to have five different brokers for each asset class.
+[06:48] Why not just have one broker where you can trade everything all in one place? Introducing
+[06:56] you can now trade crypto, stocks, indices all in one place. No KYC, no annoying sign up fees,
+[07:03] just pure easy trading. When they first came to me and asked to sponsor one of my videos,
+[07:08] I said I would only do it if they gave my viewers a good deal because I'm a man of the people.
+[07:13] And oh boy, did I get you guys a good deal. If you use the link in my description,
+[07:18] the first hundred people that sign up with my link will instantly get a 20% deposit bonus up to
+[07:25] seven hundred and fifty dollars. So if you deposit, say, a thousand dollars, you will instantly get
+[07:31] two hundred dollars for absolutely free that you can use instantly to trade with. I've personally
+[07:37] been using them for a while now and I got to say they do a great job and make everything
+[07:42] really convenient and super user friendly. Go check it out and get that deposit bonus.
+[07:46] Okay, back to the video. You see, if we look at this chart, price is moving upwards. We're making
+[07:51] higher highs and higher lows. So if you are a price action trader and looking at price action
+[07:57] and price action alone, you'd be sitting there thinking this is a very strong uptrend. But the
+[08:02] moment we look at the volume, it tells us a completely different story. Even though the
+[08:08] price is going up, the volume is getting weaker. With every new high that price is making,
+[08:13] there is less and less transactions happening and the volume is getting smaller, which shows
+[08:19] weakness. With this weakness, you could easily predict the price is about to fall because of
+[08:25] the lack of volume, which is exactly what happens. The same exact thinking goes for the opposite
+[08:30] scenario. If we have a strong downtrend, price making lower lows and lower highs, but we look
+[08:35] at the volume and the volume is getting weaker as well. This is showing the sellers are getting
+[08:40] exhausted. Each drop in price has less and less transactions, which means the selling is
+[08:46] getting weaker, which often signals a bottom is forming, which again is exactly what happens.
+[08:52] So to combine everything that we just learned into your current strategy,
+[08:56] all you have to do is follow these simple steps. First, go to trading view. If you don't yet
+[09:01] have it, I'll leave a link in my description. Go to your chart, go to a larger time frame like
+[09:05] the daily, go to the indicators tab, search volume, click this default one. Before you even look at the
+[09:11] price action, look at the volume first. Zoom out on your chart and simply just look at what the
+[09:16] volume is doing. Is the volume increasing? Is the volume decreasing? Are there any unusual volume
+[09:23] spikes? Once you answer those questions, next is when you actually apply it to your strategy.
+[09:28] Say if you are using supply and demand. I've made multiple strategy videos using supply and
+[09:32] demand, so if you want a more in-depth explanation on that, you can watch those after this video.
+[09:38] But to explain it like you were 5 years old, it's basically just the start of a strong uptrend or
+[09:43] the start of a strong downtrend. You can almost think of it as support and resistance. In my
+[09:48] opinion, supply and demand is more accurate, but I'm just trying to explain it very simply.
+[09:53] Mark your areas of supply and demand on the chart. If price comes up to your area of supply,
+[09:58] or in other words, a resistance, then prints a small candle with large amounts of volume,
+[10:04] this is showing the sellers are absorbing the buyers, which also means your supply zone
+[10:09] is likely very strong. But if price has a big green candle breaking your area of supply
+[10:15] with large amounts of volume, this instantly shows you that supply level is likely very weak.
+[10:21] Volume can be a little confusing, and I know this from experience. So to help simplify this
+[10:26] process, I made a volume checklist. I just posted it in my telegram, which is completely
+[10:32] free to join. Just click the telegram link in my description, and you can check out the checklist.
+[10:37] I did this purely just to help you guys out. You don't need to buy a $5,000 course like some of
+[10:42] these other YouTubers are doing. Hopefully it helps, and hopefully you learned something
+[10:46] from this video. Thanks for watching, and I'll see you guys next time.

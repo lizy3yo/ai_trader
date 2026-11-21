@@ -1,0 +1,112 @@
+== SB_LDN (stop beyond the gap)
+   US500Cash   26 trades  win   4%  avg -1.273R  t -5.9  total  -33.1R  | target 3.2R  spread 1.07R  | coin -1.905R
+   US100Cash   23 trades  win   4%  avg -1.181R  t -6.1  total  -27.2R  | target 4.6R  spread 0.71R  | coin -1.268R
+   GOLD        30 trades  win   3%  avg -1.206R  t -6.3  total  -36.2R  | target 5.1R  spread 0.51R  | coin -1.780R
+   BTCUSD      49 trades  win   0%  avg -5.069R  t -3.1  total -248.4R  | target 1.8R  spread 2.50R  | coin -7.979R
+   EURUSD      35 trades  win   3%  avg -3.887R  t -4.8  total -136.0R  | target 2.4R  spread 2.75R  | coin -5.526R
+   GBPUSD      28 trades  win   7%  avg -3.010R  t -3.6  total  -84.3R  | target 0.9R  spread 2.08R  | coin -5.073R
+   USDJPY      30 trades  win   0%  avg -2.880R  t -4.4  total  -86.4R  | target 2.9R  spread 3.13R  | coin -5.250R
+   USDCHF      26 trades  win   0%  avg -3.430R  t -4.0  total  -89.2R  | target 0.7R  spread 2.91R  | coin -4.526R
+   USDCAD      31 trades  win   0%  avg -7.196R  t -4.9  total -223.1R  | target 2.7R  spread 5.20R  | coin -8.426R
+   AUDUSD      35 trades  win   0%  avg -9.084R  t -6.0  total -317.9R  | target 2.0R  spread 5.98R  | coin -11.838R
+   NZDUSD      29 trades  win   0%  avg -4.417R  t -6.2  total -128.1R  | target 1.0R  spread 4.55R  | coin -6.412R
+   ALL        342 trades  win   2%  avg -4.122R  t -11.2  total -1409.8R
+
+== SB_LDN (stop beyond FVG candle 1)
+   US500Cash   26 trades  win  23%  avg -0.691R  t -5.9  total  -18.0R  | target 0.8R  spread 0.27R  | coin -0.436R
+   US100Cash   23 trades  win  39%  avg -0.193R  t -0.8  total   -4.4R  | target 0.8R  spread 0.14R  | coin -0.180R
+   GOLD        30 trades  win  43%  avg -0.226R  t -1.2  total   -6.8R  | target 1.0R  spread 0.14R  | coin -0.273R
+   BTCUSD      49 trades  win  24%  avg -0.804R  t -4.2  total  -39.4R  | target 0.3R  spread 0.71R  | coin -1.003R
+   EURUSD      36 trades  win  14%  avg -0.866R  t -9.4  total  -31.2R  | target 0.7R  spread 0.81R  | coin -0.835R
+   GBPUSD      28 trades  win  14%  avg -0.872R  t -10.5  total  -24.4R  | target 0.3R  spread 0.63R  | coin -0.686R
+   USDJPY      31 trades  win  16%  avg -0.782R  t -3.3  total  -24.2R  | target 0.9R  spread 0.92R  | coin -1.188R
+   USDCHF      26 trades  win   4%  avg -1.062R  t -18.1  total  -27.6R  | target 0.2R  spread 1.16R  | coin -1.191R
+   USDCAD      31 trades  win   6%  avg -1.292R  t -9.4  total  -40.0R  | target 0.4R  spread 1.25R  | coin -1.486R
+   AUDUSD      35 trades  win   3%  avg -1.683R  t -9.8  total  -58.9R  | target 0.6R  spread 1.76R  | coin -2.056R
+   NZDUSD      29 trades  win   3%  avg -1.409R  t -10.1  total  -40.9R  | target 0.2R  spread 1.52R  | coin -1.681R
+   ALL        344 trades  win  17%  avg -0.918R  t -16.8  total -315.9R
+
+== SB_9AM (stop beyond the gap)
+   US500Cash   20 trades  win  10%  avg -0.346R  t -0.7  total   -6.9R  | target 3.7R  spread 0.54R  | coin -0.877R
+   US100Cash    6 trades  win  17%  avg +0.046R  t +0.0  total   +0.3R  | target 6.3R  spread 0.26R  | coin -0.316R
+   GOLD        11 trades  win   9%  avg -0.816R  t -4.4  total   -9.0R  | target 5.2R  spread 0.36R  | coin -1.502R
+   BTCUSD      39 trades  win   3%  avg -1.931R  t -6.2  total  -75.3R  | target 0.6R  spread 1.65R  | coin -3.684R
+   EURUSD      25 trades  win   4%  avg -2.267R  t -4.5  total  -56.7R  | target 1.1R  spread 3.50R  | coin -4.426R
+   GBPUSD      13 trades  win   0%  avg -1.696R  t -5.4  total  -22.1R  | target 0.5R  spread 1.64R  | coin -1.918R
+   USDJPY      25 trades  win   0%  avg -2.198R  t -4.5  total  -55.0R  | target 1.4R  spread 1.92R  | coin -2.576R
+   USDCHF      28 trades  win   0%  avg -3.835R  t -3.7  total -107.4R  | target 1.0R  spread 2.98R  | coin -4.610R
+   USDCAD      21 trades  win   0%  avg -5.177R  t -3.2  total -108.7R  | target 1.3R  spread 5.01R  | coin -7.415R
+   AUDUSD      20 trades  win   0%  avg -3.741R  t -4.3  total  -74.8R  | target 0.5R  spread 2.99R  | coin -4.548R
+   NZDUSD      22 trades  win   0%  avg -8.068R  t -3.8  total -177.5R  | target 0.5R  spread 5.29R  | coin -9.373R
+   ALL        230 trades  win   3%  avg -3.013R  t -9.0  total -693.0R
+
+== SB_9AM (stop beyond FVG candle 1)
+   US500Cash   20 trades  win  30%  avg -0.383R  t -1.5  total   -7.7R  | target 1.1R  spread 0.20R  | coin -0.424R
+   US100Cash    6 trades  win  50%  avg +0.098R  t +0.2  total   +0.6R  | target 1.6R  spread 0.09R  | coin -0.072R
+   GOLD        11 trades  win  45%  avg +0.059R  t +0.1  total   +0.6R  | target 1.0R  spread 0.14R  | coin -0.125R
+   BTCUSD      39 trades  win  15%  avg -0.967R  t -5.0  total  -37.7R  | target 0.2R  spread 0.46R  | coin -0.914R
+   EURUSD      25 trades  win  20%  avg -0.671R  t -4.0  total  -16.8R  | target 0.3R  spread 0.80R  | coin -0.828R
+   GBPUSD      13 trades  win  23%  avg -0.723R  t -4.9  total   -9.4R  | target 0.2R  spread 0.64R  | coin -0.739R
+   USDJPY      25 trades  win  16%  avg -0.849R  t -7.3  total  -21.2R  | target 0.4R  spread 0.82R  | coin -0.940R
+   USDCHF      28 trades  win   7%  avg -1.089R  t -8.5  total  -30.5R  | target 0.3R  spread 1.13R  | coin -1.122R
+   USDCAD      21 trades  win   5%  avg -1.078R  t -8.5  total  -22.6R  | target 0.4R  spread 1.21R  | coin -1.304R
+   AUDUSD      20 trades  win  15%  avg -1.085R  t -6.4  total  -21.7R  | target 0.2R  spread 1.25R  | coin -1.411R
+   NZDUSD      22 trades  win   9%  avg -1.700R  t -9.0  total  -37.4R  | target 0.2R  spread 2.01R  | coin -2.105R
+   ALL        230 trades  win  17%  avg -0.886R  t -13.7  total -203.8R
+
+== GOLD_SCALP (1h+15m trend, 15m zone, 1m sweep + close back, target next 15m swing)
+   US500Cash   681 trades  win  58%  avg -0.299R  t -10.2  total  -203.5R  | target 0.1R  spread 0.21R  | coin -0.305R
+   US100Cash   671 trades  win  66%  avg -0.164R  t -5.7  total  -110.0R  | target 0.2R  spread 0.13R  | coin -0.195R
+   GOLD        685 trades  win  58%  avg -0.253R  t -8.8  total  -173.6R  | target 0.2R  spread 0.16R  | coin -0.246R
+   BTCUSD     1021 trades  win  45%  avg -0.640R  t -18.0  total  -653.6R  | target 0.1R  spread 0.40R  | coin -0.632R
+   EURUSD      756 trades  win  31%  avg -1.006R  t -18.3  total  -760.8R  | target 0.2R  spread 0.58R  | coin -0.989R
+   GBPUSD      744 trades  win  32%  avg -0.984R  t -20.4  total  -731.9R  | target 0.1R  spread 0.59R  | coin -0.973R
+   USDJPY      758 trades  win  37%  avg -0.789R  t -17.1  total  -598.4R  | target 0.2R  spread 0.49R  | coin -0.787R
+   USDCHF      537 trades  win  27%  avg -1.414R  t -14.0  total  -759.4R  | target 0.1R  spread 0.71R  | coin -1.424R
+   USDCAD      528 trades  win  21%  avg -1.604R  t -15.5  total  -847.0R  | target 0.2R  spread 0.79R  | coin -1.598R
+   AUDUSD      540 trades  win  23%  avg -1.321R  t -19.3  total  -713.2R  | target 0.1R  spread 0.73R  | coin -1.300R
+   NZDUSD      548 trades  win  19%  avg -1.963R  t -16.7  total -1075.7R  | target 0.2R  spread 0.82R  | coin -1.949R
+   ALL        7469 trades  win  39%  avg -0.887R  t -46.6  total -6627.1R
+
+== GOLD_SCALP (sensitivity: only targets >= 1.5R)
+   US500Cash    60 trades  win  20%  avg -0.398R  t -1.7  total   -23.9R  | target 2.9R  spread 0.43R  | coin -0.393R
+   US100Cash    64 trades  win  30%  avg +0.083R  t +0.4  total    +5.3R  | target 2.3R  spread 0.28R  | coin -0.220R
+   GOLD         57 trades  win  28%  avg -0.111R  t -0.5  total    -6.3R  | target 2.7R  spread 0.29R  | coin -0.229R
+   BTCUSD       51 trades  win   2%  avg -1.997R  t -7.1  total  -101.8R  | target 2.4R  spread 0.73R  | coin -1.927R
+   EURUSD       62 trades  win   2%  avg -2.899R  t -8.2  total  -179.7R  | target 3.3R  spread 1.74R  | coin -2.844R
+   GBPUSD       55 trades  win   2%  avg -3.089R  t -6.6  total  -169.9R  | target 2.6R  spread 1.71R  | coin -3.033R
+   USDJPY       75 trades  win   5%  avg -1.973R  t -6.4  total  -148.0R  | target 3.2R  spread 1.09R  | coin -1.972R
+   USDCHF       32 trades  win   3%  avg -5.320R  t -4.6  total  -170.2R  | target 2.6R  spread 2.72R  | coin -5.244R
+   USDCAD       55 trades  win   0%  avg -5.289R  t -6.6  total  -290.9R  | target 2.4R  spread 3.77R  | coin -5.292R
+   AUDUSD       41 trades  win   2%  avg -3.361R  t -8.1  total  -137.8R  | target 2.4R  spread 2.99R  | coin -3.325R
+   NZDUSD       45 trades  win   0%  avg -5.812R  t -6.5  total  -261.5R  | target 3.0R  spread 3.77R  | coin -5.821R
+   ALL         597 trades  win   9%  avg -2.487R  t -15.0  total -1484.8R
+
+== GOLD_SCALP (sensitivity: fixed 2R target)
+   US500Cash   681 trades  win  24%  avg -0.329R  t -6.9  total  -223.7R  | target 2.0R  spread 0.21R  | coin -0.248R
+   US100Cash   671 trades  win  30%  avg -0.144R  t -2.8  total   -96.9R  | target 2.0R  spread 0.13R  | coin -0.152R
+   GOLD        685 trades  win  28%  avg -0.210R  t -4.3  total  -144.1R  | target 2.0R  spread 0.16R  | coin -0.173R
+   BTCUSD     1021 trades  win  19%  avg -0.628R  t -13.7  total  -641.5R  | target 2.0R  spread 0.40R  | coin -0.586R
+   EURUSD      756 trades  win  14%  avg -0.990R  t -15.9  total  -748.1R  | target 2.0R  spread 0.58R  | coin -0.955R
+   GBPUSD      744 trades  win  12%  avg -1.009R  t -18.5  total  -751.0R  | target 2.0R  spread 0.59R  | coin -0.988R
+   USDJPY      758 trades  win  18%  avg -0.736R  t -13.1  total  -557.8R  | target 2.0R  spread 0.49R  | coin -0.716R
+   USDCHF      537 trades  win  13%  avg -1.386R  t -13.1  total  -744.4R  | target 2.0R  spread 0.71R  | coin -1.434R
+   USDCAD      528 trades  win  10%  avg -1.594R  t -14.9  total  -841.4R  | target 2.0R  spread 0.79R  | coin -1.585R
+   AUDUSD      540 trades  win   9%  avg -1.351R  t -18.9  total  -729.3R  | target 2.0R  spread 0.73R  | coin -1.339R
+   NZDUSD      548 trades  win   7%  avg -1.982R  t -16.7  total -1086.0R  | target 2.0R  spread 0.82R  | coin -1.944R
+   ALL        7469 trades  win  17%  avg -0.879R  t -41.1  total -6564.3R
+
+== MS_PULLBACK (15m body-close break, pullback to strong-low zone, 1m confirm, stop beyond strong low, target weak high)
+   US500Cash    85 trades  win  46%  avg -0.105R  t -0.9  total    -8.9R  | target 1.1R  spread 0.07R  | coin -0.074R
+   US100Cash    76 trades  win  47%  avg +0.125R  t +0.7  total    +9.5R  | target 1.6R  spread 0.04R  | coin -0.018R
+   GOLD         75 trades  win  40%  avg -0.149R  t -1.0  total   -11.2R  | target 1.4R  spread 0.05R  | coin -0.052R
+   BTCUSD      113 trades  win  37%  avg -0.155R  t -1.3  total   -17.5R  | target 1.3R  spread 0.17R  | coin -0.163R
+   EURUSD       86 trades  win  31%  avg -0.463R  t -4.5  total   -39.8R  | target 1.3R  spread 0.30R  | coin -0.521R
+   GBPUSD       82 trades  win  44%  avg -0.223R  t -2.0  total   -18.3R  | target 1.1R  spread 0.25R  | coin -0.335R
+   USDJPY       82 trades  win  43%  avg -0.094R  t -0.7  total    -7.7R  | target 1.4R  spread 0.19R  | coin -0.143R
+   USDCHF       61 trades  win  41%  avg -0.553R  t -3.3  total   -33.8R  | target 0.9R  spread 0.38R  | coin -0.568R
+   USDCAD       58 trades  win  36%  avg -0.449R  t -3.9  total   -26.1R  | target 1.0R  spread 0.42R  | coin -0.568R
+   AUDUSD       60 trades  win  25%  avg -0.620R  t -5.5  total   -37.2R  | target 1.1R  spread 0.43R  | coin -0.672R
+   NZDUSD       62 trades  win  21%  avg -0.753R  t -7.1  total   -46.7R  | target 1.2R  spread 0.52R  | coin -0.677R
+   ALL         840 trades  win  38%  avg -0.283R  t -6.9  total -237.5R
+

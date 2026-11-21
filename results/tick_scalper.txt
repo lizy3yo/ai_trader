@@ -1,0 +1,47 @@
+VIDEO EA on REAL MT5 ticks (bid/ask), $50 start, 0.01 lot per $100 (41x)
+
+== GOLD, the video's own week (6 days, real median spread 55 pts)
+   REAL spread, trail from entry       3300 trades (550/day)  win  18%  avg  -1.42 bp/trade (spread 1.47 bp)  $50 -> $0.00  max DD 100%
+   VIDEO 5-pt spread, trail from entry  3300 trades (550/day)  win  35%  avg  -0.08 bp/trade (spread 0.12 bp)  $50 -> $15.56  max DD 73%
+   BEST-CASE ECN ~20 pts, trail from entry  3299 trades (550/day)  win  29%  avg  -0.45 bp/trade (spread 0.49 bp)  $50 -> $0.11  max DD 100%
+   REAL spread, trail after +50        1723 trades (287/day)  win  69%  avg  -1.37 bp/trade (spread 1.45 bp)  $50 -> $0.00  max DD 100%
+   VIDEO 5-pt spread, trail after +50  2116 trades (353/day)  win  78%  avg  -0.06 bp/trade (spread 0.12 bp)  $50 -> $19.86  max DD 76%
+   BEST-CASE ECN ~20 pts, trail after +50  1969 trades (328/day)  win  76%  avg  -0.39 bp/trade (spread 0.49 bp)  $50 -> $1.29  max DD 98%
+
+== GOLD 26 Oct - 6 Nov: tester-style FAKE ticks vs REAL ticks (trail from entry)
+   FAKE ticks from M1 bars, 5-pt spread  4215 trades (422/day)  win  62%  avg  +1.90 bp/trade (spread 0.12 bp)  $50 -> $4,183,690,742,876,710.00  max DD 5%
+   FAKE ticks, real 55-pt spread       4213 trades (421/day)  win  42%  avg  +0.65 bp/trade (spread 1.37 bp)  $50 -> $2,160,766.56  max DD 57%
+   REAL ticks, 5-pt spread             5216 trades (522/day)  win  35%  avg  -0.05 bp/trade (spread 0.12 bp)  $50 -> $13.96  max DD 77%
+   REAL ticks, real spread             5218 trades (522/day)  win  17%  avg  -1.34 bp/trade (spread 1.42 bp)  $50 -> $0.00  max DD 100%
+
+== All markets, last 2 weeks (26 Oct - 6 Nov 2026), real spread
+ GOLD (10 days, 3,257,015 ticks, median spread 1.38 bp vs trail 1.22 bp)
+   trail from entry                    5218 trades (522/day)  win  17%  avg  -1.34 bp/trade (spread 1.42 bp)  $50 -> $0.00  max DD 100%
+   trail after +50                     2665 trades (266/day)  win  69%  avg  -1.56 bp/trade (spread 1.42 bp)  $50 -> $0.00  max DD 100%
+ BTCUSD (12 days, 631,308 ticks, median spread 5.12 bp vs trail 1.22 bp)
+   trail from entry                   10443 trades (870/day)  win   9%  avg  -4.64 bp/trade (spread 5.13 bp)  $50 -> $0.00  max DD 100%
+   trail after +50                     4971 trades (414/day)  win  45%  avg  -4.52 bp/trade (spread 5.13 bp)  $50 -> $0.00  max DD 100%
+ US500Cash (10 days, 1,202,264 ticks, median spread 1.05 bp vs trail 1.22 bp)
+   trail from entry                    2857 trades (286/day)  win  18%  avg  -1.16 bp/trade (spread 1.11 bp)  $50 -> $0.00  max DD 100%
+   trail after +50                     1586 trades (159/day)  win  70%  avg  -0.97 bp/trade (spread 1.10 bp)  $50 -> $0.06  max DD 100%
+ EURUSD (10 days, 954,460 ticks, median spread 1.79 bp vs trail 1.22 bp)
+   trail from entry                     482 trades (48/day)  win  11%  avg  -2.09 bp/trade (spread 2.30 bp)  $50 -> $0.76  max DD 98%
+   trail after +50                      237 trades (24/day)  win  64%  avg  -2.79 bp/trade (spread 2.49 bp)  $50 -> $3.01  max DD 94%
+ GBPUSD (10 days, 1,162,808 ticks, median spread 1.79 bp vs trail 1.22 bp)
+   trail from entry                     410 trades (41/day)  win  12%  avg  -2.47 bp/trade (spread 2.48 bp)  $50 -> $0.75  max DD 99%
+   trail after +50                      215 trades (22/day)  win  60%  avg  -3.16 bp/trade (spread 2.86 bp)  $50 -> $2.80  max DD 95%
+ USDJPY (10 days, 1,916,734 ticks, median spread 1.59 bp vs trail 1.22 bp)
+   trail from entry                     512 trades (51/day)  win  11%  avg  -1.94 bp/trade (spread 1.96 bp)  $50 -> $0.82  max DD 98%
+   trail after +50                      246 trades (25/day)  win  63%  avg  -2.89 bp/trade (spread 2.05 bp)  $50 -> $2.41  max DD 95%
+ USDCHF (10 days, 980,026 ticks, median spread 3.18 bp vs trail 1.22 bp)
+   trail from entry                    1052 trades (105/day)  win   4%  avg -17.41 bp/trade (spread 15.88 bp)  $50 -> $0.00  max DD 100%
+   trail after +50                      653 trades (65/day)  win  31%  avg -25.41 bp/trade (spread 22.95 bp)  $50 -> $0.00  max DD 100%
+ USDCAD (10 days, 850,319 ticks, median spread 2.15 bp vs trail 1.22 bp)
+   trail from entry                     278 trades (28/day)  win   6%  avg  -2.64 bp/trade (spread 2.56 bp)  $50 -> $2.41  max DD 95%
+   trail after +50                      131 trades (13/day)  win  68%  avg  -1.81 bp/trade (spread 2.55 bp)  $50 -> $18.00  max DD 66%
+ AUDUSD (10 days, 786,280 ticks, median spread 3.43 bp vs trail 1.22 bp)
+   trail from entry                     661 trades (66/day)  win   5%  avg  -4.09 bp/trade (spread 4.21 bp)  $50 -> $0.00  max DD 100%
+   trail after +50                      303 trades (30/day)  win  55%  avg  -3.77 bp/trade (spread 4.65 bp)  $50 -> $0.38  max DD 99%
+ NZDUSD (10 days, 742,740 ticks, median spread 5.28 bp vs trail 1.22 bp)
+   trail from entry                     967 trades (97/day)  win   2%  avg  -6.20 bp/trade (spread 6.41 bp)  $50 -> $0.00  max DD 100%
+   trail after +50                      437 trades (44/day)  win  40%  avg  -6.76 bp/trade (spread 7.29 bp)  $50 -> $0.00  max DD 100%

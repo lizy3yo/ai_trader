@@ -1,9 +1,9 @@
 {
  "symbol": "USDCHF",
  "tick_size": 1e-05,
- "tick_value": 1.2086,
+ "tick_value": 1.1921,
  "point": 1e-05,
- "tick_value_profit_ccy": 1.2097310767816314,
+ "tick_value_profit_ccy": 1.1931750387781888,
  "currency_profit": "CHF",
  "contract_size": 100000.0,
  "volume_min": 0.01,

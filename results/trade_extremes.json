@@ -1,0 +1,69 @@
+{
+ "sp500": {
+  "trades": 292,
+  "best_R": 0.81,
+  "best_when": "2025-04-10",
+  "worst_R": -1.04,
+  "worst_when": "2018-10-10",
+  "avg_win_R": 0.24,
+  "avg_loss_R": -0.35,
+  "max_dd_R": 4.3,
+  "loss_streak": 3,
+  "best_month_R": 1.5,
+  "worst_month_R": -2.0,
+  "best_year": "2013 +4.6R",
+  "worst_year": "2018 -3.0R"
+ },
+ "gold": {
+  "trades": 231,
+  "best_R": 1.67,
+  "best_when": "2024-03-04",
+  "worst_R": -1.47,
+  "worst_when": "2023-04-10",
+  "avg_win_R": 1.6,
+  "avg_loss_R": -1.06,
+  "max_dd_R": 9.0,
+  "loss_streak": 6,
+  "best_month_R": 9.7,
+  "worst_month_R": -3.1,
+  "best_year": "2020 +22.2R",
+  "worst_year": "2014 -4.8R"
+ },
+ "jp225": {
+  "trades": 43,
+  "best_R": 1.88,
+  "best_when": "2013-04-05",
+  "worst_R": -1.02,
+  "worst_when": "2023-10-03",
+  "avg_win_R": 0.36,
+  "avg_loss_R": -0.64,
+  "max_dd_R": 1.4,
+  "loss_streak": 2,
+  "best_month_R": 1.9,
+  "worst_month_R": -1.0,
+  "best_year": "2013 +2.8R",
+  "worst_year": "2023 -0.3R"
+ },
+ "nasdaq": {
+  "trades": 341,
+  "best_R": 1.5,
+  "best_when": "2026-07-14",
+  "worst_R": -1.0,
+  "worst_when": "2026-08-17",
+  "avg_win_R": 1.36,
+  "avg_loss_R": -0.96,
+  "max_dd_R": 17.1,
+  "loss_streak": 9,
+  "best_month_R": 24.4,
+  "worst_month_R": 6.2,
+  "best_year": "2026 +76.1R",
+  "worst_year": "2026 +76.1R"
+ },
+ "index": {
+  "best_month": "2020-04 +12.3%",
+  "worst_month": "2020-03 -13.4%",
+  "best_year": "2013 +29.4%",
+  "worst_year": "2022 -19.5%",
+  "max_dd_pct": 34.2
+ }
+}

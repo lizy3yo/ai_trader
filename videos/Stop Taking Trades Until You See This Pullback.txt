@@ -1,0 +1,169 @@
+# Stop Taking Trades Until You See This Pullback
+# duration 9.9 min
+
+[00:00] There's one signal that tells you exactly when you should be entering a trade, and today
+[00:04] I'm gonna show you that signal.
+[00:06] It shows up on almost every single chart, and once you see it, you cannot unsee it.
+[00:12] And once you get good at spotting it, you can make a ton of fucking money.
+[00:16] Now, I just released my telegram, I share all the plays I'm watching, useful trading
+[00:20] tips, and a shit ton of value.
+[00:23] The best part is, it's completely free to join.
+[00:25] If you wanna check it out, I'll leave it in the pinned comment.
+[00:28] Rights almost never reverses in a clean sweep.
+[00:31] Usually, it does what's called a pullback.
+[00:36] That pullback, that tiny hesitation, is the highest probability entry you could possibly
+[00:41] have on a chart.
+[00:42] Look, Bitcoin, 4-hour timeframe, uptrend, pullback, then the run, gold, downtrend, pullback, then
+[00:49] the run, Microsoft, same thing.
+[00:51] It's everywhere.
+[00:52] But here's the thing, everyone knows pullbacks exist, but what everyone doesn't know
+[00:57] is how to trade them correctly.
+[00:59] I want you to picture this.
+[01:01] Price has been falling, suddenly strong buying starts occurring, it rips upwards, you feel
+[01:06] the buyers stepping in, price is breaking previous highs, massive green candles are forming,
+[01:11] you want in, as the chart is going up, so you buy.
+[01:15] This is possibly one of the worst mistakes you can possibly make.
+[01:19] Here's why, if you buy at the highs with a tight stop, there's a very good chance
+[01:24] price pulls back before continuing up, meaning this pullback alone would stop you out, and
+[01:30] right after doing so, it continues up.
+[01:33] So you were right about the idea of the trade, but you still ended up losing.
+[01:37] So then you think, fine, I'll use a wider stop, which is an even worse idea, because
+[01:41] now if the trend fails, this time, your risk to reward is so blown out of proportion,
+[01:47] so this time when you lose, your portfolio gets absolutely obliterated.
+[01:52] You see the trap, tight stop, you get shaken out, wide stop, you get obliterated.
+[01:57] This is exactly why 99% of traders aren't profitable.
+[02:01] To solve this problem, you need to incorporate the pullback system.
+[02:06] Why the pullback system works so well is because of one core idea, buy low, sell high.
+[02:12] Like if cavemen used to trade, this is the exact phrase they would be writing on
+[02:17] the walls.
+[02:18] So it sounds simple, but even with the simplicity of the statement, most traders ignore it completely.
+[02:24] Pullbacks give you one major advantage, and that advantage is risk to reward.
+[02:29] All the top traders in the world understand risk management, and all of them use it.
+[02:34] You see, instead of chasing a trade while it's moving upwards, you should always
+[02:38] wait for a pullback before entering, because in all cases, all of them, you'll be entering
+[02:43] lower, which if you're entering lower, you'll be able to use tighter stop losses where being
+[02:48] wrong almost costs nothing.
+[02:50] And if you're also entering lower, that also means your take profits are bigger.
+[02:55] So in all cases, you have smaller losses when you're wrong, bigger wins when you're right.
+[03:01] That's the entire edge.
+[03:03] But none of this matters if you don't know how to do it correctly.
+[03:07] One of the very first things you learn as a trader is uptrends and downtrends.
+[03:11] It's almost like the sippy cup of trading.
+[03:13] A chart that makes higher highs and higher lows is an uptrend.
+[03:16] A chart that makes lower lows and lower highs is a downtrend.
+[03:19] Simple enough.
+[03:20] Everybody knows this.
+[03:21] Now, you may be thinking, why are you even going over this?
+[03:23] I already know all this.
+[03:24] Well, what if I told you, you're probably doing all of this completely wrong?
+[03:28] Let me explain.
+[03:29] So going back to our example, the chart does this, making higher highs and higher lows.
+[03:33] And as we already stated, it's an uptrend, okay?
+[03:36] But then something interesting happens.
+[03:37] The chart starts heading downwards, which in this process, price makes this low and
+[03:42] breaks right through it.
+[03:43] And this exact point is where I see the majority of traders make the mistake.
+[03:47] Since price broke this low, a lot of traders think we are now in a reversal and price is
+[03:51] in a downtrend.
+[03:52] So in return, they start looking for short trades because they now think price is going
+[03:56] to head lower.
+[03:57] But what if I told you this chart is actually still fundamentally bullish?
+[04:01] You see, sure price made this low.
+[04:05] But this low is actually not a low at all, or at least a valid one.
+[04:09] Why?
+[04:10] Because it never broke the valid low, which is right here.
+[04:12] I want to make this very clear.
+[04:14] In order for a low to be validated, it needs to break the previous high.
+[04:18] If you do not understand this part of the strategy, the strategy will not work.
+[04:23] You are done, fired.
+[04:27] So say if price does break this high, we now know this is a valid low.
+[04:31] Okay, good.
+[04:32] So now price is in an uptrend, which means we should only look for bullish trades.
+[04:37] The only time we should start looking for short trades is if price breaks this low.
+[04:41] It can do anything right here.
+[04:42] It can go up, down, sideways, literally anything.
+[04:45] As long as it doesn't break this low, we are in an uptrend.
+[04:48] Now say instead of doing this, price did end up breaking upward.
+[04:52] Since price did break our previous high, our new low will be transferred from this point
+[04:56] to this point.
+[04:57] So let me show you a real chart example.
+[04:59] Here we have higher highs and higher lows.
+[05:02] This here is the valid low because this low was the low that broke the previous high.
+[05:07] Later, price drops and closes beneath it.
+[05:10] That is our signal that price is now in a downtrend.
+[05:14] One rule you cannot skip.
+[05:16] You must wait for this candle to actually close below the valid low.
+[05:20] Just like it did here.
+[05:21] If a candle wicks through it, then pulls back, this is a trap and is not a valid break.
+[05:27] I cannot repeat this enough, the candle must close below the low for a system to be valid.
+[05:33] So in our example, the candle did close beneath the low.
+[05:36] So we know we are in the start of a downtrend and it is valid and now we can wait for a pullback.
+[05:43] Now a pullback can technically form anywhere, that's the problem.
+[05:46] We don't want to enter just because we see a pullback.
+[05:48] And if you're just guessing which pullback to actually use, you're gambling.
+[05:52] Which brings me to step 2.
+[05:53] From my experience, there's a specific zone where when it forms, price bounces from it
+[05:58] over and over.
+[06:00] Supply and demand level.
+[06:01] It's a pretty simple idea.
+[06:02] There are areas where big buyers or sellers load it up.
+[06:05] When price returns to that zone, there's a very high chance it reacts.
+[06:10] It's the same logic as support and resistance, just more efficient.
+[06:13] To mark these zones, all you want to do is look for a sharp impulsive move.
+[06:17] The candle that started that move is the zone.
+[06:20] Sharp move up, the candle that started that move is the demand zone.
+[06:24] Sharp move down, the candle that started that move is the supply zone.
+[06:27] So going back to our example, usually in most cases while price breaks the previous valid
+[06:33] low or high, it usually does so in a very sharp manner.
+[06:37] Which in this scenario, leaves behind a supply zone.
+[06:40] Take the last candle before the move kicked off, draw a rectangle from its high to its
+[06:46] low.
+[06:47] That box is our supply zone.
+[06:49] Again, it's very important that this supply zone started a sharp move.
+[06:54] If the drop was gradual and slowly dropped, it wouldn't be a valid supply zone.
+[06:59] But in this case, the move was sharp, so we know we have a valid supply zone.
+[07:03] Now it's time to enter the trade.
+[07:05] We get the pullback we were waiting for, it enters into our supply zone, we set our stop
+[07:09] loss slightly above the supply zone, we set our take profit at the previous low.
+[07:14] Not only did we wait for a pullback, but we entered into a zone so strong that price
+[07:20] does exactly as we thought it would and reverses exactly at this point, resulting in a beautiful
+[07:27] winning trade.
+[07:28] Let's do one more example to really make sure you understand the strategy.
+[07:32] Here we have a downtrend, price is making lower highs and lower lows.
+[07:36] So where we currently are, where is the high that price needs to break in order for this
+[07:41] to be considered an uptrend?
+[07:43] Is it A, B, or C?
+[07:45] I'll give you 5 seconds to think of your answer.
+[07:51] Well, this high was the latest high that broke the most recent previous low.
+[07:56] So C is the high that needs to be broken in order for price to be in an uptrend.
+[08:00] Price starts going up and does indeed break the previous high.
+[08:04] I also want you to note, it not only broke this high, but it closed above it, which
+[08:09] is very important.
+[08:10] So now that price broke the previous high, we now know we're in an uptrend, and we
+[08:14] should look for a spot to enter with our pullback system.
+[08:17] Price spiked up pretty aggressively here, so we can take our first candle that started
+[08:22] this spike, marked from the low to the high of this candle.
+[08:25] This leaves us with our demand zone.
+[08:27] Now all we have to do is wait for price to do a pullback, and enter when it reaches
+[08:31] our demand zone.
+[08:32] Once it does, set your stop loss below the demand zone, and set your take profit at
+[08:37] the highs.
+[08:38] I also want you to realize something, this was an actual trade I took on Nvidia, and
+[08:42] if you look at our setup, the risk to reward is absolutely phenomenal.
+[08:47] Our stop loss is super small, so if we do lose, it basically does nothing.
+[08:52] And our take profit is massive, so if we win, our win is going to be ginormous.
+[08:58] I entered this trade with $90,000.
+[09:00] The stop loss is a 2% loss, which is only $1,800, but the take profit is a 20% win,
+[09:08] which is $18,000.
+[09:09] So we are risking only $1,800 to win $18,000.
+[09:13] Which if you consistently do this, and are patient enough for the levels to actually
+[09:17] get hit, the edge is so great, which is exactly why this strategy works in the long run.
+[09:23] So we enter the trade, wait patiently, and price hits our take profit for an $18,000
+[09:29] win.
+[09:30] That's the pullback system.
+[09:31] If you want to see more of the trades I take, I post a lot of my trade ideas, like
+[09:35] this Nvidia one, in my telegram.
+[09:37] Again, it's completely free to join, you can get a ton of value in there, the link
+[09:42] will be in my pinned comment.
+[09:43] If you're using the pullback system, you won't regret it.
+[09:46] Thanks for watching, and I'll see you guys next time.

@@ -1,0 +1,184 @@
+# How To Grow a Small Trading Account
+# duration 9.3 min
+
+[00:00] So, you're new to day trading and have a very small amount of money in your account
+[00:04] and you want to grow this balance as quickly as humanly possible.
+[00:07] So you can have millions of dollars and sale your private yacht to pick up a fancy pizza
+[00:12] in Italy.
+[00:13] Now, I get it.
+[00:14] Not everybody has hundreds of thousands of dollars to start out with.
+[00:17] You may only have, dare I say it, a hundred dollars.
+[00:21] That's exactly why in this video I'm going to show you my blueprint to grow a portfolio
+[00:26] with only a hundred dollars in it and perform mathematically proven tactics to grow this
+[00:31] balance to a thriving successful portfolio with millions of dollars inside.
+[00:37] To start us off, we're going to start with one of the most important tactics that helped
+[00:41] me the most when I was a beginner trader and that topic is risk management.
+[00:45] Now, I know risk management is probably one of the most boring topics to talk about,
+[00:52] but I'm telling you right now, it doesn't matter how successful your trading strategy
+[00:56] is, if you don't have good risk management, you will not grow your account.
+[01:00] If your risk management is bad, honestly, you're better off going to the casino and putting
+[01:05] all your money on red because you're basically gambling at that point.
+[01:12] Think of your trading account as a lifeboat.
+[01:14] Every dollar is a passenger you need to protect and too many passengers and too many routes.
+[01:19] Your lifeboat, well, it's very likely it's going to sink.
+[01:23] If you truly want to grow your account, you have to aim for longevity and consistent profit.
+[01:27] The reason why trading with high risk is a problem is because of a little thing called
+[01:32] consecutive losses.
+[01:33] I don't care how good you think your trading strategy is, every trading strategy will
+[01:37] have consecutive losses.
+[01:39] If you have five or seven losses in a row and you're risking 20% per trade, your lifeboat,
+[01:44] well, let's just say your lifeboat is going to be at the bottom of the ocean very quickly.
+[01:49] This is exactly why some of the most successful traders out there follow what's called the
+[01:54] two percent rule.
+[01:55] The two percent rule is simple, only risk two percent of your trading balance per trade.
+[01:59] Let me show you why.
+[02:00] This, this is a trading simulator.
+[02:02] We're going to start with a hundred dollars, have a win probability of 60%, have two wins
+[02:07] for every loss, take 500 trades, and finally, we'll risk 20% per trade.
+[02:12] Now this, this is absolutely wild.
+[02:14] Even though we have a successful trading strategy with a win rate of 60%, meaning we're
+[02:19] spending more than we're losing, even though our current strategy is successful, our risk
+[02:24] has the potential to absolutely ruin this strategy.
+[02:27] For example, the key statistic we want to focus on is the max drawdown.
+[02:31] So look at this.
+[02:32] If we risk 20% of our capital on each trade, our biggest max drawdown is 90.4%.
+[02:39] Meaning there's a probable chance that if we continuously use this exact same setup,
+[02:44] we would potentially end up losing close to 90% of our money we initially invested.
+[02:49] Gone.
+[02:50] Set up in flames, that money, gone.
+[02:52] Even though we have a successful strategy, could you handle a 90% loss?
+[02:57] Probably not.
+[02:58] And that's just 20% risk.
+[03:00] Let's see what 50% looks like.
+[03:01] Yeah, 100% drawdown and the average is 99%.
+[03:06] That's no bueno.
+[03:07] But take this exact same scenario and add 2% risk per trade.
+[03:11] The biggest amount we could potentially lose is 15%.
+[03:15] That's definitely better.
+[03:16] Now, I get it.
+[03:17] If you want to double or triple your account balance within a day, you're not going to
+[03:20] get there while trading with 2% on a $100 portfolio, hell, even 10%.
+[03:25] You have to risk more to get higher returns like that.
+[03:28] Now, I completely realize not everybody has the same risk tolerance.
+[03:31] Some of you might be some crazy lunatics that have insanely high risk tolerances.
+[03:35] Some of you might like to gamble.
+[03:37] Some of you want to make millions of dollars with only 100 bucks.
+[03:40] So I know what you're thinking, 2% is absolute garbage to me, which I get that.
+[03:45] But if you truly want to grow your account, not only efficiently, but consistently, it
+[03:50] has been statistically proven that using the 2% rule is the best way to do that.
+[03:55] If you're using just 2%, you can handle a lot more consecutive losses compared to if
+[04:00] you're using 20% or even 50%.
+[04:02] So if you like math, profits, and a lot of fucking money, use the 2% rule.
+[04:07] But just because we have good risk management doesn't necessarily mean we're making that
+[04:11] money.
+[04:14] That brings me to my next step, the power of compounding.
+[04:17] Now in order to make money, we have to understand a key concept called compounding.
+[04:22] Imagine you're rolling a small snowball at the top of a hill.
+[04:25] At first it's tiny, just like your $100 account balance, but as you keep rolling,
+[04:31] that snowball picks up more snow with each turn.
+[04:34] By the time it's halfway down the hill, it's fucking massive.
+[04:37] Each rotation adds more than the last because it's picking up the snow from all the previous
+[04:42] turns.
+[04:43] That's compounding, baby.
+[04:44] Every small win matters.
+[04:45] It becomes part of the base for all future wins.
+[04:48] Let's put this into perspective.
+[04:49] Say you're making just a measly 1% gain on your account each and every week.
+[04:54] Now I know, 1%.
+[04:55] It's a loan number and probably isn't a lot of money for you.
+[04:58] But over a year, thanks to compounding, that's roughly a 67% total gain.
+[05:04] That means $1,000 could become about $1,670 by the end of the year.
+[05:10] And that's just with a measly 1% every week.
+[05:14] If you got that number to 2% each week, your account would double within under a year.
+[05:19] Yeah, you're starting to see what I mean.
+[05:20] Once your little snowball gets later down the hill, that could potentially be millions
+[05:25] of dollars every year.
+[05:26] It's not about hitting a home run, it's about hitting consistent base hits.
+[05:30] So you remember our little 2% risk management tactic that you guys complained about?
+[05:34] This is where it pays off.
+[05:36] By avoiding big losses, you keep that snowball intact to roll another day, and another day,
+[05:41] and another day.
+[05:42] Protect your capital so it can compound.
+[05:44] Guard your capital from big losses with your life.
+[05:47] Your main priority is to make sure that compounding engine continues to operate.
+[05:51] One giant loss can stop our snowball completely.
+[05:54] Don't let that happen.
+[05:55] So we got our risk management, we now know about compounding.
+[05:59] Now's the fun part, finding your edge.
+[06:01] Now, there's a lot of ways to do this.
+[06:03] YouTube videos, books, or your Uncle Larry.
+[06:05] Hey, I'm Larry.
+[06:07] It's kind of up to you.
+[06:08] I personally like the YouTube option, just because, you know, I'm a visual guy.
+[06:12] So I like to watch videos.
+[06:13] Plus, that Larry guy is kinda weird.
+[06:15] But I post strategy videos all the time, and all of them have a statistical edge,
+[06:20] so you can simply look through those to find a strategy.
+[06:23] Or you can find another YouTuber's strategy.
+[06:25] Kind of rude, but moving on.
+[06:27] It doesn't really matter how you find your edge.
+[06:29] What matters is you actually test the edge yourself.
+[06:32] Find a strategy, go to your charting platform, and actually back test that strategy.
+[06:37] What's the win rate?
+[06:38] How many wins?
+[06:39] How many losses?
+[06:40] How did it do?
+[06:41] Is it actually profitable?
+[06:42] These are all questions you yourself should know.
+[06:45] And if you don't know, well, you gotta test it.
+[06:47] Now, I get it.
+[06:48] Back testing.
+[06:49] It's basically work.
+[06:50] Nobody wants to sit down and put in the work to test a strategy.
+[06:53] But remember that whole snowball thing?
+[06:55] If you don't have a statistical proven edge, yeah, that snowball thing, it doesn't work.
+[07:00] So this is definitely the most crucial step in growing your small balance.
+[07:03] If you want the millions of dollars, put in the work and start testing.
+[07:06] So now you should have a statistical edge, or basically a back-tested trading strategy.
+[07:11] Now it's time to do the final step in the blueprint, and that is to journal.
+[07:15] Now, I'm not talking about, dear diary, today I made my first trade.
+[07:19] Type of journal.
+[07:20] I'm talking about a system to easily identify the history of your trades.
+[07:23] Entries.
+[07:24] Exits.
+[07:25] Was it profitable?
+[07:26] Did it fail?
+[07:27] If so, why?
+[07:28] All of these questions should be answered for each and every trade.
+[07:31] But why would you waste your time doing them?
+[07:33] Take Conor McGregor, for example.
+[07:35] Conor McGregor, if you don't know, is a UFC fighter.
+[07:37] One day he's watching back the tape and noticed his opponent moves his right hand
+[07:41] slightly before throwing it.
+[07:43] So he went to the gym, started practicing that exact same scenario, where he slightly
+[07:47] moves his hand and he counters.
+[07:49] When the big fight comes, and within 9 seconds, this happens.
+[07:57] My point being, if Conor never looked back at the tape, he would have never known to
+[08:01] do what he did.
+[08:02] Same goes with trading.
+[08:03] You can look back at your trades and say, oh, whenever I trade out of boredom at 2pm,
+[08:07] I lose.
+[08:08] Or, my best trades happen when I follow trends instead of trying to pick bottoms.
+[08:13] Those insights are priceless, and just like Conor, you only get them by reviewing the
+[08:18] tapes.
+[08:19] You don't get anything fancy.
+[08:20] A simple spreadsheet or notebook works.
+[08:22] I personally use a site called Traderview.
+[08:24] It's basically a site where you can just upload your broker statement, and Traderview
+[08:28] gives a lot of useful metrics, like each trade, if it was a win or a loss, and overall
+[08:33] how profitable you are.
+[08:34] No, this is not an ad for this site, just thought it was pretty cool.
+[08:37] I'll leave a link to them in the description.
+[08:39] So this all makes me feel very sentimental.
+[08:42] Making money in stocks really isn't about getting lambos overnight.
+[08:45] Sure, it can definitely get to that, but in the beginning, it's really about honing
+[08:48] in on your edge, consistently improving said edge, and keeping that snowball rolling.
+[08:53] And on top of all of that, keeping track of your progress.
+[08:56] This mission isn't for the weak.
+[08:58] There will be losses.
+[08:59] There will be days where you question if you're even cut out for this.
+[09:02] There will be nights where your balance is red, and all you have left is the trust
+[09:06] within your statistical edge.
+[09:08] But I can promise you one thing.
+[09:10] If you actually apply all of these rules to your trading, you will grow your small
+[09:14] account balance.

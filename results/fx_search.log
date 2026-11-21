@@ -1,0 +1,939 @@
+=== fx_fw_adx_sl10 00:29:38
+[factory] fw_wrap: 3 settings x 7 markets x 7 TFs = 147 configurations | workers 9
+[factory] stage A done in 181s
+[factory] 0 configurations shortlisted for checks 3-5
+[factory] logged 147 configurations -> C:\00-SideProject\AI_Trading\results\registry_fx\fx_fw_adx_sl10.csv
+[factory] FINALISTS: 0
+=== fx_fw_adx_sl15 00:32:40
+[factory] fw_wrap: 3 settings x 7 markets x 7 TFs = 147 configurations | workers 9
+[factory] stage A done in 196s
+[factory] 0 configurations shortlisted for checks 3-5
+[factory] logged 147 configurations -> C:\00-SideProject\AI_Trading\results\registry_fx\fx_fw_adx_sl15.csv
+[factory] FINALISTS: 0
+=== fx_fw_adx_sl20 00:35:57
+[factory] fw_wrap: 3 settings x 7 markets x 7 TFs = 147 configurations | workers 9
+[factory] stage A done in 196s
+[factory] 0 configurations shortlisted for checks 3-5
+[factory] logged 147 configurations -> C:\00-SideProject\AI_Trading\results\registry_fx\fx_fw_adx_sl20.csv
+[factory] FINALISTS: 0
+=== fx_fw_bollinger_sl10 00:39:15
+[factory] fw_wrap: 3 settings x 7 markets x 7 TFs = 147 configurations | workers 9
+[factory] stage A done in 194s
+[factory] 0 configurations shortlisted for checks 3-5
+[factory] logged 147 configurations -> C:\00-SideProject\AI_Trading\results\registry_fx\fx_fw_bollinger_sl10.csv
+[factory] FINALISTS: 0
+=== fx_fw_bollinger_sl15 00:42:30
+[factory] fw_wrap: 3 settings x 7 markets x 7 TFs = 147 configurations | workers 9
+[factory] stage A done in 208s
+[factory] 0 configurations shortlisted for checks 3-5
+[factory] logged 147 configurations -> C:\00-SideProject\AI_Trading\results\registry_fx\fx_fw_bollinger_sl15.csv
+[factory] FINALISTS: 0
+=== fx_fw_bollinger_sl20 00:46:00
+[factory] fw_wrap: 3 settings x 7 markets x 7 TFs = 147 configurations | workers 9
+[factory] stage A done in 189s
+[factory] 0 configurations shortlisted for checks 3-5
+[factory] logged 147 configurations -> C:\00-SideProject\AI_Trading\results\registry_fx\fx_fw_bollinger_sl20.csv
+[factory] FINALISTS: 0
+=== fx_fw_donchian_sl10 00:49:09
+[factory] fw_wrap: 3 settings x 7 markets x 7 TFs = 147 configurations | workers 9
+[factory] stage A done in 118s
+[factory] 0 configurations shortlisted for checks 3-5
+[factory] logged 147 configurations -> C:\00-SideProject\AI_Trading\results\registry_fx\fx_fw_donchian_sl10.csv
+[factory] FINALISTS: 0
+=== fx_fw_donchian_sl15 00:51:08
+[factory] fw_wrap: 3 settings x 7 markets x 7 TFs = 147 configurations | workers 9
+[factory] stage A done in 118s
+[factory] 0 configurations shortlisted for checks 3-5
+[factory] logged 147 configurations -> C:\00-SideProject\AI_Trading\results\registry_fx\fx_fw_donchian_sl15.csv
+[factory] FINALISTS: 0
+=== fx_fw_donchian_sl20 00:53:07
+[factory] fw_wrap: 3 settings x 7 markets x 7 TFs = 147 configurations | workers 9
+[factory] stage A done in 105s
+[factory] 0 configurations shortlisted for checks 3-5
+[factory] logged 147 configurations -> C:\00-SideProject\AI_Trading\results\registry_fx\fx_fw_donchian_sl20.csv
+[factory] FINALISTS: 0
+=== fx_fw_elliott_w3_sl10 00:54:53
+[factory] fw_wrap: 3 settings x 7 markets x 7 TFs = 147 configurations | workers 9
+[factory] stage A done in 123s
+[factory] 3 configurations shortlisted for checks 3-5
+[factory] logged 147 configurations -> C:\00-SideProject\AI_Trading\results\registry_fx\fx_fw_elliott_w3_sl10.csv
+  EURUSD    H4   t +2.58 avgR +0.407 n   91 neigh 2/2   +50%spr +0.373 p_rand 0.0  {"cfg.atr_sl_mult":1.0,"cfg.atr_tp_mult":2.0,"inner":"ew_w3","inner_pa
+  EURUSD    H4   t +0.92 avgR +0.177 n   90 neigh 1/1   +50%spr +0.090 p_rand -  {"cfg.atr_sl_mult":1.0,"cfg.atr_tp_mult":3.0,"inner":"ew_w3","inner_pa
+  USDJPY    H4   t +0.62 avgR +0.082 n  119 neigh 1/2   +50%spr +0.058 p_rand -  {"cfg.atr_sl_mult":1.0,"cfg.atr_tp_mult":2.0,"inner":"ew_w3","inner_pa
+[factory] FINALISTS: 0
+=== fx_fw_elliott_w3_sl15 00:58:09
+[factory] fw_wrap: 3 settings x 7 markets x 7 TFs = 147 configurations | workers 9
+[factory] stage A done in 128s
+[factory] 2 configurations shortlisted for checks 3-5
+[factory] logged 147 configurations -> C:\00-SideProject\AI_Trading\results\registry_fx\fx_fw_elliott_w3_sl15.csv
+  EURUSD    H4   t +1.78 avgR +0.238 n   88 neigh 1/1   +50%spr +0.210 p_rand -  {"cfg.atr_sl_mult":1.5,"cfg.atr_tp_mult":2.25,"inner":"ew_w3","inner_p
+  EURUSD    H4   t +1.34 avgR +0.214 n   85 neigh 2/2   +50%spr +0.178 p_rand -  {"cfg.atr_sl_mult":1.5,"cfg.atr_tp_mult":3.0,"inner":"ew_w3","inner_pa
+[factory] FINALISTS: 0
+=== fx_fw_elliott_w3_sl20 01:00:25
+[factory] fw_wrap: 3 settings x 7 markets x 7 TFs = 147 configurations | workers 9
+[factory] stage A done in 130s
+[factory] 0 configurations shortlisted for checks 3-5
+[factory] logged 147 configurations -> C:\00-SideProject\AI_Trading\results\registry_fx\fx_fw_elliott_w3_sl20.csv
+[factory] FINALISTS: 0
+=== fx_fw_ema20_50_cross_sl10 01:02:36
+[factory] fw_wrap: 3 settings x 7 markets x 7 TFs = 147 configurations | workers 9
+[factory] stage A done in 87s
+[factory] 0 configurations shortlisted for checks 3-5
+[factory] logged 147 configurations -> C:\00-SideProject\AI_Trading\results\registry_fx\fx_fw_ema20_50_cross_sl10.csv
+[factory] FINALISTS: 0
+=== fx_fw_ema20_50_cross_sl15 01:04:03
+[factory] fw_wrap: 3 settings x 7 markets x 7 TFs = 147 configurations | workers 9
+[factory] stage A done in 89s
+[factory] 2 configurations shortlisted for checks 3-5
+[factory] logged 147 configurations -> C:\00-SideProject\AI_Trading\results\registry_fx\fx_fw_ema20_50_cross_sl15.csv
+  NZDUSD    D1   t +1.11 avgR +0.331 n   40 neigh 0/1   +50%spr +0.331 p_rand -  {"cfg.atr_sl_mult":1.5,"cfg.atr_tp_mult":4.5,"inner":"lt_macross","inn
+  AUDUSD    D1   t +0.82 avgR +0.207 n   54 neigh 0/1   +50%spr +0.186 p_rand -  {"cfg.atr_sl_mult":1.5,"cfg.atr_tp_mult":4.5,"inner":"lt_macross","inn
+[factory] FINALISTS: 0
+=== fx_fw_ema20_50_cross_sl20 01:05:35
+[factory] fw_wrap: 3 settings x 7 markets x 7 TFs = 147 configurations | workers 9
+[factory] stage A done in 85s
+[factory] 0 configurations shortlisted for checks 3-5
+[factory] logged 147 configurations -> C:\00-SideProject\AI_Trading\results\registry_fx\fx_fw_ema20_50_cross_sl20.csv
+[factory] FINALISTS: 0
+=== fx_fw_ema_8_13_21_sl10 01:07:01
+[factory] fw_wrap: 3 settings x 7 markets x 7 TFs = 147 configurations | workers 9
+[factory] stage A done in 121s
+[factory] 0 configurations shortlisted for checks 3-5
+[factory] logged 147 configurations -> C:\00-SideProject\AI_Trading\results\registry_fx\fx_fw_ema_8_13_21_sl10.csv
+[factory] FINALISTS: 0
+=== fx_fw_ema_8_13_21_sl15 01:09:03
+[factory] fw_wrap: 3 settings x 7 markets x 7 TFs = 147 configurations | workers 9
+[factory] stage A done in 123s
+[factory] 1 configurations shortlisted for checks 3-5
+[factory] logged 147 configurations -> C:\00-SideProject\AI_Trading\results\registry_fx\fx_fw_ema_8_13_21_sl15.csv
+  EURUSD    D1   t +1.91 avgR +0.422 n   31 neigh 0/1   +50%spr +0.422 p_rand -  {"cfg.atr_sl_mult":1.5,"cfg.atr_tp_mult":2.25,"inner":"us_ema_pullback
+[factory] FINALISTS: 0
+=== fx_fw_ema_8_13_21_sl20 01:11:08
+[factory] fw_wrap: 3 settings x 7 markets x 7 TFs = 147 configurations | workers 9
+[factory] stage A done in 125s
+[factory] 1 configurations shortlisted for checks 3-5
+[factory] logged 147 configurations -> C:\00-SideProject\AI_Trading\results\registry_fx\fx_fw_ema_8_13_21_sl20.csv
+  USDCAD    D1   t +0.95 avgR +0.315 n   34 neigh 1/1   +50%spr +0.161 p_rand -  {"cfg.atr_sl_mult":2.0,"cfg.atr_tp_mult":6.0,"inner":"us_ema_pullback"
+[factory] FINALISTS: 0
+=== fx_fw_fvg_sl10 01:13:16
+[factory] fw_wrap: 3 settings x 7 markets x 7 TFs = 147 configurations | workers 9
+[factory] stage A done in 86s
+[factory] 0 configurations shortlisted for checks 3-5
+[factory] logged 147 configurations -> C:\00-SideProject\AI_Trading\results\registry_fx\fx_fw_fvg_sl10.csv
+[factory] FINALISTS: 0
+=== fx_fw_fvg_sl15 01:14:43
+[factory] fw_wrap: 3 settings x 7 markets x 7 TFs = 147 configurations | workers 9
+[factory] stage A done in 84s
+[factory] 0 configurations shortlisted for checks 3-5
+[factory] logged 147 configurations -> C:\00-SideProject\AI_Trading\results\registry_fx\fx_fw_fvg_sl15.csv
+[factory] FINALISTS: 0
+=== fx_fw_fvg_sl20 01:16:08
+[factory] fw_wrap: 3 settings x 7 markets x 7 TFs = 147 configurations | workers 9
+[factory] stage A done in 76s
+[factory] 0 configurations shortlisted for checks 3-5
+[factory] logged 147 configurations -> C:\00-SideProject\AI_Trading\results\registry_fx\fx_fw_fvg_sl20.csv
+[factory] FINALISTS: 0
+=== fx_fw_ibs_sl10 01:17:24
+[factory] fw_wrap: 3 settings x 7 markets x 7 TFs = 147 configurations | workers 9
+[factory] stage A done in 39s
+[factory] 0 configurations shortlisted for checks 3-5
+[factory] logged 147 configurations -> C:\00-SideProject\AI_Trading\results\registry_fx\fx_fw_ibs_sl10.csv
+[factory] FINALISTS: 0
+=== fx_fw_ibs_sl15 01:18:04
+[factory] fw_wrap: 3 settings x 7 markets x 7 TFs = 147 configurations | workers 9
+[factory] stage A done in 39s
+[factory] 0 configurations shortlisted for checks 3-5
+[factory] logged 147 configurations -> C:\00-SideProject\AI_Trading\results\registry_fx\fx_fw_ibs_sl15.csv
+[factory] FINALISTS: 0
+=== fx_fw_ibs_sl20 01:18:44
+[factory] fw_wrap: 3 settings x 7 markets x 7 TFs = 147 configurations | workers 9
+[factory] stage A done in 37s
+[factory] 0 configurations shortlisted for checks 3-5
+[factory] logged 147 configurations -> C:\00-SideProject\AI_Trading\results\registry_fx\fx_fw_ibs_sl20.csv
+[factory] FINALISTS: 0
+=== fx_fw_inside_bar_sl10 01:19:22
+[factory] fw_wrap: 3 settings x 7 markets x 7 TFs = 147 configurations | workers 9
+[factory] stage A done in 51s
+[factory] 1 configurations shortlisted for checks 3-5
+[factory] logged 147 configurations -> C:\00-SideProject\AI_Trading\results\registry_fx\fx_fw_inside_bar_sl10.csv
+  EURUSD    D1   t +1.23 avgR +0.105 n  213 neigh 1/1   +50%spr +0.078 p_rand -  {"cfg.atr_sl_mult":1.0,"cfg.atr_tp_mult":1.5,"inner":"ls_bars","inner_
+[factory] FINALISTS: 0
+=== fx_fw_inside_bar_sl15 01:20:15
+[factory] fw_wrap: 3 settings x 7 markets x 7 TFs = 147 configurations | workers 9
+[factory] stage A done in 52s
+[factory] 1 configurations shortlisted for checks 3-5
+[factory] logged 147 configurations -> C:\00-SideProject\AI_Trading\results\registry_fx\fx_fw_inside_bar_sl15.csv
+  NZDUSD    D1   t +0.95 avgR +0.109 n  162 neigh 1/2   +50%spr +0.072 p_rand -  {"cfg.atr_sl_mult":1.5,"cfg.atr_tp_mult":3.0,"inner":"ls_bars","inner_
+[factory] FINALISTS: 0
+=== fx_fw_inside_bar_sl20 01:21:09
+[factory] fw_wrap: 3 settings x 7 markets x 7 TFs = 147 configurations | workers 9
+[factory] stage A done in 52s
+[factory] 0 configurations shortlisted for checks 3-5
+[factory] logged 147 configurations -> C:\00-SideProject\AI_Trading\results\registry_fx\fx_fw_inside_bar_sl20.csv
+[factory] FINALISTS: 0
+=== fx_fw_keltner_sl10 01:22:02
+[factory] fw_wrap: 3 settings x 7 markets x 7 TFs = 147 configurations | workers 9
+[factory] stage A done in 66s
+[factory] 1 configurations shortlisted for checks 3-5
+[factory] logged 147 configurations -> C:\00-SideProject\AI_Trading\results\registry_fx\fx_fw_keltner_sl10.csv
+  NZDUSD    D1   t +0.89 avgR +0.154 n  111 neigh 1/1   +50%spr +0.155 p_rand -  {"cfg.atr_sl_mult":1.0,"cfg.atr_tp_mult":3.0,"inner":"lt_keltner","inn
+[factory] FINALISTS: 0
+=== fx_fw_keltner_sl15 01:23:10
+[factory] fw_wrap: 3 settings x 7 markets x 7 TFs = 147 configurations | workers 9
+[factory] stage A done in 69s
+[factory] 3 configurations shortlisted for checks 3-5
+[factory] logged 147 configurations -> C:\00-SideProject\AI_Trading\results\registry_fx\fx_fw_keltner_sl15.csv
+  AUDUSD    D1   t +1.39 avgR +0.272 n   91 neigh 1/1   +50%spr +0.286 p_rand -  {"cfg.atr_sl_mult":1.5,"cfg.atr_tp_mult":4.5,"inner":"lt_keltner","inn
+  AUDUSD    D1   t +1.34 avgR +0.161 n  108 neigh 1/1   +50%spr +0.136 p_rand -  {"cfg.atr_sl_mult":1.5,"cfg.atr_tp_mult":2.25,"inner":"lt_keltner","in
+  NZDUSD    D1   t +0.68 avgR +0.125 n   95 neigh 0/1   +50%spr +0.084 p_rand -  {"cfg.atr_sl_mult":1.5,"cfg.atr_tp_mult":4.5,"inner":"lt_keltner","inn
+[factory] FINALISTS: 0
+=== fx_fw_keltner_sl20 01:24:21
+[factory] fw_wrap: 3 settings x 7 markets x 7 TFs = 147 configurations | workers 9
+[factory] stage A done in 79s
+[factory] 0 configurations shortlisted for checks 3-5
+[factory] logged 147 configurations -> C:\00-SideProject\AI_Trading\results\registry_fx\fx_fw_keltner_sl20.csv
+[factory] FINALISTS: 0
+=== fx_fw_liq_sweep_sl10 01:25:41
+[factory] fw_wrap: 3 settings x 7 markets x 7 TFs = 147 configurations | workers 9
+[factory] stage A done in 356s
+[factory] 0 configurations shortlisted for checks 3-5
+[factory] logged 147 configurations -> C:\00-SideProject\AI_Trading\results\registry_fx\fx_fw_liq_sweep_sl10.csv
+[factory] FINALISTS: 0
+=== fx_fw_liq_sweep_sl15 01:31:39
+[factory] fw_wrap: 3 settings x 7 markets x 7 TFs = 147 configurations | workers 9
+[factory] stage A done in 356s
+[factory] 0 configurations shortlisted for checks 3-5
+[factory] logged 147 configurations -> C:\00-SideProject\AI_Trading\results\registry_fx\fx_fw_liq_sweep_sl15.csv
+[factory] FINALISTS: 0
+=== fx_fw_liq_sweep_sl20 01:37:36
+[factory] fw_wrap: 3 settings x 7 markets x 7 TFs = 147 configurations | workers 9
+[factory] stage A done in 385s
+[factory] 0 configurations shortlisted for checks 3-5
+[factory] logged 147 configurations -> C:\00-SideProject\AI_Trading\results\registry_fx\fx_fw_liq_sweep_sl20.csv
+[factory] FINALISTS: 0
+=== fx_fw_macd_sl10 01:44:03
+[factory] fw_wrap: 3 settings x 7 markets x 7 TFs = 147 configurations | workers 9
+[factory] stage A done in 173s
+[factory] 0 configurations shortlisted for checks 3-5
+[factory] logged 147 configurations -> C:\00-SideProject\AI_Trading\results\registry_fx\fx_fw_macd_sl10.csv
+[factory] FINALISTS: 0
+=== fx_fw_macd_sl15 01:46:57
+[factory] fw_wrap: 3 settings x 7 markets x 7 TFs = 147 configurations | workers 9
+[factory] stage A done in 172s
+[factory] 0 configurations shortlisted for checks 3-5
+[factory] logged 147 configurations -> C:\00-SideProject\AI_Trading\results\registry_fx\fx_fw_macd_sl15.csv
+[factory] FINALISTS: 0
+=== fx_fw_macd_sl20 01:49:50
+[factory] fw_wrap: 3 settings x 7 markets x 7 TFs = 147 configurations | workers 9
+[factory] stage A done in 165s
+[factory] 0 configurations shortlisted for checks 3-5
+[factory] logged 147 configurations -> C:\00-SideProject\AI_Trading\results\registry_fx\fx_fw_macd_sl20.csv
+[factory] FINALISTS: 0
+=== fx_fw_momentum_sl10 01:52:37
+[factory] fw_wrap: 3 settings x 7 markets x 7 TFs = 147 configurations | workers 9
+[factory] stage A done in 47s
+[factory] 0 configurations shortlisted for checks 3-5
+[factory] logged 147 configurations -> C:\00-SideProject\AI_Trading\results\registry_fx\fx_fw_momentum_sl10.csv
+[factory] FINALISTS: 0
+=== fx_fw_momentum_sl15 01:53:25
+[factory] fw_wrap: 3 settings x 7 markets x 7 TFs = 147 configurations | workers 9
+[factory] stage A done in 64s
+[factory] 0 configurations shortlisted for checks 3-5
+[factory] logged 147 configurations -> C:\00-SideProject\AI_Trading\results\registry_fx\fx_fw_momentum_sl15.csv
+[factory] FINALISTS: 0
+=== fx_fw_momentum_sl20 01:54:30
+[factory] fw_wrap: 3 settings x 7 markets x 7 TFs = 147 configurations | workers 9
+[factory] stage A done in 57s
+[factory] 0 configurations shortlisted for checks 3-5
+[factory] logged 147 configurations -> C:\00-SideProject\AI_Trading\results\registry_fx\fx_fw_momentum_sl20.csv
+[factory] FINALISTS: 0
+=== fx_fw_order_block_sl10 01:55:28
+[factory] fw_wrap: 3 settings x 7 markets x 7 TFs = 147 configurations | workers 9
+[factory] stage A done in 227s
+[factory] 0 configurations shortlisted for checks 3-5
+[factory] logged 147 configurations -> C:\00-SideProject\AI_Trading\results\registry_fx\fx_fw_order_block_sl10.csv
+[factory] FINALISTS: 0
+=== fx_fw_order_block_sl15 01:59:16
+[factory] fw_wrap: 3 settings x 7 markets x 7 TFs = 147 configurations | workers 9
+[factory] stage A done in 246s
+[factory] 0 configurations shortlisted for checks 3-5
+[factory] logged 147 configurations -> C:\00-SideProject\AI_Trading\results\registry_fx\fx_fw_order_block_sl15.csv
+[factory] FINALISTS: 0
+=== fx_fw_order_block_sl20 02:03:24
+[factory] fw_wrap: 3 settings x 7 markets x 7 TFs = 147 configurations | workers 9
+[factory] stage A done in 220s
+[factory] 0 configurations shortlisted for checks 3-5
+[factory] logged 147 configurations -> C:\00-SideProject\AI_Trading\results\registry_fx\fx_fw_order_block_sl20.csv
+[factory] FINALISTS: 0
+=== fx_fw_pullback_sl10 02:07:05
+[factory] fw_wrap: 3 settings x 7 markets x 7 TFs = 147 configurations | workers 9
+[factory] stage A done in 57s
+[factory] 0 configurations shortlisted for checks 3-5
+[factory] logged 147 configurations -> C:\00-SideProject\AI_Trading\results\registry_fx\fx_fw_pullback_sl10.csv
+[factory] FINALISTS: 0
+=== fx_fw_pullback_sl15 02:08:04
+[factory] fw_wrap: 3 settings x 7 markets x 7 TFs = 147 configurations | workers 9
+[factory] stage A done in 64s
+[factory] 0 configurations shortlisted for checks 3-5
+[factory] logged 147 configurations -> C:\00-SideProject\AI_Trading\results\registry_fx\fx_fw_pullback_sl15.csv
+[factory] FINALISTS: 0
+=== fx_fw_pullback_sl20 02:09:10
+[factory] fw_wrap: 3 settings x 7 markets x 7 TFs = 147 configurations | workers 9
+[factory] stage A done in 55s
+[factory] 0 configurations shortlisted for checks 3-5
+[factory] logged 147 configurations -> C:\00-SideProject\AI_Trading\results\registry_fx\fx_fw_pullback_sl20.csv
+[factory] FINALISTS: 0
+=== fx_fw_rsi2_sl10 02:10:06
+[factory] fw_wrap: 3 settings x 7 markets x 7 TFs = 147 configurations | workers 9
+[factory] stage A done in 114s
+[factory] 0 configurations shortlisted for checks 3-5
+[factory] logged 147 configurations -> C:\00-SideProject\AI_Trading\results\registry_fx\fx_fw_rsi2_sl10.csv
+[factory] FINALISTS: 0
+=== fx_fw_rsi2_sl15 02:12:00
+[factory] fw_wrap: 3 settings x 7 markets x 7 TFs = 147 configurations | workers 9
+[factory] stage A done in 123s
+[factory] 0 configurations shortlisted for checks 3-5
+[factory] logged 147 configurations -> C:\00-SideProject\AI_Trading\results\registry_fx\fx_fw_rsi2_sl15.csv
+[factory] FINALISTS: 0
+=== fx_fw_rsi2_sl20 02:14:04
+[factory] fw_wrap: 3 settings x 7 markets x 7 TFs = 147 configurations | workers 9
+[factory] stage A done in 108s
+[factory] 0 configurations shortlisted for checks 3-5
+[factory] logged 147 configurations -> C:\00-SideProject\AI_Trading\results\registry_fx\fx_fw_rsi2_sl20.csv
+[factory] FINALISTS: 0
+=== fx_fw_smc_sl10 02:15:54
+[factory] fw_wrap: 3 settings x 7 markets x 7 TFs = 147 configurations | workers 9
+[factory] stage A done in 225s
+[factory] 0 configurations shortlisted for checks 3-5
+[factory] logged 147 configurations -> C:\00-SideProject\AI_Trading\results\registry_fx\fx_fw_smc_sl10.csv
+[factory] FINALISTS: 0
+=== fx_fw_smc_sl15 02:19:40
+[factory] fw_wrap: 3 settings x 7 markets x 7 TFs = 147 configurations | workers 9
+[factory] stage A done in 215s
+[factory] 0 configurations shortlisted for checks 3-5
+[factory] logged 147 configurations -> C:\00-SideProject\AI_Trading\results\registry_fx\fx_fw_smc_sl15.csv
+[factory] FINALISTS: 0
+=== fx_fw_smc_sl20 02:23:16
+[factory] fw_wrap: 3 settings x 7 markets x 7 TFs = 147 configurations | workers 9
+[factory] stage A done in 226s
+[factory] 0 configurations shortlisted for checks 3-5
+[factory] logged 147 configurations -> C:\00-SideProject\AI_Trading\results\registry_fx\fx_fw_smc_sl20.csv
+[factory] FINALISTS: 0
+=== fx_fw_squeeze_sl10 02:27:04
+[factory] fw_wrap: 3 settings x 7 markets x 7 TFs = 147 configurations | workers 9
+[factory] stage A done in 173s
+[factory] 1 configurations shortlisted for checks 3-5
+[factory] logged 147 configurations -> C:\00-SideProject\AI_Trading\results\registry_fx\fx_fw_squeeze_sl10.csv
+  AUDUSD    D1   t +0.71 avgR +0.187 n   32 neigh 0/2   +50%spr -0.001 p_rand -  {"cfg.atr_sl_mult":1.0,"cfg.atr_tp_mult":2.0,"inner":"ls_squeeze","inn
+[factory] FINALISTS: 0
+=== fx_fw_squeeze_sl15 02:30:00
+[factory] fw_wrap: 3 settings x 7 markets x 7 TFs = 147 configurations | workers 9
+[factory] stage A done in 153s
+[factory] 1 configurations shortlisted for checks 3-5
+[factory] logged 147 configurations -> C:\00-SideProject\AI_Trading\results\registry_fx\fx_fw_squeeze_sl15.csv
+  USDJPY    H1   t +1.41 avgR +0.099 n  660 neigh 1/1   +50%spr +0.056 p_rand -  {"cfg.atr_sl_mult":1.5,"cfg.atr_tp_mult":4.5,"inner":"ls_squeeze","inn
+[factory] FINALISTS: 0
+=== fx_fw_squeeze_sl20 02:32:53
+[factory] fw_wrap: 3 settings x 7 markets x 7 TFs = 147 configurations | workers 9
+[factory] stage A done in 135s
+[factory] 1 configurations shortlisted for checks 3-5
+[factory] logged 147 configurations -> C:\00-SideProject\AI_Trading\results\registry_fx\fx_fw_squeeze_sl20.csv
+  USDJPY    H1   t +0.98 avgR +0.048 n  649 neigh 0/1   +50%spr +0.023 p_rand -  {"cfg.atr_sl_mult":2.0,"cfg.atr_tp_mult":3.0,"inner":"ls_squeeze","inn
+[factory] FINALISTS: 0
+=== fx_fw_structure_sl10 02:35:29
+[factory] fw_wrap: 3 settings x 7 markets x 7 TFs = 147 configurations | workers 9
+[factory] stage A done in 130s
+[factory] 1 configurations shortlisted for checks 3-5
+[factory] logged 147 configurations -> C:\00-SideProject\AI_Trading\results\registry_fx\fx_fw_structure_sl10.csv
+  GBPUSD    D1   t +0.80 avgR +0.096 n  145 neigh 2/2   +50%spr +0.069 p_rand -  {"cfg.atr_sl_mult":1.0,"cfg.atr_tp_mult":2.0,"inner":"ms_trend","inner
+[factory] FINALISTS: 0
+=== fx_fw_structure_sl15 02:37:42
+[factory] fw_wrap: 3 settings x 7 markets x 7 TFs = 147 configurations | workers 9
+[factory] stage A done in 121s
+[factory] 0 configurations shortlisted for checks 3-5
+[factory] logged 147 configurations -> C:\00-SideProject\AI_Trading\results\registry_fx\fx_fw_structure_sl15.csv
+[factory] FINALISTS: 0
+=== fx_fw_structure_sl20 02:39:45
+[factory] fw_wrap: 3 settings x 7 markets x 7 TFs = 147 configurations | workers 9
+[factory] stage A done in 124s
+[factory] 0 configurations shortlisted for checks 3-5
+[factory] logged 147 configurations -> C:\00-SideProject\AI_Trading\results\registry_fx\fx_fw_structure_sl20.csv
+[factory] FINALISTS: 0
+=== fx_fw_supply_demand_sl10 02:41:50
+[factory] fw_wrap: 3 settings x 7 markets x 7 TFs = 147 configurations | workers 9
+[factory] stage A done in 129s
+[factory] 2 configurations shortlisted for checks 3-5
+[factory] logged 147 configurations -> C:\00-SideProject\AI_Trading\results\registry_fx\fx_fw_supply_demand_sl10.csv
+  NZDUSD    D1   t +0.81 avgR +0.126 n  136 neigh 1/1   +50%spr +0.074 p_rand -  {"cfg.atr_sl_mult":1.0,"cfg.atr_tp_mult":3.0,"inner":"ms_sd","inner_pa
+  USDCAD    D1   t +0.71 avgR +0.069 n  163 neigh 1/1   +50%spr +0.038 p_rand -  {"cfg.atr_sl_mult":1.0,"cfg.atr_tp_mult":1.5,"inner":"ms_sd","inner_pa
+[factory] FINALISTS: 0
+=== fx_fw_supply_demand_sl15 02:44:02
+[factory] fw_wrap: 3 settings x 7 markets x 7 TFs = 147 configurations | workers 9
+[factory] stage A done in 123s
+[factory] 1 configurations shortlisted for checks 3-5
+[factory] logged 147 configurations -> C:\00-SideProject\AI_Trading\results\registry_fx\fx_fw_supply_demand_sl15.csv
+  USDCAD    D1   t +1.11 avgR +0.200 n  106 neigh 1/1   +50%spr +0.200 p_rand -  {"cfg.atr_sl_mult":1.5,"cfg.atr_tp_mult":4.5,"inner":"ms_sd","inner_pa
+[factory] FINALISTS: 0
+=== fx_fw_supply_demand_sl20 02:46:09
+[factory] fw_wrap: 3 settings x 7 markets x 7 TFs = 147 configurations | workers 9
+[factory] stage A done in 123s
+[factory] 0 configurations shortlisted for checks 3-5
+[factory] logged 147 configurations -> C:\00-SideProject\AI_Trading\results\registry_fx\fx_fw_supply_demand_sl20.csv
+[factory] FINALISTS: 0
+=== fx_fw_vol_breakout_sl10 02:48:14
+[factory] fw_wrap: 3 settings x 7 markets x 7 TFs = 147 configurations | workers 9
+[factory] stage A done in 162s
+[factory] 0 configurations shortlisted for checks 3-5
+[factory] logged 147 configurations -> C:\00-SideProject\AI_Trading\results\registry_fx\fx_fw_vol_breakout_sl10.csv
+[factory] FINALISTS: 0
+=== fx_fw_vol_breakout_sl15 02:50:57
+[factory] fw_wrap: 3 settings x 7 markets x 7 TFs = 147 configurations | workers 9
+[factory] stage A done in 157s
+[factory] 0 configurations shortlisted for checks 3-5
+[factory] logged 147 configurations -> C:\00-SideProject\AI_Trading\results\registry_fx\fx_fw_vol_breakout_sl15.csv
+[factory] FINALISTS: 0
+=== fx_fw_vol_breakout_sl20 02:53:35
+[factory] fw_wrap: 3 settings x 7 markets x 7 TFs = 147 configurations | workers 9
+[factory] stage A done in 148s
+[factory] 0 configurations shortlisted for checks 3-5
+[factory] logged 147 configurations -> C:\00-SideProject\AI_Trading\results\registry_fx\fx_fw_vol_breakout_sl20.csv
+[factory] FINALISTS: 0
+=== fx_fw_volume_breakout_sl10 02:56:04
+[factory] fw_wrap: 3 settings x 7 markets x 7 TFs = 147 configurations | workers 9
+[factory] stage A done in 172s
+[factory] 1 configurations shortlisted for checks 3-5
+[factory] logged 147 configurations -> C:\00-SideProject\AI_Trading\results\registry_fx\fx_fw_volume_breakout_sl10.csv
+  USDCHF    H4   t +1.59 avgR +0.296 n   64 neigh 0/2   +50%spr +0.200 p_rand -  {"cfg.atr_sl_mult":1.0,"cfg.atr_tp_mult":2.0,"inner":"g6i_volbrk","inn
+[factory] FINALISTS: 0
+=== fx_fw_volume_breakout_sl15 02:59:06
+[factory] fw_wrap: 3 settings x 7 markets x 7 TFs = 147 configurations | workers 9
+[factory] stage A done in 171s
+[factory] 3 configurations shortlisted for checks 3-5
+[factory] logged 147 configurations -> C:\00-SideProject\AI_Trading\results\registry_fx\fx_fw_volume_breakout_sl15.csv
+  USDJPY    M30  t +1.04 avgR +0.082 n  328 neigh 2/2   +50%spr +0.014 p_rand -  {"cfg.atr_sl_mult":1.5,"cfg.atr_tp_mult":3.0,"inner":"g6i_volbrk","inn
+  USDJPY    M30  t +0.78 avgR +0.052 n  336 neigh 1/1   +50%spr -0.020 p_rand -  {"cfg.atr_sl_mult":1.5,"cfg.atr_tp_mult":2.25,"inner":"g6i_volbrk","in
+  USDJPY    M30  t +0.69 avgR +0.069 n  314 neigh 1/1   +50%spr +0.003 p_rand -  {"cfg.atr_sl_mult":1.5,"cfg.atr_tp_mult":4.5,"inner":"g6i_volbrk","inn
+[factory] FINALISTS: 0
+=== fx_fw_volume_breakout_sl20 03:02:23
+[factory] fw_wrap: 3 settings x 7 markets x 7 TFs = 147 configurations | workers 9
+[factory] stage A done in 152s
+[factory] 0 configurations shortlisted for checks 3-5
+[factory] logged 147 configurations -> C:\00-SideProject\AI_Trading\results\registry_fx\fx_fw_volume_breakout_sl20.csv
+[factory] FINALISTS: 0
+=== fx_lm_cal_dow 03:04:56
+[factory] lm_calendar: 5 settings x 7 markets x 5 TFs = 175 configurations | workers 9
+[factory] stage A done in 238s
+[factory] 1 configurations shortlisted for checks 3-5
+[factory] logged 175 configurations -> C:\00-SideProject\AI_Trading\results\registry_fx\fx_lm_cal_dow.csv
+  USDJPY    M30  t +1.32 avgR +0.034 n  328 neigh 1/2   +50%spr +0.024 p_rand -  {"cfg.atr_sl_mult":12.0,"cfg.atr_tp_mult":20.0,"cfg.cooldown_bars":0,"
+[factory] FINALISTS: 0
+=== fx_lm_cal_fomc 03:09:13
+[factory] lm_calendar: 6 settings x 7 markets x 5 TFs = 210 configurations | workers 9
+[factory] stage A done in 211s
+[factory] 9 configurations shortlisted for checks 3-5
+[factory] logged 210 configurations -> C:\00-SideProject\AI_Trading\results\registry_fx\fx_lm_cal_fomc.csv
+  EURUSD    H1   t +1.54 avgR +0.207 n  100 neigh 2/2   +50%spr +0.165 p_rand -  {"cfg.atr_sl_mult":3.0,"cfg.atr_tp_mult":20.0,"cfg.cooldown_bars":0,"m
+  EURUSD    H4   t +1.43 avgR +0.143 n   78 neigh 1/2   +50%spr +0.132 p_rand -  {"cfg.atr_sl_mult":3.0,"cfg.atr_tp_mult":20.0,"cfg.cooldown_bars":0,"m
+  GBPUSD    H1   t +1.40 avgR +0.172 n  100 neigh 1/2   +50%spr +0.140 p_rand -  {"cfg.atr_sl_mult":3.0,"cfg.atr_tp_mult":20.0,"cfg.cooldown_bars":0,"m
+  EURUSD    D1   t +1.38 avgR +0.058 n   77 neigh 1/2   +50%spr +0.053 p_rand -  {"cfg.atr_sl_mult":3.0,"cfg.atr_tp_mult":20.0,"cfg.cooldown_bars":0,"m
+  GBPUSD    H4   t +1.20 avgR +0.085 n   85 neigh 1/2   +50%spr +0.073 p_rand -  {"cfg.atr_sl_mult":3.0,"cfg.atr_tp_mult":20.0,"cfg.cooldown_bars":0,"m
+  AUDUSD    H1   t +1.08 avgR +0.151 n  100 neigh 1/2   +50%spr +0.091 p_rand -  {"cfg.atr_sl_mult":3.0,"cfg.atr_tp_mult":20.0,"cfg.cooldown_bars":0,"m
+  EURUSD    D1   t +1.04 avgR +0.036 n   84 neigh 2/3   +50%spr +0.030 p_rand -  {"cfg.atr_sl_mult":3.0,"cfg.atr_tp_mult":20.0,"cfg.cooldown_bars":0,"m
+  GBPUSD    H1   t +1.04 avgR +0.150 n  100 neigh 1/2   +50%spr +0.139 p_rand -  {"cfg.atr_sl_mult":3.0,"cfg.atr_tp_mult":20.0,"cfg.cooldown_bars":0,"m
+  GBPUSD    H4   t +0.98 avgR +0.099 n   78 neigh 0/2   +50%spr +0.069 p_rand -  {"cfg.atr_sl_mult":3.0,"cfg.atr_tp_mult":20.0,"cfg.cooldown_bars":0,"m
+[factory] FINALISTS: 0
+=== fx_lm_cal_fomc_2 03:13:15
+[factory] lm_calendar: 6 settings x 7 markets x 5 TFs = 210 configurations | workers 9
+[factory] stage A done in 195s
+[factory] 8 configurations shortlisted for checks 3-5
+[factory] logged 210 configurations -> C:\00-SideProject\AI_Trading\results\registry_fx\fx_lm_cal_fomc_2.csv
+  GBPUSD    H1   t +1.85 avgR +0.080 n  100 neigh 3/3   +50%spr +0.070 p_rand -  {"cfg.atr_sl_mult":12.0,"cfg.atr_tp_mult":20.0,"cfg.cooldown_bars":0,"
+  GBPUSD    H1   t +1.73 avgR +0.060 n  100 neigh 1/2   +50%spr +0.054 p_rand -  {"cfg.atr_sl_mult":12.0,"cfg.atr_tp_mult":20.0,"cfg.cooldown_bars":0,"
+  EURUSD    D1   t +1.49 avgR +0.015 n   77 neigh 1/2   +50%spr +0.014 p_rand -  {"cfg.atr_sl_mult":12.0,"cfg.atr_tp_mult":20.0,"cfg.cooldown_bars":0,"
+  EURUSD    H4   t +1.30 avgR +0.035 n   78 neigh 1/2   +50%spr +0.031 p_rand -  {"cfg.atr_sl_mult":12.0,"cfg.atr_tp_mult":20.0,"cfg.cooldown_bars":0,"
+  EURUSD    H1   t +1.25 avgR +0.050 n  100 neigh 1/2   +50%spr +0.043 p_rand -  {"cfg.atr_sl_mult":12.0,"cfg.atr_tp_mult":20.0,"cfg.cooldown_bars":0,"
+  EURUSD    D1   t +1.04 avgR +0.009 n   84 neigh 2/3   +50%spr +0.008 p_rand -  {"cfg.atr_sl_mult":12.0,"cfg.atr_tp_mult":20.0,"cfg.cooldown_bars":0,"
+  NZDUSD    M30  t +0.93 avgR +0.113 n   47 neigh 1/2   +50%spr +0.072 p_rand -  {"cfg.atr_sl_mult":12.0,"cfg.atr_tp_mult":20.0,"cfg.cooldown_bars":0,"
+  GBPUSD    H4   t +0.90 avgR +0.017 n   85 neigh 0/2   +50%spr +0.014 p_rand -  {"cfg.atr_sl_mult":12.0,"cfg.atr_tp_mult":20.0,"cfg.cooldown_bars":0,"
+[factory] FINALISTS: 0
+=== fx_lm_cal_fomc_pre 03:16:59
+[factory] lm_calendar: 2 settings x 7 markets x 5 TFs = 70 configurations | workers 9
+[factory] stage A done in 64s
+[factory] 11 configurations shortlisted for checks 3-5
+[factory] logged 70 configurations -> C:\00-SideProject\AI_Trading\results\registry_fx\fx_lm_cal_fomc_pre.csv
+  GBPUSD    M30  t +3.01 avgR +0.114 n   51 neigh 0/1   +50%spr +0.106 p_rand 0.0  {"cfg.atr_sl_mult":12.0,"cfg.atr_tp_mult":20.0,"cfg.cooldown_bars":0,"
+  AUDUSD    M30  t +2.33 avgR +0.128 n   51 neigh 0/1   +50%spr +0.113 p_rand -  {"cfg.atr_sl_mult":12.0,"cfg.atr_tp_mult":20.0,"cfg.cooldown_bars":0,"
+  GBPUSD    H1   t +1.99 avgR +0.056 n  100 neigh 1/1   +50%spr +0.050 p_rand -  {"cfg.atr_sl_mult":12.0,"cfg.atr_tp_mult":20.0,"cfg.cooldown_bars":0,"
+  EURUSD    H1   t +1.95 avgR +0.076 n  100 neigh 1/1   +50%spr +0.068 p_rand -  {"cfg.atr_sl_mult":12.0,"cfg.atr_tp_mult":20.0,"cfg.cooldown_bars":0,"
+  GBPUSD    H1   t +1.94 avgR +0.077 n  100 neigh 1/1   +50%spr +0.064 p_rand -  {"cfg.atr_sl_mult":12.0,"cfg.atr_tp_mult":20.0,"cfg.cooldown_bars":0,"
+  EURUSD    H1   t +1.69 avgR +0.052 n  100 neigh 1/1   +50%spr +0.045 p_rand -  {"cfg.atr_sl_mult":12.0,"cfg.atr_tp_mult":20.0,"cfg.cooldown_bars":0,"
+  EURUSD    M30  t +1.49 avgR +0.085 n   51 neigh 0/1   +50%spr +0.074 p_rand -  {"cfg.atr_sl_mult":12.0,"cfg.atr_tp_mult":20.0,"cfg.cooldown_bars":0,"
+  NZDUSD    M30  t +1.14 avgR +0.061 n   51 neigh 0/1   +50%spr +0.038 p_rand -  {"cfg.atr_sl_mult":12.0,"cfg.atr_tp_mult":20.0,"cfg.cooldown_bars":0,"
+  EURUSD    D1   t +1.04 avgR +0.009 n   84 neigh 1/1   +50%spr +0.008 p_rand -  {"cfg.atr_sl_mult":12.0,"cfg.atr_tp_mult":20.0,"cfg.cooldown_bars":0,"
+  GBPUSD    H4   t +0.90 avgR +0.017 n   85 neigh 0/1   +50%spr +0.014 p_rand -  {"cfg.atr_sl_mult":12.0,"cfg.atr_tp_mult":20.0,"cfg.cooldown_bars":0,"
+[factory] FINALISTS: 0
+=== fx_lm_cal_nfp 03:21:57
+[factory] lm_calendar: 4 settings x 7 markets x 5 TFs = 140 configurations | workers 9
+[factory] stage A done in 120s
+[factory] 4 configurations shortlisted for checks 3-5
+[factory] logged 140 configurations -> C:\00-SideProject\AI_Trading\results\registry_fx\fx_lm_cal_nfp.csv
+  USDJPY    H1   t +1.26 avgR +0.193 n  151 neigh 2/2   +50%spr +0.181 p_rand -  {"cfg.atr_sl_mult":3.0,"cfg.atr_tp_mult":20.0,"cfg.cooldown_bars":0,"m
+  USDJPY    H1   t +1.22 avgR +0.148 n  151 neigh 2/2   +50%spr +0.139 p_rand -  {"cfg.atr_sl_mult":3.0,"cfg.atr_tp_mult":20.0,"cfg.cooldown_bars":0,"m
+  USDCHF    H1   t +1.19 avgR +0.157 n  151 neigh 2/2   +50%spr +0.116 p_rand -  {"cfg.atr_sl_mult":3.0,"cfg.atr_tp_mult":20.0,"cfg.cooldown_bars":0,"m
+  USDCHF    H1   t +0.90 avgR +0.093 n  151 neigh 1/2   +50%spr +0.055 p_rand -  {"cfg.atr_sl_mult":3.0,"cfg.atr_tp_mult":20.0,"cfg.cooldown_bars":0,"m
+[factory] FINALISTS: 0
+=== fx_lm_cal_nfp_2 03:24:21
+[factory] lm_calendar: 4 settings x 7 markets x 5 TFs = 140 configurations | workers 9
+[factory] stage A done in 119s
+[factory] 3 configurations shortlisted for checks 3-5
+[factory] logged 140 configurations -> C:\00-SideProject\AI_Trading\results\registry_fx\fx_lm_cal_nfp_2.csv
+  USDJPY    H1   t +1.43 avgR +0.066 n  151 neigh 2/2   +50%spr +0.062 p_rand -  {"cfg.atr_sl_mult":12.0,"cfg.atr_tp_mult":20.0,"cfg.cooldown_bars":0,"
+  USDJPY    H1   t +1.02 avgR +0.039 n  151 neigh 1/2   +50%spr +0.033 p_rand -  {"cfg.atr_sl_mult":12.0,"cfg.atr_tp_mult":20.0,"cfg.cooldown_bars":0,"
+  USDCHF    H1   t +0.90 avgR +0.038 n  151 neigh 1/2   +50%spr +0.028 p_rand -  {"cfg.atr_sl_mult":12.0,"cfg.atr_tp_mult":20.0,"cfg.cooldown_bars":0,"
+[factory] FINALISTS: 0
+=== fx_lm_cal_prehol 03:26:42
+[factory] lm_calendar: 6 settings x 7 markets x 5 TFs = 210 configurations | workers 9
+[factory] stage A done in 192s
+[factory] 9 configurations shortlisted for checks 3-5
+[factory] logged 210 configurations -> C:\00-SideProject\AI_Trading\results\registry_fx\fx_lm_cal_prehol.csv
+  NZDUSD    H4   t +1.59 avgR +0.093 n  182 neigh 2/2   +50%spr +0.075 p_rand -  {"cfg.atr_sl_mult":3.0,"cfg.atr_tp_mult":20.0,"cfg.cooldown_bars":0,"m
+  AUDUSD    H4   t +1.56 avgR +0.103 n  182 neigh 2/3   +50%spr +0.087 p_rand -  {"cfg.atr_sl_mult":3.0,"cfg.atr_tp_mult":20.0,"cfg.cooldown_bars":0,"m
+  AUDUSD    H4   t +1.51 avgR +0.081 n  182 neigh 2/3   +50%spr +0.067 p_rand -  {"cfg.atr_sl_mult":3.0,"cfg.atr_tp_mult":20.0,"cfg.cooldown_bars":0,"m
+  GBPUSD    H4   t +1.43 avgR +0.079 n  182 neigh 1/3   +50%spr +0.066 p_rand -  {"cfg.atr_sl_mult":3.0,"cfg.atr_tp_mult":20.0,"cfg.cooldown_bars":0,"m
+  AUDUSD    D1   t +1.38 avgR +0.030 n  184 neigh 1/3   +50%spr +0.024 p_rand -  {"cfg.atr_sl_mult":3.0,"cfg.atr_tp_mult":20.0,"cfg.cooldown_bars":0,"m
+  GBPUSD    H1   t +1.28 avgR +0.201 n  116 neigh 0/2   +50%spr +0.175 p_rand -  {"cfg.atr_sl_mult":3.0,"cfg.atr_tp_mult":20.0,"cfg.cooldown_bars":0,"m
+  USDJPY    H1   t +1.26 avgR +0.190 n  116 neigh 1/2   +50%spr +0.150 p_rand -  {"cfg.atr_sl_mult":3.0,"cfg.atr_tp_mult":20.0,"cfg.cooldown_bars":0,"m
+  GBPUSD    H4   t +1.00 avgR +0.071 n  182 neigh 1/2   +50%spr +0.063 p_rand -  {"cfg.atr_sl_mult":3.0,"cfg.atr_tp_mult":20.0,"cfg.cooldown_bars":0,"m
+  USDJPY    M30  t +0.91 avgR +0.212 n   61 neigh 0/2   +50%spr +0.198 p_rand -  {"cfg.atr_sl_mult":3.0,"cfg.atr_tp_mult":20.0,"cfg.cooldown_bars":0,"m
+[factory] FINALISTS: 0
+=== fx_lm_cal_prehol_2 03:30:24
+[factory] lm_calendar: 6 settings x 7 markets x 5 TFs = 210 configurations | workers 9
+[factory] stage A done in 196s
+[factory] 14 configurations shortlisted for checks 3-5
+[factory] logged 210 configurations -> C:\00-SideProject\AI_Trading\results\registry_fx\fx_lm_cal_prehol_2.csv
+  AUDUSD    H4   t +2.03 avgR +0.034 n  182 neigh 2/2   +50%spr +0.030 p_rand -  {"cfg.atr_sl_mult":12.0,"cfg.atr_tp_mult":20.0,"cfg.cooldown_bars":0,"
+  NZDUSD    H4   t +1.80 avgR +0.027 n  182 neigh 1/2   +50%spr +0.022 p_rand -  {"cfg.atr_sl_mult":12.0,"cfg.atr_tp_mult":20.0,"cfg.cooldown_bars":0,"
+  GBPUSD    H1   t +1.66 avgR +0.058 n  116 neigh 2/3   +50%spr +0.052 p_rand -  {"cfg.atr_sl_mult":12.0,"cfg.atr_tp_mult":20.0,"cfg.cooldown_bars":0,"
+  AUDUSD    H4   t +1.50 avgR +0.021 n  182 neigh 2/3   +50%spr +0.017 p_rand -  {"cfg.atr_sl_mult":12.0,"cfg.atr_tp_mult":20.0,"cfg.cooldown_bars":0,"
+  AUDUSD    D1   t +1.41 avgR +0.008 n  184 neigh 1/3   +50%spr +0.006 p_rand -  {"cfg.atr_sl_mult":12.0,"cfg.atr_tp_mult":20.0,"cfg.cooldown_bars":0,"
+  USDJPY    H1   t +1.37 avgR +0.075 n  106 neigh 0/2   +50%spr +0.070 p_rand -  {"cfg.atr_sl_mult":12.0,"cfg.atr_tp_mult":20.0,"cfg.cooldown_bars":0,"
+  USDJPY    M30  t +1.31 avgR +0.108 n   61 neigh 0/2   +50%spr +0.100 p_rand -  {"cfg.atr_sl_mult":12.0,"cfg.atr_tp_mult":20.0,"cfg.cooldown_bars":0,"
+  AUDUSD    H4   t +1.31 avgR +0.023 n  182 neigh 2/3   +50%spr +0.019 p_rand -  {"cfg.atr_sl_mult":12.0,"cfg.atr_tp_mult":20.0,"cfg.cooldown_bars":0,"
+  GBPUSD    H4   t +1.18 avgR +0.017 n  182 neigh 1/3   +50%spr +0.014 p_rand -  {"cfg.atr_sl_mult":12.0,"cfg.atr_tp_mult":20.0,"cfg.cooldown_bars":0,"
+  GBPUSD    M15  t +1.09 avgR +0.092 n   34 neigh 1/2   +50%spr +0.079 p_rand -  {"cfg.atr_sl_mult":12.0,"cfg.atr_tp_mult":20.0,"cfg.cooldown_bars":0,"
+[factory] FINALISTS: 0
+=== fx_lm_cal_tom 03:34:30
+[factory] lm_calendar: 12 settings x 7 markets x 5 TFs = 420 configurations | workers 9
+[factory] stage A done in 392s
+[factory] 3 configurations shortlisted for checks 3-5
+[factory] logged 420 configurations -> C:\00-SideProject\AI_Trading\results\registry_fx\fx_lm_cal_tom.csv
+  USDCAD    M30  t +1.28 avgR +0.347 n   78 neigh 1/2   +50%spr +0.238 p_rand -  {"cfg.atr_sl_mult":3.0,"cfg.atr_tp_mult":20.0,"cfg.cooldown_bars":0,"m
+  USDCHF    M30  t +1.23 avgR +0.309 n   78 neigh 1/2   +50%spr +0.203 p_rand -  {"cfg.atr_sl_mult":3.0,"cfg.atr_tp_mult":20.0,"cfg.cooldown_bars":0,"m
+  USDJPY    H1   t +1.04 avgR +0.149 n  155 neigh 0/3   +50%spr +0.140 p_rand -  {"cfg.atr_sl_mult":3.0,"cfg.atr_tp_mult":20.0,"cfg.cooldown_bars":0,"m
+[factory] FINALISTS: 0
+=== fx_lm_cal_tom_2 03:41:24
+[factory] lm_calendar: 12 settings x 7 markets x 5 TFs = 420 configurations | workers 9
+[factory] stage A done in 393s
+[factory] 2 configurations shortlisted for checks 3-5
+[factory] logged 420 configurations -> C:\00-SideProject\AI_Trading\results\registry_fx\fx_lm_cal_tom_2.csv
+  USDJPY    H1   t +0.98 avgR +0.060 n  155 neigh 0/3   +50%spr +0.055 p_rand -  {"cfg.atr_sl_mult":12.0,"cfg.atr_tp_mult":20.0,"cfg.cooldown_bars":0,"
+  GBPUSD    H4   t +0.73 avgR +0.015 n  245 neigh 1/4   +50%spr +0.013 p_rand -  {"cfg.atr_sl_mult":12.0,"cfg.atr_tp_mult":20.0,"cfg.cooldown_bars":0,"
+[factory] FINALISTS: 0
+=== fx_lm_mr_bb 03:48:17
+[factory] lm_meanrev: 6 settings x 7 markets x 7 TFs = 294 configurations | workers 9
+[factory] stage A done in 333s
+[factory] 4 configurations shortlisted for checks 3-5
+[factory] logged 294 configurations -> C:\00-SideProject\AI_Trading\results\registry_fx\fx_lm_mr_bb.csv
+  EURUSD    H4   t +1.43 avgR +0.063 n  101 neigh 1/2   +50%spr +0.052 p_rand -  {"bb_k":2.5,"bb_n":10,"cfg.atr_sl_mult":3.0,"cfg.atr_tp_mult":20.0,"cf
+  GBPUSD    D1   t +1.15 avgR +0.087 n   38 neigh 2/3   +50%spr +0.083 p_rand -  {"bb_k":2.0,"bb_n":20,"cfg.atr_sl_mult":3.0,"cfg.atr_tp_mult":20.0,"cf
+  AUDUSD    D1   t +1.07 avgR +0.077 n   41 neigh 2/3   +50%spr +0.072 p_rand -  {"bb_k":2.0,"bb_n":20,"cfg.atr_sl_mult":3.0,"cfg.atr_tp_mult":20.0,"cf
+  GBPUSD    D1   t +0.77 avgR +0.042 n   62 neigh 1/3   +50%spr +0.038 p_rand -  {"bb_k":2.0,"bb_n":10,"cfg.atr_sl_mult":3.0,"cfg.atr_tp_mult":20.0,"cf
+[factory] FINALISTS: 0
+=== fx_lm_mr_ibs 03:54:01
+[factory] lm_meanrev: 9 settings x 7 markets x 7 TFs = 441 configurations | workers 9
+[factory] stage A done in 322s
+[factory] 0 configurations shortlisted for checks 3-5
+[factory] logged 441 configurations -> C:\00-SideProject\AI_Trading\results\registry_fx\fx_lm_mr_ibs.csv
+[factory] FINALISTS: 0
+=== fx_lm_mr_ibs_trend 03:59:24
+[factory] lm_meanrev: 9 settings x 7 markets x 7 TFs = 441 configurations | workers 9
+[factory] stage A done in 390s
+[factory] 2 configurations shortlisted for checks 3-5
+[factory] logged 441 configurations -> C:\00-SideProject\AI_Trading\results\registry_fx\fx_lm_mr_ibs_trend.csv
+  EURUSD    D1   t +0.68 avgR +0.017 n  175 neigh 1/3   +50%spr +0.013 p_rand -  {"cfg.atr_sl_mult":3.0,"cfg.atr_tp_mult":20.0,"cfg.cooldown_bars":0,"c
+  EURUSD    D1   t +0.47 avgR +0.010 n  181 neigh 1/2   +50%spr +0.006 p_rand -  {"cfg.atr_sl_mult":3.0,"cfg.atr_tp_mult":20.0,"cfg.cooldown_bars":0,"c
+[factory] FINALISTS: 0
+=== fx_lm_mr_nlow 04:05:58
+[factory] lm_meanrev: 8 settings x 7 markets x 7 TFs = 392 configurations | workers 9
+[factory] stage A done in 336s
+[factory] 2 configurations shortlisted for checks 3-5
+[factory] logged 392 configurations -> C:\00-SideProject\AI_Trading\results\registry_fx\fx_lm_mr_nlow.csv
+  USDCAD    D1   t +0.70 avgR +0.013 n  132 neigh 1/2   +50%spr +0.008 p_rand -  {"cfg.atr_sl_mult":3.0,"cfg.atr_tp_mult":20.0,"cfg.cooldown_bars":0,"c
+  USDCAD    D1   t +0.63 avgR +0.012 n  132 neigh 1/2   +50%spr +0.007 p_rand -  {"cfg.atr_sl_mult":3.0,"cfg.atr_tp_mult":20.0,"cfg.cooldown_bars":0,"c
+[factory] FINALISTS: 0
+=== fx_lm_mr_rsi2 04:11:38
+[factory] lm_meanrev: 9 settings x 7 markets x 7 TFs = 441 configurations | workers 9
+[factory] stage A done in 437s
+[factory] 2 configurations shortlisted for checks 3-5
+[factory] logged 441 configurations -> C:\00-SideProject\AI_Trading\results\registry_fx\fx_lm_mr_rsi2.csv
+  USDCAD    D1   t +1.92 avgR +0.070 n   45 neigh 2/2   +50%spr +0.065 p_rand -  {"cfg.atr_sl_mult":3.0,"cfg.atr_tp_mult":20.0,"cfg.cooldown_bars":0,"c
+  USDCAD    D1   t +1.08 avgR +0.053 n   43 neigh 2/3   +50%spr +0.048 p_rand -  {"cfg.atr_sl_mult":3.0,"cfg.atr_tp_mult":20.0,"cfg.cooldown_bars":0,"c
+[factory] FINALISTS: 0
+=== fx_lm_mr_rsi2_2 04:18:58
+[factory] lm_meanrev: 9 settings x 7 markets x 7 TFs = 441 configurations | workers 9
+[factory] stage A done in 498s
+[factory] 4 configurations shortlisted for checks 3-5
+[factory] logged 441 configurations -> C:\00-SideProject\AI_Trading\results\registry_fx\fx_lm_mr_rsi2_2.csv
+  USDCAD    D1   t +1.92 avgR +0.035 n   45 neigh 2/2   +50%spr +0.032 p_rand -  {"cfg.atr_sl_mult":6.0,"cfg.atr_tp_mult":20.0,"cfg.cooldown_bars":0,"c
+  USDJPY    D1   t +1.43 avgR +0.049 n   54 neigh 2/2   +50%spr +0.048 p_rand -  {"cfg.atr_sl_mult":6.0,"cfg.atr_tp_mult":20.0,"cfg.cooldown_bars":0,"c
+  USDCAD    D1   t +1.24 avgR +0.029 n   43 neigh 2/3   +50%spr +0.027 p_rand -  {"cfg.atr_sl_mult":6.0,"cfg.atr_tp_mult":20.0,"cfg.cooldown_bars":0,"c
+  AUDUSD    D1   t +1.11 avgR +0.023 n  123 neigh 3/3   +50%spr +0.020 p_rand -  {"cfg.atr_sl_mult":6.0,"cfg.atr_tp_mult":20.0,"cfg.cooldown_bars":0,"c
+[factory] FINALISTS: 0
+=== fx_lm_mr_rsi2_notrend 04:27:19
+[factory] lm_meanrev: 9 settings x 7 markets x 7 TFs = 441 configurations | workers 9
+[factory] stage A done in 380s
+[factory] 1 configurations shortlisted for checks 3-5
+[factory] logged 441 configurations -> C:\00-SideProject\AI_Trading\results\registry_fx\fx_lm_mr_rsi2_notrend.csv
+  USDJPY    D1   t +1.32 avgR +0.047 n  186 neigh 2/2   +50%spr +0.044 p_rand -  {"cfg.atr_sl_mult":3.0,"cfg.atr_tp_mult":20.0,"cfg.cooldown_bars":0,"c
+[factory] FINALISTS: 0
+=== fx_lm_mr_rsi2_sl 04:33:43
+[factory] lm_meanrev: 12 settings x 7 markets x 7 TFs = 588 configurations | workers 9
+[factory] stage A done in 562s
+[factory] 1 configurations shortlisted for checks 3-5
+[factory] logged 588 configurations -> C:\00-SideProject\AI_Trading\results\registry_fx\fx_lm_mr_rsi2_sl.csv
+  AUDUSD    D1   t +1.39 avgR +0.033 n  123 neigh 3/3   +50%spr +0.029 p_rand -  {"cfg.atr_sl_mult":5.0,"cfg.atr_tp_mult":20.0,"cfg.cooldown_bars":0,"c
+[factory] FINALISTS: 0
+=== fx_lm_mr_short_ibs 04:43:09
+[factory] lm_meanrev: 3 settings x 7 markets x 7 TFs = 147 configurations | workers 9
+[factory] stage A done in 106s
+[factory] 0 configurations shortlisted for checks 3-5
+[factory] logged 147 configurations -> C:\00-SideProject\AI_Trading\results\registry_fx\fx_lm_mr_short_ibs.csv
+[factory] FINALISTS: 0
+=== fx_lm_mr_short_rsi2 04:44:56
+[factory] lm_meanrev: 3 settings x 7 markets x 7 TFs = 147 configurations | workers 9
+[factory] stage A done in 157s
+[factory] 0 configurations shortlisted for checks 3-5
+[factory] logged 147 configurations -> C:\00-SideProject\AI_Trading\results\registry_fx\fx_lm_mr_short_rsi2.csv
+[factory] FINALISTS: 0
+=== fx_lm_mr_short_z 04:47:34
+[factory] lm_meanrev: 3 settings x 7 markets x 7 TFs = 147 configurations | workers 9
+[factory] stage A done in 144s
+[factory] 0 configurations shortlisted for checks 3-5
+[factory] logged 147 configurations -> C:\00-SideProject\AI_Trading\results\registry_fx\fx_lm_mr_short_z.csv
+[factory] FINALISTS: 0
+=== fx_lm_mr_z 04:49:59
+[factory] lm_meanrev: 9 settings x 7 markets x 7 TFs = 441 configurations | workers 9
+[factory] stage A done in 483s
+[factory] 3 configurations shortlisted for checks 3-5
+[factory] logged 441 configurations -> C:\00-SideProject\AI_Trading\results\registry_fx\fx_lm_mr_z.csv
+  EURUSD    H1   t +3.35 avgR +0.249 n   84 neigh 2/2   +50%spr +0.222 p_rand 0.0  {"cfg.atr_sl_mult":3.0,"cfg.atr_tp_mult":20.0,"cfg.cooldown_bars":0,"c
+  USDCAD    H4   t +0.88 avgR +0.064 n   65 neigh 1/3   +50%spr +0.019 p_rand -  {"cfg.atr_sl_mult":3.0,"cfg.atr_tp_mult":20.0,"cfg.cooldown_bars":0,"c
+  USDCAD    H1   t +0.75 avgR +0.053 n   85 neigh 0/2   +50%spr +0.022 p_rand -  {"cfg.atr_sl_mult":3.0,"cfg.atr_tp_mult":20.0,"cfg.cooldown_bars":0,"c
+[factory] FINALISTS: 1
+  EURUSD H1 {"cfg.atr_sl_mult":3.0,"cfg.atr_tp_mult":20.0,"cfg.cooldown_bars":0,"cfg.ema_trend":200,"max_hold":10,"mode":"zscore","side":"long","trend":1,"z_exit":0.0,"z_n":50,"z_th":2.5}  t 3.35 avgR 0.249
+=== fx_ls_bars_burst 05:01:49
+[factory] ls_bars: 8 settings x 7 markets x 7 TFs = 392 configurations | workers 9
+[factory] stage A done in 238s
+[factory] 4 configurations shortlisted for checks 3-5
+[factory] logged 392 configurations -> C:\00-SideProject\AI_Trading\results\registry_fx\fx_ls_bars_burst.csv
+  USDCAD    H4   t +2.43 avgR +0.161 n  287 neigh 0/3   +50%spr +0.130 p_rand 0.0  {"cfg.atr_sl_mult":2.0,"cfg.atr_tp_mult":3.0,"cfg.max_hold_bars":24,"f
+  GBPUSD    D1   t +1.57 avgR +0.231 n   54 neigh 1/3   +50%spr +0.230 p_rand -  {"cfg.atr_sl_mult":2.0,"cfg.atr_tp_mult":3.0,"cfg.max_hold_bars":24,"f
+  GBPUSD    D1   t +1.40 avgR +0.125 n  154 neigh 1/3   +50%spr +0.103 p_rand -  {"cfg.atr_sl_mult":2.0,"cfg.atr_tp_mult":3.0,"cfg.max_hold_bars":24,"f
+  AUDUSD    D1   t +1.39 avgR +0.122 n  163 neigh 0/3   +50%spr +0.107 p_rand -  {"cfg.atr_sl_mult":2.0,"cfg.atr_tp_mult":3.0,"cfg.max_hold_bars":24,"f
+[factory] FINALISTS: 0
+=== fx_ls_bars_inside 05:07:06
+[factory] ls_bars: 8 settings x 7 markets x 7 TFs = 392 configurations | workers 9
+[factory] stage A done in 131s
+[factory] 1 configurations shortlisted for checks 3-5
+[factory] logged 392 configurations -> C:\00-SideProject\AI_Trading\results\registry_fx\fx_ls_bars_inside.csv
+  AUDUSD    D1   t +1.77 avgR +0.099 n  203 neigh 1/3   +50%spr +0.097 p_rand -  {"cfg.atr_sl_mult":3.0,"cfg.atr_tp_mult":3.0,"cfg.max_hold_bars":20,"m
+[factory] FINALISTS: 0
+=== fx_ls_bars_rev 05:09:19
+[factory] ls_bars: 8 settings x 7 markets x 7 TFs = 392 configurations | workers 9
+[factory] stage A done in 256s
+[factory] 3 configurations shortlisted for checks 3-5
+[factory] logged 392 configurations -> C:\00-SideProject\AI_Trading\results\registry_fx\fx_ls_bars_rev.csv
+  NZDUSD    D1   t +1.13 avgR +0.104 n   81 neigh 0/3   +50%spr +0.058 p_rand -  {"cfg.atr_sl_mult":3.0,"cfg.atr_tp_mult":3.0,"cfg.max_hold_bars":20,"m
+  GBPUSD    D1   t +1.06 avgR +0.149 n   92 neigh 1/3   +50%spr +0.148 p_rand -  {"cfg.atr_sl_mult":1.5,"cfg.atr_tp_mult":3.0,"cfg.max_hold_bars":20,"m
+  GBPUSD    D1   t +0.97 avgR +0.080 n   86 neigh 1/3   +50%spr +0.077 p_rand -  {"cfg.atr_sl_mult":3.0,"cfg.atr_tp_mult":3.0,"cfg.max_hold_bars":20,"m
+[factory] FINALISTS: 0
+=== fx_ls_dlvl_nr 05:13:39
+[factory] ls_dlvl: 8 settings x 7 markets x 5 TFs = 280 configurations | workers 9
+[factory] stage A done in 361s
+[factory] 0 configurations shortlisted for checks 3-5
+[factory] logged 280 configurations -> C:\00-SideProject\AI_Trading\results\registry_fx\fx_ls_dlvl_nr.csv
+[factory] FINALISTS: 0
+=== fx_ls_dlvl_wvb 05:19:42
+[factory] ls_dlvl: 6 settings x 7 markets x 5 TFs = 210 configurations | workers 9
+[factory] stage A done in 246s
+[factory] 0 configurations shortlisted for checks 3-5
+[factory] logged 210 configurations -> C:\00-SideProject\AI_Trading\results\registry_fx\fx_ls_dlvl_wvb.csv
+[factory] FINALISTS: 0
+=== fx_ls_ict_fvg 05:23:49
+[factory] fvg_retrace: 8 settings x 7 markets x 5 TFs = 280 configurations | workers 9
+[factory] stage A done in 215s
+[factory] 0 configurations shortlisted for checks 3-5
+[factory] logged 280 configurations -> C:\00-SideProject\AI_Trading\results\registry_fx\fx_ls_ict_fvg.csv
+[factory] FINALISTS: 0
+=== fx_ls_ict_lq 05:27:25
+[factory] lq_sweep: 8 settings x 7 markets x 5 TFs = 280 configurations | workers 9
+[factory] stage A done in 299s
+[factory] 0 configurations shortlisted for checks 3-5
+[factory] logged 280 configurations -> C:\00-SideProject\AI_Trading\results\registry_fx\fx_ls_ict_lq.csv
+[factory] FINALISTS: 0
+=== fx_ls_ict_ob 05:32:26
+[factory] ob_retest: 8 settings x 7 markets x 5 TFs = 280 configurations | workers 9
+[factory] stage A done in 287s
+[factory] 1 configurations shortlisted for checks 3-5
+[factory] logged 280 configurations -> C:\00-SideProject\AI_Trading\results\registry_fx\fx_ls_ict_ob.csv
+  USDJPY    H1   t +0.79 avgR +0.179 n   31 neigh 0/3   +50%spr +0.098 p_rand -  {"cfg.atr_sl_mult":1.5,"cfg.atr_tp_mult":2.25,"disp_k":3.0,"entry_mode
+[factory] FINALISTS: 0
+=== fx_ls_orb_asia 05:37:29
+[factory] ls_orb: 8 settings x 7 markets x 5 TFs = 280 configurations | workers 9
+[factory] stage A done in 103s
+[factory] 0 configurations shortlisted for checks 3-5
+[factory] logged 280 configurations -> C:\00-SideProject\AI_Trading\results\registry_fx\fx_ls_orb_asia.csv
+[factory] FINALISTS: 0
+=== fx_ls_orb_ldn 05:39:13
+[factory] ls_orb: 8 settings x 7 markets x 5 TFs = 280 configurations | workers 9
+[factory] stage A done in 102s
+[factory] 0 configurations shortlisted for checks 3-5
+[factory] logged 280 configurations -> C:\00-SideProject\AI_Trading\results\registry_fx\fx_ls_orb_ldn.csv
+[factory] FINALISTS: 0
+=== fx_ls_orb_us 05:40:56
+[factory] ls_orb: 8 settings x 7 markets x 5 TFs = 280 configurations | workers 9
+[factory] stage A done in 99s
+[factory] 0 configurations shortlisted for checks 3-5
+[factory] logged 280 configurations -> C:\00-SideProject\AI_Trading\results\registry_fx\fx_ls_orb_us.csv
+[factory] FINALISTS: 0
+=== fx_ls_squeeze 05:42:37
+[factory] ls_squeeze: 8 settings x 7 markets x 7 TFs = 392 configurations | workers 9
+[factory] stage A done in 395s
+[factory] 8 configurations shortlisted for checks 3-5
+[factory] logged 392 configurations -> C:\00-SideProject\AI_Trading\results\registry_fx\fx_ls_squeeze.csv
+  USDJPY    H1   t +1.40 avgR +0.136 n  227 neigh 3/3   +50%spr +0.094 p_rand -  {"cfg.atr_sl_mult":2.0,"cfg.atr_tp_mult":6.0,"exit_mid":1,"kc_m":1.0,"
+  GBPUSD    H1   t +1.37 avgR +0.135 n  183 neigh 2/3   +50%spr +0.066 p_rand -  {"cfg.atr_sl_mult":2.0,"cfg.atr_tp_mult":6.0,"exit_mid":1,"kc_m":1.0,"
+  USDJPY    H1   t +1.25 avgR +0.065 n  696 neigh 2/3   +50%spr +0.021 p_rand -  {"cfg.atr_sl_mult":2.0,"cfg.atr_tp_mult":6.0,"exit_mid":1,"kc_m":1.5,"
+  USDJPY    M30  t +1.16 avgR +0.248 n   87 neigh 1/3   +50%spr +0.021 p_rand -  {"cfg.atr_sl_mult":2.0,"cfg.atr_tp_mult":6.0,"exit_mid":0,"kc_m":1.0,"
+  USDJPY    H1   t +1.15 avgR +0.041 n 1333 neigh 2/3   +50%spr +0.003 p_rand -  {"cfg.atr_sl_mult":2.0,"cfg.atr_tp_mult":6.0,"exit_mid":1,"kc_m":1.5,"
+  GBPUSD    H4   t +1.02 avgR +0.187 n   44 neigh 0/3   +50%spr +0.181 p_rand -  {"cfg.atr_sl_mult":2.0,"cfg.atr_tp_mult":6.0,"exit_mid":1,"kc_m":1.0,"
+  GBPUSD    H1   t +0.88 avgR +0.201 n   34 neigh 2/3   +50%spr +0.173 p_rand -  {"cfg.atr_sl_mult":2.0,"cfg.atr_tp_mult":6.0,"exit_mid":1,"kc_m":1.0,"
+  USDJPY    M30  t +0.63 avgR +0.108 n   88 neigh 1/3   +50%spr -0.072 p_rand -  {"cfg.atr_sl_mult":2.0,"cfg.atr_tp_mult":6.0,"exit_mid":1,"kc_m":1.0,"
+[factory] FINALISTS: 0
+=== fx_ls_tod_gao 05:49:48
+[factory] ls_tod: 8 settings x 7 markets x 5 TFs = 280 configurations | workers 9
+[factory] stage A done in 73s
+[factory] 0 configurations shortlisted for checks 3-5
+[factory] logged 280 configurations -> C:\00-SideProject\AI_Trading\results\registry_fx\fx_ls_tod_gao.csv
+[factory] FINALISTS: 0
+=== fx_ls_tod_gap 05:51:02
+[factory] ls_tod: 8 settings x 7 markets x 5 TFs = 280 configurations | workers 9
+[factory] stage A done in 89s
+[factory] 0 configurations shortlisted for checks 3-5
+[factory] logged 280 configurations -> C:\00-SideProject\AI_Trading\results\registry_fx\fx_ls_tod_gap.csv
+[factory] FINALISTS: 0
+=== fx_ls_tod_hold_long 05:52:33
+[factory] ls_tod: 6 settings x 7 markets x 5 TFs = 210 configurations | workers 9
+[factory] stage A done in 273s
+[factory] 0 configurations shortlisted for checks 3-5
+[factory] logged 210 configurations -> C:\00-SideProject\AI_Trading\results\registry_fx\fx_ls_tod_hold_long.csv
+[factory] FINALISTS: 0
+=== fx_ls_tod_hold_short 05:57:07
+[factory] ls_tod: 6 settings x 7 markets x 5 TFs = 210 configurations | workers 9
+[factory] stage A done in 285s
+[factory] 0 configurations shortlisted for checks 3-5
+[factory] logged 210 configurations -> C:\00-SideProject\AI_Trading\results\registry_fx\fx_ls_tod_hold_short.csv
+[factory] FINALISTS: 0
+=== fx_ls_volreg 06:01:53
+[factory] ls_volreg: 6 settings x 7 markets x 7 TFs = 294 configurations | workers 9
+[factory] stage A done in 189s
+[factory] 3 configurations shortlisted for checks 3-5
+[factory] logged 294 configurations -> C:\00-SideProject\AI_Trading\results\registry_fx\fx_ls_volreg.csv
+  AUDUSD    D1   t +2.29 avgR +0.311 n  110 neigh 2/2   +50%spr +0.298 p_rand -  {"bb_n":20,"cfg.atr_sl_mult":2.0,"cfg.atr_tp_mult":4.0,"cfg.max_hold_b
+  AUDUSD    D1   t +1.72 avgR +0.346 n   51 neigh 3/3   +50%spr +0.319 p_rand -  {"bb_n":20,"cfg.atr_sl_mult":2.0,"cfg.atr_tp_mult":4.0,"cfg.max_hold_b
+  AUDUSD    D1   t +1.31 avgR +0.237 n   61 neigh 1/2   +50%spr +0.236 p_rand -  {"bb_n":20,"cfg.atr_sl_mult":2.0,"cfg.atr_tp_mult":4.0,"cfg.max_hold_b
+[factory] FINALISTS: 0
+=== fx_lt_donch_fix_long 06:05:07
+[factory] lt_donch: 6 settings x 7 markets x 7 TFs = 294 configurations | workers 9
+[factory] stage A done in 224s
+[factory] 3 configurations shortlisted for checks 3-5
+[factory] logged 294 configurations -> C:\00-SideProject\AI_Trading\results\registry_fx\fx_lt_donch_fix_long.csv
+  USDJPY    H1   t +2.28 avgR +0.157 n  696 neigh 2/3   +50%spr +0.116 p_rand -  {"cfg.atr_sl_mult":2.0,"cfg.atr_tp_mult":6.0,"cfg.ema_trend":200,"exit
+  USDJPY    H1   t +2.19 avgR +0.150 n  452 neigh 2/2   +50%spr +0.147 p_rand -  {"cfg.atr_sl_mult":3.0,"cfg.atr_tp_mult":6.0,"cfg.ema_trend":200,"exit
+  USDJPY    H1   t +1.93 avgR +0.115 n  601 neigh 2/3   +50%spr +0.087 p_rand -  {"cfg.atr_sl_mult":3.0,"cfg.atr_tp_mult":6.0,"cfg.ema_trend":200,"exit
+[factory] FINALISTS: 0
+=== fx_lt_donch_h1_long 06:09:09
+[factory] lt_donch: 4 settings x 7 markets x 7 TFs = 196 configurations | workers 9
+[factory] stage A done in 178s
+[factory] 3 configurations shortlisted for checks 3-5
+[factory] logged 196 configurations -> C:\00-SideProject\AI_Trading\results\registry_fx\fx_lt_donch_h1_long.csv
+  USDJPY    H1   t +2.15 avgR +0.174 n  269 neigh 1/1   +50%spr +0.166 p_rand -  {"cfg.atr_sl_mult":3.0,"cfg.atr_tp_mult":5.0,"cfg.ema_trend":400,"exit
+  USDJPY    H1   t +2.00 avgR +0.121 n  471 neigh 1/1   +50%spr +0.087 p_rand -  {"cfg.atr_sl_mult":3.0,"cfg.atr_tp_mult":5.0,"cfg.ema_trend":400,"exit
+  USDJPY    H1   t +1.76 avgR +0.134 n  301 neigh 2/2   +50%spr +0.113 p_rand -  {"cfg.atr_sl_mult":3.0,"cfg.atr_tp_mult":5.0,"cfg.ema_trend":400,"exit
+[factory] FINALISTS: 0
+=== fx_lt_donch_trail_both 06:12:26
+[factory] lt_donch: 6 settings x 7 markets x 7 TFs = 294 configurations | workers 9
+[factory] stage A done in 244s
+[factory] 0 configurations shortlisted for checks 3-5
+[factory] logged 294 configurations -> C:\00-SideProject\AI_Trading\results\registry_fx\fx_lt_donch_trail_both.csv
+[factory] FINALISTS: 0
+=== fx_lt_donch_trail_long 06:16:31
+[factory] lt_donch: 12 settings x 7 markets x 7 TFs = 588 configurations | workers 9
+[factory] stage A done in 520s
+[factory] 4 configurations shortlisted for checks 3-5
+[factory] logged 588 configurations -> C:\00-SideProject\AI_Trading\results\registry_fx\fx_lt_donch_trail_long.csv
+  USDJPY    H1   t +2.44 avgR +0.127 n  690 neigh 4/4   +50%spr +0.106 p_rand 0.0  {"cfg.atr_sl_mult":3.0,"cfg.atr_tp_mult":20.0,"cfg.ema_trend":200,"exi
+  USDJPY    H1   t +2.29 avgR +0.115 n  695 neigh 4/4   +50%spr +0.085 p_rand -  {"cfg.atr_sl_mult":3.0,"cfg.atr_tp_mult":20.0,"cfg.ema_trend":200,"exi
+  USDJPY    H1   t +2.28 avgR +0.091 n 1004 neigh 3/3   +50%spr +0.065 p_rand -  {"cfg.atr_sl_mult":3.0,"cfg.atr_tp_mult":20.0,"cfg.ema_trend":200,"exi
+  AUDUSD    D1   t +0.49 avgR +0.071 n   65 neigh 2/3   +50%spr +0.066 p_rand -  {"cfg.atr_sl_mult":3.0,"cfg.atr_tp_mult":20.0,"cfg.ema_trend":200,"exi
+[factory] FINALISTS: 0
+=== fx_lt_donch_trail_short 06:28:39
+[factory] lt_donch: 6 settings x 7 markets x 7 TFs = 294 configurations | workers 9
+[factory] stage A done in 234s
+[factory] 0 configurations shortlisted for checks 3-5
+[factory] logged 294 configurations -> C:\00-SideProject\AI_Trading\results\registry_fx\fx_lt_donch_trail_short.csv
+[factory] FINALISTS: 0
+=== fx_lt_keltner_both 06:32:35
+[factory] lt_keltner: 4 settings x 7 markets x 7 TFs = 196 configurations | workers 9
+[factory] stage A done in 148s
+[factory] 0 configurations shortlisted for checks 3-5
+[factory] logged 196 configurations -> C:\00-SideProject\AI_Trading\results\registry_fx\fx_lt_keltner_both.csv
+[factory] FINALISTS: 0
+=== fx_lt_keltner_long 06:35:04
+[factory] lt_keltner: 8 settings x 7 markets x 7 TFs = 392 configurations | workers 9
+[factory] stage A done in 329s
+[factory] 6 configurations shortlisted for checks 3-5
+[factory] logged 392 configurations -> C:\00-SideProject\AI_Trading\results\registry_fx\fx_lt_keltner_long.csv
+  USDJPY    H1   t +2.30 avgR +0.076 n 1077 neigh 3/3   +50%spr +0.046 p_rand -  {"cfg.atr_sl_mult":3.0,"cfg.atr_tp_mult":6.0,"exit":"mid","k":1.5,"n":
+  USDJPY    H1   t +2.23 avgR +0.085 n  640 neigh 3/3   +50%spr +0.064 p_rand -  {"cfg.atr_sl_mult":3.0,"cfg.atr_tp_mult":6.0,"exit":"mid","k":2.5,"n":
+  USDJPY    H1   t +1.68 avgR +0.071 n  765 neigh 3/3   +50%spr +0.039 p_rand -  {"cfg.atr_sl_mult":3.0,"cfg.atr_tp_mult":6.0,"exit":"mid","k":2.5,"n":
+  AUDUSD    D1   t +1.51 avgR +0.250 n   51 neigh 1/3   +50%spr +0.247 p_rand -  {"cfg.atr_sl_mult":3.0,"cfg.atr_tp_mult":6.0,"exit":"mid","k":2.5,"n":
+  AUDUSD    D1   t +1.38 avgR +0.321 n   42 neigh 2/3   +50%spr +0.321 p_rand -  {"cfg.atr_sl_mult":3.0,"cfg.atr_tp_mult":6.0,"exit":"fixed","k":2.5,"n
+  EURUSD    D1   t +1.07 avgR +0.173 n   38 neigh 2/3   +50%spr +0.170 p_rand -  {"cfg.atr_sl_mult":3.0,"cfg.atr_tp_mult":6.0,"exit":"mid","k":2.5,"n":
+[factory] FINALISTS: 0
+=== fx_lt_macross_both 06:40:55
+[factory] lt_macross: 6 settings x 7 markets x 7 TFs = 294 configurations | workers 9
+[factory] stage A done in 289s
+[factory] 4 configurations shortlisted for checks 3-5
+[factory] logged 294 configurations -> C:\00-SideProject\AI_Trading\results\registry_fx\fx_lt_macross_both.csv
+  USDJPY    M15  t +1.63 avgR +0.131 n  638 neigh 3/3   +50%spr +0.076 p_rand -  {"cfg.atr_sl_mult":3.0,"cfg.atr_tp_mult":20.0,"cfg.cooldown_bars":0,"e
+  USDJPY    M15  t +1.18 avgR +0.121 n  471 neigh 2/2   +50%spr +0.079 p_rand -  {"cfg.atr_sl_mult":3.0,"cfg.atr_tp_mult":20.0,"cfg.cooldown_bars":0,"e
+  USDJPY    M15  t +1.09 avgR +0.069 n  814 neigh 1/2   +50%spr +0.012 p_rand -  {"cfg.atr_sl_mult":3.0,"cfg.atr_tp_mult":20.0,"cfg.cooldown_bars":0,"e
+  AUDUSD    D1   t +1.01 avgR +0.348 n   40 neigh 2/3   +50%spr +0.345 p_rand -  {"cfg.atr_sl_mult":3.0,"cfg.atr_tp_mult":20.0,"cfg.cooldown_bars":0,"e
+[factory] FINALISTS: 0
+=== fx_lt_macross_long 06:46:05
+[factory] lt_macross: 6 settings x 7 markets x 7 TFs = 294 configurations | workers 9
+[factory] stage A done in 263s
+[factory] 6 configurations shortlisted for checks 3-5
+[factory] logged 294 configurations -> C:\00-SideProject\AI_Trading\results\registry_fx\fx_lt_macross_long.csv
+  USDJPY    H1   t +2.17 avgR +0.160 n  660 neigh 1/2   +50%spr +0.135 p_rand -  {"cfg.atr_sl_mult":3.0,"cfg.atr_tp_mult":20.0,"cfg.cooldown_bars":0,"e
+  USDJPY    H1   t +2.01 avgR +0.253 n  353 neigh 2/2   +50%spr +0.221 p_rand -  {"cfg.atr_sl_mult":3.0,"cfg.atr_tp_mult":20.0,"cfg.cooldown_bars":0,"e
+  USDJPY    H1   t +1.74 avgR +0.163 n  495 neigh 2/3   +50%spr +0.121 p_rand -  {"cfg.atr_sl_mult":3.0,"cfg.atr_tp_mult":20.0,"cfg.cooldown_bars":0,"e
+  USDJPY    M15  t +1.59 avgR +0.145 n  494 neigh 3/3   +50%spr +0.113 p_rand -  {"cfg.atr_sl_mult":3.0,"cfg.atr_tp_mult":20.0,"cfg.cooldown_bars":0,"e
+  USDJPY    M15  t +1.27 avgR +0.165 n  311 neigh 1/2   +50%spr +0.154 p_rand -  {"cfg.atr_sl_mult":3.0,"cfg.atr_tp_mult":20.0,"cfg.cooldown_bars":0,"e
+  USDJPY    M15  t +1.02 avgR +0.069 n  702 neigh 2/2   +50%spr +0.029 p_rand -  {"cfg.atr_sl_mult":3.0,"cfg.atr_tp_mult":20.0,"cfg.cooldown_bars":0,"e
+[factory] FINALISTS: 0
+=== fx_lt_mtf_brk_h1_both 06:51:00
+[factory] lt_mtf: 12 settings x 7 markets x 5 TFs = 420 configurations | workers 9
+[factory] stage A done in 464s
+[factory] 2 configurations shortlisted for checks 3-5
+[factory] logged 420 configurations -> C:\00-SideProject\AI_Trading\results\registry_fx\fx_lt_mtf_brk_h1_both.csv
+  USDJPY    M30  t +1.22 avgR +0.098 n  500 neigh 3/3   +50%spr +0.046 p_rand -  {"cfg.atr_sl_mult":2.0,"cfg.atr_tp_mult":6.0,"cfg.ema_trend":1150,"d_m
+  USDJPY    M30  t +1.22 avgR +0.098 n  500 neigh 3/3   +50%spr +0.046 p_rand -  {"cfg.atr_sl_mult":2.0,"cfg.atr_tp_mult":6.0,"cfg.ema_trend":1150,"d_m
+[factory] FINALISTS: 0
+=== fx_lt_mtf_brk_h1_long 06:59:03
+[factory] lt_mtf: 12 settings x 7 markets x 5 TFs = 420 configurations | workers 9
+[factory] stage A done in 420s
+[factory] 3 configurations shortlisted for checks 3-5
+[factory] logged 420 configurations -> C:\00-SideProject\AI_Trading\results\registry_fx\fx_lt_mtf_brk_h1_long.csv
+  USDJPY    H1   t +1.72 avgR +0.130 n  376 neigh 2/4   +50%spr +0.109 p_rand -  {"cfg.atr_sl_mult":3.0,"cfg.atr_tp_mult":6.0,"cfg.ema_trend":1150,"d_m
+  USDJPY    H1   t +1.72 avgR +0.130 n  376 neigh 2/4   +50%spr +0.109 p_rand -  {"cfg.atr_sl_mult":3.0,"cfg.atr_tp_mult":6.0,"cfg.ema_trend":1150,"d_m
+  USDJPY    H1   t +1.42 avgR +0.094 n  487 neigh 2/3   +50%spr +0.082 p_rand -  {"cfg.atr_sl_mult":3.0,"cfg.atr_tp_mult":6.0,"cfg.ema_trend":1150,"d_m
+[factory] FINALISTS: 0
+=== fx_lt_mtf_brk_m30_long 07:06:24
+[factory] lt_mtf: 4 settings x 7 markets x 5 TFs = 140 configurations | workers 9
+[factory] stage A done in 154s
+[factory] 2 configurations shortlisted for checks 3-5
+[factory] logged 140 configurations -> C:\00-SideProject\AI_Trading\results\registry_fx\fx_lt_mtf_brk_m30_long.csv
+  USDJPY    H1   t +2.76 avgR +0.203 n  399 neigh 1/2   +50%spr +0.184 p_rand 0.0  {"cfg.atr_sl_mult":3.0,"cfg.atr_tp_mult":6.0,"cfg.ema_trend":2300,"d_m
+  USDJPY    H1   t +2.71 avgR +0.201 n  399 neigh 1/2   +50%spr +0.181 p_rand 0.0  {"cfg.atr_sl_mult":3.0,"cfg.atr_tp_mult":6.0,"cfg.ema_trend":2300,"d_m
+[factory] FINALISTS: 0
+=== fx_lt_mtf_pb_h1_long 07:12:30
+[factory] lt_mtf: 12 settings x 7 markets x 5 TFs = 420 configurations | workers 9
+[factory] stage A done in 422s
+[factory] 0 configurations shortlisted for checks 3-5
+[factory] logged 420 configurations -> C:\00-SideProject\AI_Trading\results\registry_fx\fx_lt_mtf_pb_h1_long.csv
+[factory] FINALISTS: 0
+=== fx_lt_pb_nlow_both 07:19:33
+[factory] lt_pullback: 6 settings x 7 markets x 7 TFs = 294 configurations | workers 9
+[factory] stage A done in 212s
+[factory] 1 configurations shortlisted for checks 3-5
+[factory] logged 294 configurations -> C:\00-SideProject\AI_Trading\results\registry_fx\fx_lt_pb_nlow_both.csv
+  EURUSD    D1   t +1.33 avgR +0.047 n  202 neigh 1/2   +50%spr +0.043 p_rand -  {"cfg.atr_sl_mult":3.0,"cfg.atr_tp_mult":20.0,"cfg.cooldown_bars":0,"c
+[factory] FINALISTS: 0
+=== fx_lt_pb_nlow_long 07:23:09
+[factory] lt_pullback: 6 settings x 7 markets x 7 TFs = 294 configurations | workers 9
+[factory] stage A done in 248s
+[factory] 1 configurations shortlisted for checks 3-5
+[factory] logged 294 configurations -> C:\00-SideProject\AI_Trading\results\registry_fx\fx_lt_pb_nlow_long.csv
+  GBPUSD    D1   t +1.43 avgR +0.061 n  119 neigh 2/2   +50%spr +0.057 p_rand -  {"cfg.atr_sl_mult":3.0,"cfg.atr_tp_mult":20.0,"cfg.cooldown_bars":0,"c
+[factory] FINALISTS: 0
+=== fx_lt_pb_rsi_long 07:27:20
+[factory] lt_pullback: 6 settings x 7 markets x 7 TFs = 294 configurations | workers 9
+[factory] stage A done in 270s
+[factory] 3 configurations shortlisted for checks 3-5
+[factory] logged 294 configurations -> C:\00-SideProject\AI_Trading\results\registry_fx\fx_lt_pb_rsi_long.csv
+  USDJPY    D1   t +1.59 avgR +0.118 n   39 neigh 0/3   +50%spr +0.115 p_rand -  {"cfg.atr_sl_mult":3.0,"cfg.atr_tp_mult":20.0,"cfg.cooldown_bars":0,"c
+  USDCAD    D1   t +1.08 avgR +0.053 n   43 neigh 1/2   +50%spr +0.048 p_rand -  {"cfg.atr_sl_mult":3.0,"cfg.atr_tp_mult":20.0,"cfg.cooldown_bars":0,"c
+  USDCAD    H4   t +1.01 avgR +0.068 n   47 neigh 1/2   +50%spr +0.058 p_rand -  {"cfg.atr_sl_mult":3.0,"cfg.atr_tp_mult":20.0,"cfg.cooldown_bars":0,"c
+[factory] FINALISTS: 0
+=== fx_lt_tsmom_d1_both 07:31:58
+[factory] lt_tsmom: 8 settings x 7 markets x 7 TFs = 392 configurations | workers 9
+[factory] stage A done in 101s
+[factory] 1 configurations shortlisted for checks 3-5
+[factory] logged 392 configurations -> C:\00-SideProject\AI_Trading\results\registry_fx\fx_lt_tsmom_d1_both.csv
+  GBPUSD    D1   t +1.22 avgR +0.056 n  250 neigh 0/3   +50%spr +0.034 p_rand -  {"cfg.atr_sl_mult":4.0,"cfg.atr_tp_mult":30.0,"cfg.cooldown_bars":0,"c
+[factory] FINALISTS: 0
+=== fx_lt_tsmom_d1_long 07:33:42
+[factory] lt_tsmom: 8 settings x 7 markets x 7 TFs = 392 configurations | workers 9
+[factory] stage A done in 192s
+[factory] 2 configurations shortlisted for checks 3-5
+[factory] logged 392 configurations -> C:\00-SideProject\AI_Trading\results\registry_fx\fx_lt_tsmom_d1_long.csv
+  GBPUSD    D1   t +1.07 avgR +0.017 n  467 neigh 1/3   +50%spr +0.014 p_rand -  {"cfg.atr_sl_mult":4.0,"cfg.atr_tp_mult":30.0,"cfg.cooldown_bars":0,"c
+  USDJPY    D1   t +0.96 avgR +0.061 n  165 neigh 1/3   +50%spr +0.055 p_rand -  {"cfg.atr_sl_mult":4.0,"cfg.atr_tp_mult":30.0,"cfg.cooldown_bars":0,"c
+[factory] FINALISTS: 0
+=== fx_lt_tsmom_h4_long 07:36:57
+[factory] lt_tsmom: 8 settings x 7 markets x 7 TFs = 392 configurations | workers 9
+[factory] stage A done in 184s
+[factory] 2 configurations shortlisted for checks 3-5
+[factory] logged 392 configurations -> C:\00-SideProject\AI_Trading\results\registry_fx\fx_lt_tsmom_h4_long.csv
+  USDJPY    M30  t +1.69 avgR +0.036 n 2074 neigh 0/2   +50%spr +0.003 p_rand -  {"cfg.atr_sl_mult":4.0,"cfg.atr_tp_mult":30.0,"cfg.cooldown_bars":0,"c
+  GBPUSD    H4   t +0.98 avgR +0.033 n  661 neigh 0/3   +50%spr +0.022 p_rand -  {"cfg.atr_sl_mult":4.0,"cfg.atr_tp_mult":30.0,"cfg.cooldown_bars":0,"c
+[factory] FINALISTS: 0
+=== ALL DONE 07:40:07
+_mult":20.0,"cfg.cooldown_bars":0,"c
+[factory] FINALISTS: 0
+=== fx_lt_tsmom_d1_both 07:32:05
+[factory] lt_tsmom: 8 settings x 7 markets x 7 TFs = 392 configurations | workers 9
+[factory] stage A done in 112s
+[factory] 1 configurations shortlisted for checks 3-5
+[factory] logged 392 configurations -> C:\00-SideProject\AI_Trading\results\registry_fx\fx_lt_tsmom_d1_both.csv
+  GBPUSD    D1   t +1.22 avgR +0.056 n  250 neigh 0/3   +50%spr +0.034 p_rand -  {"cfg.atr_sl_mult":4.0,"cfg.atr_tp_mult":30.0,"cfg.cooldown_bars":0,"c
+[factory] FINALISTS: 0
+=== fx_lt_tsmom_d1_long 07:34:00
+[factory] lt_tsmom: 8 settings x 7 markets x 7 TFs = 392 configurations | workers 9
+[factory] stage A done in 170s
+[factory] 2 configurations shortlisted for checks 3-5
+[factory] logged 392 configurations -> C:\00-SideProject\AI_Trading\results\registry_fx\fx_lt_tsmom_d1_long.csv
+  GBPUSD    D1   t +1.07 avgR +0.017 n  467 neigh 1/3   +50%spr +0.014 p_rand -  {"cfg.atr_sl_mult":4.0,"cfg.atr_tp_mult":30.0,"cfg.cooldown_bars":0,"c
+  USDJPY    D1   t +0.96 avgR +0.061 n  165 neigh 1/3   +50%spr +0.055 p_rand -  {"cfg.atr_sl_mult":4.0,"cfg.atr_tp_mult":30.0,"cfg.cooldown_bars":0,"c
+[factory] FINALISTS: 0
+=== fx_lt_tsmom_h4_long 07:36:53
+[factory] lt_tsmom: 8 settings x 7 markets x 7 TFs = 392 configurations | workers 9
+[factory] stage A done in 170s
+[factory] 2 configurations shortlisted for checks 3-5
+[factory] logged 392 configurations -> C:\00-SideProject\AI_Trading\results\registry_fx\fx_lt_tsmom_h4_long.csv
+  USDJPY    M30  t +1.69 avgR +0.036 n 2074 neigh 0/2   +50%spr +0.003 p_rand -  {"cfg.atr_sl_mult":4.0,"cfg.atr_tp_mult":30.0,"cfg.cooldown_bars":0,"c
+  GBPUSD    H4   t +0.98 avgR +0.033 n  661 neigh 0/3   +50%spr +0.022 p_rand -  {"cfg.atr_sl_mult":4.0,"cfg.atr_tp_mult":30.0,"cfg.cooldown_bars":0,"c
+[factory] FINALISTS: 0
+=== ALL DONE 07:39:53

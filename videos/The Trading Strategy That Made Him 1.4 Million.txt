@@ -1,0 +1,305 @@
+# The Trading Strategy That Made Him 1.4 Million
+# duration 14.5 min
+
+[00:00] I was a little skeptical. Maybe he just invested into some meme coin got lucky and that's that
+[00:05] Or maybe he did a yellow bet on call options and again got lucky
+[00:09] Or maybe just maybe he was on to something so in good old trading lab fashion. I did some digging
+[00:16] I scavenged the internet for days trying to find out who this guy is and how he did it
+[00:21] I read articles watch videos and read anything and everything I could about him
+[00:26] Then I stumbled upon this his strategy
+[00:30] I replicated his exact strategy on my chart and honestly guys
+[00:34] This has been one of the first strategies in a long time where I'm actually blown away by the results after seeing time and time again
+[00:41] Of my take profit being hit. I instantly knew this guy was onto something now
+[00:46] The strategy probably doesn't make sense to you right now, but in about seven minutes it will it's a little complicated at first
+[00:54] But pretty easy to understand when you get the hang of it. You see Cain's approach wasn't gambling. It wasn't even luck
+[01:00] It was statistical programmed in the markets automatic behavior wrapped in a pretty little bowl of real risk management
+[01:06] That most traders overlook Cain's strategy isn't about hitting the game ending home run
+[01:12] It's about getting the easy base hits or the low-hanging fruit. You're really gone, but
+[01:18] Fucking I know man. I don't want to do this. It's honestly. I don't know how to say this but
+[01:24] Genius, but that leaves us to the fun part
+[01:27] What actually is his strategy price is falling when it ultimately reverses?
+[01:32] It will likely reverse into 50% of this original rain
+[01:36] Don't believe me go on to your chart right now find an uptrend or downtrend measure from the high to the low of that
+[01:42] Trend and look how often price reverses at that 50% mark it goes down
+[01:48] Reverses comes to the 50% mark and it does it again here here and here this happens pretty often
+[01:54] But once this happens price then should trade into 50% of this second ring
+[02:00] This is the key right here
+[02:02] Only wants to do is short and trade 50% of this range here
+[02:06] If you don't know instead of making money while the chart goes up
+[02:10] Shorting is when you make money as the price goes down now the thinking behind this is simple
+[02:14] The overall trend is trading downwards meaning you're trading with the momentum of the long-term bias and with that information in mind
+[02:22] There are two very likely scenarios that could happen if price trades down here great
+[02:27] The chart continued its long-term momentum and you just made some really good money on your short like really good money the other
+[02:34] Scenario sure, maybe it wants to go against our trade and head upwards and a reversal
+[02:39] But since this overall chart is still in a downtrend
+[02:42] It is very very likely it will correct first by going down to 50% of this range first where you initially take profit
+[02:51] Then it heads upwards from here
+[02:53] So again this technically wouldn't be a losing trade even though it's going in the wrong direction of her trade
+[02:59] All you need to target is this move right here
+[03:01] You don't need to try to take a long trade here because it's risky
+[03:04] You don't know where the bottom will be and on top of that you don't know at what price price will reverse
+[03:10] So this trade is pretty risky
+[03:13] You also don't need to trade this long right here either because this move is going against the overall trend which in some cases
+[03:20] It does happen, but it's not very likely all you need to target is this small probable move
+[03:25] So you might be thinking how do you find this small probable move?
+[03:29] Well, actually this trading concept has been going around since the start of the financial markets themselves
+[03:35] That is because it involves human behavior
+[03:38] To find the creator of this concept we have to go all the way back to the early 1900s
+[03:43] Where the stock market was first getting started
+[03:45] His name was Richard Wyckoff
+[03:47] Now he's a cool dude and all but his name isn't very important
+[03:51] What is important is that he found an odd similarity with price movements and human behavior
+[03:57] Which birthed the strategy called AMD
+[04:00] The concept itself is pretty simple
+[04:02] You have accumulation where price accumulates with consolidating sideways price movement
+[04:07] You will then eventually have a break of this accumulation in either direction
+[04:11] This point here is the most important and where the advantage of our strategy takes place
+[04:16] You see once price breaks this accumulation
+[04:18] There will now be retail traders entering long trades as price breaks these highs
+[04:23] As they think this is the start of a nice beautiful uptrend
+[04:27] What happens when that reality isn't real and the trade goes against them?
+[04:31] They sell their positions
+[04:33] So when price falls here it'll be hitting all the stop losses of people just entering this trade
+[04:38] For a breakout opportunity
+[04:40] Making them sell all of their position
+[04:42] Adding fuel to the downwards momentum
+[04:44] Which the 1% take a short trade here and make all the profits riding this momentum
+[04:49] You see the market needs fuel to move
+[04:51] Without fuel the market would never move
+[04:53] That fuel is liquidity
+[04:55] And liquidity is just trader stop losses being hit to fuel the move even more
+[04:59] So we have accumulation
+[05:01] We have manipulation
+[05:03] Then we have distribution
+[05:04] Which is AMD
+[05:05] Our goal with this strategy is to take advantage of this manipulation area right here
+[05:10] But there's one key thing
+[05:12] We will only look to enter this trade from 9 30 a.m to 11 30 a.m eastern standard time
+[05:18] Now you might be thinking
+[05:20] Why is that important?
+[05:21] The reasoning behind this circles back to our first point
+[05:24] At around 10 a.m the market will likely manipulate in either direction
+[05:28] As at 9 a.m the market isn't open yet
+[05:30] And is usually accumulating before the market opens
+[05:34] If this happens once it manipulates on average
+[05:37] It distributes back into consolidation where it originally began
+[05:41] But you also might be thinking
+[05:43] Just because price breaks a range
+[05:45] That doesn't necessarily mean that price will always manipulate in the other direction
+[05:49] Sometimes it just keeps going up
+[05:51] So if price doesn't manipulate 100% of the time
+[05:54] How can we say this strategy actually even works?
+[05:57] That is why we use the multi time frame confirmation
+[06:00] Let me explain
+[06:01] Go to trading view
+[06:02] If you don't yet have it
+[06:03] I'll leave a link in my description
+[06:05] First go to the daily time frame
+[06:07] At 9 a.m before the market opens
+[06:09] You're gonna mark the low and the high of the daily candle
+[06:12] These are very probable points of potential liquidity
+[06:16] And where manipulation is most likely to happen
+[06:19] Ideally what we want to see is price break these highs or lows between 930 to 1130 a.m
+[06:25] Once this happens we move to the four hour time frame
+[06:28] And on the four hour time frame you should see something similar to this
+[06:32] Where price is moving sideways accumulating before the market opens
+[06:36] At the 10 a.m mark price should break this range in either direction
+[06:40] You would then move to the one hour time frame for your entry
+[06:44] To confirm the manipulation is in full effect
+[06:47] Once you get the confirmation of the manipulation
+[06:49] You enter the trade to reap the rewards of the distribution
+[06:53] And make all that money honey
+[06:55] This is just the very basics of this strategy
+[06:58] But we ran into a problem
+[06:59] None of this is useful if you don't have the correct risk management paired with it
+[07:04] Even though we have all these parameters
+[07:06] All of this fails without the correct risk management
+[07:09] You see if we have our accumulation and manipulation
+[07:12] And are entering somewhere around here
+[07:14] All we care about is the halfway point of the manipulation move
+[07:18] We are just targeting 50% of this move
+[07:21] Now sure price could continue to move downwards
+[07:24] And you may say oh we missed out on so much potential money by exiting so early
+[07:29] But we don't really care if price distributes
+[07:32] We are just trading the manipulation
+[07:34] The reasoning behind that is if we do continue up
+[07:37] We don't want to be caught in this
+[07:39] This is the type of move that could potentially kill a portfolio
+[07:43] So what you do is set your take profit at this 50% range
+[07:47] Wait for price to hit this mark
+[07:48] You sell 50% of your position
+[07:50] Then move your stop loss right below break even
+[07:53] That way you are taking this trade completely risk free now
+[07:57] No matter what happens
+[07:59] Even if price comes back up and goes against your trade
+[08:02] You basically break even
+[08:03] You basically just sell the other 50% of your position
+[08:06] And just move on to the next trade without any risk at all
+[08:10] Let me say that again
+[08:11] You are potentially receiving thousands of dollars without risking anything
+[08:15] If you get to this point
+[08:17] Hopefully you are starting to realize the power of this strategy
+[08:19] If it continues to go down and follows the trend
+[08:22] You sell more of your position at the lows of this range
+[08:26] And ride this downwards momentum more
+[08:28] Grabbing all this extreme profit without any risk
+[08:31] Now I'm going to be completely honest
+[08:33] You see this is a riskier strategy
+[08:35] Because you are counting on manipulation to actually occur
+[08:39] But that's why we take profits at break even
+[08:41] Because it mitigates that risk
+[08:43] You can do this exact same strategy with long trades
+[08:46] Just flip it around
+[08:47] You have price moving upwards
+[08:48] It comes down
+[08:49] Does a pull back to this 50% mark
+[08:52] All we are looking to trade is this little upwards move to this 50% mark
+[08:56] It's a little complicated
+[08:58] But once you get used to the framework
+[08:59] It's pretty easy
+[09:01] And if you go on your chart and just simply look for this setup
+[09:04] You will be blown away how often price comes to this 50% mark
+[09:08] Like it did here
+[09:09] Here
+[09:10] Here
+[09:11] And here
+[09:11] I'm telling you guys
+[09:12] It is astounding how often this happens
+[09:15] But this strategy isn't perfect
+[09:17] It does have its cons
+[09:18] The first con is you need patience
+[09:20] This setup won't happen every single morning
+[09:22] There will be mornings where you have to sit on your hands
+[09:25] And not take a single trade
+[09:27] Which a lot of people don't have the patience
+[09:29] And would end up entering into a trade that doesn't fit all the parameters
+[09:33] The only way this strategy works
+[09:35] Is if you're patient enough to wait for the setup
+[09:37] The second con is the biggest con
+[09:39] And that is it's somewhat of a risky strategy
+[09:42] Because in the end you are looking for a reversal and manipulation to occur
+[09:47] And as we already know
+[09:48] When the market runs it really runs
+[09:51] And when you're looking for a reversal in a very bullish market
+[09:55] It's pretty risky
+[09:56] So we need a way to mitigate this risk as much as possible
+[10:00] That's why we add the breakeven tactic
+[10:01] Because if this strategy is performed correctly
+[10:04] You will have a lot of breakeven trades
+[10:06] And you have to be fine with that
+[10:08] The reason a lot of breakeven trades occur
+[10:10] Is because we are trying to mitigate the second con which is a risk
+[10:13] You see there are two options when trading
+[10:15] You either need to be right or right out
+[10:18] And when you really sit down and think about it
+[10:20] It really makes a lot of sense
+[10:22] So we know the general setup of what we're looking for
+[10:24] But how do we know where to actually enter the trade?
+[10:27] Okay so we have three candles like this
+[10:29] Price jumped up an insane amount creating a huge candle
+[10:33] The price moved up so quickly that it didn't actually give the sellers enough time to counteract this movement
+[10:38] Creating an imbalance in the market
+[10:40] Naturally sellers will want to retest this zone
+[10:43] And this zone is called a fair value gap
+[10:46] You can mark a fair value gap by simply marking the candle's top wick before the big move
+[10:51] To the candle's lower wick after the big move
+[10:53] This zone is the fair value gap itself
+[10:56] You can have a bullish fair value gap and bearish fair value gap
+[10:59] So if you have an uptrend
+[11:01] And price creates a fair value gap up here
+[11:03] Usually price will come down to this gap
+[11:05] Give sellers a chance to test this price again
+[11:07] And usually since it's an uptrend
+[11:09] It'll continue to head upwards from this point
+[11:12] But there's another scenario
+[11:14] If price has the same setup
+[11:15] Creates a bullish fair value gap
+[11:17] But this time price breaks through this fair value gap hard
+[11:20] And creates a bearish fair value gap within the bullish one
+[11:24] This is an inverse fair value gap
+[11:26] If you ever see this on your chart
+[11:27] This is an extremely bearish signal
+[11:30] As it's showing sellers are taking complete control
+[11:33] So what you would do is wait for price
+[11:35] To come back up to this inverse fair value gap
+[11:37] Enter a short once it does
+[11:39] And then make a shitload of money
+[11:41] That is how he enters his trades
+[11:43] So if you combine the 50% ranges
+[11:46] With higher time frame accumulation
+[11:48] Manipulation and distribution
+[11:50] Add risk management
+[11:51] And on top of that add an insanely good entry model
+[11:55] You get an insanely profitable strategy
+[11:58] So we went over the idea
+[11:59] We did some pretty basic explanations
+[12:01] Now it's time for the fun part
+[12:03] Actually trying it
+[12:04] First thing you want to do is go to the daily time frame
+[12:07] Price is falling
+[12:08] It then gains a little bit of strength
+[12:10] And starts heading upwards
+[12:11] This is the daily candle for today
+[12:13] The market hasn't opened yet
+[12:15] So we're going to mark the low and the high
+[12:17] Of this current daily candle
+[12:19] For our most probable points of liquidity
+[12:21] Also take note how price is consolidating here
+[12:24] Which is our accumulation zone
+[12:26] From our AMD strategy we were talking about before
+[12:29] While all this is happening
+[12:30] We then grab our ruler tool on the left
+[12:33] We measure from the high to the low
+[12:35] Of this downwards move
+[12:36] And notice how price is consolidating
+[12:38] Right at our 50% mark
+[12:40] Once we see this
+[12:41] We then switch to the one hour time frame
+[12:44] On the one hour time frame
+[12:45] There are a lot of important things going on
+[12:48] First it's now 30 minutes before the market opened
+[12:51] Notice how we have sideways price movement
+[12:53] Which again is our accumulation
+[12:55] The market then opens
+[12:56] We then see price break the highs
+[12:58] Of the accumulation at around 1030 eastern standard time
+[13:02] Which we can now anticipate price to manipulate here
+[13:05] So far so good
+[13:06] But this exact point is where a plan really starts to form
+[13:10] Price drops and it drops hard
+[13:12] But notice this
+[13:13] Price created a bullish fair value gap
+[13:15] Right here when it manipulated
+[13:17] But as it went down
+[13:18] It created a bearish fair value gap within the bullish one
+[13:21] Which creates our inversion fair value gap
+[13:24] Which gives us the perfect point to enter a short trade
+[13:27] We then wait for price to come back up to our inversion gap
+[13:30] We're going to set our stop loss above the manipulation move
+[13:33] Then we're going to set our take profit at 50% of this move here
+[13:37] Then we do the final step
+[13:39] Which is to enter the trade
+[13:41] Price immediately falls after hitting our inversion gap
+[13:44] It then proceeds to fall to our take profit
+[13:46] We then sell 50% of our position
+[13:49] And move our stop loss to break even
+[13:51] We are now in this trade absolutely risk free
+[13:54] So no matter what happens from this point
+[13:56] We don't lose any money whatsoever
+[13:59] We then move our take profit at the lows of the original move
+[14:03] And watch what happens
+[14:04] Price then moves to our final take profit
+[14:06] And we sell the rest of our position
+[14:08] Exiting fully out of the trade
+[14:10] Literally textbook
+[14:11] Add this trick to your arsenal
+[14:13] To any of your trading strategies
+[14:15] And it'll help you get more sniper entries
+[14:17] Try it out
+[14:18] Let me know how it works for you
+[14:19] And DM me on Instagram with the results
+[14:22] Thanks for watching
+[14:23] And I'll see you guys next time
+[14:25] You really got butt?
+[14:27] Fucking I know man
+[14:29] I don't want to do this

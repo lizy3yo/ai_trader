@@ -1,9 +1,9 @@
 {
  "symbol": "USDJPY",
  "tick_size": 0.001,
- "tick_value": 0.6294,
+ "tick_value": 0.6252,
  "point": 0.001,
- "tick_value_profit_ccy": 0.6297427500865896,
+ "tick_value_profit_ccy": 0.6254808383945157,
  "currency_profit": "JPY",
  "contract_size": 100000.0,
  "volume_min": 0.01,

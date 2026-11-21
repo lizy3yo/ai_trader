@@ -1,0 +1,59 @@
+TJR strategy on XM 1-min data (exact bid/ask from real ticks where marked)
+
+== US500Cash +SMT  (ticks, 118 days, 16 setups, median spread 0.07R)
+   T_LIQ   16 trades  win  12%  avg -0.638R  t -2.9  total  -10.2R  | coin flip -0.174R
+   T_2R    16 trades  win   6%  avg -0.765R  t -4.0  total  -12.2R  | coin flip -0.264R
+   T_MGD   16 trades  win  31%  avg -0.389R  t -1.8  total   -6.2R  | coin flip +0.011R
+== US500Cash no SMT  (ticks, 118 days, 24 setups, median spread 0.07R)
+   T_LIQ   24 trades  win  25%  avg -0.239R  t -0.9  total   -5.7R  | coin flip -0.210R
+   T_2R    24 trades  win  21%  avg -0.343R  t -1.4  total   -8.2R  | coin flip -0.234R
+   T_MGD   24 trades  win  42%  avg -0.170R  t -0.8  total   -4.1R  | coin flip -0.116R
+== US100Cash +SMT  (ticks, 116 days, 19 setups, median spread 0.03R)
+   T_LIQ   19 trades  win  21%  avg -0.495R  t -2.0  total   -9.4R  | coin flip -0.128R
+   T_2R    19 trades  win  26%  avg -0.359R  t -1.3  total   -6.8R  | coin flip -0.273R
+   T_MGD   19 trades  win  26%  avg -0.562R  t -3.0  total  -10.7R  | coin flip -0.086R
+== US100Cash no SMT  (ticks, 116 days, 29 setups, median spread 0.04R)
+   T_LIQ   29 trades  win  21%  avg -0.508R  t -2.6  total  -14.7R  | coin flip -0.164R
+   T_2R    29 trades  win  21%  avg -0.476R  t -2.3  total  -13.8R  | coin flip -0.294R
+   T_MGD   29 trades  win  28%  avg -0.512R  t -3.2  total  -14.8R  | coin flip -0.166R
+== GOLD  (ticks, 119 days, 18 setups, median spread 0.05R)
+   T_LIQ   18 trades  win  11%  avg -0.702R  t -3.9  total  -12.6R  | coin flip -0.341R
+   T_2R    18 trades  win  17%  avg -0.466R  t -1.7  total   -8.4R  | coin flip -0.327R
+   T_MGD   18 trades  win  39%  avg -0.340R  t -1.7  total   -6.1R  | coin flip -0.111R
+== BTCUSD  (ticks, 137 days, 48 setups, median spread 0.23R)
+   T_LIQ   48 trades  win  33%  avg -0.100R  t -0.4  total   -4.8R  | coin flip -0.312R
+   T_2R    48 trades  win  27%  avg -0.253R  t -1.3  total  -12.1R  | coin flip -0.317R
+   T_MGD   48 trades  win  44%  avg -0.160R  t -0.9  total   -7.7R  | coin flip -0.299R
+== EURUSD  (ticks, 118 days, 20 setups, median spread 0.30R)
+   T_LIQ   20 trades  win  10%  avg -0.738R  t -4.7  total  -14.8R  | coin flip -0.424R
+   T_2R    20 trades  win  10%  avg -0.663R  t -3.2  total  -13.3R  | coin flip -0.458R
+   T_MGD   20 trades  win  15%  avg -0.675R  t -4.2  total  -13.5R  | coin flip -0.373R
+== GBPUSD  (ticks, 118 days, 16 setups, median spread 0.31R)
+   T_LIQ   16 trades  win  19%  avg -0.552R  t -2.3  total   -8.8R  | coin flip -0.117R
+   T_2R    16 trades  win  19%  avg -0.565R  t -2.4  total   -9.0R  | coin flip -0.123R
+   T_MGD   16 trades  win  25%  avg -0.531R  t -2.5  total   -8.5R  | coin flip -0.323R
+== USDJPY  (ticks, 118 days, 17 setups, median spread 0.24R)
+   T_LIQ   17 trades  win  29%  avg -0.223R  t -0.8  total   -3.8R  | coin flip -0.493R
+   T_2R    17 trades  win  29%  avg -0.093R  t -0.3  total   -1.6R  | coin flip -0.338R
+   T_MGD   17 trades  win  35%  avg -0.267R  t -1.1  total   -4.5R  | coin flip -0.489R
+== USDCHF  (M1 bars, 85 days, 20 setups, median spread 0.47R)
+   T_LIQ   20 trades  win  20%  avg -0.567R  t -2.6  total  -11.3R  | coin flip -0.694R
+   T_2R    20 trades  win  20%  avg -0.479R  t -1.9  total   -9.6R  | coin flip -0.640R
+   T_MGD   20 trades  win  20%  avg -0.617R  t -3.2  total  -12.3R  | coin flip -0.684R
+== USDCAD  (M1 bars, 85 days, 16 setups, median spread 0.46R)
+   T_LIQ   16 trades  win  44%  avg +0.130R  t +0.4  total   +2.1R  | coin flip -0.205R
+   T_2R    16 trades  win  38%  avg +0.018R  t +0.1  total   +0.3R  | coin flip -0.244R
+   T_MGD   16 trades  win  50%  avg +0.015R  t +0.1  total   +0.2R  | coin flip -0.298R
+== AUDUSD  (M1 bars, 85 days, 15 setups, median spread 0.53R)
+   T_LIQ   15 trades  win  20%  avg -0.467R  t -1.2  total   -7.0R  | coin flip -0.682R
+   T_2R    15 trades  win  13%  avg -0.659R  t -2.2  total   -9.9R  | coin flip -0.763R
+   T_MGD   15 trades  win  20%  avg -0.660R  t -2.3  total   -9.9R  | coin flip -0.708R
+== NZDUSD  (M1 bars, 85 days, 18 setups, median spread 0.55R)
+   T_LIQ   18 trades  win  28%  avg -0.479R  t -1.9  total   -8.6R  | coin flip -0.608R
+   T_2R    18 trades  win  28%  avg -0.479R  t -1.9  total   -8.6R  | coin flip -0.608R
+   T_MGD   18 trades  win  28%  avg -0.501R  t -2.2  total   -9.0R  | coin flip -0.568R
+
+== ALL MARKETS POOLED (indexes with SMT filter)
+   T_LIQ  223 trades  win  24%  avg -0.400R  t -4.9  total  -89.3R
+   T_2R   223 trades  win  22%  avg -0.409R  t -5.2  total  -91.3R
+   T_MGD  223 trades  win  32%  avg -0.396R  t -6.0  total  -88.3R

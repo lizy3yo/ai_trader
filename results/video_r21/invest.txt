@@ -1,0 +1,16 @@
+PRESIDENTIAL CYCLE (US500Cash, price only)
+  HOLD midterm 2014-11-04 -> election 2016-11-08:   +6.4%  (+3.2%/yr)
+  HOLD midterm 2018-11-06 -> election 2020-11-03:  +22.0%  (+10.5%/yr)
+  HOLD midterm 2022-11-08 -> election 2024-11-05:  +51.4%  (+23.1%/yr)
+  OUT  election 2012-11-06 -> midterm 2014-11-04:  +40.8%  (what the rule skips)
+  OUT  election 2016-11-08 -> midterm 2018-11-06:  +29.0%  (what the rule skips)
+  OUT  election 2020-11-03 -> midterm 2022-11-08:  +13.6%  (what the rule skips)
+  buy and hold the whole time 2014-11 -> 2024-11: +188.3%
+  rule (in the market only midterm->election, 6 of 10 years): +96.7%
+  -> only 3 cycles in our data: far too few to prove anything either way.
+
+MONTHLY INVESTING (DCA) - first trading day of each month, no fees, price only
+  $200/month 2011-08 -> 2026-11: paid $36,800, worth $102,332 (2.78x)
+  $820/month 2011-08 -> 2026-11: paid $150,880, worth $419,562 (2.78x)
+  index price growth 2011-08 -> 2026-11: 13.2%/yr (+ ~1.5-2%/yr dividends)
+  worst fall from a peak in this period: -34%

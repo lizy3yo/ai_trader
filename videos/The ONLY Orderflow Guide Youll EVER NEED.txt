@@ -1,0 +1,224 @@
+# The ONLY Orderflow Guide Youll EVER NEED
+# duration 12.7 min
+
+[00:00] This is a candlestick, the foundation of trading, but to be honest, it doesn't give us very
+[00:05] much information.
+[00:06] What if we could enable a secret tool where it gives us 10 times the amount of data, but
+[00:11] not only that, telling us exactly who's in control, the buyers or the sellers, who's
+[00:16] likely to win, and if used correctly, tells us exactly what price is likely to do next.
+[00:21] That would be pretty cool, right?
+[00:23] Introducing Order Flow.
+[00:25] Imagine going to one of those bidding auctions where they talk really fast.
+[00:28] Now, say while at this bidding auction, you simply sit in your chair and wait patiently
+[00:35] to hear what the next person bids, and bid purely off that information alone.
+[00:40] That's kind of what a normal candlestick is like.
+[00:43] Very, very limited.
+[00:44] But instead, imagine before you go to this auction, you're sitting in the parking lot
+[00:49] and some creepy guy in a trench coat hands you a sheet of paper of what every single bidder
+[00:54] in that room is going to bid.
+[00:56] So even before walking into that room, you know exactly what everyone's going to bid,
+[01:01] what the average bid is, how many people are in that room, and most importantly, where
+[01:05] the final bid is likely to be priced at.
+[01:08] Now, I don't know about you, but I'm grabbing that sheet of paper from that creepy
+[01:12] guy.
+[01:13] That sheet of paper is called Order Flow.
+[01:15] Now, as a basic user when looking at your chart, you might see a candle that looks
+[01:19] like this.
+[01:20] Now, the only information we can really gather from this candle is the buyers won the battle
+[01:25] and price closed right here.
+[01:27] So in reality, we're not really seeing much.
+[01:29] We're really only seeing the outcome, not the actual story behind the candle.
+[01:34] If we wanted to view this actual candlestick on a deeper level, we would enable what's
+[01:39] called the volume footprint.
+[01:41] To do this, go to trading view.
+[01:43] If you don't yet have it, I'll leave a link in my description.
+[01:45] Go to the top here, select the candle icon, then scroll to the bottom till you see the
+[01:50] volume footprint.
+[01:51] Now, I get it.
+[01:52] When first looking at this, it can look like the cockpit of an F-22 fighter jet.
+[01:56] There's a lot going on, and to say the least, it looks pretty confusing, but it's actually
+[02:03] pretty simple.
+[02:04] To break it down, the left side is the cell volume, the right side is the buy volume.
+[02:08] The numbers within these boxes are simply the amount of volume executed at that specific
+[02:14] price.
+[02:15] So if we zoom in here, there is 1.68 million in cell volume executed at this specific price.
+[02:22] While there is only 1.57 million in buy volume.
+[02:25] So in essence, there was way more seller activity at this price compared to buying activity,
+[02:30] meaning sellers held control while we were at this specific price.
+[02:34] The volume footprint will color code these numbers for you so you can quickly identify
+[02:38] what's what.
+[02:39] The darker labeled metrics show price levels with lower volumes, the lighter colors show
+[02:44] price levels with larger volumes.
+[02:45] The metrics labeled white are the price levels with the highest amount of activity.
+[02:50] So in this example, this was the price level with the highest amount of volume, and where
+[02:55] buyers and sellers found fair value, for the most part.
+[02:58] This level can often be used for finding important support and resistance levels, but we're getting
+[03:03] ahead of ourselves.
+[03:04] We'll get to that later.
+[03:05] Another key feature of the footprint is the value area, and can be identified by these
+[03:09] two white lines, the VAH, value area high, and the VAL, value area low.
+[03:15] By default, the value area is where 70% of the volume occurred.
+[03:19] So this zone here is where 70% of the volume from this specific candle occurred.
+[03:24] This red number down here is the total of all the sell volume.
+[03:28] The green number is the total of all the buy volume.
+[03:31] The difference between those two numbers is the delta.
+[03:33] Now, the delta is a very key statistic because it tells you who's currently in control,
+[03:38] the buyers or the sellers.
+[03:40] So save this numbers red.
+[03:41] That means the sellers are in control and there's more selling activity.
+[03:45] This numbers green, that means the buyers are in control and there's more buying activity.
+[03:48] The next metric is probably the most important one and is where we will generate a lot of
+[03:53] our strategy from, and that is imbalances.
+[03:56] These imbalances can be seen by these small red and green rectangles on the side of the
+[04:01] volume footprint.
+[04:02] These rectangles show up when one price level has at least three times more volume compared
+[04:07] to the one across from it.
+[04:08] So in essence, if you ever see a rectangle on the side of the footprint, that means that
+[04:13] side is drastically winning the battle and you can use these to quickly figure that out.
+[04:18] And these little rectangles are going to be used in the core of our strategy.
+[04:22] It's also important to note that we don't compare price levels horizontally.
+[04:26] We compare them diagonally like so.
+[04:29] That's because when buyers attack sellers, they do that one price level above.
+[04:33] When sellers attack buyers, they attack one price level below.
+[04:37] So if we take a closer look, the sellers had 990,000 volume compared to the buyers, only
+[04:43] having 195,000 volume, which is obviously more than three times the amount.
+[04:49] So in return, a small red rectangle or imbalance is printed next to this number.
+[04:54] If we use these imbalances correctly, we can predict exactly where price is likely to
+[04:59] reverse.
+[05:00] For example, if we have this candle right here and there was a ton of buying balances
+[05:04] at the top showing buyer aggression, price should in turn close above these imbalances.
+[05:09] Since there's a lot of buy volume up here, price should correlate with that and move
+[05:13] up from these imbalances.
+[05:15] That's a healthy candle.
+[05:16] But if price closes below these imbalances, this is showing the buyers are being absorbed
+[05:21] by the sellers and the sellers are starting to take back control.
+[05:25] Same goes with bearish candles.
+[05:26] If we have multiple seller imbalances down here, price in theory should close below
+[05:31] these imbalances showing seller intent.
+[05:33] If it doesn't and price closes above these imbalances, that shows the sellers are being
+[05:38] absorbed by the buyer.
+[05:39] Now this can be a great tool to find when a reversal is about to happen, but it's not
+[05:43] showing when it's actually happening.
+[05:46] That's why I added what I call the absorption initiation pattern.
+[05:51] Or AIP for short, yeah, I like the sound of that.
+[05:54] So we went over the absorption scenario, but what's initiation?
+[05:58] Initiation is nothing more than the agreement between imbalances and price.
+[06:02] So in essence, what the candle should be doing.
+[06:05] So going back to our example, if we have the buyer imbalances at the top of this candle,
+[06:10] the price should close above these imbalances showing the imbalances held their weight and
+[06:14] there's directional intent with the candle.
+[06:16] The same thing goes for selling.
+[06:18] If we have multiple seller imbalances, price should be closing below these imbalances
+[06:22] to show directional intent.
+[06:24] If we pair the absorption candle with the initiation candle, we could get some scary
+[06:29] good reversal prediction.
+[06:31] For example, if we have a demand area or a key level of support, as price starts approaching
+[06:35] this area of demand, we see price closing below imbalances, which in turn agrees with
+[06:41] the idea of selling directional intent.
+[06:43] But as we get closer to this area of demand though, we see an absorption candle where
+[06:47] price closed above our seller imbalances.
+[06:50] So the moment price hit our area of demand, buyer stepped in and started fighting off
+[06:54] the sellers aggressively.
+[06:56] After that, we see an initiation candle where the candle closed above the buyer imbalances
+[07:01] showing buyers now have directional intent.
+[07:04] So if we pair these three powerful tools, a strong key demand zone, an absorption candle,
+[07:09] and an initiation candle showing confirmation, we can find some mind blowing reversal areas
+[07:14] where price is likely to reverse the most, and in return, we make millions of dollars.
+[07:19] But we ran into a slight problem.
+[07:21] So sure we can get an area of demand, have an absorption candle printed, and then directly
+[07:26] after an initiation candle printed.
+[07:28] But that doesn't always mean price will react the way we think it will react.
+[07:32] So we have to find some sort of way to raise the probability even more.
+[07:37] And we're going to do that by using the delta.
+[07:39] The delta is simply the difference between the ask and the bid volume.
+[07:43] So if we have a positive delta, that means there's more buying volume.
+[07:46] If we have a negative delta, that means we have more selling volume.
+[07:49] A bullish candle usually has a positive delta, a bearish candle usually has a negative
+[07:54] delta.
+[07:55] This isn't always the case.
+[07:57] You can have a red candle with a positive delta.
+[08:00] And that, my friends, is called delta divergence.
+[08:03] Delta divergence is a sign of absorption.
+[08:06] And just like you're thinking now, we can use this to our advantage.
+[08:09] And to take advantage of this scenario, we're going to use a little tool called
+[08:14] the CVD, which is the cumulative volume delta.
+[08:18] To do this, go to your indicators tab and search cumulative volume delta.
+[08:22] Click this one right here.
+[08:24] So to break it down, if price is making higher highs, but the CVD is making lower loads,
+[08:29] this means even though price is going higher, the delta is going lower, which means buyers
+[08:35] are getting exhausted and price is likely to fade out and head lower.
+[08:39] The same is true if we get a scenario like this.
+[08:42] If price is making lower highs and the CVD is making higher highs, this means buyers
+[08:46] are trying to go up, but sellers are absorbing them, which price is also likely to head
+[08:51] lower.
+[08:52] The opposite of this is also true if price is making lower lows, but the CVD is making
+[08:57] higher lows, that means the sellers are losing steam and price is likely to head upward.
+[09:02] Same goes with if the price is making higher lows, but the CVD is making lower lows.
+[09:07] It means the sellers are trying to go down, but getting absorbed by the buyers.
+[09:11] So price is likely to go up.
+[09:13] So now we're not only looking at what the current market is doing, but we're also
+[09:17] adding a layer of divergence to see what's likely to have.
+[09:21] If we use this in coordination with everything we just talked about, we can get a mind-blowing
+[09:26] prediction of what price is likely to do next, and on top of that, it's extremely
+[09:31] accurate.
+[09:32] Let's put all of this to the test and do a real-life example.
+[09:35] To do this, we're going to go on the 4-hour time frame.
+[09:38] This strategy will work on all time frames, but I personally like to use it on higher time
+[09:42] frames.
+[09:43] Next, we'll select a random stock.
+[09:45] Let's go with Tesla.
+[09:46] To start us off, we need to find a key level of demand.
+[09:49] You can find this by finding the beginning of a strong move upward.
+[09:53] So here, this strong upwards move started from this candle.
+[09:56] So we'll mark from the bottom of this candle to the top of this candle.
+[10:00] This is our area of demand.
+[10:01] Next, we wait for price to come back down to our area of demand.
+[10:05] Now, instead of entering as soon as price enters our demand zone, and just guessing that it'll
+[10:10] go up, we are going to use the volume footprint to read the room and see what buyers and
+[10:15] sellers are thinking while in this zone to see if it'll even respect it or not.
+[10:19] To do this, go to trading view.
+[10:21] If you don't yet have it, I'll leave a link in my description.
+[10:24] Go to the top here, select the candle icon, then scroll to the bottom until you see the
+[10:28] volume footprint.
+[10:29] Next, we're going to wait for price to come down to our demand zone.
+[10:32] Once it reaches our demand zone, we're going to zoom in on the candles inside our demand
+[10:36] zone.
+[10:37] Once we do this, we see a couple key important things that are happening.
+[10:41] First, notice how there are seller imbalances down here, saying there are a lot of sellers
+[10:45] down here at this price.
+[10:47] But also notice how this specific candle closed above this imbalance, showing the sellers
+[10:52] are getting absorbed by the buyers.
+[10:54] As price moves forward, the next candle is printed.
+[10:57] Notice on this candle, there's now a buyer imbalance.
+[11:00] Also notice how price closed above this imbalance.
+[11:03] This is our initiation candle, and it's showing buyers now have control and are showing
+[11:07] buying intent.
+[11:08] Next, we're going to go to our indicators tab and search CVD.
+[11:12] Any of these will work, but I personally like to use this one.
+[11:15] So there's something very interesting going on.
+[11:18] Notice how the price is going down, making lower lows.
+[11:21] So in return, the CVD should be going down just like the price.
+[11:25] But it's not.
+[11:26] The CVD is making higher lows, which means there's delta divergence.
+[11:31] And once again, a sign that sellers are being absorbed.
+[11:35] So as a quick recap, we found a key level demand by finding the start of a strong move on a
+[11:40] higher time frame.
+[11:41] We waited for price to come to this area of demand.
+[11:43] We then turned on the volume footprint to see if price was respecting our zone.
+[11:47] We got an absorption candle, then directly after an initiation candle, showing buyers
+[11:52] are absorbing the sellers in this demand zone.
+[11:55] Then we checked the CVD and saw there was delta divergence, also showing the sellers
+[11:59] are being absorbed.
+[12:00] So we enter here, set our stop loss below the area of demand, and set our take profit at
+[12:06] the highs.
+[12:07] And just as we predicted, price does exactly what we thought it would and hits our take
+[12:11] profit.
+[12:12] Actually, before I entered into this trade, I posted it in my newsletter.
+[12:16] It's basically a newsletter where I share all of my trades, important news, and overall
+[12:21] just a really good place for trading knowledge.
+[12:23] The best part is, it's absolutely free.
+[12:26] If you're interested in joining, I'll leave a link in my description.
+[12:29] Well, that's how I use Orderflow correctly.
+[12:32] Try implementing this in your trading and let me know how it works for you on my Instagram.
+[12:36] Thanks for watching, and I'll see you guys next time.
+[12:43] What the hell?

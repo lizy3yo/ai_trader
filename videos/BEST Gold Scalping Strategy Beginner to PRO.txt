@@ -1,0 +1,898 @@
+# BEST Gold Scalping Strategy Beginner to PRO
+# duration 28.0 min
+
+[00:00] Last month, I made 566k trading gold.
+[00:04] In this video, I'm gonna show you exactly how I trade gold,
+[00:08] how I find my entries, how I decide where to take profit,
+[00:11] and I'll break down the two live trades that made me that profit.
+[00:15] Now, this is not theory.
+[00:17] These trades were documented live on my second channel, Brand Trades.
+[00:21] And later in this video, I will show you exactly what I saw before entering,
+[00:26] where I place my stop loss and take profit and why.
+[00:29] Now, for those of you who are new here, my name is Brett Gold.
+[00:32] I've been trading for nearly seven years
+[00:33] and I document every single trade on my second channel, Brand Trades.
+[00:37] I'm the founder of 1% Club, a trading mentorship program
+[00:40] that helps hundreds of students become funded traders.
+[00:43] And I'm also the founder of Edgeflow,
+[00:45] a discipline-first trading platform that helps you plan, execute, journal,
+[00:50] and review your trades with proper guardrails and performance tracking.
+[00:54] So, I don't want your money.
+[00:56] I want you to become a better trader.
+[00:58] With that being said, let's get right into it.
+[01:00] Now, before I show you the strategy, you need to understand one thing.
+[01:05] Gold is not like every other market.
+[01:07] Gold moves super duper fast,
+[01:10] which means that it can give you a very clean move, very, very fast,
+[01:13] but it can also reverse on you just as fast if you are way too late or if you get too greedy.
+[01:20] That's why a lot of traders struggle with gold.
+[01:23] They treat it just like a normal forex pair
+[01:26] and then they enter way too late or they hold a trade for way too long
+[01:31] or they use stop losses that are way too tight
+[01:34] or they try to catch that entire move.
+[01:38] But gold doesn't reward that.
+[01:40] Gold respects liquidity very well.
+[01:43] It loves to sweep high, sweep low, grab liquidity,
+[01:47] and then move aggressively in the opposite direction.
+[01:51] So, instead of chasing price,
+[01:53] you need to understand where liquidity is sitting
+[01:56] and wait for price to come to your level.
+[01:58] The biggest mistake beginners make with trading gold is that
+[02:01] they think they need to catch the entire move.
+[02:05] You don't need to catch this entire 200-pit move in order to make money on gold.
+[02:11] You just need to catch the cleanest part of the move.
+[02:15] That's the mindset shift.
+[02:17] The goal is not to predict the entire day.
+[02:20] The goal is to find the highest probability section of the entire move
+[02:25] and then get in, take your profit, and get out.
+[02:28] So, I want you guys to remember this when you are trading gold.
+[02:32] Get in fast, get out faster.
+[02:34] That's my philosophy when it comes to scalping gold.
+[02:37] Now, let me walk you through my entire gold trading strategy
+[02:40] which comprises of five simple steps.
+[02:43] This is the exact same framework that I use
+[02:46] whenever I'm looking for quick, high probability move on gold.
+[02:50] And remember, because we are scalping today,
+[02:52] we are not trying to predict the entire day.
+[02:54] We are not trying to catch the entire move.
+[02:56] We are just trying to catch the cleanest part of the move.
+[03:00] So, step one is identify the trend direction.
+[03:03] Specifically, the 15-minute and the one-hour trend direction.
+[03:08] So, you want both of these timeframes to be aligned
+[03:10] before you even look for a trade.
+[03:12] So, if the one-hour time frame is bullish
+[03:15] but the 15-minute time frame is bearish,
+[03:17] now we got a misalignment in the higher time frame
+[03:20] and the lower time frame
+[03:21] which will give you low probability setups.
+[03:24] So, as much as possible,
+[03:26] you want both of these time frames to be aligned.
+[03:28] The one-hour bullish, 15-minute also got to be bullish.
+[03:31] The one-hour bearish, 15-minute also got to be bearish.
+[03:34] So, yeah, like if you're a beginner,
+[03:36] you want to just make sure that both time frames
+[03:38] are aligned as much as possible.
+[03:40] So, in this particular example,
+[03:42] you can see that price is creating your lower highs,
+[03:44] lower lows, lower highs, lower lows.
+[03:47] And then what happened was that
+[03:48] there was so much bullish momentum,
+[03:50] so much buy orders in the market
+[03:52] that later price went up there
+[03:54] and take out the last lower high,
+[03:56] giving us a market shift, right?
+[03:58] So, at this point of time,
+[03:59] we know that the structure has officially shifted bullish
+[04:02] on the one-hour time frame.
+[04:04] And once you got this market shift right here,
+[04:06] this is where you can identify
+[04:08] the higher highs and higher lows
+[04:09] as your new bullish break of structure.
+[04:12] This tells you that the buyers are in control of price.
+[04:15] Demand is overpowering supply right now.
+[04:18] So, that is where you can mark up
+[04:19] another break of structure right here, right?
+[04:22] So, market shift, break of structure,
+[04:25] and this is where we can clearly see
+[04:27] price is creating your higher highs and higher lows.
+[04:30] And the moment you map out
+[04:31] your most recent break of structure,
+[04:33] this is where you can map out your one-hour swing low,
+[04:36] which is this low right here,
+[04:38] and then this will be the one-hour swing high.
+[04:41] And this becomes the range
+[04:42] that we are trading within right now.
+[04:45] This is the one-hour strong low
+[04:46] and this is the one-hour big low,
+[04:48] so we are expecting price to continue
+[04:50] creating this higher highs and higher lows dynamic
+[04:53] and just continue creating
+[04:54] bullish break of structure to the upside.
+[04:57] So, that's the one-hour timeframe, right?
+[04:58] The one-hour timeframe tells that
+[05:00] right now price is bullish.
+[05:01] So, step two is to mark up
+[05:03] liquidity and point of interest.
+[05:06] Once I know the direction I want to trade,
+[05:08] the next step is to identify the location
+[05:12] in which I am scanning for trading opportunities.
+[05:15] And in order for you to do that,
+[05:16] you need to mark up your
+[05:17] liquidity and point of interest.
+[05:19] Now, I've done a lot of videos on liquidity,
+[05:22] so I'm not going to cover liquidity
+[05:23] in too in-depth in here,
+[05:25] but at a high level,
+[05:26] just understand that liquidity
+[05:28] is essentially where traders
+[05:30] are placing their stop losses and stop orders.
+[05:33] So, it's essentially the fuel,
+[05:35] the market need in order
+[05:36] for it to move in a particular direction.
+[05:38] So, in this particular example,
+[05:40] what I will do is that
+[05:41] I will just map out the demand zones first,
+[05:44] then I will try to search for available liquidity, right?
+[05:47] So, the reason why we want to trade at demand zones
+[05:49] is because price is bullish right now.
+[05:51] So, we want to look for buys,
+[05:52] we want to look for long positions
+[05:54] at demand zones,
+[05:55] as simple as that, right?
+[05:57] So, you always start from the extreme, right?
+[05:58] So, this is the one hour swing low
+[06:00] and then there's a demand zone right here
+[06:02] and then later on price went up,
+[06:05] pull back and then goes up again
+[06:06] creating another demand zone right here, right?
+[06:09] So, just at a high level,
+[06:10] on the one hour time frame,
+[06:11] you can see that there's two demand zones,
+[06:14] which means that we are not going to be doing
+[06:15] anything until price comes down
+[06:17] to either one of our two demand zones
+[06:19] that we have marked up right here.
+[06:21] Just by doing this alone,
+[06:22] you will fill out a lot of bad trades.
+[06:24] You won't be looking to get in here or here,
+[06:28] no, because price is not at your ideal location yet.
+[06:31] So, you have to be very patient
+[06:33] and wait for price to get there.
+[06:34] Like I said,
+[06:35] this point of interest
+[06:36] are the areas where I want price to react from
+[06:40] and this could be a supply zone
+[06:42] or a demand zone
+[06:43] or a fair value gap
+[06:44] or an order block
+[06:45] or any clean area
+[06:47] where price previously showed strong direction,
+[06:50] right?
+[06:50] Because that gives us an indicator that
+[06:53] that is where smart money have gotten in the past
+[06:55] and they are most likely going to enter
+[06:57] at the same price again.
+[06:59] Now, once again,
+[07:00] we don't enter when price is in the middle of nowhere.
+[07:03] You want to wait for price to come into a clear area
+[07:05] where liquidity has been taken,
+[07:07] risk is defined
+[07:08] and the trade actually makes sense.
+[07:10] And also, another thing you want to do
+[07:11] is to mark up your available liquidity, right?
+[07:13] So, this is where I want to see
+[07:15] price shift the liquidity below swing lows.
+[07:18] So, this is where you can see that,
+[07:19] hey, all of these swing lows,
+[07:21] all of these internal lows
+[07:22] that's being formed right here,
+[07:23] all of these are liquidity, right?
+[07:25] So, what I promise that price went up,
+[07:27] pullback goes up, right?
+[07:28] So, this itself is liquidity.
+[07:30] But in this particular example,
+[07:32] price has already swept the liquidity below this low
+[07:34] when price came down
+[07:36] and created this long low right here, right?
+[07:39] So, that one has already been swept
+[07:40] and then let's try to search
+[07:41] for more available liquidity.
+[07:43] Well, price went up, pullback
+[07:45] and then goes up again, right?
+[07:46] So, this is class day,
+[07:48] another liquidity point
+[07:49] and then there's also another liquidity
+[07:51] below this week right here, right?
+[07:53] So, these are like the two most obvious
+[07:54] liquidity that price has to take
+[07:56] before price can continue bullish.
+[07:59] So, once again, we are not doing anything
+[08:00] until price comes down
+[08:01] to take one of these two liquidity right here.
+[08:04] So, on the 15-minute timeframe,
+[08:06] you can also see that,
+[08:07] hey, this was the demand zone
+[08:09] that we have met out
+[08:10] and you can also draw another
+[08:11] 15-minute demand zone right here
+[08:13] because this is where price went up,
+[08:14] pullback and then goes up even further.
+[08:16] So, if you are scalping,
+[08:18] like I said, you want to wait for price
+[08:20] to get down to a point of interest,
+[08:22] which brings us to the third step
+[08:24] and that is to be very patient
+[08:27] and wait for price
+[08:28] to reach a 15-minute point of interest, right?
+[08:31] So, once again,
+[08:32] there's one demand zone right here,
+[08:34] another demand zone right here
+[08:35] and there's another demand zone right here.
+[08:37] We don't know exactly
+[08:38] which one price will react from
+[08:40] but what we do know
+[08:41] is that price is going to react
+[08:42] from one of them
+[08:44] and then eventually make the move to the upside.
+[08:46] And what we want to do
+[08:47] is to just do nothing
+[08:49] until price gets down to the first demand zone.
+[08:52] If price gets down to the first demand zone right here,
+[08:55] we look for our entry confirmation,
+[08:57] we look for our entry model
+[08:59] and if it presents itself,
+[09:00] we look to get in.
+[09:01] If it doesn't,
+[09:02] then we wait for price to get down
+[09:03] to the next point of interest
+[09:05] and we repeat the same process
+[09:06] of searching for our entry confirmation,
+[09:09] searching for our entry trigger.
+[09:11] If it doesn't, like I said,
+[09:12] we pass on the trade
+[09:13] and wait for price to come down
+[09:14] to this next point of interest.
+[09:16] You can see this framework is very methodical,
+[09:18] very mechanical
+[09:19] and it's repeatable, right?
+[09:21] Whatever that is simple is scalable, right?
+[09:23] So that's how I frame this.
+[09:25] So yeah, step three, do nothing,
+[09:27] wait for price to come down
+[09:28] to the point of interest.
+[09:28] So let's see what price does.
+[09:30] Okay, price continue to go up there,
+[09:31] creating another bullish break of structure
+[09:33] to the upside
+[09:34] but then you can see
+[09:35] price is starting to approach
+[09:36] this point of interest, right?
+[09:37] And that's where I'm looking
+[09:39] to get involved very soon.
+[09:40] Okay, price mitigate the point of interest.
+[09:42] So step three, done, right?
+[09:44] Mitigated our 15-minute demand zone
+[09:46] but is that a liquidity suite, right?
+[09:48] Is that a liquidity suite?
+[09:50] Because remember,
+[09:51] liquidity is essentially the fuel
+[09:53] that smart money need in order
+[09:54] to move price up significantly
+[09:56] or go down significantly, right?
+[09:59] So we need to get that
+[09:59] a liquidity suite
+[10:03] and in this particular example,
+[10:06] price have not served liquidity
+[10:08] even though it mitigated
+[10:10] the point of interest.
+[10:11] Which brings us to step four
+[10:13] and that is to wait for the entry model.
+[10:15] The moment price reaches
+[10:17] your point of interest,
+[10:18] you cannot enter blindly right here
+[10:20] because you haven't gotten the confirmation
+[10:22] that price is indeed going up.
+[10:24] So if you enter right here,
+[10:26] it's way too early,
+[10:27] it's too premature
+[10:28] and what tends to happen
+[10:29] is that we can have a false breakout
+[10:31] right here
+[10:31] for price to continue crashing down
+[10:33] and then you just get stopped out
+[10:34] like you always do.
+[10:36] So you want to be very patient,
+[10:37] you don't enter blindly,
+[10:39] you wait for the entry model.
+[10:41] So the first thing I want to see
+[10:42] is price with some form of liquidity
+[10:45] because when price takes out
+[10:46] previous high or low
+[10:48] and grabs liquidity,
+[10:50] this indicate that
+[10:51] smart money has a manipulated price
+[10:53] to trap all the retail traders
+[10:54] and now they got fewer,
+[10:55] they need to actually
+[10:57] cause price to move up.
+[10:58] So that's always going to be the first thing.
+[11:00] So in this case,
+[11:01] if you look at this right here,
+[11:02] that's liquidity sitting
+[11:03] beside this low right here.
+[11:05] So I want to wait for that to be swept
+[11:07] before I can even consider
+[11:08] getting into the trade itself.
+[11:10] So in this case,
+[11:11] once again,
+[11:11] price is right here
+[11:13] it's trying to sight me into the trade,
+[11:14] it's trying to induce and entice me into
+[11:17] entering for a long position right now,
+[11:19] but I am not interested
+[11:21] because we haven't gotten
+[11:22] the liquidity shift yet.
+[11:24] We ain't down retail traders.
+[11:26] So it waits and wait and wait and wait and wait.
+[11:29] Still waiting,
+[11:29] still doing nothing,
+[11:30] still doing nothing.
+[11:32] Boom!
+[11:32] The moment price comes down
+[11:34] and shift the liquidity below this low,
+[11:36] this is where you can look to get in.
+[11:38] So somewhere around here,
+[11:39] the minute price came down
+[11:40] and swept this low,
+[11:41] you can easily get in for a long position right here
+[11:44] if you are super duper aggressive.
+[11:46] Right, so if you're aggressive,
+[11:47] you can get in for a long right here
+[11:48] and then try to target,
+[11:50] where do you target?
+[11:52] Which brings us to the next step,
+[11:53] is to make sure that you target
+[11:56] the next swing high,
+[11:57] swing low or point of interest.
+[11:59] Now for targets,
+[12:00] I like to keep it simple,
+[12:01] because this is scalping,
+[12:02] I'm not trying to catch some massive move
+[12:04] like one into 10 hours
+[12:05] or none of that BS,
+[12:07] I'm just going to target
+[12:08] the nearest logical liquidity.
+[12:11] And that usually means
+[12:13] the next swing high
+[12:14] if you are looking for long
+[12:15] and if you're looking for short,
+[12:16] it means the next swing low
+[12:18] or the next supply or demand zone
+[12:21] or order block of fair value gap,
+[12:22] like the next point of interest.
+[12:24] Right, so in this case,
+[12:26] since I'm looking for long
+[12:27] at this liquidity sweep,
+[12:28] I'm going to be targeting
+[12:29] the next supply zone
+[12:31] or the next obvious swing high.
+[12:33] Right, so in this case,
+[12:35] you can see there's two places
+[12:36] where you can target.
+[12:38] Right here, there's a swing high,
+[12:39] this is the ultimate swing high,
+[12:41] right, the one hour swing high
+[12:43] or you can target the 15 minute internal high,
+[12:46] which is this one right here.
+[12:47] Right, so these are two places
+[12:48] where I can target.
+[12:49] Now for me, scalping wise,
+[12:51] I like to, you know,
+[12:52] just really manage my expectation
+[12:54] be extremely conservative
+[12:56] and that is why I will most likely target
+[12:58] the nearest 15 minute high,
+[13:00] which is this one right here.
+[13:01] And then when it comes to my stop loss placement,
+[13:03] I'm just going to be placing my stop loss
+[13:05] below the candlestick that I enter the trade from.
+[13:08] Right, so if I'm entering this trade
+[13:09] right here, I'm placing my stop loss
+[13:11] below the low.
+[13:12] Right, why?
+[13:13] Why below the low?
+[13:13] Because this is the low
+[13:15] that swept liquidity.
+[13:16] So it becomes like a protected low.
+[13:18] Right, so this means
+[13:20] that there's a lower chance
+[13:21] for price to come down there
+[13:22] to set this low before
+[13:23] going up even further.
+[13:24] Right, so that's where
+[13:25] I will place my stop loss.
+[13:26] So this is how you can go
+[13:27] about trading if you are aggressive.
+[13:30] You know, like this is like a simple
+[13:32] one is a three arch rate.
+[13:33] You just enter right after
+[13:35] the point of interest mitigation
+[13:36] and liquidity sweep
+[13:38] and you can see it probably
+[13:39] just happily went up there
+[13:40] and smash your TP.
+[13:42] Right, so this is
+[13:43] if you are trading aggressively.
+[13:45] Now, if you want to look
+[13:46] for extra confirmation,
+[13:47] you know you're thinking
+[13:48] I don't know about entering right here
+[13:50] bread because it's a little bit risky
+[13:52] it's a little bit dangerous
+[13:53] and you want to play it safe.
+[13:54] Let me introduce you
+[13:56] to another entry confirmation
+[13:58] and that is the market shift.
+[13:59] Right, so in this case,
+[14:01] if you want to really just
+[14:02] you know get more confluence
+[14:04] what you can do is wait for price
+[14:06] to take out the last lower high.
+[14:08] Right, so in this case,
+[14:09] price came down, pull back,
+[14:10] came down, pull back
+[14:12] and then goes down even further.
+[14:13] So this is the last like
+[14:15] the internal bearish break of structure
+[14:17] which means this is the last internal high.
+[14:20] Right, so if price
+[14:21] is going to take out this last
+[14:22] 15-minute high
+[14:24] this means that we can
+[14:25] officially get a market shift
+[14:27] which confirmed to us
+[14:28] that the internal structure
+[14:29] is indeed shifting bullish
+[14:31] and then right now
+[14:32] you got all those stocks
+[14:33] in the entire universe
+[14:34] for you to look for longs.
+[14:36] Right, so this is the second way
+[14:37] to enter for this trade.
+[14:38] If you are not okay
+[14:39] with the first way
+[14:40] which is too aggressive, you know
+[14:42] you get the liquidity shift
+[14:43] get the point of interest mitigation
+[14:45] you enter right here
+[14:46] and then place your stop loss below
+[14:48] the protected low
+[14:49] place the tech profit right here
+[14:51] if that's too risky for you
+[14:52] and you want to play it safe
+[14:53] what you can do
+[14:54] is to wait for the market shift to be formed
+[14:56] and then wait for price
+[14:58] to pull back to the zone
+[14:59] that created this market shift.
+[15:01] Right, so in this case
+[15:02] you can map this thing right here
+[15:04] as your 15-minute demand zone
+[15:05] that led to the market shift
+[15:07] and you can look for entry
+[15:08] only when price mitigated this zone.
+[15:10] Right, so in this case
+[15:12] if you map it out via like the
+[15:15] pivot candle
+[15:16] right, you map out a demand zone
+[15:17] via the pivot candle
+[15:18] it didn't mitigate it
+[15:19] but if you draw the entire demand zone
+[15:21] as like this entire range right here
+[15:23] it did mitigate it
+[15:24] and then this is where you can look for longs
+[15:26] and you can trade it to the next
+[15:27] swing high which is this one right here
+[15:29] place your stop loss once again
+[15:30] below the candle that you enter the trade from
+[15:33] and yeah, happy days.
+[15:34] Right, so
+[15:35] I wanted to show you guys
+[15:36] like the two types of ways
+[15:37] where you can actually trade gold
+[15:39] right, the aggressive way
+[15:40] where you enter just right after the
+[15:42] liquidity switch
+[15:43] but once again the downside to that is that
+[15:45] you're going to be prone to a lot more
+[15:47] forced breakouts
+[15:48] right, there's going to be times where
+[15:49] you know, price comes down,
+[15:50] slip this liquidity and just continue going down
+[15:52] if that's the case
+[15:53] you're just going to get stopped out
+[15:54] right, I'm just telling the truth right there
+[15:57] that's the downside of using the
+[15:58] aggressive entry model
+[16:00] but if you use the aggressive entry model
+[16:02] there's a lower chance that you are
+[16:04] going to miss out on the trade itself
+[16:06] right, because price does not
+[16:08] you know, pull back after the market shift
+[16:09] all the time
+[16:10] sometimes price will just
+[16:12] slip the liquidity and then just stop
+[16:13] going up like crazy
+[16:14] so if you're waiting for the
+[16:15] conservative version of the entry model
+[16:18] you will have missed out on this trade
+[16:19] right, so it's all about your risk
+[16:21] tolerance right, you can test both out
+[16:24] and see which one works best for you
+[16:26] and then stick to that one
+[16:27] now before we move on to the next
+[16:28] part of the video
+[16:29] I got a very important announcement to make
+[16:31] and that is the fact that
+[16:32] you can finally trade multiple assets
+[16:35] on Edgeflow, my trading super app
+[16:38] right, so right now if you're trading gold,
+[16:40] forex, indices, crypto or commodities
+[16:44] you can finally do so on Edgeflow
+[16:46] now if you're a full-time trader
+[16:48] you probably don't just need a strategy
+[16:50] you need discipline
+[16:52] you need proper risk management
+[16:54] you need journaling
+[16:55] you need a system that keeps you accountable
+[16:58] and that is what Edgeflow does for you
+[16:59] it is the world's first trading super app
+[17:01] which allows you to do your pre-market
+[17:02] routine on there
+[17:03] you can even trade on there
+[17:05] you can journal on there
+[17:06] and do your whole post-market routine on there
+[17:08] so it's like everything you need
+[17:10] as a professional trader is in one place
+[17:12] is in one system
+[17:14] and on top of that
+[17:14] you can now connect trade locker
+[17:16] directly to Edgeflow as well
+[17:18] so whether you're trading gold
+[17:20] or any other market
+[17:21] you can use Edgeflow to plan your trade
+[17:23] calculate your risk
+[17:24] execute your guardrails
+[17:26] journal the trade
+[17:27] and then review your trading performance
+[17:29] in one place
+[17:30] now I know Edgeflow sounds super exciting
+[17:32] but hold your horses
+[17:34] I'm gonna show you how I use Edgeflow later
+[17:36] to trade gold
+[17:37] to maximize my profitability
+[17:40] later on in this video
+[17:41] but for now let's get back to the video
+[17:43] and let's go through the two live trade stuff
+[17:46] taken on gold
+[17:47] that made me a ridiculous amount of money
+[17:50] so at the start of this video
+[17:51] I told you guys that I made 566k live trading gold
+[17:55] and the best part was that
+[17:56] I did it in two big boy trades
+[17:59] right?
+[17:59] just two trades
+[18:00] and once again
+[18:01] every single thing was documented live
+[18:03] on bread trades
+[18:04] my second youtube channel
+[18:05] you can see my entry
+[18:06] you can see my exit
+[18:08] and you can see all the stupid mistakes
+[18:09] that I committed in between
+[18:11] but anyways
+[18:11] I wanted to show you guys
+[18:13] my thought process for these two trades
+[18:15] how I pretty much applied this strategy
+[18:17] that I show you on these two trades alone
+[18:19] so this is my trading journal
+[18:21] and you can see
+[18:22] this was the first trade
+[18:24] June 18
+[18:25] made 292k
+[18:26] the trade took about 1 hour 20 minutes
+[18:29] which is quite short
+[18:30] imagine making 300k
+[18:32] in freaking 1 hour 30 minutes
+[18:35] never have I imagined
+[18:36] that I could ever get to this stage
+[18:38] right here in my trading career
+[18:39] now anyways as you guys can see
+[18:40] this is the chart screenshot itself
+[18:42] this was what price looks like
+[18:44] on the higher time frame
+[18:45] on the 1 hour time frame
+[18:46] you can see we got a market shift
+[18:47] price is obviously heavily bearish
+[18:50] clearly
+[18:50] and on a medium time frame
+[18:52] I was also bearish
+[18:54] price was also bearish
+[18:55] so 15 minute 1 hour time frame
+[18:57] both bearish
+[18:58] perfect alignment
+[18:59] right this is where I know that
+[19:00] I should be looking for shorts
+[19:02] and then all I did
+[19:03] was to wait for price
+[19:04] to come back up to the supply zone
+[19:07] right wait for price
+[19:08] to sweep liquidity
+[19:09] on my lower time frame right here
+[19:10] and this is where I got my confirmation
+[19:13] to look for short right here
+[19:14] right so I like to like
+[19:16] play it save a little bit
+[19:17] so I don't usually enter
+[19:18] right after the liquidity sweep
+[19:19] you can see in this case
+[19:20] this was the liquidity sweep
+[19:22] I like to wait for an additional
+[19:24] bearish candlestick to form
+[19:26] to tell me that there is indeed
+[19:27] selling momentum
+[19:28] selling pressure in the market
+[19:30] and then that is where I made my entry
+[19:31] right there
+[19:32] yeah so enter right there
+[19:33] stop loss like I said
+[19:34] above the candor that I entered on
+[19:36] or rather above the protected high
+[19:39] right because this is the high
+[19:40] that swept liquidity
+[19:41] enter right there and then
+[19:42] and just take profit
+[19:43] at the next 15 minute demand zone
+[19:46] right at the next 15 minute swing low
+[19:47] right so you can see
+[19:48] this is the application of
+[19:50] this entire strategy
+[19:51] that I've been talking about
+[19:52] for like the past 30 minutes
+[19:54] it's really just as simple as that
+[19:56] right like when you have
+[19:57] such a simple framework
+[19:59] you can repeat it
+[20:00] and when you can repeat it
+[20:02] you can scale it
+[20:03] so overall I already straight
+[20:05] like a good old 7 out of 10
+[20:06] right it's not the best trade
+[20:08] that I've taken in my entire career
+[20:09] I've got a lot better entries
+[20:12] right sniper entries
+[20:13] and all that stuff
+[20:14] and made a lot more money
+[20:15] on other trades
+[20:16] but I would say this
+[20:17] is a pretty good implementation
+[20:19] of the trade plan
+[20:20] that I shared with you guys
+[20:21] like in this video itself
+[20:22] so I'll give you like a 7 out of 10
+[20:24] now the next trade
+[20:27] I'm gonna give you like a freaking 5 out of 10
+[20:29] right and hemiyao hemiyao
+[20:31] alright so for this trade
+[20:32] made about 274k
+[20:35] right and this took about 44 minutes
+[20:37] right so it was under an hour
+[20:39] you can see this is what price
+[20:41] was doing on the higher time frame
+[20:43] obviously bearish
+[20:44] medium time frame
+[20:45] right price was shifting bearish
+[20:47] right price was actually bullish right now
+[20:50] right so in this case
+[20:51] you can see now there's a misalignment
+[20:53] the medium time frame is bullish
+[20:55] higher time frame is bearish
+[20:57] so is this really a high-poverty trade?
+[20:59] not really
+[21:00] by in this case you can see
+[21:01] on the lower time frame
+[21:02] your boy still took that trade itself
+[21:04] because yeah
+[21:06] why not right
+[21:07] why not hashtag why not
+[21:08] and I almost lose the trade right
+[21:10] if you guys watch the live trade breakdown
+[21:12] you'll see that I almost lose the trade itself
+[21:15] because when I entered for a sell right here
+[21:17] I entered because price have swept this high right here
+[21:20] and then price went down
+[21:22] went down went down went down
+[21:23] went down you know I was up a little bit
+[21:24] you know almost see my TP right there
+[21:26] but I'm probably started to move against me
+[21:28] right started coming up here
+[21:29] and then this is where I decided to like
+[21:31] just remove my stop loss you know
+[21:33] just be a little bit more discretionary
+[21:35] because I my gut feeling say so right
+[21:38] like that's the truth
+[21:39] my gut feeling say so
+[21:40] and to me since I've been trading for seven years
+[21:43] I've learned to trust my gut feeling
+[21:45] in the past one or two years or so
+[21:47] because I believe that my gut feeling
+[21:49] is simply my subconscious pattern recognition skill
+[21:53] right so when my gut feeling is like
+[21:55] yo bro you gotta remove your stop loss right here
+[21:57] because we all know what's gonna happen next
+[21:59] which is the fact that price is gonna sweep this high
+[22:02] and then go down to your TP
+[22:03] right so at this point of time I had to evaluate
+[22:06] am I removing my stop loss because of fear
+[22:09] or am I removing my stop loss because
+[22:12] that's what price is doing right
+[22:14] so that is where I was like
+[22:15] let me just be as objective as humanly possible
+[22:17] right let me remove my stop loss
+[22:19] because I know price is gonna sweep the liquidity above this high right here
+[22:22] and if price do you want to continue going up
+[22:24] I would just close the trade manually and take a big fat L
+[22:27] right but luckily price did play out in the exact matter
+[22:31] I envisioned it to play out
+[22:33] price went up there
+[22:34] set the liquidity above this high
+[22:35] and then continue crashing down
+[22:37] this is where I put my stop loss back
+[22:39] now above this protected high
+[22:40] and I managed to take profit right here
+[22:42] yeah that's why I already straight like a five out of ten
+[22:45] because it's not the best entry
+[22:46] it's not the best implementation of like this strategy right here
+[22:50] and it require a little bit of discretion
+[22:52] so if you're in your first year of trading
+[22:54] I would highly discourage you from moving your stop loss
+[22:57] right just stick your stop loss
+[22:59] be as mechanical as humanly possible
+[23:01] but because I've been trading for so long right
+[23:03] I've learned to like just develop this gut feeling
+[23:05] which is like I said really just my subconscious pattern recognition skill
+[23:09] it's simply just my mind recognizing that
+[23:11] hey Brad you got stopped out at this place multiple times in the past
+[23:16] and whenever you do price always end up going in no way right
+[23:19] it's just a classic liquidity sweep
+[23:21] it's just a classic market manipulation right
+[23:23] so let's be smart this time around
+[23:25] and let's do the right thing
+[23:26] okay so yeah that's why I did this
+[23:28] now before I end this video
+[23:30] I want to show you what I call the trading cheat codes
+[23:33] because here's the truth
+[23:35] a strategy just like this can help you make money
+[23:38] but discipline is what helps you keep the money that you have made
+[23:42] and this is where so many traders fail
+[23:46] most traders don't lose because they don't know when to enter
+[23:49] they lose because they're overrears
+[23:52] they revenge trade
+[23:53] they enter into a trade without a trading plan
+[23:56] they move their stop loss
+[23:57] they don't journey the trade
+[23:59] and they have no idea what they are actually doing wrong
+[24:02] that is why I built Edgeflow
+[24:05] Edgeflow is the discipline first trading platform
+[24:07] that I personally use to plan, execute, journal and review my trades
+[24:14] so quite simply put Edgeflow is a system that has discipline built into it
+[24:20] so you don't have to rely on your own discipline
+[24:22] you don't have to rely on your willpower
+[24:24] you will just do the right things every single day
+[24:27] that will get you consistent results
+[24:30] just by using this awesome app every single day
+[24:32] so with that being said
+[24:32] let me show you how I use it to become wildly profitable
+[24:35] so first of all before I enter into any trade
+[24:38] whether that's on a forex pair or gold or US 30 or NAS 100
+[24:43] I want to create a trading plan
+[24:45] so this is where I can come onto Edge
+[24:47] and I can choose from any of the templates
+[24:48] that we have given you in here
+[24:50] or you can just create your own trading plan
+[24:52] just like this
+[24:53] type in your charting process, your entry criteria,
+[24:55] your trade management rules, your exit criteria
+[24:57] so this way you are always following a trading plan
+[25:00] and by the way it also recorded like the statistics of the plan
+[25:04] so all the trades that you have taken
+[25:05] according to this plan
+[25:06] you can also see how they are performing
+[25:08] and then before you start trading
+[25:10] you need to analyze your charts
+[25:11] and guess what?
+[25:12] you can do so with a trade plan right beside you
+[25:15] right you can go through a charting process
+[25:17] do your chart markups in here
+[25:19] and look for entry criteria
+[25:21] and even look at the entry models
+[25:23] that you have met up right here
+[25:24] so on and so forth
+[25:26] now this way I already know what I'm trading
+[25:28] why I'm taking the trade
+[25:30] where my entry is
+[25:31] where my stop loss is
+[25:32] where my tech profit is
+[25:34] and how much am I risking
+[25:37] this removes emotion and guesswork
+[25:39] because I'm not figuring everything out
+[25:40] while price is moving
+[25:41] now once you are ready to enter for a trade
+[25:43] let's say on your USD
+[25:45] all you're going to do is place your stop loss in here
+[25:47] right so let's play 1.143
+[25:50] and what Edgeflow does
+[25:51] is that it automatically calculate a lot size
+[25:53] based on your risk per trade
+[25:55] so this way you can just get in and out fast
+[25:57] now once again this ultimate
+[25:59] tech lot size calculator is available on everything
+[26:02] right so we all know how troublesome it is to
+[26:05] try to find the lot size for gold or US-30
+[26:08] but in Edgeflow it's built into the system
+[26:10] and it can do it in seconds
+[26:12] now another cool thing that Edgeflow does
+[26:14] is that it gives me guardrails
+[26:15] this means that I can set rules
+[26:17] like my max daily loss
+[26:18] my max daily profit
+[26:19] my max risk per trade
+[26:21] my max trades per day
+[26:22] and any other limits that stop me
+[26:24] from doing stupid things when I'm emotional
+[26:27] this way when I hit those limits right here
+[26:30] Edgeflow literally stop me from trading
+[26:33] and just prevent me from continuing
+[26:35] making stupid mistakes
+[26:36] and once I'm done trading
+[26:38] every single trade I take on this platform
+[26:40] is automatically imported into my trading journal
+[26:43] so this is where I can see all my trading stats
+[26:45] and I can just take the time and space
+[26:47] to introspect and review on my trading performance itself
+[26:51] and last but not least
+[26:52] Edgeflow also helps me to track my performance
+[26:54] I can see which setups are working
+[26:56] which markets I trade the best
+[26:58] what time of the day I perform the best
+[27:00] how often I follow my trading plan
+[27:02] and where I'm losing money
+[27:04] this is where trading becomes a lot less emotional
+[27:07] and more like a business
+[27:08] so remember this
+[27:10] the strategy helps you find the trade
+[27:12] but discipline helps you keep the profits
+[27:15] it's one thing to make money
+[27:16] it's another thing to keep the money that you have made
+[27:19] and Edgeflow allows you to do both
+[27:21] that's the real cheat code
+[27:23] now if you want to learn more about
+[27:24] how I actually read the markets
+[27:26] identify liquidity
+[27:28] understand market structure
+[27:29] find high probability setups
+[27:31] you want to know about my entire trading strategy
+[27:34] feel free to check out my free market mechanics mentorship series right here
+[27:38] it's 33 days where I literally mentor you for free
+[27:41] right just check out this playlist right here
+[27:43] just click here
+[27:44] and if you want to trade gold, indices, crypto, forex, commodities
+[27:48] with proper risk management
+[27:49] with discipline
+[27:51] you know planning your trade
+[27:52] journaling, guardrails, discipline tracking
+[27:54] all that good stuff
+[27:55] check out Edgeflow as well
+[27:56] link in the description
+[27:57] and as always remember
+[27:58] you're just one trade away

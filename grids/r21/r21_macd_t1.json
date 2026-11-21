@@ -1,0 +1,48 @@
+{
+ "strategy": "vid_r21",
+ "family": "vid_macd",
+ "markets": [
+  "GOLD",
+  "US500Cash",
+  "US100Cash",
+  "BTCUSD",
+  "EURUSD",
+  "GBPUSD",
+  "USDJPY",
+  "USDCHF",
+  "USDCAD",
+  "AUDUSD",
+  "NZDUSD"
+ ],
+ "timeframes": [
+  "H1",
+  "H4",
+  "D1"
+ ],
+ "grid": {
+  "mode": [
+   "macd"
+  ],
+  "trend": [
+   1
+  ],
+  "cfg.atr_sl_mult": [
+   2.0
+  ],
+  "cfg.cooldown_bars": [
+   0
+  ],
+  "cfg.atr_tp_mult": [
+   3.0,
+   4.0
+  ]
+ },
+ "dir": "both",
+ "trend": 1,
+ "exit_from_strategy": false,
+ "max_bars": 99999,
+ "max_bars_tf": {
+  "H4": 40000,
+  "D1": 6900
+ }
+}

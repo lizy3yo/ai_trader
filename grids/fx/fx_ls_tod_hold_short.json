@@ -1,0 +1,48 @@
+{
+ "strategy": "ls_tod",
+ "family": "session",
+ "markets": [
+  "EURUSD",
+  "GBPUSD",
+  "USDJPY",
+  "USDCHF",
+  "USDCAD",
+  "AUDUSD",
+  "NZDUSD"
+ ],
+ "timeframes": [
+  "M1",
+  "M5",
+  "M15",
+  "M30",
+  "H1"
+ ],
+ "grid": {
+  "mode": [
+   "short"
+  ],
+  "win": [
+   "01:30-10:00",
+   "10:00-16:30",
+   "16:30-19:00",
+   "16:30-23:00",
+   "19:00-23:00",
+   "23:00-16:30"
+  ],
+  "cfg.atr_sl_mult": [
+   6.0
+  ],
+  "cfg.atr_tp_mult": [
+   30.0
+  ]
+ },
+ "dir": "short",
+ "trend": 0,
+ "exit_from_strategy": true,
+ "max_bars": 99999,
+ "max_bars_tf": {
+  "H4": 40000,
+  "D1": 6900
+ },
+ "source_study": "ls_tod_hold_short"
+}

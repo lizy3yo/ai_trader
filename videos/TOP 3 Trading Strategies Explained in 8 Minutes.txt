@@ -1,0 +1,94 @@
+# TOP 3 Trading Strategies Explained in 8 Minutes
+# duration 8.2 min
+
+[00:00] These are my top three favorite trading strategies that I've back-tested over and over and every single month that I tested them all
+[00:07] Three ended up being profitable in the long term and by the end of this video
+[00:11] You too will know all the strategies and we'll be able to take calculated trades just like this one and make a ton of money
+[00:21] By the way, I just found a strategy that performs extremely well and I just posted it in my telegram this strategy
+[00:29] Absolutely prints my telegram is completely free to join tons of value and you can find some amazing strategies in there
+[00:36] I literally find profitable strategies for living you want to join? I'll leave a link in the pinned comments
+[00:41] I'll see you in my first boss in Pittsburgh in
+[00:45] 1976 said Stanley the way your time of political cycle is you buy the market two years before the general election and then you sell
+[00:52] It on the general election because they always rig things to be good in the election
+[00:56] That was Stanley drunken Miller one of the best performing traders to ever live and he just gave us potentially one of the best
+[01:03] Strategies you could possibly hear but I'm not gonna exactly take his word for it. So I'm gonna test it
+[01:09] Let's try first
+[01:10] I'm gonna ask chat GPT what the average returns are for each year of the presidential cycle the statistics
+[01:16] Surprisingly backed up what Stanley was saying years one and two of the president being elected generally had lower returns while the end
+[01:22] Of the term generally had higher returns then I went to the chart and this is where things started to become very very eye-opening
+[01:30] I marked every single year from 1980 till now and marked two years before the president actually got elected then
+[01:37] I marked every single year the president actually got elected if you simply followed the strategy of
+[01:43] Investing two years before the president got elected then selling when the president actually got elected you would have made
+[01:50] Positive returns every single time. Let me repeat that positive returns every single time out of the 40 years
+[01:57] The only time we had negative returns was the presidential election of 2004 where you basically broke even that's
+[02:06] Saying what's even crazier is if you decided to follow this advice
+[02:10] 2026 is the year you would be buying and
+[02:13] 2028 is the year you would sell and if you haven't been living under a rock for the past five months
+[02:17] You could easily see that if you've been following this strategy for this presidential term
+[02:22] Let's just say you'd be pretty well off onto the next to start us off with the second strategy
+[02:27] We're gonna explain one of my personal favorites
+[02:30] It involves just one candle and this candle can completely change your life
+[02:35] Let me explain if you're overall bullish you want to buy below the market open if you're overall bearish
+[02:41] You want to sell above the market open? Let me show you go on trading view if you don't yet have it
+[02:46] I'll leave a link in my description first go to the daily time frame in this example
+[02:51] We are overall bullish with this candle since it's green
+[02:54] Go to that candle mark the open and the close of this candle next go to a smaller time frame for this example
+[03:01] We are using the 30-minute time frame
+[03:03] This green line marks the daily candles open that we marked before this red line marks the daily candles close that we also marked before
+[03:12] Since the daily candle was green and overall bullish
+[03:15] We only want to enter if price goes beneath this green line now you might be thinking
+[03:20] Why would we buy if price is going down the answer?
+[03:24] Liquidity is a pretty advanced topic
+[03:26] But to make it as simple as I possibly can without going too in-depth
+[03:29] It's basically just a fakeout where price breaks a low and immediately reverses afterwards, which if this ever happens
+[03:36] It's an extremely bullish sign
+[03:39] So going back to our example
+[03:40] We want some type of sell side liquidity that goes slightly beneath the market open does a fake and starts heading in the opposite direction
+[03:49] Check next we want price to show some sign of respect or bullish momentum by breaking the previous high or in other words a break
+[03:57] Of structure to do this just find the latest high put a line here
+[04:01] Christ must break this high before doing anything else check usually while doing this price will create a fair value gap a fair
+[04:09] Value gap is simply just when a chart moves up or down an insane amount creating a huge gap
+[04:14] Price moved up so fast here that it didn't give sellers enough time to counter at the movement naturally
+[04:21] Sellers will want to retest the zone again a fair value gap will always be a three candle formation
+[04:27] You can mark a fair value gap by marking the first candles top wick
+[04:31] Before the big move to the third candles lower wick after the big move this zone is the fair value gap itself
+[04:38] Congratulations, you now know what a fair value gap is
+[04:41] So going back to our example usually when price breaks this previous high while doing so it'll leave behind a fair value gap
+[04:49] Check wait for price to retrace back to the fair value gap enter here set your take profit at the market close and set
+[04:56] Your stop loss below this recent low and just like that we got a winning trade
+[05:01] And you now know a super profitable strategy, but there's a problem here. We got a liquidity suite
+[05:07] We got our break of structure and we got a fair value gap a perfect trade you set your stop loss
+[05:11] You set your take profit just like we did before you enter the trade a static and are ready for an easy winning trade
+[05:18] But then this happens. So what happened? Why was this a losing trade?
+[05:22] You see this trader did have the right idea
+[05:25] But there's something very wrong with this trade after this liquidity suite price does a break of structure just like it should
+[05:31] But there's still something wrong when doing this break
+[05:34] The candle doesn't close above the high it just wicks above it and comes back down which shows
+[05:41] Weakness what we're looking for is something like this when breaking this break of structure price breaks through it strong
+[05:48] But the key thing we're looking for is the body of the candle closes above the break of structure like this
+[05:55] Now that we have a break of structure that not only broke but broke strongly through it and closed above the break of structure
+[06:02] We can now enter at a fair value gap like normal and now we have a winning trade on to the next this one tool can
+[06:08] Predict exactly where price is going to reverse and it's pretty damn good at first
+[06:13] Grab your Fibonacci tool go to the settings change the values to zero zero point seven. Oh six zero point six one eight one and
+[06:21] zero point seven nine
+[06:23] This will give you three main levels that will look like this. These levels are what's called
+[06:29] Or
+[06:32] Where price has the highest probability to reverse but we're gonna add a little bit more to it to make our edge even greater
+[06:39] First find an uptrend right from the low of the uptrend to the high of the uptrend once this is done
+[06:45] We now have our golden zone where price is most likely to reverse
+[06:49] But we can make this trade even better. What I like to do is pair this with a fair value gap
+[06:55] So here we have a bullish fair value gap
+[06:57] But not only that it's paired exactly within our golden zone wait for price to come to our golden zone and within the fair value gap
+[07:05] Enter here set your tape profits at the highs say your stop loss below the golden zone boom easy winning trade
+[07:12] But you also need to know what to do if the chart is going downward this time price is going downwards
+[07:18] So we'll look for shorts mark from the high of the move to the low of the move
+[07:22] This will give us our golden zone ideally
+[07:25] We want to see a bearish fair value gap within our golden zone
+[07:29] Which is exactly what we have here wait for price to come back up enter into our golden zone
+[07:34] But not only that enter into our bearish fair value gap enter a short trade
+[07:38] Say your stop loss above the highs say your tape profit at the lows and we got yet another
+[07:44] Winning trade you can combine all three of these and make the ultimate strategy
+[07:49] What's even crazier is all this value looks like an absolute pebble compared to what I just shared in my telegram
+[07:56] I share all the highest performing strategies in there whenever I find one I test it and if it's profitable
+[08:02] I share it. It's completely free to join if you want to check it out for yourself
+[08:07] The link is in the pinned comments. I'll see you in there. Thanks for watching and I'll see you guys next time

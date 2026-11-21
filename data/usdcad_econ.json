@@ -1,9 +1,9 @@
 {
  "symbol": "USDCAD",
  "tick_size": 1e-05,
- "tick_value": 0.7034999999999999,
+ "tick_value": 0.7012999999999999,
  "point": 1e-05,
- "tick_value_profit_ccy": 0.7038535984515221,
+ "tick_value_profit_ccy": 0.701606679295587,
  "currency_profit": "CAD",
  "contract_size": 100000.0,
  "volume_min": 0.01,

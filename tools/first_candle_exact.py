@@ -154,7 +154,7 @@ def fvg_rule(d, rng_min, step_min, entry_mode, rr=2.0, cutoff="11:00", flip=None
         # a limit fill bar may also hit the stop: start checking on the fill bar itself
         R = run_trade(o, h, l, c, sp, e_i, side, entry, stop, tgt)
         if R is not None:
-            out.append({"day": day, "side": side, "R": R, "cost_R": sp[e_i] / dist})
+            out.append({"day": day, "side": side, "R": R, "cost_R": sp[e_i] / dist, "ny": rest.ny.iloc[e_i], "entry": entry})
     return out
 
 
@@ -200,7 +200,7 @@ def orb30_rule(d, mode, flip=None, cutoff="11:30"):
         else:
             R = run_trade(o, h, l, c, sp, e_i, side, entry, stop_px, entry + side * 2 * dist, close_exit=inside, unit=dist)
         if R is not None:
-            out.append({"day": day, "side": side, "R": R, "cost_R": sp[e_i] / dist})
+            out.append({"day": day, "side": side, "R": R, "cost_R": sp[e_i] / dist, "ny": rest.ny.iloc[e_i], "entry": entry})
     return out
 
 
@@ -244,7 +244,7 @@ def retest5_rule(d, flip=None, cutoff="11:00", rr=2.0):
             continue
         R = run_trade(o, h, l, c, sp, e_i, side, entry, stop, entry + side * rr * dist)
         if R is not None:
-            out.append({"day": day, "side": side, "R": R, "cost_R": sp[e_i] / dist})
+            out.append({"day": day, "side": side, "R": R, "cost_R": sp[e_i] / dist, "ny": rest.ny.iloc[e_i], "entry": entry})
     return out
 
 

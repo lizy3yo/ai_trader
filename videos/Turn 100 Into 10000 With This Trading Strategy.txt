@@ -1,0 +1,184 @@
+# Turn 100 Into 10000 With This Trading Strategy
+# duration 8.1 min
+
+[00:00] I've carefully curated a trading strategy where a backtest is thousands of trades.
+[00:04] After hours of testing and backtest after backtest, I think I've finally curated the perfect strategy.
+[00:10] And this is the exact strategy I'll be using in 2025.
+[00:14] And I'm sharing it with you for absolutely free.
+[00:18] It's free real estate.
+[00:19] First things first.
+[00:20] Hop on your charting platform.
+[00:21] I'll be using TradingView.
+[00:22] If you don't yet have it, I'll leave a link in my description next.
+[00:25] For this strategy, I'll be using the 15 minute timeframe.
+[00:28] So click that.
+[00:29] Now this strategy includes five steps.
+[00:32] And all five of these steps are crucial in the success of this strategy.
+[00:36] Meaning if you skip or mess up just one of these steps,
+[00:39] the strategy will go up in flames and you'll lose all of your money.
+[00:42] I am never going to financially recover from this.
+[00:45] So make sure you follow these steps to a T.
+[00:48] Now watch this drive.
+[00:49] The first step of our strategy is to identify our trend.
+[00:53] The market is filled with uptrends and downtrends.
+[00:55] Our job as a successful trader we are,
+[00:57] is to identify these trends and make sure we're trading with them and not against them.
+[01:02] This will usually be pretty easy to spot.
+[01:04] If a chart is making lower lows and lower highs, it's a downtrend.
+[01:08] If the chart is making higher lows and higher highs, it's an uptrend.
+[01:11] If it's not obvious whether we're in an uptrend or a downtrend,
+[01:14] that probably means you're looking at a consolidating market
+[01:18] and you shouldn't touch it with a six foot pole.
+[01:20] You don't want to be like this.
+[01:22] This is disgusting.
+[01:24] Here we have a chart.
+[01:25] Price has been making lower highs and lower lows for the past couple of days,
+[01:29] consistently breaking the previous low.
+[01:31] So it's pretty easy to tell we're in a downtrending market.
+[01:34] With that information, we're going to assume it'll continue on that path
+[01:38] and keep that downwards pressure.
+[01:39] So we're going to look for a short trade to capitalize on it.
+[01:42] Now that we know we're in a downtrend, we're going to zoom in on our chart.
+[01:46] If we analyze this most recent price movement,
+[01:48] we can see price recently broke this low and is starting to correct a bit,
+[01:52] which brings us to our next step.
+[01:54] Finding a discount zone.
+[01:55] To do this, go to the left hand side toolbar,
+[01:58] click this arrow and switch to the Gamm box tool.
+[02:01] This should give you something that looks like this.
+[02:03] I can see what they're doing, what he's doing.
+[02:05] I can see it, I feel it.
+[02:07] I can, I can, he's cooking.
+[02:08] Go to the settings of the tool,
+[02:10] uncheck all of these values beside 0, 0.5 and 1.
+[02:14] I'll also be changing the color of these values to white,
+[02:17] so it's not disgusting looking.
+[02:19] Next, uncheck the left labels and the right labels,
+[02:21] then uncheck all of these time levels.
+[02:23] After all of this, you should get something that looks like this.
+[02:27] Perfect.
+[02:27] If we go back to our example,
+[02:29] price broke all of these lows and is in a downtrend.
+[02:31] If we go to current time,
+[02:33] price recently broke this low and is starting to correct.
+[02:36] Step two is identifying our discount zone.
+[02:39] To do this, mark from the low that broke the recent low to the previous swing high.
+[02:43] This will give us our discount zone.
+[02:45] Price will naturally want to go to these zones.
+[02:48] Since we're in a downtrend and looking for short trades,
+[02:50] we only want to look for trades in this upper discount zone,
+[02:54] meaning if there are any setups in this lower zone, we would ignore them.
+[02:58] Our third step is to identify liquidity on the chart.
+[03:01] This is arguably the most important step
+[03:03] as liquidity is what gives our trade fuel to move.
+[03:07] But before we get into liquidity, let me show you something.
+[03:09] I found a new broker, tripleafx.com,
+[03:13] and this is no ordinary broker.
+[03:15] They offer forex, stocks, and crypto.
+[03:17] Yes, a three for one.
+[03:19] So no matter what silly little thing you trade, they have it.
+[03:22] Best part is they have zero percent commissions.
+[03:25] Yes, you heard me right.
+[03:26] Zero percent commissions for all of your trades.
+[03:30] So unlike most brokers where you have to pay fees
+[03:32] for every single trade you take, I mean really sit down and think about it.
+[03:36] If you're taking hundreds of trades,
+[03:38] those fees can really add up to where you're paying hundreds if not thousands of dollars.
+[03:43] On here, it's absolutely free.
+[03:45] Plus they're available in 176 different countries
+[03:48] and fully regulated.
+[03:49] If you want to try them out, use the link in my description
+[03:52] and you will get unlimited zero percent commissions if you use my link.
+[03:56] You're welcome.
+[03:57] Liquidity in its simplest form is just a high or a low.
+[04:00] Traders will naturally set stop losses above the zone creating liquidity.
+[04:04] So if price ever comes back to the zone,
+[04:07] it'll naturally hit all these trader stop losses
+[04:09] grabbing all of this liquidity to fuel the trade to head lower.
+[04:13] So to put it as simply as I can,
+[04:15] liquidity in its simplest form is basically a fake out.
+[04:18] Here on our chart, price made a low, a high, then another low.
+[04:22] Meaning the high can be a perfect point for a liquidity grab
+[04:26] as there will naturally be tons of stop losses from traders above this high.
+[04:31] Not only that, but this liquidity is in our discount zone.
+[04:34] Remember, the market will always need some form of liquidity before the real move happens.
+[04:40] Next is step number four, and this is supply and demand.
+[04:43] Demand is the start of a strong move upwards.
+[04:45] Supply is the start of a strong move downwards.
+[04:48] An easy way to mark your supply and demand zones
+[04:51] is by finding the first candle of said move
+[04:54] and marking from the bottom of the candle to the high of the candle.
+[04:57] So here we have a strong move upwards.
+[04:59] We find the first candle of this move, grab a rectangle tool
+[05:02] and mark from the low to the high of this candle.
+[05:05] This is our area of demand.
+[05:07] So now we know tons of traders bought very strongly at this price
+[05:11] and we can expect if price ever comes back down to this demand zone again,
+[05:15] traders will have the same exact mindset and want to buy at this price again.
+[05:20] Same goes for an area of supply.
+[05:22] Find a strong downwards move marked from the low
+[05:24] to the high of the candle that started that move.
+[05:27] Price will naturally want to come back to this area of supply,
+[05:30] then fall afterwards.
+[05:31] So if we go back to our example,
+[05:33] price started a strong downwards move from this point.
+[05:36] So we grab a rectangle tool,
+[05:38] mark from the bottom to the top of that candle
+[05:41] that started this downwards move.
+[05:43] This will give us our area of supply.
+[05:45] Important thing to note though,
+[05:46] is that our area of supply is above our liquidity
+[05:50] and is also in our discount zone.
+[05:52] Then finally moving on to our fifth and final step is to enter the trade.
+[05:56] So in order to enter our trade,
+[05:58] we have to make sure three things are true.
+[06:00] First, we need price to break our point liquidity,
+[06:02] which price has done.
+[06:04] Next, we want price to enter our area of supply,
+[06:06] which price is also done.
+[06:08] Then finally, we want all of this to happen in our discount zone,
+[06:11] which it has.
+[06:12] We enter the trade as soon as price enters our supply zone,
+[06:16] set our stop loss above the area of supply,
+[06:18] set our take profit at the low.
+[06:20] And after setting up this trade,
+[06:22] it gave us a risk to reward of 7.47,
+[06:25] which is absolutely beautiful.
+[06:27] Another side note,
+[06:28] with this strategy you'll often get beautiful risk to rewards,
+[06:31] just like we did here,
+[06:32] but a rule to follow is that if our risk to reward is under 2.5,
+[06:37] we do not take the trade.
+[06:39] So only take trades with the risk to reward that is higher than 2.5.
+[06:43] We let the trade play out and get an easy winning trade.
+[06:46] Let's do an example for a long trade, shall we?
+[06:48] First, we do our first step and identify the trend.
+[06:51] Price is making higher lows and higher highs
+[06:53] and is making breaks of structure to the upside.
+[06:56] So we're in an uptrend and we're only looking for long trade.
+[06:59] Next, we grab our game box tool
+[07:01] and mark from the most recent low to the most recent high
+[07:04] to view our discount zone.
+[07:06] Since we're only taking long trades,
+[07:08] this time our discount zone is at the bottom half of this game box tool.
+[07:13] So we're only looking for trades in this bottom half.
+[07:16] Next, we mark our points of liquidity.
+[07:17] There's a low right here,
+[07:19] which is also in our discount zone,
+[07:21] which is a perfect point of liquidity.
+[07:23] Next, mark our area of demand,
+[07:25] which is the start of this uptrend starting from this candle.
+[07:29] And also note, this area of demand is in our discount zone.
+[07:33] Wait for price to come to this area of demand,
+[07:35] set our stop loss below the area of demand
+[07:37] and set our take profit at the recent high.
+[07:40] Let the trade play out and we get a beautiful winning trade.
+[07:43] This is the exact strategy I'll be using in 2025
+[07:46] and there's a reason for that
+[07:48] because of how well it works in the market.
+[07:50] Don't let emotions like fear and greed cloud your judgment.
+[07:53] If you follow each and every one of these steps
+[07:56] and follow this exact trading plan,
+[07:58] you will succeed in 2025.
+[08:01] I'm really rich.
+[08:02] I'll show you that in a second.

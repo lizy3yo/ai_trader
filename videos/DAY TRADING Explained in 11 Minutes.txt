@@ -1,0 +1,293 @@
+# DAY TRADING Explained in 11 Minutes
+# duration 11.0 min
+
+[00:00] I have 11 minutes to explain day trading.
+[00:02] So naturally, I'm gonna put $60,000
+[00:05] of my own money on the line.
+[00:07] What could possibly go wrong?
+[00:09] A lot, a lot can go wrong.
+[00:10] Day trading is basically a game of patient people
+[00:13] taking money from impatient people.
+[00:15] But it's also a game of chance.
+[00:17] To understand this game of chance,
+[00:18] I'm personally putting $60,000 of my own money
+[00:22] on one single trade using this exact strategy
+[00:26] I'm about to share with you.
+[00:27] Will my own strategy actually succeed?
+[00:29] Or will I lose $60,000 in the matter of seconds?
+[00:33] Either way, I guess it's content.
+[00:35] It's now Wednesday.
+[00:36] I woke up at 7.30 a.m. today.
+[00:38] I'm in Texas, Texas.
+[00:40] So market opens in one hour.
+[00:42] I make sure I'm zooted on caffeine
+[00:44] and then I proceed to spend the entire morning
+[00:46] scrolling through my trading scanner
+[00:48] until I find the one.
+[00:50] Oh.
+[00:52] I set up all my strategy parameters.
+[00:54] Tactics, tactics, tactics.
+[00:56] I precisely set my limit order.
+[00:58] Then I do the most important step
+[00:59] and that is to wait patiently until price hits my order.
+[01:04] Holy f**k, it just hit my order.
+[01:05] Order sale, order sale, order sale,
+[01:06] order sale, order sale, order sale, order sale.
+[01:09] You see, day trading isn't easy money.
+[01:12] I'm sure the only reason
+[01:13] you're even watching this video right now
+[01:15] is because you saw some rich TikToker
+[01:17] talking from a helicopter about his Lamborghini
+[01:19] that he got from trading stocks.
+[01:21] Here in my garage, just bought this new Lamborghini here.
+[01:25] Knowledge.
+[01:26] But let me tell you something you already know.
+[01:28] The world ain't all sunshine and rainbows.
+[01:30] In fact, most day traders actually lose money.
+[01:32] What?
+[01:33] People lose money while day trading?
+[01:35] Well, yeah, the majority do.
+[01:36] It's a known statistic
+[01:37] that only 3% of day traders make a profit
+[01:40] and only 1% actually do it consistently.
+[01:43] So in order to make money,
+[01:44] you have to become part of the 1% of traders.
+[01:47] And how do you become part of the 1% of traders,
+[01:50] you may ask?
+[01:50] Doing exactly opposite of what the 99% are doing.
+[01:54] You see, it's pretty simple actually.
+[01:56] If 99% of traders are not profitable,
+[01:58] that means if you do the exact opposite
+[02:01] of what they are doing, you'll make money.
+[02:03] It sounds stupid, but it's true.
+[02:05] In order to do this,
+[02:06] we're gonna use one of the core concepts in our strategy
+[02:09] and that is liquidity.
+[02:11] In order to understand liquidity,
+[02:13] we first have to understand
+[02:14] how the big billion dollar institutions trade
+[02:17] or in other words, the 1%.
+[02:19] Now, unlike you and me,
+[02:20] where we can simply just buy wherever we want,
+[02:23] big institutions can't really do that.
+[02:25] They are dealing with so much money while trading,
+[02:28] there are simply not enough sellers at the price
+[02:31] where they wanna buy it.
+[02:32] So what do they do?
+[02:34] They create the sellers themselves.
+[02:41] But how do they do that?
+[02:42] By doing a little thing called manipulation.
+[02:45] Have you ever seen this happen?
+[02:47] Price is coming down to a recent low,
+[02:49] a key support area.
+[02:50] Now, what's happening at this low is very simple.
+[02:53] Normal retail traders like you and me
+[02:55] are seeing this as a key support
+[02:57] and enter when price comes down to here,
+[02:59] thinking the price will bounce up from the support.
+[03:02] So where better to place your stop loss
+[03:04] than right below this recent low.
+[03:06] That's a pretty normal trade.
+[03:08] As being the normal retail trader you are,
+[03:10] you would assume if price crossed this low,
+[03:13] it would be considered a downtrend,
+[03:14] lose all of its momentum and keep crashing downward.
+[03:17] Now, the institutions own this stock already,
+[03:20] but they wanna buy more of it.
+[03:21] But since they're trading with hundreds of millions
+[03:24] of dollars, there are simply not enough sellers
+[03:27] at this price for them to buy from.
+[03:29] So they need to create the sellers themselves.
+[03:32] So what they'll do is start selling their own shares
+[03:35] to artificially drive the price down.
+[03:37] They will make it seem like the stock is losing
+[03:40] lots of momentum crashing downwards,
+[03:42] when in reality it's not,
+[03:44] which other retail traders will see this
+[03:46] and start selling as well,
+[03:48] which in turn drives the price down even more.
+[03:51] It will do this to the extent of passing this recent low,
+[03:54] which will trigger all of these stop losses
+[03:57] that we were talking about before.
+[03:59] So now there are tons of people selling
+[04:01] trying to get rid of what they are holding,
+[04:03] which means the institutions can now enter
+[04:06] at the price they want, since there are so many sellers.
+[04:09] Price hits these stop losses,
+[04:11] institutions buy a fuck load of shares
+[04:13] and price starts heading in the original direction
+[04:16] it was meant to,
+[04:17] making institutions billions of dollars.
+[04:20] That is liquidity.
+[04:21] Now, the trade we just took broke all time highs.
+[04:24] Then reverse back downwards.
+[04:26] So instead of sell side liquidity, like the last example,
+[04:29] this time we got buy side liquidity.
+[04:31] It's the same concept, just reverse.
+[04:33] So this is why we are looking to short.
+[04:35] If you don't know, instead of making money
+[04:37] while the price is going up,
+[04:39] shorting is where you make money as the price goes down.
+[04:42] Price breaking this all time high is our liquidity.
+[04:45] And actually all time highs
+[04:47] are usually the most aggressive types of liquidity.
+[04:50] And this is part of the puzzle
+[04:52] of how we become part of the 1%.
+[04:54] But just because we find liquidity,
+[04:57] that doesn't necessarily mean we found a good trade.
+[04:59] Now, the 1% not only know how to find liquidity
+[05:02] and even target liquidity,
+[05:04] but they also know how to find perfect spots
+[05:07] to enter their trades.
+[05:08] In order to know where they enter,
+[05:10] we have to understand one key thing.
+[05:12] Retail traders don't move the price,
+[05:14] the institutions do.
+[05:15] Now, sure, me and your pennies
+[05:17] could possibly move the stock price a smidge
+[05:19] in the grand scheme of things.
+[05:21] But the majority of price movement
+[05:22] comes from hedge funds, banks, and institutions.
+[05:25] That's where the price really moves.
+[05:27] We can find where they're entering
+[05:29] by finding key levels of supply and demand.
+[05:32] To do this, go to the four hour timeframe.
+[05:34] Find the start of a strong move.
+[05:36] Mark the low to the high of the candle
+[05:38] that started this move.
+[05:39] This is your area of demand.
+[05:41] You can do the exact same thing with areas of supply.
+[05:44] Find a strong move downwards.
+[05:46] Find the first candle that started that move.
+[05:48] Mark the low and the high of that candle.
+[05:50] This is your area of supply.
+[05:52] The reason we are doing this
+[05:53] is because we wanna be entering
+[05:55] where the big institutions are entering.
+[05:57] And if price spiked up strong from this price,
+[05:59] that means the institutions are probably entering here.
+[06:03] So, we would wait for price to come back down
+[06:05] to the zone, enter here,
+[06:07] where price is likely to spike up again,
+[06:09] and we make all of the profit.
+[06:11] So, if we go back to our trade,
+[06:13] we already grabbed the liquidity at the all time highs.
+[06:15] Next, we need to mark our area of supply.
+[06:18] We mark the first candle that started the downwards move.
+[06:21] This is our area of supply,
+[06:22] and we must wait for price to enter into the zone again,
+[06:26] and we enter our short trade.
+[06:27] Now, just because we have liquidity and supply,
+[06:30] that doesn't necessarily mean
+[06:32] price will follow exactly what we think it'll do.
+[06:35] You need another layer of confirmation,
+[06:37] and that confirmation is a narrative.
+[06:39] Now, narratives come in all shapes and sizes.
+[06:42] It could be a sector that has a lot of potential, like AI.
+[06:45] It could be good economic news.
+[06:47] Trump makes another tweet,
+[06:48] or it could be over hype.
+[06:50] Now, this play is QBTS,
+[06:53] and they are a quantum computing company.
+[06:55] It's been going crazy this past month or so
+[06:58] with all the AI hype going on recently.
+[07:00] Now, to be completely honest,
+[07:02] I really do believe in this company.
+[07:03] I think quantum computing is the future,
+[07:05] and I think it's a really good company for that.
+[07:08] And I actually traded this exact stock
+[07:10] a couple months ago,
+[07:11] but the last trade, I was in a long trade.
+[07:14] I used this exact same strategy, just flipped around.
+[07:17] I entered in around $4 and sold around $18.
+[07:21] It was my biggest trade to date,
+[07:23] and I posted it live in my Discord group.
+[07:25] But with that said,
+[07:27] I think it's extremely overpriced at the moment.
+[07:29] For example, this company is still in its early stages.
+[07:33] They are actually losing money
+[07:34] at the making of this video.
+[07:36] Now, sure, they could be reinvesting into the company
+[07:38] to make it stronger for the future,
+[07:40] and just because they don't have a net profit
+[07:43] doesn't necessarily mean it's a bad company.
+[07:45] At the making of this video,
+[07:46] AI stocks are going absolutely bonkers,
+[07:49] and anything related to that is going up along with it,
+[07:53] even if the company isn't necessarily making money.
+[07:55] Like, just look at this chart.
+[07:57] This screams speculation.
+[07:59] And on top of that,
+[08:00] it's valued at 5.3 billion with a B.
+[08:04] So yeah, I think this stock is overvalued at this point.
+[08:07] I don't think this is a long-term short in any way,
+[08:10] but I do believe at this very moment
+[08:12] it's a speculation play for buyers,
+[08:14] and speculators get scared very, very easily.
+[08:18] And if buyers are freaking out as the chart goes down,
+[08:21] that'll just add the momentum of the stock to plummet,
+[08:24] which in return, our short trade makes money.
+[08:27] So we found three main things.
+[08:29] Liquidity, an area of supply, then a narrative.
+[08:33] So now that we know how I'm trading the stock,
+[08:35] now is the time to put my money where my mouth is
+[08:38] and enter into the short trade for $60,000.
+[08:42] Here's the plan.
+[08:43] Like I've stated, we were patient enough
+[08:45] to not only find this play,
+[08:47] but to get a liquidity grab and a key strong area of supply
+[08:50] with this candle right here.
+[08:52] As I'm editing this now, it's now Wednesday.
+[08:55] Price just entered into our area of supply,
+[08:57] so we can finally enter into this trade.
+[09:00] To be completely honest, I'm kinda nervous.
+[09:02] This is definitely a more volatile stock,
+[09:05] meaning when it goes up and down,
+[09:07] it goes up and down a lot.
+[09:09] But I'm gonna stick with the ideal facts
+[09:11] and play the game of probabilities
+[09:13] and enter into this trade with 60 grand.
+[09:16] We're gonna set our stop loss above these highs.
+[09:18] Our entry price was $19.13,
+[09:21] so if price decides to go up from here,
+[09:23] we'll lose around 7%, which is roughly around $4,200.
+[09:28] I could buy a lot of cool things with $4,200.
+[09:31] But if this trade goes in the other direction,
+[09:34] we'll play it safe and are gonna sell 50% of our position
+[09:37] at this area of demand right here.
+[09:39] And we'll sell the other 50% of our position
+[09:42] if price breaks these lows and targets these previous highs.
+[09:45] If price hits our first target, we'll make around 24%.
+[09:49] And if we're selling only 50% of our shares at this point,
+[09:52] we'll make around $7,500.
+[09:55] If price goes all the way down to our second take profit,
+[09:59] we'll make an additional $9,000.
+[10:02] So if this trade plays out correctly,
+[10:04] we can make a total of $16,500 in one single trade.
+[10:09] Let's see what happens.
+[10:10] Hit or take profit.
+[10:12] Price is now at our area of demand
+[10:13] and we sold 50% of our position
+[10:16] for a profit of around $7,500.
+[10:19] I'll be posting this video now
+[10:20] while I'm still in the trade.
+[10:21] For now, we're in the profit
+[10:23] and hopefully price can hit our second target.
+[10:25] If you're watching this video as I upload it,
+[10:28] in no way am I saying you should short this stock now.
+[10:30] It's probably too late.
+[10:32] If you wanna see all of my trades live,
+[10:34] I posted this exact trade and many others just like it
+[10:38] live in my Discord group as I'm entering into them.
+[10:41] I give where I'm entering, where I'm exiting
+[10:43] and basically all the information of why I'm entering
+[10:45] into the stock in the first place.
+[10:47] So yeah, there's that.
+[10:49] If you're interested,
+[10:50] I'll leave a link to my Discord in the description.
+[10:52] But yeah, that's how you trade stocks.
+[10:54] Try it out.
+[10:55] See you next time.
+[10:56] Here in my garage,
+[10:57] just bought this new Lamborghini here.
+[10:59] Knowledge.
