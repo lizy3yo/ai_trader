@@ -1,0 +1,747 @@
+ROUND 24 - Trading Lab videos, exact rules (A = video exits, B = usual exits: 1.5 ATR stop, 2R, EMA200 direction).
+Real spread + swap, stop-first, exits at the next open after a close signal.
+
+== 01 CHART-DOES-THIS (3 shrinking drops + RSI div + EMA50/pivot/level break)  [M15]
+   A video exits:    60 trades  win  20%  avg -0.121R  t  -0.6  total     -7.3R  | 1st half -0.230 2nd half -0.012 | markets + 0/1
+   B usual exits:    42 trades  win  14%  avg -0.573R  t  -3.5  total    -24.1R  | 1st half -0.289 2nd half -0.857 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.138R | median spread 0.14R | median bars held 16 | 2022-12 -> 2026-10
+   best market (A): USDCAD -0.121R on 60; worst: USDCAD -0.121R
+
+== 01 CHART-DOES-THIS (3 shrinking drops + RSI div + EMA50/pivot/level break)  [H1]
+   A video exits:    97 trades  win  22%  avg -0.088R  t  -1.2  total     -8.6R  | 1st half +0.010 2nd half -0.185 | markets + 0/1
+   B usual exits:    49 trades  win  31%  avg -0.088R  t  -0.4  total     -4.3R  | 1st half +0.122 2nd half -0.289 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.044R | median spread 0.05R | median bars held 12 | 2010-12 -> 2026-10
+   best market (A): USDCAD -0.088R on 97; worst: USDCAD -0.088R
+
+== 01 CHART-DOES-THIS (3 shrinking drops + RSI div + EMA50/pivot/level break)  [H4]
+   A video exits:    61 trades  win  25%  avg +0.012R  t  +0.1  total     +0.8R  | 1st half +0.204 2nd half -0.173 | markets + 1/1
+   B usual exits:    21 trades  win  29%  avg -0.170R  t  -0.6  total     -3.6R  | 1st half +0.443 2nd half -0.727 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.010R | median spread 0.03R | median bars held 9 | 1999-01 -> 2026-04
+   best market (A): USDCAD +0.012R on 61; worst: USDCAD +0.012R
+
+== 01 CHART-DOES-THIS (3 shrinking drops + RSI div + EMA50/pivot/level break)  [D1]
+   A video exits:    14 trades  win  14%  avg -0.078R  t  -1.0  total     -1.1R  | 1st half -0.086 2nd half -0.069 | markets + 0/1
+   B usual exits:     4 trades  win  25%  avg -0.269R  t  -0.3  total     -1.1R  | 1st half +0.505 2nd half -1.043 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.030R | median spread 0.01R | median bars held 6 | 2000-06 -> 2026-03
+
+== 05a DEMA200 + SUPERTREND(12,3), exit on flip  [M15]
+   A video exits:  2083 trades  win  27%  avg -0.213R  t  -8.2  total   -443.7R  | 1st half -0.196 2nd half -0.230 | markets + 0/1
+   B usual exits:  1374 trades  win  18%  avg -0.463R  t -14.9  total   -636.8R  | 1st half -0.489 2nd half -0.438 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.187R | median spread 0.16R | median bars held 22 | 2022-11 -> 2026-11
+   best market (A): USDCAD -0.213R on 2083; worst: USDCAD -0.213R
+
+== 05a DEMA200 + SUPERTREND(12,3), exit on flip  [H1]
+   A video exits:  1865 trades  win  33%  avg -0.119R  t  -4.6  total   -221.8R  | 1st half -0.076 2nd half -0.161 | markets + 0/1
+   B usual exits:  1242 trades  win  27%  avg -0.186R  t  -4.9  total   -231.5R  | 1st half -0.102 2nd half -0.271 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.093R | median spread 0.06R | median bars held 26 | 2010-10 -> 2026-11
+   best market (A): USDCAD -0.119R on 1865; worst: USDCAD -0.119R
+
+== 05a DEMA200 + SUPERTREND(12,3), exit on flip  [H4]
+   A video exits:   806 trades  win  33%  avg -0.026R  t  -0.4  total    -21.3R  | 1st half -0.067 2nd half +0.014 | markets + 0/1
+   B usual exits:   516 trades  win  31%  avg -0.101R  t  -1.7  total    -52.1R  | 1st half -0.154 2nd half -0.048 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.041R | median spread 0.03R | median bars held 28 | 1999-04 -> 2026-11
+   best market (A): USDCAD -0.026R on 806; worst: USDCAD -0.026R
+
+== 05b DEMA200 + SUPERTREND + Fib-Bollinger exit  [M15]
+   A video exits:  2179 trades  win  30%  avg -0.227R  t -10.2  total   -495.0R  | 1st half -0.202 2nd half -0.252 | markets + 0/1
+   B usual exits:  1420 trades  win  18%  avg -0.460R  t -15.0  total   -653.1R  | 1st half -0.484 2nd half -0.435 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.194R | median spread 0.16R | median bars held 17 | 2022-11 -> 2026-11
+   best market (A): USDCAD -0.227R on 2179; worst: USDCAD -0.227R
+
+== 05b DEMA200 + SUPERTREND + Fib-Bollinger exit  [H1]
+   A video exits:  1920 trades  win  34%  avg -0.126R  t  -5.4  total   -242.3R  | 1st half -0.099 2nd half -0.153 | markets + 0/1
+   B usual exits:  1266 trades  win  27%  avg -0.197R  t  -5.3  total   -249.8R  | 1st half -0.114 2nd half -0.280 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.094R | median spread 0.06R | median bars held 23 | 2010-10 -> 2026-11
+   best market (A): USDCAD -0.126R on 1920; worst: USDCAD -0.126R
+
+== 05b DEMA200 + SUPERTREND + Fib-Bollinger exit  [H4]
+   A video exits:   832 trades  win  34%  avg -0.065R  t  -1.6  total    -54.2R  | 1st half -0.074 2nd half -0.056 | markets + 0/1
+   B usual exits:   531 trades  win  31%  avg -0.098R  t  -1.6  total    -52.3R  | 1st half -0.166 2nd half -0.031 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.058R | median spread 0.03R | median bars held 25 | 1999-04 -> 2026-11
+   best market (A): USDCAD -0.065R on 832; worst: USDCAD -0.065R
+
+== 06 RSI SCALP (Chandelier 1/2.3 + RSI25>SMA150 + EMA200, 4 targets)  [M5]
+   A video exits:   684 trades  win  22%  avg -0.420R  t -10.2  total   -287.5R  | 1st half -0.474 2nd half -0.366 | markets + 0/1
+   B usual exits:   684 trades  win   7%  avg -0.798R  t -27.8  total   -546.1R  | 1st half -0.807 2nd half -0.790 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.407R | median spread 0.38R | median bars held 14 | 2025-07 -> 2026-11
+   best market (A): USDCAD -0.420R on 684; worst: USDCAD -0.420R
+
+== 06 RSI SCALP (Chandelier 1/2.3 + RSI25>SMA150 + EMA200, 4 targets)  [M15]
+   A video exits:   670 trades  win  30%  avg -0.256R  t  -5.8  total   -171.2R  | 1st half -0.359 2nd half -0.152 | markets + 0/1
+   B usual exits:   670 trades  win  17%  avg -0.498R  t -11.4  total   -333.4R  | 1st half -0.443 2nd half -0.552 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.259R | median spread 0.19R | median bars held 22 | 2022-11 -> 2026-11
+   best market (A): USDCAD -0.256R on 670; worst: USDCAD -0.256R
+
+== 06 RSI SCALP (Chandelier 1/2.3 + RSI25>SMA150 + EMA200, 4 targets)  [H1]
+   A video exits:   655 trades  win  35%  avg -0.135R  t  -3.0  total    -88.6R  | 1st half -0.135 2nd half -0.135 | markets + 0/1
+   B usual exits:   655 trades  win  26%  avg -0.227R  t  -4.4  total   -148.4R  | 1st half -0.140 2nd half -0.313 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.141R | median spread 0.08R | median bars held 27 | 2010-10 -> 2026-11
+   best market (A): USDCAD -0.135R on 655; worst: USDCAD -0.135R
+
+== 07a SUPERTREND(10,3) base  [M15]
+   A video exits:  1587 trades  win  27%  avg -0.212R  t  -7.8  total   -336.2R  | 1st half -0.212 2nd half -0.212 | markets + 0/1
+   B usual exits:  1070 trades  win  17%  avg -0.500R  t -14.6  total   -534.7R  | 1st half -0.483 2nd half -0.516 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.165R | median spread 0.15R | median bars held 25 | 2022-11 -> 2026-11
+   best market (A): USDCAD -0.212R on 1587; worst: USDCAD -0.212R
+
+== 07a SUPERTREND(10,3) base  [H1]
+   A video exits:  1479 trades  win  33%  avg -0.116R  t  -4.2  total   -170.9R  | 1st half -0.085 2nd half -0.146 | markets + 0/1
+   B usual exits:   964 trades  win  27%  avg -0.202R  t  -4.7  total   -194.9R  | 1st half -0.138 2nd half -0.267 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.079R | median spread 0.06R | median bars held 27 | 2010-10 -> 2026-11
+   best market (A): USDCAD -0.116R on 1479; worst: USDCAD -0.116R
+
+== 07a SUPERTREND(10,3) base  [H4]
+   A video exits:   594 trades  win  39%  avg +0.025R  t  +0.5  total    +14.9R  | 1st half +0.005 2nd half +0.046 | markets + 1/1
+   B usual exits:   416 trades  win  30%  avg -0.110R  t  -1.6  total    -45.6R  | 1st half -0.148 2nd half -0.071 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.050R | median spread 0.03R | median bars held 32 | 1999-01 -> 2026-10
+   best market (A): USDCAD +0.025R on 594; worst: USDCAD +0.025R
+
+== 07a SUPERTREND(10,3) base  [D1]
+   A video exits:    94 trades  win  30%  avg +0.059R  t  +0.4  total     +5.6R  | 1st half +0.012 2nd half +0.107 | markets + 1/1
+   B usual exits:    62 trades  win  27%  avg -0.204R  t  -1.2  total    -12.7R  | 1st half -0.258 2nd half -0.150 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): +0.009R | median spread 0.01R | median bars held 28 | 1999-02 -> 2026-10
+   best market (A): USDCAD +0.059R on 94; worst: USDCAD +0.059R
+
+== 07b SUPERTREND + Donchian ribbon filter  [M15]
+   A video exits:  1115 trades  win  27%  avg -0.194R  t  -5.6  total   -216.6R  | 1st half -0.225 2nd half -0.164 | markets + 0/1
+   B usual exits:   756 trades  win  17%  avg -0.504R  t -12.4  total   -381.3R  | 1st half -0.482 2nd half -0.526 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.155R | median spread 0.16R | median bars held 24 | 2022-11 -> 2026-11
+   best market (A): USDCAD -0.194R on 1115; worst: USDCAD -0.194R
+
+== 07b SUPERTREND + Donchian ribbon filter  [H1]
+   A video exits:  1116 trades  win  33%  avg -0.113R  t  -3.6  total   -125.9R  | 1st half -0.096 2nd half -0.130 | markets + 0/1
+   B usual exits:   738 trades  win  28%  avg -0.184R  t  -3.7  total   -135.9R  | 1st half -0.099 2nd half -0.269 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.084R | median spread 0.05R | median bars held 28 | 2010-10 -> 2026-11
+   best market (A): USDCAD -0.113R on 1116; worst: USDCAD -0.113R
+
+== 07b SUPERTREND + Donchian ribbon filter  [H4]
+   A video exits:   434 trades  win  37%  avg -0.009R  t  -0.2  total     -4.1R  | 1st half -0.050 2nd half +0.031 | markets + 0/1
+   B usual exits:   280 trades  win  31%  avg -0.089R  t  -1.1  total    -24.8R  | 1st half -0.106 2nd half -0.072 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.055R | median spread 0.03R | median bars held 30 | 1999-01 -> 2026-11
+   best market (A): USDCAD -0.009R on 434; worst: USDCAD -0.009R
+
+== 07b SUPERTREND + Donchian ribbon filter  [D1]
+   A video exits:    68 trades  win  26%  avg -0.035R  t  -0.2  total     -2.4R  | 1st half -0.128 2nd half +0.058 | markets + 0/1
+   B usual exits:    42 trades  win  26%  avg -0.256R  t  -1.2  total    -10.8R  | 1st half -0.353 2nd half -0.160 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): +0.025R | median spread 0.01R | median bars held 25 | 1999-02 -> 2026-09
+   best market (A): USDCAD -0.035R on 68; worst: USDCAD -0.035R
+
+== 07c SUPERTREND + all-green (FMUS-style) filter  [M15]
+   A video exits:   729 trades  win  27%  avg -0.189R  t  -4.3  total   -137.6R  | 1st half -0.211 2nd half -0.167 | markets + 0/1
+   B usual exits:   712 trades  win  14%  avg -0.576R  t -14.6  total   -409.9R  | 1st half -0.628 2nd half -0.524 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.146R | median spread 0.16R | median bars held 25 | 2022-11 -> 2026-11
+   best market (A): USDCAD -0.189R on 729; worst: USDCAD -0.189R
+
+== 07c SUPERTREND + all-green (FMUS-style) filter  [H1]
+   A video exits:   649 trades  win  33%  avg -0.144R  t  -3.3  total    -93.3R  | 1st half -0.139 2nd half -0.148 | markets + 0/1
+   B usual exits:   643 trades  win  27%  avg -0.202R  t  -3.8  total   -129.6R  | 1st half -0.139 2nd half -0.264 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.086R | median spread 0.06R | median bars held 26 | 2010-10 -> 2026-11
+   best market (A): USDCAD -0.144R on 649; worst: USDCAD -0.144R
+
+== 07c SUPERTREND + all-green (FMUS-style) filter  [H4]
+   A video exits:   253 trades  win  36%  avg -0.006R  t  -0.1  total     -1.5R  | 1st half +0.028 2nd half -0.040 | markets + 0/1
+   B usual exits:   252 trades  win  31%  avg -0.091R  t  -1.0  total    -22.9R  | 1st half -0.097 2nd half -0.085 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.014R | median spread 0.03R | median bars held 28 | 1999-02 -> 2026-06
+   best market (A): USDCAD -0.006R on 253; worst: USDCAD -0.006R
+
+== 07c SUPERTREND + all-green (FMUS-style) filter  [D1]
+   A video exits:    42 trades  win  29%  avg -0.151R  t  -1.0  total     -6.3R  | 1st half -0.026 2nd half -0.275 | markets + 0/1
+   B usual exits:    42 trades  win  29%  avg -0.214R  t  -1.1  total     -9.0R  | 1st half -0.064 2nd half -0.363 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.044R | median spread 0.01R | median bars held 25 | 1999-11 -> 2026-11
+   best market (A): USDCAD -0.151R on 42; worst: USDCAD -0.151R
+
+== 07d EMA50/200 cross base  [H1]
+   A video exits:   551 trades  win  12%  avg -0.177R  t  -1.3  total    -97.3R  | 1st half -0.150 2nd half -0.203 | markets + 0/1
+   B usual exits:   551 trades  win  30%  avg -0.112R  t  -1.9  total    -61.5R  | 1st half -0.085 2nd half -0.138 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.186R | median spread 0.12R | median bars held 14 | 2010-10 -> 2026-11
+   best market (A): USDCAD -0.177R on 551; worst: USDCAD -0.177R
+
+== 07d EMA50/200 cross base  [H4]
+   A video exits:   232 trades  win  12%  avg -0.206R  t  -1.0  total    -47.8R  | 1st half +0.087 2nd half -0.499 | markets + 0/1
+   B usual exits:   232 trades  win  31%  avg -0.105R  t  -1.2  total    -24.4R  | 1st half -0.142 2nd half -0.068 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.203R | median spread 0.07R | median bars held 15 | 1999-03 -> 2026-11
+   best market (A): USDCAD -0.206R on 232; worst: USDCAD -0.206R
+
+== 07d EMA50/200 cross base  [D1]
+   A video exits:    41 trades  win   7%  avg -0.822R  t  -5.3  total    -33.7R  | 1st half -0.956 2nd half -0.694 | markets + 0/1
+   B usual exits:    41 trades  win  24%  avg -0.308R  t  -1.5  total    -12.6R  | 1st half -0.009 2nd half -0.593 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.397R | median spread 0.03R | median bars held 11 | 2000-05 -> 2026-06
+   best market (A): USDCAD -0.822R on 41; worst: USDCAD -0.822R
+
+== 07e EMA50/200 cross + Donchian ribbon filter  [H1]
+   A video exits:   510 trades  win  12%  avg -0.163R  t  -1.1  total    -82.9R  | 1st half -0.158 2nd half -0.167 | markets + 0/1
+   B usual exits:   510 trades  win  30%  avg -0.104R  t  -1.7  total    -53.0R  | 1st half -0.060 2nd half -0.149 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.179R | median spread 0.12R | median bars held 15 | 2010-10 -> 2026-11
+   best market (A): USDCAD -0.163R on 510; worst: USDCAD -0.163R
+
+== 07e EMA50/200 cross + Donchian ribbon filter  [H4]
+   A video exits:   209 trades  win  12%  avg -0.340R  t  -2.0  total    -71.1R  | 1st half -0.142 2nd half -0.536 | markets + 0/1
+   B usual exits:   209 trades  win  30%  avg -0.134R  t  -1.4  total    -28.0R  | 1st half -0.183 2nd half -0.085 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.264R | median spread 0.07R | median bars held 15 | 1999-03 -> 2026-11
+   best market (A): USDCAD -0.340R on 209; worst: USDCAD -0.340R
+
+== 07e EMA50/200 cross + Donchian ribbon filter  [D1]
+   A video exits:    39 trades  win   5%  avg -0.897R  t  -6.4  total    -35.0R  | 1st half -0.951 2nd half -0.845 | markets + 0/1
+   B usual exits:    39 trades  win  23%  avg -0.346R  t  -1.7  total    -13.5R  | 1st half +0.046 2nd half -0.720 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.415R | median spread 0.03R | median bars held 10 | 2000-05 -> 2026-06
+   best market (A): USDCAD -0.897R on 39; worst: USDCAD -0.897R
+
+== 07f EMA50/200 cross + all-green filter  [H1]
+   A video exits:   373 trades  win  12%  avg -0.058R  t  -0.3  total    -21.8R  | 1st half +0.013 2nd half -0.130 | markets + 0/1
+   B usual exits:   373 trades  win  31%  avg -0.102R  t  -1.4  total    -38.0R  | 1st half -0.047 2nd half -0.156 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.136R | median spread 0.12R | median bars held 16 | 2010-10 -> 2026-11
+   best market (A): USDCAD -0.058R on 373; worst: USDCAD -0.058R
+
+== 07f EMA50/200 cross + all-green filter  [H4]
+   A video exits:   163 trades  win  12%  avg -0.161R  t  -0.6  total    -26.2R  | 1st half +0.316 2nd half -0.632 | markets + 0/1
+   B usual exits:   163 trades  win  30%  avg -0.122R  t  -1.1  total    -19.9R  | 1st half -0.093 2nd half -0.151 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.184R | median spread 0.06R | median bars held 15 | 1999-03 -> 2026-11
+   best market (A): USDCAD -0.161R on 163; worst: USDCAD -0.161R
+
+== 07f EMA50/200 cross + all-green filter  [D1]
+   A video exits:    25 trades  win   8%  avg -0.721R  t  -3.6  total    -18.0R  | 1st half -0.700 2nd half -0.741 | markets + 0/1
+   B usual exits:    25 trades  win  28%  avg -0.185R  t  -0.7  total     -4.6R  | 1st half +0.209 2nd half -0.549 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.359R | median spread 0.03R | median bars held 11 | 2002-05 -> 2026-06
+   best market (A): USDCAD -0.721R on 25; worst: USDCAD -0.721R
+
+== 09 FIB GUIDE (respected level + confirmation, half at 0%, rest 161.8%)  [M15]
+   A video exits:  2491 trades  win  38%  avg -0.353R  t -18.2  total   -879.1R  | 1st half -0.363 2nd half -0.343 | markets + 0/1
+   B usual exits:  1617 trades  win  20%  avg -0.419R  t -14.1  total   -677.2R  | 1st half -0.467 2nd half -0.370 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.341R | median spread 0.30R | median bars held 5 | 2022-11 -> 2026-11
+   best market (A): USDCAD -0.353R on 2491; worst: USDCAD -0.353R
+
+== 09 FIB GUIDE (respected level + confirmation, half at 0%, rest 161.8%)  [H1]
+   A video exits:  2736 trades  win  46%  avg -0.177R  t  -8.9  total   -483.5R  | 1st half -0.173 2nd half -0.181 | markets + 0/1
+   B usual exits:  1802 trades  win  27%  avg -0.188R  t  -6.0  total   -339.3R  | 1st half -0.168 2nd half -0.209 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.144R | median spread 0.12R | median bars held 7 | 2010-10 -> 2026-11
+   best market (A): USDCAD -0.177R on 2736; worst: USDCAD -0.177R
+
+== 09 FIB GUIDE (respected level + confirmation, half at 0%, rest 161.8%)  [H4]
+   A video exits:  1342 trades  win  52%  avg -0.070R  t  -2.4  total    -93.7R  | 1st half -0.090 2nd half -0.050 | markets + 0/1
+   B usual exits:   873 trades  win  29%  avg -0.164R  t  -3.6  total   -142.8R  | 1st half -0.196 2nd half -0.131 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.070R | median spread 0.06R | median bars held 6 | 1999-01 -> 2026-11
+   best market (A): USDCAD -0.070R on 1342; worst: USDCAD -0.070R
+
+== 09 FIB GUIDE (respected level + confirmation, half at 0%, rest 161.8%)  [D1]
+   A video exits:   174 trades  win  54%  avg +0.011R  t  +0.1  total     +1.9R  | 1st half +0.106 2nd half -0.084 | markets + 1/1
+   B usual exits:   122 trades  win  28%  avg -0.206R  t  -1.7  total    -25.2R  | 1st half -0.219 2nd half -0.194 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.036R | median spread 0.03R | median bars held 8 | 1999-02 -> 2026-10
+   best market (A): USDCAD +0.011R on 174; worst: USDCAD +0.011R
+
+== 10a SSL(20) + CMF + volatility osc., exit opposite SSL  [M15]
+   A video exits:  1618 trades  win  24%  avg -0.273R  t  -9.9  total   -442.1R  | 1st half -0.275 2nd half -0.271 | markets + 0/1
+   B usual exits:  1004 trades  win  19%  avg -0.432R  t -11.4  total   -433.5R  | 1st half -0.445 2nd half -0.418 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.244R | median spread 0.20R | median bars held 12 | 2022-11 -> 2026-11
+   best market (A): USDCAD -0.273R on 1618; worst: USDCAD -0.273R
+
+== 10a SSL(20) + CMF + volatility osc., exit opposite SSL  [H1]
+   A video exits:  1757 trades  win  30%  avg -0.142R  t  -5.3  total   -250.1R  | 1st half -0.125 2nd half -0.159 | markets + 0/1
+   B usual exits:  1108 trades  win  26%  avg -0.237R  t  -6.0  total   -262.9R  | 1st half -0.172 2nd half -0.303 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.125R | median spread 0.08R | median bars held 15 | 2010-10 -> 2026-11
+   best market (A): USDCAD -0.142R on 1757; worst: USDCAD -0.142R
+
+== 10a SSL(20) + CMF + volatility osc., exit opposite SSL  [H4]
+   A video exits:   702 trades  win  36%  avg +0.039R  t  +0.9  total    +27.6R  | 1st half +0.054 2nd half +0.024 | markets + 1/1
+   B usual exits:   421 trades  win  37%  avg +0.075R  t  +1.1  total    +31.5R  | 1st half +0.076 2nd half +0.073 | markets + 1/1
+   coin (random side, same entry/stop/exit bar): -0.034R | median spread 0.04R | median bars held 17 | 1999-03 -> 2026-11
+   best market (A): USDCAD +0.039R on 702; worst: USDCAD +0.039R
+
+== 10b same + EMA200 filter (video tip)  [M15]
+   A video exits:  1114 trades  win  24%  avg -0.253R  t  -7.3  total   -281.3R  | 1st half -0.255 2nd half -0.250 | markets + 0/1
+   B usual exits:  1114 trades  win  19%  avg -0.435R  t -12.2  total   -484.0R  | 1st half -0.468 2nd half -0.401 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.233R | median spread 0.19R | median bars held 12 | 2022-11 -> 2026-11
+   best market (A): USDCAD -0.253R on 1114; worst: USDCAD -0.253R
+
+== 10b same + EMA200 filter (video tip)  [H1]
+   A video exits:  1207 trades  win  30%  avg -0.154R  t  -5.4  total   -185.5R  | 1st half -0.122 2nd half -0.185 | markets + 0/1
+   B usual exits:  1207 trades  win  26%  avg -0.241R  t  -6.4  total   -291.2R  | 1st half -0.185 2nd half -0.297 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.134R | median spread 0.08R | median bars held 16 | 2010-10 -> 2026-11
+   best market (A): USDCAD -0.154R on 1207; worst: USDCAD -0.154R
+
+== 10b same + EMA200 filter (video tip)  [H4]
+   A video exits:   484 trades  win  36%  avg -0.003R  t  -0.1  total     -1.7R  | 1st half +0.040 2nd half -0.047 | markets + 0/1
+   B usual exits:   484 trades  win  34%  avg -0.006R  t  -0.1  total     -2.8R  | 1st half +0.030 2nd half -0.041 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.030R | median spread 0.04R | median bars held 17 | 1999-03 -> 2026-10
+   best market (A): USDCAD -0.003R on 484; worst: USDCAD -0.003R
+
+== 11 CANDLE doji (at 2-touch S/R; stop beyond -1 ATR, 2R)  [M15]
+   A video exits:   231 trades  win  23%  avg -0.329R  t  -3.9  total    -76.0R  | 1st half -0.334 2nd half -0.324 | markets + 0/1
+   B usual exits:    96 trades  win  22%  avg -0.349R  t  -2.7  total    -33.5R  | 1st half -0.383 2nd half -0.315 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.276R | median spread 0.21R | median bars held 23 | 2022-11 -> 2026-11
+   best market (A): USDCAD -0.329R on 231; worst: USDCAD -0.329R
+
+== 11 CANDLE doji (at 2-touch S/R; stop beyond -1 ATR, 2R)  [H1]
+   A video exits:   253 trades  win  30%  avg -0.113R  t  -1.3  total    -28.5R  | 1st half -0.254 2nd half +0.027 | markets + 0/1
+   B usual exits:   102 trades  win  35%  avg +0.051R  t  +0.4  total     +5.2R  | 1st half +0.047 2nd half +0.054 | markets + 1/1
+   coin (random side, same entry/stop/exit bar): -0.075R | median spread 0.10R | median bars held 16 | 2010-10 -> 2026-09
+   best market (A): USDCAD -0.113R on 253; worst: USDCAD -0.113R
+
+== 11 CANDLE doji (at 2-touch S/R; stop beyond -1 ATR, 2R)  [H4]
+   A video exits:   147 trades  win  32%  avg -0.066R  t  -0.6  total     -9.6R  | 1st half -0.114 2nd half -0.018 | markets + 0/1
+   B usual exits:    50 trades  win  42%  avg +0.243R  t  +1.2  total    +12.2R  | 1st half +0.064 2nd half +0.423 | markets + 1/1
+   coin (random side, same entry/stop/exit bar): -0.099R | median spread 0.05R | median bars held 14 | 1999-04 -> 2026-10
+   best market (A): USDCAD -0.066R on 147; worst: USDCAD -0.066R
+
+== 11 CANDLE doji (at 2-touch S/R; stop beyond -1 ATR, 2R)  [D1]
+   A video exits:    17 trades  win  24%  avg -0.366R  t  -1.1  total     -6.2R  | 1st half -0.295 2nd half -0.430 | markets + 0/1
+   B usual exits:     6 trades  win  17%  avg -0.592R  t  -1.1  total     -3.6R  | 1st half -0.136 2nd half -1.049 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.048R | median spread 0.01R | median bars held 20 | 2000-06 -> 2026-02
+
+== 11 CANDLE engulfing (at 2-touch S/R; stop beyond -1 ATR, 2R)  [M15]
+   A video exits:   882 trades  win  24%  avg -0.283R  t  -6.5  total   -249.5R  | 1st half -0.217 2nd half -0.348 | markets + 0/1
+   B usual exits:   386 trades  win  20%  avg -0.395R  t  -6.4  total   -152.5R  | 1st half -0.311 2nd half -0.479 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.276R | median spread 0.23R | median bars held 15 | 2022-11 -> 2026-11
+   best market (A): USDCAD -0.283R on 882; worst: USDCAD -0.283R
+
+== 11 CANDLE engulfing (at 2-touch S/R; stop beyond -1 ATR, 2R)  [H1]
+   A video exits:  1050 trades  win  28%  avg -0.187R  t  -4.5  total   -196.4R  | 1st half -0.147 2nd half -0.227 | markets + 0/1
+   B usual exits:   447 trades  win  30%  avg -0.118R  t  -1.8  total    -52.7R  | 1st half +0.005 2nd half -0.240 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.141R | median spread 0.11R | median bars held 13 | 2010-11 -> 2026-11
+   best market (A): USDCAD -0.187R on 1050; worst: USDCAD -0.187R
+
+== 11 CANDLE engulfing (at 2-touch S/R; stop beyond -1 ATR, 2R)  [H4]
+   A video exits:   448 trades  win  33%  avg -0.027R  t  -0.4  total    -12.3R  | 1st half -0.094 2nd half +0.039 | markets + 0/1
+   B usual exits:   224 trades  win  33%  avg -0.010R  t  -0.1  total     -2.2R  | 1st half +0.025 2nd half -0.045 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.056R | median spread 0.05R | median bars held 11 | 1999-03 -> 2026-10
+   best market (A): USDCAD -0.027R on 448; worst: USDCAD -0.027R
+
+== 11 CANDLE engulfing (at 2-touch S/R; stop beyond -1 ATR, 2R)  [D1]
+   A video exits:    77 trades  win  38%  avg +0.040R  t  +0.2  total     +3.1R  | 1st half +0.230 2nd half -0.146 | markets + 1/1
+   B usual exits:    30 trades  win  33%  avg -0.097R  t  -0.4  total     -2.9R  | 1st half +0.262 2nd half -0.457 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.078R | median spread 0.02R | median bars held 16 | 2000-04 -> 2026-05
+   best market (A): USDCAD +0.040R on 77; worst: USDCAD +0.040R
+
+== 11 CANDLE hammer (at 2-touch S/R; stop beyond -1 ATR, 2R)  [M15]
+   A video exits:  1019 trades  win  22%  avg -0.356R  t  -9.2  total   -362.5R  | 1st half -0.368 2nd half -0.343 | markets + 0/1
+   B usual exits:   417 trades  win  21%  avg -0.377R  t  -6.3  total   -157.1R  | 1st half -0.477 2nd half -0.277 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.322R | median spread 0.29R | median bars held 7 | 2022-11 -> 2026-11
+   best market (A): USDCAD -0.356R on 1019; worst: USDCAD -0.356R
+
+== 11 CANDLE hammer (at 2-touch S/R; stop beyond -1 ATR, 2R)  [H1]
+   A video exits:  1168 trades  win  30%  avg -0.130R  t  -3.2  total   -151.7R  | 1st half -0.130 2nd half -0.130 | markets + 0/1
+   B usual exits:   438 trades  win  32%  avg -0.061R  t  -0.9  total    -26.8R  | 1st half -0.008 2nd half -0.114 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.112R | median spread 0.12R | median bars held 11 | 2010-10 -> 2026-11
+   best market (A): USDCAD -0.130R on 1168; worst: USDCAD -0.130R
+
+== 11 CANDLE hammer (at 2-touch S/R; stop beyond -1 ATR, 2R)  [H4]
+   A video exits:   555 trades  win  32%  avg -0.069R  t  -1.2  total    -38.3R  | 1st half -0.139 2nd half +0.001 | markets + 0/1
+   B usual exits:   213 trades  win  29%  avg -0.146R  t  -1.6  total    -31.2R  | 1st half -0.148 2nd half -0.145 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.075R | median spread 0.06R | median bars held 7 | 1999-03 -> 2026-08
+   best market (A): USDCAD -0.069R on 555; worst: USDCAD -0.069R
+
+== 11 CANDLE hammer (at 2-touch S/R; stop beyond -1 ATR, 2R)  [D1]
+   A video exits:    76 trades  win  29%  avg -0.200R  t  -1.3  total    -15.2R  | 1st half -0.329 2nd half -0.070 | markets + 0/1
+   B usual exits:    31 trades  win  32%  avg -0.110R  t  -0.4  total     -3.4R  | 1st half -0.058 2nd half -0.160 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.154R | median spread 0.02R | median bars held 9 | 2000-03 -> 2026-08
+   best market (A): USDCAD -0.200R on 76; worst: USDCAD -0.200R
+
+== 11 CANDLE marubozu (at 2-touch S/R; stop beyond -1 ATR, 2R)  [M15]
+   A video exits:   823 trades  win  27%  avg -0.213R  t  -4.6  total   -175.6R  | 1st half -0.208 2nd half -0.218 | markets + 0/1
+   B usual exits:   501 trades  win  20%  avg -0.413R  t  -7.7  total   -207.0R  | 1st half -0.358 2nd half -0.468 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.217R | median spread 0.22R | median bars held 17 | 2022-11 -> 2026-11
+   best market (A): USDCAD -0.213R on 823; worst: USDCAD -0.213R
+
+== 11 CANDLE marubozu (at 2-touch S/R; stop beyond -1 ATR, 2R)  [H1]
+   A video exits:   589 trades  win  29%  avg -0.145R  t  -2.6  total    -85.3R  | 1st half -0.117 2nd half -0.172 | markets + 0/1
+   B usual exits:   380 trades  win  24%  avg -0.298R  t  -4.6  total   -113.3R  | 1st half -0.202 2nd half -0.394 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.104R | median spread 0.08R | median bars held 19 | 2010-10 -> 2026-11
+   best market (A): USDCAD -0.145R on 589; worst: USDCAD -0.145R
+
+== 11 CANDLE marubozu (at 2-touch S/R; stop beyond -1 ATR, 2R)  [H4]
+   A video exits:   155 trades  win  39%  avg +0.132R  t  +1.1  total    +20.4R  | 1st half +0.214 2nd half +0.051 | markets + 1/1
+   B usual exits:   102 trades  win  35%  avg +0.041R  t  +0.3  total     +4.2R  | 1st half +0.102 2nd half -0.021 | markets + 1/1
+   coin (random side, same entry/stop/exit bar): -0.017R | median spread 0.03R | median bars held 23 | 1999-05 -> 2026-09
+   best market (A): USDCAD +0.132R on 155; worst: USDCAD +0.132R
+
+== 11 CANDLE marubozu (at 2-touch S/R; stop beyond -1 ATR, 2R)  [D1]
+   A video exits:    23 trades  win  35%  avg -0.033R  t  -0.1  total     -0.7R  | 1st half +0.067 2nd half -0.124 | markets + 0/1
+   B usual exits:    16 trades  win  19%  avg -0.471R  t  -1.5  total     -7.5R  | 1st half -0.643 2nd half -0.298 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.131R | median spread 0.01R | median bars held 16 | 2005-08 -> 2025-12
+   best market (A): USDCAD -0.033R on 23; worst: USDCAD -0.033R
+
+== 11 CANDLE momentum (at 2-touch S/R; stop beyond -1 ATR, 2R)  [M15]
+   A video exits:   787 trades  win  24%  avg -0.290R  t  -6.3  total   -228.5R  | 1st half -0.389 2nd half -0.192 | markets + 0/1
+   B usual exits:   549 trades  win  15%  avg -0.544R  t -11.8  total   -298.9R  | 1st half -0.552 2nd half -0.536 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.208R | median spread 0.18R | median bars held 20 | 2022-11 -> 2026-11
+   best market (A): USDCAD -0.290R on 787; worst: USDCAD -0.290R
+
+== 11 CANDLE momentum (at 2-touch S/R; stop beyond -1 ATR, 2R)  [H1]
+   A video exits:   875 trades  win  29%  avg -0.148R  t  -3.2  total   -129.3R  | 1st half -0.127 2nd half -0.169 | markets + 0/1
+   B usual exits:   600 trades  win  27%  avg -0.188R  t  -3.5  total   -113.0R  | 1st half -0.138 2nd half -0.239 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.086R | median spread 0.06R | median bars held 29 | 2010-10 -> 2026-11
+   best market (A): USDCAD -0.148R on 875; worst: USDCAD -0.148R
+
+== 11 CANDLE momentum (at 2-touch S/R; stop beyond -1 ATR, 2R)  [H4]
+   A video exits:   457 trades  win  31%  avg -0.116R  t  -1.8  total    -52.8R  | 1st half -0.134 2nd half -0.098 | markets + 0/1
+   B usual exits:   321 trades  win  29%  avg -0.154R  t  -2.0  total    -49.4R  | 1st half -0.163 2nd half -0.145 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.077R | median spread 0.03R | median bars held 34 | 1999-03 -> 2026-10
+   best market (A): USDCAD -0.116R on 457; worst: USDCAD -0.116R
+
+== 11 CANDLE momentum (at 2-touch S/R; stop beyond -1 ATR, 2R)  [D1]
+   A video exits:    41 trades  win  34%  avg -0.092R  t  -0.4  total     -3.8R  | 1st half +0.100 2nd half -0.275 | markets + 0/1
+   B usual exits:    22 trades  win  50%  avg +0.466R  t  +1.4  total    +10.3R  | 1st half +0.573 2nd half +0.359 | markets + 1/1
+   coin (random side, same entry/stop/exit bar): -0.210R | median spread 0.01R | median bars held 38 | 2001-04 -> 2025-02
+   best market (A): USDCAD -0.092R on 41; worst: USDCAD -0.092R
+
+== 11 CANDLE multi_wick (at 2-touch S/R; stop beyond -1 ATR, 2R)  [M15]
+   A video exits:   571 trades  win  24%  avg -0.296R  t  -5.5  total   -169.2R  | 1st half -0.245 2nd half -0.348 | markets + 0/1
+   B usual exits:   222 trades  win  23%  avg -0.311R  t  -3.6  total    -69.1R  | 1st half -0.228 2nd half -0.395 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.319R | median spread 0.28R | median bars held 10 | 2022-11 -> 2026-11
+   best market (A): USDCAD -0.296R on 571; worst: USDCAD -0.296R
+
+== 11 CANDLE multi_wick (at 2-touch S/R; stop beyond -1 ATR, 2R)  [H1]
+   A video exits:   647 trades  win  30%  avg -0.122R  t  -2.3  total    -79.1R  | 1st half -0.166 2nd half -0.078 | markets + 0/1
+   B usual exits:   254 trades  win  30%  avg -0.115R  t  -1.3  total    -29.3R  | 1st half +0.025 2nd half -0.256 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.117R | median spread 0.12R | median bars held 12 | 2010-11 -> 2026-11
+   best market (A): USDCAD -0.122R on 647; worst: USDCAD -0.122R
+
+== 11 CANDLE multi_wick (at 2-touch S/R; stop beyond -1 ATR, 2R)  [H4]
+   A video exits:   387 trades  win  27%  avg -0.215R  t  -3.2  total    -83.2R  | 1st half -0.245 2nd half -0.185 | markets + 0/1
+   B usual exits:   129 trades  win  31%  avg -0.090R  t  -0.7  total    -11.6R  | 1st half +0.101 2nd half -0.277 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.092R | median spread 0.06R | median bars held 8 | 1999-04 -> 2026-10
+   best market (A): USDCAD -0.215R on 387; worst: USDCAD -0.215R
+
+== 11 CANDLE multi_wick (at 2-touch S/R; stop beyond -1 ATR, 2R)  [D1]
+   A video exits:    58 trades  win  29%  avg -0.165R  t  -0.9  total     -9.6R  | 1st half +0.175 2nd half -0.504 | markets + 0/1
+   B usual exits:    26 trades  win  27%  avg -0.267R  t  -1.0  total     -7.0R  | 1st half +0.038 2nd half -0.573 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.127R | median spread 0.03R | median bars held 8 | 2000-03 -> 2026-05
+   best market (A): USDCAD -0.165R on 58; worst: USDCAD -0.165R
+
+== 11 CANDLE tweezer (at 2-touch S/R; stop beyond -1 ATR, 2R)  [M15]
+   A video exits:  1026 trades  win  23%  avg -0.329R  t  -8.4  total   -337.6R  | 1st half -0.244 2nd half -0.414 | markets + 0/1
+   B usual exits:   391 trades  win  22%  avg -0.346R  t  -5.5  total   -135.2R  | 1st half -0.291 2nd half -0.400 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.355R | median spread 0.28R | median bars held 11 | 2022-11 -> 2026-11
+   best market (A): USDCAD -0.329R on 1026; worst: USDCAD -0.329R
+
+== 11 CANDLE tweezer (at 2-touch S/R; stop beyond -1 ATR, 2R)  [H1]
+   A video exits:  1331 trades  win  28%  avg -0.183R  t  -4.9  total   -243.1R  | 1st half -0.152 2nd half -0.213 | markets + 0/1
+   B usual exits:   481 trades  win  33%  avg -0.037R  t  -0.6  total    -17.9R  | 1st half +0.045 2nd half -0.119 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.142R | median spread 0.12R | median bars held 12 | 2010-10 -> 2026-11
+   best market (A): USDCAD -0.183R on 1331; worst: USDCAD -0.183R
+
+== 11 CANDLE tweezer (at 2-touch S/R; stop beyond -1 ATR, 2R)  [H4]
+   A video exits:   674 trades  win  30%  avg -0.105R  t  -2.0  total    -70.9R  | 1st half -0.167 2nd half -0.043 | markets + 0/1
+   B usual exits:   237 trades  win  33%  avg -0.023R  t  -0.2  total     -5.4R  | 1st half +0.030 2nd half -0.075 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.064R | median spread 0.07R | median bars held 7 | 1999-03 -> 2026-10
+   best market (A): USDCAD -0.105R on 674; worst: USDCAD -0.105R
+
+== 11 CANDLE tweezer (at 2-touch S/R; stop beyond -1 ATR, 2R)  [D1]
+   A video exits:    82 trades  win  33%  avg -0.082R  t  -0.5  total     -6.7R  | 1st half -0.121 2nd half -0.043 | markets + 0/1
+   B usual exits:    27 trades  win  15%  avg -0.630R  t  -3.0  total    -17.0R  | 1st half -0.385 2nd half -0.858 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.107R | median spread 0.03R | median bars held 11 | 2000-04 -> 2026-08
+   best market (A): USDCAD -0.082R on 82; worst: USDCAD -0.082R
+
+== 12 S/R FORMULA (H1 zone tag + lower-chart swing/EMA20/pivot break, target next level)  [M5]
+   A video exits:   392 trades  win  32%  avg -0.314R  t  -4.1  total   -123.1R  | 1st half -0.364 2nd half -0.264 | markets + 0/1
+   B usual exits:   322 trades  win  10%  avg -0.702R  t -14.0  total   -226.2R  | 1st half -0.740 2nd half -0.664 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.357R | median spread 0.34R | median bars held 10 | 2025-07 -> 2026-11
+   best market (A): USDCAD -0.314R on 392; worst: USDCAD -0.314R
+
+== 12 S/R FORMULA (H1 zone tag + lower-chart swing/EMA20/pivot break, target next level)  [M15]
+   A video exits:   873 trades  win  42%  avg -0.301R  t  -8.6  total   -262.7R  | 1st half -0.309 2nd half -0.293 | markets + 0/1
+   B usual exits:   644 trades  win  19%  avg -0.448R  t  -9.7  total   -288.7R  | 1st half -0.427 2nd half -0.470 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.239R | median spread 0.19R | median bars held 8 | 2022-11 -> 2026-11
+   best market (A): USDCAD -0.301R on 873; worst: USDCAD -0.301R
+
+== 13 SUPPLY/DEMAND risk entry (BOS + limit at zone middle, target leg low)  [H1]
+   A video exits:   564 trades  win  10%  avg -0.595R  t  -9.4  total   -335.7R  | 1st half -0.529 2nd half -0.661 | markets + 0/1
+   B usual exits:   551 trades  win  24%  avg -0.281R  t  -5.1  total   -155.1R  | 1st half -0.268 2nd half -0.295 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.242R | median spread 0.45R | median bars held nan | 2010-10 -> 2026-11
+   best market (A): USDCAD -0.595R on 564; worst: USDCAD -0.595R
+
+== 13 SUPPLY/DEMAND risk entry (BOS + limit at zone middle, target leg low)  [H4]
+   A video exits:   248 trades  win  14%  avg -0.334R  t  -2.9  total    -82.8R  | 1st half -0.391 2nd half -0.276 | markets + 0/1
+   B usual exits:   246 trades  win  29%  avg -0.150R  t  -1.7  total    -36.9R  | 1st half -0.115 2nd half -0.185 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): +0.141R | median spread 0.19R | median bars held nan | 1999-04 -> 2026-10
+   best market (A): USDCAD -0.334R on 248; worst: USDCAD -0.334R
+
+== 13 SUPPLY/DEMAND risk entry (BOS + limit at zone middle, target leg low)  [D1]
+   A video exits:    27 trades  win  15%  avg -0.552R  t  -2.4  total    -14.9R  | 1st half -0.287 2nd half -0.799 | markets + 0/1
+   B usual exits:    26 trades  win  27%  avg -0.239R  t  -0.9  total     -6.2R  | 1st half -0.626 2nd half +0.148 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): +0.114R | median spread 0.06R | median bars held nan | 2002-03 -> 2025-09
+   best market (A): USDCAD -0.552R on 27; worst: USDCAD -0.552R
+
+== 14 FAKEOUT + 2 LOWER LOWS + FVG 50% limit  [M15]
+   A video exits:   809 trades  win  19%  avg -0.488R  t -11.1  total   -394.8R  | 1st half -0.430 2nd half -0.546 | markets + 0/1
+   B usual exits:   296 trades  win  17%  avg -0.514R  t  -7.9  total   -152.3R  | 1st half -0.422 2nd half -0.606 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.427R | median spread 0.37R | median bars held nan | 2022-11 -> 2026-11
+   best market (A): USDCAD -0.488R on 809; worst: USDCAD -0.488R
+
+== 14 FAKEOUT + 2 LOWER LOWS + FVG 50% limit  [H1]
+   A video exits:   831 trades  win  28%  avg -0.165R  t  -2.9  total   -136.7R  | 1st half -0.133 2nd half -0.196 | markets + 0/1
+   B usual exits:   282 trades  win  30%  avg -0.104R  t  -1.3  total    -29.4R  | 1st half -0.049 2nd half -0.159 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.223R | median spread 0.13R | median bars held nan | 2010-10 -> 2026-11
+   best market (A): USDCAD -0.165R on 831; worst: USDCAD -0.165R
+
+== 14 FAKEOUT + 2 LOWER LOWS + FVG 50% limit  [H4]
+   A video exits:   320 trades  win  28%  avg -0.174R  t  -2.0  total    -55.8R  | 1st half -0.266 2nd half -0.083 | markets + 0/1
+   B usual exits:   126 trades  win  32%  avg -0.059R  t  -0.5  total     -7.4R  | 1st half -0.152 2nd half +0.035 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.110R | median spread 0.06R | median bars held nan | 1999-02 -> 2026-11
+   best market (A): USDCAD -0.174R on 320; worst: USDCAD -0.174R
+
+== 15a MANIPULATION volume >= 2x avg + candle < 0.5 ATR -> long  [M15]
+   A video exits:    31 trades  win  13%  avg -0.604R  t  -3.3  total    -18.7R  | 1st half -0.991 2nd half -0.241 | markets + 0/1
+   B usual exits:    20 trades  win  20%  avg -0.390R  t  -1.4  total     -7.8R  | 1st half -0.691 2nd half -0.090 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.552R | median spread 0.59R | median bars held 4 | 2023-01 -> 2026-09
+   best market (A): USDCAD -0.604R on 31; worst: USDCAD -0.604R
+
+== 15a MANIPULATION volume >= 2x avg + candle < 0.5 ATR -> long  [H1]
+   A video exits:    10 trades  win  30%  avg -0.085R  t  -0.2  total     -0.9R  | 1st half +0.810 2nd half -0.980 | markets + 0/1
+   B usual exits: 2 trades
+   coin (random side, same entry/stop/exit bar): +0.031R | median spread 0.17R | median bars held 12 | 2015-11 -> 2025-04
+
+== 15a MANIPULATION volume >= 2x avg + candle < 0.5 ATR -> long  [H4]
+   A video exits:     3 trades  win  33%  avg +0.003R  t  +0.0  total     +0.0R  | 1st half -0.998 2nd half +0.503 | markets + 1/1
+   B usual exits: 1 trades
+   coin (random side, same entry/stop/exit bar): +0.036R | median spread 0.04R | median bars held 3 | 2009-10 -> 2019-02
+
+== 15b same, looser (volume >= 1.5x, candle < 0.8 ATR)  [M15]
+   A video exits:  1362 trades  win  19%  avg -0.428R  t -13.4  total   -582.7R  | 1st half -0.408 2nd half -0.448 | markets + 0/1
+   B usual exits:   711 trades  win  20%  avg -0.382R  t  -8.4  total   -271.6R  | 1st half -0.411 2nd half -0.353 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.445R | median spread 0.45R | median bars held 3 | 2022-11 -> 2026-11
+   best market (A): USDCAD -0.428R on 1362; worst: USDCAD -0.428R
+
+== 15b same, looser (volume >= 1.5x, candle < 0.8 ATR)  [H1]
+   A video exits:   587 trades  win  29%  avg -0.129R  t  -2.3  total    -75.9R  | 1st half -0.164 2nd half -0.095 | markets + 0/1
+   B usual exits:   303 trades  win  29%  avg -0.122R  t  -1.6  total    -37.0R  | 1st half -0.219 2nd half -0.026 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.147R | median spread 0.13R | median bars held 12 | 2010-10 -> 2026-10
+   best market (A): USDCAD -0.129R on 587; worst: USDCAD -0.129R
+
+== 15b same, looser (volume >= 1.5x, candle < 0.8 ATR)  [H4]
+   A video exits:   229 trades  win  31%  avg -0.062R  t  -0.7  total    -14.2R  | 1st half -0.022 2nd half -0.102 | markets + 0/1
+   B usual exits:   111 trades  win  25%  avg -0.237R  t  -1.9  total    -26.3R  | 1st half -0.181 2nd half -0.293 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.028R | median spread 0.07R | median bars held 7 | 1999-01 -> 2026-11
+   best market (A): USDCAD -0.062R on 229; worst: USDCAD -0.062R
+
+== 15b same, looser (volume >= 1.5x, candle < 0.8 ATR)  [D1]
+   A video exits:    18 trades  win  50%  avg +0.526R  t  +1.4  total     +9.5R  | 1st half +0.023 2nd half +1.028 | markets + 1/1
+   B usual exits:    12 trades  win  50%  avg +0.521R  t  +1.2  total     +6.3R  | 1st half +0.519 2nd half +0.523 | markets + 1/1
+   coin (random side, same entry/stop/exit bar): +0.082R | median spread 0.02R | median bars held 12 | 2001-03 -> 2023-04
+
+== 16 TRIANGLE breakout, measured-move target  [H1]
+   A video exits:  1022 trades  win  22%  avg -0.289R  t  -6.1  total   -295.2R  | 1st half -0.311 2nd half -0.267 | markets + 0/1
+   B usual exits:   576 trades  win  27%  avg -0.199R  t  -3.6  total   -114.5R  | 1st half -0.157 2nd half -0.240 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.266R | median spread 0.17R | median bars held 6 | 2010-10 -> 2026-11
+   best market (A): USDCAD -0.289R on 1022; worst: USDCAD -0.289R
+
+== 16 TRIANGLE breakout, measured-move target  [H4]
+   A video exits:   518 trades  win  27%  avg -0.033R  t  -0.4  total    -16.9R  | 1st half +0.008 2nd half -0.073 | markets + 0/1
+   B usual exits:   289 trades  win  32%  avg -0.065R  t  -0.8  total    -18.8R  | 1st half -0.144 2nd half +0.014 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.067R | median spread 0.07R | median bars held 7 | 1999-01 -> 2026-11
+   best market (A): USDCAD -0.033R on 518; worst: USDCAD -0.033R
+
+== 16 TRIANGLE breakout, measured-move target  [D1]
+   A video exits:    74 trades  win  27%  avg -0.133R  t  -0.7  total     -9.9R  | 1st half -0.448 2nd half +0.182 | markets + 0/1
+   B usual exits:    44 trades  win  34%  avg -0.014R  t  -0.1  total     -0.6R  | 1st half +0.047 2nd half -0.074 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.135R | median spread 0.03R | median bars held 8 | 1999-09 -> 2026-09
+   best market (A): USDCAD -0.133R on 74; worst: USDCAD -0.133R
+
+== 17 DIVERGENCE N=10 RSI(14), exit close > prior high / 10 days  [D1]
+   A video exits:   179 trades  win  60%  avg -0.024R  t  -0.8  total     -4.3R  | 1st half -0.033 2nd half -0.016 | markets + 0/1
+   B usual exits:    33 trades  win  33%  avg +0.022R  t  +0.1  total     +0.7R  | 1st half +0.153 2nd half -0.100 | markets + 1/1
+   coin (random side, same entry/stop/exit bar): -0.023R | median spread 0.01R | median bars held 4 | 1999-02 -> 2026-10
+   best market (A): USDCAD -0.024R on 179; worst: USDCAD -0.024R
+
+== 17 DIVERGENCE N=10 RSI(2), exit close > prior high / 10 days  [D1]
+   A video exits:   326 trades  win  61%  avg +0.011R  t  +0.5  total     +3.5R  | 1st half +0.006 2nd half +0.015 | markets + 1/1
+   B usual exits:   102 trades  win  35%  avg +0.082R  t  +0.6  total     +8.3R  | 1st half +0.136 2nd half +0.028 | markets + 1/1
+   coin (random side, same entry/stop/exit bar): -0.022R | median spread 0.01R | median bars held 4 | 1999-02 -> 2026-10
+   best market (A): USDCAD +0.011R on 326; worst: USDCAD +0.011R
+
+== 17 DIVERGENCE N=2 RSI(14), exit close > prior high / 10 days  [D1]
+   A video exits:    97 trades  win  62%  avg +0.010R  t  +0.2  total     +1.0R  | 1st half +0.067 2nd half -0.046 | markets + 1/1
+   B usual exits:    15 trades  win  40%  avg +0.230R  t  +0.6  total     +3.4R  | 1st half +0.759 2nd half -0.234 | markets + 1/1
+   coin (random side, same entry/stop/exit bar): -0.025R | median spread 0.01R | median bars held 4 | 1999-04 -> 2026-11
+   best market (A): USDCAD +0.010R on 97; worst: USDCAD +0.010R
+
+== 17 DIVERGENCE N=2 RSI(2), exit close > prior high / 10 days  [D1]
+   A video exits:   177 trades  win  66%  avg +0.057R  t  +1.9  total    +10.1R  | 1st half +0.083 2nd half +0.032 | markets + 1/1
+   B usual exits:    60 trades  win  40%  avg +0.223R  t  +1.2  total    +13.4R  | 1st half +0.416 2nd half +0.031 | markets + 1/1
+   coin (random side, same entry/stop/exit bar): -0.023R | median spread 0.01R | median bars held 3 | 1999-04 -> 2026-08
+   best market (A): USDCAD +0.057R on 177; worst: USDCAD +0.057R
+
+== 17 DIVERGENCE N=5 RSI(14), exit close > prior high / 10 days  [D1]
+   A video exits:   151 trades  win  56%  avg -0.039R  t  -1.1  total     -5.9R  | 1st half -0.040 2nd half -0.038 | markets + 0/1
+   B usual exits:    29 trades  win  41%  avg +0.265R  t  +0.9  total     +7.7R  | 1st half +0.531 2nd half +0.016 | markets + 1/1
+   coin (random side, same entry/stop/exit bar): -0.021R | median spread 0.01R | median bars held 4 | 1999-03 -> 2026-10
+   best market (A): USDCAD -0.039R on 151; worst: USDCAD -0.039R
+
+== 17 DIVERGENCE N=5 RSI(2), exit close > prior high / 10 days  [D1]
+   A video exits:   297 trades  win  64%  avg +0.030R  t  +1.3  total     +9.1R  | 1st half +0.018 2nd half +0.042 | markets + 1/1
+   B usual exits:    97 trades  win  38%  avg +0.168R  t  +1.1  total    +16.3R  | 1st half +0.204 2nd half +0.132 | markets + 1/1
+   coin (random side, same entry/stop/exit bar): -0.021R | median spread 0.01R | median bars held 4 | 1999-04 -> 2026-10
+   best market (A): USDCAD +0.030R on 297; worst: USDCAD +0.030R
+
+== 18a FIB 1040% (0.5-0.618 box, retest, limit 0.88, target the high)  [M30]
+   A video exits:   321 trades  win   8%  avg -0.438R  t  -4.0  total   -140.5R  | 1st half -0.554 2nd half -0.322 | markets + 0/1
+   B usual exits:   187 trades  win  23%  avg -0.316R  t  -3.4  total    -59.2R  | 1st half -0.393 2nd half -0.240 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.179R | median spread 0.45R | median bars held nan | 2018-10 -> 2026-11
+   best market (A): USDCAD -0.438R on 321; worst: USDCAD -0.438R
+
+== 18a FIB 1040% (0.5-0.618 box, retest, limit 0.88, target the high)  [H1]
+   A video exits:   308 trades  win   8%  avg -0.408R  t  -3.5  total   -125.6R  | 1st half -0.477 2nd half -0.338 | markets + 0/1
+   B usual exits:   190 trades  win  23%  avg -0.312R  t  -3.4  total    -59.2R  | 1st half -0.153 2nd half -0.470 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.050R | median spread 0.26R | median bars held nan | 2010-10 -> 2026-11
+   best market (A): USDCAD -0.408R on 308; worst: USDCAD -0.408R
+
+== 18a FIB 1040% (0.5-0.618 box, retest, limit 0.88, target the high)  [H4]
+   A video exits:   150 trades  win   9%  avg -0.382R  t  -2.3  total    -57.3R  | 1st half -0.323 2nd half -0.441 | markets + 0/1
+   B usual exits:   105 trades  win  30%  avg -0.130R  t  -1.0  total    -13.7R  | 1st half -0.143 2nd half -0.117 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): +0.152R | median spread 0.13R | median bars held nan | 1999-02 -> 2026-09
+   best market (A): USDCAD -0.382R on 150; worst: USDCAD -0.382R
+
+== 18b same with 0.886  [M30]
+   A video exits:   319 trades  win   8%  avg -0.432R  t  -3.8  total   -137.8R  | 1st half -0.531 2nd half -0.333 | markets + 0/1
+   B usual exits:   186 trades  win  23%  avg -0.329R  t  -3.6  total    -61.2R  | 1st half -0.393 2nd half -0.265 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.147R | median spread 0.47R | median bars held nan | 2018-10 -> 2026-11
+   best market (A): USDCAD -0.432R on 319; worst: USDCAD -0.432R
+
+== 18b same with 0.886  [H1]
+   A video exits:   307 trades  win   8%  avg -0.404R  t  -3.4  total   -123.9R  | 1st half -0.500 2nd half -0.308 | markets + 0/1
+   B usual exits:   189 trades  win  23%  avg -0.325R  t  -3.5  total    -61.4R  | 1st half -0.178 2nd half -0.470 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.042R | median spread 0.28R | median bars held nan | 2010-10 -> 2026-11
+   best market (A): USDCAD -0.404R on 307; worst: USDCAD -0.404R
+
+== 18b same with 0.886  [H4]
+   A video exits:   150 trades  win   8%  avg -0.405R  t  -2.4  total    -60.7R  | 1st half -0.292 2nd half -0.518 | markets + 0/1
+   B usual exits:   105 trades  win  28%  avg -0.187R  t  -1.4  total    -19.6R  | 1st half -0.201 2nd half -0.172 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): +0.128R | median spread 0.14R | median bars held nan | 1999-02 -> 2026-09
+   best market (A): USDCAD -0.405R on 150; worst: USDCAD -0.405R
+
+== 19 LIQUIDITY GRAB reversal (close back + break of grab candle, target recent high)  [M15]
+   A video exits:  1315 trades  win  32%  avg -0.387R  t -13.2  total   -508.7R  | 1st half -0.350 2nd half -0.424 | markets + 0/1
+   B usual exits:   516 trades  win  21%  avg -0.367R  t  -6.8  total   -189.5R  | 1st half -0.438 2nd half -0.297 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.373R | median spread 0.32R | median bars held 3 | 2022-11 -> 2026-11
+   best market (A): USDCAD -0.387R on 1315; worst: USDCAD -0.387R
+
+== 19 LIQUIDITY GRAB reversal (close back + break of grab candle, target recent high)  [H1]
+   A video exits:  1257 trades  win  43%  avg -0.133R  t  -3.6  total   -167.2R  | 1st half -0.143 2nd half -0.123 | markets + 0/1
+   B usual exits:   500 trades  win  29%  avg -0.160R  t  -2.6  total    -80.2R  | 1st half -0.138 2nd half -0.183 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.110R | median spread 0.12R | median bars held 4 | 2010-10 -> 2026-11
+   best market (A): USDCAD -0.133R on 1257; worst: USDCAD -0.133R
+
+== 19 LIQUIDITY GRAB reversal (close back + break of grab candle, target recent high)  [H4]
+   A video exits:   480 trades  win  46%  avg -0.041R  t  -0.6  total    -19.6R  | 1st half -0.121 2nd half +0.039 | markets + 0/1
+   B usual exits:   195 trades  win  30%  avg -0.111R  t  -1.1  total    -21.6R  | 1st half -0.157 2nd half -0.065 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.038R | median spread 0.06R | median bars held 5 | 1999-01 -> 2026-11
+   best market (A): USDCAD -0.041R on 480; worst: USDCAD -0.041R
+
+== 19 LIQUIDITY GRAB reversal (close back + break of grab candle, target recent high)  [D1]
+   A video exits:    99 trades  win  36%  avg -0.265R  t  -2.1  total    -26.3R  | 1st half -0.075 2nd half -0.451 | markets + 0/1
+   B usual exits:    37 trades  win  27%  avg -0.263R  t  -1.2  total     -9.7R  | 1st half -0.272 2nd half -0.254 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.160R | median spread 0.03R | median bars held 5 | 1999-03 -> 2026-10
+   best market (A): USDCAD -0.265R on 99; worst: USDCAD -0.265R
+
+== 20 ORDER BLOCK + confirmation candle (first touch)  [M15]
+   A video exits:   998 trades  win  35%  avg -0.401R  t -13.4  total   -399.8R  | 1st half -0.410 2nd half -0.392 | markets + 0/1
+   B usual exits:   632 trades  win  19%  avg -0.451R  t  -9.7  total   -285.3R  | 1st half -0.382 2nd half -0.521 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.348R | median spread 0.31R | median bars held 3 | 2022-11 -> 2026-11
+   best market (A): USDCAD -0.401R on 998; worst: USDCAD -0.401R
+
+== 20 ORDER BLOCK + confirmation candle (first touch)  [H1]
+   A video exits:  1221 trades  win  41%  avg -0.247R  t  -7.8  total   -301.0R  | 1st half -0.246 2nd half -0.247 | markets + 0/1
+   B usual exits:   778 trades  win  28%  avg -0.188R  t  -3.9  total   -146.5R  | 1st half -0.173 2nd half -0.204 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.171R | median spread 0.12R | median bars held 4 | 2010-10 -> 2026-11
+   best market (A): USDCAD -0.247R on 1221; worst: USDCAD -0.247R
+
+== 20 ORDER BLOCK + confirmation candle (first touch)  [H4]
+   A video exits:   379 trades  win  46%  avg +0.002R  t  +0.0  total     +0.9R  | 1st half -0.033 2nd half +0.037 | markets + 1/1
+   B usual exits:   238 trades  win  26%  avg -0.250R  t  -2.9  total    -59.5R  | 1st half -0.264 2nd half -0.236 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.074R | median spread 0.07R | median bars held 4 | 1999-02 -> 2026-10
+   best market (A): USDCAD +0.002R on 379; worst: USDCAD +0.002R
+
+== 21a SUPPLY/DEMAND zone first return (limit at zone edge)  [M15]
+   A video exits:  2929 trades  win  14%  avg -0.665R  t -38.7  total  -1947.4R  | 1st half -0.629 2nd half -0.700 | markets + 0/1
+   B usual exits:  1994 trades  win  19%  avg -0.444R  t -16.9  total   -884.9R  | 1st half -0.409 2nd half -0.479 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.613R | median spread 0.62R | median bars held nan | 2022-11 -> 2026-11
+   best market (A): USDCAD -0.665R on 2929; worst: USDCAD -0.665R
+
+== 21a SUPPLY/DEMAND zone first return (limit at zone edge)  [H1]
+   A video exits:  2953 trades  win  27%  avg -0.257R  t  -9.7  total   -758.8R  | 1st half -0.213 2nd half -0.301 | markets + 0/1
+   B usual exits:  1984 trades  win  28%  avg -0.185R  t  -6.2  total   -367.8R  | 1st half -0.133 2nd half -0.238 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.267R | median spread 0.23R | median bars held nan | 2010-10 -> 2026-11
+   best market (A): USDCAD -0.257R on 2953; worst: USDCAD -0.257R
+
+== 21a SUPPLY/DEMAND zone first return (limit at zone edge)  [H4]
+   A video exits:  1073 trades  win  27%  avg -0.209R  t  -4.6  total   -223.7R  | 1st half -0.253 2nd half -0.165 | markets + 0/1
+   B usual exits:   734 trades  win  28%  avg -0.174R  t  -3.5  total   -127.7R  | 1st half -0.134 2nd half -0.213 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.092R | median spread 0.12R | median bars held nan | 1999-02 -> 2026-11
+   best market (A): USDCAD -0.209R on 1073; worst: USDCAD -0.209R
+
+== 21a SUPPLY/DEMAND zone first return (limit at zone edge)  [D1]
+   A video exits:   149 trades  win  36%  avg -0.030R  t  -0.2  total     -4.4R  | 1st half +0.140 2nd half -0.197 | markets + 0/1
+   B usual exits:   110 trades  win  35%  avg +0.032R  t  +0.2  total     +3.5R  | 1st half +0.112 2nd half -0.047 | markets + 1/1
+   coin (random side, same entry/stop/exit bar): +0.041R | median spread 0.04R | median bars held nan | 2000-07 -> 2026-08
+   best market (A): USDCAD -0.030R on 149; worst: USDCAD -0.030R
+
+== 21b same, only zones with a fair value gap (video trick)  [M15]
+   A video exits:   987 trades  win  10%  avg -0.697R  t -22.1  total   -688.2R  | 1st half -0.663 2nd half -0.731 | markets + 0/1
+   B usual exits:   674 trades  win  19%  avg -0.432R  t  -9.5  total   -291.5R  | 1st half -0.363 2nd half -0.502 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.672R | median spread 0.73R | median bars held nan | 2022-11 -> 2026-11
+   best market (A): USDCAD -0.697R on 987; worst: USDCAD -0.697R
+
+== 21b same, only zones with a fair value gap (video trick)  [H1]
+   A video exits:   907 trades  win  22%  avg -0.271R  t  -5.3  total   -245.4R  | 1st half -0.302 2nd half -0.239 | markets + 0/1
+   B usual exits:   592 trades  win  28%  avg -0.166R  t  -3.0  total    -98.4R  | 1st half -0.188 2nd half -0.144 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.246R | median spread 0.24R | median bars held nan | 2010-10 -> 2026-11
+   best market (A): USDCAD -0.271R on 907; worst: USDCAD -0.271R
+
+== 21b same, only zones with a fair value gap (video trick)  [H4]
+   A video exits:   402 trades  win  23%  avg -0.252R  t  -3.4  total   -101.1R  | 1st half -0.324 2nd half -0.179 | markets + 0/1
+   B usual exits:   270 trades  win  25%  avg -0.259R  t  -3.3  total    -69.8R  | 1st half -0.213 2nd half -0.304 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.049R | median spread 0.12R | median bars held nan | 1999-03 -> 2026-11
+   best market (A): USDCAD -0.252R on 402; worst: USDCAD -0.252R
+
+== 21b same, only zones with a fair value gap (video trick)  [D1]
+   A video exits:    66 trades  win  26%  avg -0.142R  t  -0.7  total     -9.4R  | 1st half -0.111 2nd half -0.173 | markets + 0/1
+   B usual exits:    46 trades  win  28%  avg -0.183R  t  -0.9  total     -8.4R  | 1st half +0.294 2nd half -0.661 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): +0.093R | median spread 0.05R | median bars held nan | 2000-09 -> 2026-08
+   best market (A): USDCAD -0.142R on 66; worst: USDCAD -0.142R
+
+== 22 WICK sentiment (long lower wick -> up)  [M15]
+   A video exits:  6672 trades  win  18%  avg -0.480R  t -34.3  total  -3201.2R  | 1st half -0.426 2nd half -0.534 | markets + 0/1
+   B usual exits:  3329 trades  win  18%  avg -0.477R  t -23.9  total  -1586.4R  | 1st half -0.449 2nd half -0.504 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.446R | median spread 0.41R | median bars held 2 | 2022-11 -> 2026-11
+   best market (A): USDCAD -0.480R on 6672; worst: USDCAD -0.480R
+
+== 22 WICK sentiment (long lower wick -> up)  [H1]
+   A video exits:  6051 trades  win  28%  avg -0.177R  t -10.2  total  -1073.9R  | 1st half -0.183 2nd half -0.172 | markets + 0/1
+   B usual exits:  2908 trades  win  28%  avg -0.164R  t  -6.5  total   -477.0R  | 1st half -0.176 2nd half -0.152 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.162R | median spread 0.15R | median bars held 6 | 2010-10 -> 2026-11
+   best market (A): USDCAD -0.177R on 6051; worst: USDCAD -0.177R
+
+== 22 WICK sentiment (long lower wick -> up)  [H4]
+   A video exits:  2673 trades  win  31%  avg -0.097R  t  -3.6  total   -258.2R  | 1st half -0.086 2nd half -0.107 | markets + 0/1
+   B usual exits:  1315 trades  win  30%  avg -0.107R  t  -2.8  total   -140.2R  | 1st half -0.114 2nd half -0.099 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.083R | median spread 0.07R | median bars held 7 | 1999-01 -> 2026-11
+   best market (A): USDCAD -0.097R on 2673; worst: USDCAD -0.097R
+
+== 22 WICK sentiment (long lower wick -> up)  [D1]
+   A video exits:   443 trades  win  30%  avg -0.137R  t  -2.1  total    -60.5R  | 1st half -0.094 2nd half -0.178 | markets + 0/1
+   B usual exits:   223 trades  win  29%  avg -0.175R  t  -1.9  total    -39.0R  | 1st half -0.143 2nd half -0.207 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.083R | median spread 0.03R | median bars held 7 | 1999-02 -> 2026-11
+   best market (A): USDCAD -0.137R on 443; worst: USDCAD -0.137R
+
+== 23a FIB GOLDEN ZONE (fractals 10, limit 0.382, stop below 0.618)  [H1]
+   A video exits:  1981 trades  win  26%  avg -0.281R  t  -9.7  total   -557.0R  | 1st half -0.287 2nd half -0.275 | markets + 0/1
+   B usual exits:  1341 trades  win  29%  avg -0.147R  t  -4.0  total   -196.7R  | 1st half -0.131 2nd half -0.163 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.255R | median spread 0.16R | median bars held nan | 2010-10 -> 2026-11
+   best market (A): USDCAD -0.281R on 1981; worst: USDCAD -0.281R
+
+== 23a FIB GOLDEN ZONE (fractals 10, limit 0.382, stop below 0.618)  [H4]
+   A video exits:   907 trades  win  27%  avg -0.242R  t  -5.5  total   -219.2R  | 1st half -0.192 2nd half -0.291 | markets + 0/1
+   B usual exits:   622 trades  win  29%  avg -0.133R  t  -2.4  total    -82.5R  | 1st half -0.021 2nd half -0.244 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.191R | median spread 0.08R | median bars held nan | 1999-01 -> 2026-11
+   best market (A): USDCAD -0.242R on 907; worst: USDCAD -0.242R
+
+== 23b same + 200 EMA confluence  [H1]
+   A video exits:  1404 trades  win  28%  avg -0.246R  t  -7.3  total   -345.2R  | 1st half -0.267 2nd half -0.225 | markets + 0/1
+   B usual exits:  1404 trades  win  29%  avg -0.147R  t  -4.1  total   -206.2R  | 1st half -0.136 2nd half -0.157 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.226R | median spread 0.14R | median bars held nan | 2010-10 -> 2026-11
+   best market (A): USDCAD -0.246R on 1404; worst: USDCAD -0.246R
+
+== 23b same + 200 EMA confluence  [H4]
+   A video exits:   639 trades  win  28%  avg -0.240R  t  -4.7  total   -153.4R  | 1st half -0.160 2nd half -0.320 | markets + 0/1
+   B usual exits:   639 trades  win  30%  avg -0.128R  t  -2.4  total    -81.8R  | 1st half -0.037 2nd half -0.219 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.173R | median spread 0.08R | median bars held nan | 1999-01 -> 2026-11
+   best market (A): USDCAD -0.240R on 639; worst: USDCAD -0.240R

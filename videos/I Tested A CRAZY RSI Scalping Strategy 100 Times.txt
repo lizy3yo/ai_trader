@@ -1,0 +1,127 @@
+# I Tested A CRAZY RSI Scalping Strategy 100 Times
+# duration 6.2 min
+
+[00:00] I tested a trading strategy 100 times and recorded all of the results.
+[00:04] I will also be showing you the exact indicators this strategy uses, the entry rules, and share
+[00:09] with you how this strategy did trading 100 times on real market data. Let's get into it, shall we?
+[00:14] For the charting platform, we'll be using Trading View. I'll leave a link in my description.
+[00:17] Once you get on Trading View, go to the Indicators tab. This strategy requires 4 indicators.
+[00:25] The first indicator we'll be using is the RSI or the Relative Strength Index.
+[00:29] The second indicator is going to be the BJ SuperScript. This one right here.
+[00:34] The third indicator is going to be the Chandelier Exit.
+[00:37] And the fourth and final indicator is going to be an Exponential Moving Average.
+[00:42] So now that we have the four indicators, we're going to need to change the settings a bit.
+[00:46] Let's change the settings for the Chandelier Exit first.
+[00:49] Sounds like a plan.
+[00:50] Make sure you're on the Style tab and uncheck all these boxes besides the Buy and Sell labels.
+[00:55] I'm going to change the position of the labels as well so we can see them just a little bit better.
+[00:59] Set the Buy Label to below and the Sell Label to above.
+[01:03] Next, go to the Inputs tab and change the ATR Period from 22 to 1.
+[01:08] Then change the ATR Multiplier from 3 to 2.3.
+[01:12] Next, let's change the settings to the BJ SuperScript indicator.
+[01:15] Go to the Style tab and uncheck every single box. Yes, every single box.
+[01:20] Then go to the Inputs tab, scroll all the way down to here,
+[01:24] and change the value from 5 to 6.
+[01:26] Then as a personal preference, I'm going to raise the Opacity a bit to our lines.
+[01:30] So we can just see them just a little bit better.
+[01:37] Then most importantly, let's change the settings to our RSI indicator.
+[01:41] Go to the Style tab and first I'm going to change the color of the RSI line
+[01:45] so we can see it just a little bit better.
+[01:46] Then uncheck all five of these lower boxes down here.
+[01:49] Next, go to the Inputs tab and change the RSI length from 14 to 25.
+[01:54] Then scroll down a bit and make sure the MA type is set to SMA
+[01:58] and change the MA length from 14 to 150.
+[02:02] Then finally, go to the settings of your EMA and make the length to 200.
+[02:06] I'm also going to change the color of mine to orange.
+[02:08] And just like that, we have our settings optimized.
+[02:11] So now that we have all of our top peak settings for these indicators,
+[02:14] let's go into the rules of when to enter a trade.
+[02:17] First, I want to address this question.
+[02:18] I get asked all the time in my comments and in my Discord.
+[02:21] How do you backtest trading strategies or make trading bots?
+[02:25] Well, usually you would need some type of coding knowledge to do this,
+[02:28] but I found this really cool website called Capitalize
+[02:30] where you can create or automate trading strategies
+[02:33] just by typing them out in plain English.
+[02:35] So what I mean by this is where normally you would need to type in
+[02:38] long lines of code like this, which can be insanely time consuming
+[02:42] and you need coding knowledge to do this
+[02:44] where with this website, you can just simply type it in.
+[02:46] For example, if you want to enter Apple on the one hour time frame
+[02:50] when the RSI crosses above 80 and you want to buy $1,000 worth,
+[02:53] you just simply type it out in plain English and it'll execute.
+[02:56] Pretty cool.
+[02:57] I'll leave a link in the description if you want to check it out
+[02:59] and it's absolutely free.
+[03:01] So why not?
+[03:01] Back to the strategy.
+[03:02] The rules are simple.
+[03:04] First, you need a buy signal from the chandelier indicator like this.
+[03:07] Next, the superscript indicator must be colored in blue.
+[03:10] The RSI line, the blue line must be crossing above the moving average,
+[03:15] the yellow line.
+[03:15] Then finally, price must be above the 200 exponential moving average.
+[03:19] This will ensure we're only trading in a market that is in an uptrend.
+[03:22] If every single one of these rules are met, we enter a trade.
+[03:25] So we would enter right here.
+[03:27] Set your stop loss at a recent swing low.
+[03:29] Now for this next part, listen very carefully.
+[03:32] This is unlike any other strategy I've showcased,
+[03:35] but I felt we should get a little bit more advanced
+[03:37] since this is a full length video and not just a one minute short.
+[03:40] It involves our risk management and our take profit system.
+[03:43] That risk management stuff you wrote for me is killer.
+[03:46] We are going to have four take profit targets.
+[03:48] Yes, four.
+[03:50] At each of the take profit targets,
+[03:51] you are going to sell a fourth of your original position size.
+[03:54] The profit targets will be set at 1 to 1, 1.5 to 1, 2 to 1, and 3 to 1 risk to reward ratios.
+[04:01] So for example, if our position size is $1,000 to start with,
+[04:05] our first profit target is going to be set to 1 to 1.
+[04:07] So if price ever reaches that point, we'll sell $250 worth of our shares.
+[04:12] Then raise our take profit to 1.5 to 1 risk to reward ratio.
+[04:16] Wait for price to reach that target, sell another $250 worth of shares, and so on.
+[04:21] How about we do a live example?
+[04:22] So first we make sure the rules are met.
+[04:24] We have a buy symbol.
+[04:25] The superscript line is colored in blue
+[04:27] and the RSI line is going above the moving average.
+[04:29] Also, we make sure the price is above the 200 EMA.
+[04:32] We then enter a trade.
+[04:33] We set our stop loss at the recent swing low
+[04:36] and set our take profit mark at a 1 to 1 profit ratio.
+[04:39] We then wait to see what price does.
+[04:41] Price ends up reaching our first target.
+[04:43] So we sell 25% of our shares.
+[04:45] We then raise the target to a 1.5 to 1 profit ratio.
+[04:49] We wait.
+[04:49] Then price ends up reaching that target yet again.
+[04:52] So we sell another 25% of our shares.
+[04:54] So by now, we have sold half of our shares.
+[04:57] We then raise our take profit to a 2 to 1 risk to reward ratio.
+[05:00] See what price does?
+[05:01] It hits our take profit yet again.
+[05:03] So we sell another 25% of our shares and you guessed it.
+[05:09] We raise our final take profit to a 3 to 1 risk to reward ratio.
+[05:13] Price hits our final take profit.
+[05:15] We sell the rest of our shares and make a clean and easy profit.
+[05:18] If you wanted to do a short trade, the opposite rules apply.
+[05:21] Wait for a sell signal, a red colored superscript line.
+[05:24] You want the RSI line going below the moving average
+[05:27] and the 200 EMA must be above the price.
+[05:29] Set your stop loss at a recent swing high
+[05:32] and then set your first take profit to a 1 to 1 risk to reward ratio
+[05:35] and move your take profit down after every target is hit,
+[05:38] just like we did before.
+[05:39] If you're interested in the back test results,
+[05:41] where I tested this strategy with 100 trades on the real market,
+[05:44] I'll leave all those results in my Discord.
+[05:47] This is including the time frame it was tested on,
+[05:49] the win rate, how many winning trades it had,
+[05:51] how many losing trades it had,
+[05:52] and the total profit the strategy made.
+[05:54] And as a quick spoiler, it did pretty good.
+[05:56] Also, I just tested the MACD on 100 different trades
+[06:00] and the results were pretty interesting to say the least.
+[06:03] So if you use the MACD, you have to watch this video.
+[06:06] Thanks for watching and I'll see you guys next time.

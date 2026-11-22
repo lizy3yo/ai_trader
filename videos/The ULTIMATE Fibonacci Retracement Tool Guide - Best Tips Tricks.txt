@@ -1,0 +1,209 @@
+# The ULTIMATE Fibonacci Retracement Tool Guide - Best Tips Tricks
+# duration 12.3 min
+
+[00:00] The Fibonacci sequence, seen in many forms of nature all around the world.
+[00:05] Flower petals, shells, galaxies, hurricanes, and even faces.
+[00:10] So it's seen all around in nature, but can we use it in trading to help predict markets?
+[00:15] The Fibonacci sequence starts like this.
+[00:18] Each number is the sum of the two numbers before that.
+[00:21] It's a simple pattern, but it appears to be a kind of built-in numbering system in
+[00:26] nature.
+[00:27] So one of the reasons why charts look like this, creating higher highs and higher lows.
+[00:33] So can we use this tool to help find a specific spot where a pullback has a high chance of
+[00:38] bouncing off and creating a new higher high?
+[00:41] Yes.
+[00:42] And I'm going to tell you exactly how to use the Fibonacci retracement tool the right
+[00:46] way, what a common mistake people make while using it, and show you how to exit your trades
+[00:51] correctly so you can get the most profit as possible.
+[00:54] Let's get straight to it.
+[00:58] So what are Fibonacci retracements?
+[01:00] They are key levels from the Fibonacci retracement tool that can help you find the reversal
+[01:05] of a pullback.
+[01:06] Let me show you a great example of when to use these levels.
+[01:10] A lot of traders like to wait and trade off a pullback.
+[01:13] Considering one, it's usually at a cheap and great price, and two, it's usually
+[01:18] a place where change in price will happen.
+[01:21] This is usually how a normal trade would go.
+[01:23] You see an uptrend, you also notice there's a key level acting as both a support and resistance.
+[01:29] So you now know if the price does end up making a pullback at that level, there's a great
+[01:34] chance of it bouncing off and creating a new higher high, making this spot a great level
+[01:39] to buy if it shows confirmation.
+[01:41] But what if you were in a position like this, where the price went up and made a pullback,
+[01:46] but there weren't any previous key levels of support or resistance?
+[01:50] How do you know where the key levels are for a reversal to happen?
+[01:54] The answer?
+[01:55] The Fibonacci retracement tool.
+[01:56] If we plot these levels, you can see the price respected them, and actually use these levels
+[02:01] as a key support.
+[02:03] Another great example of the Fibonacci's magic is the S&P 500.
+[02:07] If we go back when Corona hit, you can see the Fibonacci tool predicted the exact bottom
+[02:12] for the crash.
+[02:13] Let's go over the best settings for this tool.
+[02:16] To do that, get on TradingView, if you don't have it, I'll leave a link in the description.
+[02:20] Next, click on this icon right here.
+[02:23] Make sure it's on the Fibonacci retracement.
+[02:26] Just place it anywhere on the chart and click the settings icon.
+[02:29] What we want to do is uncheck 0.382 and then uncheck all the other boxes after 1.
+[02:35] Next, uncheck the background.
+[02:37] I know the colors are fancy and cool, but this mostly just makes your chart messy.
+[02:42] Then uncheck prices and change the levels from values to percents.
+[02:47] Also change your labels from left to right.
+[02:49] These are the settings that I've found work best for me, and it makes it really clean
+[02:53] on the chart.
+[02:54] So now that we have the correct settings, let's move on to how to use the tool correctly.
+[02:59] First things first, we need to find a clear trend.
+[03:01] In this example, you can see a clear trend with a swing high and a swing low.
+[03:06] The next step is to drag your Fibonacci retracement tool from the swing low to the
+[03:11] swing high.
+[03:12] One common mistake that I see a lot of traders making is that they drag from the candle's
+[03:16] body rather than the candle's wick.
+[03:19] The price didn't stop here.
+[03:21] Sure might have ended up here, but this was not the highest it went.
+[03:24] So when making your Fibonacci levels, make sure you're going all the way to the wick.
+[03:29] So once you have dragged your Fibonacci retracement tool from the swing low to the swing high,
+[03:34] it's time to understand how to read these levels.
+[03:36] So with my specific settings, you're going to have 6 levels.
+[03:40] The 0% level is basically your starting point.
+[03:43] The other 5 levels are your pullback levels, meaning that if price hits one of these levels
+[03:47] and respects it and starts reversing, it's very likely that it'll go up to the next
+[03:52] highest level or even higher.
+[03:54] The most common levels you'll see this happen with are these three levels, 23.60,
+[04:00] 50, and 61.80.
+[04:02] A lot of traders will call this area the golden zone.
+[04:06] This tool will also tell us what is considered a pullback.
+[04:09] If the price bounces off any of these lines, it's considered a pullback, meaning there's
+[04:14] a chance for it to bounce off and go to the next level.
+[04:17] If the price breaks below the 100 line, it'll likely try to come back and fall, starting
+[04:22] a downtrend.
+[04:23] To be clear, anything above the 100 line is a pullback.
+[04:27] Anything below the 100 line is not a pullback and is a downtrend.
+[04:31] So it's important to note, if the price ever goes below your 100 line, it's pretty
+[04:36] likely it'll fall a lot more after that.
+[04:39] You should also understand that you need to treat these levels just as you would for
+[04:43] support and resistance.
+[04:44] They are not solid lines, they are areas.
+[04:48] Meaning the price is not always going to respect the exact level where the line is.
+[04:52] Just because the price falls below a line doesn't necessarily mean it has broken
+[04:57] that area.
+[04:58] It could still reverse from this point.
+[05:00] So I guess what I'm trying to say is don't treat these levels as an exact measurement.
+[05:05] You should just be treating them as a guide.
+[05:07] How do you know which level the price will reverse at?
+[05:10] Well, how about I show you an example.
+[05:12] So here we found a clear trend upwards.
+[05:14] We identified the swing low and the swing high of the trend.
+[05:18] Next we select our Fibonacci retracement tool and we drag from the swing low's wick
+[05:23] to the swing high's wick.
+[05:24] Next we see what price does.
+[05:26] We see the price retested the 0% level, but just as I said before, just because price
+[05:32] breaks through a level doesn't necessarily mean it's certain.
+[05:35] So as you can see, it tested a level and got rejected.
+[05:38] It ended up doing that two more times, telling us that it really wanted to go above this level.
+[05:44] Next we see it come down to the 23.60 level.
+[05:48] And look how much it's respecting this line.
+[05:50] Once I see this candle right here, I'm probably entering the trade.
+[05:54] Because I can be pretty certain the price will go up from here as a pullback.
+[05:59] Or at least go to the 0% level.
+[06:01] It's also very important to get confirmation.
+[06:04] Just because price is respecting a line doesn't necessarily mean it's going to go up.
+[06:08] So once you get the respect, make sure you have some candles going upwards to confirm
+[06:12] that respect.
+[06:13] So after I see some confirmation, I enter the trade and set my stop loss right below the
+[06:18] 23.60 line.
+[06:20] And then I'm going to sell half my shares at the 0% line.
+[06:24] Let's see what the price does.
+[06:25] It turns out we were right and the price went up to the 0% line, giving us a nice
+[06:30] little profit.
+[06:31] So we sell half our shares, so we guarantee that profit.
+[06:35] But we are not done.
+[06:37] As I said before, price has tried breaking through this line multiple times, telling
+[06:41] us it really wanted to go up from here.
+[06:44] So that's why we're keeping half our shares in the game.
+[06:47] We see that price breaks through this level and comes back down and respects it.
+[06:52] This right here is like seeing gold on your screen.
+[06:55] The price broke through, made a slight pullback, and respected the highest level.
+[07:00] Meaning it's about to make a big move upward.
+[07:03] After I see a bit of confirmation, I raise my stop loss right below the 0% level, then
+[07:08] look what happens.
+[07:09] The price skyrockets.
+[07:11] So as a quick overview, let's go over some key moments of this trade.
+[07:15] There were multiple times price tried breaking through the 0% line, but we never entered
+[07:20] at these points because there was never any confirmation of it going up.
+[07:24] Another key point is when the price went down to the 23.60 level, we only entered after
+[07:30] seeing the price respected this line, and gave us confirmation it was going up.
+[07:35] Just because price hits a line, doesn't mean it'll respect it.
+[07:39] You should always be looking for confirmation.
+[07:41] It's a very important concept to understand when using the Fibonacci retracement tool.
+[07:46] Here's another great example that'll help you understand the Fibonacci's so much
+[07:50] better.
+[07:51] We found a clear trend upwards.
+[07:53] We identified the swing low and the swing high.
+[07:55] We made sure to put our levels all the way to the wicks, then we wait and see what price
+[08:00] does.
+[08:01] We see that price slightly respects this level by one candle resisting it, but probably not
+[08:05] enough information to enter the trade yet.
+[08:08] Then the price tries to break through the 0 line, and then comes and reverses back to
+[08:13] the 23.60 line.
+[08:15] We then see a candle appear, not even thinking about respecting this line at all, breaking
+[08:20] right through it.
+[08:21] This right here might be a good spot to enter short, but you probably need a bit more confirmation,
+[08:27] so we wait.
+[08:28] We see it kind of bounce off the 50 line, and then hits it again going right through it.
+[08:33] Then the price consolidates in this area, not knowing what it wants to do.
+[08:38] Whenever a price consolidates like this, price can go in either direction.
+[08:42] The market doesn't know what it wants to do, and it's usually a pretty risky spot,
+[08:46] so it's usually not a good time to enter a trade at this moment.
+[08:49] It ends up breaking upwards, going all the way to the 23.60 line again, but then gets rejected.
+[08:56] After seeing this confirmation candle, this would be a pretty nice place to enter a short
+[09:00] trade, considering the price is respecting this resistance, and last time this happened,
+[09:06] it went down to the 61.80 line.
+[09:08] We see price goes back down to where it did before, and does another one of those reversals,
+[09:14] going back to the 23.60 line and respecting it another time.
+[09:19] So if you missed going in the time before this, this is an absolute great time to enter
+[09:23] a short trade as well.
+[09:25] So now that we are for sure in the trade now, I should also mention that you should be selling
+[09:29] a percentage of your trade for each level that gets hit.
+[09:33] The important rule is get the profit confirmation.
+[09:36] It's a very important rule, and it's critical to become a profitable trader.
+[09:40] So what does price do?
+[09:41] It drops back down to the 50% line.
+[09:44] It sort of respects it, but it's still kind of unsure.
+[09:47] We still sell around 25% of our shares at this level, for guaranteed profit.
+[09:52] Next, we see a monster of a candle break through the 61.80 line.
+[09:57] The next couple of candles start respecting this line.
+[10:00] We sell another 25% of our original entry, and we see what price does.
+[10:05] It goes up breaking through the 61.80 line, and doesn't quite make it to the 50 line.
+[10:10] After losing momentum, it drops back down to the 78.60 line.
+[10:15] So we now know the 78.60 line is a pretty strong support, considering the price keeps
+[10:21] stopping right around here.
+[10:23] So we know if the price ever breaks through this point, it's going to drop hard.
+[10:28] And look what happens.
+[10:29] Price breaks through it, making it go all the way down below the 100 level.
+[10:33] We sell another 25% of our original entry, and keep the last of the money in the trade
+[10:39] for a high return gain.
+[10:41] We've now made a really good profit, and all of that profit is confirmed.
+[10:45] And we are even still in the trade.
+[10:47] And look what happens.
+[10:48] The price breaks through, comes back up to the 100 level, starts resisting.
+[10:53] This right here is that gold moment I was talking about before.
+[10:57] After seeing this, we have a pretty good idea the price will drop a lot.
+[11:01] And look what happens.
+[11:03] Price drops.
+[11:04] Another key tip that'll help you guys out so much, is if you ever find a Fibonacci
+[11:08] level, where it matches up with a key level of support, like this example, the white line
+[11:13] was placed here, because it was a key support level on the daily time frame.
+[11:17] Then we have the green 50% line from the Fibonacci retracement tool, right under the
+[11:22] strong daily support.
+[11:23] This means that this level right here, is very likely to be a strong support or resistance.
+[11:29] And as you can see, the price did exactly that, and treated this area as a strong
+[11:34] support.
+[11:35] So some key takeaways.
+[11:36] You should be treating your Fibonacci levels as areas, not solid lines.
+[11:41] Always wait for confirmation before entering a trade.
+[11:44] Sell percentages of your position for every level that is hit.
+[11:48] If you find an area with a strong daily support and a Fibonacci level, there's a great chance
+[11:53] price will respect that level.
+[11:55] If you want to use the Fibonacci retracement tool to grow a small sized stock account,
+[11:59] watch this video, because I go over the best ways to grow a stock account with a
+[12:03] small balance efficiently as possible.
+[12:06] Thanks for watching, and I'll see you guys next time.

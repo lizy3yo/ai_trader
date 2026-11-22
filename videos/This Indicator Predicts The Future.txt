@@ -1,0 +1,103 @@
+# This Indicator Predicts The Future
+# duration 5.4 min
+
+[00:00] This indicator predicts the exact future of the chart, and it's fucking amazing.
+[00:05] One day I was looking through the public library of indicators on Tradingview for fun.
+[00:09] Yeah, I searched Trading indicators for fun.
+[00:11] I have no life, guys.
+[00:12] But while I was doing this, I stumbled upon an indicator that claimed it could predict
+[00:17] the exact future of the chart.
+[00:19] Just as you are, I was intrigued.
+[00:20] So I added the indicator to my chart and saw it added a projection line to what it thought
+[00:25] the price will do next.
+[00:27] When I first saw this, I laughed to myself thinking, wow, what an indicator.
+[00:31] It can put a little line on my chart.
+[00:34] But then a couple hours passed and I looked back at my chart and I saw the price followed
+[00:38] the exact movement of the projection line.
+[00:41] I mean, the line was literally spot on to its prediction, guys.
+[00:44] I was instantly amazed.
+[00:46] So I tested it and cooked up a beautiful strategy using this indicator.
+[00:51] And let me tell you, it works amazing.
+[00:53] And that's exactly why I'm making this video, to share it with you.
+[00:56] Oh, I know.
+[00:58] I'm amazing.
+[00:59] Let's get straight to it.
+[01:00] First things first.
+[01:01] You need to get trading view.
+[01:02] If you don't yet have it, I'll leave a link in my description, go to the indicators
+[01:05] tab and type in the next pivot.
+[01:08] Once you do this, the indicator will be added to your chart and you will see two lines,
+[01:13] the white line, which is the projection line of the exact price action and the green
+[01:17] line, which is the projection of the general price movement.
+[01:20] But in order for this indicator to be successful, you have to add a little bit more to this
+[01:25] strategy, which I'll cover in a bit.
+[01:27] Now I'm sure you're wondering how this indicator works.
+[01:30] Well, if you go to the settings, there will be a setting called correlated length.
+[01:34] This number is how many candles the indicator will calculate.
+[01:38] So it'll look at the past 20 candles and go through the entire chart history and then
+[01:43] try to find another pattern that closely resembles the one that is currently being
+[01:48] provided as what happens in the past is likely to happen in the future.
+[01:52] Once it finds it, it will then put the projection on your chart as you see now.
+[01:57] And as you can see, it works pretty damn well.
+[01:59] But as I said earlier, there's a little bit more to it.
+[02:03] Even though this indicator is amazing, you probably shouldn't use it by itself as just
+[02:07] because it happens in the past doesn't mean it will happen in the future.
+[02:11] So we have to add a little bit more to the strategy so it raises the success of
+[02:16] this indicator.
+[02:17] Go back to the indicators tab and type in SSL hybrid.
+[02:20] Make sure you add this one right here.
+[02:23] Go to the settings of the indicator and change the SSL one baseline length to 200.
+[02:28] Then change the baseline type to McGinley.
+[02:30] The McGinley baseline is just a moving average that was designed to track the market better
+[02:35] than your typical normal moving average.
+[02:37] Next click the styles tab.
+[02:39] You're going to want to uncheck all these boxes besides the MA color and the bar color.
+[02:44] Next go back to the indicators tab and add an indicator called the volume oscillator.
+[02:48] Add this one by trading view.
+[02:50] Go to the settings and I like to change the colors of these lines so they're a little
+[02:54] bit more visible on my chart.
+[02:56] So those are all the indicators that we need.
+[02:59] Now let's go over the juicy strategy.
+[03:01] But first I'm going to show you these are my trade results using hankertrade.
+[03:09] As you can see, I have $100,000 deposit and I have profited nearly $28,000.
+[03:14] If you were looking for a broker to win more trades, I completely recommend clicking
+[03:19] the link in my description for hankertrade.
+[03:21] Sign up with them.
+[03:22] They're simply just a better broker than the others with lower commissions and fast
+[03:26] execution times, which results in you winning more trades.
+[03:30] They even just mitigated to their own in-house trading platform called at trader, which has
+[03:35] so many more benefits than MT5.
+[03:38] Go check them out.
+[03:39] If you use the link in my description, hankertrade will match whatever you first deposit.
+[03:43] Okay, so let's go over the strategy.
+[03:45] So for a long trade, you're going to want this exact configuration.
+[03:49] First you want the projection of the chart to be heading upwards.
+[03:52] Next you want both the bars and the MA baseline to both be blue.
+[03:57] If both of those are happening, finally, you want the volume oscillator to be above the
+[04:02] zero line.
+[04:03] If all these conditions are met, you can enter a trade.
+[04:06] You're going to set your stop loss right below the recent low and you're going to
+[04:09] set your take profit at a recent high.
+[04:12] And just like that, you have a winning trade, but there's a common problem using
+[04:17] this strategy.
+[04:18] Let me show you.
+[04:19] Here all the conditions are met.
+[04:20] The projection line is moving upwards, the bar and the MA line are blue, and the volume
+[04:25] oscillator is above the zero line.
+[04:27] So we set our take profit and stop loss.
+[04:29] But if we closely look at the projection line, it shows that it's going to hit our stop
+[04:33] loss before hitting our take profit.
+[04:36] So in this case, we do not enter the trade.
+[04:39] And good thing we didn't, because this would have been a losing trade.
+[04:42] Let's go over a short example.
+[04:44] First you want the projection line to be going downwards.
+[04:46] You then want both the bars and the MA line to be red.
+[04:50] And then finally, you still want the volume oscillator to be above the zero line.
+[04:55] If all these conditions are met, you're going to set your stop loss right above the
+[04:58] recent high and set your take profit at a recent low.
+[05:02] And again, just like that, you have some easy profit.
+[05:04] I think this indicator is absolutely amazing.
+[05:07] Try it out for yourself and let me know how it works for you on Instagram.
+[05:11] Next I'll show you exactly how to trade like banks.
+[05:14] This will open your eyes on how to trade correctly.
+[05:17] Thanks for watching and I'll see you guys next time.

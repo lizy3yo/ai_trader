@@ -1,0 +1,85 @@
+# How I Made 70536 Day Trading in 60 Days
+# duration 6.5 min
+
+[00:00] So if you saw the title saw the thumbnail and you probably thought what strategy is he talking about?
+[00:05] It's this this right here. I gotta explain it more
+[00:09] Don't I this strategy includes five steps in order for it to work it involves the strategy itself the entry where to set your
+[00:16] Stop-loss and of course where to say you're pretty take profit so you can make all that money, baby
+[00:21] I'm gonna share with you these five steps and also go over a live trade example that I took earlier
+[00:27] So you can follow along and use this strategy yourself sounds like a pretty good deal, right?
+[00:32] Did I also mention I'm doing all of this for absolutely free? Yeah, I know I'm pretty awesome. Let's dive straight into it
+[00:39] I'll be using trading view for the charting platform for this example. If you don't yet have it
+[00:43] I'll leave a link in the description before we get into the secret steps
+[00:46] We have to make sure we're using the optimal timeframe now
+[00:49] I like to day trade with this strategy
+[00:51] So I use the five minute time frame to start off once you have selected the correct time frame
+[00:57] We can now move to our secret steps step one is where the magic happens now
+[01:01] You're gonna mark the low and the high of the chart in order to mark our
+[01:06] Liquidity zone. I don't know why I made that sound so cool
+[01:10] They're just liquidity zones moving on so make sure your liquidity zones are marked like this
+[01:15] It's not that hard once you have done that we can move to step two step two is to mark from 9 30 a.m
+[01:21] Which is market open to 11 a.m. Eastern Standard Time. This step is very important
+[01:27] If you don't listen to this step a random goldfish somewhere will die immediately
+[01:33] I'm just kidding the goldfish will be fine
+[01:35] But this step is very important for the success of the strategy
+[01:39] We are marking these time periods because this is the only time we can execute a trade if a trade opportunity
+[01:46] Happens outside of this zone. We do not enter into that specific trade
+[01:51] We only enter if it happens in this key zone
+[01:54] So go to your chart and put two vertical lines
+[01:57] So you know where you can start looking for a trade moving on to step number three next
+[02:01] We want price to break one of these liquidity zones
+[02:04] It can happen in either direction if it happens upwards
+[02:07] We will be looking for a short if it happens downwards
+[02:10] We will be looking for a long in this instance the price went downwards and broke our lower liquidity zone
+[02:16] Which is exactly what we are looking for that's step three complete step four is one of the most crucial because it involves the
+[02:24] Entry which is arguably the most important part this step if done incorrectly will completely ruin the strategy
+[02:30] So we have to make sure we're doing it. Correct. This is how you do it. But first, how would you like to double your money?
+[02:39] Yes, you heard him right you can double your money. How do I do that?
+[02:43] Well, there's a forex broker out there that I personally use and their name is hanker trade
+[02:48] If you use the link in my description and it's your first time depositing
+[02:51] They will match whatever you first deposit. So say if you first deposit
+[02:56] $69 they will match that and give you
+[02:59] $69 that's pretty cool
+[03:01] If you need a new forex broker and want that deposit bonus use the link in my description
+[03:05] All right, let's move back to step four. So we have our liquidity zones
+[03:09] We have our time zone where the trade has to be executed and finally we just got a liquidity break once this happens
+[03:16] We have to move to a smaller time frame like the one minute so we can get a sniper entry from this move
+[03:22] Go to the one minute time frame
+[03:24] Next we need to mark the pivot point of where price needs to break in order for us to consider a reversal is happening
+[03:31] Our swing point on the chart is right here, which is the previous lower high
+[03:35] This is the point price needs to break in order for us to consider. There's a market structure shift occurring
+[03:41] So for example, if price did this and doesn't break this point
+[03:45] We do not consider this a trade entry
+[03:48] We only consider an entry if price breaks this point just like this
+[03:52] So let's go back to the chart and see what price ends up doing price starts to move upwards and bang
+[03:58] It crosses our pivot point
+[04:00] So we now know the chart has shifted structure and is starting to become more bullish also keep in mind
+[04:09] It's doing all of this in our time zone required
+[04:12] The last part of step four is that there needs to be a fair value gap on the chart a fair value gap is simply
+[04:18] A fast move created by a big candle creating a gap between the two candles before and after you can mark it by putting
+[04:25] A level at the top of the first candle and a level at the bottom of the second candle
+[04:31] This will give you a gap area where price has to come back to in order for us to enter the trade
+[04:37] So let's go back to our chart and mark the fair value gap that price needs to come back down to we mark the candle
+[04:43] Before the big move in the candle after the big move
+[04:46] Remember price needs to create a fair value gap for us to even consider this trade one is not created
+[04:52] We do not enter it is now time for the part. You've all been waiting for the final step step five
+[04:59] Our final step involves setting our entry stop-loss and take profit
+[05:03] You're gonna set a limit order exactly in the center of the fair value gap
+[05:08] If you want to be safer and make sure you're always in the trade
+[05:11] You can set your entry at the top of the fair value gap
+[05:14] It's really up to you
+[05:15] But I like to place mine in the middle because price usually comes down here anyways
+[05:20] And I like to place mine here so I can get a better risk reward ratio for your stop-loss
+[05:25] You're gonna set it right below the low of the fair value gap candle
+[05:29] Or if you want to be a tad bit safer, you can set it below the low of the entire move
+[05:34] But again, I place mine at the low of the candle so I get a better risk reward ratio
+[05:39] It's all about that risk reward, baby
+[05:41] Then finally you're gonna set your take profit at the high that we marked at the very beginning of the video
+[05:47] So now we're all set up and we have everything laid out and we're ready to go
+[05:52] All you have to do is let price do its thing price comes back down to our limit order
+[05:56] So we now get entered into the trade automatically
+[05:59] Then it starts to consolidate a little bit and shoots right back up to our perfect take profit and we get a glorious winning trade
+[06:06] I love this strategy. It's treated me really nicely and overall it's a pretty easy strategy to follow
+[06:13] I'll be leaving the five-step strategy checklist in my description
+[06:17] If you want to use it to follow along for your own personal trades, you can download it for absolutely free if you want to try
+[06:23] Out the strategy share with me how it works for you on Instagram, and I'll see you guys next time

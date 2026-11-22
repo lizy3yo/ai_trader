@@ -1,0 +1,72 @@
+ROUND 24 - Trading Lab videos, exact rules (A = video exits, B = usual exits: 1.5 ATR stop, 2R, EMA200 direction).
+Real spread + swap, stop-first, exits at the next open after a close signal.
+
+== 24 LW DONCHIAN 96 + LWTI + volume, 2R  [M5]
+   A video exits:  5493 trades  win  27%  avg -0.206R  t -11.4  total  -1130.4R  | 1st half -0.210 2nd half -0.201 | markets + 2/11
+   B usual exits:  5350 trades  win  18%  avg -0.459R  t -28.7  total  -2456.6R  | 1st half -0.446 2nd half -0.473 | markets + 0/11
+   coin (random side, same entry/stop/exit bar): -0.183R | median spread 0.13R | median bars held 43 | 2023-04 -> 2026-11
+   best market (A): GOLD +0.128R on 496; worst: NZDUSD -0.395R
+
+== 24 LW DONCHIAN 96 + LWTI + volume, 2R  [M15]
+   A video exits:  5735 trades  win  30%  avg -0.110R  t  -6.1  total   -632.6R  | 1st half -0.106 2nd half -0.115 | markets + 2/11
+   B usual exits:  5624 trades  win  26%  avg -0.230R  t -13.1  total  -1292.8R  | 1st half -0.227 2nd half -0.232 | markets + 0/11
+   coin (random side, same entry/stop/exit bar): -0.099R | median spread 0.06R | median bars held 53 | 2022-08 -> 2026-11
+   best market (A): US100Cash +0.049R on 586; worst: NZDUSD -0.287R
+
+== 25 BNF 20% below the 25-bar average + RSI<30 + MACD turn  [D1]
+   A video exits:    13 trades  win  54%  avg +0.282R  t  +0.5  total     +3.7R  | 1st half +1.145 2nd half -0.458 | markets + 3/3
+   B usual exits:     3 trades  win  67%  avg +0.883R  t  +0.9  total     +2.6R  | 1st half +1.902 2nd half +0.373 | markets + 1/1
+   coin (random side, same entry/stop/exit bar): +0.306R | median spread 0.01R | median bars held 6 | 2013-07 -> 2026-02
+
+== 25 BNF 20% below the 25-bar average + RSI<30 + MACD turn  [H4]
+   A video exits:     9 trades  win  44%  avg -0.192R  t  -0.6  total     -1.7R  | 1st half -0.213 2nd half -0.175 | markets + 0/1
+   B usual exits: 1 trades
+   coin (random side, same entry/stop/exit bar): -0.032R | median spread 0.01R | median bars held 19 | 2013-07 -> 2022-11
+
+== 26 NY 09:30-11:00 PDH/PDL sweep + MSS + FVG centre (M5)  [M5]
+   A video exits:   217 trades  win  16%  avg -0.543R  t  -6.7  total   -117.8R  | 1st half -0.441 2nd half -0.643 | markets + 0/11
+   B usual exits:    45 trades  win  20%  avg -0.408R  t  -2.3  total    -18.3R  | 1st half -0.234 2nd half -0.574 | markets + 3/11
+   coin (random side, same entry/stop/exit bar): -0.325R | median spread 0.27R | median bars held nan | 2023-06 -> 2026-11
+   best market (A): GBPUSD -0.052R on 21; worst: USDCAD -0.928R
+
+== 28 SMOOTHED HEIKIN ASHI flip + pullback + candle, half 1.5R, rest on flip  [M15]
+   A video exits: 36770 trades  win  21%  avg -0.438R  t -67.5  total -16095.3R  | 1st half -0.439 2nd half -0.436 | markets + 0/11
+   B usual exits: 19037 trades  win  23%  avg -0.337R  t -36.8  total  -6417.4R  | 1st half -0.330 2nd half -0.344 | markets + 0/11
+   coin (random side, same entry/stop/exit bar): -0.420R | median spread 0.36R | median bars held 1 | 2022-08 -> 2026-11
+   best market (A): GOLD -0.100R on 3275; worst: NZDUSD -0.697R
+
+== 28 SMOOTHED HEIKIN ASHI flip + pullback + candle, half 1.5R, rest on flip  [H1]
+   A video exits: 31864 trades  win  28%  avg -0.273R  t -34.4  total  -8706.6R  | 1st half -0.282 2nd half -0.265 | markets + 0/11
+   B usual exits: 16408 trades  win  28%  avg -0.169R  t -16.0  total  -2778.9R  | 1st half -0.164 2nd half -0.175 | markets + 0/11
+   coin (random side, same entry/stop/exit bar): -0.255R | median spread 0.20R | median bars held 2 | 2001-09 -> 2026-11
+   best market (A): GOLD -0.117R on 2710; worst: USDCHF -0.421R
+
+== 28 SMOOTHED HEIKIN ASHI flip + pullback + candle, half 1.5R, rest on flip  [H4]
+   A video exits: 12494 trades  win  33%  avg -0.147R  t -10.4  total  -1840.8R  | 1st half -0.162 2nd half -0.133 | markets + 0/11
+   B usual exits:  6472 trades  win  32%  avg -0.056R  t  -3.2  total   -362.8R  | 1st half -0.028 2nd half -0.084 | markets + 3/11
+   coin (random side, same entry/stop/exit bar): -0.134R | median spread 0.11R | median bars held 3 | 1999-01 -> 2026-11
+   best market (A): GOLD -0.056R on 782; worst: NZDUSD -0.284R
+
+== 28 SMOOTHED HEIKIN ASHI flip + pullback + candle, half 1.5R, rest on flip  [D1]
+   A video exits:  2294 trades  win  37%  avg -0.048R  t  -1.3  total   -110.7R  | 1st half -0.036 2nd half -0.060 | markets + 2/11
+   B usual exits:  1171 trades  win  34%  avg -0.058R  t  -1.4  total    -67.6R  | 1st half -0.017 2nd half -0.098 | markets + 4/11
+   coin (random side, same entry/stop/exit bar): -0.029R | median spread 0.04R | median bars held 2 | 1999-03 -> 2026-11
+   best market (A): BTCUSD +0.471R on 112; worst: GBPUSD -0.144R
+
+== 29 NEXT PIVOT projection + SSL McGinley 200 + volume osc.  [M15]
+   A video exits: 19052 trades  win  51%  avg -0.238R  t -36.5  total  -4529.6R  | 1st half -0.247 2nd half -0.228 | markets + 0/11
+   B usual exits: 16636 trades  win  23%  avg -0.308R  t -31.2  total  -5126.8R  | 1st half -0.310 2nd half -0.307 | markets + 0/11
+   coin (random side, same entry/stop/exit bar): -0.212R | median spread 0.14R | median bars held 4 | 2022-10 -> 2026-11
+   best market (A): GOLD -0.086R on 1744; worst: NZDUSD -0.385R
+
+== 29 NEXT PIVOT projection + SSL McGinley 200 + volume osc.  [H1]
+   A video exits: 20573 trades  win  55%  avg -0.164R  t -24.9  total  -3376.8R  | 1st half -0.168 2nd half -0.161 | markets + 0/11
+   B usual exits: 17659 trades  win  28%  avg -0.159R  t -15.6  total  -2806.0R  | 1st half -0.158 2nd half -0.160 | markets + 0/11
+   coin (random side, same entry/stop/exit bar): -0.125R | median spread 0.08R | median bars held 3 | 2011-07 -> 2026-11
+   best market (A): US500Cash -0.075R on 1371; worst: USDCHF -0.218R
+
+== 29 NEXT PIVOT projection + SSL McGinley 200 + volume osc.  [H4]
+   A video exits: 12640 trades  win  59%  avg -0.098R  t  -9.6  total  -1240.0R  | 1st half -0.113 2nd half -0.083 | markets + 0/11
+   B usual exits: 11249 trades  win  31%  avg -0.095R  t  -7.3  total  -1066.6R  | 1st half -0.114 2nd half -0.075 | markets + 2/11
+   coin (random side, same entry/stop/exit bar): -0.065R | median spread 0.03R | median bars held 4 | 2002-05 -> 2026-11
+   best market (A): US500Cash -0.047R on 515; worst: USDCHF -0.144R

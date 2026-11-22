@@ -1,0 +1,135 @@
+# Best Finviz Screener Settings Find Stocks Before They EXPLODE
+# duration 11.6 min
+
+[00:00] Let me paint you a picture. You just woke up, you brushed your teeth, got your coffee,
+[00:04] and now you're doing your morning stock preparation, spending hours scrolling through
+[00:08] tens if not hundreds of different stocks, trying to find that one gem that'll make you profitable
+[00:14] that morning. Have you ever wondered if there's a magical way to completely filter out thousands
+[00:19] of stocks so you can only see the ones that fit your exact requirements? Maybe you're only
+[00:24] looking for bounce plays, maybe you're looking for breakouts, maybe you're looking for gradual
+[00:28] gainers, sharp gainers, longs, shorts. Well, lucky for you, there is a way. And in this video,
+[00:34] I'm going to share with you my stock screener settings that I use every morning before I trade,
+[00:39] so I can filter out all the noise and only go through stocks that I'd be genuinely interested in.
+[00:45] This will save you tons of time, will give you a better watch list, and if you do it correctly,
+[00:50] this in itself will make you a more profitable trader. Well, let's not waste any time,
+[00:54] let's get straight into it. First things first, you're going to need a screener.
+[00:58] There are tons of different screeners out there, but some are better than the others. But for the
+[01:02] most part, they're all the same. If you don't have one yet, I'd definitely suggest getting one
+[01:07] if you're looking to get in-day trading seriously or even trading at all. It's an important tool
+[01:12] to have in your arsenal and can be the difference maker of you making money or not. I'll be using
+[01:17] Finviz for these examples, but most screeners will do just fine. I would normally be using
+[01:22] Trading View Scanner, but Trading View Scanner costs money and Finviz is free. So I thought for
+[01:28] you guys, we should be using Finviz for these examples. I'll leave a link in the description.
+[01:32] Alright, so I don't know what type of trader you are. You might be a riskier trader than me.
+[01:37] You might be a more passive trader. Everyone is going to be different. That's why I'm going to
+[01:41] give you multiple different presets that I use so we can include all types of traders.
+[01:47] I guess what I'm trying to say is, don't feel like you have to copy my settings for
+[01:50] a verbatim. Change them to whatever trading style fits you best. It's important rather than just
+[01:56] copying my settings, you understand the thought process behind it. Also, make sure you watch
+[02:01] this whole video because I will be leaving multiple different screener settings and one of them is an
+[02:06] absolute gem that works wonders for me. I'm also not going to be explaining each and every setting
+[02:12] and why I'm using it because I have a bunch of different presets and if I explained each and
+[02:17] every one of them, this video would be an hour long. If you want more information or have a question
+[02:22] of why I selected a specific setting, ask it in the comments and I'll try to answer. Alright,
+[02:27] the first strategy we're going to be doing is for stocks that we want to buy and hold. These
+[02:32] aren't short term trades. These aren't day trades. They are trades that we can be confident in and
+[02:37] not sell. Most of these charts should look like this where they have steady and consistent growth.
+[02:42] So you want to go to finviz and then go to the screener tab and this will take you to the screener.
+[02:47] The first setting we want to change is market cap. We only want to be looking at stocks
+[02:52] with over a 50 million market cap. This will filter out any and all penny stocks. Next,
+[02:58] we only want to see stocks that are above the 20 day moving average. We want to see a beta
+[03:03] over 1.5, EPS growth over the next five years should be over 10%, return on equity set to over
+[03:10] 15% then we want the current ratio over 1.5. Another cool thing about Finviz is that you can
+[03:16] get more details about a specific filter if you don't necessarily know what it means.
+[03:21] So for example, if you don't know what current ratio is, you can hover over it and see that
+[03:26] it's assets divided by liabilities. So if you're wondering why I selected something,
+[03:31] just hover over it and it'll explain what that specific filter means. As you can see,
+[03:35] after adding all these filters, we get a nice little list of stocks. Now I should also mention
+[03:41] right now, not all these stocks down here are going to be good plays. That's an important
+[03:45] concept to understand with screeners. You should treat them as filters, not absolute trades. This
+[03:51] should be used just as a simplified list. So you don't have to look at 6,000 different stocks.
+[03:56] What I normally would do is take this list, go through each and every chart, look up the
+[04:01] company if I don't know it already, and see if I like it. If I do, I'll enter a position.
+[04:06] So as you can see with all these settings, most of them are slow and steady gainers going up.
+[04:12] You can also see that we have 18 stocks in this list. Maybe that's too big of a list for you.
+[04:17] Well, you can simply make your settings more extreme. So instead of having an EPS of 10%,
+[04:22] you can set it to 20%. Now you can see we only have 12 stocks to look at. That's the
+[04:27] cool thing about screeners. You can customize them to whatever your needs are. You can also select
+[04:32] which data you want to look at. So maybe you want to see the stock's performance. Well, you can just
+[04:38] click this tab to do so. So you can get some really good information with these tabs. You can
+[04:43] also hover over the stock's ticker and it'll show you a quick example of what the chart looks like.
+[04:48] So you don't have to sit here and open each and every one on trading view. So what I normally do
+[04:53] is I hover over each and every one to see if I like the general style of the chart. Then I'll open
+[04:58] it up on trading view to do some more in-depth technical analysis. The next preset we'll be
+[05:03] looking at is for oversold bounce plays. Here's the strategy for this one. We're looking for stocks
+[05:08] that probably dropped too much and the market just overreacted. So what we want are plays like this
+[05:15] where there's a recent drop and the price is starting to correct itself. So we can enter or
+[05:20] at least watch for a bounce play. These are usually really nice because bounce plays usually make big
+[05:25] movers and big movers bring in a lot of profit and most of the time you're getting the stock for a
+[05:31] pretty good price. So for this we want the stock price to be over five dollars. We then want the
+[05:36] RSI to be oversold and this will give us only stocks that the market probably overreacted on.
+[05:42] Next we want to set the change to up saying that it recently just started going back up.
+[05:47] Then we want to set the relative volume to over two which is basically saying that we want to see
+[05:52] stocks that have two times the volume it usually does. So with these settings we're looking for
+[05:57] oversold stocks that are recently going up and a lot more people are entering than usual. We
+[06:03] got a nice set of stocks where if we go through them almost all of them just recently went down
+[06:08] and are starting to correct a bit. One recommendation I would have with this style of trading is to
+[06:13] be a little patient. You don't want to catch a falling knife. Not all of these will bounce back up.
+[06:18] Some of them will act like they want to correct but then just keep falling. So I'd suggest just
+[06:23] putting these on a watch list, watch them for a bit, wait for some confirmation, then enter.
+[06:27] You can make some really good plays with this preset. This next preset is looking for breakouts.
+[06:32] Breakouts can be really nice because once they are confirmed most of the time they skyrocket.
+[06:38] It's a really nice list to have just to watch every now and then for a potentially good gainer.
+[06:42] What we are looking for are stocks like these where it just now got to a new high
+[06:47] and is ready to keep going. So for this strategy we want the chart to be in a strong uptrend.
+[06:53] To make sure we're getting that we want the price to be above the 20 day, 50 day, and 200 day moving
+[06:59] average. Next we want the stock to be at a new high from the past 50 days. We also want return
+[07:05] on equity to be over 20 percent. This is just saying that we want the company to be investing
+[07:10] shareholders money efficiently. We also want the debt to equity ratio under one so we know the
+[07:16] company doesn't have a lot of debt and liabilities. The final setting we want is the average volume
+[07:22] set to over 100k. So we know this stock is seeing some interest from people and is pretty liquid.
+[07:28] You should get charts that look like this, going up and creating new 50 day highs. The play
+[07:33] for these is just to watch them for a bit, maybe see if they're breaking a key resistance
+[07:37] and giving some confirmation and then you can enter. Again, not all of these are winners,
+[07:42] it's up to you to decide which charts look good. Maybe you're a short trader and don't like trading
+[07:47] long that often. Well, these next settings are for you. These are short plays. Most of the charts
+[07:53] will look like this, price with a downward movement. The first setting we want to change
+[07:57] is market cap. We only want to look at stocks over 300 million. We want the float short set
+[08:03] to high at 20%. This is basically saying there are a lot of other short traders shorting these
+[08:09] stocks at the moment. Next, we want an average volume of over 500k, saying that we want a big
+[08:15] downwards movement and a lot of traders entering, giving us liquidity to exit the trade whenever
+[08:21] we want. Then we want a relative volume over one. So saying we want a volume higher than what it
+[08:26] normally is. Then we want the current volume over 500k and boom, you got a couple of stocks that
+[08:33] have some great potential to enter a short position. What's cool about this one is the float setting.
+[08:38] So when entering this trade, you can be confident there are others hopping on the same exact
+[08:43] strategy you're doing. The next preset we'll be taking a look at is bounce plays off moving
+[08:48] averages. So it should look something like this where price came down and is looking to bounce
+[08:53] off the moving average using it as a support and it's heading upwards. To do this, we want a price
+[08:59] to be above the 20 day moving average, but we also want the price to be below the 50 day moving
+[09:05] average. Then we want an average volume of over 400k, telling us this stock has a lot of activity
+[09:11] and then we want the relative volume over one, telling us it's higher than normal. Then we want
+[09:16] a current volume of over 2 million. As you can see, it gave us a lot of different charts that
+[09:21] went down recently, but are looking to bounce off the moving average and to start heading upwards.
+[09:27] The next preset is for all my dividend traders out there. We'll be trying to find undervalued stocks
+[09:32] that are looking to grow, but they also pay dividends. First things first, we want large
+[09:37] market cap stocks, so we'll set it to over 10 billion. Next, we want a positive dividend yield
+[09:43] of over 0%, telling us all these stocks pay dividends. Next, we want a PE ratio of under 20,
+[09:50] saying it's potentially undervalued. Then we want an EPS growth for the next 5 years
+[09:55] at over 5%, telling us the company is growing. We want a payout ratio of under 50%, we want a low
+[10:02] PEG, giving us stocks that are undervalued. Then we want an EPS growth next year of over 5%.
+[10:09] It's going to give you a nice list. A lot of these charts will look different,
+[10:12] some will be going up, some will be going down. It's just important to realize that with these
+[10:17] settings, we're looking for undervalued stocks that have growth and pay dividends.
+[10:21] This next and final preset is going to be showing you companies with insane growth and earnings.
+[10:27] All these companies will most likely be a really good buy. We want to be trading with the trend on
+[10:32] this one, so we want the price to be above the 200 day moving average. We also want an average
+[10:37] volume of over 400k, telling us there's a lot of activity. We then want an EPS growth for the year
+[10:44] to be over 25%, we also want it to be over 25% for the quarter and the next year. Then we also
+[10:50] want sales for the quarter to be over 25%. This in itself will give us some really strong companies.
+[10:57] Then we want companies that are not oversold, with an RSI over 50%. And there you go,
+[11:02] it's going to give you some strong companies with great earnings recently, which most of the time
+[11:07] means they're going to be doing really good. If you got absolutely any value from this video,
+[11:12] I'd really appreciate it if you took 5 seconds out of your day and liked it. Maybe you need
+[11:16] a trading strategy to know when to enter or exit some of these stocks. Well, try this one out,
+[11:21] where I made 130% profit within just 2 months of trading. Thanks for watching, and I'll see you guys
+[11:28] next time.

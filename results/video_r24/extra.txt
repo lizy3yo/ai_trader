@@ -1,0 +1,41 @@
+== MACD_GAME (daily MACD 12/26/9 histogram; long-only / short-only vs buy-and-hold, price only)
+   US100Cash  2011-2026: buy&hold +17.72%/yr | long-only  +8.04% no costs,  +4.42% XM costs (162) | short-only  -9.64% /  -9.42%
+   US500Cash  2011-2026: buy&hold +12.80%/yr | long-only  +5.25% no costs,  +1.70% XM costs (174) | short-only  -7.62% /  -7.37%
+   GOLD       2001-2026: buy&hold +11.35%/yr | long-only  +7.86% no costs,  +3.91% XM costs (257) | short-only  -4.29% /  -3.76%
+   BTCUSD     2013-2026: buy&hold +65.63%/yr | long-only +74.23% no costs, +57.89% XM costs (134) | short-only -12.60% / -19.32%
+   EURUSD     1999-2026: buy&hold  +0.15%/yr | long-only  -0.22% no costs,  -1.81% XM costs (299) | short-only  -0.71% /  -0.77%
+   GBPUSD     1999-2026: buy&hold  -0.74%/yr | long-only  -0.16% no costs,  -0.91% XM costs (284) | short-only  +0.20% /  -0.56%
+   USDJPY     1999-2026: buy&hold  +0.98%/yr | long-only  -0.10% no costs,  -0.11% XM costs (295) | short-only  -1.41% /  -4.83%
+   USDCHF     1999-2026: buy&hold  -2.05%/yr | long-only  -1.34% no costs,  -0.62% XM costs (283) | short-only  +0.28% /  -3.18%
+   USDCAD     1999-2026: buy&hold  -0.22%/yr | long-only  -0.66% no costs,  -0.69% XM costs (302) | short-only  -0.71% /  -2.31%
+   AUDUSD     1999-2026: buy&hold  +0.25%/yr | long-only  +0.62% no costs,  -0.21% XM costs (282) | short-only  -0.24% /  -1.74%
+   NZDUSD     1999-2026: buy&hold  +0.13%/yr | long-only  +0.80% no costs,  -1.24% XM costs (286) | short-only  +0.09% /  -0.53%
+
+== MACD_EXT (histogram/price in the top / bottom 5% of all past readings -> next 10 days)
+   US500Cash  all days +0.50% | top-5% days +1.22% (n 227) | bottom-5% days +0.68% (n 236)
+   GOLD       all days +0.46% | top-5% days +0.30% (n 360) | bottom-5% days +0.44% (n 315)
+   EURUSD     all days +0.03% | top-5% days +0.25% (n 239) | bottom-5% days +0.15% (n 259)
+   USDJPY     all days +0.08% | top-5% days -0.05% (n 329) | bottom-5% days +0.43% (n 309)
+   (EURUSD up = dollar down; USDJPY up = dollar up)
+
+== MACD_BEST (video's optimised settings, S&P 500, long while histogram > 0)
+   2011-2026 (all)                  buy&hold +12.48%/yr | daily 2/60/2  +4.69% (+0.57% XM costs) | weekly 30/57/27  +7.87% (+3.89%) | default 12/26/9  +5.19% (+1.65%)
+   2011-2018 (inside their sample)  buy&hold +10.00%/yr | daily 2/60/2  +5.05% (+0.99% XM costs) | weekly 30/57/27  +7.45% (+3.69%) | default 12/26/9  +2.11% (-1.24%)
+   2019-2026 (after their sample)   buy&hold +14.81%/yr | daily 2/60/2  +4.42% (+0.25% XM costs) | weekly 30/57/27  +8.24% (+4.08%) | default 12/26/9  +8.02% (+4.30%)
+   (no-cost figures compare with the video; video claim 1928-2018: daily 2/60/2 +9.41%/yr, weekly +6.12%/yr, buy&hold +5.78%/yr)
+
+== BUFFETT (S&P 500, $200 every month-start, 2012-2026, price only, cash earns 0%)
+   always buy (Buffett: index fund, ignore headlines)   paid   35,200 ->     92,793 (2.64x), cash left 0
+   wait in cash while > 10% above 200-day               paid   35,200 ->     92,626 (2.63x), cash left 0
+   wait in cash while > 5% above 200-day                paid   35,200 ->     91,864 (2.61x), cash left 0
+
+== FINVIZ presets on 54 US stocks (daily, usual exits: stop 1.5 ATR, target 2R; 0.10%/side cost)
+   oversold bounce                       98 trades  win  38%  avg +0.057R  t  +0.4
+   breakout 50-day high                 435 trades  win  34%  avg -0.056R  t  -0.8
+   MA bounce (20 < price < 50)          197 trades  win  30%  avg -0.147R  t  -1.5
+   random long entries (same exits)    3240 trades  win  38%  avg +0.059R  t  +2.2
+
+== STOCK STRATEGIES on 54 US stocks (daily, long only, 0.10%/side)
+   BNF 20% below 25-day                 149 trades  win  46%  avg -0.014R  t  -0.1 | avg +0.23% per trade
+   BNF 35% below 25-day                  21 trades  win  48%  avg -0.163R  t  -0.7 | avg +1.87% per trade
+   KULLAMAGI momentum base breakout     677 trades  win  33%  avg +0.396R  t  +1.2

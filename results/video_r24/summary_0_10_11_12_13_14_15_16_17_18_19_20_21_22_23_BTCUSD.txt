@@ -1,0 +1,741 @@
+ROUND 24 - Trading Lab videos, exact rules (A = video exits, B = usual exits: 1.5 ATR stop, 2R, EMA200 direction).
+Real spread + swap, stop-first, exits at the next open after a close signal.
+
+== 01 CHART-DOES-THIS (3 shrinking drops + RSI div + EMA50/pivot/level break)  [M15]
+   A video exits:    78 trades  win  19%  avg -0.086R  t  -0.5  total     -6.7R  | 1st half -0.017 2nd half -0.154 | markets + 0/1
+   B usual exits:    61 trades  win  25%  avg -0.270R  t  -1.6  total    -16.4R  | 1st half -0.412 2nd half -0.132 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.031R | median spread 0.06R | median bars held 13 | 2024-03 -> 2026-11
+   best market (A): BTCUSD -0.086R on 78; worst: BTCUSD -0.086R
+
+== 01 CHART-DOES-THIS (3 shrinking drops + RSI div + EMA50/pivot/level break)  [H1]
+   A video exits:    79 trades  win  20%  avg -0.132R  t  -1.5  total    -10.4R  | 1st half -0.096 2nd half -0.168 | markets + 0/1
+   B usual exits:    29 trades  win  21%  avg -0.400R  t  -1.7  total    -11.6R  | 1st half -0.601 2nd half -0.212 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.075R | median spread 0.05R | median bars held 16 | 2017-01 -> 2026-10
+   best market (A): BTCUSD -0.132R on 79; worst: BTCUSD -0.132R
+
+== 01 CHART-DOES-THIS (3 shrinking drops + RSI div + EMA50/pivot/level break)  [H4]
+   A video exits:    14 trades  win  21%  avg -0.086R  t  -0.7  total     -1.2R  | 1st half +0.074 2nd half -0.247 | markets + 0/1
+   B usual exits:     6 trades  win  50%  avg +0.465R  t  +0.7  total     +2.8R  | 1st half +0.945 2nd half -0.016 | markets + 1/1
+   coin (random side, same entry/stop/exit bar): -0.083R | median spread 0.03R | median bars held 17 | 2018-07 -> 2026-04
+
+== 01 CHART-DOES-THIS (3 shrinking drops + RSI div + EMA50/pivot/level break)  [D1]
+   A video exits:     4 trades  win   0%  avg -0.226R  t  -3.1  total     -0.9R  | 1st half -0.261 2nd half -0.191 | markets + 0/1
+   B usual exits: 2 trades
+   coin (random side, same entry/stop/exit bar): -0.035R | median spread 0.01R | median bars held 14 | 2017-07 -> 2022-08
+
+== 05a DEMA200 + SUPERTREND(12,3), exit on flip  [M15]
+   A video exits:  1831 trades  win  31%  avg -0.072R  t  -1.9  total   -131.0R  | 1st half -0.088 2nd half -0.056 | markets + 0/1
+   B usual exits:  1188 trades  win  27%  avg -0.201R  t  -5.2  total   -239.1R  | 1st half -0.163 2nd half -0.239 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.098R | median spread 0.08R | median bars held 28 | 2024-01 -> 2026-11
+   best market (A): BTCUSD -0.072R on 1831; worst: BTCUSD -0.072R
+
+== 05a DEMA200 + SUPERTREND(12,3), exit on flip  [H1]
+   A video exits:  1215 trades  win  32%  avg +0.058R  t  +0.9  total    +70.3R  | 1st half -0.021 2nd half +0.137 | markets + 1/1
+   B usual exits:   777 trades  win  24%  avg -0.299R  t  -6.5  total   -232.0R  | 1st half -0.400 2nd half -0.197 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.056R | median spread 0.06R | median bars held 31 | 2014-12 -> 2026-11
+   best market (A): BTCUSD +0.058R on 1215; worst: BTCUSD +0.058R
+
+== 05a DEMA200 + SUPERTREND(12,3), exit on flip  [H4]
+   A video exits:   311 trades  win  34%  avg +0.216R  t  +1.9  total    +67.1R  | 1st half +0.557 2nd half -0.123 | markets + 1/1
+   B usual exits:   194 trades  win  34%  avg -0.041R  t  -0.4  total     -7.9R  | 1st half +0.071 2nd half -0.152 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): +0.044R | median spread 0.03R | median bars held 31 | 2014-12 -> 2026-11
+   best market (A): BTCUSD +0.216R on 311; worst: BTCUSD +0.216R
+
+== 05b DEMA200 + SUPERTREND + Fib-Bollinger exit  [M15]
+   A video exits:  1941 trades  win  35%  avg -0.097R  t  -3.4  total   -188.8R  | 1st half -0.106 2nd half -0.088 | markets + 0/1
+   B usual exits:  1238 trades  win  27%  avg -0.209R  t  -5.6  total   -259.2R  | 1st half -0.144 2nd half -0.275 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.104R | median spread 0.08R | median bars held 20 | 2024-01 -> 2026-11
+   best market (A): BTCUSD -0.097R on 1941; worst: BTCUSD -0.097R
+
+== 05b DEMA200 + SUPERTREND + Fib-Bollinger exit  [H1]
+   A video exits:  1306 trades  win  34%  avg -0.067R  t  -1.8  total    -87.4R  | 1st half -0.085 2nd half -0.049 | markets + 0/1
+   B usual exits:   821 trades  win  25%  avg -0.278R  t  -6.2  total   -228.6R  | 1st half -0.344 2nd half -0.213 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.114R | median spread 0.06R | median bars held 25 | 2014-12 -> 2026-11
+   best market (A): BTCUSD -0.067R on 1306; worst: BTCUSD -0.067R
+
+== 05b DEMA200 + SUPERTREND + Fib-Bollinger exit  [H4]
+   A video exits:   321 trades  win  37%  avg +0.054R  t  +0.7  total    +17.5R  | 1st half +0.249 2nd half -0.138 | markets + 1/1
+   B usual exits:   197 trades  win  33%  avg -0.055R  t  -0.5  total    -10.8R  | 1st half +0.061 2nd half -0.169 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.023R | median spread 0.03R | median bars held 23 | 2014-12 -> 2026-11
+   best market (A): BTCUSD +0.054R on 321; worst: BTCUSD +0.054R
+
+== 06 RSI SCALP (Chandelier 1/2.3 + RSI25>SMA150 + EMA200, 4 targets)  [M5]
+   A video exits:   657 trades  win  34%  avg -0.168R  t  -3.7  total   -110.6R  | 1st half -0.113 2nd half -0.224 | markets + 0/1
+   B usual exits:   657 trades  win  19%  avg -0.434R  t  -9.5  total   -285.5R  | 1st half -0.393 2nd half -0.475 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.209R | median spread 0.18R | median bars held 19 | 2025-11 -> 2026-11
+   best market (A): BTCUSD -0.168R on 657; worst: BTCUSD -0.168R
+
+== 06 RSI SCALP (Chandelier 1/2.3 + RSI25>SMA150 + EMA200, 4 targets)  [M15]
+   A video exits:   649 trades  win  40%  avg +0.002R  t  +0.0  total     +1.1R  | 1st half +0.011 2nd half -0.007 | markets + 1/1
+   B usual exits:   649 trades  win  32%  avg -0.047R  t  -0.9  total    -30.6R  | 1st half -0.071 2nd half -0.024 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.095R | median spread 0.10R | median bars held 25 | 2024-01 -> 2026-11
+   best market (A): BTCUSD +0.002R on 649; worst: BTCUSD +0.002R
+
+== 06 RSI SCALP (Chandelier 1/2.3 + RSI25>SMA150 + EMA200, 4 targets)  [H1]
+   A video exits:   395 trades  win  40%  avg -0.060R  t  -1.0  total    -23.8R  | 1st half -0.089 2nd half -0.032 | markets + 0/1
+   B usual exits:   395 trades  win  26%  avg -0.232R  t  -3.5  total    -91.6R  | 1st half -0.389 2nd half -0.076 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.139R | median spread 0.06R | median bars held 30 | 2014-06 -> 2026-10
+   best market (A): BTCUSD -0.060R on 395; worst: BTCUSD -0.060R
+
+== 07a SUPERTREND(10,3) base  [M15]
+   A video exits:  1422 trades  win  30%  avg -0.039R  t  -0.8  total    -55.3R  | 1st half -0.069 2nd half -0.008 | markets + 0/1
+   B usual exits:   968 trades  win  27%  avg -0.201R  t  -4.7  total   -194.7R  | 1st half -0.164 2nd half -0.238 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.052R | median spread 0.08R | median bars held 28 | 2023-12 -> 2026-11
+   best market (A): BTCUSD -0.039R on 1422; worst: BTCUSD -0.039R
+
+== 07a SUPERTREND(10,3) base  [H1]
+   A video exits:   938 trades  win  34%  avg +0.167R  t  +2.4  total   +156.7R  | 1st half +0.231 2nd half +0.103 | markets + 1/1
+   B usual exits:   625 trades  win  23%  avg -0.323R  t  -6.4  total   -202.0R  | 1st half -0.381 2nd half -0.266 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): +0.021R | median spread 0.05R | median bars held 32 | 2013-04 -> 2026-11
+   best market (A): BTCUSD +0.167R on 938; worst: BTCUSD +0.167R
+
+== 07a SUPERTREND(10,3) base  [H4]
+   A video exits:   258 trades  win  38%  avg +0.410R  t  +2.6  total   +105.8R  | 1st half +0.699 2nd half +0.121 | markets + 1/1
+   B usual exits:   167 trades  win  38%  avg +0.077R  t  +0.7  total    +12.9R  | 1st half +0.137 2nd half +0.018 | markets + 1/1
+   coin (random side, same entry/stop/exit bar): +0.120R | median spread 0.02R | median bars held 32 | 2013-04 -> 2026-11
+   best market (A): BTCUSD +0.410R on 258; worst: BTCUSD +0.410R
+
+== 07a SUPERTREND(10,3) base  [D1]
+   A video exits:    56 trades  win  45%  avg +0.936R  t  +2.0  total    +52.4R  | 1st half +1.619 2nd half +0.252 | markets + 1/1
+   B usual exits:    34 trades  win  38%  avg +0.075R  t  +0.3  total     +2.6R  | 1st half -0.016 2nd half +0.166 | markets + 1/1
+   coin (random side, same entry/stop/exit bar): +0.365R | median spread 0.01R | median bars held 37 | 2013-04 -> 2026-07
+   best market (A): BTCUSD +0.936R on 56; worst: BTCUSD +0.936R
+
+== 07b SUPERTREND + Donchian ribbon filter  [M15]
+   A video exits:  1072 trades  win  30%  avg -0.042R  t  -0.7  total    -44.5R  | 1st half -0.074 2nd half -0.009 | markets + 0/1
+   B usual exits:   722 trades  win  28%  avg -0.163R  t  -3.3  total   -117.9R  | 1st half -0.101 2nd half -0.226 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.064R | median spread 0.08R | median bars held 28 | 2023-12 -> 2026-11
+   best market (A): BTCUSD -0.042R on 1072; worst: BTCUSD -0.042R
+
+== 07b SUPERTREND + Donchian ribbon filter  [H1]
+   A video exits:   758 trades  win  33%  avg +0.100R  t  +1.3  total    +76.0R  | 1st half +0.197 2nd half +0.004 | markets + 1/1
+   B usual exits:   539 trades  win  24%  avg -0.283R  t  -5.1  total   -152.3R  | 1st half -0.386 2nd half -0.180 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.019R | median spread 0.05R | median bars held 30 | 2013-07 -> 2026-11
+   best market (A): BTCUSD +0.100R on 758; worst: BTCUSD +0.100R
+
+== 07b SUPERTREND + Donchian ribbon filter  [H4]
+   A video exits:   191 trades  win  35%  avg +0.358R  t  +1.8  total    +68.4R  | 1st half +0.506 2nd half +0.212 | markets + 1/1
+   B usual exits:   120 trades  win  36%  avg +0.047R  t  +0.4  total     +5.6R  | 1st half +0.172 2nd half -0.079 | markets + 1/1
+   coin (random side, same entry/stop/exit bar): +0.080R | median spread 0.02R | median bars held 28 | 2013-07 -> 2026-11
+   best market (A): BTCUSD +0.358R on 191; worst: BTCUSD +0.358R
+
+== 07b SUPERTREND + Donchian ribbon filter  [D1]
+   A video exits:    43 trades  win  56%  avg +2.344R  t  +2.6  total   +100.8R  | 1st half +4.212 2nd half +0.561 | markets + 1/1
+   B usual exits:    27 trades  win  44%  avg +0.276R  t  +0.9  total     +7.4R  | 1st half +0.568 2nd half +0.004 | markets + 1/1
+   coin (random side, same entry/stop/exit bar): +0.970R | median spread 0.01R | median bars held 38 | 2013-07 -> 2026-07
+   best market (A): BTCUSD +2.344R on 43; worst: BTCUSD +2.344R
+
+== 07c SUPERTREND + all-green (FMUS-style) filter  [M15]
+   A video exits:   599 trades  win  30%  avg -0.095R  t  -1.6  total    -57.1R  | 1st half -0.126 2nd half -0.065 | markets + 0/1
+   B usual exits:   588 trades  win  25%  avg -0.264R  t  -5.0  total   -155.5R  | 1st half -0.223 2nd half -0.306 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.082R | median spread 0.08R | median bars held 28 | 2024-01 -> 2026-11
+   best market (A): BTCUSD -0.095R on 599; worst: BTCUSD -0.095R
+
+== 07c SUPERTREND + all-green (FMUS-style) filter  [H1]
+   A video exits:   404 trades  win  32%  avg +0.134R  t  +1.2  total    +54.0R  | 1st half +0.263 2nd half +0.004 | markets + 1/1
+   B usual exits:   389 trades  win  23%  avg -0.317R  t  -4.9  total   -123.5R  | 1st half -0.454 2nd half -0.182 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): +0.017R | median spread 0.05R | median bars held 31 | 2013-10 -> 2026-11
+   best market (A): BTCUSD +0.134R on 404; worst: BTCUSD +0.134R
+
+== 07c SUPERTREND + all-green (FMUS-style) filter  [H4]
+   A video exits:   114 trades  win  38%  avg +0.495R  t  +1.9  total    +56.4R  | 1st half +0.911 2nd half +0.079 | markets + 1/1
+   B usual exits:   111 trades  win  32%  avg -0.108R  t  -0.8  total    -12.0R  | 1st half -0.067 2nd half -0.148 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): +0.109R | median spread 0.02R | median bars held 32 | 2013-10 -> 2026-11
+   best market (A): BTCUSD +0.495R on 114; worst: BTCUSD +0.495R
+
+== 07c SUPERTREND + all-green (FMUS-style) filter  [D1]
+   A video exits:    25 trades  win  44%  avg +2.595R  t  +1.8  total    +64.9R  | 1st half +5.212 2nd half +0.179 | markets + 1/1
+   B usual exits:    24 trades  win  33%  avg -0.063R  t  -0.2  total     -1.5R  | 1st half +0.187 2nd half -0.312 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): +1.178R | median spread 0.01R | median bars held 34 | 2013-10 -> 2026-03
+   best market (A): BTCUSD +2.595R on 25; worst: BTCUSD +2.595R
+
+== 07d EMA50/200 cross base  [H1]
+   A video exits:   344 trades  win  13%  avg +0.531R  t  +1.5  total   +182.8R  | 1st half +0.808 2nd half +0.254 | markets + 1/1
+   B usual exits:   344 trades  win  26%  avg -0.224R  t  -3.2  total    -77.0R  | 1st half -0.397 2nd half -0.050 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): +0.120R | median spread 0.13R | median bars held 12 | 2014-09 -> 2026-11
+   best market (A): BTCUSD +0.531R on 344; worst: BTCUSD +0.531R
+
+== 07d EMA50/200 cross base  [H4]
+   A video exits:    85 trades  win  14%  avg +0.473R  t  +0.7  total    +40.2R  | 1st half +0.462 2nd half +0.485 | markets + 1/1
+   B usual exits:    85 trades  win  27%  avg -0.227R  t  -1.6  total    -19.3R  | 1st half -0.532 2nd half +0.071 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): +0.151R | median spread 0.05R | median bars held 14 | 2014-09 -> 2026-08
+   best market (A): BTCUSD +0.473R on 85; worst: BTCUSD +0.473R
+
+== 07d EMA50/200 cross base  [D1]
+   A video exits:    12 trades  win  17%  avg +0.283R  t  +0.2  total     +3.4R  | 1st half -1.402 2nd half +1.968 | markets + 1/1
+   B usual exits:    12 trades  win  25%  avg -0.313R  t  -0.8  total     -3.8R  | 1st half -0.050 2nd half -0.577 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): +0.051R | median spread 0.04R | median bars held 11 | 2014-09 -> 2025-11
+
+== 07e EMA50/200 cross + Donchian ribbon filter  [H1]
+   A video exits:   316 trades  win  13%  avg +0.483R  t  +1.4  total   +152.6R  | 1st half +0.689 2nd half +0.277 | markets + 1/1
+   B usual exits:   316 trades  win  25%  avg -0.258R  t  -3.5  total    -81.7R  | 1st half -0.400 2nd half -0.116 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): +0.102R | median spread 0.12R | median bars held 12 | 2014-09 -> 2026-11
+   best market (A): BTCUSD +0.483R on 316; worst: BTCUSD +0.483R
+
+== 07e EMA50/200 cross + Donchian ribbon filter  [H4]
+   A video exits:    75 trades  win  13%  avg +0.345R  t  +0.5  total    +25.9R  | 1st half +0.663 2nd half +0.036 | markets + 1/1
+   B usual exits:    75 trades  win  27%  avg -0.237R  t  -1.5  total    -17.8R  | 1st half -0.466 2nd half -0.014 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): +0.097R | median spread 0.05R | median bars held 14 | 2014-09 -> 2026-08
+   best market (A): BTCUSD +0.345R on 75; worst: BTCUSD +0.345R
+
+== 07e EMA50/200 cross + Donchian ribbon filter  [D1]
+   A video exits:    11 trades  win  18%  avg +0.405R  t  +0.3  total     +4.5R  | 1st half -1.449 2nd half +1.949 | markets + 1/1
+   B usual exits:    11 trades  win  27%  avg -0.246R  t  -0.6  total     -2.7R  | 1st half -0.442 2nd half -0.084 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): +0.048R | median spread 0.04R | median bars held 15 | 2014-09 -> 2025-11
+
+== 07f EMA50/200 cross + all-green filter  [H1]
+   A video exits:   238 trades  win  13%  avg +0.300R  t  +0.9  total    +71.4R  | 1st half +0.569 2nd half +0.031 | markets + 1/1
+   B usual exits:   238 trades  win  26%  avg -0.226R  t  -2.7  total    -53.8R  | 1st half -0.402 2nd half -0.050 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): +0.004R | median spread 0.11R | median bars held 13 | 2017-01 -> 2026-11
+   best market (A): BTCUSD +0.300R on 238; worst: BTCUSD +0.300R
+
+== 07f EMA50/200 cross + all-green filter  [H4]
+   A video exits:    54 trades  win  17%  avg +0.038R  t  +0.1  total     +2.1R  | 1st half -0.404 2nd half +0.480 | markets + 1/1
+   B usual exits:    54 trades  win  26%  avg -0.259R  t  -1.4  total    -14.0R  | 1st half -0.365 2nd half -0.153 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.018R | median spread 0.05R | median bars held 14 | 2017-07 -> 2026-08
+   best market (A): BTCUSD +0.038R on 54; worst: BTCUSD +0.038R
+
+== 07f EMA50/200 cross + all-green filter  [D1]
+   A video exits:     4 trades  win  25%  avg -0.551R  t  -1.1  total     -2.2R  | 1st half -1.090 2nd half -0.012 | markets + 0/1
+   B usual exits:     4 trades  win  50%  avg +0.395R  t  +0.5  total     +1.6R  | 1st half +0.450 2nd half +0.340 | markets + 1/1
+   coin (random side, same entry/stop/exit bar): -0.524R | median spread 0.05R | median bars held 14 | 2019-05 -> 2025-11
+
+== 09 FIB GUIDE (respected level + confirmation, half at 0%, rest 161.8%)  [M15]
+   A video exits:  2708 trades  win  46%  avg -0.163R  t  -7.9  total   -440.7R  | 1st half -0.190 2nd half -0.135 | markets + 0/1
+   B usual exits:  1781 trades  win  26%  avg -0.220R  t  -7.0  total   -392.6R  | 1st half -0.275 2nd half -0.166 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.174R | median spread 0.16R | median bars held 7 | 2023-12 -> 2026-11
+   best market (A): BTCUSD -0.163R on 2708; worst: BTCUSD -0.163R
+
+== 09 FIB GUIDE (respected level + confirmation, half at 0%, rest 161.8%)  [H1]
+   A video exits:  2098 trades  win  40%  avg -0.264R  t -11.3  total   -554.1R  | 1st half -0.392 2nd half -0.136 | markets + 0/1
+   B usual exits:  1379 trades  win  26%  avg -0.239R  t  -6.7  total   -329.0R  | 1st half -0.375 2nd half -0.102 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.253R | median spread 0.11R | median bars held 6 | 2013-03 -> 2026-11
+   best market (A): BTCUSD -0.264R on 2098; worst: BTCUSD -0.264R
+
+== 09 FIB GUIDE (respected level + confirmation, half at 0%, rest 161.8%)  [H4]
+   A video exits:   516 trades  win  44%  avg -0.114R  t  -2.1  total    -59.1R  | 1st half -0.122 2nd half -0.107 | markets + 0/1
+   B usual exits:   325 trades  win  33%  avg -0.060R  t  -0.8  total    -19.6R  | 1st half -0.077 2nd half -0.044 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.081R | median spread 0.05R | median bars held 7 | 2013-03 -> 2026-11
+   best market (A): BTCUSD -0.114R on 516; worst: BTCUSD -0.114R
+
+== 09 FIB GUIDE (respected level + confirmation, half at 0%, rest 161.8%)  [D1]
+   A video exits:    90 trades  win  54%  avg -0.000R  t  -0.0  total     -0.0R  | 1st half +0.270 2nd half -0.270 | markets + 0/1
+   B usual exits:    60 trades  win  25%  avg -0.341R  t  -2.0  total    -20.5R  | 1st half -0.118 2nd half -0.564 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): +0.019R | median spread 0.02R | median bars held 7 | 2013-03 -> 2026-10
+   best market (A): BTCUSD -0.000R on 90; worst: BTCUSD -0.000R
+
+== 10a SSL(20) + CMF + volatility osc., exit opposite SSL  [M15]
+   A video exits:  1615 trades  win  27%  avg -0.137R  t  -4.3  total   -221.3R  | 1st half -0.163 2nd half -0.111 | markets + 0/1
+   B usual exits:   921 trades  win  27%  avg -0.197R  t  -4.5  total   -181.6R  | 1st half -0.172 2nd half -0.222 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.137R | median spread 0.10R | median bars held 14 | 2024-01 -> 2026-11
+   best market (A): BTCUSD -0.137R on 1615; worst: BTCUSD -0.137R
+
+== 10a SSL(20) + CMF + volatility osc., exit opposite SSL  [H1]
+   A video exits:  1065 trades  win  30%  avg -0.016R  t  -0.3  total    -16.7R  | 1st half -0.039 2nd half +0.008 | markets + 0/1
+   B usual exits:   639 trades  win  26%  avg -0.229R  t  -4.3  total   -146.5R  | 1st half -0.400 2nd half -0.059 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.102R | median spread 0.07R | median bars held 16 | 2014-03 -> 2026-11
+   best market (A): BTCUSD -0.016R on 1065; worst: BTCUSD -0.016R
+
+== 10a SSL(20) + CMF + volatility osc., exit opposite SSL  [H4]
+   A video exits:   268 trades  win  33%  avg +0.038R  t  +0.4  total    +10.1R  | 1st half +0.263 2nd half -0.188 | markets + 1/1
+   B usual exits:   161 trades  win  33%  avg -0.053R  t  -0.5  total     -8.6R  | 1st half -0.017 2nd half -0.089 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.039R | median spread 0.03R | median bars held 17 | 2014-03 -> 2026-11
+   best market (A): BTCUSD +0.038R on 268; worst: BTCUSD +0.038R
+
+== 10b same + EMA200 filter (video tip)  [M15]
+   A video exits:  1040 trades  win  28%  avg -0.067R  t  -1.5  total    -69.5R  | 1st half -0.048 2nd half -0.086 | markets + 0/1
+   B usual exits:  1040 trades  win  27%  avg -0.195R  t  -4.7  total   -202.3R  | 1st half -0.141 2nd half -0.248 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.114R | median spread 0.10R | median bars held 14 | 2024-01 -> 2026-11
+   best market (A): BTCUSD -0.067R on 1040; worst: BTCUSD -0.067R
+
+== 10b same + EMA200 filter (video tip)  [H1]
+   A video exits:   710 trades  win  29%  avg -0.018R  t  -0.2  total    -12.9R  | 1st half -0.074 2nd half +0.038 | markets + 0/1
+   B usual exits:   710 trades  win  26%  avg -0.235R  t  -4.7  total   -167.0R  | 1st half -0.385 2nd half -0.086 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.095R | median spread 0.07R | median bars held 14 | 2014-03 -> 2026-10
+   best market (A): BTCUSD -0.018R on 710; worst: BTCUSD -0.018R
+
+== 10b same + EMA200 filter (video tip)  [H4]
+   A video exits:   184 trades  win  35%  avg +0.121R  t  +1.1  total    +22.3R  | 1st half +0.346 2nd half -0.104 | markets + 1/1
+   B usual exits:   184 trades  win  33%  avg -0.045R  t  -0.4  total     -8.2R  | 1st half -0.050 2nd half -0.039 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.021R | median spread 0.03R | median bars held 17 | 2014-03 -> 2026-11
+   best market (A): BTCUSD +0.121R on 184; worst: BTCUSD +0.121R
+
+== 11 CANDLE doji (at 2-touch S/R; stop beyond -1 ATR, 2R)  [M15]
+   A video exits:   195 trades  win  26%  avg -0.239R  t  -2.5  total    -46.6R  | 1st half -0.123 2nd half -0.353 | markets + 0/1
+   B usual exits:    89 trades  win  29%  avg -0.131R  t  -0.9  total    -11.6R  | 1st half -0.050 2nd half -0.210 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.157R | median spread 0.12R | median bars held 16 | 2024-01 -> 2026-11
+   best market (A): BTCUSD -0.239R on 195; worst: BTCUSD -0.239R
+
+== 11 CANDLE doji (at 2-touch S/R; stop beyond -1 ATR, 2R)  [H1]
+   A video exits:   192 trades  win  24%  avg -0.331R  t  -3.6  total    -63.6R  | 1st half -0.424 2nd half -0.239 | markets + 0/1
+   B usual exits:    85 trades  win  22%  avg -0.345R  t  -2.5  total    -29.3R  | 1st half -0.575 2nd half -0.120 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.205R | median spread 0.08R | median bars held 18 | 2017-01 -> 2026-10
+   best market (A): BTCUSD -0.331R on 192; worst: BTCUSD -0.331R
+
+== 11 CANDLE doji (at 2-touch S/R; stop beyond -1 ATR, 2R)  [H4]
+   A video exits:    51 trades  win  31%  avg -0.117R  t  -0.6  total     -6.0R  | 1st half -0.334 2nd half +0.091 | markets + 0/1
+   B usual exits:    14 trades  win  43%  avg +0.247R  t  +0.6  total     +3.5R  | 1st half -0.184 2nd half +0.678 | markets + 1/1
+   coin (random side, same entry/stop/exit bar): -0.145R | median spread 0.04R | median bars held 16 | 2018-07 -> 2026-10
+   best market (A): BTCUSD -0.117R on 51; worst: BTCUSD -0.117R
+
+== 11 CANDLE doji (at 2-touch S/R; stop beyond -1 ATR, 2R)  [D1]
+   A video exits:     4 trades  win  25%  avg -0.318R  t  -0.4  total     -1.3R  | 1st half -1.033 2nd half +0.397 | markets + 0/1
+   B usual exits:     3 trades  win   0%  avg -1.049R  t -40.9  total     -3.1R  | 1st half -1.000 2nd half -1.074 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): +0.164R | median spread 0.01R | median bars held 12 | 2020-03 -> 2026-03
+
+== 11 CANDLE engulfing (at 2-touch S/R; stop beyond -1 ATR, 2R)  [M15]
+   A video exits:   878 trades  win  28%  avg -0.177R  t  -3.9  total   -155.5R  | 1st half -0.292 2nd half -0.063 | markets + 0/1
+   B usual exits:   421 trades  win  25%  avg -0.264R  t  -4.2  total   -111.2R  | 1st half -0.312 2nd half -0.217 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.190R | median spread 0.14R | median bars held 13 | 2024-01 -> 2026-11
+   best market (A): BTCUSD -0.177R on 878; worst: BTCUSD -0.177R
+
+== 11 CANDLE engulfing (at 2-touch S/R; stop beyond -1 ATR, 2R)  [H1]
+   A video exits:   771 trades  win  26%  avg -0.259R  t  -5.3  total   -199.8R  | 1st half -0.532 2nd half +0.013 | markets + 0/1
+   B usual exits:   364 trades  win  22%  avg -0.370R  t  -5.5  total   -134.6R  | 1st half -0.706 2nd half -0.033 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.228R | median spread 0.11R | median bars held 10 | 2015-08 -> 2026-10
+   best market (A): BTCUSD -0.259R on 771; worst: BTCUSD -0.259R
+
+== 11 CANDLE engulfing (at 2-touch S/R; stop beyond -1 ATR, 2R)  [H4]
+   A video exits:   162 trades  win  28%  avg -0.199R  t  -1.9  total    -32.3R  | 1st half -0.278 2nd half -0.120 | markets + 0/1
+   B usual exits:    66 trades  win  33%  avg -0.033R  t  -0.2  total     -2.2R  | 1st half -0.120 2nd half +0.054 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.109R | median spread 0.05R | median bars held 12 | 2015-08 -> 2026-10
+   best market (A): BTCUSD -0.199R on 162; worst: BTCUSD -0.199R
+
+== 11 CANDLE engulfing (at 2-touch S/R; stop beyond -1 ATR, 2R)  [D1]
+   A video exits:    24 trades  win  46%  avg +0.275R  t  +0.9  total     +6.6R  | 1st half +0.147 2nd half +0.402 | markets + 1/1
+   B usual exits:     5 trades  win  40%  avg +0.127R  t  +0.2  total     +0.6R  | 1st half -1.105 2nd half +0.949 | markets + 1/1
+   coin (random side, same entry/stop/exit bar): -0.064R | median spread 0.01R | median bars held 18 | 2015-08 -> 2026-08
+   best market (A): BTCUSD +0.275R on 24; worst: BTCUSD +0.275R
+
+== 11 CANDLE hammer (at 2-touch S/R; stop beyond -1 ATR, 2R)  [M15]
+   A video exits:   995 trades  win  27%  avg -0.198R  t  -4.7  total   -196.6R  | 1st half -0.256 2nd half -0.139 | markets + 0/1
+   B usual exits:   420 trades  win  25%  avg -0.259R  t  -4.1  total   -108.7R  | 1st half -0.279 2nd half -0.238 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.201R | median spread 0.16R | median bars held 8 | 2024-01 -> 2026-11
+   best market (A): BTCUSD -0.198R on 995; worst: BTCUSD -0.198R
+
+== 11 CANDLE hammer (at 2-touch S/R; stop beyond -1 ATR, 2R)  [H1]
+   A video exits:   826 trades  win  24%  avg -0.312R  t  -6.9  total   -257.4R  | 1st half -0.487 2nd half -0.136 | markets + 0/1
+   B usual exits:   347 trades  win  24%  avg -0.322R  t  -4.6  total   -111.6R  | 1st half -0.552 2nd half -0.092 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.263R | median spread 0.11R | median bars held 8 | 2015-08 -> 2026-11
+   best market (A): BTCUSD -0.312R on 826; worst: BTCUSD -0.312R
+
+== 11 CANDLE hammer (at 2-touch S/R; stop beyond -1 ATR, 2R)  [H4]
+   A video exits:   194 trades  win  32%  avg -0.082R  t  -0.8  total    -16.0R  | 1st half -0.329 2nd half +0.165 | markets + 0/1
+   B usual exits:    71 trades  win  37%  avg +0.066R  t  +0.4  total     +4.7R  | 1st half -0.261 2nd half +0.384 | markets + 1/1
+   coin (random side, same entry/stop/exit bar): -0.136R | median spread 0.06R | median bars held 9 | 2015-08 -> 2026-10
+   best market (A): BTCUSD -0.082R on 194; worst: BTCUSD -0.082R
+
+== 11 CANDLE hammer (at 2-touch S/R; stop beyond -1 ATR, 2R)  [D1]
+   A video exits:    25 trades  win  44%  avg +0.238R  t  +0.8  total     +5.9R  | 1st half +0.661 2nd half -0.154 | markets + 1/1
+   B usual exits:     6 trades  win  33%  avg -0.086R  t  -0.1  total     -0.5R  | 1st half +0.909 2nd half -1.080 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.128R | median spread 0.02R | median bars held 11 | 2015-08 -> 2026-10
+   best market (A): BTCUSD +0.238R on 25; worst: BTCUSD +0.238R
+
+== 11 CANDLE marubozu (at 2-touch S/R; stop beyond -1 ATR, 2R)  [M15]
+   A video exits:   866 trades  win  29%  avg -0.144R  t  -3.1  total   -124.6R  | 1st half -0.109 2nd half -0.179 | markets + 0/1
+   B usual exits:   563 trades  win  29%  avg -0.149R  t  -2.6  total    -84.1R  | 1st half -0.087 2nd half -0.212 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.153R | median spread 0.12R | median bars held 16 | 2024-01 -> 2026-11
+   best market (A): BTCUSD -0.144R on 866; worst: BTCUSD -0.144R
+
+== 11 CANDLE marubozu (at 2-touch S/R; stop beyond -1 ATR, 2R)  [H1]
+   A video exits:   349 trades  win  35%  avg +0.019R  t  +0.2  total     +6.5R  | 1st half +0.004 2nd half +0.033 | markets + 1/1
+   B usual exits:   231 trades  win  31%  avg -0.095R  t  -1.0  total    -21.9R  | 1st half -0.209 2nd half +0.018 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.069R | median spread 0.07R | median bars held 16 | 2014-05 -> 2026-11
+   best market (A): BTCUSD +0.019R on 349; worst: BTCUSD +0.019R
+
+== 11 CANDLE marubozu (at 2-touch S/R; stop beyond -1 ATR, 2R)  [H4]
+   A video exits:    59 trades  win  37%  avg +0.069R  t  +0.4  total     +4.1R  | 1st half +0.407 2nd half -0.257 | markets + 1/1
+   B usual exits:    42 trades  win  33%  avg -0.019R  t  -0.1  total     -0.8R  | 1st half +0.129 2nd half -0.168 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.039R | median spread 0.03R | median bars held 13 | 2014-05 -> 2026-09
+   best market (A): BTCUSD +0.069R on 59; worst: BTCUSD +0.069R
+
+== 11 CANDLE marubozu (at 2-touch S/R; stop beyond -1 ATR, 2R)  [D1]
+   A video exits:     9 trades  win  56%  avg +0.497R  t  +0.9  total     +4.5R  | 1st half +1.134 2nd half -0.011 | markets + 1/1
+   B usual exits:     6 trades  win  17%  avg -0.535R  t  -1.1  total     -3.2R  | 1st half -0.012 2nd half -1.059 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): +0.172R | median spread 0.01R | median bars held 15 | 2014-05 -> 2025-07
+
+== 11 CANDLE momentum (at 2-touch S/R; stop beyond -1 ATR, 2R)  [M15]
+   A video exits:   908 trades  win  32%  avg -0.068R  t  -1.5  total    -61.9R  | 1st half -0.023 2nd half -0.113 | markets + 0/1
+   B usual exits:   671 trades  win  28%  avg -0.160R  t  -3.1  total   -107.5R  | 1st half -0.127 2nd half -0.193 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.082R | median spread 0.09R | median bars held 21 | 2024-01 -> 2026-11
+   best market (A): BTCUSD -0.068R on 908; worst: BTCUSD -0.068R
+
+== 11 CANDLE momentum (at 2-touch S/R; stop beyond -1 ATR, 2R)  [H1]
+   A video exits:   650 trades  win  33%  avg -0.069R  t  -1.2  total    -44.8R  | 1st half -0.115 2nd half -0.023 | markets + 0/1
+   B usual exits:   461 trades  win  28%  avg -0.177R  t  -2.8  total    -81.8R  | 1st half -0.275 2nd half -0.080 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.095R | median spread 0.05R | median bars held 23 | 2015-03 -> 2026-10
+   best market (A): BTCUSD -0.069R on 650; worst: BTCUSD -0.069R
+
+== 11 CANDLE momentum (at 2-touch S/R; stop beyond -1 ATR, 2R)  [H4]
+   A video exits:   178 trades  win  35%  avg -0.008R  t  -0.1  total     -1.4R  | 1st half +0.042 2nd half -0.058 | markets + 0/1
+   B usual exits:   114 trades  win  35%  avg +0.025R  t  +0.2  total     +2.9R  | 1st half +0.026 2nd half +0.024 | markets + 1/1
+   coin (random side, same entry/stop/exit bar): -0.155R | median spread 0.03R | median bars held 26 | 2015-03 -> 2026-11
+   best market (A): BTCUSD -0.008R on 178; worst: BTCUSD -0.008R
+
+== 11 CANDLE momentum (at 2-touch S/R; stop beyond -1 ATR, 2R)  [D1]
+   A video exits:    33 trades  win  36%  avg -0.021R  t  -0.1  total     -0.7R  | 1st half +0.195 2nd half -0.223 | markets + 0/1
+   B usual exits:    17 trades  win  35%  avg -0.034R  t  -0.1  total     -0.6R  | 1st half +0.056 2nd half -0.114 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.035R | median spread 0.01R | median bars held 15 | 2015-03 -> 2026-09
+   best market (A): BTCUSD -0.021R on 33; worst: BTCUSD -0.021R
+
+== 11 CANDLE multi_wick (at 2-touch S/R; stop beyond -1 ATR, 2R)  [M15]
+   A video exits:   489 trades  win  28%  avg -0.167R  t  -2.8  total    -81.9R  | 1st half -0.227 2nd half -0.108 | markets + 0/1
+   B usual exits:   202 trades  win  25%  avg -0.259R  t  -2.8  total    -52.3R  | 1st half -0.303 2nd half -0.215 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.171R | median spread 0.14R | median bars held 11 | 2024-01 -> 2026-11
+   best market (A): BTCUSD -0.167R on 489; worst: BTCUSD -0.167R
+
+== 11 CANDLE multi_wick (at 2-touch S/R; stop beyond -1 ATR, 2R)  [H1]
+   A video exits:   546 trades  win  28%  avg -0.203R  t  -3.3  total   -110.6R  | 1st half -0.400 2nd half -0.005 | markets + 0/1
+   B usual exits:   221 trades  win  25%  avg -0.306R  t  -3.2  total    -67.6R  | 1st half -0.616 2nd half +0.001 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.218R | median spread 0.11R | median bars held 10 | 2016-12 -> 2026-11
+   best market (A): BTCUSD -0.203R on 546; worst: BTCUSD -0.203R
+
+== 11 CANDLE multi_wick (at 2-touch S/R; stop beyond -1 ATR, 2R)  [H4]
+   A video exits:   139 trades  win  26%  avg -0.263R  t  -2.4  total    -36.6R  | 1st half -0.340 2nd half -0.188 | markets + 0/1
+   B usual exits:    50 trades  win  20%  avg -0.437R  t  -2.6  total    -21.8R  | 1st half -0.665 2nd half -0.209 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.247R | median spread 0.05R | median bars held 11 | 2017-01 -> 2026-10
+   best market (A): BTCUSD -0.263R on 139; worst: BTCUSD -0.263R
+
+== 11 CANDLE multi_wick (at 2-touch S/R; stop beyond -1 ATR, 2R)  [D1]
+   A video exits:    15 trades  win  33%  avg -0.118R  t  -0.3  total     -1.8R  | 1st half -0.726 2nd half +0.413 | markets + 0/1
+   B usual exits:     4 trades  win   0%  avg -1.070R  t -32.3  total     -4.3R  | 1st half -1.026 2nd half -1.114 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.052R | median spread 0.02R | median bars held 18 | 2016-12 -> 2026-10
+
+== 11 CANDLE tweezer (at 2-touch S/R; stop beyond -1 ATR, 2R)  [M15]
+   A video exits:  1055 trades  win  25%  avg -0.252R  t  -6.3  total   -265.6R  | 1st half -0.323 2nd half -0.180 | markets + 0/1
+   B usual exits:   442 trades  win  27%  avg -0.203R  t  -3.2  total    -89.6R  | 1st half -0.208 2nd half -0.198 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.207R | median spread 0.15R | median bars held 9 | 2024-01 -> 2026-11
+   best market (A): BTCUSD -0.252R on 1055; worst: BTCUSD -0.252R
+
+== 11 CANDLE tweezer (at 2-touch S/R; stop beyond -1 ATR, 2R)  [H1]
+   A video exits:   881 trades  win  28%  avg -0.186R  t  -4.0  total   -163.7R  | 1st half -0.382 2nd half +0.010 | markets + 0/1
+   B usual exits:   370 trades  win  26%  avg -0.241R  t  -3.4  total    -89.1R  | 1st half -0.478 2nd half -0.004 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.202R | median spread 0.11R | median bars held 9 | 2015-08 -> 2026-11
+   best market (A): BTCUSD -0.186R on 881; worst: BTCUSD -0.186R
+
+== 11 CANDLE tweezer (at 2-touch S/R; stop beyond -1 ATR, 2R)  [H4]
+   A video exits:   214 trades  win  28%  avg -0.198R  t  -2.2  total    -42.5R  | 1st half -0.314 2nd half -0.083 | markets + 0/1
+   B usual exits:    80 trades  win  28%  avg -0.211R  t  -1.4  total    -16.8R  | 1st half -0.505 2nd half +0.084 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.111R | median spread 0.05R | median bars held 9 | 2015-08 -> 2026-10
+   best market (A): BTCUSD -0.198R on 214; worst: BTCUSD -0.198R
+
+== 11 CANDLE tweezer (at 2-touch S/R; stop beyond -1 ATR, 2R)  [D1]
+   A video exits:    30 trades  win  37%  avg -0.030R  t  -0.1  total     -0.9R  | 1st half -0.085 2nd half +0.025 | markets + 0/1
+   B usual exits:    12 trades  win   8%  avg -0.820R  t  -3.2  total     -9.8R  | 1st half -1.043 2nd half -0.596 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.036R | median spread 0.02R | median bars held 9 | 2015-08 -> 2026-10
+   best market (A): BTCUSD -0.030R on 30; worst: BTCUSD -0.030R
+
+== 12 S/R FORMULA (H1 zone tag + lower-chart swing/EMA20/pivot break, target next level)  [M5]
+   A video exits:   436 trades  win  42%  avg -0.191R  t  -3.0  total    -83.4R  | 1st half -0.199 2nd half -0.184 | markets + 0/1
+   B usual exits:   365 trades  win  24%  avg -0.291R  t  -4.3  total   -106.3R  | 1st half -0.266 2nd half -0.316 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.178R | median spread 0.14R | median bars held 12 | 2025-11 -> 2026-11
+   best market (A): BTCUSD -0.191R on 436; worst: BTCUSD -0.191R
+
+== 12 S/R FORMULA (H1 zone tag + lower-chart swing/EMA20/pivot break, target next level)  [M15]
+   A video exits:   917 trades  win  49%  avg -0.123R  t  -3.0  total   -113.0R  | 1st half -0.165 2nd half -0.082 | markets + 0/1
+   B usual exits:   711 trades  win  27%  avg -0.190R  t  -3.8  total   -135.1R  | 1st half -0.262 2nd half -0.118 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.125R | median spread 0.10R | median bars held 7 | 2024-01 -> 2026-11
+   best market (A): BTCUSD -0.123R on 917; worst: BTCUSD -0.123R
+
+== 13 SUPPLY/DEMAND risk entry (BOS + limit at zone middle, target leg low)  [H1]
+   A video exits:   427 trades  win   7%  avg -0.705R  t -11.5  total   -300.9R  | 1st half -0.710 2nd half -0.699 | markets + 0/1
+   B usual exits:   418 trades  win  19%  avg -0.441R  t  -7.7  total   -184.3R  | 1st half -0.545 2nd half -0.337 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.346R | median spread 0.54R | median bars held nan | 2016-12 -> 2026-10
+   best market (A): BTCUSD -0.705R on 427; worst: BTCUSD -0.705R
+
+== 13 SUPPLY/DEMAND risk entry (BOS + limit at zone middle, target leg low)  [H4]
+   A video exits:   112 trades  win  11%  avg -0.466R  t  -2.7  total    -52.2R  | 1st half -0.328 2nd half -0.605 | markets + 0/1
+   B usual exits:   109 trades  win  21%  avg -0.395R  t  -3.4  total    -43.0R  | 1st half -0.417 2nd half -0.373 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): +0.051R | median spread 0.21R | median bars held nan | 2017-09 -> 2026-10
+   best market (A): BTCUSD -0.466R on 112; worst: BTCUSD -0.466R
+
+== 13 SUPPLY/DEMAND risk entry (BOS + limit at zone middle, target leg low)  [D1]
+   A video exits:    11 trades  win   9%  avg -0.397R  t  -0.6  total     -4.4R  | 1st half -1.091 2nd half +0.181 | markets + 0/1
+   B usual exits:    11 trades  win  36%  avg +0.007R  t  +0.0  total     +0.1R  | 1st half +0.079 2nd half -0.052 | markets + 1/1
+   coin (random side, same entry/stop/exit bar): -0.214R | median spread 0.07R | median bars held nan | 2018-10 -> 2026-10
+
+== 14 FAKEOUT + 2 LOWER LOWS + FVG 50% limit  [M15]
+   A video exits:   802 trades  win  24%  avg -0.312R  t  -5.9  total   -250.6R  | 1st half -0.242 2nd half -0.383 | markets + 0/1
+   B usual exits:   273 trades  win  19%  avg -0.451R  t  -6.4  total   -123.0R  | 1st half -0.369 2nd half -0.531 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.238R | median spread 0.17R | median bars held nan | 2023-12 -> 2026-11
+   best market (A): BTCUSD -0.312R on 802; worst: BTCUSD -0.312R
+
+== 14 FAKEOUT + 2 LOWER LOWS + FVG 50% limit  [H1]
+   A video exits:   516 trades  win  27%  avg -0.189R  t  -2.5  total    -97.6R  | 1st half -0.295 2nd half -0.083 | markets + 0/1
+   B usual exits:   193 trades  win  23%  avg -0.310R  t  -3.4  total    -59.9R  | 1st half -0.382 2nd half -0.240 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.172R | median spread 0.11R | median bars held nan | 2013-06 -> 2026-11
+   best market (A): BTCUSD -0.189R on 516; worst: BTCUSD -0.189R
+
+== 14 FAKEOUT + 2 LOWER LOWS + FVG 50% limit  [H4]
+   A video exits:   125 trades  win  30%  avg -0.196R  t  -1.4  total    -24.5R  | 1st half -0.050 2nd half -0.340 | markets + 0/1
+   B usual exits:    53 trades  win  34%  avg -0.010R  t  -0.1  total     -0.6R  | 1st half -0.216 2nd half +0.187 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.152R | median spread 0.04R | median bars held nan | 2013-06 -> 2026-10
+   best market (A): BTCUSD -0.196R on 125; worst: BTCUSD -0.196R
+
+== 15a MANIPULATION volume >= 2x avg + candle < 0.5 ATR -> long  [H1]
+   A video exits:    21 trades  win  38%  avg +0.116R  t  +0.4  total     +2.4R  | 1st half -0.427 2nd half +0.609 | markets + 1/1
+   B usual exits:    16 trades  win  44%  avg +0.285R  t  +0.7  total     +4.6R  | 1st half -0.278 2nd half +0.847 | markets + 1/1
+   coin (random side, same entry/stop/exit bar): +0.211R | median spread 0.26R | median bars held 5 | 2017-04 -> 2022-11
+   best market (A): BTCUSD +0.116R on 21; worst: BTCUSD +0.116R
+
+== 15a MANIPULATION volume >= 2x avg + candle < 0.5 ATR -> long  [H4]
+   A video exits:     5 trades  win  40%  avg +0.165R  t  +0.2  total     +0.8R  | 1st half +0.452 2nd half -0.027 | markets + 1/1
+   B usual exits:     3 trades  win  33%  avg -0.039R  t  -0.0  total     -0.1R  | 1st half +1.905 2nd half -1.011 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): +0.111R | median spread 0.04R | median bars held 12 | 2017-04 -> 2022-07
+
+== 15a MANIPULATION volume >= 2x avg + candle < 0.5 ATR -> long  [D1]
+   A video exits: 1 trades
+   B usual exits: 1 trades
+   coin (random side, same entry/stop/exit bar): +0.751R | median spread 0.02R | median bars held 3 | 2016-12 -> 2016-12
+
+== 15b same, looser (volume >= 1.5x, candle < 0.8 ATR)  [M15]
+   A video exits:   387 trades  win  22%  avg -0.352R  t  -5.6  total   -136.1R  | 1st half -0.326 2nd half -0.377 | markets + 0/1
+   B usual exits:   178 trades  win  24%  avg -0.304R  t  -3.2  total    -54.1R  | 1st half -0.296 2nd half -0.312 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.235R | median spread 0.16R | median bars held 5 | 2024-01 -> 2026-11
+   best market (A): BTCUSD -0.352R on 387; worst: BTCUSD -0.352R
+
+== 15b same, looser (volume >= 1.5x, candle < 0.8 ATR)  [H1]
+   A video exits:   422 trades  win  20%  avg -0.424R  t  -7.3  total   -179.1R  | 1st half -0.550 2nd half -0.299 | markets + 0/1
+   B usual exits:   194 trades  win  23%  avg -0.332R  t  -3.6  total    -64.5R  | 1st half -0.259 2nd half -0.405 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.386R | median spread 0.20R | median bars held 3 | 2017-04 -> 2026-11
+   best market (A): BTCUSD -0.424R on 422; worst: BTCUSD -0.424R
+
+== 15b same, looser (volume >= 1.5x, candle < 0.8 ATR)  [H4]
+   A video exits:   113 trades  win  37%  avg +0.060R  t  +0.4  total     +6.8R  | 1st half +0.043 2nd half +0.077 | markets + 1/1
+   B usual exits:    54 trades  win  46%  avg +0.358R  t  +1.8  total    +19.3R  | 1st half +0.641 2nd half +0.075 | markets + 1/1
+   coin (random side, same entry/stop/exit bar): -0.070R | median spread 0.05R | median bars held 7 | 2016-12 -> 2026-11
+   best market (A): BTCUSD +0.060R on 113; worst: BTCUSD +0.060R
+
+== 15b same, looser (volume >= 1.5x, candle < 0.8 ATR)  [D1]
+   A video exits:    24 trades  win  29%  avg -0.163R  t  -0.6  total     -3.9R  | 1st half -0.306 2nd half -0.020 | markets + 0/1
+   B usual exits:    14 trades  win  43%  avg +0.188R  t  +0.5  total     +2.6R  | 1st half +0.212 2nd half +0.165 | markets + 1/1
+   coin (random side, same entry/stop/exit bar): -0.039R | median spread 0.02R | median bars held 4 | 2016-12 -> 2026-11
+   best market (A): BTCUSD -0.163R on 24; worst: BTCUSD -0.163R
+
+== 16 TRIANGLE breakout, measured-move target  [H1]
+   A video exits:   902 trades  win  24%  avg -0.254R  t  -4.6  total   -229.1R  | 1st half -0.347 2nd half -0.161 | markets + 0/1
+   B usual exits:   537 trades  win  26%  avg -0.245R  t  -4.3  total   -131.4R  | 1st half -0.324 2nd half -0.166 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.251R | median spread 0.16R | median bars held 5 | 2013-04 -> 2026-11
+   best market (A): BTCUSD -0.254R on 902; worst: BTCUSD -0.254R
+
+== 16 TRIANGLE breakout, measured-move target  [H4]
+   A video exits:   214 trades  win  24%  avg -0.340R  t  -3.1  total    -72.7R  | 1st half -0.297 2nd half -0.383 | markets + 0/1
+   B usual exits:   115 trades  win  23%  avg -0.350R  t  -3.0  total    -40.2R  | 1st half -0.343 2nd half -0.357 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.211R | median spread 0.07R | median bars held 6 | 2013-04 -> 2026-10
+   best market (A): BTCUSD -0.340R on 214; worst: BTCUSD -0.340R
+
+== 16 TRIANGLE breakout, measured-move target  [D1]
+   A video exits:    38 trades  win  32%  avg +0.148R  t  +0.4  total     +5.6R  | 1st half +0.566 2nd half -0.269 | markets + 1/1
+   B usual exits:    20 trades  win  30%  avg -0.209R  t  -0.7  total     -4.2R  | 1st half +0.032 2nd half -0.450 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): +0.017R | median spread 0.02R | median bars held 9 | 2013-04 -> 2026-07
+   best market (A): BTCUSD +0.148R on 38; worst: BTCUSD +0.148R
+
+== 17 DIVERGENCE N=10 RSI(14), exit close > prior high / 10 days  [D1]
+   A video exits:    57 trades  win  61%  avg -0.053R  t  -0.8  total     -3.0R  | 1st half -0.062 2nd half -0.045 | markets + 0/1
+   B usual exits:    11 trades  win  18%  avg -0.538R  t  -1.5  total     -5.9R  | 1st half +0.136 2nd half -1.100 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.032R | median spread 0.01R | median bars held 3 | 2014-08 -> 2026-11
+   best market (A): BTCUSD -0.053R on 57; worst: BTCUSD -0.053R
+
+== 17 DIVERGENCE N=10 RSI(2), exit close > prior high / 10 days  [D1]
+   A video exits:   127 trades  win  63%  avg -0.025R  t  -0.6  total     -3.2R  | 1st half -0.045 2nd half -0.006 | markets + 0/1
+   B usual exits:    57 trades  win  30%  avg -0.217R  t  -1.2  total    -12.4R  | 1st half -0.464 2nd half +0.021 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.030R | median spread 0.01R | median bars held 3 | 2013-06 -> 2026-11
+   best market (A): BTCUSD -0.025R on 127; worst: BTCUSD -0.025R
+
+== 17 DIVERGENCE N=2 RSI(14), exit close > prior high / 10 days  [D1]
+   A video exits:    31 trades  win  61%  avg +0.009R  t  +0.1  total     +0.3R  | 1st half -0.119 2nd half +0.129 | markets + 1/1
+   B usual exits:     5 trades  win  20%  avg -0.474R  t  -0.8  total     -2.4R  | 1st half +0.428 2nd half -1.075 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.039R | median spread 0.01R | median bars held 3 | 2014-12 -> 2026-06
+   best market (A): BTCUSD +0.009R on 31; worst: BTCUSD +0.009R
+
+== 17 DIVERGENCE N=2 RSI(2), exit close > prior high / 10 days  [D1]
+   A video exits:    66 trades  win  62%  avg -0.035R  t  -0.6  total     -2.3R  | 1st half -0.102 2nd half +0.031 | markets + 0/1
+   B usual exits:    29 trades  win  31%  avg -0.160R  t  -0.6  total     -4.6R  | 1st half -0.247 2nd half -0.079 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.033R | median spread 0.01R | median bars held 3 | 2013-07 -> 2026-10
+   best market (A): BTCUSD -0.035R on 66; worst: BTCUSD -0.035R
+
+== 17 DIVERGENCE N=5 RSI(14), exit close > prior high / 10 days  [D1]
+   A video exits:    46 trades  win  63%  avg +0.006R  t  +0.1  total     +0.3R  | 1st half +0.049 2nd half -0.036 | markets + 1/1
+   B usual exits:     9 trades  win  11%  avg -0.767R  t  -2.3  total     -6.9R  | 1st half -0.302 2nd half -1.140 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.038R | median spread 0.01R | median bars held 3 | 2013-06 -> 2026-11
+   best market (A): BTCUSD +0.006R on 46; worst: BTCUSD +0.006R
+
+== 17 DIVERGENCE N=5 RSI(2), exit close > prior high / 10 days  [D1]
+   A video exits:   122 trades  win  64%  avg -0.010R  t  -0.2  total     -1.2R  | 1st half -0.034 2nd half +0.014 | markets + 0/1
+   B usual exits:    51 trades  win  31%  avg -0.169R  t  -0.8  total     -8.6R  | 1st half -0.245 2nd half -0.095 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.027R | median spread 0.01R | median bars held 3 | 2013-06 -> 2026-11
+   best market (A): BTCUSD -0.010R on 122; worst: BTCUSD -0.010R
+
+== 18a FIB 1040% (0.5-0.618 box, retest, limit 0.88, target the high)  [M30]
+   A video exits:   380 trades  win  10%  avg -0.281R  t  -2.5  total   -106.6R  | 1st half -0.446 2nd half -0.115 | markets + 0/1
+   B usual exits:   222 trades  win  30%  avg -0.124R  t  -1.3  total    -27.4R  | 1st half -0.179 2nd half -0.068 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.153R | median spread 0.30R | median bars held nan | 2020-10 -> 2026-10
+   best market (A): BTCUSD -0.281R on 380; worst: BTCUSD -0.281R
+
+== 18a FIB 1040% (0.5-0.618 box, retest, limit 0.88, target the high)  [H1]
+   A video exits:   270 trades  win  10%  avg -0.290R  t  -2.2  total    -78.3R  | 1st half -0.521 2nd half -0.059 | markets + 0/1
+   B usual exits:   172 trades  win  29%  avg -0.143R  t  -1.4  total    -24.6R  | 1st half -0.311 2nd half +0.025 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): +0.018R | median spread 0.25R | median bars held nan | 2013-06 -> 2026-10
+   best market (A): BTCUSD -0.290R on 270; worst: BTCUSD -0.290R
+
+== 18a FIB 1040% (0.5-0.618 box, retest, limit 0.88, target the high)  [H4]
+   A video exits:    71 trades  win  15%  avg +0.013R  t  +0.0  total     +0.9R  | 1st half -0.325 2nd half +0.341 | markets + 1/1
+   B usual exits:    47 trades  win  32%  avg -0.168R  t  -0.7  total     -7.9R  | 1st half -0.705 2nd half +0.346 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): +0.082R | median spread 0.11R | median bars held nan | 2013-06 -> 2026-10
+   best market (A): BTCUSD +0.013R on 71; worst: BTCUSD +0.013R
+
+== 18b same with 0.886  [M30]
+   A video exits:   379 trades  win   9%  avg -0.305R  t  -2.7  total   -115.4R  | 1st half -0.497 2nd half -0.113 | markets + 0/1
+   B usual exits:   222 trades  win  27%  avg -0.190R  t  -2.1  total    -42.3R  | 1st half -0.286 2nd half -0.095 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.162R | median spread 0.31R | median bars held nan | 2020-10 -> 2026-10
+   best market (A): BTCUSD -0.305R on 379; worst: BTCUSD -0.305R
+
+== 18b same with 0.886  [H1]
+   A video exits:   268 trades  win  10%  avg -0.280R  t  -2.0  total    -75.0R  | 1st half -0.551 2nd half -0.008 | markets + 0/1
+   B usual exits:   170 trades  win  28%  avg -0.168R  t  -1.6  total    -28.5R  | 1st half -0.340 2nd half +0.005 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.055R | median spread 0.26R | median bars held nan | 2013-06 -> 2026-10
+   best market (A): BTCUSD -0.280R on 268; worst: BTCUSD -0.280R
+
+== 18b same with 0.886  [H4]
+   A video exits:    70 trades  win  14%  avg -0.037R  t  -0.1  total     -2.6R  | 1st half -0.294 2nd half +0.221 | markets + 0/1
+   B usual exits:    46 trades  win  33%  avg -0.148R  t  -0.6  total     -6.8R  | 1st half -0.569 2nd half +0.274 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): +0.092R | median spread 0.11R | median bars held nan | 2013-06 -> 2026-10
+   best market (A): BTCUSD -0.037R on 70; worst: BTCUSD -0.037R
+
+== 19 LIQUIDITY GRAB reversal (close back + break of grab candle, target recent high)  [M15]
+   A video exits:  1341 trades  win  40%  avg -0.251R  t  -8.4  total   -337.2R  | 1st half -0.243 2nd half -0.260 | markets + 0/1
+   B usual exits:   533 trades  win  27%  avg -0.189R  t  -3.3  total   -100.6R  | 1st half -0.175 2nd half -0.202 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.199R | median spread 0.16R | median bars held 5 | 2024-01 -> 2026-11
+   best market (A): BTCUSD -0.251R on 1341; worst: BTCUSD -0.251R
+
+== 19 LIQUIDITY GRAB reversal (close back + break of grab candle, target recent high)  [H1]
+   A video exits:   827 trades  win  42%  avg -0.175R  t  -3.8  total   -145.1R  | 1st half -0.293 2nd half -0.058 | markets + 0/1
+   B usual exits:   314 trades  win  26%  avg -0.229R  t  -3.0  total    -72.0R  | 1st half -0.300 2nd half -0.159 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.152R | median spread 0.11R | median bars held 6 | 2014-02 -> 2026-11
+   best market (A): BTCUSD -0.175R on 827; worst: BTCUSD -0.175R
+
+== 19 LIQUIDITY GRAB reversal (close back + break of grab candle, target recent high)  [H4]
+   A video exits:   188 trades  win  41%  avg -0.112R  t  -1.0  total    -21.1R  | 1st half -0.031 2nd half -0.194 | markets + 0/1
+   B usual exits:    71 trades  win  31%  avg -0.099R  t  -0.6  total     -7.0R  | 1st half +0.008 2nd half -0.203 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.073R | median spread 0.05R | median bars held 5 | 2014-02 -> 2026-11
+   best market (A): BTCUSD -0.112R on 188; worst: BTCUSD -0.112R
+
+== 19 LIQUIDITY GRAB reversal (close back + break of grab candle, target recent high)  [D1]
+   A video exits:    29 trades  win  45%  avg +0.114R  t  +0.3  total     +3.3R  | 1st half +0.565 2nd half -0.307 | markets + 1/1
+   B usual exits:    14 trades  win  14%  avg -0.615R  t  -2.1  total     -8.6R  | 1st half -0.614 2nd half -0.615 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): +0.031R | median spread 0.02R | median bars held 8 | 2014-02 -> 2026-07
+   best market (A): BTCUSD +0.114R on 29; worst: BTCUSD +0.114R
+
+== 20 ORDER BLOCK + confirmation candle (first touch)  [M15]
+   A video exits:  1070 trades  win  35%  avg -0.296R  t  -8.6  total   -317.1R  | 1st half -0.316 2nd half -0.277 | markets + 0/1
+   B usual exits:   667 trades  win  24%  avg -0.279R  t  -5.6  total   -186.3R  | 1st half -0.330 2nd half -0.229 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.228R | median spread 0.18R | median bars held 3 | 2024-01 -> 2026-11
+   best market (A): BTCUSD -0.296R on 1070; worst: BTCUSD -0.296R
+
+== 20 ORDER BLOCK + confirmation candle (first touch)  [H1]
+   A video exits:   718 trades  win  35%  avg -0.302R  t  -6.4  total   -217.2R  | 1st half -0.374 2nd half -0.231 | markets + 0/1
+   B usual exits:   458 trades  win  27%  avg -0.230R  t  -3.7  total   -105.1R  | 1st half -0.382 2nd half -0.077 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.222R | median spread 0.12R | median bars held 4 | 2015-03 -> 2026-11
+   best market (A): BTCUSD -0.302R on 718; worst: BTCUSD -0.302R
+
+== 20 ORDER BLOCK + confirmation candle (first touch)  [H4]
+   A video exits:   168 trades  win  32%  avg -0.366R  t  -4.1  total    -61.4R  | 1st half -0.446 2nd half -0.285 | markets + 0/1
+   B usual exits:   111 trades  win  28%  avg -0.192R  t  -1.5  total    -21.3R  | 1st half -0.266 2nd half -0.120 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.168R | median spread 0.06R | median bars held 3 | 2015-03 -> 2026-10
+   best market (A): BTCUSD -0.366R on 168; worst: BTCUSD -0.366R
+
+== 21a SUPPLY/DEMAND zone first return (limit at zone edge)  [M15]
+   A video exits:  2913 trades  win  20%  avg -0.442R  t -19.0  total  -1286.9R  | 1st half -0.518 2nd half -0.365 | markets + 0/1
+   B usual exits:  2088 trades  win  24%  avg -0.299R  t -10.7  total   -624.6R  | 1st half -0.361 2nd half -0.237 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.338R | median spread 0.33R | median bars held nan | 2024-01 -> 2026-11
+   best market (A): BTCUSD -0.442R on 2913; worst: BTCUSD -0.442R
+
+== 21a SUPPLY/DEMAND zone first return (limit at zone edge)  [H1]
+   A video exits:  2038 trades  win  21%  avg -0.360R  t -10.8  total   -733.2R  | 1st half -0.504 2nd half -0.215 | markets + 0/1
+   B usual exits:  1410 trades  win  25%  avg -0.275R  t  -7.9  total   -387.2R  | 1st half -0.430 2nd half -0.120 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.309R | median spread 0.23R | median bars held nan | 2014-01 -> 2026-11
+   best market (A): BTCUSD -0.360R on 2038; worst: BTCUSD -0.360R
+
+== 21a SUPPLY/DEMAND zone first return (limit at zone edge)  [H4]
+   A video exits:   492 trades  win  21%  avg -0.391R  t  -6.2  total   -192.4R  | 1st half -0.431 2nd half -0.351 | markets + 0/1
+   B usual exits:   330 trades  win  27%  avg -0.223R  t  -3.1  total    -73.6R  | 1st half -0.267 2nd half -0.179 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.248R | median spread 0.11R | median bars held nan | 2014-01 -> 2026-11
+   best market (A): BTCUSD -0.391R on 492; worst: BTCUSD -0.391R
+
+== 21a SUPPLY/DEMAND zone first return (limit at zone edge)  [D1]
+   A video exits:    86 trades  win  28%  avg -0.352R  t  -2.6  total    -30.3R  | 1st half -0.511 2nd half -0.193 | markets + 0/1
+   B usual exits:    60 trades  win  27%  avg -0.291R  t  -1.7  total    -17.5R  | 1st half -0.298 2nd half -0.284 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): +0.084R | median spread 0.04R | median bars held nan | 2014-01 -> 2026-11
+   best market (A): BTCUSD -0.352R on 86; worst: BTCUSD -0.352R
+
+== 21b same, only zones with a fair value gap (video trick)  [M15]
+   A video exits:  1054 trades  win  14%  avg -0.485R  t -11.3  total   -511.4R  | 1st half -0.575 2nd half -0.395 | markets + 0/1
+   B usual exits:   730 trades  win  23%  avg -0.324R  t  -7.0  total   -236.8R  | 1st half -0.362 2nd half -0.287 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.357R | median spread 0.40R | median bars held nan | 2024-01 -> 2026-11
+   best market (A): BTCUSD -0.485R on 1054; worst: BTCUSD -0.485R
+
+== 21b same, only zones with a fair value gap (video trick)  [H1]
+   A video exits:   704 trades  win  17%  avg -0.345R  t  -5.4  total   -242.6R  | 1st half -0.465 2nd half -0.224 | markets + 0/1
+   B usual exits:   483 trades  win  25%  avg -0.266R  t  -4.5  total   -128.7R  | 1st half -0.409 2nd half -0.124 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.304R | median spread 0.26R | median bars held nan | 2014-01 -> 2026-11
+   best market (A): BTCUSD -0.345R on 704; worst: BTCUSD -0.345R
+
+== 21b same, only zones with a fair value gap (video trick)  [H4]
+   A video exits:   194 trades  win  20%  avg -0.364R  t  -3.2  total    -70.7R  | 1st half -0.409 2nd half -0.320 | markets + 0/1
+   B usual exits:   127 trades  win  26%  avg -0.245R  t  -2.1  total    -31.1R  | 1st half -0.400 2nd half -0.092 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.135R | median spread 0.11R | median bars held nan | 2014-01 -> 2026-11
+   best market (A): BTCUSD -0.364R on 194; worst: BTCUSD -0.364R
+
+== 21b same, only zones with a fair value gap (video trick)  [D1]
+   A video exits:    24 trades  win   8%  avg -0.783R  t  -4.0  total    -18.8R  | 1st half -0.787 2nd half -0.780 | markets + 0/1
+   B usual exits:    16 trades  win   0%  avg -1.091R  t -44.6  total    -17.5R  | 1st half -1.089 2nd half -1.094 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): +0.310R | median spread 0.04R | median bars held nan | 2014-01 -> 2026-11
+   best market (A): BTCUSD -0.783R on 24; worst: BTCUSD -0.783R
+
+== 22 WICK sentiment (long lower wick -> up)  [M15]
+   A video exits:  5439 trades  win  25%  avg -0.260R  t -14.8  total  -1413.6R  | 1st half -0.298 2nd half -0.221 | markets + 0/1
+   B usual exits:  2505 trades  win  26%  avg -0.240R  t  -9.2  total   -601.0R  | 1st half -0.258 2nd half -0.222 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.224R | median spread 0.18R | median bars held 5 | 2023-12 -> 2026-11
+   best market (A): BTCUSD -0.260R on 5439; worst: BTCUSD -0.260R
+
+== 22 WICK sentiment (long lower wick -> up)  [H1]
+   A video exits:  5791 trades  win  18%  avg -0.490R  t -31.5  total  -2838.9R  | 1st half -0.774 2nd half -0.207 | markets + 0/1
+   B usual exits:  2816 trades  win  18%  avg -0.468R  t -21.2  total  -1317.5R  | 1st half -0.679 2nd half -0.256 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.453R | median spread 0.21R | median bars held 2 | 2013-01 -> 2026-11
+   best market (A): BTCUSD -0.490R on 5791; worst: BTCUSD -0.490R
+
+== 22 WICK sentiment (long lower wick -> up)  [H4]
+   A video exits:  1170 trades  win  28%  avg -0.209R  t  -5.2  total   -244.9R  | 1st half -0.318 2nd half -0.101 | markets + 0/1
+   B usual exits:   606 trades  win  33%  avg -0.067R  t  -1.2  total    -40.5R  | 1st half -0.109 2nd half -0.025 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.192R | median spread 0.06R | median bars held 5 | 2013-01 -> 2026-11
+   best market (A): BTCUSD -0.209R on 1170; worst: BTCUSD -0.209R
+
+== 22 WICK sentiment (long lower wick -> up)  [D1]
+   A video exits:   222 trades  win  37%  avg +0.031R  t  +0.3  total     +6.9R  | 1st half +0.100 2nd half -0.038 | markets + 1/1
+   B usual exits:   124 trades  win  42%  avg +0.175R  t  +1.3  total    +21.7R  | 1st half +0.266 2nd half +0.084 | markets + 1/1
+   coin (random side, same entry/stop/exit bar): -0.027R | median spread 0.02R | median bars held 6 | 2013-01 -> 2026-11
+   best market (A): BTCUSD +0.031R on 222; worst: BTCUSD +0.031R
+
+== 23a FIB GOLDEN ZONE (fractals 10, limit 0.382, stop below 0.618)  [H1]
+   A video exits:  1511 trades  win  22%  avg -0.363R  t -10.0  total   -548.0R  | 1st half -0.507 2nd half -0.218 | markets + 0/1
+   B usual exits:   959 trades  win  24%  avg -0.327R  t  -7.7  total   -313.3R  | 1st half -0.492 2nd half -0.162 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.360R | median spread 0.17R | median bars held nan | 2013-04 -> 2026-11
+   best market (A): BTCUSD -0.363R on 1511; worst: BTCUSD -0.363R
+
+== 23a FIB GOLDEN ZONE (fractals 10, limit 0.382, stop below 0.618)  [H4]
+   A video exits:   355 trades  win  22%  avg -0.341R  t  -4.1  total   -120.9R  | 1st half -0.513 2nd half -0.169 | markets + 0/1
+   B usual exits:   226 trades  win  23%  avg -0.343R  t  -4.0  total    -77.5R  | 1st half -0.582 2nd half -0.104 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.272R | median spread 0.08R | median bars held nan | 2013-04 -> 2026-11
+   best market (A): BTCUSD -0.341R on 355; worst: BTCUSD -0.341R
+
+== 23b same + 200 EMA confluence  [H1]
+   A video exits:  1027 trades  win  24%  avg -0.328R  t  -7.9  total   -337.1R  | 1st half -0.488 2nd half -0.168 | markets + 0/1
+   B usual exits:  1027 trades  win  24%  avg -0.322R  t  -7.9  total   -331.1R  | 1st half -0.468 2nd half -0.177 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.301R | median spread 0.14R | median bars held nan | 2013-06 -> 2026-11
+   best market (A): BTCUSD -0.328R on 1027; worst: BTCUSD -0.328R
+
+== 23b same + 200 EMA confluence  [H4]
+   A video exits:   251 trades  win  25%  avg -0.258R  t  -2.6  total    -64.7R  | 1st half -0.374 2nd half -0.143 | markets + 0/1
+   B usual exits:   251 trades  win  25%  avg -0.303R  t  -3.7  total    -76.0R  | 1st half -0.480 2nd half -0.127 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.181R | median spread 0.06R | median bars held nan | 2013-06 -> 2026-11
+   best market (A): BTCUSD -0.258R on 251; worst: BTCUSD -0.258R

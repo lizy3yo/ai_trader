@@ -1,4 +1,4 @@
-# What works — master log (updated 2026-11-15, after round 22)
+# What works — master log (updated 2026-11-22, after round 24)
 
 After 21 research rounds and 50,000+ tested setups (gold, silver, BTC, ETH, S&P 500, Nasdaq,
 10 other indices, 7 FX majors, 735 US stocks, 30+ YouTube strategies), these are the only
@@ -89,8 +89,75 @@ Launcher: `run_portfolio.bat` (demo first).
   control-shift + strength at zones, H4 zone refinement to H1, NY-open AMD + inverse FVG
   ("$1.4 million"), order-flow proxy (absorption + CVD divergence), bare hammer / strength
   candles, Bitcoin power-law corridor ($1 -> $7 vs $246 holding)
+- Round 23 (4 Trading Lab videos, plan approved before testing: `results/R23_PROTOCOL.md`):
+  MACD "Anti" 3/10/16 (Linda Raschke), RSI 80/20 confirmed on 3 charts (0 setups: almost never
+  happens), RSI pullback to 50, false breakouts into higher-timeframe FVGs, FVG with 6 factors,
+  plain FVG retests — all negative on all 11 markets
+- Round 24 (30 Trading Lab videos, plan written before the full run: `results/R24_PROTOCOL.md`,
+  results `results/video_r24/summary.txt` + `extra.txt`): **0 of 301 rule/chart/exit combinations
+  passed**, only 20 averaged positive at all. Includes DEMA SuperTrend ("130%"), SSL + CMF ("double
+  your account"), 0.88 Fibonacci ("1040%"), RSI scalping, golden-zone / Fibonacci guides, order blocks
+  (a look-ahead bug showing 75% wins was caught and fixed), supply/demand, triangles, 7 candlestick
+  patterns, confirmation indicators (Donchian ribbon / all-green filters), Larry Williams Donchian 96,
+  NY-open sweep + FVG ("$70,536"), smoothed Heikin Ashi, pattern projection ("predicts the future"),
+  BNF dip buying, Kullamägi breakouts (54 stocks: median trade −1R, the average rides on one trade).
+  Claims checked: MACD long-only trails buy-and-hold on S&P and gold (the video said gold beats it);
+  the "best" MACD 2/60/2 makes 4.7%/yr vs 12.5% holding; wider ATR stops get hit less (76% → 64%) but
+  still lose; RSI divergence N=2 matches the 81% win rate but on only 22 trades in 15 years; waiting in
+  cash when the S&P looks stretched ended level with plain monthly buying (2.63x vs 2.64x)
 - Confluence setups, EMA universe (5,760 combos), macro filters, US single stocks, broad
   multi-market trend following, BTC breakouts, presidential cycle timing
+
+## 3b. News (jobs report, CPI, Fed) — tested 2026-11-22
+Plan `results/NEWS_PROTOCOL.md`, official dates `data/news_events.csv` (BLS + Federal Reserve),
+code `tools/news_study.py`, results `results/news/summary.txt`. 2016–2026, 11 markets, real costs.
+- **Size is predictable**: the release hour moves 2–5x a normal hour (Fed hour on forex ~5x). Weeks
+  with news move only ~10% more than weeks without.
+- **Direction is not**: following the first spike loses on every event and almost every market
+  (−0.06 to −0.10 of a day's range per trade after costs); fading it has no edge either.
+- **Pre-Fed drift** (buy the day before, sell before 14:00): Nasdaq +0.14 day-range (t 2.9) on hourly
+  data, but only t 1.4 on daily data 2011–2026 and nothing on the S&P → not proven, ~1.5%/yr at best.
+- **Bots**: S&P dip-buyer trades held over a news day average −0.02R vs +0.11R otherwise (t 2.1, a
+  hint only); gold trend still earns on news days → do not filter gold.
+- **Round 2, 10 deeper ideas** (`results/NEWS_PLAN_2.md`, `tools/news_study2.py` / `news_study3.py`, results
+  `results/news/summary2.txt`, `summary3.txt`; ForexFactory forecast history 2016–Apr 2025 + Investing.com 2026 in
+  `data/forecasts/`, 89 Fed statements in `data/fomc_statements/`): 268 variants. Market agreement, trend filter,
+  next-days drift, Powell press-conference fade, pre-release straddle (2025–26: −0.16, t −5.9), Fed wording score,
+  quiet-before-news, machine-learning combo (−0.05, t −3.4): **no edge**. The real surprise (actual − forecast)
+  is priced in the first 15 minutes (first bar agrees 82% CPI / 71% jobs); trading it 15 min later: +0.08
+  (t 3.6) in 2022–24 but −0.04 on 12 hidden CPI releases → fails.
+- **One hint to watch**: on the biggest 20% of Fed-day reactions, following the 14:00 move from 15:00 to the next
+  day's 16:00 made money on 70% of Fed days 2016–24 and 5 of 6 in 2025–26 (+0.49 day-range per day), but
+  only t 1.8 / 1.6 counted per Fed day and 3–4 signals a year → demo-watch only, not proven.
+- **Round 3 (2026-11-22, `results/DEEP_DIVE_PLAN.md`)**: all 4,819 ForexFactory high-impact events, 8 currencies
+  (`tools/news_ff.py`, `results/news/summary_ff.txt`): 36 rule x stop/target versions, **0 with 60% wins and profit**.
+  The release candle follows the surprise 62% of the time (+1.4x a normal candle), but 15 minutes later what
+  is left is a coin flip (+0.08 candle, 50%) against a 0.44-candle spread.
+- **The only real news edge is speed** (`tools/news_ticks.py`, real XM ticks, 7 CPI / jobs releases 2026):
+  entering within 1 second of 08:30:00 in the surprise direction wins 91–94% (+52% of the 15-min move); at 1.5 s
+  70% and +10%; from 2 s on, a coin flip. XM's own quotes jump 1.0–1.75 s after the release, so this edge =
+  trading before the broker's price updates (latency arbitrage): needs a paid millisecond news feed, and
+  brokers' terms usually forbid it (profits can be cancelled). Not usable for us.
+- Data clock warning: H1 forex 2011–13 is 1 hour early; gold before 2013 and indices before 2016 have
+  unreliable intraday timestamps.
+
+## 3c. Scalping deep dive (2026-11-22, `tools/scalp_deep.py` → `results/scalp_deep.txt`)
+- Real XM Standard spreads (ticks, Jul–Nov 2026) vs the typical 1-minute move at the cheapest hour:
+  EURUSD 118%, GBPUSD 105%, USDJPY 89%, BTC 62%, US500 27%, GOLD 19%, US100 15%. A 1:1 forex scalp with a
+  stop of 2x the 1-minute range must win 72–79% just to break even.
+- Random 1:1 scalps (cost of trading alone): forex M1 −0.5 to −0.97R per trade; gold / US100 / US500 M5
+  −0.04 to −0.10R. Only gold and the US indices on M5 are even close.
+- $10–20 a day: with a (so far unfound) +0.05R edge, 5 trades/day at 2% risk needs about $2,000–4,000 for
+  $10–20/day; the proven bots make ~$1.6/day (S&P) and ~$6.7/day (gold) per $10,000 on average.
+
+## 3d. Sessions (2026-11-22, plan `results/SESSION_PLAN.md`, `tools/session_study.py` → `results/session_study.txt`)
+Sessions in NY time: Asia 19–03, London 03–08, Overlap 08–12, NY afternoon 12–17.
+- **Cheapest session for every market is the London + NY overlap (08–12 NY)**: e.g. EURUSD spread = 53% of a
+  5-min move (111% in Asia), US100 8%, GOLD 9%. Asia and the 17–19 rollover are the most expensive.
+- Random scalps lose least in the overlap (M5 gold −0.08R, US100 −0.07R, US500 −0.08R; forex −0.24 to −0.33R).
+- **All 309 intraday rules from rounds 21–24 split by session (1.5 million trades, 1,410 cells): 0 pass**; best
+  luck score 2.2. The overlap and NY afternoon have the most positive cells (10%) vs Asia / London (3–4%).
+- Gold trend bot: NY-afternoon entries −0.05R vs +0.35R the rest (t 1.8 only, and positive since 2021) → no change.
 
 ## 4. Risk per trade matters as much as the strategy
 Monte Carlo of the S&P dip-buyer's real edge (73% wins, +0.084R/trade), $100 start, 500 trades

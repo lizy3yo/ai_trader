@@ -1,0 +1,103 @@
+# Get PERFECT Entries Using Fibonacci Retracement
+# duration 8.3 min
+
+[00:00] this is the
+[00:03] Tool yeah, you probably have heard of it and unfortunately most traders use the Fibonacci tool completely wrong
+[00:10] I'm gonna show you how to use it correctly and give you an amazing strategy using this strategy will give you sniper
+[00:16] Entries with tight stop losses and huge take profits then for the cherry on top
+[00:21] I'll give you a secret hack that will completely change the way you trade with the Fibonacci forever. Yeah, that sounds
+[00:28] Awesome. So basically after this video you'll be a Fibonacci pro
+[00:32] Let's get straight to it to start us off
+[00:34] We have to go over how the market moves to put it extremely simple
+[00:39] The market will make moves like this a move with a big trend upwards a retracement and then the process continued making this point a
+[00:47] beautiful entry and that's exactly our goal with the Fibonacci retracement tool is to predict the end of this pullback point as
+[00:54] Accurate as possible so we can enter here and benefit from the move upwards with as little risk as possible
+[01:00] Which is exactly what the strategy does now
+[01:03] There's a lot of controversy on what Fibonacci levels are the best trader after trader will sit there and fight on what they think
+[01:10] The best levels are I think zero point seven. Oh six and zero point six one eight are the best levels. That's absolutely
+[01:16] preposterous obviously the zero point seven nine than the zero point five levels of the best actually
+[01:22] I've done my analysis and the zero point three eight two level is the most profitable
+[01:26] Yeah, you get my point lots of traders use different levels
+[01:29] But for my testing and this specific strategy these levels worth the best. But first let's talk about
+[01:38] If you're a new trader and haven't heard of hankertrade you need to look them up
+[01:42] They are who I use as my personal forex broker and there's a reason for that one. They're pretty hot
+[01:49] All jokes aside
+[01:50] They're awesome low fees low spreads and they make it extremely easy to execute order
+[01:56] The reasoning why I think they are so good for beginner traders is because they basically help fund your account when first starting out if
+[02:02] You use the link in my description hankertrade will match whatever you first deposit
+[02:07] So if you put in say a hundred dollars, they will literally give you a hundred dollars. I've never seen another broker do that
+[02:13] They're awesome. I'll put a link in my description. Go check them out. All right now
+[02:16] It's time to go over the best setting. I'll be using trading view as my charting platform
+[02:20] If you need a link to it
+[02:21] I have one in the description first put your Fibonacci tool on your chart and then go to the setting here are the levels
+[02:27] We'll be using zero zero point three two zero point five zero point six one eight and one giving you something
+[02:33] That looks like this. These three levels are the most important in what I call the golden zone
+[02:40] The golden zone is where price is most likely to pull back in reverse now
+[02:46] One of the biggest mistakes traders have when using the Fibonacci tool is not knowing where to have the starting point in the ending point
+[02:53] Of the Fibonacci and this can cause a lot of problems because if you use the wrong starting point in the wrong ending point
+[02:59] You'll get some bad losing trades. For example, this chart a lot of traders would get confused. Do you put it here?
+[03:05] Do you put it here? Where do you put it?
+[03:07] Here's the quick and simple way to know exactly where to put the Fibonacci
+[03:10] So you get the perfect starting and ending point every time first go to the indicators tab and type in fractals click this one
+[03:17] Right here your chart will look something like this. This indicator will show us high probability reversal points
+[03:23] But as you can see, there are a lot of fractals going on basically every single possible reversal
+[03:30] We want to lower the sensitivity of this indicator
+[03:32] So we only see the major reversals to do that go to the settings of the indicator and change the periods to 10
+[03:39] Now we filtered out only the strong swing points
+[03:42] But as you can see the indicator is still giving us some irrelevant swing points
+[03:47] So sometimes you're gonna have to do your own due diligence and only look for the strong moves
+[03:51] So for example, you wouldn't use these two fractals here because they are very close together and it's a very weak trend
+[03:59] It is very important. We only use Fibonacci on strong trends
+[04:04] If you use it on weak trends, it won't work as much once you find a strong trend like this
+[04:08] Grab your Fibonacci tool and mark it from the red fractal to the green fractal
+[04:13] As you can see price came to the golden zone we enter and price hits or take profit with ease
+[04:18] Just this alone will work. All right, but we're gonna add some confluences with this to make it fuck
+[04:24] Amazing confluences are the key to success with this strategy
+[04:28] What I found works really well is pairing this with support and resistances specifically retest
+[04:34] Here's what I mean. So here we found a very strong trend
+[04:37] We see our two fractals we get our Fibonacci tool and mark the high and the low
+[04:41] But if we take a little closer look something interesting is happening
+[04:45] We have a strong resistance level right here and price broke right through it
+[04:49] Meaning it can now be used as a support or in other words a retest level if you look even closer
+[04:55] The retest level is exactly where the golden zone is adding even more confluence to this strategy
+[05:02] But wait, there's more we can add even more
+[05:05] Confluence to do this go to your indicators tab and type in e ma
+[05:09] Go to the settings of the indicator and change the length to 200 a 200 EMA on a larger time frame is gonna act as a
+[05:16] Very strong support resistance
+[05:18] For example in this uptrend you can see price use this EMA as a support and bounced off it many times
+[05:25] Then in this downtrend you can see price use the EMA as a resistance and again bounced off it many times
+[05:31] You see where I'm going with this
+[05:32] So we do the same thing find our fractals draw a Fibonacci tool look for price to retrace to the EMA and it just so
+[05:40] Happens to also be in the golden zone confluence, but wait, there's more to top it all off
+[05:46] We're gonna be adding another confluence to make the strategy work
+[05:51] Absolutely. Beautiful. We will be using the anchored be walk
+[05:55] If you don't know what the anchored view up is, it's basically just a normal view up
+[05:59] But we specifically choose where it begins
+[06:02] So for example, you would use it like this go to the left toolbar and select the anchored view
+[06:07] What you're gonna have it start exactly at the beginning point of the strong trend or where the red fractal is
+[06:14] This will put the anchored view up on your chart
+[06:17] Go to the settings of the anchored view up and uncheck all of these boxes
+[06:21] Besides the view up as that's all we care about for the strategy
+[06:25] The view up works very similar to the EMA as price likes to bounce off this line and can be used as support and resistance
+[06:32] So if you did the math
+[06:34] We now have three strong confluences with this strategy making our trades have an extremely high probability of winning
+[06:41] And we have the best chance at finding the exact retracement point like we were talking about in the beginning of the video
+[06:47] This is how you would do it first things first
+[06:50] I like to use this strategy on the higher time frames like the one hour or four hour for this example
+[06:55] We'll be using the four hour. We see a big move upwards
+[06:58] Remember if we're gonna be using the Fibonacci the move has to be a strong trend
+[07:03] We then draw a Fibonacci retracement tool with the help of our fractals
+[07:06] We now see where our golden zone is located if we look a little bit closer
+[07:10] You can also see price broke through this resistance right here
+[07:14] And we can now use it as a support and retest off of it
+[07:18] It's also located exactly in the golden zone
+[07:21] We then add our 200 EMA to the chart and see it also is directly in the golden zone
+[07:27] Then finally we add our anchored VWAP by starting it exactly at the bottom of this big move or at the red fractal
+[07:34] And as you can see it is also exactly in the golden zone
+[07:39] So now we have four confluences the golden zone the retest the EMA and the VWAP
+[07:45] Which means price has an extremely high probability of bouncing exactly at this point
+[07:50] I like setting my take profit at the high of the move and setting my stop loss right below the golden zone
+[07:56] And just like that price bounces perfectly at the golden zone and hits our take profit
+[08:01] Just like we planned and that's how we use the Fibonacci to find profitable trades next
+[08:06] I'm gonna talk about how you compare this with supply and demand as I found that works
+[08:10] Extremely well with the strategy if you want to check that out click this video. I'll see you guys next time

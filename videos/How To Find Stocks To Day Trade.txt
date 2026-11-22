@@ -1,0 +1,212 @@
+# How To Find Stocks To Day Trade
+# duration 9.1 min
+
+[00:00] What makes a stock a great potential candidate to day trade?
+[00:03] This stock went up 300% in just a couple of hours.
+[00:06] While most blue chip stocks, you would have to wait multiple years for that to take place.
+[00:11] Problem is, usually when you see these 300% plays, you're late to the party.
+[00:15] So how do we find these stocks that make these massive moves like this before they even happen?
+[00:20] So we can take advantage of it, reap the benefits, and get incredible gains.
+[00:25] Well, to understand how to find big gainers, we first have to understand volume.
+[00:29] Volume is the total quantity of shares traded by traders for a specific stock.
+[00:34] So the more buyers and sellers, the higher the volume.
+[00:36] Volume can be a great indication if a stock is hot or not.
+[00:40] Think of it as almost the amount of eyes watching a stock.
+[00:43] The more people watching it, the bigger the spikes.
+[00:45] As a day trader, you'll quickly realize price movement is your friend.
+[00:49] That's why day traders like volume so much because when there's a lot of volume,
+[00:52] the price will move a lot more, giving us more opportunities for trading plays.
+[00:56] While if you trade a stock with little to no volume,
+[00:59] it's not going to be moving as much, resulting in fewer amounts of opportunities.
+[01:05] Not only that, traders like volume for liquidity reasons,
+[01:08] as if you're a buyer and you want to sell your position at a specific point,
+[01:11] you can only sell that position if there's another buyer.
+[01:14] It doesn't just poof out of mid-air.
+[01:15] There needs to be someone else on the other side of the transaction.
+[01:18] When there are low amounts of volume, it might be hard for you to find another buyer,
+[01:22] resulting it being harder for you to exit your position.
+[01:24] So we now know the impact volume has on a stock.
+[01:27] But what creates the actual movement of a stock?
+[01:29] Well, there's actually a few factors.
+[01:31] One is scarcity.
+[01:33] I'm sure you've all heard the good old supply and demand.
+[01:35] If there is a low supply of something and a lot of demand for it,
+[01:39] that'll increase the price, right?
+[01:41] So we identified that volume as the demand in a type of way.
+[01:44] But how do we identify the supply?
+[01:46] The answer? The float.
+[01:48] The float is the total amount of shares available for public investors to buy and sell.
+[01:52] Some companies like Amazon have 450 million shares out there in circulation,
+[01:57] while other companies like some penny stocks only have a couple million shares out there.
+[02:01] Every stock is going to be different.
+[02:03] You can get this number by going on Yahoo Finance,
+[02:05] searching the ticker symbol, click the statistics tab,
+[02:08] then scroll down a bit till you see the float section.
+[02:10] That's the amount of shares available right now.
+[02:13] Now, if we go back to the supply and demand example,
+[02:16] if we want the price to rise, we want high amounts of volume,
+[02:19] which is the demand, and low amounts of supply, which is the float.
+[02:22] So in most cases for day trading, the lower the float, the better,
+[02:26] as the less shares out there creates more scarcity, meaning bigger price movements.
+[02:30] When I'm day trading, I like to find stocks that have a 20 million share flow or lower.
+[02:35] Like I said before, the lower, the better.
+[02:37] If it has anything more than 20 million, I won't day trade it,
+[02:40] unless it's a really slow day and there aren't a lot of options out there.
+[02:44] If you ever find a stock that has a massive amount of volume,
+[02:47] a low flow, and it's a top gainer, you will quickly see why this is a day trader's dream.
+[02:52] Because the amount of volatility from this is like nothing you have ever seen before.
+[02:56] You will literally have single candles that make 10% moves.
+[03:00] So when day trading, those should really be your filters.
+[03:02] Lots of volume and a low flow.
+[03:04] That's how moves like this exist.
+[03:06] Now, filters are important and all, but what's even more important is a catalyst.
+[03:10] News.
+[03:11] News is such a huge part of day trading,
+[03:13] as a company with insanely great news has a greater chance of blowing up.
+[03:17] Maybe they found a cure to a specific type of cancer.
+[03:20] Maybe they just made a partnership with another big company.
+[03:22] Or maybe they just crushed their earnings for that quarter.
+[03:25] All of these news catalysts would result in a huge spike in price for that specific stock.
+[03:29] Companies will release news articles every single trading day in the morning.
+[03:33] Sometimes as early as 4 in the morning to as late as 9am.
+[03:36] This is Eastern Standard Time by the way.
+[03:38] For the most part, the most important news articles will come out at around 7am to 9am.
+[03:43] They will also usually come out at round numbers.
+[03:46] So there will be a batch of news articles that come out at 7am,
+[03:49] then another batch of articles at 730, then some more at 8.
+[03:52] You get the idea.
+[03:53] Now, not all news articles are good.
+[03:55] Sometimes companies will release an article and say something like,
+[03:58] Best Buy, just announced it will repaint all of its parking space lines in its parking lot.
+[04:03] A bit exaggerated, but you get the point.
+[04:05] Not all news articles are going to result in huge spikes.
+[04:08] Our goal is to find the news article as early as possible,
+[04:11] decipher if it's a good news article or not,
+[04:13] then enter and hopefully make a trade like this one,
+[04:16] where we get in before everyone else even realizes the news.
+[04:20] Now, I know what you're thinking.
+[04:21] How do we find these news articles?
+[04:22] Ah yes, how wise of you to be thinking that.
+[04:25] Well, there's a few ways actually.
+[04:27] Some brokers will have a news section on their platform
+[04:29] and show all the recent news articles that just came out.
+[04:32] But I don't really like this strategy,
+[04:34] because most of the time 95% of it is just fluff
+[04:37] and not very important articles, resulting in no price movement.
+[04:40] Another option is to use a stock screener.
+[04:42] So say if it's 8.57am and it's about to turn 9,
+[04:46] sometimes I'll open my stock screener and watch the top gainers of the morning.
+[04:50] Considering it automatically refreshes, I'll wait till it turns 9 o'clock,
+[04:53] scroll down a bit, and maybe I see a new ticker symbol pop up that wasn't there before,
+[04:58] and it just spiked up 10%.
+[05:00] You can then simply go to Yahoo Finance, which is completely free,
+[05:03] search the ticker symbol,
+[05:04] then hopefully there's a news article that came out in the past 10 minutes
+[05:07] and you can hop on that train before it leaves the station.
+[05:10] Then this 10% gain might turn into a 50% gain, who knows.
+[05:14] You can also do the same thing with relative volume.
+[05:16] Relative volume tells us how many shares have been traded
+[05:19] in relation to how many shares are usually traded.
+[05:21] So if a stock has a relative volume of 60,
+[05:24] that means the volume right now is 60 times higher than normal,
+[05:27] which in most cases means it has a good news catalyst.
+[05:30] Now these strategies are nice, don't get me wrong,
+[05:33] and it definitely has worked for me before.
+[05:35] The thing is, it's not very consistent.
+[05:37] For one, you're just hoping a new stock pops up on your screener,
+[05:40] and sometimes that doesn't even happen.
+[05:42] Then two, you're hoping you find it soon enough
+[05:45] to where you can search the ticker symbol
+[05:46] and find the news article before it even blows up.
+[05:49] The problem with that is if you're finding stocks
+[05:52] that are already up 10%, most of the time you're already late,
+[05:55] and the news article has already done its work,
+[05:57] and that's the peak of the price movement.
+[05:59] So we need to find stocks with high amounts of volume,
+[06:02] low float, find their news article as soon as they come out,
+[06:05] and not just any articles, but good news articles
+[06:08] to hopefully enter before everyone else does.
+[06:11] One way I found great success with this is using a news scanner.
+[06:14] Just like a stock scanner, a news scanner
+[06:17] is constantly refreshing finding the best news.
+[06:20] So instead of finding the price movement first,
+[06:22] then searching up the news article,
+[06:24] we get the news article first and enter
+[06:26] before the price has even moved.
+[06:28] Now there's a lot of different news screeners out there.
+[06:31] Some are free, but not as good.
+[06:32] Some are great, but cost money.
+[06:34] There's a lot of options.
+[06:35] This is up to you to find the right one based off your needs,
+[06:38] but if you want some help,
+[06:39] I'll put the one I use in the description.
+[06:41] What I like about this one is all the features it provides.
+[06:44] So instead of searching for ticker symbols,
+[06:46] it'll have a live feed of all the articles that are released.
+[06:50] So you can get on during key moments
+[06:52] like we were talking about before,
+[06:53] like 8am or 9am, and see if there are good news articles
+[06:56] that pop up.
+[06:57] What's even cooler is you can add filters to this scanner.
+[07:00] So say if you only want stocks priced between $1 and $20,
+[07:04] stocks that have volume of 100k or more,
+[07:06] and have a float of under 20 million,
+[07:08] this scanner will only show you news articles
+[07:11] of stocks with those specific requirements,
+[07:13] which is so damn powerful.
+[07:16] And we really just scraped the surface with the filters.
+[07:18] There are so many more.
+[07:20] So you can watch the scanner at key times,
+[07:22] have your filters enabled.
+[07:24] If you see one pop up,
+[07:25] check it out, read the article,
+[07:27] and decipher how good the news is.
+[07:28] The better the news, the better the spike.
+[07:30] The next thing you might be wondering is,
+[07:32] how do you tell if a news article is good?
+[07:34] Well, the more you trade,
+[07:35] the better you get at identifying articles on how good they are.
+[07:39] But for all the beginners out there,
+[07:40] this is the list I've made rating popular keywords
+[07:43] from best to worst.
+[07:44] If you see these keywords in the title of the article,
+[07:47] it's most likely a good news article.
+[07:49] The better the keyword, the better the article.
+[07:51] So you can add this video to a playlist
+[07:53] or save the video or whatever,
+[07:55] and just come back to the screenshot
+[07:56] if you want to rely on that.
+[07:58] But doing this whole strategy
+[07:59] with finding great news articles
+[08:01] and getting in plays like this before they happen
+[08:03] has worked wonders for me.
+[08:05] So I thought I'd share with you guys.
+[08:06] I should also note,
+[08:07] all these top gainers might not be from news.
+[08:10] Sometimes stocks will spike up huge amounts
+[08:12] because they broke a key resistance level.
+[08:14] Sometimes for literally no reason at all.
+[08:16] So you really could use that low float
+[08:18] slash volume strategy
+[08:20] and just trade the top gainers off technical analysis.
+[08:23] That's completely fine too.
+[08:24] And sometimes I even do that.
+[08:26] But I found trading stocks with a low float,
+[08:28] high volume and a great news catalyst
+[08:31] gives a lot more consistent gains.
+[08:33] And you truly feel a lot better
+[08:35] and safer when day trading a stock
+[08:37] that has a good news catalyst.
+[08:38] It's almost like trading a stock
+[08:40] that has a magnet above it pulling it up.
+[08:42] So you can be more confident when trading.
+[08:44] So you know how to find the stocks when day trading,
+[08:46] but you also need to know
+[08:47] how to trade them correctly.
+[08:49] Well, luckily for you, I did the testing for you.
+[08:51] I tested a trading strategy with 100 trades
+[08:54] and it profited 130% in just two months.
+[08:58] So yeah, it's pretty good.
+[08:59] Go check that out.
+[09:00] Thanks for watching.
+[09:01] And I'll see you guys next time.

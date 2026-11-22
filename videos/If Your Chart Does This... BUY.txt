@@ -1,0 +1,174 @@
+# If Your Chart Does This... BUY
+# duration 7.9 min
+
+[00:00] People have been trying to predict the stock market for years,
+[00:02] making algorithms, studying years of stock data, going through each and every statistic
+[00:07] that could possibly predict the direction of where the market is going to go next.
+[00:11] But what if I told you there was an easy way to see when the market is losing momentum,
+[00:16] and know when there's a high probability it's about to reverse in the opposite direction?
+[00:20] A strategy so simple even your dog could do it.
+[00:23] Well, I found one, and it works pretty damn good.
+[00:26] To first understand this strategy, we first have to dig deep
+[00:30] and understand the trend of the chart.
+[00:40] See what I did there?
+[00:41] I said, dig deep, and it's Minecraft?
+[00:45] God, I spent way too much time on this.
+[00:46] You should be constantly asking yourself,
+[00:48] what is the trend most likely to do next?
+[00:51] To do that, I give myself three options.
+[00:53] Is the trend most likely to continue heading in the direction it's going?
+[00:56] Is it more likely to end and start consolidating?
+[00:59] Or does it look like it's about to reverse?
+[01:01] Now, you may be saying to yourself,
+[01:02] how the **** should I know?
+[01:03] So as an example, we'll be using this chart.
+[01:05] Now, when looking at this chart, I'm sure most of you are thinking.
+[01:08] Yeah, that's just a normal downtrend.
+[01:10] Now, while it is a downtrend and it's making lower lows,
+[01:13] you have to look at it more closely.
+[01:15] What I see are three drops within the downtrend.
+[01:18] If we measure each one of these drops,
+[01:20] we can clearly see the drops are slowly getting smaller in size,
+[01:23] meaning that the downtrend is losing its momentum.
+[01:26] So we now clearly see that the downtrend is slowing down.
+[01:29] But how do we find the point of where this downtrend is most likely to reverse
+[01:33] and change to an uptrend?
+[01:34] The answer, divergence.
+[01:36] Divergence is basically when the price of a market is heading one direction,
+[01:40] but an indicator is heading the opposite direction.
+[01:43] Divergence can warn when the trend is weakening,
+[01:45] and in some cases may lead to price changing direction.
+[01:48] In order to see if divergence is happening,
+[01:51] we first have to add an indicator to our chart.
+[01:53] Now, there are many different indicators that can measure divergence.
+[01:56] As long as it's a momentum indicator, you're good.
+[01:59] For this example, we'll be using, drumroll please,
+[02:07] RSI. Yeah, we'll be using RSI.
+[02:09] Click the indicators tab, type in RSI,
+[02:12] and click this relative strength index one right here.
+[02:15] Now that we have RSI on our chart,
+[02:16] let's see if there is divergence occurring.
+[02:18] So as you can see, at this most recent weakest drop,
+[02:21] the chart made a lower low.
+[02:22] But if we take a look at the RSI, it just made a higher high.
+[02:25] What do you call this? Divergence.
+[02:27] It can be a really great sign that the chart is about to reverse and change direction.
+[02:31] In this case, head upwards.
+[02:33] Now, as a quick side note,
+[02:34] just because there's divergence doesn't guarantee the price will reverse.
+[02:37] There are no guarantees in trading, none.
+[02:40] But you can use divergence as a pretty nice sign
+[02:42] the market is thinking about changing direction.
+[02:45] So we have one, two, three lower lows that are shrinking in size.
+[02:49] This is very important.
+[02:50] And then at the last weakest low, we have divergence occurring.
+[02:53] All great signs that the market is thinking about reversing.
+[02:56] But how do we confirm it's actually going to start heading upwards?
+[03:00] We need what's called a trend filter.
+[03:02] One nice easy way I like to filter trends with this strategy
+[03:05] is just an ordinary moving average.
+[03:07] So go to the indicators tab, type in EMA for exponential moving average.
+[03:11] Go to the settings and change the length to 50.
+[03:14] I'm also going to make mine blue.
+[03:15] So it's pretty simple.
+[03:16] If price is below the 50 EMA, it's a downtrend.
+[03:19] If it's above, it's an uptrend.
+[03:21] One key rule I like to go by is I will never take along in a downtrend
+[03:25] and I will never take a short in an uptrend.
+[03:27] So we have one confirmation signal right here.
+[03:30] But we should add some more just to really confirm the trend reversal.
+[03:33] What I like to do for that is what's called pivot points.
+[03:40] Go to the indicator section, type in pivot point.
+[03:42] Make sure you click the standard one right here.
+[03:45] Once you add it on your chart, you'll get this.
+[03:50] I know, I know. It's pretty ugly.
+[03:51] Let's clean it up a bit.
+[03:53] Go to the settings of the indicator.
+[03:54] You're going to want to change the pivot time frame to daily.
+[03:57] Then uncheck all these boxes besides P.
+[03:59] Then you'll be left with one pivot point line per day.
+[04:02] It's kind of the same as the exponential moving average.
+[04:04] If price is below the pivot point, don't even think about going long.
+[04:08] If it's above, don't think about going short.
+[04:10] Then finally for the icing on the cake, we have this level right here.
+[04:13] Where price used it as a support and is now using it as a resistance.
+[04:17] So we now have three key factors in this area.
+[04:19] The 50 exponential moving average, the pivot point, and this resistance level.
+[04:23] And what's even better is all three of these points are pretty close together.
+[04:27] The closer they are together, the better.
+[04:29] So we can confirm the reversals happening if price passes all three of these points.
+[04:33] Once that happens, we can enter a trade confidently and take advantage of the reversal.
+[04:38] Now watch what happens.
+[04:39] Price ends up breaking the 50 EMA and the resistance level we drew earlier.
+[04:43] But it hasn't quite broke the pivot point yet.
+[04:46] So we wait and be patient.
+[04:47] A few more candles go by and it actually uses the pivot point as a resistance.
+[04:51] The next day comes and since we're using daily pivots,
+[04:54] a new pivot was made and it was made below the price.
+[04:57] So price has now passed all three of our checkpoints,
+[05:00] which gives us the confirmation that price is starting the trend upwards.
+[05:04] So we enter a trade.
+[05:05] I set my stop loss here.
+[05:06] If you want to learn more about placing stop losses and how to choose where to put them,
+[05:10] I'll leave a link in the description to a video I made about how to place better stop losses.
+[05:15] Watch that after this if you need some more help choosing where to place your stop loss.
+[05:18] So by this point, we are in the trade.
+[05:20] We have our stop loss placed and we watch to see what the market does next.
+[05:24] Just as planned, price ends up trending upwards.
+[05:26] Then it retests the 50 EMA and the next pivot point.
+[05:29] Now this is a very key area.
+[05:31] If price would break downwards through these levels,
+[05:34] we would exit our position as that means the trend is now in a downtrend.
+[05:37] But as long as the pivot point and EMA are holding
+[05:40] and as long as the price is above these points, we hold.
+[05:43] Hold it.
+[05:45] Hold it?
+[05:45] Yeah, hold it.
+[05:47] But let's see what it does.
+[05:48] It then ends up bouncing off these points and makes a huge upwards movement,
+[05:52] which is great for us because that means more profit.
+[05:54] So at this point, you can take some profit off the table and sell 25 or 50% of your shares
+[05:59] or keep holding your position.
+[06:01] It really depends on your risk tolerance and what type of trader you are.
+[06:04] But then look what happens.
+[06:05] It starts getting a little weaker.
+[06:07] How can we tell?
+[06:07] Well, it's making lower highs, which is never a good sign.
+[06:11] On top of that, the price is now below the 50 EMA
+[06:14] and it's tested the pivot point twice now, which is usually not a good signal.
+[06:18] Then price starts consolidating and moving sideways.
+[06:20] So at this point, you could start thinking about exiting the trade
+[06:23] since it's giving a lot of signs of weakness and it's starting to move sideways.
+[06:27] But if you're one of those biker dude risky traders,
+[06:30] there's still a slight glimmer of hope though, as price is still above the pivot point.
+[06:34] We then watch what the chart does next and the next day comes around
+[06:37] and a new pivot point is made and it was made above the price.
+[06:40] We are suddenly below the pivot.
+[06:42] Oh my God.
+[06:43] Okay, it's happening.
+[06:44] Everybody stay calm.
+[06:45] What's the procedure everyone?
+[06:46] What's the procedure?
+[06:47] Stay f***ing calm.
+[06:48] So now that the pivot is above the price, the situation has changed completely.
+[06:53] All of these are signs that the market is about to head downwards.
+[06:56] Then just as an extra tip, the market is slowing down,
+[06:58] the price tests the pivot point and gets rejected.
+[07:01] So by now we are definitely out of the trade and look what happens.
+[07:04] The market falls.
+[07:05] But as you can see, we got a really nice profit.
+[07:08] And what's even better is that we really mitigated a risk
+[07:11] with all the confirmed signals and in general entered a very confirmed trade.
+[07:15] You can get a lot more advanced with this trading strategy by adding volume,
+[07:19] chart patterns, level two data,
+[07:21] other indicators and so many other trading tactics.
+[07:24] I actually posted this trading strategy in my Discord first before making a video on it.
+[07:29] So if you want to see other trading strategies,
+[07:31] my back test results or even just talk to other like-minded traders,
+[07:35] you should join and come say what's up.
+[07:36] I'll leave a link in my description.
+[07:38] Hopefully this video helped you out.
+[07:39] And like I said, if you want some help placing better stop losses,
+[07:42] watch this video.
+[07:43] It'll really help you out.
+[07:45] Thanks for watching and I'll see you guys next time.

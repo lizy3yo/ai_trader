@@ -1,0 +1,731 @@
+ROUND 24 - Trading Lab videos, exact rules (A = video exits, B = usual exits: 1.5 ATR stop, 2R, EMA200 direction).
+Real spread + swap, stop-first, exits at the next open after a close signal.
+
+== 01 CHART-DOES-THIS (3 shrinking drops + RSI div + EMA50/pivot/level break)  [M15]
+   A video exits:    70 trades  win  26%  avg -0.071R  t  -0.6  total     -5.0R  | 1st half -0.173 2nd half +0.031 | markets + 0/1
+   B usual exits:    45 trades  win  40%  avg +0.202R  t  +0.9  total     +9.1R  | 1st half -0.045 2nd half +0.438 | markets + 1/1
+   coin (random side, same entry/stop/exit bar): -0.140R | median spread 0.03R | median bars held 19 | 2022-10 -> 2026-10
+   best market (A): US100Cash -0.071R on 70; worst: US100Cash -0.071R
+
+== 01 CHART-DOES-THIS (3 shrinking drops + RSI div + EMA50/pivot/level break)  [H1]
+   A video exits:    67 trades  win  33%  avg +0.081R  t  +0.8  total     +5.5R  | 1st half +0.071 2nd half +0.091 | markets + 1/1
+   B usual exits:    28 trades  win  29%  avg -0.160R  t  -0.6  total     -4.5R  | 1st half -0.166 2nd half -0.154 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.015R | median spread 0.01R | median bars held 16 | 2012-04 -> 2026-09
+   best market (A): US100Cash +0.081R on 67; worst: US100Cash +0.081R
+
+== 01 CHART-DOES-THIS (3 shrinking drops + RSI div + EMA50/pivot/level break)  [H4]
+   A video exits:    21 trades  win  14%  avg -0.232R  t  -4.5  total     -4.9R  | 1st half -0.260 2nd half -0.207 | markets + 0/1
+   B usual exits:     6 trades  win   0%  avg -1.004R  t -222.8  total     -6.0R  | 1st half -0.999 2nd half -1.008 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.023R | median spread 0.01R | median bars held 5 | 2012-04 -> 2024-05
+   best market (A): US100Cash -0.232R on 21; worst: US100Cash -0.232R
+
+== 01 CHART-DOES-THIS (3 shrinking drops + RSI div + EMA50/pivot/level break)  [D1]
+   A video exits:     6 trades  win  33%  avg -0.194R  t  -2.0  total     -1.2R  | 1st half -0.174 2nd half -0.214 | markets + 0/1
+   B usual exits: 0 trades
+   coin (random side, same entry/stop/exit bar): -0.012R | median spread 0.00R | median bars held 2 | 2012-04 -> 2018-06
+
+== 05a DEMA200 + SUPERTREND(12,3), exit on flip  [M15]
+   A video exits:  1955 trades  win  33%  avg +0.017R  t  +0.5  total    +33.6R  | 1st half +0.050 2nd half -0.016 | markets + 1/1
+   B usual exits:  1288 trades  win  32%  avg -0.049R  t  -1.2  total    -62.5R  | 1st half -0.048 2nd half -0.049 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.019R | median spread 0.03R | median bars held 23 | 2022-08 -> 2026-11
+   best market (A): US100Cash +0.017R on 1955; worst: US100Cash +0.017R
+
+== 05a DEMA200 + SUPERTREND(12,3), exit on flip  [H1]
+   A video exits:  1259 trades  win  35%  avg -0.011R  t  -0.3  total    -13.4R  | 1st half -0.013 2nd half -0.008 | markets + 0/1
+   B usual exits:   826 trades  win  32%  avg -0.079R  t  -1.6  total    -65.1R  | 1st half -0.145 2nd half -0.012 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.031R | median spread 0.02R | median bars held 24 | 2013-01 -> 2026-11
+   best market (A): US100Cash -0.011R on 1259; worst: US100Cash -0.011R
+
+== 05a DEMA200 + SUPERTREND(12,3), exit on flip  [H4]
+   A video exits:   359 trades  win  37%  avg -0.026R  t  -0.4  total     -9.4R  | 1st half -0.062 2nd half +0.010 | markets + 0/1
+   B usual exits:   240 trades  win  40%  avg +0.134R  t  +1.4  total    +32.2R  | 1st half +0.061 2nd half +0.208 | markets + 1/1
+   coin (random side, same entry/stop/exit bar): -0.036R | median spread 0.01R | median bars held 26 | 2013-01 -> 2026-10
+   best market (A): US100Cash -0.026R on 359; worst: US100Cash -0.026R
+
+== 05b DEMA200 + SUPERTREND + Fib-Bollinger exit  [M15]
+   A video exits:  2039 trades  win  35%  avg -0.005R  t  -0.1  total     -9.3R  | 1st half +0.005 2nd half -0.014 | markets + 0/1
+   B usual exits:  1323 trades  win  32%  avg -0.060R  t  -1.6  total    -80.0R  | 1st half -0.050 2nd half -0.071 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.024R | median spread 0.03R | median bars held 18 | 2022-08 -> 2026-11
+   best market (A): US100Cash -0.005R on 2039; worst: US100Cash -0.005R
+
+== 05b DEMA200 + SUPERTREND + Fib-Bollinger exit  [H1]
+   A video exits:  1277 trades  win  37%  avg +0.004R  t  +0.1  total     +4.7R  | 1st half -0.018 2nd half +0.025 | markets + 1/1
+   B usual exits:   829 trades  win  32%  avg -0.078R  t  -1.6  total    -64.6R  | 1st half -0.146 2nd half -0.010 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.026R | median spread 0.02R | median bars held 22 | 2013-01 -> 2026-11
+   best market (A): US100Cash +0.004R on 1277; worst: US100Cash +0.004R
+
+== 05b DEMA200 + SUPERTREND + Fib-Bollinger exit  [H4]
+   A video exits:   364 trades  win  37%  avg +0.036R  t  +0.5  total    +13.2R  | 1st half +0.011 2nd half +0.062 | markets + 1/1
+   B usual exits:   241 trades  win  40%  avg +0.141R  t  +1.5  total    +34.1R  | 1st half +0.085 2nd half +0.198 | markets + 1/1
+   coin (random side, same entry/stop/exit bar): -0.005R | median spread 0.01R | median bars held 24 | 2013-01 -> 2026-10
+   best market (A): US100Cash +0.036R on 364; worst: US100Cash +0.036R
+
+== 06 RSI SCALP (Chandelier 1/2.3 + RSI25>SMA150 + EMA200, 4 targets)  [M5]
+   A video exits:   657 trades  win  34%  avg -0.120R  t  -2.6  total    -79.0R  | 1st half -0.165 2nd half -0.076 | markets + 0/1
+   B usual exits:   657 trades  win  26%  avg -0.226R  t  -4.4  total   -148.3R  | 1st half -0.319 2nd half -0.132 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.068R | median spread 0.06R | median bars held 22 | 2025-06 -> 2026-11
+   best market (A): US100Cash -0.120R on 657; worst: US100Cash -0.120R
+
+== 06 RSI SCALP (Chandelier 1/2.3 + RSI25>SMA150 + EMA200, 4 targets)  [M15]
+   A video exits:   604 trades  win  42%  avg +0.043R  t  +0.9  total    +25.7R  | 1st half +0.079 2nd half +0.006 | markets + 1/1
+   B usual exits:   604 trades  win  34%  avg +0.008R  t  +0.1  total     +5.1R  | 1st half +0.061 2nd half -0.045 | markets + 1/1
+   coin (random side, same entry/stop/exit bar): -0.040R | median spread 0.03R | median bars held 23 | 2022-08 -> 2026-11
+   best market (A): US100Cash +0.043R on 604; worst: US100Cash +0.043R
+
+== 06 RSI SCALP (Chandelier 1/2.3 + RSI25>SMA150 + EMA200, 4 targets)  [H1]
+   A video exits:   432 trades  win  38%  avg -0.046R  t  -0.8  total    -19.7R  | 1st half -0.115 2nd half +0.024 | markets + 0/1
+   B usual exits:   432 trades  win  32%  avg -0.054R  t  -0.8  total    -23.2R  | 1st half -0.083 2nd half -0.024 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.025R | median spread 0.02R | median bars held 24 | 2012-10 -> 2026-11
+   best market (A): US100Cash -0.046R on 432; worst: US100Cash -0.046R
+
+== 07a SUPERTREND(10,3) base  [M15]
+   A video exits:  1570 trades  win  33%  avg +0.017R  t  +0.4  total    +27.2R  | 1st half +0.008 2nd half +0.027 | markets + 1/1
+   B usual exits:  1025 trades  win  31%  avg -0.080R  t  -1.9  total    -82.5R  | 1st half -0.065 2nd half -0.096 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.015R | median spread 0.03R | median bars held 24 | 2022-08 -> 2026-11
+   best market (A): US100Cash +0.017R on 1570; worst: US100Cash +0.017R
+
+== 07a SUPERTREND(10,3) base  [H1]
+   A video exits:   999 trades  win  38%  avg -0.011R  t  -0.3  total    -10.9R  | 1st half -0.004 2nd half -0.018 | markets + 0/1
+   B usual exits:   673 trades  win  35%  avg +0.026R  t  +0.5  total    +17.5R  | 1st half -0.037 2nd half +0.089 | markets + 1/1
+   coin (random side, same entry/stop/exit bar): -0.029R | median spread 0.02R | median bars held 25 | 2011-11 -> 2026-11
+   best market (A): US100Cash -0.011R on 999; worst: US100Cash -0.011R
+
+== 07a SUPERTREND(10,3) base  [H4]
+   A video exits:   288 trades  win  39%  avg -0.014R  t  -0.2  total     -4.0R  | 1st half -0.037 2nd half +0.010 | markets + 0/1
+   B usual exits:   201 trades  win  40%  avg +0.145R  t  +1.4  total    +29.2R  | 1st half +0.293 2nd half -0.001 | markets + 1/1
+   coin (random side, same entry/stop/exit bar): -0.042R | median spread 0.01R | median bars held 28 | 2011-11 -> 2026-10
+   best market (A): US100Cash -0.014R on 288; worst: US100Cash -0.014R
+
+== 07a SUPERTREND(10,3) base  [D1]
+   A video exits:    65 trades  win  40%  avg +0.020R  t  +0.2  total     +1.3R  | 1st half -0.049 2nd half +0.086 | markets + 1/1
+   B usual exits:    46 trades  win  35%  avg -0.125R  t  -0.6  total     -5.7R  | 1st half -0.015 2nd half -0.235 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.021R | median spread 0.00R | median bars held 29 | 2011-11 -> 2026-10
+   best market (A): US100Cash +0.020R on 65; worst: US100Cash +0.020R
+
+== 07b SUPERTREND + Donchian ribbon filter  [M15]
+   A video exits:  1166 trades  win  33%  avg +0.050R  t  +1.1  total    +58.7R  | 1st half +0.056 2nd half +0.045 | markets + 1/1
+   B usual exits:   763 trades  win  31%  avg -0.091R  t  -1.8  total    -69.5R  | 1st half -0.101 2nd half -0.082 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): +0.005R | median spread 0.03R | median bars held 23 | 2022-08 -> 2026-11
+   best market (A): US100Cash +0.050R on 1166; worst: US100Cash +0.050R
+
+== 07b SUPERTREND + Donchian ribbon filter  [H1]
+   A video exits:   711 trades  win  39%  avg -0.010R  t  -0.2  total     -6.8R  | 1st half -0.015 2nd half -0.005 | markets + 0/1
+   B usual exits:   493 trades  win  38%  avg +0.123R  t  +1.9  total    +60.8R  | 1st half +0.050 2nd half +0.196 | markets + 1/1
+   coin (random side, same entry/stop/exit bar): -0.019R | median spread 0.01R | median bars held 25 | 2011-11 -> 2026-11
+   best market (A): US100Cash -0.010R on 711; worst: US100Cash -0.010R
+
+== 07b SUPERTREND + Donchian ribbon filter  [H4]
+   A video exits:   191 trades  win  36%  avg -0.056R  t  -0.8  total    -10.6R  | 1st half +0.024 2nd half -0.134 | markets + 0/1
+   B usual exits:   130 trades  win  42%  avg +0.182R  t  +1.4  total    +23.7R  | 1st half +0.237 2nd half +0.127 | markets + 1/1
+   coin (random side, same entry/stop/exit bar): -0.064R | median spread 0.01R | median bars held 27 | 2011-11 -> 2026-10
+   best market (A): US100Cash -0.056R on 191; worst: US100Cash -0.056R
+
+== 07b SUPERTREND + Donchian ribbon filter  [D1]
+   A video exits:    46 trades  win  33%  avg -0.119R  t  -0.9  total     -5.5R  | 1st half -0.227 2nd half -0.011 | markets + 0/1
+   B usual exits:    33 trades  win  36%  avg -0.099R  t  -0.4  total     -3.3R  | 1st half -0.092 2nd half -0.105 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.073R | median spread 0.00R | median bars held 27 | 2011-11 -> 2026-02
+   best market (A): US100Cash -0.119R on 46; worst: US100Cash -0.119R
+
+== 07c SUPERTREND + all-green (FMUS-style) filter  [M15]
+   A video exits:   693 trades  win  35%  avg +0.052R  t  +0.9  total    +36.2R  | 1st half +0.061 2nd half +0.044 | markets + 1/1
+   B usual exits:   682 trades  win  32%  avg -0.049R  t  -0.9  total    -33.2R  | 1st half -0.038 2nd half -0.059 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): +0.015R | median spread 0.03R | median bars held 24 | 2022-08 -> 2026-11
+   best market (A): US100Cash +0.052R on 693; worst: US100Cash +0.052R
+
+== 07c SUPERTREND + all-green (FMUS-style) filter  [H1]
+   A video exits:   439 trades  win  38%  avg -0.061R  t  -1.3  total    -26.8R  | 1st half -0.068 2nd half -0.054 | markets + 0/1
+   B usual exits:   432 trades  win  35%  avg +0.034R  t  +0.5  total    +14.6R  | 1st half -0.026 2nd half +0.094 | markets + 1/1
+   coin (random side, same entry/stop/exit bar): -0.041R | median spread 0.02R | median bars held 25 | 2012-08 -> 2026-11
+   best market (A): US100Cash -0.061R on 439; worst: US100Cash -0.061R
+
+== 07c SUPERTREND + all-green (FMUS-style) filter  [H4]
+   A video exits:   138 trades  win  38%  avg -0.038R  t  -0.5  total     -5.2R  | 1st half -0.011 2nd half -0.064 | markets + 0/1
+   B usual exits:   138 trades  win  40%  avg +0.132R  t  +1.1  total    +18.2R  | 1st half +0.173 2nd half +0.091 | markets + 1/1
+   coin (random side, same entry/stop/exit bar): -0.056R | median spread 0.01R | median bars held 30 | 2012-08 -> 2026-10
+   best market (A): US100Cash -0.038R on 138; worst: US100Cash -0.038R
+
+== 07c SUPERTREND + all-green (FMUS-style) filter  [D1]
+   A video exits:    37 trades  win  38%  avg -0.085R  t  -0.6  total     -3.1R  | 1st half -0.293 2nd half +0.113 | markets + 0/1
+   B usual exits:    37 trades  win  30%  avg -0.279R  t  -1.3  total    -10.3R  | 1st half -0.395 2nd half -0.169 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.039R | median spread 0.00R | median bars held 29 | 2012-08 -> 2026-01
+   best market (A): US100Cash -0.085R on 37; worst: US100Cash -0.085R
+
+== 07d EMA50/200 cross base  [H1]
+   A video exits:   299 trades  win  12%  avg +0.053R  t  +0.2  total    +16.0R  | 1st half +0.129 2nd half -0.022 | markets + 1/1
+   B usual exits:   299 trades  win  33%  avg -0.029R  t  -0.4  total     -8.7R  | 1st half -0.085 2nd half +0.026 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.013R | median spread 0.03R | median bars held 12 | 2015-09 -> 2026-10
+   best market (A): US100Cash +0.053R on 299; worst: US100Cash +0.053R
+
+== 07d EMA50/200 cross base  [H4]
+   A video exits:    79 trades  win   8%  avg -0.340R  t  -1.0  total    -26.9R  | 1st half -0.021 2nd half -0.651 | markets + 0/1
+   B usual exits:    79 trades  win  33%  avg -0.057R  t  -0.4  total     -4.5R  | 1st half -0.118 2nd half +0.003 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.239R | median spread 0.02R | median bars held 14 | 2015-09 -> 2026-10
+   best market (A): US100Cash -0.340R on 79; worst: US100Cash -0.340R
+
+== 07d EMA50/200 cross base  [D1]
+   A video exits:    12 trades  win  17%  avg +0.298R  t  +0.3  total     +3.6R  | 1st half -1.138 2nd half +1.734 | markets + 1/1
+   B usual exits:    12 trades  win  33%  avg -0.059R  t  -0.1  total     -0.7R  | 1st half -0.546 2nd half +0.428 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): +0.379R | median spread 0.01R | median bars held 10 | 2015-09 -> 2025-05
+
+== 07e EMA50/200 cross + Donchian ribbon filter  [H1]
+   A video exits:   280 trades  win  12%  avg +0.004R  t  +0.0  total     +1.1R  | 1st half -0.000 2nd half +0.008 | markets + 1/1
+   B usual exits:   280 trades  win  32%  avg -0.060R  t  -0.7  total    -16.7R  | 1st half -0.155 2nd half +0.036 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.026R | median spread 0.03R | median bars held 14 | 2015-09 -> 2026-10
+   best market (A): US100Cash +0.004R on 280; worst: US100Cash +0.004R
+
+== 07e EMA50/200 cross + Donchian ribbon filter  [H4]
+   A video exits:    73 trades  win   7%  avg -0.420R  t  -1.2  total    -30.7R  | 1st half +0.090 2nd half -0.917 | markets + 0/1
+   B usual exits:    73 trades  win  30%  avg -0.139R  t  -0.9  total    -10.2R  | 1st half -0.209 2nd half -0.071 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.253R | median spread 0.02R | median bars held 13 | 2015-09 -> 2026-10
+   best market (A): US100Cash -0.420R on 73; worst: US100Cash -0.420R
+
+== 07e EMA50/200 cross + Donchian ribbon filter  [D1]
+   A video exits:    12 trades  win  17%  avg +0.298R  t  +0.3  total     +3.6R  | 1st half -1.138 2nd half +1.734 | markets + 1/1
+   B usual exits:    12 trades  win  33%  avg -0.059R  t  -0.1  total     -0.7R  | 1st half -0.546 2nd half +0.428 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): +0.379R | median spread 0.01R | median bars held 10 | 2015-09 -> 2025-05
+
+== 07f EMA50/200 cross + all-green filter  [H1]
+   A video exits:   212 trades  win  15%  avg +0.176R  t  +0.7  total    +37.4R  | 1st half +0.224 2nd half +0.128 | markets + 1/1
+   B usual exits:   212 trades  win  33%  avg -0.014R  t  -0.1  total     -2.9R  | 1st half -0.030 2nd half +0.003 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): +0.058R | median spread 0.03R | median bars held 15 | 2015-09 -> 2026-10
+   best market (A): US100Cash +0.176R on 212; worst: US100Cash +0.176R
+
+== 07f EMA50/200 cross + all-green filter  [H4]
+   A video exits:    47 trades  win   9%  avg -0.028R  t  -0.0  total     -1.3R  | 1st half +0.412 2nd half -0.449 | markets + 0/1
+   B usual exits:    47 trades  win  38%  avg +0.123R  t  +0.6  total     +5.8R  | 1st half -0.119 2nd half +0.355 | markets + 1/1
+   coin (random side, same entry/stop/exit bar): -0.151R | median spread 0.02R | median bars held 15 | 2015-09 -> 2026-09
+   best market (A): US100Cash -0.028R on 47; worst: US100Cash -0.028R
+
+== 07f EMA50/200 cross + all-green filter  [D1]
+   A video exits:     4 trades  win   0%  avg -1.003R  t -193.9  total     -4.0R  | 1st half -0.997 2nd half -1.009 | markets + 0/1
+   B usual exits:     4 trades  win   0%  avg -1.003R  t -193.6  total     -4.0R  | 1st half -0.997 2nd half -1.009 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): +0.132R | median spread 0.00R | median bars held 2 | 2015-09 -> 2025-05
+
+== 09 FIB GUIDE (respected level + confirmation, half at 0%, rest 161.8%)  [M15]
+   A video exits:  2478 trades  win  49%  avg -0.096R  t  -4.1  total   -237.9R  | 1st half -0.108 2nd half -0.084 | markets + 0/1
+   B usual exits:  1596 trades  win  32%  avg -0.055R  t  -1.6  total    -87.0R  | 1st half -0.034 2nd half -0.075 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.060R | median spread 0.06R | median bars held 7 | 2022-08 -> 2026-11
+   best market (A): US100Cash -0.096R on 2478; worst: US100Cash -0.096R
+
+== 09 FIB GUIDE (respected level + confirmation, half at 0%, rest 161.8%)  [H1]
+   A video exits:  1853 trades  win  47%  avg -0.121R  t  -4.5  total   -224.7R  | 1st half -0.160 2nd half -0.082 | markets + 0/1
+   B usual exits:  1206 trades  win  29%  avg -0.167R  t  -4.3  total   -201.9R  | 1st half -0.213 2nd half -0.122 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.061R | median spread 0.04R | median bars held 6 | 2011-10 -> 2026-11
+   best market (A): US100Cash -0.121R on 1853; worst: US100Cash -0.121R
+
+== 09 FIB GUIDE (respected level + confirmation, half at 0%, rest 161.8%)  [H4]
+   A video exits:   552 trades  win  51%  avg -0.077R  t  -1.7  total    -42.3R  | 1st half -0.147 2nd half -0.006 | markets + 0/1
+   B usual exits:   373 trades  win  38%  avg +0.108R  t  +1.4  total    +40.4R  | 1st half +0.090 2nd half +0.126 | markets + 1/1
+   coin (random side, same entry/stop/exit bar): -0.036R | median spread 0.02R | median bars held 6 | 2011-10 -> 2026-11
+   best market (A): US100Cash -0.077R on 552; worst: US100Cash -0.077R
+
+== 09 FIB GUIDE (respected level + confirmation, half at 0%, rest 161.8%)  [D1]
+   A video exits:   126 trades  win  48%  avg -0.186R  t  -2.2  total    -23.4R  | 1st half -0.250 2nd half -0.121 | markets + 0/1
+   B usual exits:    93 trades  win  34%  avg -0.048R  t  -0.3  total     -4.5R  | 1st half -0.177 2nd half +0.078 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.051R | median spread 0.01R | median bars held 6 | 2011-10 -> 2026-10
+   best market (A): US100Cash -0.186R on 126; worst: US100Cash -0.186R
+
+== 10a SSL(20) + CMF + volatility osc., exit opposite SSL  [M15]
+   A video exits:  1381 trades  win  32%  avg -0.004R  t  -0.1  total     -5.9R  | 1st half -0.028 2nd half +0.020 | markets + 0/1
+   B usual exits:   928 trades  win  33%  avg -0.033R  t  -0.7  total    -31.0R  | 1st half -0.058 2nd half -0.009 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.028R | median spread 0.03R | median bars held 13 | 2022-08 -> 2026-11
+   best market (A): US100Cash -0.004R on 1381; worst: US100Cash -0.004R
+
+== 10a SSL(20) + CMF + volatility osc., exit opposite SSL  [H1]
+   A video exits:  1110 trades  win  34%  avg +0.006R  t  +0.2  total     +6.9R  | 1st half -0.086 2nd half +0.099 | markets + 1/1
+   B usual exits:   740 trades  win  35%  avg +0.023R  t  +0.4  total    +16.7R  | 1st half +0.038 2nd half +0.007 | markets + 1/1
+   coin (random side, same entry/stop/exit bar): -0.043R | median spread 0.02R | median bars held 16 | 2012-06 -> 2026-10
+   best market (A): US100Cash +0.006R on 1110; worst: US100Cash +0.006R
+
+== 10a SSL(20) + CMF + volatility osc., exit opposite SSL  [H4]
+   A video exits:   281 trades  win  35%  avg -0.003R  t  -0.0  total     -0.8R  | 1st half -0.019 2nd half +0.014 | markets + 0/1
+   B usual exits:   196 trades  win  38%  avg +0.081R  t  +0.8  total    +15.9R  | 1st half +0.173 2nd half -0.011 | markets + 1/1
+   coin (random side, same entry/stop/exit bar): +0.006R | median spread 0.01R | median bars held 16 | 2012-06 -> 2026-11
+   best market (A): US100Cash -0.003R on 281; worst: US100Cash -0.003R
+
+== 10b same + EMA200 filter (video tip)  [M15]
+   A video exits:   998 trades  win  32%  avg -0.056R  t  -1.4  total    -55.7R  | 1st half -0.069 2nd half -0.043 | markets + 0/1
+   B usual exits:   998 trades  win  32%  avg -0.051R  t  -1.2  total    -50.9R  | 1st half -0.058 2nd half -0.044 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.044R | median spread 0.03R | median bars held 13 | 2022-08 -> 2026-11
+   best market (A): US100Cash -0.056R on 998; worst: US100Cash -0.056R
+
+== 10b same + EMA200 filter (video tip)  [H1]
+   A video exits:   818 trades  win  35%  avg -0.003R  t  -0.1  total     -2.6R  | 1st half -0.037 2nd half +0.030 | markets + 0/1
+   B usual exits:   818 trades  win  34%  avg -0.008R  t  -0.2  total     -6.6R  | 1st half +0.031 2nd half -0.047 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.049R | median spread 0.02R | median bars held 17 | 2012-06 -> 2026-10
+   best market (A): US100Cash -0.003R on 818; worst: US100Cash -0.003R
+
+== 10b same + EMA200 filter (video tip)  [H4]
+   A video exits:   210 trades  win  38%  avg +0.042R  t  +0.6  total     +8.8R  | 1st half +0.105 2nd half -0.022 | markets + 1/1
+   B usual exits:   210 trades  win  38%  avg +0.062R  t  +0.6  total    +13.1R  | 1st half +0.174 2nd half -0.049 | markets + 1/1
+   coin (random side, same entry/stop/exit bar): +0.021R | median spread 0.01R | median bars held 17 | 2012-06 -> 2026-10
+   best market (A): US100Cash +0.042R on 210; worst: US100Cash +0.042R
+
+== 11 CANDLE doji (at 2-touch S/R; stop beyond -1 ATR, 2R)  [M15]
+   A video exits:   189 trades  win  33%  avg -0.011R  t  -0.1  total     -2.1R  | 1st half -0.049 2nd half +0.026 | markets + 0/1
+   B usual exits:    81 trades  win  32%  avg -0.083R  t  -0.5  total     -6.7R  | 1st half -0.113 2nd half -0.054 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.039R | median spread 0.04R | median bars held 21 | 2022-08 -> 2026-11
+   best market (A): US100Cash -0.011R on 189; worst: US100Cash -0.011R
+
+== 11 CANDLE doji (at 2-touch S/R; stop beyond -1 ATR, 2R)  [H1]
+   A video exits:   127 trades  win  35%  avg +0.023R  t  +0.2  total     +3.0R  | 1st half -0.259 2nd half +0.302 | markets + 1/1
+   B usual exits:    42 trades  win  33%  avg -0.012R  t  -0.1  total     -0.5R  | 1st half +0.410 2nd half -0.433 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.048R | median spread 0.03R | median bars held 16 | 2014-10 -> 2026-09
+   best market (A): US100Cash +0.023R on 127; worst: US100Cash +0.023R
+
+== 11 CANDLE doji (at 2-touch S/R; stop beyond -1 ATR, 2R)  [H4]
+   A video exits:    37 trades  win  38%  avg +0.109R  t  +0.5  total     +4.0R  | 1st half +0.127 2nd half +0.091 | markets + 1/1
+   B usual exits:    13 trades  win  77%  avg +1.289R  t  +3.6  total    +16.8R  | 1st half +1.457 2nd half +1.144 | markets + 1/1
+   coin (random side, same entry/stop/exit bar): +0.094R | median spread 0.01R | median bars held 11 | 2014-10 -> 2026-10
+   best market (A): US100Cash +0.109R on 37; worst: US100Cash +0.109R
+
+== 11 CANDLE doji (at 2-touch S/R; stop beyond -1 ATR, 2R)  [D1]
+   A video exits:     8 trades  win  62%  avg +0.741R  t  +1.4  total     +5.9R  | 1st half +1.820 2nd half -0.339 | markets + 1/1
+   B usual exits:     4 trades  win  75%  avg +1.162R  t  +1.6  total     +4.6R  | 1st half +1.942 2nd half +0.383 | markets + 1/1
+   coin (random side, same entry/stop/exit bar): +0.049R | median spread 0.00R | median bars held 22 | 2014-10 -> 2025-05
+
+== 11 CANDLE engulfing (at 2-touch S/R; stop beyond -1 ATR, 2R)  [M15]
+   A video exits:   718 trades  win  29%  avg -0.161R  t  -3.1  total   -115.2R  | 1st half -0.092 2nd half -0.229 | markets + 0/1
+   B usual exits:   317 trades  win  28%  avg -0.175R  t  -2.3  total    -55.5R  | 1st half -0.147 2nd half -0.203 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.072R | median spread 0.04R | median bars held 13 | 2022-08 -> 2026-11
+   best market (A): US100Cash -0.161R on 718; worst: US100Cash -0.161R
+
+== 11 CANDLE engulfing (at 2-touch S/R; stop beyond -1 ATR, 2R)  [H1]
+   A video exits:   519 trades  win  36%  avg +0.054R  t  +0.9  total    +28.1R  | 1st half -0.009 2nd half +0.118 | markets + 1/1
+   B usual exits:   201 trades  win  38%  avg +0.131R  t  +1.3  total    +26.4R  | 1st half +0.024 2nd half +0.238 | markets + 1/1
+   coin (random side, same entry/stop/exit bar): -0.037R | median spread 0.03R | median bars held 13 | 2012-12 -> 2026-10
+   best market (A): US100Cash +0.054R on 519; worst: US100Cash +0.054R
+
+== 11 CANDLE engulfing (at 2-touch S/R; stop beyond -1 ATR, 2R)  [H4]
+   A video exits:   147 trades  win  33%  avg -0.022R  t  -0.2  total     -3.3R  | 1st half -0.165 2nd half +0.119 | markets + 0/1
+   B usual exits:    67 trades  win  39%  avg +0.130R  t  +0.7  total     +8.7R  | 1st half -0.223 2nd half +0.473 | markets + 1/1
+   coin (random side, same entry/stop/exit bar): -0.002R | median spread 0.01R | median bars held 9 | 2012-12 -> 2026-10
+   best market (A): US100Cash -0.022R on 147; worst: US100Cash -0.022R
+
+== 11 CANDLE engulfing (at 2-touch S/R; stop beyond -1 ATR, 2R)  [D1]
+   A video exits:    21 trades  win  43%  avg +0.247R  t  +0.7  total     +5.2R  | 1st half +0.458 2nd half +0.055 | markets + 1/1
+   B usual exits:     8 trades  win  38%  avg +0.083R  t  +0.2  total     +0.7R  | 1st half +0.436 2nd half -0.269 | markets + 1/1
+   coin (random side, same entry/stop/exit bar): -0.088R | median spread 0.00R | median bars held 12 | 2012-12 -> 2026-09
+   best market (A): US100Cash +0.247R on 21; worst: US100Cash +0.247R
+
+== 11 CANDLE hammer (at 2-touch S/R; stop beyond -1 ATR, 2R)  [M15]
+   A video exits:   886 trades  win  34%  avg -0.006R  t  -0.1  total     -5.6R  | 1st half +0.012 2nd half -0.024 | markets + 0/1
+   B usual exits:   383 trades  win  33%  avg -0.037R  t  -0.5  total    -14.0R  | 1st half -0.032 2nd half -0.041 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.053R | median spread 0.05R | median bars held 11 | 2022-08 -> 2026-11
+   best market (A): US100Cash -0.006R on 886; worst: US100Cash -0.006R
+
+== 11 CANDLE hammer (at 2-touch S/R; stop beyond -1 ATR, 2R)  [H1]
+   A video exits:   591 trades  win  34%  avg +0.004R  t  +0.1  total     +2.3R  | 1st half +0.002 2nd half +0.005 | markets + 1/1
+   B usual exits:   228 trades  win  34%  avg -0.013R  t  -0.1  total     -2.9R  | 1st half +0.124 2nd half -0.150 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.029R | median spread 0.03R | median bars held 10 | 2012-11 -> 2026-10
+   best market (A): US100Cash +0.004R on 591; worst: US100Cash +0.004R
+
+== 11 CANDLE hammer (at 2-touch S/R; stop beyond -1 ATR, 2R)  [H4]
+   A video exits:   193 trades  win  32%  avg -0.064R  t  -0.6  total    -12.4R  | 1st half -0.035 2nd half -0.093 | markets + 0/1
+   B usual exits:    97 trades  win  40%  avg +0.167R  t  +1.1  total    +16.2R  | 1st half +0.325 2nd half +0.011 | markets + 1/1
+   coin (random side, same entry/stop/exit bar): -0.024R | median spread 0.02R | median bars held 7 | 2012-11 -> 2026-10
+   best market (A): US100Cash -0.064R on 193; worst: US100Cash -0.064R
+
+== 11 CANDLE hammer (at 2-touch S/R; stop beyond -1 ATR, 2R)  [D1]
+   A video exits:    27 trades  win  37%  avg +0.049R  t  +0.2  total     +1.3R  | 1st half +0.324 2nd half -0.207 | markets + 1/1
+   B usual exits:    12 trades  win  42%  avg +0.173R  t  +0.4  total     +2.1R  | 1st half +0.437 2nd half -0.090 | markets + 1/1
+   coin (random side, same entry/stop/exit bar): +0.079R | median spread 0.01R | median bars held 10 | 2012-11 -> 2026-09
+   best market (A): US100Cash +0.049R on 27; worst: US100Cash +0.049R
+
+== 11 CANDLE marubozu (at 2-touch S/R; stop beyond -1 ATR, 2R)  [M15]
+   A video exits:   588 trades  win  34%  avg +0.003R  t  +0.1  total     +1.8R  | 1st half +0.029 2nd half -0.023 | markets + 1/1
+   B usual exits:   385 trades  win  32%  avg -0.055R  t  -0.8  total    -21.2R  | 1st half -0.043 2nd half -0.067 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.018R | median spread 0.04R | median bars held 15 | 2022-08 -> 2026-11
+   best market (A): US100Cash +0.003R on 588; worst: US100Cash +0.003R
+
+== 11 CANDLE marubozu (at 2-touch S/R; stop beyond -1 ATR, 2R)  [H1]
+   A video exits:   287 trades  win  37%  avg +0.090R  t  +1.1  total    +25.9R  | 1st half +0.023 2nd half +0.158 | markets + 1/1
+   B usual exits:   197 trades  win  37%  avg +0.076R  t  +0.7  total    +15.0R  | 1st half +0.113 2nd half +0.040 | markets + 1/1
+   coin (random side, same entry/stop/exit bar): -0.031R | median spread 0.02R | median bars held 22 | 2012-12 -> 2026-11
+   best market (A): US100Cash +0.090R on 287; worst: US100Cash +0.090R
+
+== 11 CANDLE marubozu (at 2-touch S/R; stop beyond -1 ATR, 2R)  [H4]
+   A video exits:    82 trades  win  24%  avg -0.328R  t  -2.3  total    -26.9R  | 1st half -0.169 2nd half -0.487 | markets + 0/1
+   B usual exits:    59 trades  win  34%  avg -0.033R  t  -0.2  total     -2.0R  | 1st half +0.182 2nd half -0.242 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.062R | median spread 0.01R | median bars held 21 | 2012-12 -> 2026-10
+   best market (A): US100Cash -0.328R on 82; worst: US100Cash -0.328R
+
+== 11 CANDLE marubozu (at 2-touch S/R; stop beyond -1 ATR, 2R)  [D1]
+   A video exits:    31 trades  win  35%  avg -0.015R  t  -0.1  total     -0.5R  | 1st half -0.629 2nd half +0.560 | markets + 0/1
+   B usual exits:    22 trades  win  27%  avg -0.249R  t  -0.9  total     -5.5R  | 1st half -1.032 2nd half +0.534 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.026R | median spread 0.00R | median bars held 14 | 2012-12 -> 2026-06
+   best market (A): US100Cash -0.015R on 31; worst: US100Cash -0.015R
+
+== 11 CANDLE momentum (at 2-touch S/R; stop beyond -1 ATR, 2R)  [M15]
+   A video exits:   961 trades  win  33%  avg -0.008R  t  -0.2  total     -7.5R  | 1st half -0.023 2nd half +0.008 | markets + 0/1
+   B usual exits:   648 trades  win  34%  avg +0.021R  t  +0.4  total    +13.4R  | 1st half +0.081 2nd half -0.040 | markets + 1/1
+   coin (random side, same entry/stop/exit bar): -0.037R | median spread 0.03R | median bars held 18 | 2022-08 -> 2026-11
+   best market (A): US100Cash -0.008R on 961; worst: US100Cash -0.008R
+
+== 11 CANDLE momentum (at 2-touch S/R; stop beyond -1 ATR, 2R)  [H1]
+   A video exits:   556 trades  win  34%  avg -0.015R  t  -0.3  total     -8.4R  | 1st half +0.114 2nd half -0.144 | markets + 0/1
+   B usual exits:   350 trades  win  36%  avg +0.056R  t  +0.7  total    +19.7R  | 1st half +0.062 2nd half +0.051 | markets + 1/1
+   coin (random side, same entry/stop/exit bar): -0.031R | median spread 0.02R | median bars held 29 | 2013-01 -> 2026-11
+   best market (A): US100Cash -0.015R on 556; worst: US100Cash -0.015R
+
+== 11 CANDLE momentum (at 2-touch S/R; stop beyond -1 ATR, 2R)  [H4]
+   A video exits:   193 trades  win  34%  avg -0.026R  t  -0.3  total     -5.1R  | 1st half -0.120 2nd half +0.067 | markets + 0/1
+   B usual exits:   108 trades  win  42%  avg +0.214R  t  +1.5  total    +23.1R  | 1st half +0.004 2nd half +0.423 | markets + 1/1
+   coin (random side, same entry/stop/exit bar): -0.024R | median spread 0.01R | median bars held 28 | 2013-01 -> 2026-11
+   best market (A): US100Cash -0.026R on 193; worst: US100Cash -0.026R
+
+== 11 CANDLE momentum (at 2-touch S/R; stop beyond -1 ATR, 2R)  [D1]
+   A video exits:    37 trades  win  32%  avg -0.068R  t  -0.3  total     -2.5R  | 1st half -0.222 2nd half +0.078 | markets + 0/1
+   B usual exits:    15 trades  win  33%  avg -0.088R  t  -0.2  total     -1.3R  | 1st half -0.243 2nd half +0.048 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.077R | median spread 0.00R | median bars held 17 | 2013-01 -> 2026-09
+   best market (A): US100Cash -0.068R on 37; worst: US100Cash -0.068R
+
+== 11 CANDLE multi_wick (at 2-touch S/R; stop beyond -1 ATR, 2R)  [M15]
+   A video exits:   508 trades  win  31%  avg -0.084R  t  -1.4  total    -42.8R  | 1st half -0.151 2nd half -0.017 | markets + 0/1
+   B usual exits:   211 trades  win  36%  avg +0.046R  t  +0.5  total     +9.8R  | 1st half -0.084 2nd half +0.176 | markets + 1/1
+   coin (random side, same entry/stop/exit bar): -0.062R | median spread 0.05R | median bars held 11 | 2022-08 -> 2026-11
+   best market (A): US100Cash -0.084R on 508; worst: US100Cash -0.084R
+
+== 11 CANDLE multi_wick (at 2-touch S/R; stop beyond -1 ATR, 2R)  [H1]
+   A video exits:   320 trades  win  36%  avg +0.037R  t  +0.5  total    +11.8R  | 1st half +0.026 2nd half +0.048 | markets + 1/1
+   B usual exits:   122 trades  win  35%  avg +0.025R  t  +0.2  total     +3.1R  | 1st half +0.052 2nd half -0.001 | markets + 1/1
+   coin (random side, same entry/stop/exit bar): -0.065R | median spread 0.04R | median bars held 12 | 2013-01 -> 2026-10
+   best market (A): US100Cash +0.037R on 320; worst: US100Cash +0.037R
+
+== 11 CANDLE multi_wick (at 2-touch S/R; stop beyond -1 ATR, 2R)  [H4]
+   A video exits:    88 trades  win  33%  avg -0.051R  t  -0.3  total     -4.5R  | 1st half +0.042 2nd half -0.145 | markets + 0/1
+   B usual exits:    33 trades  win  58%  avg +0.688R  t  +2.6  total    +22.7R  | 1st half +0.641 2nd half +0.733 | markets + 1/1
+   coin (random side, same entry/stop/exit bar): +0.013R | median spread 0.02R | median bars held 9 | 2013-01 -> 2026-10
+   best market (A): US100Cash -0.051R on 88; worst: US100Cash -0.051R
+
+== 11 CANDLE multi_wick (at 2-touch S/R; stop beyond -1 ATR, 2R)  [D1]
+   A video exits:    13 trades  win  31%  avg -0.138R  t  -0.4  total     -1.8R  | 1st half -0.098 2nd half -0.172 | markets + 0/1
+   B usual exits:     3 trades  win  33%  avg -0.047R  t  -0.0  total     -0.1R  | 1st half +1.857 2nd half -1.000 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.061R | median spread 0.01R | median bars held 12 | 2013-01 -> 2026-08
+
+== 11 CANDLE tweezer (at 2-touch S/R; stop beyond -1 ATR, 2R)  [M15]
+   A video exits:  1039 trades  win  29%  avg -0.141R  t  -3.3  total   -146.1R  | 1st half -0.140 2nd half -0.141 | markets + 0/1
+   B usual exits:   402 trades  win  31%  avg -0.094R  t  -1.4  total    -37.7R  | 1st half -0.138 2nd half -0.049 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.080R | median spread 0.05R | median bars held 11 | 2022-08 -> 2026-11
+   best market (A): US100Cash -0.141R on 1039; worst: US100Cash -0.141R
+
+== 11 CANDLE tweezer (at 2-touch S/R; stop beyond -1 ATR, 2R)  [H1]
+   A video exits:   775 trades  win  30%  avg -0.108R  t  -2.2  total    -83.8R  | 1st half -0.149 2nd half -0.067 | markets + 0/1
+   B usual exits:   257 trades  win  30%  avg -0.121R  t  -1.4  total    -31.0R  | 1st half -0.135 2nd half -0.107 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.055R | median spread 0.04R | median bars held 10 | 2012-12 -> 2026-11
+   best market (A): US100Cash -0.108R on 775; worst: US100Cash -0.108R
+
+== 11 CANDLE tweezer (at 2-touch S/R; stop beyond -1 ATR, 2R)  [H4]
+   A video exits:   234 trades  win  34%  avg +0.007R  t  +0.1  total     +1.6R  | 1st half -0.152 2nd half +0.166 | markets + 1/1
+   B usual exits:    82 trades  win  39%  avg +0.131R  t  +0.8  total    +10.8R  | 1st half +0.114 2nd half +0.148 | markets + 1/1
+   coin (random side, same entry/stop/exit bar): +0.035R | median spread 0.02R | median bars held 6 | 2012-12 -> 2026-10
+   best market (A): US100Cash +0.007R on 234; worst: US100Cash +0.007R
+
+== 11 CANDLE tweezer (at 2-touch S/R; stop beyond -1 ATR, 2R)  [D1]
+   A video exits:    36 trades  win  28%  avg -0.196R  t  -0.9  total     -7.1R  | 1st half -0.362 2nd half -0.030 | markets + 0/1
+   B usual exits:    14 trades  win  36%  avg +0.013R  t  +0.0  total     +0.2R  | 1st half -0.206 2nd half +0.231 | markets + 1/1
+   coin (random side, same entry/stop/exit bar): -0.086R | median spread 0.00R | median bars held 12 | 2012-12 -> 2026-10
+   best market (A): US100Cash -0.196R on 36; worst: US100Cash -0.196R
+
+== 12 S/R FORMULA (H1 zone tag + lower-chart swing/EMA20/pivot break, target next level)  [M5]
+   A video exits:   389 trades  win  49%  avg +0.103R  t  +1.3  total    +39.9R  | 1st half -0.018 2nd half +0.223 | markets + 1/1
+   B usual exits:   328 trades  win  30%  avg -0.091R  t  -1.2  total    -29.8R  | 1st half -0.147 2nd half -0.034 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.042R | median spread 0.06R | median bars held 14 | 2025-06 -> 2026-11
+   best market (A): US100Cash +0.103R on 389; worst: US100Cash +0.103R
+
+== 12 S/R FORMULA (H1 zone tag + lower-chart swing/EMA20/pivot break, target next level)  [M15]
+   A video exits:   778 trades  win  48%  avg -0.026R  t  -0.4  total    -19.9R  | 1st half -0.078 2nd half +0.026 | markets + 0/1
+   B usual exits:   556 trades  win  35%  avg +0.026R  t  +0.4  total    +14.3R  | 1st half +0.121 2nd half -0.070 | markets + 1/1
+   coin (random side, same entry/stop/exit bar): -0.030R | median spread 0.03R | median bars held 9 | 2022-08 -> 2026-11
+   best market (A): US100Cash -0.026R on 778; worst: US100Cash -0.026R
+
+== 13 SUPPLY/DEMAND risk entry (BOS + limit at zone middle, target leg low)  [H1]
+   A video exits:   336 trades  win  13%  avg -0.381R  t  -3.9  total   -128.1R  | 1st half -0.502 2nd half -0.261 | markets + 0/1
+   B usual exits:   328 trades  win  23%  avg -0.316R  t  -4.5  total   -103.6R  | 1st half -0.352 2nd half -0.279 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): +0.208R | median spread 0.13R | median bars held nan | 2013-01 -> 2026-11
+   best market (A): US100Cash -0.381R on 336; worst: US100Cash -0.381R
+
+== 13 SUPPLY/DEMAND risk entry (BOS + limit at zone middle, target leg low)  [H4]
+   A video exits:    86 trades  win  26%  avg +0.035R  t  +0.2  total     +3.0R  | 1st half -0.013 2nd half +0.083 | markets + 1/1
+   B usual exits:    84 trades  win  29%  avg -0.176R  t  -1.2  total    -14.8R  | 1st half -0.172 2nd half -0.179 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): +0.358R | median spread 0.04R | median bars held nan | 2013-01 -> 2026-09
+   best market (A): US100Cash +0.035R on 86; worst: US100Cash +0.035R
+
+== 13 SUPPLY/DEMAND risk entry (BOS + limit at zone middle, target leg low)  [D1]
+   A video exits:     8 trades  win  12%  avg -0.607R  t  -1.4  total     -4.9R  | 1st half -0.166 2nd half -1.048 | markets + 0/1
+   B usual exits:     8 trades  win  12%  avg -0.779R  t  -2.1  total     -6.2R  | 1st half -1.157 2nd half -0.401 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): +0.110R | median spread 0.02R | median bars held nan | 2013-01 -> 2026-03
+
+== 14 FAKEOUT + 2 LOWER LOWS + FVG 50% limit  [M15]
+   A video exits:   732 trades  win  30%  avg -0.027R  t  -0.4  total    -20.1R  | 1st half -0.056 2nd half +0.001 | markets + 0/1
+   B usual exits:   245 trades  win  32%  avg -0.043R  t  -0.5  total    -10.6R  | 1st half -0.153 2nd half +0.066 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.109R | median spread 0.07R | median bars held nan | 2022-08 -> 2026-11
+   best market (A): US100Cash -0.027R on 732; worst: US100Cash -0.027R
+
+== 14 FAKEOUT + 2 LOWER LOWS + FVG 50% limit  [H1]
+   A video exits:   473 trades  win  26%  avg -0.276R  t  -3.9  total   -130.3R  | 1st half -0.184 2nd half -0.367 | markets + 0/1
+   B usual exits:   160 trades  win  28%  avg -0.172R  t  -1.6  total    -27.5R  | 1st half -0.196 2nd half -0.148 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.014R | median spread 0.03R | median bars held nan | 2012-12 -> 2026-11
+   best market (A): US100Cash -0.276R on 473; worst: US100Cash -0.276R
+
+== 14 FAKEOUT + 2 LOWER LOWS + FVG 50% limit  [H4]
+   A video exits:   148 trades  win  27%  avg -0.071R  t  -0.5  total    -10.4R  | 1st half -0.055 2nd half -0.086 | markets + 0/1
+   B usual exits:    36 trades  win  17%  avg -0.534R  t  -2.8  total    -19.2R  | 1st half -0.374 2nd half -0.693 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.021R | median spread 0.02R | median bars held nan | 2012-12 -> 2026-10
+   best market (A): US100Cash -0.071R on 148; worst: US100Cash -0.071R
+
+== 15a MANIPULATION volume >= 2x avg + candle < 0.5 ATR -> long  [H1]
+   A video exits: 2 trades
+   B usual exits: 1 trades
+   coin (random side, same entry/stop/exit bar): +0.033R | median spread 0.02R | median bars held 1 | 2023-04 -> 2024-08
+
+== 15b same, looser (volume >= 1.5x, candle < 0.8 ATR)  [M15]
+   A video exits:   525 trades  win  32%  avg -0.060R  t  -1.0  total    -31.7R  | 1st half +0.094 2nd half -0.214 | markets + 0/1
+   B usual exits:   316 trades  win  32%  avg -0.054R  t  -0.7  total    -17.1R  | 1st half +0.193 2nd half -0.301 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.040R | median spread 0.05R | median bars held 7 | 2022-08 -> 2026-10
+   best market (A): US100Cash -0.060R on 525; worst: US100Cash -0.060R
+
+== 15b same, looser (volume >= 1.5x, candle < 0.8 ATR)  [H1]
+   A video exits:   748 trades  win  39%  avg +0.105R  t  +2.0  total    +78.4R  | 1st half +0.168 2nd half +0.041 | markets + 1/1
+   B usual exits:   527 trades  win  40%  avg +0.125R  t  +2.0  total    +66.1R  | 1st half +0.218 2nd half +0.033 | markets + 1/1
+   coin (random side, same entry/stop/exit bar): -0.011R | median spread 0.03R | median bars held 16 | 2013-10 -> 2026-09
+   best market (A): US100Cash +0.105R on 748; worst: US100Cash +0.105R
+
+== 15b same, looser (volume >= 1.5x, candle < 0.8 ATR)  [H4]
+   A video exits:    59 trades  win  39%  avg +0.111R  t  +0.6  total     +6.6R  | 1st half +0.183 2nd half +0.042 | markets + 1/1
+   B usual exits:    40 trades  win  40%  avg +0.139R  t  +0.6  total     +5.6R  | 1st half +0.139 2nd half +0.138 | markets + 1/1
+   coin (random side, same entry/stop/exit bar): +0.104R | median spread 0.02R | median bars held 10 | 2013-10 -> 2026-04
+   best market (A): US100Cash +0.111R on 59; worst: US100Cash +0.111R
+
+== 15b same, looser (volume >= 1.5x, candle < 0.8 ATR)  [D1]
+   A video exits:     8 trades  win  75%  avg +1.143R  t  +2.3  total     +9.1R  | 1st half +0.405 2nd half +1.880 | markets + 1/1
+   B usual exits:     6 trades  win  83%  avg +1.392R  t  +2.8  total     +8.4R  | 1st half +0.894 2nd half +1.890 | markets + 1/1
+   coin (random side, same entry/stop/exit bar): +0.308R | median spread 0.01R | median bars held 10 | 2013-10 -> 2020-05
+
+== 16 TRIANGLE breakout, measured-move target  [H1]
+   A video exits:   601 trades  win  24%  avg -0.049R  t  -0.6  total    -29.6R  | 1st half -0.028 2nd half -0.071 | markets + 0/1
+   B usual exits:   352 trades  win  30%  avg -0.129R  t  -1.8  total    -45.2R  | 1st half -0.132 2nd half -0.125 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.046R | median spread 0.05R | median bars held 5 | 2011-12 -> 2026-11
+   best market (A): US100Cash -0.049R on 601; worst: US100Cash -0.049R
+
+== 16 TRIANGLE breakout, measured-move target  [H4]
+   A video exits:   179 trades  win  27%  avg -0.042R  t  -0.3  total     -7.5R  | 1st half -0.194 2nd half +0.109 | markets + 0/1
+   B usual exits:   100 trades  win  34%  avg -0.012R  t  -0.1  total     -1.2R  | 1st half -0.018 2nd half -0.007 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.007R | median spread 0.02R | median bars held 6 | 2011-12 -> 2026-10
+   best market (A): US100Cash -0.042R on 179; worst: US100Cash -0.042R
+
+== 16 TRIANGLE breakout, measured-move target  [D1]
+   A video exits:    30 trades  win  13%  avg -0.586R  t  -2.7  total    -17.6R  | 1st half -0.546 2nd half -0.625 | markets + 0/1
+   B usual exits:    16 trades  win  31%  avg -0.160R  t  -0.4  total     -2.6R  | 1st half -0.343 2nd half +0.023 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.114R | median spread 0.01R | median bars held 8 | 2011-12 -> 2026-07
+   best market (A): US100Cash -0.586R on 30; worst: US100Cash -0.586R
+
+== 17 DIVERGENCE N=10 RSI(14), exit close > prior high / 10 days  [D1]
+   A video exits:    47 trades  win  70%  avg -0.007R  t  -0.1  total     -0.4R  | 1st half -0.024 2nd half +0.008 | markets + 0/1
+   B usual exits:    25 trades  win  28%  avg -0.221R  t  -0.8  total     -5.5R  | 1st half -0.325 2nd half -0.124 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.015R | median spread 0.00R | median bars held 3 | 2012-04 -> 2026-10
+   best market (A): US100Cash -0.007R on 47; worst: US100Cash -0.007R
+
+== 17 DIVERGENCE N=10 RSI(2), exit close > prior high / 10 days  [D1]
+   A video exits:   119 trades  win  71%  avg +0.091R  t  +2.3  total    +10.9R  | 1st half +0.148 2nd half +0.036 | markets + 1/1
+   B usual exits:    84 trades  win  43%  avg +0.198R  t  +1.2  total    +16.6R  | 1st half +0.037 2nd half +0.359 | markets + 1/1
+   coin (random side, same entry/stop/exit bar): -0.011R | median spread 0.00R | median bars held 3 | 2011-11 -> 2026-11
+   best market (A): US100Cash +0.091R on 119; worst: US100Cash +0.091R
+
+== 17 DIVERGENCE N=2 RSI(14), exit close > prior high / 10 days  [D1]
+   A video exits:    21 trades  win  76%  avg +0.079R  t  +0.7  total     +1.7R  | 1st half +0.083 2nd half +0.075 | markets + 1/1
+   B usual exits:     8 trades  win  25%  avg -0.314R  t  -0.7  total     -2.5R  | 1st half -0.320 2nd half -0.307 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.025R | median spread 0.00R | median bars held 3 | 2012-10 -> 2026-02
+   best market (A): US100Cash +0.079R on 21; worst: US100Cash +0.079R
+
+== 17 DIVERGENCE N=2 RSI(2), exit close > prior high / 10 days  [D1]
+   A video exits:    75 trades  win  75%  avg +0.113R  t  +2.4  total     +8.5R  | 1st half +0.078 2nd half +0.148 | markets + 1/1
+   B usual exits:    54 trades  win  39%  avg +0.089R  t  +0.5  total     +4.8R  | 1st half -0.087 2nd half +0.265 | markets + 1/1
+   coin (random side, same entry/stop/exit bar): -0.015R | median spread 0.00R | median bars held 3 | 2011-11 -> 2026-10
+   best market (A): US100Cash +0.113R on 75; worst: US100Cash +0.113R
+
+== 17 DIVERGENCE N=5 RSI(14), exit close > prior high / 10 days  [D1]
+   A video exits:    42 trades  win  67%  avg +0.006R  t  +0.1  total     +0.2R  | 1st half +0.002 2nd half +0.010 | markets + 1/1
+   B usual exits:    22 trades  win  36%  avg +0.015R  t  +0.1  total     +0.3R  | 1st half -0.009 2nd half +0.040 | markets + 1/1
+   coin (random side, same entry/stop/exit bar): -0.014R | median spread 0.00R | median bars held 3 | 2012-05 -> 2026-10
+   best market (A): US100Cash +0.006R on 42; worst: US100Cash +0.006R
+
+== 17 DIVERGENCE N=5 RSI(2), exit close > prior high / 10 days  [D1]
+   A video exits:   113 trades  win  71%  avg +0.086R  t  +2.2  total     +9.7R  | 1st half +0.122 2nd half +0.051 | markets + 1/1
+   B usual exits:    83 trades  win  39%  avg +0.073R  t  +0.5  total     +6.1R  | 1st half -0.006 2nd half +0.150 | markets + 1/1
+   coin (random side, same entry/stop/exit bar): -0.010R | median spread 0.00R | median bars held 3 | 2011-11 -> 2026-10
+   best market (A): US100Cash +0.086R on 113; worst: US100Cash +0.086R
+
+== 18a FIB 1040% (0.5-0.618 box, retest, limit 0.88, target the high)  [M30]
+   A video exits:   304 trades  win   8%  avg -0.402R  t  -3.5  total   -122.1R  | 1st half -0.524 2nd half -0.279 | markets + 0/1
+   B usual exits:   179 trades  win  20%  avg -0.402R  t  -4.5  total    -72.0R  | 1st half -0.397 2nd half -0.408 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): +0.247R | median spread 0.10R | median bars held nan | 2018-05 -> 2026-10
+   best market (A): US100Cash -0.402R on 304; worst: US100Cash -0.402R
+
+== 18a FIB 1040% (0.5-0.618 box, retest, limit 0.88, target the high)  [H1]
+   A video exits:   193 trades  win  10%  avg -0.295R  t  -1.9  total    -56.8R  | 1st half -0.338 2nd half -0.251 | markets + 0/1
+   B usual exits:   129 trades  win  26%  avg -0.241R  t  -2.1  total    -31.1R  | 1st half -0.397 2nd half -0.088 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): +0.230R | median spread 0.07R | median bars held nan | 2015-08 -> 2026-11
+   best market (A): US100Cash -0.295R on 193; worst: US100Cash -0.295R
+
+== 18a FIB 1040% (0.5-0.618 box, retest, limit 0.88, target the high)  [H4]
+   A video exits:    58 trades  win  14%  avg +0.009R  t  +0.0  total     +0.5R  | 1st half -0.244 2nd half +0.262 | markets + 1/1
+   B usual exits:    41 trades  win  24%  avg -0.286R  t  -1.4  total    -11.7R  | 1st half -0.423 2nd half -0.157 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): +0.039R | median spread 0.03R | median bars held nan | 2015-08 -> 2026-10
+   best market (A): US100Cash +0.009R on 58; worst: US100Cash +0.009R
+
+== 18b same with 0.886  [M30]
+   A video exits:   303 trades  win   8%  avg -0.398R  t  -3.3  total   -120.5R  | 1st half -0.500 2nd half -0.297 | markets + 0/1
+   B usual exits:   178 trades  win  24%  avg -0.279R  t  -2.9  total    -49.7R  | 1st half -0.261 2nd half -0.297 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): +0.262R | median spread 0.11R | median bars held nan | 2018-05 -> 2026-10
+   best market (A): US100Cash -0.398R on 303; worst: US100Cash -0.398R
+
+== 18b same with 0.886  [H1]
+   A video exits:   191 trades  win   9%  avg -0.332R  t  -2.1  total    -63.4R  | 1st half -0.375 2nd half -0.290 | markets + 0/1
+   B usual exits:   128 trades  win  26%  avg -0.237R  t  -2.0  total    -30.3R  | 1st half -0.444 2nd half -0.029 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): +0.201R | median spread 0.07R | median bars held nan | 2015-08 -> 2026-11
+   best market (A): US100Cash -0.332R on 191; worst: US100Cash -0.332R
+
+== 18b same with 0.886  [H4]
+   A video exits:    56 trades  win  11%  avg -0.189R  t  -0.6  total    -10.6R  | 1st half -0.447 2nd half +0.068 | markets + 0/1
+   B usual exits:    40 trades  win  25%  avg -0.269R  t  -1.3  total    -10.7R  | 1st half -0.271 2nd half -0.266 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): +0.057R | median spread 0.03R | median bars held nan | 2015-08 -> 2026-10
+   best market (A): US100Cash -0.189R on 56; worst: US100Cash -0.189R
+
+== 19 LIQUIDITY GRAB reversal (close back + break of grab candle, target recent high)  [M15]
+   A video exits:  1248 trades  win  44%  avg -0.141R  t  -3.8  total   -176.0R  | 1st half -0.138 2nd half -0.144 | markets + 0/1
+   B usual exits:   540 trades  win  27%  avg -0.205R  t  -3.6  total   -110.7R  | 1st half -0.207 2nd half -0.203 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.069R | median spread 0.06R | median bars held 4 | 2022-08 -> 2026-11
+   best market (A): US100Cash -0.141R on 1248; worst: US100Cash -0.141R
+
+== 19 LIQUIDITY GRAB reversal (close back + break of grab candle, target recent high)  [H1]
+   A video exits:   659 trades  win  47%  avg -0.043R  t  -0.8  total    -28.2R  | 1st half -0.000 2nd half -0.085 | markets + 0/1
+   B usual exits:   278 trades  win  34%  avg +0.000R  t  +0.0  total     +0.1R  | 1st half +0.174 2nd half -0.174 | markets + 1/1
+   coin (random side, same entry/stop/exit bar): -0.041R | median spread 0.03R | median bars held 4 | 2012-07 -> 2026-10
+   best market (A): US100Cash -0.043R on 659; worst: US100Cash -0.043R
+
+== 19 LIQUIDITY GRAB reversal (close back + break of grab candle, target recent high)  [H4]
+   A video exits:   209 trades  win  44%  avg -0.031R  t  -0.3  total     -6.6R  | 1st half +0.172 2nd half -0.233 | markets + 0/1
+   B usual exits:    95 trades  win  46%  avg +0.338R  t  +2.2  total    +32.1R  | 1st half +0.216 2nd half +0.457 | markets + 1/1
+   coin (random side, same entry/stop/exit bar): -0.013R | median spread 0.02R | median bars held 4 | 2012-07 -> 2026-11
+   best market (A): US100Cash -0.031R on 209; worst: US100Cash -0.031R
+
+== 19 LIQUIDITY GRAB reversal (close back + break of grab candle, target recent high)  [D1]
+   A video exits:    55 trades  win  53%  avg +0.235R  t  +1.3  total    +12.9R  | 1st half +0.521 2nd half -0.042 | markets + 1/1
+   B usual exits:    31 trades  win  48%  avg +0.338R  t  +1.3  total    +10.5R  | 1st half +0.490 2nd half +0.196 | markets + 1/1
+   coin (random side, same entry/stop/exit bar): +0.042R | median spread 0.01R | median bars held 4 | 2012-07 -> 2026-09
+   best market (A): US100Cash +0.235R on 55; worst: US100Cash +0.235R
+
+== 20 ORDER BLOCK + confirmation candle (first touch)  [M15]
+   A video exits:  1101 trades  win  45%  avg -0.114R  t  -3.1  total   -125.2R  | 1st half -0.148 2nd half -0.080 | markets + 0/1
+   B usual exits:   671 trades  win  31%  avg -0.066R  t  -1.2  total    -44.0R  | 1st half -0.103 2nd half -0.028 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.085R | median spread 0.06R | median bars held 2 | 2022-08 -> 2026-11
+   best market (A): US100Cash -0.114R on 1101; worst: US100Cash -0.114R
+
+== 20 ORDER BLOCK + confirmation candle (first touch)  [H1]
+   A video exits:   729 trades  win  42%  avg -0.148R  t  -3.1  total   -107.9R  | 1st half -0.201 2nd half -0.095 | markets + 0/1
+   B usual exits:   447 trades  win  33%  avg -0.060R  t  -0.9  total    -26.9R  | 1st half -0.158 2nd half +0.037 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.071R | median spread 0.04R | median bars held 3 | 2012-09 -> 2026-10
+   best market (A): US100Cash -0.148R on 729; worst: US100Cash -0.148R
+
+== 20 ORDER BLOCK + confirmation candle (first touch)  [H4]
+   A video exits:   178 trades  win  43%  avg +0.061R  t  +0.3  total    +10.9R  | 1st half +0.240 2nd half -0.118 | markets + 1/1
+   B usual exits:   112 trades  win  36%  avg +0.032R  t  +0.2  total     +3.6R  | 1st half -0.035 2nd half +0.099 | markets + 1/1
+   coin (random side, same entry/stop/exit bar): +0.038R | median spread 0.02R | median bars held 4 | 2012-09 -> 2026-10
+   best market (A): US100Cash +0.061R on 178; worst: US100Cash +0.061R
+
+== 21a SUPPLY/DEMAND zone first return (limit at zone edge)  [M15]
+   A video exits:  2847 trades  win  28%  avg -0.181R  t  -6.2  total   -516.5R  | 1st half -0.211 2nd half -0.151 | markets + 0/1
+   B usual exits:  1883 trades  win  31%  avg -0.081R  t  -2.5  total   -152.8R  | 1st half -0.056 2nd half -0.106 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.131R | median spread 0.12R | median bars held nan | 2022-08 -> 2026-11
+   best market (A): US100Cash -0.181R on 2847; worst: US100Cash -0.181R
+
+== 21a SUPPLY/DEMAND zone first return (limit at zone edge)  [H1]
+   A video exits:  1933 trades  win  29%  avg -0.150R  t  -3.9  total   -290.7R  | 1st half -0.213 2nd half -0.088 | markets + 0/1
+   B usual exits:  1251 trades  win  32%  avg -0.061R  t  -1.5  total    -76.6R  | 1st half -0.101 2nd half -0.022 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.066R | median spread 0.07R | median bars held nan | 2012-09 -> 2026-11
+   best market (A): US100Cash -0.150R on 1933; worst: US100Cash -0.150R
+
+== 21a SUPPLY/DEMAND zone first return (limit at zone edge)  [H4]
+   A video exits:   453 trades  win  26%  avg -0.178R  t  -2.2  total    -80.7R  | 1st half -0.259 2nd half -0.097 | markets + 0/1
+   B usual exits:   273 trades  win  33%  avg -0.037R  t  -0.4  total    -10.0R  | 1st half -0.151 2nd half +0.077 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.024R | median spread 0.04R | median bars held nan | 2012-09 -> 2026-11
+   best market (A): US100Cash -0.178R on 453; worst: US100Cash -0.178R
+
+== 21a SUPPLY/DEMAND zone first return (limit at zone edge)  [D1]
+   A video exits:   106 trades  win  35%  avg -0.131R  t  -0.9  total    -13.9R  | 1st half -0.108 2nd half -0.154 | markets + 0/1
+   B usual exits:    59 trades  win  39%  avg +0.089R  t  +0.5  total     +5.2R  | 1st half +0.144 2nd half +0.036 | markets + 1/1
+   coin (random side, same entry/stop/exit bar): -0.004R | median spread 0.01R | median bars held nan | 2012-09 -> 2026-07
+   best market (A): US100Cash -0.131R on 106; worst: US100Cash -0.131R
+
+== 21b same, only zones with a fair value gap (video trick)  [M15]
+   A video exits:   968 trades  win  23%  avg -0.113R  t  -1.9  total   -109.2R  | 1st half -0.204 2nd half -0.022 | markets + 0/1
+   B usual exits:   617 trades  win  34%  avg +0.008R  t  +0.1  total     +5.1R  | 1st half -0.034 2nd half +0.050 | markets + 1/1
+   coin (random side, same entry/stop/exit bar): -0.132R | median spread 0.14R | median bars held nan | 2022-08 -> 2026-11
+   best market (A): US100Cash -0.113R on 968; worst: US100Cash -0.113R
+
+== 21b same, only zones with a fair value gap (video trick)  [H1]
+   A video exits:   590 trades  win  23%  avg -0.127R  t  -1.6  total    -75.2R  | 1st half -0.180 2nd half -0.075 | markets + 0/1
+   B usual exits:   384 trades  win  32%  avg -0.055R  t  -0.8  total    -21.2R  | 1st half -0.106 2nd half -0.005 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): +0.001R | median spread 0.07R | median bars held nan | 2012-09 -> 2026-11
+   best market (A): US100Cash -0.127R on 590; worst: US100Cash -0.127R
+
+== 21b same, only zones with a fair value gap (video trick)  [H4]
+   A video exits:   170 trades  win  21%  avg -0.151R  t  -1.1  total    -25.8R  | 1st half +0.079 2nd half -0.382 | markets + 0/1
+   B usual exits:   107 trades  win  31%  avg -0.090R  t  -0.7  total     -9.6R  | 1st half +0.005 2nd half -0.182 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): +0.072R | median spread 0.04R | median bars held nan | 2012-09 -> 2026-09
+   best market (A): US100Cash -0.151R on 170; worst: US100Cash -0.151R
+
+== 21b same, only zones with a fair value gap (video trick)  [D1]
+   A video exits:    39 trades  win  28%  avg -0.016R  t  -0.0  total     -0.6R  | 1st half +0.219 2nd half -0.238 | markets + 0/1
+   B usual exits:    20 trades  win  40%  avg +0.132R  t  +0.4  total     +2.6R  | 1st half +0.726 2nd half -0.462 | markets + 1/1
+   coin (random side, same entry/stop/exit bar): +0.225R | median spread 0.01R | median bars held nan | 2012-09 -> 2026-05
+   best market (A): US100Cash -0.016R on 39; worst: US100Cash -0.016R
+
+== 22 WICK sentiment (long lower wick -> up)  [M15]
+   A video exits:  5024 trades  win  31%  avg -0.073R  t  -3.7  total   -366.1R  | 1st half -0.081 2nd half -0.065 | markets + 0/1
+   B usual exits:  2472 trades  win  32%  avg -0.059R  t  -2.1  total   -146.4R  | 1st half -0.067 2nd half -0.051 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.058R | median spread 0.06R | median bars held 6 | 2022-08 -> 2026-11
+   best market (A): US100Cash -0.073R on 5024; worst: US100Cash -0.073R
+
+== 22 WICK sentiment (long lower wick -> up)  [H1]
+   A video exits:  4014 trades  win  33%  avg -0.044R  t  -2.0  total   -177.2R  | 1st half -0.054 2nd half -0.034 | markets + 0/1
+   B usual exits:  2041 trades  win  33%  avg -0.029R  t  -0.9  total    -58.4R  | 1st half -0.047 2nd half -0.010 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.051R | median spread 0.04R | median bars held 5 | 2011-10 -> 2026-11
+   best market (A): US100Cash -0.044R on 4014; worst: US100Cash -0.044R
+
+== 22 WICK sentiment (long lower wick -> up)  [H4]
+   A video exits:  1157 trades  win  33%  avg -0.045R  t  -1.1  total    -52.6R  | 1st half -0.003 2nd half -0.088 | markets + 0/1
+   B usual exits:   632 trades  win  35%  avg +0.006R  t  +0.1  total     +3.6R  | 1st half +0.057 2nd half -0.045 | markets + 1/1
+   coin (random side, same entry/stop/exit bar): -0.020R | median spread 0.02R | median bars held 6 | 2011-10 -> 2026-11
+   best market (A): US100Cash -0.045R on 1157; worst: US100Cash -0.045R
+
+== 22 WICK sentiment (long lower wick -> up)  [D1]
+   A video exits:   258 trades  win  29%  avg -0.188R  t  -2.3  total    -48.5R  | 1st half -0.157 2nd half -0.219 | markets + 0/1
+   B usual exits:   148 trades  win  35%  avg -0.069R  t  -0.6  total    -10.1R  | 1st half -0.134 2nd half -0.003 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.066R | median spread 0.01R | median bars held 6 | 2011-10 -> 2026-11
+   best market (A): US100Cash -0.188R on 258; worst: US100Cash -0.188R
+
+== 23a FIB GOLDEN ZONE (fractals 10, limit 0.382, stop below 0.618)  [H1]
+   A video exits:  1225 trades  win  30%  avg -0.080R  t  -1.4  total    -97.9R  | 1st half -0.081 2nd half -0.079 | markets + 0/1
+   B usual exits:   841 trades  win  31%  avg -0.085R  t  -1.8  total    -71.6R  | 1st half -0.078 2nd half -0.092 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.133R | median spread 0.05R | median bars held nan | 2011-11 -> 2026-11
+   best market (A): US100Cash -0.080R on 1225; worst: US100Cash -0.080R
+
+== 23a FIB GOLDEN ZONE (fractals 10, limit 0.382, stop below 0.618)  [H4]
+   A video exits:   333 trades  win  31%  avg -0.118R  t  -1.5  total    -39.2R  | 1st half -0.147 2nd half -0.089 | markets + 0/1
+   B usual exits:   224 trades  win  29%  avg -0.147R  t  -1.6  total    -32.9R  | 1st half -0.241 2nd half -0.053 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.148R | median spread 0.02R | median bars held nan | 2011-11 -> 2026-10
+   best market (A): US100Cash -0.118R on 333; worst: US100Cash -0.118R
+
+== 23b same + 200 EMA confluence  [H1]
+   A video exits:   894 trades  win  32%  avg -0.138R  t  -3.0  total   -123.5R  | 1st half -0.097 2nd half -0.180 | markets + 0/1
+   B usual exits:   894 trades  win  31%  avg -0.093R  t  -2.0  total    -82.9R  | 1st half -0.087 2nd half -0.098 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.150R | median spread 0.04R | median bars held nan | 2012-05 -> 2026-11
+   best market (A): US100Cash -0.138R on 894; worst: US100Cash -0.138R
+
+== 23b same + 200 EMA confluence  [H4]
+   A video exits:   233 trades  win  32%  avg -0.105R  t  -1.1  total    -24.4R  | 1st half -0.175 2nd half -0.034 | markets + 0/1
+   B usual exits:   233 trades  win  29%  avg -0.154R  t  -1.7  total    -35.8R  | 1st half -0.240 2nd half -0.069 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.060R | median spread 0.02R | median bars held nan | 2012-05 -> 2026-10
+   best market (A): US100Cash -0.105R on 233; worst: US100Cash -0.105R

@@ -1,0 +1,292 @@
+# How Hedge Funds Manipulate The Stock Market
+# duration 15.2 min
+
+[00:00] Let's get straight to the point.
+[00:01] The markets are manipulated against you.
+[00:03] Every single day the market is manipulated in some type of way, and it's meant for the
+[00:08] average retail investor like you and me to lose money.
+[00:11] If you are losing money, it's by design, not by luck.
+[00:14] While your balance is going down, billionaires and hedge funds are making millions.
+[00:18] How do these hedge funds manipulate markets?
+[00:20] How can I tell when a market is being manipulated?
+[00:23] How do I take advantage of these manipulated markets so I myself can make money?
+[00:27] Well, those are all good questions, and it's exactly what we're going to be talking about.
+[00:31] Let's get straight to it.
+[00:34] Market manipulation.
+[00:35] The act of artificially inflating or deflating the price of a security or otherwise influencing
+[00:40] the behavior of the market for personal gain.
+[00:43] There are tons of styles of manipulation, and the scary part is, some of the ways are completely
+[00:48] legal.
+[00:49] The first style of market manipulation is one that almost everybody knows about, but it's
+[00:53] important I cover it because you do need to know to the extent of what's going on.
+[00:58] News manipulation.
+[01:01] This is one of the most common types of market manipulation, and it's happening almost
+[01:05] every single day right in front of your eyes.
+[01:07] You getting on your computer, going on reddit, and making up a story and creating a thread
+[01:12] of why company XYZ is such a bad company is market manipulation.
+[01:16] You being down 30% because the stock you recently invested in went down, then you thinking
+[01:21] you can go on stock twits and make a false story so others invest in that company is market
+[01:26] manipulation.
+[01:27] But this is purely just level one for market manipulation, and is usually a lot easier to
+[01:32] spot than higher levels.
+[01:34] Hedge funds will use techniques that are a lot more subtle, and harder to spot.
+[01:38] So let's say there's a billion dollar hedge fund.
+[01:40] It wants to buy a ton of shares from a company that's $20 per share, but they think it's
+[01:45] worth 40.
+[01:46] The thing is, they can't just go out there and accumulate millions of shares all at once,
+[01:50] because it would affect the market drastically, making the price have a huge spike.
+[01:54] That's the one thing these massive investors and hedge funds have to think about all the
+[01:59] time.
+[02:00] Since they're dealing with huge amounts of money, they not only have to think about
+[02:03] company valuations, but also how their entries will affect the market.
+[02:07] This is usually how the strategy goes.
+[02:09] When the market of a particular stock that they are targeting is very weak, the hedge
+[02:14] funds will slowly accumulate shares.
+[02:16] They do this in sessions, not all at once.
+[02:19] This way, they still get the huge amount of shares they want without affecting the market
+[02:23] too much.
+[02:24] Let's fast forward in time and say that specific stock they invested in is now worth $40.
+[02:29] The hedge fund knows that this company is not that good, and a $40 stock price is pretty
+[02:34] much as high as it's going to get in the near future, so they want to exit their position.
+[02:39] Unlike you and me where we can simply just sell our shares right then and there, hedge
+[02:43] funds again have to do a more advanced approach.
+[02:46] They have so many shares that there are simply not enough buyers to fill all their sell orders
+[02:51] at the specific price they want.
+[02:53] If they want to sell all their shares at a high price, they're going to need more buyers.
+[02:57] So how can they dump millions of shares of stock at a great price, unnoticed in a few
+[03:02] weeks and get away with it?
+[03:05] Manipulation.
+[03:06] This is how they do it.
+[03:07] But first, let's go over this video's sponsor, Capitalize.
+[03:10] Now I know what you're thinking, oh no, not another ad.
+[03:13] But this one may just help your investing game.
+[03:15] So as we all know during the making of this video, the stock market is going down.
+[03:19] Instead of trying to figure out the exact bottom, a great strategy for long term investors
+[03:24] is dollar cost averaging.
+[03:26] It's basically when you invest a fixed dollar amount on a regular basis, regardless of what
+[03:30] the current market is doing.
+[03:32] Capitalize can automate this process for you by making an automatic trading buy.
+[03:36] Just simply go to the strategy creator, type buy 5000 USD worth of Apple after 30 days
+[03:41] from entry starts, then set the strategy on a loot.
+[03:44] In every 30 days, the bot will automatically buy 5000 USD worth of Apple.
+[03:49] It's really that simple, and this is really just the tip of the iceberg with this.
+[03:53] You can code any bot you would like, and it can get extremely advanced.
+[03:56] And the best part is, you don't need any coding experience.
+[04:00] If you're interested in creating a bot, I'll leave a link in my description, back
+[04:03] to the video.
+[04:04] So we went over how the average investor would manipulate the market, but how do hedge
+[04:08] funds manipulate the market?
+[04:09] They do it the same type of way as you and I would in the example I used before, by going
+[04:14] on reddit and giving a fake catalyst.
+[04:16] But they sort of have a billionaire version of it.
+[04:18] They do have the same idea though, create some FOMO, fear missing out, and get people
+[04:22] to think that this $40 stock is going to be the next Amazon.
+[04:26] They're going to make you think that if you don't enter right at this very moment,
+[04:30] you're going to miss out on huge gains.
+[04:32] Except instead of just making a little post on reddit, they have a greater source to
+[04:36] spread misinformation, news outlets.
+[04:39] When the pandemic hit, it was a huge hit to the economy, and a lot of media stations.
+[04:44] More than 70 local news outlets closed due to the crisis.
+[04:48] It's an estimate that a staggering 2100 newspapers, or 1 in 4, have closed in the US since 2005.
+[04:56] But as all this chaos breaks out, hedge funds and private equity firms look at this
+[05:00] as an opportunity, buying up all these dying news outlets and using them to send out catalysts
+[05:06] for their own investments.
+[05:07] Hedge funds or private equity firms now control half of US daily newspapers, and you know what
+[05:12] they do with them?
+[05:14] Spread FOMO.
+[05:15] This almost acts as a snowball effect.
+[05:17] Think about it, the huge media outlet creates the FOMO story.
+[05:20] Then all these retail investors jump on the bandwagon, creating almost a snowball effect.
+[05:25] In a way, the retail investor is doing all the work for the hedge fund, because after
+[05:30] they enter their position, they start spreading the FOMO news themselves, to all their friends
+[05:34] or even the internet, because they want the stock to go up from where they entered.
+[05:39] And it basically just keeps getting recycled from one investor to the next.
+[05:42] All this news is going to bring huge amounts of volume, so the hedge fund can sell their
+[05:47] position as quickly and most importantly, at the price they want.
+[05:51] They don't care if the stock goes up 20% from all the fake news, they really only
+[05:55] care about exiting their position at this point.
+[05:58] And guess what?
+[05:59] When everyone starts to realize that this company is not going to be the next Amazon,
+[06:03] the hedge fund is already out of their position and made a huge amount of profit, while all
+[06:07] the other retail investors are still in their position and got burned, losing tons of money.
+[06:12] But this is not the only type of manipulation, oh no, there are much more slimy and dark
+[06:18] techniques that firms use.
+[06:20] One of them is what we're going to call the pump and dump.
+[06:22] You know, a lot of times when I was short at my hedge fund and I was positioned short,
+[06:28] meaning I needed it down, I would create a level of activity beforehand that could drive
+[06:35] the futures.
+[06:36] It doesn't take much money.
+[06:38] Similarly, or if I were long and I would want to make things a little bit rosy,
+[06:42] I would go in and take a bunch of stocks and make sure that they're higher.
+[06:46] You know, maybe commit $5 million in capital to do it and I could affect it.
+[06:50] What you're seeing now is maybe probably a bigger market.
+[06:53] Now maybe you need $10 million in capital to knock this stuff down, but it's a fun game
+[06:57] and it's a lucrative game and you can move it up and then fade it.
+[07:01] That often creates a very negative feel.
+[07:03] So let's say you take a longer term view in your day and you say, listen, I'm going
+[07:06] to boost the futures and then when the real sellers come in, real market comes in, they're
+[07:09] going to knock it down.
+[07:10] It's going to create a negative view.
+[07:13] That's a strategy very worth doing when you're valued on a day to day basis and I would encourage
+[07:18] anyone who's in the hedge fund to do it because it's legal and it's a very quick way to
+[07:24] make money and very satisfying.
+[07:27] Instead of like the previous example where the hedge funds are worried about their entry
+[07:30] affecting the market, in this example, they do it on purpose.
+[07:33] They enter such a large position where it can actually affect the market and basically
+[07:38] make the chart look good, making other investors roll in while the hedge funds exit.
+[07:43] One of the most well-known and popular versions of this was with Jordan Belfort and the Wolf
+[07:47] of Wall Street, where he would get investors to invest in really crappy companies that
+[07:51] were really overinflated and he would sell into them, making millions of dollars.
+[07:56] So how can you tell when a market is being manipulated like this?
+[07:59] Well, in the 90s, it was a lot easier to spot because private equity firms would just
+[08:04] invest tons of money all at once creating huge candles like this.
+[08:08] But hedge funds nowadays are getting a lot more sneaky and creative to create these pumps.
+[08:14] What they will most commonly do is what's called wash trades.
+[08:17] Wash trades are basically trades that will cancel each other out to artificially create
+[08:21] volume.
+[08:22] So what these hedge funds will do is go to one broker, buy 500,000 shares, then go
+[08:26] to another broker and sell 500,000 shares, cancelling the orders out.
+[08:31] So they didn't lose or make any money and they aren't risking any money either.
+[08:35] In the 90s, if a hedge fund artificially made the price go up by investing a ton of money
+[08:39] all at once, there is risk involved because the stock could potentially drop right after
+[08:44] they entered.
+[08:45] Using this technique, they have no risk whatsoever, but still have the ability to manipulate the
+[08:51] market.
+[08:52] How so?
+[08:53] Well, when you buy 500,000 shares, then sell 500,000 shares, it won't move the price.
+[08:58] But what it will do is create huge amounts of volume.
+[09:01] And as we all know, tons of scanners and indicators use volume as an important metric.
+[09:06] So whenever volume has a huge increase, that's just more and more investors seeing that specific
+[09:10] stock on their watch list.
+[09:12] And what happens when a ton of investors see a stock on their watch list?
+[09:16] More activity, creating even more activity.
+[09:18] And more activity, creating another snowball effect, pumping the stock up.
+[09:23] So hedge funds manipulated the market by artificially creating volume to get it seen
+[09:27] by many other investors.
+[09:29] And at this point, the hedge fund is already in a position, but they let the retail investors
+[09:33] do all the work for them.
+[09:35] So they don't have to risk as much, which is a pretty common trend with most of these
+[09:39] manipulation tactics.
+[09:40] They almost start to push the snowball down the hill, then let the others keep rolling
+[09:44] it taking all the risk.
+[09:46] So how can you tell when this type of manipulation is happening?
+[09:49] Well, it's pretty simple actually.
+[09:51] Let me show you.
+[09:52] If you ever are looking at your chart and you see a huge amount of volume coming out
+[09:55] of nowhere, creating a new crazy high for volume.
+[09:58] But then you look at the candlesticks and the price really wasn't affected at all.
+[10:03] And there's just a really small candle sitting there.
+[10:05] This more often than not is a hedge fund or firm trying to manipulate the market.
+[10:10] I should also be clear, just because this happens doesn't always mean the market
+[10:14] is going to go up every time.
+[10:16] Sometimes investors won't take the bait and the stock won't move at all.
+[10:19] But it's important to have this in the back of your head when trading.
+[10:22] If you see a huge amount of volume come out of thin air and there's just a small candle,
+[10:26] it's a good chance there's manipulation occurring.
+[10:28] And the scary thing about this type of market manipulation is that it's completely legal.
+[10:33] Has this ever happened to you?
+[10:35] You're in a position with a specific company that you really like.
+[10:38] They have nice earnings, good management, and the chart looks really good.
+[10:42] You set your stop loss pretty low, so it doesn't get stopped out.
+[10:45] But at the same time, you want some type of protection if the stock randomly decides
+[10:49] to drop a huge amount.
+[10:50] Well, fun fact, a lot of traders are doing the exact same thing.
+[10:54] You get on the next morning and see there was a huge drop in price,
+[10:58] where the price dropped a ton, hitting your really low stop loss,
+[11:01] making you sell all your position.
+[11:03] But right after the price went below your stop loss,
+[11:06] it bounced right back up to where it was before.
+[11:08] You check your news screener and there was no bad news or any reason for the stock to fall.
+[11:13] It just randomly fell out of nowhere.
+[11:15] You're extremely confused.
+[11:16] This more often than not is a form of market manipulation.
+[11:20] Hedge funds have a lot of information that the average investor doesn't have.
+[11:24] One of them is they can see exactly where everyone's stop losses are.
+[11:28] What hedge funds will normally do is create a huge short position,
+[11:31] making price fall a pretty decent amount.
+[11:33] But most importantly, what they're doing is if they see an area
+[11:37] where there's a huge amount of stop losses,
+[11:39] they'll do everything within their power to get the price down to those stop losses.
+[11:43] Once they do, the stop losses do the rest of the work for them,
+[11:46] just adding fuel to the fire and making the price go down even more.
+[11:50] Once it reaches the bottom, they exit their short position and enter a long position,
+[11:55] while the market heads back up towards where it was before,
+[11:58] letting them profit from both a short and a long trade.
+[12:01] Now, what's so scary about this type of manipulation
+[12:04] is that it's very hard to predict.
+[12:06] It can happen at any time and you can't really tell when it's gonna happen.
+[12:10] And sadly enough, there's not much you can do here,
+[12:13] other than not panic sell or not initially staying in a trade too long.
+[12:17] There's not much else you can do, which kind of sucks, I know.
+[12:21] But there is some sort of way you can tell when it's happening.
+[12:24] It's almost the exact opposite of the pump example I was talking about before.
+[12:28] If you see a huge red candle, but there is very little amount of volume,
+[12:32] these are some of the characteristics of market manipulation to the downside.
+[12:36] After the whole GameStop and AMC situation,
+[12:39] market manipulation is at an all-time high.
+[12:42] And it's not because more and more hedge funds are doing it,
+[12:44] it's because of you, the average investor.
+[12:47] After the GameStop situation,
+[12:48] retail investors started taking the strategy
+[12:51] of just blindly falling random traders and news.
+[12:53] What's happening is big institutions are paying influencers,
+[12:57] using bots or media companies,
+[12:59] and making companies look much bigger than they really are.
+[13:02] The problem is, a lot of people nowadays
+[13:05] will just trust another person's due diligence
+[13:07] and just blindly follow them.
+[13:09] What's even worse is, after they enter the trade,
+[13:12] they end up becoming extremist about the stock
+[13:14] and start spreading fake news themselves.
+[13:16] And the only way you can avoid this
+[13:18] is by doing your own due diligence and research.
+[13:22] It's the only way you yourself can make sure to stay safe
+[13:25] and know in the back of your head, no matter what happens,
+[13:28] you know this is a good investment.
+[13:30] It's almost impossible to completely stay away
+[13:32] from market manipulation,
+[13:34] but there are some practices that can improve your chances
+[13:37] of making sure you don't get affected by it as much.
+[13:40] Don't trust anyone, not me,
+[13:42] not a guy with a million subs on YouTube,
+[13:44] not a random person on Reddit.
+[13:46] Do your own research.
+[13:47] You can only trust yourself.
+[13:49] I'm not saying don't follow anyone,
+[13:51] but if somebody says a stock is good,
+[13:53] you can use it with a grain of salt
+[13:54] and do your own research.
+[13:56] If you see a lot of people saying a stock is going
+[13:58] to go up, stay away from it.
+[14:00] Look for the volume patterns like we talked about before.
+[14:02] It can be a great way to see if manipulation is occurring.
+[14:05] Sell the news and sell the hype.
+[14:07] Don't stay in expecting the stock to go up after the news.
+[14:11] If you try to do these things,
+[14:12] you won't completely avoid market manipulation,
+[14:15] but you will definitely decrease your chance
+[14:17] of being a victim of it.
+[14:18] Now, don't get me wrong.
+[14:19] Market manipulation is not always a bad thing.
+[14:22] If hedge funds can make money from it, so can you,
+[14:24] and you probably already have.
+[14:26] It can be a good generator of money,
+[14:28] but it's also a risky one.
+[14:30] And as we all know,
+[14:31] we want to limit our risk as much as possible.
+[14:33] So maybe you don't take my advice at all.
+[14:35] Maybe you still want to blindly follow others
+[14:37] and try to make money that way.
+[14:39] You do you, but I think it's important to note
+[14:42] that all of you should know
+[14:43] what's actually going on in the market.
+[14:45] And you should know in the back of your head
+[14:46] what's happening.
+[14:47] In the end, it's your decision on what you will do,
+[14:50] but it's important to stay informed.
+[14:52] If you want to learn how to predict markets
+[14:54] and predict which way the price will go, watch this video,
+[14:58] where I go over tons of different candlestick patterns
+[15:00] that you can use to help predict
+[15:02] which direction the market will head.
+[15:04] Thanks for watching, and I'll see you guys next time.

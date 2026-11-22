@@ -1,0 +1,205 @@
+# I Tested The MACD - Does It Actually Make Money
+# duration 16.7 min
+
+[00:00] I studied for the past seven days researching everything there is to know about the MACD,
+[00:04] one of the most installed indicators of all time. Sure, I knew a lot about this indicator already,
+[00:09] but did I really know it to its full potential? I wanted to go as deep down the rabbit hole as
+[00:14] possible and find every trick, tip, or as much information as I could about the specific indicator.
+[00:19] I watched hundreds of videos, read tons of articles, trying to learn as much as I could
+[00:23] about the MACD, and to my surprise, I actually learned a lot of stuff I didn't know before.
+[00:28] I even backtested the MACD on real past market data to see if it lived up to all the hype and
+[00:33] to see if it actually made money or not. And just as a heads up, I even backtested to see
+[00:38] what the best settings were for the MACD. And just as a quick hint, it's not the default settings.
+[00:43] So that's exactly why I wanted to make this video. I don't want you guys to have to search
+[00:47] through multiple videos like I did. I'm making this one video so you can have the ultimate guide
+[00:51] and learn everything there is to know about the MACD from one single video.
+[00:56] The MACD stands for Moving Average Convergence Divergence and was created by this guy,
+[01:01] Gerald Appell, in the 1970s. What Gerald was trying to achieve is to make an indicator show
+[01:07] how strong or weak a market's momentum was, indicated by the relative strength between
+[01:11] two moving averages. And to be honest, he did a damn good job of doing that.
+[01:16] The MACD has four main parts. The MACD line, the signal line, the histogram, and the zero line.
+[01:21] It comes with a 12 day exponential moving average and a 26 day exponential moving average.
+[01:26] Now, these settings can be customized to whatever you want. By default, it's set to 12 and 26.
+[01:32] This is foreshadowing, if you couldn't tell. Then we have the histogram, which represents
+[01:36] the difference between the MACD line and the signal line. So for example, the smaller the
+[01:41] space between the two lines, the smaller the histogram. The larger the space between the
+[01:45] two lines, the larger the histogram. You can also see once the MACD line crosses above
+[01:50] the signal line, the histogram will automatically turn green. If the MACD line crosses below the
+[01:55] signal line, the histogram will turn red. Then finally, we have the zero line, which is
+[02:00] represented at the zero level and will tell us the center of the MACD indicator. As you may already
+[02:05] know, there are tons of different strategies and ways to use the MACD. And I wanted to put each
+[02:10] and every one of these strategies to the test to decipher not only how to use the MACD,
+[02:15] but find out how we can use it to help predict market movement. I asked you guys on Instagram
+[02:19] what your favorite way to use the MACD was. And surprisingly, I got a lot of responses.
+[02:24] Also, if you're not following my Instagram, what are you doing? So I decided to use the
+[02:28] foremost used strategies and decided to test them. So here's what we're going to do. We're
+[02:32] going to first go through each of the four different strategies and show you guys exactly
+[02:36] how to execute them. And then I'm going to actually test these strategies on real market data so we
+[02:41] can see if they would have even actually made money or not. Almost kind of like a game show.
+[02:45] I'm going to call it does this MACD strategy really work or is it a money loser game show
+[02:52] by trading lab. The first strategy is probably one of the most common ways to use the MACD.
+[02:57] The strategy is pretty simple. You buy when the MACD line crosses above the signal line. In other
+[03:02] words, when the histogram turns green, and then you're going to sell when the MACD line crosses
+[03:06] below the signal line or when the histogram turns red. The logic behind this is you're
+[03:10] essentially buying when the short term average is higher than the long term average, meaning
+[03:14] there's a short term momentum heading upwards. So as an example, you would have bought here
+[03:19] because the MACD line crosses above the signal line, and you would have sold here because the
+[03:23] MACD line crosses below the signal line. You can also do the same strategy for shorting,
+[03:28] just do the complete opposite. The next strategy is to use the MACD with divergence, which
+[03:33] basically means if the chart is heading upwards, but the MACD isn't making higher highs,
+[03:37] this means the market is slowly starting to lose momentum. So this strategy can be really great
+[03:42] to know when turning points in the market are about to happen. So as an example,
+[03:46] the market is heading upwards here, but if we take a look at the MACD, it's not making higher highs,
+[03:51] which is what it should be doing if the market is heading upwards like this. So we can pretty
+[03:55] much assume the market is losing momentum and the chart is about to head downwards,
+[03:59] which is what it does. You can also do it the other way, the market is heading downwards,
+[04:03] but at the same time the MACD isn't making lower lows. So we can assume there's about to
+[04:08] be a reversal, which there was. The next strategy is turning off the extremes of the MACD.
+[04:13] What I mean is whenever a market has huge amounts of momentum and goes upwards super fast,
+[04:20] almost always it heads back down at some point. So we're trying to take advantage of that and
+[04:25] whenever the MACD hits an extremely high peak, we're going to look to short as it's got to lose
+[04:29] its momentum at some point. Same thing if the market dips way too fast. If there's a very low
+[04:33] peak on the MACD, we can look to enter a long position as it's likely to move upwards after.
+[04:38] The fourth and final strategy is using the MACD as a trend filter. If you've watched any of my videos
+[04:44] before, you should definitely know by now I absolutely love trading with the trend.
+[04:52] What I mean by that is that I like taking long positions when the market is trending upwards,
+[04:56] and I like taking short positions when the market is trending downwards. Sounds like common sense,
+[05:01] right? But believe it or not, it's a lot harder to spot a trend with real-time market data than
+[05:05] you might think. So how can we tell when a market is in an uptrend or a downtrend? So the steps for
+[05:10] this strategy are as follows. You first go to your preferred time frame, whether that's the five
+[05:15] minute, one hour, one day, week, whatever. Then you're going to open a separate tab and have your
+[05:19] MACD on one time frame higher. So for example, if your preferred time frame is the daily,
+[05:25] you would set your MACD indicator to the one week time frame. If the MACD histogram is
+[05:29] positive in green, you look for long trades. If it's negative in red, you look for short trades.
+[05:35] Now before you say it, I already know these four strategies weren't made in a lab somewhere in
+[05:39] Germany and are super highly effective winning trading strategies that hedge funds use. These
+[05:44] strategies can be found on basically anywhere. Hell, I bet even your uncle Rob knows about them.
+[05:48] However, you have to realize most of these websites are gurus that are telling you these
+[05:53] strategies are trying to sell you something. So in most cases, they're either straight up
+[05:57] lying to you, inflating the results of the strategy, or only telling you the positives
+[06:01] so you go buy their ebook or whatever they're trying to sell you. Well, here's the thing.
+[06:04] I'm not trying to sell you anything as I am for the people. I don't get any benefit from telling
+[06:11] you the MACD works or if it doesn't work. So I'm going to be brutally honest and tell you the exact
+[06:16] results I get from these various strategies on real market data. No lies, no fairy dust,
+[06:21] just good old plain statistics. Well, before we talk about which strategy works,
+[06:25] we first have to understand why the MACD may not work. Fair enough. So going back to
+[06:30] strategy one, as a quick refresh, this strategy was all about buying when the histogram turns green
+[06:36] and selling when the histogram turned red. So in this strategy, the traders looking to
+[06:40] turn bearish when the markets upward momentum weakens or turn bullish when the markets downward
+[06:46] momentum weakens. Now, when first hearing this, I can already think of a critical issue
+[06:50] around the style of thinking. One, just because a market has upwards momentum and it's weakening
+[06:55] doesn't necessarily mean it's done going upwards. It could just be taking a little break.
+[06:59] Markets need breaks too, guys. Same thing with the market heading downwards. Just because the
+[07:03] market is slowing down the downwards momentum doesn't necessarily mean it's done going down.
+[07:08] So with this first strategy, here's an example of it failing. The market falls so the histogram
+[07:13] turns red, but then the MACD turns bullish and the chart starts moving sideways, but it was just
+[07:17] a little pause and the market continues to fall downwards after. Moving on to strategy two,
+[07:22] where we use the MACD's divergence to help spot reversals in the market. Here's the main
+[07:27] issue with this one. I found that divergence is kind of hard to quantify. What I mean by that is
+[07:31] whoever's trading is going off their opinion on what they see. And as we all know, the human eye
+[07:37] is prone to seeing whatever it wants to see. As an example, this chart is moving upwards. If you
+[07:42] were bullish, you could say, yeah, the MACD is making higher highs, so it's going to continue
+[07:46] to head upwards. Or if you were bearish, you could say, oh, this MACD line is heading downwards,
+[07:51] giving us bearish divergence, so this is the top. It could easily be seen both ways,
+[07:55] which is definitely a problem in trading in a fast-paced market like the stock market.
+[08:00] Moving on to strategy three. This strategy was all about entering when the histogram
+[08:04] was at very big peaks. The thing about trading is extreme can easily become even more extreme.
+[08:10] It's extreme. Just because the histogram is very high doesn't necessarily mean it can't go higher,
+[08:15] and just because the histogram is very low doesn't mean it can't keep dropping.
+[08:18] Then finally, the last strategy. I do have to say right off the get-go,
+[08:22] I had the least amount of doubt towards this strategy because there's actual data to back it
+[08:26] up. If you remember, this trading strategy was moving the MACD one time frame higher than
+[08:31] you're trading at to make sure you're trading with the trend. The one thing I will say about this
+[08:35] is that if you've watched my videos before, I normally use a 200 exponential moving average
+[08:40] to tell if a market is in an uptrend or a downtrend. If price is above the moving average,
+[08:45] it's an uptrend. If it's below, it's a downtrend. So why not just use that in order
+[08:49] to tell which way the trend is heading? Now that we've looked at all the potential problems with
+[08:53] the MACD, it's time to do the exciting stuff. Calculating and testing how successful the MACD
+[09:00] actually is. Now as a reminder, forget everything that gurus and trading books have taught you in
+[09:05] the past. Your job as a trader is to stay as objective as possible. Let's really just focus
+[09:10] on the statistics and numbers from these results. So there were four strategies that we talked about.
+[09:15] Buy and sell in the MACD crossover, look for MACD divergences, use extreme MACD readings to predict
+[09:21] market tops and bottoms, and then use the MACD as a trend filter when finding trades.
+[09:25] Now I've kind of ran into a problem. I've decided to remove the second strategy,
+[09:29] the divergence one, just because it's extremely objective and no two traders staring at the same
+[09:34] chart will count the same exact divergences. Plus it's kind of hard to back test divergences.
+[09:40] I'm not lazy, you're lazy. So I decided to take it out of the results. I also decided to
+[09:45] ignore the fourth strategy as it really wasn't a complete trading strategy on its own, as usually
+[09:50] you would add different indicators on top of the MACD results. Please don't hate me. So that leaves
+[09:54] us with two strategies, but I do promise you will still learn a lot from these two. I'll be testing
+[10:00] these strategies on three different markets, the S&P 500, gold, and the US dollar index. Feel free
+[10:05] to share your results if you tested it on a different market. I just wanted to keep it
+[10:09] simple with three different markets to keep this video short and juicy. Also, so I don't get
+[10:13] millions of comments like these. I'll be using the daily timeframe for these tests. So first,
+[10:31] we're going to test the first strategy with the buy and sell MACD crossover signals on the S&P 500.
+[10:36] So only entering a long position if the histogram was positive than a short strategy when the
+[10:41] histogram was negative. Then I'm also going to be comparing it to if I just bought the S&P 500
+[10:46] and just simply held throughout the years. I should also mention these results were from 1928
+[10:51] to 2018. So as you can see with the bullish MACD signals, it actually somewhat worked while
+[10:56] oddly enough, the short only MACD signals did not work too well, which I found really interesting.
+[11:02] But while the bullish MACD signals were close, both of these strategies didn't do as well as
+[11:06] just buying and holding the S&P 500. But then we move on to gold, and this is where it starts
+[11:11] getting really interesting. So if you did long only entries with the histogram, you would have done
+[11:16] pretty well as it actually outperformed if you just bought gold and held. Same thing with short
+[11:21] entries though, still positive, but not as good as the other two. Then finally, we have the US
+[11:26] dollar index. And how interesting is this? The short only strategy did the best out of all three
+[11:32] for this one. Then the long only strategy came in a close second place both way above the buy and
+[11:37] hold results. Now we move on to the MACD extreme strategy where we enter a trade based off the
+[11:43] opposite extreme. Now this one was kind of difficult to test simply because it's very hard
+[11:48] to tell a computer, hey, see this right here? This is an extreme dip because it's not a number
+[11:53] value. So what I did is I decided to take the histogram of the MACD and turn it into a
+[11:58] percentage of whatever market we were trading. This way, the bot could tell what was considered
+[12:03] a big dip. So as an example, this is kind of what the bot sees. So now it can use a number value to
+[12:09] tell if a huge spike happened or not compared to the past. Like these huge spikes upward or
+[12:13] downwards here. If one of these big spikes happens, it'll calculate what the market does.
+[12:18] And just as a quick hint, these results were pretty interesting. Also as a quick side note,
+[12:22] I go through all the data and statistics pretty fast, so feel free to pause the video if you
+[12:26] want to. So whenever the MACD was in the top 5% of its readings, so when it had a big spike upwards
+[12:32] compared to the past, the S&P 500 did this. When the MACD was in the bottom 5% of its readings,
+[12:38] meaning it had a big dip downwards, the S&P 500 did this. So what I learned from these results,
+[12:43] overall, extremely high MACD readings were more bullish than bearish for the S&P 500. This is
+[12:49] because strong momentum is usually followed by more strong momentum, meaning extremely low MACD
+[12:54] histogram readings weren't constantly bullish or bearish. Here's the results for gold. These are the
+[12:59] top 5% of the readings, these are the bottom 5% of the readings. Overall, from these results,
+[13:04] there wasn't really a statistical edge for using the MACD strategy in gold. Then if we move to the
+[13:09] US dollar index, these are the readings for the top 5% and these are the readings for the bottom
+[13:14] 5%. What I learned from this is that extremes often bring more extremes. Whenever the histogram
+[13:19] went high, the dollar kept on climbing. Whenever the histogram went low, the dollar kept falling.
+[13:24] Next, we move on to the juicy part. The best optimal settings for MACD. When you first add the
+[13:29] MACD to the chart, usually the default settings are as follows. 12 for the fast length, 26 for
+[13:34] the slow length, and 9 for the signal smoothing. I decided to put all my knowledge aside and see
+[13:39] what the best settings are statistically based off the past history. For this part, I'm only
+[13:44] going to be testing the S&P 500. If you want to see the results for the best settings for the
+[13:47] MACD on gold, forex, crypto, or even some of the top stocks like Apple and Tesla, I'll leave
+[13:53] all the backtest results in my Discord. Plus, I usually post some pretty cool tips and tricks
+[13:58] in there like my backtest results for certain strategies or even sometimes my entries and
+[14:03] exits for certain trades. So yeah, come say what's up. I'll leave a link in the description.
+[14:07] But I'm going to use two different timeframes, the daily and the weekly. So these results could
+[14:12] definitely vary if you're using a different time frame or trading in a different market.
+[14:16] Just keep that in mind. And here are my entry and exit rules. I will enter a long position
+[14:21] when the MACD histogram is positive and sell when the MACD histogram goes negative.
+[14:26] I also told the bot to test every number between 2 and 60 to see which numbers are the most optimal,
+[14:32] which basically means the bot will scrape through tens of thousands of different setting
+[14:36] combinations. So for example, it'll try 2, 26, and 9, and then 3, 26, and 9, and so on,
+[14:43] but for every single section. Let's jump straight into the results.
+[14:47] The first test was on the daily timeframe. The optimal MACD settings on the daily timeframe
+[14:52] for the S&P 500 were 2, 60, and 2. This strategy made a total average profit of 9.41% per year,
+[15:02] versus the buy and hold average of 5.78% per year. Keep in mind though, this is not including
+[15:08] dividends being reinvested. For the weekly timeframe on the S&P 500, the best settings were 30, 57,
+[15:14] and 27. The strategy yielded 6.12%, while the buy and hold made an average of 5.78%.
+[15:22] These are the best MACD settings you can possibly get with these specific scenarios,
+[15:27] at least from past history. That's why I absolutely love backtesting. You can learn
+[15:31] so much from past history, and there's not really any reason to guess for the future.
+[15:35] But with that said, the best settings for the past may not even be the best settings
+[15:40] for the future. Things are always changing, so you do have to keep that in mind.
+[15:43] So after doing all this research, I've learned a lot. Even though MACD is one of the most
+[15:48] installed indicators out there, it's not exactly the secret formula you need for massive success
+[15:54] in trading. It can be a great indicator and tell you lots of information about a chart,
+[15:58] but just like any indicator, it should never really be used as an exact science. You have
+[16:02] to pair it with other indicators, price movements, strategies, research, and do so many other trading
+[16:08] techniques that make a successful trader successful. I've been thinking making this a type of series
+[16:13] and doing this style of video with all the main indicators. So if you guys are interested in that,
+[16:17] let me know which indicator you would like to see next in the comments. Again, I posted all the
+[16:22] other backtest results in my discord if you want to check those out. Also, if you wanted to learn
+[16:26] how to backtest the MACD, I made a full beginner tutorial teaching you all the basics. Go check
+[16:31] that out. Thanks for watching, and I'll see you guys next time.

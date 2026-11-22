@@ -1,0 +1,119 @@
+[r24] US100Cash done (0 rows)
+[r24] US500Cash done (0 rows)
+[r24] GOLD done (0 rows)
+[r24] BTCUSD done (0 rows)
+[r24] EURUSD done (0 rows)
+[r24] GBPUSD done (0 rows)
+[r24] USDJPY done (0 rows)
+[r24] USDCHF done (0 rows)
+[r24] USDCAD done (0 rows)
+[r24] AUDUSD done (0 rows)
+[r24] NZDUSD done (0 rows)
+[r24] 03 ATR stop done
+ROUND 24 - Trading Lab videos, exact rules (A = video exits, B = usual exits: 1.5 ATR stop, 2R, EMA200 direction).
+Real spread + swap, stop-first, exits at the next open after a close signal.
+
+== 03 STOP at swing low / target 2R  [M15]
+   A video exits: 77108 trades  win  25%  avg -0.282R  t -60.5  total -21716.9R  | 1st half -0.298 2nd half -0.266 | markets + 0/11
+   B usual exits: 77108 trades  win  22%  avg -0.343R  t -75.7  total -26460.6R  | 1st half -0.350 2nd half -0.337 | markets + 0/11
+   coin (random side, same entry/stop/exit bar): -0.255R | median spread 0.19R | median bars held 8 | 2022-08 -> 2026-11
+   best market (A): US100Cash -0.073R on 6514; worst: NZDUSD -0.514R
+
+== 03 STOP at swing low / target 2R  [H1]
+   A video exits: 64300 trades  win  29%  avg -0.152R  t -28.3  total  -9760.5R  | 1st half -0.154 2nd half -0.150 | markets + 0/11
+   B usual exits: 64300 trades  win  28%  avg -0.171R  t -31.9  total -10973.0R  | 1st half -0.164 2nd half -0.177 | markets + 0/11
+   coin (random side, same entry/stop/exit bar): -0.137R | median spread 0.10R | median bars held 9 | 2002-04 -> 2026-11
+   best market (A): GOLD -0.030R on 5435; worst: NZDUSD -0.215R
+
+== 03 STOP at swing low / target 2R  [H4]
+   A video exits: 23762 trades  win  32%  avg -0.089R  t  -9.9  total  -2108.5R  | 1st half -0.092 2nd half -0.086 | markets + 1/11
+   B usual exits: 23762 trades  win  32%  avg -0.071R  t  -7.9  total  -1687.2R  | 1st half -0.071 2nd half -0.071 | markets + 1/11
+   coin (random side, same entry/stop/exit bar): -0.084R | median spread 0.05R | median bars held 10 | 1999-02 -> 2026-11
+   best market (A): GOLD +0.081R on 1536; worst: USDCHF -0.171R
+
+== 03 STOP at swing low / target 2R  [D1]
+   A video exits:  4430 trades  win  34%  avg -0.063R  t  -3.0  total   -278.9R  | 1st half +0.006 2nd half -0.132 | markets + 2/11
+   B usual exits:  4430 trades  win  34%  avg -0.067R  t  -3.2  total   -295.1R  | 1st half +0.013 2nd half -0.146 | markets + 3/11
+   coin (random side, same entry/stop/exit bar): -0.068R | median spread 0.02R | median bars held 10 | 1999-10 -> 2026-11
+   best market (A): US100Cash +0.160R on 236; worst: AUDUSD -0.173R
+
+== 03 STOP at swing low / target fixed price  [M15]
+   A video exits: 77108 trades  win  25%  avg -0.282R  t -60.5  total -21716.9R  | 1st half -0.298 2nd half -0.266 | markets + 0/11
+   B usual exits: 77108 trades  win  22%  avg -0.343R  t -75.7  total -26460.6R  | 1st half -0.350 2nd half -0.337 | markets + 0/11
+   coin (random side, same entry/stop/exit bar): -0.255R | median spread 0.19R | median bars held 8 | 2022-08 -> 2026-11
+   best market (A): US100Cash -0.073R on 6514; worst: NZDUSD -0.514R
+
+== 03 STOP at swing low / target fixed price  [H1]
+   A video exits: 64300 trades  win  29%  avg -0.152R  t -28.3  total  -9760.5R  | 1st half -0.154 2nd half -0.150 | markets + 0/11
+   B usual exits: 64300 trades  win  28%  avg -0.171R  t -31.9  total -10973.0R  | 1st half -0.164 2nd half -0.177 | markets + 0/11
+   coin (random side, same entry/stop/exit bar): -0.137R | median spread 0.10R | median bars held 9 | 2002-04 -> 2026-11
+   best market (A): GOLD -0.030R on 5435; worst: NZDUSD -0.215R
+
+== 03 STOP at swing low / target fixed price  [H4]
+   A video exits: 23762 trades  win  32%  avg -0.089R  t  -9.9  total  -2108.5R  | 1st half -0.092 2nd half -0.086 | markets + 1/11
+   B usual exits: 23762 trades  win  32%  avg -0.071R  t  -7.9  total  -1687.2R  | 1st half -0.071 2nd half -0.071 | markets + 1/11
+   coin (random side, same entry/stop/exit bar): -0.084R | median spread 0.05R | median bars held 10 | 1999-02 -> 2026-11
+   best market (A): GOLD +0.081R on 1536; worst: USDCHF -0.171R
+
+== 03 STOP at swing low / target fixed price  [D1]
+   A video exits:  4430 trades  win  34%  avg -0.063R  t  -3.0  total   -278.9R  | 1st half +0.006 2nd half -0.132 | markets + 2/11
+   B usual exits:  4430 trades  win  34%  avg -0.067R  t  -3.2  total   -295.1R  | 1st half +0.013 2nd half -0.146 | markets + 3/11
+   coin (random side, same entry/stop/exit bar): -0.068R | median spread 0.02R | median bars held 10 | 1999-10 -> 2026-11
+   best market (A): US100Cash +0.160R on 236; worst: AUDUSD -0.173R
+
+== 03 STOP swing low - 1 ATR / target 2R  [M15]
+   A video exits: 77153 trades  win  28%  avg -0.178R  t -36.8  total -13739.9R  | 1st half -0.195 2nd half -0.161 | markets + 0/11
+   B usual exits: 77153 trades  win  22%  avg -0.343R  t -75.8  total -26493.6R  | 1st half -0.350 2nd half -0.337 | markets + 0/11
+   coin (random side, same entry/stop/exit bar): -0.159R | median spread 0.13R | median bars held 20 | 2022-08 -> 2026-11
+   best market (A): GOLD -0.024R on 6852; worst: NZDUSD -0.353R
+
+== 03 STOP swing low - 1 ATR / target 2R  [H1]
+   A video exits: 64328 trades  win  31%  avg -0.092R  t -16.8  total  -5899.0R  | 1st half -0.097 2nd half -0.087 | markets + 1/11
+   B usual exits: 64328 trades  win  28%  avg -0.171R  t -31.9  total -10979.0R  | 1st half -0.164 2nd half -0.177 | markets + 0/11
+   coin (random side, same entry/stop/exit bar): -0.086R | median spread 0.07R | median bars held 21 | 2002-04 -> 2026-11
+   best market (A): GOLD +0.013R on 5435; worst: AUDUSD -0.151R
+
+== 03 STOP swing low - 1 ATR / target 2R  [H4]
+   A video exits: 23782 trades  win  32%  avg -0.080R  t  -8.9  total  -1903.1R  | 1st half -0.070 2nd half -0.090 | markets + 2/11
+   B usual exits: 23782 trades  win  32%  avg -0.071R  t  -7.9  total  -1695.6R  | 1st half -0.072 2nd half -0.071 | markets + 1/11
+   coin (random side, same entry/stop/exit bar): -0.073R | median spread 0.03R | median bars held 23 | 1999-02 -> 2026-11
+   best market (A): GOLD +0.153R on 1536; worst: USDCHF -0.168R
+
+== 03 STOP swing low - 1 ATR / target 2R  [D1]
+   A video exits:  4435 trades  win  36%  avg -0.049R  t  -2.3  total   -215.1R  | 1st half +0.071 2nd half -0.168 | markets + 3/11
+   B usual exits:  4435 trades  win  34%  avg -0.066R  t  -3.1  total   -291.3R  | 1st half +0.012 2nd half -0.143 | markets + 3/11
+   coin (random side, same entry/stop/exit bar): -0.068R | median spread 0.01R | median bars held 25 | 1999-10 -> 2026-11
+   best market (A): GOLD +0.228R on 418; worst: USDJPY -0.144R
+
+== 03 STOP swing low - 1 ATR / target fixed price  [M15]
+   A video exits: 77108 trades  win  36%  avg -0.185R  t -46.1  total -14255.8R  | 1st half -0.200 2nd half -0.169 | markets + 0/11
+   B usual exits: 77108 trades  win  22%  avg -0.343R  t -75.7  total -26460.6R  | 1st half -0.350 2nd half -0.337 | markets + 0/11
+   coin (random side, same entry/stop/exit bar): -0.161R | median spread 0.13R | median bars held 16 | 2022-08 -> 2026-11
+   best market (A): US100Cash -0.058R on 6514; worst: NZDUSD -0.355R
+
+== 03 STOP swing low - 1 ATR / target fixed price  [H1]
+   A video exits: 64300 trades  win  41%  avg -0.098R  t -22.1  total  -6309.2R  | 1st half -0.101 2nd half -0.095 | markets + 0/11
+   B usual exits: 64300 trades  win  28%  avg -0.171R  t -31.9  total -10973.0R  | 1st half -0.164 2nd half -0.177 | markets + 0/11
+   coin (random side, same entry/stop/exit bar): -0.086R | median spread 0.07R | median bars held 15 | 2002-04 -> 2026-11
+   best market (A): GOLD -0.028R on 5435; worst: NZDUSD -0.132R
+
+== 03 STOP swing low - 1 ATR / target fixed price  [H4]
+   A video exits: 23762 trades  win  43%  avg -0.073R  t -10.1  total  -1737.2R  | 1st half -0.077 2nd half -0.069 | markets + 1/11
+   B usual exits: 23762 trades  win  32%  avg -0.071R  t  -7.9  total  -1687.2R  | 1st half -0.071 2nd half -0.071 | markets + 1/11
+   coin (random side, same entry/stop/exit bar): -0.066R | median spread 0.03R | median bars held 16 | 1999-02 -> 2026-11
+   best market (A): GOLD +0.102R on 1536; worst: USDCHF -0.141R
+
+== 03 STOP swing low - 1 ATR / target fixed price  [D1]
+   A video exits:  4430 trades  win  46%  avg -0.065R  t  -3.9  total   -286.6R  | 1st half +0.012 2nd half -0.142 | markets + 2/11
+   B usual exits:  4430 trades  win  34%  avg -0.067R  t  -3.2  total   -295.1R  | 1st half +0.013 2nd half -0.146 | markets + 3/11
+   coin (random side, same entry/stop/exit bar): -0.069R | median spread 0.01R | median bars held 17 | 1999-10 -> 2026-11
+   best market (A): US100Cash +0.107R on 236; worst: US500Cash -0.179R
+
+03 stop-out rate on identical entries:
+                                                trades   stopped      avgR
+rule                                                                      
+03 STOP at swing low / target 2R                169600  0.725065 -0.199674
+03 STOP at swing low / target fixed price       169600  0.725065 -0.199674
+03 STOP swing low - 1 ATR / target 2R           169698  0.698635 -0.128210
+03 STOP swing low - 1 ATR / target fixed price  169600  0.607871 -0.133189
+

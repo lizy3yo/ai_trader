@@ -1,0 +1,747 @@
+ROUND 24 - Trading Lab videos, exact rules (A = video exits, B = usual exits: 1.5 ATR stop, 2R, EMA200 direction).
+Real spread + swap, stop-first, exits at the next open after a close signal.
+
+== 01 CHART-DOES-THIS (3 shrinking drops + RSI div + EMA50/pivot/level break)  [M15]
+   A video exits:    63 trades  win  21%  avg -0.147R  t  -1.1  total     -9.2R  | 1st half -0.047 2nd half -0.244 | markets + 0/1
+   B usual exits:    49 trades  win  24%  avg -0.269R  t  -1.4  total    -13.2R  | 1st half -0.255 2nd half -0.282 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.063R | median spread 0.09R | median bars held 14 | 2023-02 -> 2026-11
+   best market (A): GBPUSD -0.147R on 63; worst: GBPUSD -0.147R
+
+== 01 CHART-DOES-THIS (3 shrinking drops + RSI div + EMA50/pivot/level break)  [H1]
+   A video exits:   115 trades  win  21%  avg -0.106R  t  -1.7  total    -12.2R  | 1st half -0.099 2nd half -0.112 | markets + 0/1
+   B usual exits:    47 trades  win  26%  avg -0.257R  t  -1.3  total    -12.1R  | 1st half -0.259 2nd half -0.255 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.053R | median spread 0.04R | median bars held 12 | 2010-10 -> 2026-06
+   best market (A): GBPUSD -0.106R on 115; worst: GBPUSD -0.106R
+
+== 01 CHART-DOES-THIS (3 shrinking drops + RSI div + EMA50/pivot/level break)  [H4]
+   A video exits:    56 trades  win  23%  avg -0.100R  t  -1.4  total     -5.6R  | 1st half -0.107 2nd half -0.093 | markets + 0/1
+   B usual exits:    26 trades  win  31%  avg -0.092R  t  -0.3  total     -2.4R  | 1st half -0.088 2nd half -0.097 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.059R | median spread 0.02R | median bars held 6 | 1999-03 -> 2026-07
+   best market (A): GBPUSD -0.100R on 56; worst: GBPUSD -0.100R
+
+== 01 CHART-DOES-THIS (3 shrinking drops + RSI div + EMA50/pivot/level break)  [D1]
+   A video exits:    15 trades  win  33%  avg +0.366R  t  +1.0  total     +5.5R  | 1st half -0.176 2nd half +0.841 | markets + 1/1
+   B usual exits:     6 trades  win  50%  avg +0.473R  t  +0.7  total     +2.8R  | 1st half -1.020 2nd half +1.967 | markets + 1/1
+   coin (random side, same entry/stop/exit bar): +0.055R | median spread 0.01R | median bars held 13 | 2000-03 -> 2024-02
+
+== 05a DEMA200 + SUPERTREND(12,3), exit on flip  [M15]
+   A video exits:  1994 trades  win  29%  avg -0.179R  t  -6.6  total   -356.3R  | 1st half -0.165 2nd half -0.193 | markets + 0/1
+   B usual exits:  1329 trades  win  23%  avg -0.322R  t  -9.3  total   -427.8R  | 1st half -0.379 2nd half -0.265 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.129R | median spread 0.10R | median bars held 23 | 2022-11 -> 2026-11
+   best market (A): GBPUSD -0.179R on 1994; worst: GBPUSD -0.179R
+
+== 05a DEMA200 + SUPERTREND(12,3), exit on flip  [H1]
+   A video exits:  1837 trades  win  34%  avg -0.039R  t  -1.2  total    -71.7R  | 1st half -0.034 2nd half -0.044 | markets + 0/1
+   B usual exits:  1211 trades  win  33%  avg -0.032R  t  -0.8  total    -38.2R  | 1st half +0.019 2nd half -0.082 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.055R | median spread 0.04R | median bars held 27 | 2010-10 -> 2026-11
+   best market (A): GBPUSD -0.039R on 1837; worst: GBPUSD -0.039R
+
+== 05a DEMA200 + SUPERTREND(12,3), exit on flip  [H4]
+   A video exits:   801 trades  win  35%  avg +0.018R  t  +0.3  total    +14.4R  | 1st half +0.034 2nd half +0.002 | markets + 1/1
+   B usual exits:   525 trades  win  34%  avg +0.013R  t  +0.2  total     +6.6R  | 1st half +0.049 2nd half -0.024 | markets + 1/1
+   coin (random side, same entry/stop/exit bar): -0.016R | median spread 0.02R | median bars held 27 | 1999-04 -> 2026-11
+   best market (A): GBPUSD +0.018R on 801; worst: GBPUSD +0.018R
+
+== 05b DEMA200 + SUPERTREND + Fib-Bollinger exit  [M15]
+   A video exits:  2068 trades  win  30%  avg -0.185R  t  -7.4  total   -382.6R  | 1st half -0.155 2nd half -0.215 | markets + 0/1
+   B usual exits:  1355 trades  win  23%  avg -0.324R  t  -9.5  total   -439.1R  | 1st half -0.378 2nd half -0.270 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.129R | median spread 0.10R | median bars held 19 | 2022-11 -> 2026-11
+   best market (A): GBPUSD -0.185R on 2068; worst: GBPUSD -0.185R
+
+== 05b DEMA200 + SUPERTREND + Fib-Bollinger exit  [H1]
+   A video exits:  1884 trades  win  36%  avg -0.048R  t  -1.7  total    -90.5R  | 1st half -0.054 2nd half -0.042 | markets + 0/1
+   B usual exits:  1226 trades  win  32%  avg -0.039R  t  -1.0  total    -47.3R  | 1st half +0.010 2nd half -0.088 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.060R | median spread 0.04R | median bars held 24 | 2010-10 -> 2026-11
+   best market (A): GBPUSD -0.048R on 1884; worst: GBPUSD -0.048R
+
+== 05b DEMA200 + SUPERTREND + Fib-Bollinger exit  [H4]
+   A video exits:   827 trades  win  36%  avg +0.004R  t  +0.1  total     +3.5R  | 1st half +0.012 2nd half -0.003 | markets + 1/1
+   B usual exits:   533 trades  win  35%  avg +0.020R  t  +0.3  total    +10.5R  | 1st half +0.056 2nd half -0.016 | markets + 1/1
+   coin (random side, same entry/stop/exit bar): -0.017R | median spread 0.02R | median bars held 24 | 1999-04 -> 2026-11
+   best market (A): GBPUSD +0.004R on 827; worst: GBPUSD +0.004R
+
+== 06 RSI SCALP (Chandelier 1/2.3 + RSI25>SMA150 + EMA200, 4 targets)  [M5]
+   A video exits:   565 trades  win  28%  avg -0.332R  t  -7.2  total   -187.4R  | 1st half -0.344 2nd half -0.320 | markets + 0/1
+   B usual exits:   565 trades  win  13%  avg -0.601R  t -13.9  total   -339.7R  | 1st half -0.667 2nd half -0.536 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.315R | median spread 0.24R | median bars held 18 | 2025-07 -> 2026-11
+   best market (A): GBPUSD -0.332R on 565; worst: GBPUSD -0.332R
+
+== 06 RSI SCALP (Chandelier 1/2.3 + RSI25>SMA150 + EMA200, 4 targets)  [M15]
+   A video exits:   608 trades  win  32%  avg -0.188R  t  -4.0  total   -114.3R  | 1st half -0.207 2nd half -0.169 | markets + 0/1
+   B usual exits:   608 trades  win  23%  avg -0.319R  t  -6.2  total   -193.9R  | 1st half -0.373 2nd half -0.265 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.181R | median spread 0.13R | median bars held 21 | 2022-11 -> 2026-11
+   best market (A): GBPUSD -0.188R on 608; worst: GBPUSD -0.188R
+
+== 06 RSI SCALP (Chandelier 1/2.3 + RSI25>SMA150 + EMA200, 4 targets)  [H1]
+   A video exits:   632 trades  win  36%  avg -0.128R  t  -2.7  total    -80.7R  | 1st half -0.086 2nd half -0.169 | markets + 0/1
+   B usual exits:   632 trades  win  28%  avg -0.181R  t  -3.4  total   -114.7R  | 1st half -0.162 2nd half -0.201 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.097R | median spread 0.05R | median bars held 26 | 2010-10 -> 2026-10
+   best market (A): GBPUSD -0.128R on 632; worst: GBPUSD -0.128R
+
+== 07a SUPERTREND(10,3) base  [M15]
+   A video exits:  1572 trades  win  30%  avg -0.173R  t  -6.1  total   -272.0R  | 1st half -0.179 2nd half -0.167 | markets + 0/1
+   B usual exits:  1092 trades  win  23%  avg -0.318R  t  -8.3  total   -347.4R  | 1st half -0.350 2nd half -0.286 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.116R | median spread 0.10R | median bars held 24 | 2022-11 -> 2026-11
+   best market (A): GBPUSD -0.173R on 1572; worst: GBPUSD -0.173R
+
+== 07a SUPERTREND(10,3) base  [H1]
+   A video exits:  1468 trades  win  36%  avg -0.030R  t  -0.9  total    -43.7R  | 1st half -0.025 2nd half -0.035 | markets + 0/1
+   B usual exits:  1031 trades  win  33%  avg -0.021R  t  -0.5  total    -22.1R  | 1st half +0.022 2nd half -0.065 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.054R | median spread 0.04R | median bars held 28 | 2010-10 -> 2026-11
+   best market (A): GBPUSD -0.030R on 1468; worst: GBPUSD -0.030R
+
+== 07a SUPERTREND(10,3) base  [H4]
+   A video exits:   616 trades  win  35%  avg -0.012R  t  -0.3  total     -7.5R  | 1st half -0.035 2nd half +0.011 | markets + 0/1
+   B usual exits:   414 trades  win  34%  avg -0.008R  t  -0.1  total     -3.4R  | 1st half -0.015 2nd half -0.001 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.018R | median spread 0.02R | median bars held 26 | 1999-01 -> 2026-11
+   best market (A): GBPUSD -0.012R on 616; worst: GBPUSD -0.012R
+
+== 07a SUPERTREND(10,3) base  [D1]
+   A video exits:   105 trades  win  32%  avg -0.135R  t  -1.6  total    -14.2R  | 1st half -0.181 2nd half -0.090 | markets + 0/1
+   B usual exits:    68 trades  win  31%  avg -0.111R  t  -0.7  total     -7.5R  | 1st half -0.336 2nd half +0.115 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.078R | median spread 0.01R | median bars held 33 | 1999-02 -> 2026-11
+   best market (A): GBPUSD -0.135R on 105; worst: GBPUSD -0.135R
+
+== 07b SUPERTREND + Donchian ribbon filter  [M15]
+   A video exits:  1127 trades  win  31%  avg -0.158R  t  -4.6  total   -178.4R  | 1st half -0.190 2nd half -0.127 | markets + 0/1
+   B usual exits:   780 trades  win  24%  avg -0.294R  t  -6.4  total   -229.4R  | 1st half -0.360 2nd half -0.228 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.127R | median spread 0.10R | median bars held 25 | 2022-11 -> 2026-11
+   best market (A): GBPUSD -0.158R on 1127; worst: GBPUSD -0.158R
+
+== 07b SUPERTREND + Donchian ribbon filter  [H1]
+   A video exits:  1141 trades  win  37%  avg -0.014R  t  -0.4  total    -15.9R  | 1st half -0.019 2nd half -0.009 | markets + 0/1
+   B usual exits:   794 trades  win  33%  avg -0.027R  t  -0.5  total    -21.6R  | 1st half +0.048 2nd half -0.102 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.049R | median spread 0.04R | median bars held 28 | 2010-10 -> 2026-11
+   best market (A): GBPUSD -0.014R on 1141; worst: GBPUSD -0.014R
+
+== 07b SUPERTREND + Donchian ribbon filter  [H4]
+   A video exits:   453 trades  win  34%  avg -0.061R  t  -1.1  total    -27.8R  | 1st half -0.021 2nd half -0.101 | markets + 0/1
+   B usual exits:   303 trades  win  31%  avg -0.095R  t  -1.2  total    -28.7R  | 1st half -0.080 2nd half -0.109 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.026R | median spread 0.02R | median bars held 25 | 1999-01 -> 2026-11
+   best market (A): GBPUSD -0.061R on 453; worst: GBPUSD -0.061R
+
+== 07b SUPERTREND + Donchian ribbon filter  [D1]
+   A video exits:    84 trades  win  32%  avg -0.103R  t  -1.0  total     -8.6R  | 1st half +0.023 2nd half -0.229 | markets + 0/1
+   B usual exits:    71 trades  win  31%  avg -0.107R  t  -0.7  total     -7.6R  | 1st half -0.017 2nd half -0.195 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.072R | median spread 0.01R | median bars held 32 | 1999-02 -> 2026-11
+   best market (A): GBPUSD -0.103R on 84; worst: GBPUSD -0.103R
+
+== 07c SUPERTREND + all-green (FMUS-style) filter  [M15]
+   A video exits:   697 trades  win  31%  avg -0.186R  t  -4.5  total   -129.3R  | 1st half -0.199 2nd half -0.172 | markets + 0/1
+   B usual exits:   688 trades  win  24%  avg -0.307R  t  -6.3  total   -211.0R  | 1st half -0.388 2nd half -0.226 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.119R | median spread 0.10R | median bars held 24 | 2022-11 -> 2026-11
+   best market (A): GBPUSD -0.186R on 697; worst: GBPUSD -0.186R
+
+== 07c SUPERTREND + all-green (FMUS-style) filter  [H1]
+   A video exits:   644 trades  win  36%  avg -0.023R  t  -0.5  total    -15.0R  | 1st half +0.011 2nd half -0.058 | markets + 0/1
+   B usual exits:   640 trades  win  32%  avg -0.053R  t  -1.0  total    -33.7R  | 1st half +0.043 2nd half -0.148 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.043R | median spread 0.04R | median bars held 28 | 2010-10 -> 2026-11
+   best market (A): GBPUSD -0.023R on 644; worst: GBPUSD -0.023R
+
+== 07c SUPERTREND + all-green (FMUS-style) filter  [H4]
+   A video exits:   277 trades  win  34%  avg -0.008R  t  -0.1  total     -2.1R  | 1st half +0.094 2nd half -0.109 | markets + 0/1
+   B usual exits:   273 trades  win  33%  avg -0.015R  t  -0.2  total     -4.2R  | 1st half +0.109 2nd half -0.139 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.022R | median spread 0.02R | median bars held 29 | 1999-02 -> 2026-11
+   best market (A): GBPUSD -0.008R on 277; worst: GBPUSD -0.008R
+
+== 07c SUPERTREND + all-green (FMUS-style) filter  [D1]
+   A video exits:    57 trades  win  40%  avg -0.034R  t  -0.3  total     -1.9R  | 1st half -0.073 2nd half +0.004 | markets + 0/1
+   B usual exits:    57 trades  win  42%  avg +0.195R  t  +1.0  total    +11.1R  | 1st half +0.236 2nd half +0.155 | markets + 1/1
+   coin (random side, same entry/stop/exit bar): -0.101R | median spread 0.01R | median bars held 33 | 2000-08 -> 2026-11
+   best market (A): GBPUSD -0.034R on 57; worst: GBPUSD -0.034R
+
+== 07d EMA50/200 cross base  [H1]
+   A video exits:   570 trades  win  13%  avg -0.174R  t  -1.4  total    -99.0R  | 1st half -0.287 2nd half -0.061 | markets + 0/1
+   B usual exits:   570 trades  win  31%  avg -0.096R  t  -1.7  total    -54.5R  | 1st half -0.107 2nd half -0.085 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.125R | median spread 0.09R | median bars held 13 | 2010-10 -> 2026-11
+   best market (A): GBPUSD -0.174R on 570; worst: GBPUSD -0.174R
+
+== 07d EMA50/200 cross base  [H4]
+   A video exits:   237 trades  win  13%  avg -0.062R  t  -0.2  total    -14.6R  | 1st half +0.288 2nd half -0.409 | markets + 0/1
+   B usual exits:   237 trades  win  33%  avg -0.026R  t  -0.3  total     -6.2R  | 1st half +0.077 2nd half -0.129 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.035R | median spread 0.05R | median bars held 11 | 1999-03 -> 2026-11
+   best market (A): GBPUSD -0.062R on 237; worst: GBPUSD -0.062R
+
+== 07d EMA50/200 cross base  [D1]
+   A video exits:    38 trades  win   5%  avg -0.917R  t  -7.8  total    -34.8R  | 1st half -0.766 2nd half -1.069 | markets + 0/1
+   B usual exits:    38 trades  win  26%  avg -0.246R  t  -1.1  total     -9.3R  | 1st half -0.401 2nd half -0.091 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.448R | median spread 0.02R | median bars held 9 | 1999-12 -> 2026-10
+   best market (A): GBPUSD -0.917R on 38; worst: GBPUSD -0.917R
+
+== 07e EMA50/200 cross + Donchian ribbon filter  [H1]
+   A video exits:   511 trades  win  13%  avg -0.142R  t  -1.1  total    -72.7R  | 1st half -0.262 2nd half -0.023 | markets + 0/1
+   B usual exits:   511 trades  win  29%  avg -0.143R  t  -2.4  total    -73.0R  | 1st half -0.154 2nd half -0.132 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.104R | median spread 0.09R | median bars held 13 | 2010-10 -> 2026-11
+   best market (A): GBPUSD -0.142R on 511; worst: GBPUSD -0.142R
+
+== 07e EMA50/200 cross + Donchian ribbon filter  [H4]
+   A video exits:   208 trades  win  11%  avg -0.190R  t  -0.6  total    -39.6R  | 1st half +0.097 2nd half -0.477 | markets + 0/1
+   B usual exits:   208 trades  win  29%  avg -0.147R  t  -1.6  total    -30.5R  | 1st half -0.063 2nd half -0.230 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.055R | median spread 0.05R | median bars held 9 | 1999-03 -> 2026-11
+   best market (A): GBPUSD -0.190R on 208; worst: GBPUSD -0.190R
+
+== 07e EMA50/200 cross + Donchian ribbon filter  [D1]
+   A video exits:    33 trades  win   3%  avg -0.929R  t  -7.3  total    -30.7R  | 1st half -0.816 2nd half -1.036 | markets + 0/1
+   B usual exits:    33 trades  win  21%  avg -0.396R  t  -1.8  total    -13.1R  | 1st half -0.470 2nd half -0.325 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.382R | median spread 0.02R | median bars held 9 | 1999-12 -> 2026-10
+   best market (A): GBPUSD -0.929R on 33; worst: GBPUSD -0.929R
+
+== 07f EMA50/200 cross + all-green filter  [H1]
+   A video exits:   388 trades  win  13%  avg -0.265R  t  -2.1  total   -102.8R  | 1st half -0.544 2nd half +0.015 | markets + 0/1
+   B usual exits:   388 trades  win  29%  avg -0.131R  t  -1.9  total    -50.9R  | 1st half -0.132 2nd half -0.131 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.173R | median spread 0.09R | median bars held 14 | 2010-10 -> 2026-11
+   best market (A): GBPUSD -0.265R on 388; worst: GBPUSD -0.265R
+
+== 07f EMA50/200 cross + all-green filter  [H4]
+   A video exits:   170 trades  win  14%  avg +0.222R  t  +0.5  total    +37.8R  | 1st half +0.757 2nd half -0.313 | markets + 1/1
+   B usual exits:   170 trades  win  33%  avg -0.024R  t  -0.2  total     -4.1R  | 1st half +0.077 2nd half -0.125 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): +0.077R | median spread 0.05R | median bars held 11 | 1999-03 -> 2026-11
+   best market (A): GBPUSD +0.222R on 170; worst: GBPUSD +0.222R
+
+== 07f EMA50/200 cross + all-green filter  [D1]
+   A video exits:    18 trades  win  11%  avg -0.785R  t  -3.2  total    -14.1R  | 1st half -0.466 2nd half -1.104 | markets + 0/1
+   B usual exits:    18 trades  win  33%  avg -0.044R  t  -0.1  total     -0.8R  | 1st half -0.037 2nd half -0.051 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.498R | median spread 0.02R | median bars held 14 | 2000-01 -> 2026-08
+
+== 09 FIB GUIDE (respected level + confirmation, half at 0%, rest 161.8%)  [M15]
+   A video exits:  2487 trades  win  42%  avg -0.249R  t -11.6  total   -620.2R  | 1st half -0.270 2nd half -0.229 | markets + 0/1
+   B usual exits:  1620 trades  win  22%  avg -0.343R  t -10.9  total   -555.8R  | 1st half -0.349 2nd half -0.337 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.225R | median spread 0.20R | median bars held 6 | 2022-11 -> 2026-11
+   best market (A): GBPUSD -0.249R on 2487; worst: GBPUSD -0.249R
+
+== 09 FIB GUIDE (respected level + confirmation, half at 0%, rest 161.8%)  [H1]
+   A video exits:  2708 trades  win  45%  avg -0.155R  t  -7.3  total   -420.4R  | 1st half -0.155 2nd half -0.156 | markets + 0/1
+   B usual exits:  1796 trades  win  28%  avg -0.179R  t  -5.6  total   -321.0R  | 1st half -0.152 2nd half -0.205 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.113R | median spread 0.09R | median bars held 7 | 2010-10 -> 2026-11
+   best market (A): GBPUSD -0.155R on 2708; worst: GBPUSD -0.155R
+
+== 09 FIB GUIDE (respected level + confirmation, half at 0%, rest 161.8%)  [H4]
+   A video exits:  1369 trades  win  49%  avg -0.112R  t  -3.9  total   -152.7R  | 1st half -0.160 2nd half -0.063 | markets + 0/1
+   B usual exits:   917 trades  win  30%  avg -0.130R  t  -2.9  total   -119.2R  | 1st half -0.211 2nd half -0.049 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.077R | median spread 0.05R | median bars held 6 | 1999-01 -> 2026-11
+   best market (A): GBPUSD -0.112R on 1369; worst: GBPUSD -0.112R
+
+== 09 FIB GUIDE (respected level + confirmation, half at 0%, rest 161.8%)  [D1]
+   A video exits:   198 trades  win  48%  avg -0.160R  t  -2.2  total    -31.6R  | 1st half -0.184 2nd half -0.135 | markets + 0/1
+   B usual exits:   127 trades  win  28%  avg -0.206R  t  -1.7  total    -26.2R  | 1st half -0.463 2nd half +0.047 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.061R | median spread 0.02R | median bars held 6 | 1999-03 -> 2026-10
+   best market (A): GBPUSD -0.160R on 198; worst: GBPUSD -0.160R
+
+== 10a SSL(20) + CMF + volatility osc., exit opposite SSL  [M15]
+   A video exits:  1627 trades  win  26%  avg -0.203R  t  -7.2  total   -331.1R  | 1st half -0.226 2nd half -0.181 | markets + 0/1
+   B usual exits:   994 trades  win  24%  avg -0.290R  t  -7.2  total   -288.7R  | 1st half -0.300 2nd half -0.281 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.163R | median spread 0.13R | median bars held 12 | 2022-11 -> 2026-11
+   best market (A): GBPUSD -0.203R on 1627; worst: GBPUSD -0.203R
+
+== 10a SSL(20) + CMF + volatility osc., exit opposite SSL  [H1]
+   A video exits:  1724 trades  win  31%  avg -0.077R  t  -2.6  total   -132.9R  | 1st half -0.046 2nd half -0.108 | markets + 0/1
+   B usual exits:  1075 trades  win  28%  avg -0.174R  t  -4.2  total   -187.3R  | 1st half -0.131 2nd half -0.217 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.076R | median spread 0.06R | median bars held 16 | 2010-10 -> 2026-11
+   best market (A): GBPUSD -0.077R on 1724; worst: GBPUSD -0.077R
+
+== 10a SSL(20) + CMF + volatility osc., exit opposite SSL  [H4]
+   A video exits:   705 trades  win  29%  avg -0.091R  t  -2.0  total    -63.8R  | 1st half -0.076 2nd half -0.105 | markets + 0/1
+   B usual exits:   453 trades  win  30%  avg -0.111R  t  -1.7  total    -50.1R  | 1st half -0.166 2nd half -0.055 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.054R | median spread 0.03R | median bars held 14 | 1999-03 -> 2026-11
+   best market (A): GBPUSD -0.091R on 705; worst: GBPUSD -0.091R
+
+== 10b same + EMA200 filter (video tip)  [M15]
+   A video exits:  1107 trades  win  27%  avg -0.180R  t  -5.0  total   -199.1R  | 1st half -0.184 2nd half -0.176 | markets + 0/1
+   B usual exits:  1107 trades  win  24%  avg -0.300R  t  -7.8  total   -331.8R  | 1st half -0.317 2nd half -0.282 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.156R | median spread 0.13R | median bars held 12 | 2022-11 -> 2026-11
+   best market (A): GBPUSD -0.180R on 1107; worst: GBPUSD -0.180R
+
+== 10b same + EMA200 filter (video tip)  [H1]
+   A video exits:  1189 trades  win  32%  avg -0.074R  t  -2.1  total    -88.2R  | 1st half -0.036 2nd half -0.113 | markets + 0/1
+   B usual exits:  1189 trades  win  28%  avg -0.158R  t  -4.0  total   -188.1R  | 1st half -0.129 2nd half -0.187 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.081R | median spread 0.06R | median bars held 16 | 2010-10 -> 2026-11
+   best market (A): GBPUSD -0.074R on 1189; worst: GBPUSD -0.074R
+
+== 10b same + EMA200 filter (video tip)  [H4]
+   A video exits:   506 trades  win  28%  avg -0.099R  t  -1.9  total    -50.1R  | 1st half -0.150 2nd half -0.049 | markets + 0/1
+   B usual exits:   506 trades  win  29%  avg -0.140R  t  -2.3  total    -71.0R  | 1st half -0.245 2nd half -0.036 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.057R | median spread 0.03R | median bars held 14 | 1999-03 -> 2026-10
+   best market (A): GBPUSD -0.099R on 506; worst: GBPUSD -0.099R
+
+== 11 CANDLE doji (at 2-touch S/R; stop beyond -1 ATR, 2R)  [M15]
+   A video exits:   219 trades  win  26%  avg -0.240R  t  -2.7  total    -52.6R  | 1st half -0.350 2nd half -0.132 | markets + 0/1
+   B usual exits:   101 trades  win  19%  avg -0.469R  t  -3.9  total    -47.3R  | 1st half -0.406 2nd half -0.530 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.169R | median spread 0.14R | median bars held 19 | 2022-11 -> 2026-10
+   best market (A): GBPUSD -0.240R on 219; worst: GBPUSD -0.240R
+
+== 11 CANDLE doji (at 2-touch S/R; stop beyond -1 ATR, 2R)  [H1]
+   A video exits:   252 trades  win  32%  avg -0.053R  t  -0.6  total    -13.4R  | 1st half -0.085 2nd half -0.021 | markets + 0/1
+   B usual exits:   100 trades  win  33%  avg -0.022R  t  -0.2  total     -2.2R  | 1st half -0.113 2nd half +0.069 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.054R | median spread 0.07R | median bars held 15 | 2010-11 -> 2026-10
+   best market (A): GBPUSD -0.053R on 252; worst: GBPUSD -0.053R
+
+== 11 CANDLE doji (at 2-touch S/R; stop beyond -1 ATR, 2R)  [H4]
+   A video exits:   130 trades  win  35%  avg +0.036R  t  +0.3  total     +4.7R  | 1st half +0.266 2nd half -0.194 | markets + 1/1
+   B usual exits:    49 trades  win  24%  avg -0.278R  t  -1.5  total    -13.6R  | 1st half -0.385 2nd half -0.174 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.076R | median spread 0.04R | median bars held 17 | 1999-03 -> 2026-10
+   best market (A): GBPUSD +0.036R on 130; worst: GBPUSD +0.036R
+
+== 11 CANDLE doji (at 2-touch S/R; stop beyond -1 ATR, 2R)  [D1]
+   A video exits:    24 trades  win  33%  avg -0.063R  t  -0.2  total     -1.5R  | 1st half -0.068 2nd half -0.058 | markets + 0/1
+   B usual exits:    10 trades  win  40%  avg +0.152R  t  +0.3  total     +1.5R  | 1st half +0.139 2nd half +0.164 | markets + 1/1
+   coin (random side, same entry/stop/exit bar): -0.050R | median spread 0.01R | median bars held 20 | 2000-04 -> 2026-03
+   best market (A): GBPUSD -0.063R on 24; worst: GBPUSD -0.063R
+
+== 11 CANDLE engulfing (at 2-touch S/R; stop beyond -1 ATR, 2R)  [M15]
+   A video exits:   915 trades  win  25%  avg -0.277R  t  -6.5  total   -253.9R  | 1st half -0.238 2nd half -0.317 | markets + 0/1
+   B usual exits:   427 trades  win  26%  avg -0.238R  t  -3.7  total   -101.5R  | 1st half -0.149 2nd half -0.326 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.204R | median spread 0.16R | median bars held 13 | 2022-11 -> 2026-11
+   best market (A): GBPUSD -0.277R on 915; worst: GBPUSD -0.277R
+
+== 11 CANDLE engulfing (at 2-touch S/R; stop beyond -1 ATR, 2R)  [H1]
+   A video exits:  1039 trades  win  29%  avg -0.139R  t  -3.3  total   -144.7R  | 1st half -0.137 2nd half -0.142 | markets + 0/1
+   B usual exits:   447 trades  win  28%  avg -0.172R  t  -2.7  total    -76.8R  | 1st half -0.177 2nd half -0.167 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.092R | median spread 0.08R | median bars held 12 | 2010-11 -> 2026-11
+   best market (A): GBPUSD -0.139R on 1039; worst: GBPUSD -0.139R
+
+== 11 CANDLE engulfing (at 2-touch S/R; stop beyond -1 ATR, 2R)  [H4]
+   A video exits:   449 trades  win  30%  avg -0.111R  t  -1.7  total    -49.7R  | 1st half -0.015 2nd half -0.206 | markets + 0/1
+   B usual exits:   206 trades  win  33%  avg -0.026R  t  -0.3  total     -5.3R  | 1st half -0.084 2nd half +0.033 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.053R | median spread 0.04R | median bars held 10 | 1999-03 -> 2026-10
+   best market (A): GBPUSD -0.111R on 449; worst: GBPUSD -0.111R
+
+== 11 CANDLE engulfing (at 2-touch S/R; stop beyond -1 ATR, 2R)  [D1]
+   A video exits:    68 trades  win  38%  avg +0.092R  t  +0.5  total     +6.2R  | 1st half +0.172 2nd half +0.011 | markets + 1/1
+   B usual exits:    32 trades  win  38%  avg +0.083R  t  +0.3  total     +2.7R  | 1st half +0.459 2nd half -0.293 | markets + 1/1
+   coin (random side, same entry/stop/exit bar): -0.011R | median spread 0.02R | median bars held 16 | 2000-12 -> 2026-08
+   best market (A): GBPUSD +0.092R on 68; worst: GBPUSD +0.092R
+
+== 11 CANDLE hammer (at 2-touch S/R; stop beyond -1 ATR, 2R)  [M15]
+   A video exits:   963 trades  win  25%  avg -0.259R  t  -6.1  total   -249.2R  | 1st half -0.251 2nd half -0.266 | markets + 0/1
+   B usual exits:   398 trades  win  25%  avg -0.270R  t  -4.1  total   -107.5R  | 1st half -0.227 2nd half -0.314 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.230R | median spread 0.19R | median bars held 9 | 2022-11 -> 2026-11
+   best market (A): GBPUSD -0.259R on 963; worst: GBPUSD -0.259R
+
+== 11 CANDLE hammer (at 2-touch S/R; stop beyond -1 ATR, 2R)  [H1]
+   A video exits:  1113 trades  win  31%  avg -0.094R  t  -2.3  total   -104.7R  | 1st half -0.074 2nd half -0.114 | markets + 0/1
+   B usual exits:   450 trades  win  33%  avg -0.012R  t  -0.2  total     -5.6R  | 1st half +0.001 2nd half -0.026 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.086R | median spread 0.09R | median bars held 11 | 2010-10 -> 2026-11
+   best market (A): GBPUSD -0.094R on 1113; worst: GBPUSD -0.094R
+
+== 11 CANDLE hammer (at 2-touch S/R; stop beyond -1 ATR, 2R)  [H4]
+   A video exits:   536 trades  win  28%  avg -0.180R  t  -3.1  total    -96.3R  | 1st half -0.220 2nd half -0.139 | markets + 0/1
+   B usual exits:   216 trades  win  29%  avg -0.149R  t  -1.6  total    -32.3R  | 1st half -0.265 2nd half -0.034 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.075R | median spread 0.05R | median bars held 7 | 1999-03 -> 2026-11
+   best market (A): GBPUSD -0.180R on 536; worst: GBPUSD -0.180R
+
+== 11 CANDLE hammer (at 2-touch S/R; stop beyond -1 ATR, 2R)  [D1]
+   A video exits:    84 trades  win  38%  avg +0.097R  t  +0.6  total     +8.1R  | 1st half -0.179 2nd half +0.372 | markets + 1/1
+   B usual exits:    26 trades  win  35%  avg +0.010R  t  +0.0  total     +0.3R  | 1st half -0.333 2nd half +0.353 | markets + 1/1
+   coin (random side, same entry/stop/exit bar): +0.033R | median spread 0.02R | median bars held 8 | 2000-07 -> 2026-11
+   best market (A): GBPUSD +0.097R on 84; worst: GBPUSD +0.097R
+
+== 11 CANDLE marubozu (at 2-touch S/R; stop beyond -1 ATR, 2R)  [M15]
+   A video exits:   689 trades  win  28%  avg -0.179R  t  -3.5  total   -123.5R  | 1st half -0.247 2nd half -0.112 | markets + 0/1
+   B usual exits:   437 trades  win  23%  avg -0.330R  t  -5.5  total   -144.0R  | 1st half -0.405 2nd half -0.254 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.156R | median spread 0.14R | median bars held 18 | 2022-11 -> 2026-11
+   best market (A): GBPUSD -0.179R on 689; worst: GBPUSD -0.179R
+
+== 11 CANDLE marubozu (at 2-touch S/R; stop beyond -1 ATR, 2R)  [H1]
+   A video exits:   478 trades  win  31%  avg -0.102R  t  -1.6  total    -48.6R  | 1st half -0.148 2nd half -0.055 | markets + 0/1
+   B usual exits:   313 trades  win  26%  avg -0.240R  t  -3.2  total    -75.1R  | 1st half -0.296 2nd half -0.184 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.058R | median spread 0.06R | median bars held 21 | 2010-11 -> 2026-11
+   best market (A): GBPUSD -0.102R on 478; worst: GBPUSD -0.102R
+
+== 11 CANDLE marubozu (at 2-touch S/R; stop beyond -1 ATR, 2R)  [H4]
+   A video exits:   131 trades  win  38%  avg +0.116R  t  +0.9  total    +15.2R  | 1st half -0.016 2nd half +0.246 | markets + 1/1
+   B usual exits:    81 trades  win  33%  avg -0.016R  t  -0.1  total     -1.3R  | 1st half -0.194 2nd half +0.157 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.004R | median spread 0.03R | median bars held 25 | 1999-03 -> 2026-07
+   best market (A): GBPUSD +0.116R on 131; worst: GBPUSD +0.116R
+
+== 11 CANDLE marubozu (at 2-touch S/R; stop beyond -1 ATR, 2R)  [D1]
+   A video exits:    20 trades  win  40%  avg +0.130R  t  +0.4  total     +2.6R  | 1st half -0.180 2nd half +0.439 | markets + 1/1
+   B usual exits:    12 trades  win  50%  avg +0.474R  t  +1.0  total     +5.7R  | 1st half -0.533 2nd half +1.480 | markets + 1/1
+   coin (random side, same entry/stop/exit bar): +0.003R | median spread 0.01R | median bars held 28 | 2000-05 -> 2026-11
+   best market (A): GBPUSD +0.130R on 20; worst: GBPUSD +0.130R
+
+== 11 CANDLE momentum (at 2-touch S/R; stop beyond -1 ATR, 2R)  [M15]
+   A video exits:   799 trades  win  29%  avg -0.155R  t  -3.2  total   -123.5R  | 1st half -0.136 2nd half -0.173 | markets + 0/1
+   B usual exits:   576 trades  win  24%  avg -0.275R  t  -5.1  total   -158.3R  | 1st half -0.326 2nd half -0.223 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.125R | median spread 0.12R | median bars held 23 | 2022-11 -> 2026-11
+   best market (A): GBPUSD -0.155R on 799; worst: GBPUSD -0.155R
+
+== 11 CANDLE momentum (at 2-touch S/R; stop beyond -1 ATR, 2R)  [H1]
+   A video exits:   837 trades  win  34%  avg -0.002R  t  -0.0  total     -1.8R  | 1st half +0.018 2nd half -0.022 | markets + 0/1
+   B usual exits:   602 trades  win  34%  avg +0.014R  t  +0.2  total     +8.3R  | 1st half +0.108 2nd half -0.080 | markets + 1/1
+   coin (random side, same entry/stop/exit bar): -0.042R | median spread 0.05R | median bars held 33 | 2010-10 -> 2026-11
+   best market (A): GBPUSD -0.002R on 837; worst: GBPUSD -0.002R
+
+== 11 CANDLE momentum (at 2-touch S/R; stop beyond -1 ATR, 2R)  [H4]
+   A video exits:   350 trades  win  32%  avg -0.075R  t  -1.0  total    -26.3R  | 1st half +0.029 2nd half -0.180 | markets + 0/1
+   B usual exits:   241 trades  win  29%  avg -0.157R  t  -1.8  total    -37.8R  | 1st half -0.165 2nd half -0.148 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.058R | median spread 0.03R | median bars held 29 | 1999-03 -> 2026-10
+   best market (A): GBPUSD -0.075R on 350; worst: GBPUSD -0.075R
+
+== 11 CANDLE momentum (at 2-touch S/R; stop beyond -1 ATR, 2R)  [D1]
+   A video exits:    24 trades  win  38%  avg +0.067R  t  +0.2  total     +1.6R  | 1st half -0.301 2nd half +0.434 | markets + 1/1
+   B usual exits:    17 trades  win  53%  avg +0.550R  t  +1.5  total     +9.3R  | 1st half +0.094 2nd half +0.955 | markets + 1/1
+   coin (random side, same entry/stop/exit bar): -0.101R | median spread 0.01R | median bars held 26 | 2000-04 -> 2016-06
+   best market (A): GBPUSD +0.067R on 24; worst: GBPUSD +0.067R
+
+== 11 CANDLE multi_wick (at 2-touch S/R; stop beyond -1 ATR, 2R)  [M15]
+   A video exits:   562 trades  win  29%  avg -0.135R  t  -2.3  total    -75.9R  | 1st half -0.157 2nd half -0.113 | markets + 0/1
+   B usual exits:   217 trades  win  28%  avg -0.166R  t  -1.8  total    -36.1R  | 1st half -0.228 2nd half -0.105 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.200R | median spread 0.19R | median bars held 10 | 2022-11 -> 2026-11
+   best market (A): GBPUSD -0.135R on 562; worst: GBPUSD -0.135R
+
+== 11 CANDLE multi_wick (at 2-touch S/R; stop beyond -1 ATR, 2R)  [H1]
+   A video exits:   672 trades  win  31%  avg -0.098R  t  -1.8  total    -66.1R  | 1st half -0.103 2nd half -0.093 | markets + 0/1
+   B usual exits:   259 trades  win  32%  avg -0.062R  t  -0.7  total    -16.1R  | 1st half -0.129 2nd half +0.004 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.068R | median spread 0.09R | median bars held 11 | 2010-11 -> 2026-11
+   best market (A): GBPUSD -0.098R on 672; worst: GBPUSD -0.098R
+
+== 11 CANDLE multi_wick (at 2-touch S/R; stop beyond -1 ATR, 2R)  [H4]
+   A video exits:   359 trades  win  34%  avg +0.010R  t  +0.1  total     +3.7R  | 1st half +0.121 2nd half -0.099 | markets + 1/1
+   B usual exits:   122 trades  win  37%  avg +0.091R  t  +0.7  total    +11.1R  | 1st half +0.066 2nd half +0.116 | markets + 1/1
+   coin (random side, same entry/stop/exit bar): -0.005R | median spread 0.05R | median bars held 8 | 1999-03 -> 2026-11
+   best market (A): GBPUSD +0.010R on 359; worst: GBPUSD +0.010R
+
+== 11 CANDLE multi_wick (at 2-touch S/R; stop beyond -1 ATR, 2R)  [D1]
+   A video exits:    43 trades  win  44%  avg +0.277R  t  +1.2  total    +11.9R  | 1st half +0.099 2nd half +0.448 | markets + 1/1
+   B usual exits:    13 trades  win  46%  avg +0.342R  t  +0.8  total     +4.4R  | 1st half +0.450 2nd half +0.250 | markets + 1/1
+   coin (random side, same entry/stop/exit bar): +0.083R | median spread 0.02R | median bars held 14 | 2000-07 -> 2026-08
+   best market (A): GBPUSD +0.277R on 43; worst: GBPUSD +0.277R
+
+== 11 CANDLE tweezer (at 2-touch S/R; stop beyond -1 ATR, 2R)  [M15]
+   A video exits:  1047 trades  win  25%  avg -0.262R  t  -6.5  total   -274.0R  | 1st half -0.259 2nd half -0.265 | markets + 0/1
+   B usual exits:   416 trades  win  25%  avg -0.266R  t  -4.2  total   -110.5R  | 1st half -0.201 2nd half -0.330 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.236R | median spread 0.19R | median bars held 11 | 2022-11 -> 2026-11
+   best market (A): GBPUSD -0.262R on 1047; worst: GBPUSD -0.262R
+
+== 11 CANDLE tweezer (at 2-touch S/R; stop beyond -1 ATR, 2R)  [H1]
+   A video exits:  1318 trades  win  28%  avg -0.163R  t  -4.4  total   -215.3R  | 1st half -0.149 2nd half -0.177 | markets + 0/1
+   B usual exits:   513 trades  win  28%  avg -0.180R  t  -3.0  total    -92.4R  | 1st half -0.223 2nd half -0.137 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.115R | median spread 0.09R | median bars held 11 | 2010-10 -> 2026-11
+   best market (A): GBPUSD -0.163R on 1318; worst: GBPUSD -0.163R
+
+== 11 CANDLE tweezer (at 2-touch S/R; stop beyond -1 ATR, 2R)  [H4]
+   A video exits:   618 trades  win  30%  avg -0.121R  t  -2.2  total    -74.5R  | 1st half -0.142 2nd half -0.100 | markets + 0/1
+   B usual exits:   238 trades  win  32%  avg -0.053R  t  -0.6  total    -12.7R  | 1st half -0.057 2nd half -0.049 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.068R | median spread 0.05R | median bars held 7 | 1999-04 -> 2026-11
+   best market (A): GBPUSD -0.121R on 618; worst: GBPUSD -0.121R
+
+== 11 CANDLE tweezer (at 2-touch S/R; stop beyond -1 ATR, 2R)  [D1]
+   A video exits:    95 trades  win  36%  avg +0.033R  t  +0.2  total     +3.1R  | 1st half +0.036 2nd half +0.030 | markets + 1/1
+   B usual exits:    37 trades  win  41%  avg +0.174R  t  +0.7  total     +6.5R  | 1st half -0.039 2nd half +0.377 | markets + 1/1
+   coin (random side, same entry/stop/exit bar): +0.057R | median spread 0.02R | median bars held 10 | 2000-07 -> 2026-03
+   best market (A): GBPUSD +0.033R on 95; worst: GBPUSD +0.033R
+
+== 12 S/R FORMULA (H1 zone tag + lower-chart swing/EMA20/pivot break, target next level)  [M5]
+   A video exits:   420 trades  win  32%  avg -0.354R  t  -5.9  total   -148.5R  | 1st half -0.378 2nd half -0.330 | markets + 0/1
+   B usual exits:   360 trades  win  15%  avg -0.559R  t  -9.8  total   -201.2R  | 1st half -0.516 2nd half -0.602 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.301R | median spread 0.21R | median bars held 16 | 2025-07 -> 2026-11
+   best market (A): GBPUSD -0.354R on 420; worst: GBPUSD -0.354R
+
+== 12 S/R FORMULA (H1 zone tag + lower-chart swing/EMA20/pivot break, target next level)  [M15]
+   A video exits:   882 trades  win  46%  avg -0.218R  t  -6.2  total   -192.6R  | 1st half -0.253 2nd half -0.184 | markets + 0/1
+   B usual exits:   665 trades  win  25%  avg -0.266R  t  -5.3  total   -177.1R  | 1st half -0.316 2nd half -0.217 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.185R | median spread 0.12R | median bars held 8 | 2022-11 -> 2026-11
+   best market (A): GBPUSD -0.218R on 882; worst: GBPUSD -0.218R
+
+== 13 SUPPLY/DEMAND risk entry (BOS + limit at zone middle, target leg low)  [H1]
+   A video exits:   583 trades  win  14%  avg -0.293R  t  -3.7  total   -171.1R  | 1st half -0.439 2nd half -0.149 | markets + 0/1
+   B usual exits:   570 trades  win  26%  avg -0.236R  t  -4.3  total   -134.3R  | 1st half -0.267 2nd half -0.204 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.104R | median spread 0.36R | median bars held nan | 2010-10 -> 2026-11
+   best market (A): GBPUSD -0.293R on 583; worst: GBPUSD -0.293R
+
+== 13 SUPPLY/DEMAND risk entry (BOS + limit at zone middle, target leg low)  [H4]
+   A video exits:   237 trades  win  14%  avg -0.230R  t  -1.5  total    -54.4R  | 1st half -0.294 2nd half -0.165 | markets + 0/1
+   B usual exits:   229 trades  win  32%  avg -0.043R  t  -0.5  total     -9.9R  | 1st half -0.038 2nd half -0.048 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): +0.238R | median spread 0.13R | median bars held nan | 1999-03 -> 2026-10
+   best market (A): GBPUSD -0.230R on 237; worst: GBPUSD -0.230R
+
+== 13 SUPPLY/DEMAND risk entry (BOS + limit at zone middle, target leg low)  [D1]
+   A video exits:    31 trades  win  26%  avg +0.250R  t  +0.6  total     +7.7R  | 1st half +0.681 2nd half -0.154 | markets + 1/1
+   B usual exits:    30 trades  win  53%  avg +0.566R  t  +2.1  total    +17.0R  | 1st half +0.773 2nd half +0.360 | markets + 1/1
+   coin (random side, same entry/stop/exit bar): -0.045R | median spread 0.05R | median bars held nan | 1999-10 -> 2025-04
+   best market (A): GBPUSD +0.250R on 31; worst: GBPUSD +0.250R
+
+== 14 FAKEOUT + 2 LOWER LOWS + FVG 50% limit  [M15]
+   A video exits:   858 trades  win  24%  avg -0.266R  t  -4.8  total   -228.0R  | 1st half -0.200 2nd half -0.331 | markets + 0/1
+   B usual exits:   298 trades  win  23%  avg -0.324R  t  -4.4  total    -96.5R  | 1st half -0.405 2nd half -0.243 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.277R | median spread 0.25R | median bars held nan | 2022-11 -> 2026-11
+   best market (A): GBPUSD -0.266R on 858; worst: GBPUSD -0.266R
+
+== 14 FAKEOUT + 2 LOWER LOWS + FVG 50% limit  [H1]
+   A video exits:   751 trades  win  29%  avg -0.144R  t  -2.3  total   -108.3R  | 1st half -0.265 2nd half -0.024 | markets + 0/1
+   B usual exits:   263 trades  win  29%  avg -0.132R  t  -1.6  total    -34.6R  | 1st half -0.252 2nd half -0.012 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.089R | median spread 0.09R | median bars held nan | 2010-10 -> 2026-11
+   best market (A): GBPUSD -0.144R on 751; worst: GBPUSD -0.144R
+
+== 14 FAKEOUT + 2 LOWER LOWS + FVG 50% limit  [H4]
+   A video exits:   334 trades  win  31%  avg -0.052R  t  -0.5  total    -17.3R  | 1st half +0.021 2nd half -0.125 | markets + 0/1
+   B usual exits:   114 trades  win  31%  avg -0.093R  t  -0.7  total    -10.6R  | 1st half -0.014 2nd half -0.172 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.075R | median spread 0.05R | median bars held nan | 1999-01 -> 2026-10
+   best market (A): GBPUSD -0.052R on 334; worst: GBPUSD -0.052R
+
+== 15a MANIPULATION volume >= 2x avg + candle < 0.5 ATR -> long  [M15]
+   A video exits:    40 trades  win  28%  avg -0.190R  t  -0.9  total     -7.6R  | 1st half +0.187 2nd half -0.566 | markets + 0/1
+   B usual exits:    19 trades  win  26%  avg -0.221R  t  -0.7  total     -4.2R  | 1st half -0.003 2nd half -0.417 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.341R | median spread 0.33R | median bars held 7 | 2022-12 -> 2026-10
+   best market (A): GBPUSD -0.190R on 40; worst: GBPUSD -0.190R
+
+== 15a MANIPULATION volume >= 2x avg + candle < 0.5 ATR -> long  [H1]
+   A video exits:    13 trades  win  54%  avg +0.606R  t  +1.4  total     +7.9R  | 1st half +0.993 2nd half +0.275 | markets + 1/1
+   B usual exits:     5 trades  win  40%  avg +0.189R  t  +0.3  total     +0.9R  | 1st half +0.497 2nd half -0.016 | markets + 1/1
+   coin (random side, same entry/stop/exit bar): +0.133R | median spread 0.11R | median bars held 10 | 2014-05 -> 2025-04
+
+== 15a MANIPULATION volume >= 2x avg + candle < 0.5 ATR -> long  [H4]
+   A video exits: 2 trades
+   B usual exits: 1 trades
+   coin (random side, same entry/stop/exit bar): -0.017R | median spread 0.04R | median bars held 4 | 2009-10 -> 2009-10
+
+== 15b same, looser (volume >= 1.5x, candle < 0.8 ATR)  [M15]
+   A video exits:  1255 trades  win  22%  avg -0.346R  t  -9.8  total   -433.7R  | 1st half -0.337 2nd half -0.354 | markets + 0/1
+   B usual exits:   675 trades  win  22%  avg -0.346R  t  -7.2  total   -233.3R  | 1st half -0.433 2nd half -0.259 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.320R | median spread 0.30R | median bars held 4 | 2022-11 -> 2026-11
+   best market (A): GBPUSD -0.346R on 1255; worst: GBPUSD -0.346R
+
+== 15b same, looser (volume >= 1.5x, candle < 0.8 ATR)  [H1]
+   A video exits:   703 trades  win  31%  avg -0.092R  t  -1.8  total    -64.9R  | 1st half +0.008 2nd half -0.193 | markets + 0/1
+   B usual exits:   348 trades  win  31%  avg -0.100R  t  -1.3  total    -34.9R  | 1st half +0.013 2nd half -0.214 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.128R | median spread 0.09R | median bars held 15 | 2010-10 -> 2026-11
+   best market (A): GBPUSD -0.092R on 703; worst: GBPUSD -0.092R
+
+== 15b same, looser (volume >= 1.5x, candle < 0.8 ATR)  [H4]
+   A video exits:   204 trades  win  31%  avg -0.076R  t  -0.8  total    -15.6R  | 1st half -0.103 2nd half -0.050 | markets + 0/1
+   B usual exits:    87 trades  win  31%  avg -0.086R  t  -0.6  total     -7.5R  | 1st half -0.316 2nd half +0.138 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.032R | median spread 0.05R | median bars held 8 | 1999-01 -> 2026-09
+   best market (A): GBPUSD -0.076R on 204; worst: GBPUSD -0.076R
+
+== 15b same, looser (volume >= 1.5x, candle < 0.8 ATR)  [D1]
+   A video exits:    14 trades  win  43%  avg +0.243R  t  +0.6  total     +3.4R  | 1st half +0.681 2nd half -0.195 | markets + 1/1
+   B usual exits:     6 trades  win  33%  avg -0.057R  t  -0.1  total     -0.3R  | 1st half -0.034 2nd half -0.080 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.052R | median spread 0.01R | median bars held 14 | 2009-03 -> 2025-11
+
+== 16 TRIANGLE breakout, measured-move target  [H1]
+   A video exits:  1014 trades  win  24%  avg -0.110R  t  -1.6  total   -111.2R  | 1st half -0.144 2nd half -0.075 | markets + 0/1
+   B usual exits:   566 trades  win  27%  avg -0.193R  t  -3.5  total   -109.5R  | 1st half -0.192 2nd half -0.195 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.139R | median spread 0.13R | median bars held 6 | 2010-10 -> 2026-11
+   best market (A): GBPUSD -0.110R on 1014; worst: GBPUSD -0.110R
+
+== 16 TRIANGLE breakout, measured-move target  [H4]
+   A video exits:   525 trades  win  27%  avg -0.054R  t  -0.6  total    -28.2R  | 1st half -0.013 2nd half -0.094 | markets + 0/1
+   B usual exits:   303 trades  win  34%  avg -0.008R  t  -0.1  total     -2.4R  | 1st half -0.003 2nd half -0.013 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.074R | median spread 0.05R | median bars held 7 | 1999-01 -> 2026-11
+   best market (A): GBPUSD -0.054R on 525; worst: GBPUSD -0.054R
+
+== 16 TRIANGLE breakout, measured-move target  [D1]
+   A video exits:    82 trades  win  30%  avg +0.104R  t  +0.5  total     +8.6R  | 1st half +0.072 2nd half +0.137 | markets + 1/1
+   B usual exits:    51 trades  win  41%  avg +0.201R  t  +1.0  total    +10.2R  | 1st half +0.281 2nd half +0.124 | markets + 1/1
+   coin (random side, same entry/stop/exit bar): -0.004R | median spread 0.02R | median bars held 8 | 1999-06 -> 2026-10
+   best market (A): GBPUSD +0.104R on 82; worst: GBPUSD +0.104R
+
+== 17 DIVERGENCE N=10 RSI(14), exit close > prior high / 10 days  [D1]
+   A video exits:   144 trades  win  65%  avg -0.011R  t  -0.3  total     -1.6R  | 1st half +0.003 2nd half -0.026 | markets + 0/1
+   B usual exits:    28 trades  win  32%  avg -0.070R  t  -0.3  total     -2.0R  | 1st half +0.242 2nd half -0.382 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.014R | median spread 0.01R | median bars held 3 | 1999-02 -> 2026-10
+   best market (A): GBPUSD -0.011R on 144; worst: GBPUSD -0.011R
+
+== 17 DIVERGENCE N=10 RSI(2), exit close > prior high / 10 days  [D1]
+   A video exits:   299 trades  win  60%  avg -0.015R  t  -0.6  total     -4.5R  | 1st half -0.013 2nd half -0.017 | markets + 0/1
+   B usual exits:   114 trades  win  37%  avg +0.068R  t  +0.5  total     +7.7R  | 1st half -0.036 2nd half +0.172 | markets + 1/1
+   coin (random side, same entry/stop/exit bar): -0.016R | median spread 0.01R | median bars held 4 | 1999-02 -> 2026-11
+   best market (A): GBPUSD -0.015R on 299; worst: GBPUSD -0.015R
+
+== 17 DIVERGENCE N=2 RSI(14), exit close > prior high / 10 days  [D1]
+   A video exits:    76 trades  win  66%  avg +0.001R  t  +0.0  total     +0.0R  | 1st half -0.003 2nd half +0.004 | markets + 1/1
+   B usual exits:    11 trades  win  27%  avg -0.204R  t  -0.5  total     -2.2R  | 1st half +0.167 2nd half -0.513 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.010R | median spread 0.01R | median bars held 4 | 1999-05 -> 2026-10
+   best market (A): GBPUSD +0.001R on 76; worst: GBPUSD +0.001R
+
+== 17 DIVERGENCE N=2 RSI(2), exit close > prior high / 10 days  [D1]
+   A video exits:   165 trades  win  58%  avg -0.044R  t  -1.3  total     -7.3R  | 1st half -0.038 2nd half -0.050 | markets + 0/1
+   B usual exits:    68 trades  win  37%  avg +0.064R  t  +0.4  total     +4.4R  | 1st half -0.155 2nd half +0.283 | markets + 1/1
+   coin (random side, same entry/stop/exit bar): -0.019R | median spread 0.01R | median bars held 4 | 1999-02 -> 2026-11
+   best market (A): GBPUSD -0.044R on 165; worst: GBPUSD -0.044R
+
+== 17 DIVERGENCE N=5 RSI(14), exit close > prior high / 10 days  [D1]
+   A video exits:   128 trades  win  63%  avg -0.028R  t  -0.7  total     -3.6R  | 1st half +0.031 2nd half -0.088 | markets + 0/1
+   B usual exits:    24 trades  win  46%  avg +0.331R  t  +1.1  total     +7.9R  | 1st half +0.699 2nd half -0.037 | markets + 1/1
+   coin (random side, same entry/stop/exit bar): -0.011R | median spread 0.01R | median bars held 4 | 1999-05 -> 2026-10
+   best market (A): GBPUSD -0.028R on 128; worst: GBPUSD -0.028R
+
+== 17 DIVERGENCE N=5 RSI(2), exit close > prior high / 10 days  [D1]
+   A video exits:   281 trades  win  58%  avg -0.034R  t  -1.3  total     -9.6R  | 1st half -0.028 2nd half -0.041 | markets + 0/1
+   B usual exits:   123 trades  win  38%  avg +0.109R  t  +0.8  total    +13.4R  | 1st half -0.100 2nd half +0.313 | markets + 1/1
+   coin (random side, same entry/stop/exit bar): -0.015R | median spread 0.01R | median bars held 4 | 1999-02 -> 2026-11
+   best market (A): GBPUSD -0.034R on 281; worst: GBPUSD -0.034R
+
+== 18a FIB 1040% (0.5-0.618 box, retest, limit 0.88, target the high)  [M30]
+   A video exits:   287 trades  win   7%  avg -0.496R  t  -4.5  total   -142.3R  | 1st half -0.441 2nd half -0.550 | markets + 0/1
+   B usual exits:   190 trades  win  26%  avg -0.216R  t  -2.2  total    -41.0R  | 1st half -0.248 2nd half -0.184 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.147R | median spread 0.28R | median bars held nan | 2018-11 -> 2026-11
+   best market (A): GBPUSD -0.496R on 287; worst: GBPUSD -0.496R
+
+== 18a FIB 1040% (0.5-0.618 box, retest, limit 0.88, target the high)  [H1]
+   A video exits:   290 trades  win  10%  avg -0.249R  t  -1.9  total    -72.3R  | 1st half +0.007 2nd half -0.505 | markets + 0/1
+   B usual exits:   186 trades  win  32%  avg -0.054R  t  -0.5  total    -10.0R  | 1st half +0.027 2nd half -0.134 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): +0.040R | median spread 0.20R | median bars held nan | 2010-10 -> 2026-11
+   best market (A): GBPUSD -0.249R on 290; worst: GBPUSD -0.249R
+
+== 18a FIB 1040% (0.5-0.618 box, retest, limit 0.88, target the high)  [H4]
+   A video exits:   150 trades  win  11%  avg -0.243R  t  -1.3  total    -36.4R  | 1st half -0.440 2nd half -0.045 | markets + 0/1
+   B usual exits:   101 trades  win  30%  avg -0.122R  t  -0.9  total    -12.3R  | 1st half -0.352 2nd half +0.104 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): +0.126R | median spread 0.10R | median bars held nan | 1999-03 -> 2026-10
+   best market (A): GBPUSD -0.243R on 150; worst: GBPUSD -0.243R
+
+== 18b same with 0.886  [M30]
+   A video exits:   287 trades  win   7%  avg -0.473R  t  -4.1  total   -135.6R  | 1st half -0.415 2nd half -0.530 | markets + 0/1
+   B usual exits:   190 trades  win  26%  avg -0.231R  t  -2.4  total    -43.9R  | 1st half -0.311 2nd half -0.151 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.161R | median spread 0.29R | median bars held nan | 2018-11 -> 2026-11
+   best market (A): GBPUSD -0.473R on 287; worst: GBPUSD -0.473R
+
+== 18b same with 0.886  [H1]
+   A video exits:   288 trades  win  10%  avg -0.264R  t  -2.0  total    -75.9R  | 1st half -0.049 2nd half -0.479 | markets + 0/1
+   B usual exits:   184 trades  win  32%  avg -0.060R  t  -0.6  total    -11.0R  | 1st half +0.006 2nd half -0.125 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.012R | median spread 0.21R | median bars held nan | 2010-10 -> 2026-11
+   best market (A): GBPUSD -0.264R on 288; worst: GBPUSD -0.264R
+
+== 18b same with 0.886  [H4]
+   A video exits:   150 trades  win  11%  avg -0.207R  t  -1.1  total    -31.1R  | 1st half -0.414 2nd half -0.000 | markets + 0/1
+   B usual exits:   101 trades  win  33%  avg -0.033R  t  -0.2  total     -3.3R  | 1st half -0.292 2nd half +0.221 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): +0.205R | median spread 0.10R | median bars held nan | 1999-03 -> 2026-10
+   best market (A): GBPUSD -0.207R on 150; worst: GBPUSD -0.207R
+
+== 19 LIQUIDITY GRAB reversal (close back + break of grab candle, target recent high)  [M15]
+   A video exits:  1337 trades  win  36%  avg -0.310R  t -10.0  total   -414.7R  | 1st half -0.281 2nd half -0.339 | markets + 0/1
+   B usual exits:   520 trades  win  21%  avg -0.373R  t  -6.9  total   -193.9R  | 1st half -0.338 2nd half -0.408 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.262R | median spread 0.22R | median bars held 4 | 2022-11 -> 2026-11
+   best market (A): GBPUSD -0.310R on 1337; worst: GBPUSD -0.310R
+
+== 19 LIQUIDITY GRAB reversal (close back + break of grab candle, target recent high)  [H1]
+   A video exits:  1172 trades  win  44%  avg -0.148R  t  -4.1  total   -173.2R  | 1st half -0.089 2nd half -0.207 | markets + 0/1
+   B usual exits:   468 trades  win  28%  avg -0.175R  t  -2.8  total    -81.7R  | 1st half -0.084 2nd half -0.265 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.095R | median spread 0.09R | median bars held 3 | 2010-10 -> 2026-11
+   best market (A): GBPUSD -0.148R on 1172; worst: GBPUSD -0.148R
+
+== 19 LIQUIDITY GRAB reversal (close back + break of grab candle, target recent high)  [H4]
+   A video exits:   436 trades  win  45%  avg -0.118R  t  -1.9  total    -51.6R  | 1st half -0.053 2nd half -0.184 | markets + 0/1
+   B usual exits:   180 trades  win  30%  avg -0.116R  t  -1.1  total    -21.0R  | 1st half -0.149 2nd half -0.083 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.099R | median spread 0.05R | median bars held 5 | 1999-01 -> 2026-10
+   best market (A): GBPUSD -0.118R on 436; worst: GBPUSD -0.118R
+
+== 19 LIQUIDITY GRAB reversal (close back + break of grab candle, target recent high)  [D1]
+   A video exits:    92 trades  win  43%  avg -0.088R  t  -0.7  total     -8.1R  | 1st half -0.145 2nd half -0.031 | markets + 0/1
+   B usual exits:    29 trades  win  38%  avg +0.111R  t  +0.4  total     +3.2R  | 1st half +0.263 2nd half -0.031 | markets + 1/1
+   coin (random side, same entry/stop/exit bar): -0.045R | median spread 0.02R | median bars held 5 | 1999-02 -> 2026-10
+   best market (A): GBPUSD -0.088R on 92; worst: GBPUSD -0.088R
+
+== 20 ORDER BLOCK + confirmation candle (first touch)  [M15]
+   A video exits:  1052 trades  win  42%  avg -0.208R  t  -5.9  total   -218.6R  | 1st half -0.180 2nd half -0.236 | markets + 0/1
+   B usual exits:   667 trades  win  23%  avg -0.336R  t  -6.8  total   -223.9R  | 1st half -0.330 2nd half -0.342 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.247R | median spread 0.21R | median bars held 3 | 2022-11 -> 2026-11
+   best market (A): GBPUSD -0.208R on 1052; worst: GBPUSD -0.208R
+
+== 20 ORDER BLOCK + confirmation candle (first touch)  [H1]
+   A video exits:  1140 trades  win  41%  avg -0.216R  t  -6.3  total   -246.3R  | 1st half -0.258 2nd half -0.174 | markets + 0/1
+   B usual exits:   670 trades  win  27%  avg -0.208R  t  -4.1  total   -139.6R  | 1st half -0.223 2nd half -0.193 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.131R | median spread 0.10R | median bars held 4 | 2010-10 -> 2026-11
+   best market (A): GBPUSD -0.216R on 1140; worst: GBPUSD -0.216R
+
+== 20 ORDER BLOCK + confirmation candle (first touch)  [H4]
+   A video exits:   386 trades  win  38%  avg -0.118R  t  -1.6  total    -45.6R  | 1st half -0.030 2nd half -0.206 | markets + 0/1
+   B usual exits:   238 trades  win  33%  avg -0.022R  t  -0.2  total     -5.2R  | 1st half -0.055 2nd half +0.012 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): +0.018R | median spread 0.05R | median bars held 4 | 1999-03 -> 2026-11
+   best market (A): GBPUSD -0.118R on 386; worst: GBPUSD -0.118R
+
+== 21a SUPPLY/DEMAND zone first return (limit at zone edge)  [M15]
+   A video exits:  3005 trades  win  19%  avg -0.487R  t -22.7  total  -1464.1R  | 1st half -0.491 2nd half -0.483 | markets + 0/1
+   B usual exits:  2057 trades  win  24%  avg -0.295R  t -10.5  total   -607.4R  | 1st half -0.288 2nd half -0.302 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.427R | median spread 0.41R | median bars held nan | 2022-11 -> 2026-11
+   best market (A): GBPUSD -0.487R on 3005; worst: GBPUSD -0.487R
+
+== 21a SUPPLY/DEMAND zone first return (limit at zone edge)  [H1]
+   A video exits:  3013 trades  win  27%  avg -0.242R  t  -9.2  total   -727.7R  | 1st half -0.219 2nd half -0.264 | markets + 0/1
+   B usual exits:  1993 trades  win  29%  avg -0.154R  t  -5.1  total   -306.7R  | 1st half -0.125 2nd half -0.183 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.201R | median spread 0.17R | median bars held nan | 2010-10 -> 2026-11
+   best market (A): GBPUSD -0.242R on 3013; worst: GBPUSD -0.242R
+
+== 21a SUPPLY/DEMAND zone first return (limit at zone edge)  [H4]
+   A video exits:  1079 trades  win  27%  avg -0.172R  t  -3.4  total   -186.0R  | 1st half -0.158 2nd half -0.187 | markets + 0/1
+   B usual exits:   728 trades  win  30%  avg -0.118R  t  -2.3  total    -85.6R  | 1st half -0.134 2nd half -0.101 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.059R | median spread 0.09R | median bars held nan | 1999-03 -> 2026-11
+   best market (A): GBPUSD -0.172R on 1079; worst: GBPUSD -0.172R
+
+== 21a SUPPLY/DEMAND zone first return (limit at zone edge)  [D1]
+   A video exits:   173 trades  win  35%  avg +0.053R  t  +0.4  total     +9.1R  | 1st half +0.009 2nd half +0.097 | markets + 1/1
+   B usual exits:   120 trades  win  35%  avg +0.012R  t  +0.1  total     +1.4R  | 1st half +0.008 2nd half +0.016 | markets + 1/1
+   coin (random side, same entry/stop/exit bar): -0.032R | median spread 0.03R | median bars held nan | 1999-12 -> 2026-08
+   best market (A): GBPUSD +0.053R on 173; worst: GBPUSD +0.053R
+
+== 21b same, only zones with a fair value gap (video trick)  [M15]
+   A video exits:  1002 trades  win  15%  avg -0.498R  t -12.3  total   -499.5R  | 1st half -0.477 2nd half -0.520 | markets + 0/1
+   B usual exits:   687 trades  win  23%  avg -0.309R  t  -6.3  total   -212.2R  | 1st half -0.237 2nd half -0.381 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.487R | median spread 0.45R | median bars held nan | 2022-11 -> 2026-11
+   best market (A): GBPUSD -0.498R on 1002; worst: GBPUSD -0.498R
+
+== 21b same, only zones with a fair value gap (video trick)  [H1]
+   A video exits:   963 trades  win  21%  avg -0.228R  t  -4.2  total   -219.9R  | 1st half -0.189 2nd half -0.267 | markets + 0/1
+   B usual exits:   666 trades  win  30%  avg -0.117R  t  -2.2  total    -77.9R  | 1st half -0.064 2nd half -0.170 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.190R | median spread 0.17R | median bars held nan | 2010-10 -> 2026-11
+   best market (A): GBPUSD -0.228R on 963; worst: GBPUSD -0.228R
+
+== 21b same, only zones with a fair value gap (video trick)  [H4]
+   A video exits:   371 trades  win  20%  avg -0.213R  t  -2.2  total    -79.1R  | 1st half -0.125 2nd half -0.301 | markets + 0/1
+   B usual exits:   239 trades  win  24%  avg -0.297R  t  -3.6  total    -71.1R  | 1st half -0.259 2nd half -0.335 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): +0.055R | median spread 0.10R | median bars held nan | 1999-04 -> 2026-11
+   best market (A): GBPUSD -0.213R on 371; worst: GBPUSD -0.213R
+
+== 21b same, only zones with a fair value gap (video trick)  [D1]
+   A video exits:    71 trades  win  20%  avg -0.254R  t  -1.3  total    -18.0R  | 1st half -0.199 2nd half -0.307 | markets + 0/1
+   B usual exits:    47 trades  win  21%  avg -0.394R  t  -2.2  total    -18.5R  | 1st half -0.386 2nd half -0.402 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.101R | median spread 0.03R | median bars held nan | 2000-09 -> 2026-08
+   best market (A): GBPUSD -0.254R on 71; worst: GBPUSD -0.254R
+
+== 22 WICK sentiment (long lower wick -> up)  [M15]
+   A video exits:  5736 trades  win  24%  avg -0.299R  t -17.7  total  -1714.3R  | 1st half -0.297 2nd half -0.300 | markets + 0/1
+   B usual exits:  2801 trades  win  23%  avg -0.334R  t -14.0  total   -936.2R  | 1st half -0.342 2nd half -0.326 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.273R | median spread 0.23R | median bars held 4 | 2022-11 -> 2026-11
+   best market (A): GBPUSD -0.299R on 5736; worst: GBPUSD -0.299R
+
+== 22 WICK sentiment (long lower wick -> up)  [H1]
+   A video exits:  6059 trades  win  29%  avg -0.152R  t  -8.7  total   -923.6R  | 1st half -0.130 2nd half -0.175 | markets + 0/1
+   B usual exits:  2900 trades  win  28%  avg -0.180R  t  -7.2  total   -521.8R  | 1st half -0.183 2nd half -0.177 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.116R | median spread 0.11R | median bars held 6 | 2010-10 -> 2026-11
+   best market (A): GBPUSD -0.152R on 6059; worst: GBPUSD -0.152R
+
+== 22 WICK sentiment (long lower wick -> up)  [H4]
+   A video exits:  2694 trades  win  32%  avg -0.055R  t  -2.0  total   -146.9R  | 1st half -0.039 2nd half -0.070 | markets + 0/1
+   B usual exits:  1273 trades  win  32%  avg -0.069R  t  -1.8  total    -87.7R  | 1st half -0.036 2nd half -0.102 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.057R | median spread 0.05R | median bars held 7 | 1999-01 -> 2026-11
+   best market (A): GBPUSD -0.055R on 2694; worst: GBPUSD -0.055R
+
+== 22 WICK sentiment (long lower wick -> up)  [D1]
+   A video exits:   444 trades  win  36%  avg +0.030R  t  +0.4  total    +13.5R  | 1st half +0.004 2nd half +0.057 | markets + 1/1
+   B usual exits:   194 trades  win  35%  avg +0.017R  t  +0.2  total     +3.3R  | 1st half +0.047 2nd half -0.012 | markets + 1/1
+   coin (random side, same entry/stop/exit bar): -0.027R | median spread 0.02R | median bars held 8 | 1999-02 -> 2026-11
+   best market (A): GBPUSD +0.030R on 444; worst: GBPUSD +0.030R
+
+== 23a FIB GOLDEN ZONE (fractals 10, limit 0.382, stop below 0.618)  [H1]
+   A video exits:  2103 trades  win  28%  avg -0.207R  t  -6.3  total   -435.9R  | 1st half -0.166 2nd half -0.248 | markets + 0/1
+   B usual exits:  1402 trades  win  28%  avg -0.164R  t  -4.5  total   -229.6R  | 1st half -0.145 2nd half -0.182 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.200R | median spread 0.12R | median bars held nan | 2010-10 -> 2026-11
+   best market (A): GBPUSD -0.207R on 2103; worst: GBPUSD -0.207R
+
+== 23a FIB GOLDEN ZONE (fractals 10, limit 0.382, stop below 0.618)  [H4]
+   A video exits:   881 trades  win  29%  avg -0.130R  t  -2.2  total   -114.4R  | 1st half -0.111 2nd half -0.148 | markets + 0/1
+   B usual exits:   605 trades  win  32%  avg -0.053R  t  -0.9  total    -31.8R  | 1st half -0.050 2nd half -0.055 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.112R | median spread 0.06R | median bars held nan | 1999-01 -> 2026-11
+   best market (A): GBPUSD -0.130R on 881; worst: GBPUSD -0.130R
+
+== 23b same + 200 EMA confluence  [H1]
+   A video exits:  1476 trades  win  29%  avg -0.201R  t  -5.7  total   -297.1R  | 1st half -0.185 2nd half -0.218 | markets + 0/1
+   B usual exits:  1476 trades  win  28%  avg -0.159R  t  -4.5  total   -235.1R  | 1st half -0.146 2nd half -0.172 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.163R | median spread 0.11R | median bars held nan | 2010-10 -> 2026-11
+   best market (A): GBPUSD -0.201R on 1476; worst: GBPUSD -0.201R
+
+== 23b same + 200 EMA confluence  [H4]
+   A video exits:   622 trades  win  32%  avg -0.088R  t  -1.2  total    -55.0R  | 1st half -0.075 2nd half -0.102 | markets + 0/1
+   B usual exits:   622 trades  win  31%  avg -0.074R  t  -1.3  total    -46.0R  | 1st half -0.058 2nd half -0.090 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.084R | median spread 0.05R | median bars held nan | 1999-01 -> 2026-11
+   best market (A): GBPUSD -0.088R on 622; worst: GBPUSD -0.088R

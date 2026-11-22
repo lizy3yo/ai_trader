@@ -115,15 +115,19 @@ def fill_dyn(B, start, life, d, limit, stop, s_idx, rr_min=0.0):
 
 
 def run_dyn(B, setups, hold=100):
-    """setups: (sig_i, start, life, d, limit, stop, s_idx, rr_min). One position at a time."""
-    rows, busy = [], -1
-    for sig_i, start, life, d, limit, stop, s_idx, rr_min in sorted(setups, key=lambda x: x[1]):
-        if start <= busy or start >= B["n"] - 1:
+    """setups: (sig_i, start, life, d, limit, stop, s_idx, rr_min). One position at a time,
+    taken in FILL order (fixed 2026-11-21, see video_r21_test.run_orders)."""
+    fills = []
+    for sig_i, start, life, d, limit, stop, s_idx, rr_min in setups:
+        if start >= B["n"] - 1:
             continue
         f = fill_dyn(B, start, life, d, limit, stop, s_idx, rr_min)
-        if f is None:
+        if f is not None:
+            fills.append((f[0], sig_i, d, f[1], stop, f[2]))
+    rows, busy = [], -1
+    for fi, sig_i, d, fp, stop, far in sorted(fills, key=lambda x: (x[0], x[1])):
+        if fi <= busy:
             continue
-        fi, fp, far = f
         r = E.evaluate(B, fi, fi + hold, d, fp, stop, far, sig_i)
         busy = r.pop("exit_i")
         rows.append(r)
@@ -134,10 +138,10 @@ def run_dyn(B, setups, hold=100):
 def pd_supply(B, k=2, life=96):
     h, l, c, atr = B["h"], B["l"], B["c"], B["atr"]
     shp, shi, slp, sli = E.swings(B, k)
-    rows, busy = [], -1
+    rows, busy, cands = [], -1, []
     for i in range(30, B["n"] - 2):
         a = atr[i]
-        if not np.isfinite(a) or i <= busy or shi[i] < 0 or sli[i] < 0:
+        if not np.isfinite(a) or shi[i] < 0 or sli[i] < 0:
             continue
         for d in (-1, 1):
             if d < 0 and not (c[i] < slp[i] and c[i - 1] >= slp[i]):
@@ -170,10 +174,14 @@ def pd_supply(B, k=2, life=96):
                 if (d < 0 and l[j] < L) or (d > 0 and h[j] > L):
                     L, Li, liq = (l[j] if d < 0 else h[j]), j, False
             if fill:
-                r = E.evaluate(B, fill[0], fill[0] + 192, d, fill[1], stop, L, i)
-                busy = r.pop("exit_i")
-                rows.append(r)
+                cands.append((fill[0], i, d, fill[1], stop, L))
                 break
+    for fi, i, d, fp, stop, L in sorted(cands):        # take trades in FILL order
+        if fi <= busy:
+            continue
+        r = E.evaluate(B, fi, fi + 192, d, fp, stop, L, i)
+        busy = r.pop("exit_i")
+        rows.append(r)
     return rows
 
 

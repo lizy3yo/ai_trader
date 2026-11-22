@@ -1,0 +1,70 @@
+== 1. COSTS BY SESSION (real ticks): spread as % of the median 1-min / 5-min move
+   EURUSD     Asia  286% / 111% | London  167% /  69% | Overlap  125% /  53% | NY  250% / 100% | Rollover  575% / 192%
+   GBPUSD     Asia  250% / 114% | London  160% /  65% | Overlap  115% /  48% | NY  240% / 100% | Rollover  780% / 217%
+   USDJPY     Asia  153% /  60% | London  139% /  54% | Overlap  104% /  43% | NY  192% /  78% | Rollover  533% / 145%
+   GOLD       Asia   35% /  14% | London   37% /  15% | Overlap   23% /   9% | NY   43% /  18% | Rollover   59% /  24%
+   US500Cash  Asia   80% /  36% | London   64% /  27% | Overlap   34% /  15% | NY   50% /  21% | Rollover  107% /  36%
+   US100Cash  Asia   39% /  16% | London   34% /  14% | Overlap   20% /   8% | NY   32% /  14% | Rollover   50% /  19%
+   BTCUSD     Asia  156% /  53% | London  155% /  54% | Overlap   83% /  32% | NY  133% /  47% | Rollover  183% /  59%
+   (first number = vs the 1-minute move, second = vs the 5-minute move; lower is cheaper)
+
+== 2. RANDOM 1:1 SCALPS BY SESSION (stop = target = 2 ATR, real bar spreads, Aug-Nov 2026): average R per trade = what costs alone take
+   M1 EURUSD     Asia -0.966 | London -0.889 | Overlap -0.738 | NY -0.960
+   M1 GBPUSD     Asia -0.957 | London -0.866 | Overlap -0.693 | NY -0.946
+   M1 USDJPY     Asia -0.767 | London -0.666 | Overlap -0.608 | NY -0.847
+   M1 GOLD       Asia -0.147 | London -0.161 | Overlap -0.075 | NY -0.170
+   M1 US500Cash  Asia -0.568 | London -0.379 | Overlap -0.230 | NY -0.366
+   M1 US100Cash  Asia -0.282 | London -0.221 | Overlap -0.156 | NY -0.259
+   M1 BTCUSD     Asia -0.678 | London -0.681 | Overlap -0.501 | NY -0.619
+   M5 EURUSD     Asia -0.715 | London -0.409 | Overlap -0.325 | NY -0.742
+   M5 GBPUSD     Asia -0.676 | London -0.441 | Overlap -0.314 | NY -0.729
+   M5 USDJPY     Asia -0.344 | London -0.285 | Overlap -0.241 | NY -0.614
+   M5 GOLD       Asia -0.087 | London -0.085 | Overlap -0.076 | NY -0.102
+   M5 US500Cash  Asia -0.295 | London -0.188 | Overlap -0.082 | NY -0.192
+   M5 US100Cash  Asia -0.101 | London -0.127 | Overlap -0.071 | NY -0.127
+   M5 BTCUSD     Asia -0.349 | London -0.280 | Overlap -0.259 | NY -0.283
+
+== 3. EVERY INTRADAY STRATEGY FROM ROUNDS 21-24 (+ usual-exits set), SPLIT BY ENTRY SESSION (2016+)
+   1,536,611 trades, 309 rule x chart combinations
+   Per session (all rule x chart cells): share with a positive average, median result, number passing
+                cells  positive_pct  median_avgR  passing
+session                                                  
+Asia 19-03        280         4.286       -0.186        0
+London 03-08      273         3.297       -0.186        0
+Overlap 08-12     330        10.000       -0.136        0
+NY pm 12-17       267        10.112       -0.176        0
+Rollover 17-19    260         9.615       -0.237        0
+
+   PASS (t >= 3, most markets, both halves, exam 2025-26 positive): 0 of 1410 cells
+   Top 20 cells by luck score (search 2016-2024):
+        exits                                                       rule  tf        session  trades  avgR     t   mk  exam_n  exam_avg  PASS
+B usual exits 19 LIQUIDITY GRAB reversal (close back + break of grab can  H4   London 03-08      87 0.359 2.223 8/11      12    -0.283 False
+B usual exits    11 CANDLE doji (at 2-touch S/R; stop beyond -1 ATR, 2R)  H4     Asia 19-03      50 0.418 1.968 9/11       7     0.281 False
+B usual exits  29 NEXT PIVOT projection + SSL McGinley 200 + volume osc.  H4 Rollover 17-19     110 0.276 1.961 9/11      19    -0.102 False
+B usual exits 11 CANDLE momentum (at 2-touch S/R; stop beyond -1 ATR, 2R  H4 Rollover 17-19     122 0.219 1.627 6/11      19     0.091 False
+B usual exits              05b DEMA200 + SUPERTREND + Fib-Bollinger exit  H4    NY pm 12-17     539 0.096 1.534 8/11     131    -0.081 False
+B usual exits 11 CANDLE momentum (at 2-touch S/R; stop beyond -1 ATR, 2R M15    NY pm 12-17     195 0.161 1.530 7/11     263    -0.302 False
+A video exits                     07f EMA50/200 cross + all-green filter  H1 Rollover 17-19     179 0.489 1.507 7/11      42    -0.735 False
+A video exits                       10b same + EMA200 filter (video tip)  H4    NY pm 12-17     622 0.077 1.507 7/11     123    -0.164 False
+B usual exits 18a FIB 1040% (0.5-0.618 box, retest, limit 0.88, target t  H4    NY pm 12-17      57 0.288 1.462 8/11      12     0.472 False
+B usual exits 11 CANDLE momentum (at 2-touch S/R; stop beyond -1 ATR, 2R  H4   London 03-08     101 0.200 1.364 5/11      25    -0.178 False
+B usual exits               05a DEMA200 + SUPERTREND(12,3), exit on flip  H4    NY pm 12-17     542 0.083 1.341 7/11     129    -0.066 False
+B usual exits 11 CANDLE momentum (at 2-touch S/R; stop beyond -1 ATR, 2R  H4    NY pm 12-17     353 0.102 1.322 5/11      88    -0.257 False
+A video exits             07c SUPERTREND + all-green (FMUS-style) filter  H4   London 03-08     169 0.159 1.292 5/11      33     0.242 False
+B usual exits                                        18b same with 0.886  H4    NY pm 12-17      57 0.236 1.202 6/11      10     0.480 False
+A video exits 11 CANDLE marubozu (at 2-touch S/R; stop beyond -1 ATR, 2R  H4    NY pm 12-17     177 0.130 1.193 7/11      26     0.236 False
+B usual exits                                           5a FVG 6 FACTORS  H4     Asia 19-03      92 0.179 1.166 8/11      18    -0.011 False
+B usual exits 19 LIQUIDITY GRAB reversal (close back + break of grab can  H4  Overlap 08-12     131 0.140 1.098 7/11      25    -0.297 False
+A video exits                                        18b same with 0.886  H4    NY pm 12-17      83 0.329 1.032 6/11      17    -0.156 False
+A video exits             07c SUPERTREND + all-green (FMUS-style) filter  H1  Overlap 08-12    1265 0.036 1.021 5/11     286    -0.066 False
+A video exits                                   07d EMA50/200 cross base  H1 Rollover 17-19     244 0.242 0.973 7/11      57    -0.781 False
+
+== 4. PROVEN GOLD TREND BOT BY ENTRY SESSION (replay 2013-06+, real costs)
+                trades   avgR  totalR  win_pct
+sess                                          
+Asia 19-03        14.0  0.497   6.954   57.143
+London 03-08      70.0  0.175  12.223   45.714
+Overlap 08-12    105.0  0.453  47.577   57.143
+NY pm 12-17       42.0 -0.053  -2.230   38.095
+Rollover 17-19     NaN    NaN     NaN      NaN
+   all sessions: 231 trades, avg +0.279R, total +64.5R

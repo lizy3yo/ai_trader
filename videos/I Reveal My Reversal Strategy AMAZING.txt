@@ -1,0 +1,119 @@
+# I Reveal My Reversal Strategy AMAZING
+# duration 10.1 min
+
+[00:00] Reversals. One of the best ways to trade because you are sniping the exact point of where price
+[00:05] changes direction. Meaning if you trade the exact reversal point you are not only getting
+[00:10] insane risk to reward ratios but you're also making a shit ton of profit on top of it.
+[00:15] I found a perfect way to find reversals like this, like this, and like this.
+[00:25] It works for everything. Stocks, forex, crypto, it doesn't matter. And the even cooler thing,
+[00:30] it works on all time frames. That does sound awesome.
+[00:33] I'm gonna go over how to perform this strategy, what to look for specifically,
+[00:37] and I'm gonna go over some special little tricks to make it perform even better,
+[00:41] and I'm gonna even share some back test results for it. Let's not waste any time,
+[00:45] let's get straight to it.
+[00:48] So this strategy is price action based, and really it only has a couple steps. For the first step we
+[00:54] are looking for what's called a liquidity grab. A liquidity grab is simply when price breaks a
+[00:59] support or resistance and does a fake out and heads in the opposite direction. We want a liquidity
+[01:04] grab because it adds fuel to the reversal we are looking for. The reason being, think of it like
+[01:09] this. If we have a resistance right here and price breaks this resistance like this, a lot of
+[01:15] traders will enter along right at this point because they think the price is going to start
+[01:19] heading upwards because of this break. They'll enter along here and set their stop losses around
+[01:24] this area. Meaning if this is a liquidity grab and price fix this upwards movement, when price
+[01:29] reverses it's going to hit all of these trader's stop losses, making the price move downwards even
+[01:35] harder. So if we found this liquidity grab and entered a short, we would benefit from the strong
+[01:40] impulsive movement, making us some easy profits. Pretty simple. And the statistics even back this
+[01:45] up. These back test results are from Thomas Bojkowski, a famous trader. And look just how
+[01:50] interesting this is. So comparing if the first valley is above the second, so that being a liquidity grab
+[01:56] like we just talked about like this, compare that to if the first valley is below the second,
+[02:01] so something like this, you can clearly see the liquidity grab version performs way better. So out
+[02:07] of the 14,000 trades that he tested, the percentage gain for liquidity grabs performed way better than
+[02:14] a pattern that did something like this. So pretty interesting. So now we know why we are looking
+[02:19] for a liquidity grab. So that's step one is finding a liquidity grab. It can be either sell side
+[02:24] liquidity or buy side liquidity, whichever you prefer to trade. Once we find this liquidity grab,
+[02:29] we move to step two, which involves the entry. But wait, aren't you forgetting something?
+[02:34] Who the hell are you? Well, I'm Mr. Double your money, of course. Mr. Wait, what? How are you
+[02:40] doubling your money? It's simple. Have you heard of hankertrade? Hankertrade, which is the forex
+[02:45] broker I use, is running a special promotion where if you deposit money using the link in my description,
+[02:50] they will match it up to 25 grand. So if you deposit, say, $6,969 the first time you deposit,
+[02:58] they will match that and give you $6,969. And that's just one of the benefits of using them.
+[03:05] They have some of the lowest fees on the market. They have up to 500X leverage. They have extremely
+[03:10] low spreads, negative balance protection, and overall, just a really great broker if you need one
+[03:15] for forex. I cannot recommend them enough. So yeah, if you want to be like Mr. Double your money,
+[03:20] go to the link in my description and get that first time deposit bonus. Like seriously,
+[03:24] it's free money. Okay, let's go back to the most important part of the strategy,
+[03:27] which involves the entry. I demand entry. The entry is pretty simple. You are going to mark
+[03:33] your entry point at the candle that made the liquidity grab. For example, here we have a nice
+[03:38] little support. Price breaks the support with this candle right here. Our entry would be at the candle
+[03:44] that made the liquidity grab. So your long entry would be at this point right here, because this
+[03:50] candle made this liquidity grab. It's the same thing with shorts. You have a resistance. Price
+[03:55] breaks this resistance barely, does a liquidity grab. Your short entry would be at the bottom
+[04:00] of this candle that initiated this liquidity grab. So, right here. So going back to our
+[04:06] first example, this candle initiated this liquidity grab. So we set our entry point right here. Now,
+[04:12] what makes this strategy so successful is the risk to reward ratios are absolutely insane. Because
+[04:18] you were finding the exact bottom or top of the move, the profits are going to be really big and
+[04:23] the losses are going to be very small. So for this example, you would enter here, set your stop
+[04:29] loss right below the liquidity grab, and you're going to set your take profit at a recent high.
+[04:33] So like this. And just look at this risk to reward ratio. Even if this trade is a loss,
+[04:38] it's going to be a very small loss. And if it's a win, well, we're fucking rich. So in this example,
+[04:45] you can see price reversed exactly at this point and hit our huge take profit for a perfect trade.
+[04:51] Now I'm going to show you guys just how successful the strategy is. And then I'm going to give you
+[04:55] guys some tips to improve the strategy even more. Now, I know a lot of you guys are lazy.
+[05:00] That's exactly why I added this little strategy to my private indicator. This strategy performed
+[05:05] so well that I just had to add it. The indicator will automatically find everything for you. It'll
+[05:10] find the liquidity grab, mark the entry point, and will also tell you exactly when to enter.
+[05:15] It's basically spoon feeding you. It even color grades it depending on if it's a long or short
+[05:20] trade. It saves you a ton of time with the strategy so you don't have to look for the
+[05:23] liquidity grabs all day and basically does all the work for you. All you have to do is
+[05:27] basically follow the signal. If you're interested in checking out the indicator, you can go to
+[05:31] tradinglab.ai or I'll leave the link in the description. So in order to enable the strategy
+[05:36] on the indicator, you would go to the settings of the indicator by double clicking on any of the
+[05:40] signals and set show reversals to true. And just like that, it'll find all the liquidity
+[05:46] grabs and entries for you. So just look how good the strategy performs. Here the indicator marks
+[05:51] the liquidity grab for us. It starts to mark the entry point and the signal to enter. We enter
+[05:56] short trade since the indicator is red. Set our stop loss right above the liquidity grab and set
+[06:01] our take profit at a recent low. And look how this chart fell extremely hard after this signal.
+[06:07] Another example. Here the indicator automatically marks a bullish liquidity grab. We wait for the
+[06:12] entry signal. Once we get it, we enter, set our stop loss right below the liquidity grab,
+[06:17] set our take profit at this recent high all the way up here. And then there's this strong
+[06:22] impulsive move to the upside giving us a massive win. And we can really just keep repeating this.
+[06:27] Indicator marks bearish liquidity, entry signal, stop loss, take profit at a recent low,
+[06:32] strong impulsive move. Indicator marks bullish liquidity, entry signal, stop loss, take profit
+[06:38] at a recent high, strong impulsive move. Now of course this strategy isn't absolutely perfect.
+[06:43] And there are going to be times when it doesn't work. For example, here the indicator indicated
+[06:48] bullish liquidity. So we set our take profit and stop loss like usual, but the chart ended up not
+[06:53] going in our favor. Funny enough, right after it hit our stop loss, it skyrocketed. Classic.
+[06:57] But if we take a close look, look at how small this loss was. So sure we lost this trade,
+[07:03] but if we compare it to all of our winners with these huge massive wins, this loss is really
+[07:09] just a pebble. That's what makes this strategy so profitable. So as for improving the strategy
+[07:14] even more like I promised before, here's some interesting statistics from the back test results.
+[07:19] On the daily timeframe, peaks closer together than 10 days saw a slightly larger drop compared to
+[07:26] peaks farther apart. So if the liquidity grab and the entry candle were closer than 10
+[07:31] candles apart, the drop was a lot larger compared to the peaks farther apart. So the back test
+[07:37] results are saying peaks like this had a more impulsive drop than peaks like this. So that's
+[07:42] very interesting to note. So if you want optimal entries, you should look for liquidity grabs with
+[07:47] peaks closer together. Another way to improve this is by adding confluences like divergences.
+[07:53] To do this, simply go to MetaTrader, click insert, then indicators, scroll down to oscillators,
+[07:59] and click momentum. So here you can see the indicator gave us a long buy signal. But
+[08:05] something else to notice is that here the chart did a liquidity grab, so it's making lower lows.
+[08:11] But if we look at the momentum oscillator, it's making higher highs. So this is a divergence
+[08:16] and is also a very bullish signal. So we combine both the powers of the divergence and the bullish
+[08:22] liquidity grab, and it gives us a higher probability of working in our favor. And just like that,
+[08:28] we have an amazing trade. Then my final tip will also make this perform a lot better. So
+[08:34] this whole liquidity grab strategy works best if you're finding reversals at the bottoms or tops
+[08:39] of big moves. If you're trying to find liquidity grabs in the middle of moves while the chart is
+[08:44] going up or down like this, it doesn't work so good. So to find bottoms or tops moves, do this.
+[08:50] So here we are on the 15 minute time frame and we get a buy signal. So what we end up doing
+[08:55] is we then move to a one hour time frame and we see this buy signal happened exactly at a
+[09:01] support on a higher time frame. So we know there's a strong demand here on the higher time frame
+[09:07] and on top of that, we have a liquidity grab on a lower time frame, which is a great confluence.
+[09:12] We move back to the 15 minute time frame and do our normal stop loss and take profit. And it was
+[09:18] another beautiful trade. So just for a bad example, if we were on the 15 minute time frame
+[09:23] and got a signal like this and then moved to the higher time frame like the hour and the signal
+[09:28] happened here, we would not enter on this trade because the move is happening in the middle of
+[09:33] this range on a higher time frame. And like I said before, this strategy performs the best
+[09:38] if it's on the absolute top or bottom of the range. So if you pair all of these together,
+[09:43] the normal liquidity grab strategy, the 10 candle rule divergences and higher time frame
+[09:48] support and resistance, I'll tell you this strategy performs absolutely amazing.
+[09:54] Go try it out. Let me know what you guys think. If you're interested in the indicator,
+[09:58] I'll leave a link to it in the description. Thanks for watching and I'll see you guys
+[10:02] next time. Well, I'm Mr. W. Money, of course.

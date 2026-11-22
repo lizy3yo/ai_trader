@@ -1,0 +1,798 @@
+[r24] NZDUSD done (99562 rows)
+C:\Users\User\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\numpy\lib\_nanfunctions_impl.py:1214: RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+C:\Users\User\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\numpy\lib\_nanfunctions_impl.py:1214: RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+C:\Users\User\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\numpy\lib\_nanfunctions_impl.py:1214: RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+C:\Users\User\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\numpy\lib\_nanfunctions_impl.py:1214: RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+C:\Users\User\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\numpy\lib\_nanfunctions_impl.py:1214: RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+C:\Users\User\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\numpy\lib\_nanfunctions_impl.py:1214: RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+C:\Users\User\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\numpy\lib\_nanfunctions_impl.py:1214: RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+C:\Users\User\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\numpy\lib\_nanfunctions_impl.py:1214: RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+C:\Users\User\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\numpy\lib\_nanfunctions_impl.py:1214: RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+C:\Users\User\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\numpy\lib\_nanfunctions_impl.py:1214: RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+C:\Users\User\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\numpy\lib\_nanfunctions_impl.py:1214: RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+C:\Users\User\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\numpy\lib\_nanfunctions_impl.py:1214: RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+C:\Users\User\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\numpy\lib\_nanfunctions_impl.py:1214: RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+C:\Users\User\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\numpy\lib\_nanfunctions_impl.py:1214: RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+C:\Users\User\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\numpy\lib\_nanfunctions_impl.py:1214: RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+C:\Users\User\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\numpy\lib\_nanfunctions_impl.py:1214: RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+C:\Users\User\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\numpy\lib\_nanfunctions_impl.py:1214: RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+C:\Users\User\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\numpy\lib\_nanfunctions_impl.py:1214: RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+C:\Users\User\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\numpy\lib\_nanfunctions_impl.py:1214: RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+C:\Users\User\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\numpy\lib\_nanfunctions_impl.py:1214: RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+C:\Users\User\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\numpy\lib\_nanfunctions_impl.py:1214: RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+C:\Users\User\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\numpy\lib\_nanfunctions_impl.py:1214: RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+C:\Users\User\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\numpy\lib\_nanfunctions_impl.py:1214: RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+C:\Users\User\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\numpy\lib\_nanfunctions_impl.py:1214: RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+ROUND 24 - Trading Lab videos, exact rules (A = video exits, B = usual exits: 1.5 ATR stop, 2R, EMA200 direction).
+Real spread + swap, stop-first, exits at the next open after a close signal.
+
+== 01 CHART-DOES-THIS (3 shrinking drops + RSI div + EMA50/pivot/level break)  [M15]
+   A video exits:    87 trades  win  14%  avg -0.208R  t  -2.1  total    -18.1R  | 1st half -0.234 2nd half -0.183 | markets + 0/1
+   B usual exits:    62 trades  win   8%  avg -0.759R  t  -7.3  total    -47.1R  | 1st half -0.615 2nd half -0.903 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.172R | median spread 0.18R | median bars held 12 | 2022-11 -> 2026-11
+   best market (A): NZDUSD -0.208R on 87; worst: NZDUSD -0.208R
+
+== 01 CHART-DOES-THIS (3 shrinking drops + RSI div + EMA50/pivot/level break)  [H1]
+   A video exits:   119 trades  win  23%  avg -0.147R  t  -2.1  total    -17.5R  | 1st half -0.155 2nd half -0.139 | markets + 0/1
+   B usual exits:    55 trades  win  27%  avg -0.186R  t  -1.0  total    -10.2R  | 1st half +0.327 2nd half -0.680 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.104R | median spread 0.08R | median bars held 10 | 2010-10 -> 2026-10
+   best market (A): NZDUSD -0.147R on 119; worst: NZDUSD -0.147R
+
+== 01 CHART-DOES-THIS (3 shrinking drops + RSI div + EMA50/pivot/level break)  [H4]
+   A video exits:    61 trades  win  28%  avg -0.021R  t  -0.3  total     -1.3R  | 1st half -0.065 2nd half +0.022 | markets + 0/1
+   B usual exits:    22 trades  win  41%  avg +0.214R  t  +0.7  total     +4.7R  | 1st half -0.203 2nd half +0.631 | markets + 1/1
+   coin (random side, same entry/stop/exit bar): -0.023R | median spread 0.04R | median bars held 10 | 1999-11 -> 2025-10
+   best market (A): NZDUSD -0.021R on 61; worst: NZDUSD -0.021R
+
+== 01 CHART-DOES-THIS (3 shrinking drops + RSI div + EMA50/pivot/level break)  [D1]
+   A video exits:     7 trades  win  14%  avg -0.198R  t  -2.5  total     -1.4R  | 1st half -0.333 2nd half -0.096 | markets + 0/1
+   B usual exits: 2 trades
+   coin (random side, same entry/stop/exit bar): -0.066R | median spread 0.01R | median bars held 5 | 1999-11 -> 2019-10
+
+== 05a DEMA200 + SUPERTREND(12,3), exit on flip  [M15]
+   A video exits:  2174 trades  win  25%  avg -0.298R  t -12.8  total   -647.9R  | 1st half -0.326 2nd half -0.270 | markets + 0/1
+   B usual exits:  1441 trades  win  14%  avg -0.600R  t -21.6  total   -864.7R  | 1st half -0.601 2nd half -0.599 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.264R | median spread 0.21R | median bars held 23 | 2022-11 -> 2026-11
+   best market (A): NZDUSD -0.298R on 2174; worst: NZDUSD -0.298R
+
+== 05a DEMA200 + SUPERTREND(12,3), exit on flip  [H1]
+   A video exits:  1826 trades  win  33%  avg -0.094R  t  -3.0  total   -172.2R  | 1st half -0.112 2nd half -0.076 | markets + 0/1
+   B usual exits:  1211 trades  win  27%  avg -0.215R  t  -5.6  total   -260.7R  | 1st half -0.138 2nd half -0.292 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.109R | median spread 0.10R | median bars held 27 | 2010-10 -> 2026-11
+   best market (A): NZDUSD -0.094R on 1826; worst: NZDUSD -0.094R
+
+== 05a DEMA200 + SUPERTREND(12,3), exit on flip  [H4]
+   A video exits:   702 trades  win  34%  avg -0.037R  t  -0.7  total    -26.3R  | 1st half +0.063 2nd half -0.138 | markets + 0/1
+   B usual exits:   466 trades  win  32%  avg -0.048R  t  -0.7  total    -22.5R  | 1st half +0.032 2nd half -0.129 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.082R | median spread 0.05R | median bars held 29 | 2000-02 -> 2026-11
+   best market (A): NZDUSD -0.037R on 702; worst: NZDUSD -0.037R
+
+== 05b DEMA200 + SUPERTREND + Fib-Bollinger exit  [M15]
+   A video exits:  2252 trades  win  28%  avg -0.290R  t -13.5  total   -653.0R  | 1st half -0.307 2nd half -0.273 | markets + 0/1
+   B usual exits:  1469 trades  win  14%  avg -0.595R  t -21.6  total   -874.8R  | 1st half -0.605 2nd half -0.586 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.257R | median spread 0.21R | median bars held 19 | 2022-11 -> 2026-11
+   best market (A): NZDUSD -0.290R on 2252; worst: NZDUSD -0.290R
+
+== 05b DEMA200 + SUPERTREND + Fib-Bollinger exit  [H1]
+   A video exits:  1896 trades  win  34%  avg -0.112R  t  -4.3  total   -211.9R  | 1st half -0.122 2nd half -0.101 | markets + 0/1
+   B usual exits:  1244 trades  win  26%  avg -0.222R  t  -5.9  total   -276.3R  | 1st half -0.148 2nd half -0.296 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.120R | median spread 0.10R | median bars held 24 | 2010-10 -> 2026-11
+   best market (A): NZDUSD -0.112R on 1896; worst: NZDUSD -0.112R
+
+== 05b DEMA200 + SUPERTREND + Fib-Bollinger exit  [H4]
+   A video exits:   749 trades  win  35%  avg -0.048R  t  -1.0  total    -36.2R  | 1st half +0.020 2nd half -0.117 | markets + 0/1
+   B usual exits:   491 trades  win  33%  avg -0.025R  t  -0.4  total    -12.2R  | 1st half +0.017 2nd half -0.067 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.095R | median spread 0.05R | median bars held 25 | 2000-02 -> 2026-11
+   best market (A): NZDUSD -0.048R on 749; worst: NZDUSD -0.048R
+
+== 06 RSI SCALP (Chandelier 1/2.3 + RSI25>SMA150 + EMA200, 4 targets)  [M5]
+   A video exits:   733 trades  win  17%  avg -0.622R  t -17.8  total   -456.3R  | 1st half -0.575 2nd half -0.670 | markets + 0/1
+   B usual exits:   733 trades  win   3%  avg -0.918R  t -50.9  total   -673.2R  | 1st half -0.902 2nd half -0.935 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.584R | median spread 0.47R | median bars held 11 | 2025-07 -> 2026-11
+   best market (A): NZDUSD -0.622R on 733; worst: NZDUSD -0.622R
+
+== 06 RSI SCALP (Chandelier 1/2.3 + RSI25>SMA150 + EMA200, 4 targets)  [M15]
+   A video exits:   644 trades  win  25%  avg -0.395R  t  -9.2  total   -254.1R  | 1st half -0.353 2nd half -0.436 | markets + 0/1
+   B usual exits:   644 trades  win  15%  avg -0.592R  t -13.5  total   -381.0R  | 1st half -0.606 2nd half -0.577 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.300R | median spread 0.25R | median bars held 20 | 2022-11 -> 2026-11
+   best market (A): NZDUSD -0.395R on 644; worst: NZDUSD -0.395R
+
+== 06 RSI SCALP (Chandelier 1/2.3 + RSI25>SMA150 + EMA200, 4 targets)  [H1]
+   A video exits:   634 trades  win  35%  avg -0.138R  t  -3.0  total    -87.4R  | 1st half -0.131 2nd half -0.144 | markets + 0/1
+   B usual exits:   634 trades  win  29%  avg -0.161R  t  -3.0  total   -102.1R  | 1st half -0.130 2nd half -0.192 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.203R | median spread 0.12R | median bars held 29 | 2010-10 -> 2026-11
+   best market (A): NZDUSD -0.138R on 634; worst: NZDUSD -0.138R
+
+== 07a SUPERTREND(10,3) base  [M15]
+   A video exits:  1650 trades  win  26%  avg -0.300R  t -12.5  total   -495.7R  | 1st half -0.342 2nd half -0.259 | markets + 0/1
+   B usual exits:  1116 trades  win  14%  avg -0.596R  t -18.8  total   -664.7R  | 1st half -0.587 2nd half -0.604 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.228R | median spread 0.20R | median bars held 25 | 2022-11 -> 2026-11
+   best market (A): NZDUSD -0.300R on 1650; worst: NZDUSD -0.300R
+
+== 07a SUPERTREND(10,3) base  [H1]
+   A video exits:  1399 trades  win  34%  avg -0.105R  t  -3.5  total   -146.4R  | 1st half -0.062 2nd half -0.147 | markets + 0/1
+   B usual exits:   962 trades  win  28%  avg -0.175R  t  -4.0  total   -168.2R  | 1st half -0.088 2nd half -0.262 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.109R | median spread 0.09R | median bars held 29 | 2010-10 -> 2026-11
+   best market (A): NZDUSD -0.105R on 1399; worst: NZDUSD -0.105R
+
+== 07a SUPERTREND(10,3) base  [H4]
+   A video exits:   528 trades  win  35%  avg -0.021R  t  -0.4  total    -11.0R  | 1st half +0.093 2nd half -0.134 | markets + 0/1
+   B usual exits:   355 trades  win  31%  avg -0.084R  t  -1.1  total    -29.7R  | 1st half -0.006 2nd half -0.160 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.071R | median spread 0.04R | median bars held 31 | 1999-02 -> 2026-11
+   best market (A): NZDUSD -0.021R on 528; worst: NZDUSD -0.021R
+
+== 07a SUPERTREND(10,3) base  [D1]
+   A video exits:    94 trades  win  35%  avg +0.016R  t  +0.1  total     +1.5R  | 1st half +0.186 2nd half -0.155 | markets + 1/1
+   B usual exits:    66 trades  win  38%  avg +0.084R  t  +0.5  total     +5.5R  | 1st half +0.055 2nd half +0.112 | markets + 1/1
+   coin (random side, same entry/stop/exit bar): -0.066R | median spread 0.02R | median bars held 36 | 1999-02 -> 2026-07
+   best market (A): NZDUSD +0.016R on 94; worst: NZDUSD +0.016R
+
+== 07b SUPERTREND + Donchian ribbon filter  [M15]
+   A video exits:  1168 trades  win  25%  avg -0.313R  t -11.2  total   -365.7R  | 1st half -0.342 2nd half -0.284 | markets + 0/1
+   B usual exits:   782 trades  win  14%  avg -0.610R  t -16.3  total   -476.9R  | 1st half -0.618 2nd half -0.602 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.241R | median spread 0.20R | median bars held 24 | 2022-11 -> 2026-11
+   best market (A): NZDUSD -0.313R on 1168; worst: NZDUSD -0.313R
+
+== 07b SUPERTREND + Donchian ribbon filter  [H1]
+   A video exits:  1057 trades  win  33%  avg -0.115R  t  -3.3  total   -121.1R  | 1st half -0.142 2nd half -0.087 | markets + 0/1
+   B usual exits:   690 trades  win  26%  avg -0.230R  t  -4.5  total   -158.8R  | 1st half -0.117 2nd half -0.343 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.098R | median spread 0.09R | median bars held 27 | 2010-10 -> 2026-11
+   best market (A): NZDUSD -0.115R on 1057; worst: NZDUSD -0.115R
+
+== 07b SUPERTREND + Donchian ribbon filter  [H4]
+   A video exits:   371 trades  win  36%  avg -0.002R  t  -0.0  total     -0.7R  | 1st half +0.060 2nd half -0.063 | markets + 0/1
+   B usual exits:   259 trades  win  34%  avg -0.004R  t  -0.0  total     -1.0R  | 1st half -0.001 2nd half -0.007 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.075R | median spread 0.04R | median bars held 31 | 1999-02 -> 2026-11
+   best market (A): NZDUSD -0.002R on 371; worst: NZDUSD -0.002R
+
+== 07b SUPERTREND + Donchian ribbon filter  [D1]
+   A video exits:    68 trades  win  41%  avg +0.272R  t  +1.6  total    +18.5R  | 1st half +0.565 2nd half -0.021 | markets + 1/1
+   B usual exits:    54 trades  win  39%  avg +0.135R  t  +0.7  total     +7.3R  | 1st half +0.181 2nd half +0.088 | markets + 1/1
+   coin (random side, same entry/stop/exit bar): +0.025R | median spread 0.02R | median bars held 40 | 1999-02 -> 2026-09
+   best market (A): NZDUSD +0.272R on 68; worst: NZDUSD +0.272R
+
+== 07c SUPERTREND + all-green (FMUS-style) filter  [M15]
+   A video exits:   718 trades  win  25%  avg -0.300R  t  -8.1  total   -215.8R  | 1st half -0.279 2nd half -0.322 | markets + 0/1
+   B usual exits:   703 trades  win  16%  avg -0.544R  t -13.2  total   -382.6R  | 1st half -0.512 2nd half -0.576 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.225R | median spread 0.20R | median bars held 23 | 2022-11 -> 2026-11
+   best market (A): NZDUSD -0.300R on 718; worst: NZDUSD -0.300R
+
+== 07c SUPERTREND + all-green (FMUS-style) filter  [H1]
+   A video exits:   641 trades  win  33%  avg -0.104R  t  -2.2  total    -67.0R  | 1st half -0.062 2nd half -0.147 | markets + 0/1
+   B usual exits:   635 trades  win  27%  avg -0.216R  t  -4.1  total   -137.1R  | 1st half -0.110 2nd half -0.321 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.105R | median spread 0.10R | median bars held 30 | 2010-10 -> 2026-11
+   best market (A): NZDUSD -0.104R on 641; worst: NZDUSD -0.104R
+
+== 07c SUPERTREND + all-green (FMUS-style) filter  [H4]
+   A video exits:   251 trades  win  34%  avg -0.063R  t  -0.9  total    -15.8R  | 1st half -0.057 2nd half -0.069 | markets + 0/1
+   B usual exits:   249 trades  win  29%  avg -0.145R  t  -1.7  total    -36.1R  | 1st half -0.083 2nd half -0.207 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.087R | median spread 0.04R | median bars held 31 | 1999-10 -> 2026-11
+   best market (A): NZDUSD -0.063R on 251; worst: NZDUSD -0.063R
+
+== 07c SUPERTREND + all-green (FMUS-style) filter  [D1]
+   A video exits:    40 trades  win  42%  avg +0.442R  t  +1.9  total    +17.7R  | 1st half +0.863 2nd half +0.021 | markets + 1/1
+   B usual exits:    40 trades  win  45%  avg +0.312R  t  +1.3  total    +12.5R  | 1st half +0.297 2nd half +0.327 | markets + 1/1
+   coin (random side, same entry/stop/exit bar): +0.055R | median spread 0.02R | median bars held 38 | 1999-10 -> 2026-06
+   best market (A): NZDUSD +0.442R on 40; worst: NZDUSD +0.442R
+
+== 07d EMA50/200 cross base  [H1]
+   A video exits:   528 trades  win  12%  avg -0.344R  t  -3.3  total   -181.4R  | 1st half -0.338 2nd half -0.350 | markets + 0/1
+   B usual exits:   528 trades  win  29%  avg -0.150R  t  -2.5  total    -79.4R  | 1st half -0.102 2nd half -0.199 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.294R | median spread 0.19R | median bars held 12 | 2010-10 -> 2026-10
+   best market (A): NZDUSD -0.344R on 528; worst: NZDUSD -0.344R
+
+== 07d EMA50/200 cross base  [H4]
+   A video exits:   231 trades  win  13%  avg +0.071R  t  +0.3  total    +16.4R  | 1st half +0.008 2nd half +0.134 | markets + 1/1
+   B usual exits:   231 trades  win  34%  avg +0.010R  t  +0.1  total     +2.4R  | 1st half -0.127 2nd half +0.146 | markets + 1/1
+   coin (random side, same entry/stop/exit bar): -0.056R | median spread 0.10R | median bars held 16 | 2000-03 -> 2026-09
+   best market (A): NZDUSD +0.071R on 231; worst: NZDUSD +0.071R
+
+== 07d EMA50/200 cross base  [D1]
+   A video exits:    52 trades  win  13%  avg +0.244R  t  +0.3  total    +12.7R  | 1st half +1.225 2nd half -0.737 | markets + 1/1
+   B usual exits:    52 trades  win  25%  avg -0.292R  t  -1.6  total    -15.2R  | 1st half -0.240 2nd half -0.345 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): +0.113R | median spread 0.04R | median bars held 11 | 2001-08 -> 2026-09
+   best market (A): NZDUSD +0.244R on 52; worst: NZDUSD +0.244R
+
+== 07e EMA50/200 cross + Donchian ribbon filter  [H1]
+   A video exits:   485 trades  win  12%  avg -0.351R  t  -3.2  total   -170.3R  | 1st half -0.306 2nd half -0.396 | markets + 0/1
+   B usual exits:   485 trades  win  28%  avg -0.167R  t  -2.7  total    -81.1R  | 1st half -0.106 2nd half -0.228 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.290R | median spread 0.19R | median bars held 12 | 2010-10 -> 2026-10
+   best market (A): NZDUSD -0.351R on 485; worst: NZDUSD -0.351R
+
+== 07e EMA50/200 cross + Donchian ribbon filter  [H4]
+   A video exits:   194 trades  win  13%  avg -0.034R  t  -0.1  total     -6.6R  | 1st half -0.124 2nd half +0.056 | markets + 0/1
+   B usual exits:   194 trades  win  32%  avg -0.057R  t  -0.6  total    -11.0R  | 1st half -0.239 2nd half +0.126 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.095R | median spread 0.10R | median bars held 14 | 2000-03 -> 2026-09
+   best market (A): NZDUSD -0.034R on 194; worst: NZDUSD -0.034R
+
+== 07e EMA50/200 cross + Donchian ribbon filter  [D1]
+   A video exits:    45 trades  win  13%  avg +0.306R  t  +0.4  total    +13.8R  | 1st half +1.340 2nd half -0.682 | markets + 1/1
+   B usual exits:    45 trades  win  27%  avg -0.236R  t  -1.2  total    -10.6R  | 1st half -0.228 2nd half -0.245 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): +0.159R | median spread 0.04R | median bars held 10 | 2001-08 -> 2026-09
+   best market (A): NZDUSD +0.306R on 45; worst: NZDUSD +0.306R
+
+== 07f EMA50/200 cross + all-green filter  [H1]
+   A video exits:   378 trades  win  13%  avg -0.344R  t  -3.1  total   -130.1R  | 1st half -0.378 2nd half -0.310 | markets + 0/1
+   B usual exits:   378 trades  win  30%  avg -0.127R  t  -1.8  total    -47.9R  | 1st half -0.061 2nd half -0.193 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.269R | median spread 0.19R | median bars held 14 | 2010-10 -> 2026-10
+   best market (A): NZDUSD -0.344R on 378; worst: NZDUSD -0.344R
+
+== 07f EMA50/200 cross + all-green filter  [H4]
+   A video exits:   146 trades  win  12%  avg -0.117R  t  -0.5  total    -17.0R  | 1st half -0.403 2nd half +0.170 | markets + 0/1
+   B usual exits:   146 trades  win  32%  avg -0.052R  t  -0.5  total     -7.6R  | 1st half -0.194 2nd half +0.090 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.150R | median spread 0.09R | median bars held 15 | 2000-03 -> 2026-09
+   best market (A): NZDUSD -0.117R on 146; worst: NZDUSD -0.117R
+
+== 07f EMA50/200 cross + all-green filter  [D1]
+   A video exits:    27 trades  win   7%  avg +0.820R  t  +0.6  total    +22.2R  | 1st half +2.792 2nd half -1.011 | markets + 1/1
+   B usual exits:    27 trades  win  15%  avg -0.565R  t  -2.7  total    -15.2R  | 1st half -0.548 2nd half -0.580 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): +0.560R | median spread 0.04R | median bars held 5 | 2001-08 -> 2026-08
+   best market (A): NZDUSD +0.820R on 27; worst: NZDUSD +0.820R
+
+== 09 FIB GUIDE (respected level + confirmation, half at 0%, rest 161.8%)  [M15]
+   A video exits:  2700 trades  win  32%  avg -0.477R  t -28.4  total  -1286.7R  | 1st half -0.459 2nd half -0.494 | markets + 0/1
+   B usual exits:  1763 trades  win  15%  avg -0.563R  t -21.6  total   -992.3R  | 1st half -0.564 2nd half -0.561 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.463R | median spread 0.39R | median bars held 5 | 2022-11 -> 2026-11
+   best market (A): NZDUSD -0.477R on 2700; worst: NZDUSD -0.477R
+
+== 09 FIB GUIDE (respected level + confirmation, half at 0%, rest 161.8%)  [H1]
+   A video exits:  2997 trades  win  43%  avg -0.260R  t -14.3  total   -779.9R  | 1st half -0.263 2nd half -0.257 | markets + 0/1
+   B usual exits:  1984 trades  win  24%  avg -0.299R  t -10.4  total   -593.7R  | 1st half -0.268 2nd half -0.331 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.231R | median spread 0.19R | median bars held 6 | 2010-10 -> 2026-11
+   best market (A): NZDUSD -0.260R on 2997; worst: NZDUSD -0.260R
+
+== 09 FIB GUIDE (respected level + confirmation, half at 0%, rest 161.8%)  [H4]
+   A video exits:  1206 trades  win  49%  avg -0.102R  t  -3.3  total   -122.5R  | 1st half -0.122 2nd half -0.081 | markets + 0/1
+   B usual exits:   804 trades  win  31%  avg -0.075R  t  -1.5  total    -60.4R  | 1st half -0.038 2nd half -0.112 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.109R | median spread 0.09R | median bars held 6 | 1999-02 -> 2026-11
+   best market (A): NZDUSD -0.102R on 1206; worst: NZDUSD -0.102R
+
+== 09 FIB GUIDE (respected level + confirmation, half at 0%, rest 161.8%)  [D1]
+   A video exits:   181 trades  win  55%  avg -0.030R  t  -0.4  total     -5.5R  | 1st half +0.064 2nd half -0.124 | markets + 0/1
+   B usual exits:   117 trades  win  32%  avg -0.062R  t  -0.5  total     -7.2R  | 1st half +0.252 2nd half -0.370 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.110R | median spread 0.04R | median bars held 7 | 1999-02 -> 2026-10
+   best market (A): NZDUSD -0.030R on 181; worst: NZDUSD -0.030R
+
+== 10a SSL(20) + CMF + volatility osc., exit opposite SSL  [M15]
+   A video exits:  1730 trades  win  24%  avg -0.318R  t -13.1  total   -550.4R  | 1st half -0.300 2nd half -0.337 | markets + 0/1
+   B usual exits:  1064 trades  win  16%  avg -0.533R  t -15.8  total   -566.7R  | 1st half -0.555 2nd half -0.510 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.305R | median spread 0.26R | median bars held 12 | 2022-11 -> 2026-11
+   best market (A): NZDUSD -0.318R on 1730; worst: NZDUSD -0.318R
+
+== 10a SSL(20) + CMF + volatility osc., exit opposite SSL  [H1]
+   A video exits:  1568 trades  win  30%  avg -0.125R  t  -4.5  total   -196.3R  | 1st half -0.075 2nd half -0.176 | markets + 0/1
+   B usual exits:   927 trades  win  28%  avg -0.186R  t  -4.2  total   -172.3R  | 1st half -0.139 2nd half -0.232 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.147R | median spread 0.13R | median bars held 16 | 2010-10 -> 2026-11
+   best market (A): NZDUSD -0.125R on 1568; worst: NZDUSD -0.125R
+
+== 10a SSL(20) + CMF + volatility osc., exit opposite SSL  [H4]
+   A video exits:   661 trades  win  30%  avg -0.123R  t  -3.0  total    -81.1R  | 1st half -0.173 2nd half -0.073 | markets + 0/1
+   B usual exits:   389 trades  win  35%  avg +0.025R  t  +0.3  total     +9.8R  | 1st half +0.064 2nd half -0.014 | markets + 1/1
+   coin (random side, same entry/stop/exit bar): -0.095R | median spread 0.06R | median bars held 15 | 1999-11 -> 2026-11
+   best market (A): NZDUSD -0.123R on 661; worst: NZDUSD -0.123R
+
+== 10b same + EMA200 filter (video tip)  [M15]
+   A video exits:  1167 trades  win  25%  avg -0.290R  t  -9.0  total   -338.7R  | 1st half -0.286 2nd half -0.295 | markets + 0/1
+   B usual exits:  1167 trades  win  16%  avg -0.538R  t -16.8  total   -627.6R  | 1st half -0.548 2nd half -0.528 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.291R | median spread 0.26R | median bars held 11 | 2022-11 -> 2026-11
+   best market (A): NZDUSD -0.290R on 1167; worst: NZDUSD -0.290R
+
+== 10b same + EMA200 filter (video tip)  [H1]
+   A video exits:  1057 trades  win  31%  avg -0.119R  t  -3.4  total   -125.7R  | 1st half -0.033 2nd half -0.204 | markets + 0/1
+   B usual exits:  1057 trades  win  28%  avg -0.178R  t  -4.3  total   -188.1R  | 1st half -0.087 2nd half -0.269 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.143R | median spread 0.13R | median bars held 16 | 2010-10 -> 2026-11
+   best market (A): NZDUSD -0.119R on 1057; worst: NZDUSD -0.119R
+
+== 10b same + EMA200 filter (video tip)  [H4]
+   A video exits:   444 trades  win  31%  avg -0.101R  t  -2.2  total    -45.0R  | 1st half -0.127 2nd half -0.076 | markets + 0/1
+   B usual exits:   444 trades  win  34%  avg +0.004R  t  +0.1  total     +1.8R  | 1st half +0.050 2nd half -0.042 | markets + 1/1
+   coin (random side, same entry/stop/exit bar): -0.107R | median spread 0.06R | median bars held 16 | 2000-01 -> 2026-11
+   best market (A): NZDUSD -0.101R on 444; worst: NZDUSD -0.101R
+
+== 11 CANDLE doji (at 2-touch S/R; stop beyond -1 ATR, 2R)  [M15]
+   A video exits:   255 trades  win  26%  avg -0.238R  t  -2.9  total    -60.6R  | 1st half -0.183 2nd half -0.292 | markets + 0/1
+   B usual exits:   101 trades  win  17%  avg -0.503R  t  -4.5  total    -50.8R  | 1st half -0.471 2nd half -0.533 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.289R | median spread 0.27R | median bars held 20 | 2022-11 -> 2026-11
+   best market (A): NZDUSD -0.238R on 255; worst: NZDUSD -0.238R
+
+== 11 CANDLE doji (at 2-touch S/R; stop beyond -1 ATR, 2R)  [H1]
+   A video exits:   269 trades  win  30%  avg -0.123R  t  -1.5  total    -33.1R  | 1st half -0.071 2nd half -0.175 | markets + 0/1
+   B usual exits:   108 trades  win  23%  avg -0.325R  t  -2.6  total    -35.1R  | 1st half -0.178 2nd half -0.473 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.149R | median spread 0.14R | median bars held 15 | 2010-11 -> 2026-10
+   best market (A): NZDUSD -0.123R on 269; worst: NZDUSD -0.123R
+
+== 11 CANDLE doji (at 2-touch S/R; stop beyond -1 ATR, 2R)  [H4]
+   A video exits:   131 trades  win  29%  avg -0.156R  t  -1.3  total    -20.4R  | 1st half -0.153 2nd half -0.159 | markets + 0/1
+   B usual exits:    48 trades  win  29%  avg -0.136R  t  -0.7  total     -6.5R  | 1st half -0.136 2nd half -0.136 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.157R | median spread 0.07R | median bars held 18 | 2000-03 -> 2026-06
+   best market (A): NZDUSD -0.156R on 131; worst: NZDUSD -0.156R
+
+== 11 CANDLE doji (at 2-touch S/R; stop beyond -1 ATR, 2R)  [D1]
+   A video exits:    14 trades  win  21%  avg -0.371R  t  -1.1  total     -5.2R  | 1st half -0.593 2nd half -0.150 | markets + 0/1
+   B usual exits:     9 trades  win  33%  avg -0.005R  t  -0.0  total     -0.0R  | 1st half +0.487 2nd half -0.398 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.274R | median spread 0.03R | median bars held 16 | 2004-03 -> 2025-12
+
+== 11 CANDLE engulfing (at 2-touch S/R; stop beyond -1 ATR, 2R)  [M15]
+   A video exits:   909 trades  win  22%  avg -0.353R  t  -8.4  total   -321.3R  | 1st half -0.297 2nd half -0.409 | markets + 0/1
+   B usual exits:   433 trades  win  16%  avg -0.547R  t -10.0  total   -236.9R  | 1st half -0.467 2nd half -0.627 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.351R | median spread 0.33R | median bars held 11 | 2022-11 -> 2026-11
+   best market (A): NZDUSD -0.353R on 909; worst: NZDUSD -0.353R
+
+== 11 CANDLE engulfing (at 2-touch S/R; stop beyond -1 ATR, 2R)  [H1]
+   A video exits:  1026 trades  win  27%  avg -0.193R  t  -4.6  total   -198.4R  | 1st half -0.171 2nd half -0.216 | markets + 0/1
+   B usual exits:   437 trades  win  29%  avg -0.150R  t  -2.3  total    -65.6R  | 1st half -0.101 2nd half -0.199 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.186R | median spread 0.16R | median bars held 13 | 2010-10 -> 2026-11
+   best market (A): NZDUSD -0.193R on 1026; worst: NZDUSD -0.193R
+
+== 11 CANDLE engulfing (at 2-touch S/R; stop beyond -1 ATR, 2R)  [H4]
+   A video exits:   413 trades  win  29%  avg -0.154R  t  -2.3  total    -63.5R  | 1st half -0.217 2nd half -0.091 | markets + 0/1
+   B usual exits:   167 trades  win  32%  avg -0.049R  t  -0.5  total     -8.3R  | 1st half +0.102 2nd half -0.200 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.167R | median spread 0.08R | median bars held 14 | 2000-01 -> 2026-10
+   best market (A): NZDUSD -0.154R on 413; worst: NZDUSD -0.154R
+
+== 11 CANDLE engulfing (at 2-touch S/R; stop beyond -1 ATR, 2R)  [D1]
+   A video exits:    59 trades  win  41%  avg +0.152R  t  +0.8  total     +9.0R  | 1st half -0.030 2nd half +0.328 | markets + 1/1
+   B usual exits:    31 trades  win  45%  avg +0.293R  t  +1.1  total     +9.1R  | 1st half +0.539 2nd half +0.063 | markets + 1/1
+   coin (random side, same entry/stop/exit bar): -0.068R | median spread 0.03R | median bars held 22 | 2000-05 -> 2026-10
+   best market (A): NZDUSD +0.152R on 59; worst: NZDUSD +0.152R
+
+== 11 CANDLE hammer (at 2-touch S/R; stop beyond -1 ATR, 2R)  [M15]
+   A video exits:  1129 trades  win  19%  avg -0.460R  t -13.0  total   -519.1R  | 1st half -0.462 2nd half -0.458 | markets + 0/1
+   B usual exits:   446 trades  win  15%  avg -0.560R  t -10.8  total   -249.8R  | 1st half -0.499 2nd half -0.621 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.450R | median spread 0.38R | median bars held 7 | 2022-11 -> 2026-11
+   best market (A): NZDUSD -0.460R on 1129; worst: NZDUSD -0.460R
+
+== 11 CANDLE hammer (at 2-touch S/R; stop beyond -1 ATR, 2R)  [H1]
+   A video exits:  1147 trades  win  25%  avg -0.251R  t  -6.5  total   -287.5R  | 1st half -0.212 2nd half -0.289 | markets + 0/1
+   B usual exits:   456 trades  win  24%  avg -0.290R  t  -4.8  total   -132.2R  | 1st half -0.229 2nd half -0.351 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.224R | median spread 0.19R | median bars held 8 | 2010-10 -> 2026-11
+   best market (A): NZDUSD -0.251R on 1147; worst: NZDUSD -0.251R
+
+== 11 CANDLE hammer (at 2-touch S/R; stop beyond -1 ATR, 2R)  [H4]
+   A video exits:   512 trades  win  31%  avg -0.084R  t  -1.4  total    -43.2R  | 1st half -0.102 2nd half -0.066 | markets + 0/1
+   B usual exits:   189 trades  win  31%  avg -0.094R  t  -0.9  total    -17.7R  | 1st half -0.150 2nd half -0.038 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.120R | median spread 0.09R | median bars held 8 | 2000-01 -> 2026-10
+   best market (A): NZDUSD -0.084R on 512; worst: NZDUSD -0.084R
+
+== 11 CANDLE hammer (at 2-touch S/R; stop beyond -1 ATR, 2R)  [D1]
+   A video exits:    81 trades  win  35%  avg +0.011R  t  +0.1  total     +0.9R  | 1st half +0.232 2nd half -0.204 | markets + 1/1
+   B usual exits:    30 trades  win  30%  avg -0.125R  t  -0.5  total     -3.8R  | 1st half -0.038 2nd half -0.212 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.073R | median spread 0.04R | median bars held 9 | 2001-04 -> 2026-08
+   best market (A): NZDUSD +0.011R on 81; worst: NZDUSD +0.011R
+
+== 11 CANDLE marubozu (at 2-touch S/R; stop beyond -1 ATR, 2R)  [M15]
+   A video exits:   845 trades  win  21%  avg -0.373R  t  -8.8  total   -315.3R  | 1st half -0.366 2nd half -0.381 | markets + 0/1
+   B usual exits:   527 trades  win  14%  avg -0.601R  t -13.3  total   -316.6R  | 1st half -0.616 2nd half -0.586 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.325R | median spread 0.28R | median bars held 17 | 2022-11 -> 2026-11
+   best market (A): NZDUSD -0.373R on 845; worst: NZDUSD -0.373R
+
+== 11 CANDLE marubozu (at 2-touch S/R; stop beyond -1 ATR, 2R)  [H1]
+   A video exits:   571 trades  win  29%  avg -0.157R  t  -2.8  total    -89.6R  | 1st half -0.075 2nd half -0.239 | markets + 0/1
+   B usual exits:   362 trades  win  26%  avg -0.239R  t  -3.5  total    -86.6R  | 1st half -0.280 2nd half -0.198 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.124R | median spread 0.13R | median bars held 17 | 2010-10 -> 2026-11
+   best market (A): NZDUSD -0.157R on 571; worst: NZDUSD -0.157R
+
+== 11 CANDLE marubozu (at 2-touch S/R; stop beyond -1 ATR, 2R)  [H4]
+   A video exits:   145 trades  win  28%  avg -0.198R  t  -1.8  total    -28.7R  | 1st half -0.192 2nd half -0.203 | markets + 0/1
+   B usual exits:   100 trades  win  31%  avg -0.096R  t  -0.7  total     -9.6R  | 1st half +0.170 2nd half -0.361 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.092R | median spread 0.06R | median bars held 22 | 2000-02 -> 2026-11
+   best market (A): NZDUSD -0.198R on 145; worst: NZDUSD -0.198R
+
+== 11 CANDLE marubozu (at 2-touch S/R; stop beyond -1 ATR, 2R)  [D1]
+   A video exits:    25 trades  win  28%  avg -0.192R  t  -0.7  total     -4.8R  | 1st half -0.545 2nd half +0.134 | markets + 0/1
+   B usual exits:    16 trades  win  38%  avg +0.098R  t  +0.3  total     +1.6R  | 1st half +0.454 2nd half -0.259 | markets + 1/1
+   coin (random side, same entry/stop/exit bar): -0.212R | median spread 0.03R | median bars held 23 | 2000-08 -> 2026-03
+   best market (A): NZDUSD -0.192R on 25; worst: NZDUSD -0.192R
+
+== 11 CANDLE momentum (at 2-touch S/R; stop beyond -1 ATR, 2R)  [M15]
+   A video exits:   742 trades  win  23%  avg -0.311R  t  -6.7  total   -230.6R  | 1st half -0.259 2nd half -0.362 | markets + 0/1
+   B usual exits:   509 trades  win  16%  avg -0.522R  t -10.6  total   -265.7R  | 1st half -0.490 2nd half -0.554 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.246R | median spread 0.23R | median bars held 24 | 2022-11 -> 2026-11
+   best market (A): NZDUSD -0.311R on 742; worst: NZDUSD -0.311R
+
+== 11 CANDLE momentum (at 2-touch S/R; stop beyond -1 ATR, 2R)  [H1]
+   A video exits:   808 trades  win  29%  avg -0.164R  t  -3.4  total   -132.4R  | 1st half -0.193 2nd half -0.135 | markets + 0/1
+   B usual exits:   554 trades  win  28%  avg -0.166R  t  -2.9  total    -92.0R  | 1st half -0.101 2nd half -0.231 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.122R | median spread 0.10R | median bars held 32 | 2010-10 -> 2026-10
+   best market (A): NZDUSD -0.164R on 808; worst: NZDUSD -0.164R
+
+== 11 CANDLE momentum (at 2-touch S/R; stop beyond -1 ATR, 2R)  [H4]
+   A video exits:   321 trades  win  26%  avg -0.242R  t  -3.3  total    -77.7R  | 1st half -0.177 2nd half -0.306 | markets + 0/1
+   B usual exits:   194 trades  win  33%  avg -0.026R  t  -0.3  total     -5.0R  | 1st half +0.036 2nd half -0.087 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.134R | median spread 0.05R | median bars held 31 | 2000-01 -> 2026-10
+   best market (A): NZDUSD -0.242R on 321; worst: NZDUSD -0.242R
+
+== 11 CANDLE momentum (at 2-touch S/R; stop beyond -1 ATR, 2R)  [D1]
+   A video exits:    41 trades  win  34%  avg -0.039R  t  -0.2  total     -1.6R  | 1st half +0.170 2nd half -0.238 | markets + 0/1
+   B usual exits:    25 trades  win  40%  avg +0.161R  t  +0.5  total     +4.0R  | 1st half +0.701 2nd half -0.337 | markets + 1/1
+   coin (random side, same entry/stop/exit bar): -0.115R | median spread 0.02R | median bars held 20 | 2000-03 -> 2026-08
+   best market (A): NZDUSD -0.039R on 41; worst: NZDUSD -0.039R
+
+== 11 CANDLE multi_wick (at 2-touch S/R; stop beyond -1 ATR, 2R)  [M15]
+   A video exits:   610 trades  win  18%  avg -0.469R  t  -9.9  total   -286.1R  | 1st half -0.469 2nd half -0.469 | markets + 0/1
+   B usual exits:   221 trades  win  14%  avg -0.595R  t  -8.4  total   -131.4R  | 1st half -0.574 2nd half -0.615 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.429R | median spread 0.37R | median bars held 8 | 2022-11 -> 2026-11
+   best market (A): NZDUSD -0.469R on 610; worst: NZDUSD -0.469R
+
+== 11 CANDLE multi_wick (at 2-touch S/R; stop beyond -1 ATR, 2R)  [H1]
+   A video exits:   678 trades  win  28%  avg -0.163R  t  -3.1  total   -110.6R  | 1st half -0.108 2nd half -0.219 | markets + 0/1
+   B usual exits:   245 trades  win  26%  avg -0.236R  t  -2.8  total    -57.9R  | 1st half -0.223 2nd half -0.249 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.174R | median spread 0.18R | median bars held 10 | 2010-10 -> 2026-11
+   best market (A): NZDUSD -0.163R on 678; worst: NZDUSD -0.163R
+
+== 11 CANDLE multi_wick (at 2-touch S/R; stop beyond -1 ATR, 2R)  [H4]
+   A video exits:   367 trades  win  28%  avg -0.184R  t  -2.6  total    -67.7R  | 1st half -0.135 2nd half -0.234 | markets + 0/1
+   B usual exits:   141 trades  win  23%  avg -0.313R  t  -2.9  total    -44.2R  | 1st half -0.366 2nd half -0.261 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.210R | median spread 0.08R | median bars held 12 | 2000-01 -> 2026-11
+   best market (A): NZDUSD -0.184R on 367; worst: NZDUSD -0.184R
+
+== 11 CANDLE multi_wick (at 2-touch S/R; stop beyond -1 ATR, 2R)  [D1]
+   A video exits:    51 trades  win  47%  avg +0.380R  t  +1.8  total    +19.4R  | 1st half +0.520 2nd half +0.245 | markets + 1/1
+   B usual exits:    19 trades  win  47%  avg +0.395R  t  +1.1  total     +7.5R  | 1st half +0.642 2nd half +0.173 | markets + 1/1
+   coin (random side, same entry/stop/exit bar): +0.089R | median spread 0.04R | median bars held 7 | 2000-05 -> 2026-07
+   best market (A): NZDUSD +0.380R on 51; worst: NZDUSD +0.380R
+
+== 11 CANDLE tweezer (at 2-touch S/R; stop beyond -1 ATR, 2R)  [M15]
+   A video exits:  1131 trades  win  19%  avg -0.458R  t -13.0  total   -517.5R  | 1st half -0.453 2nd half -0.462 | markets + 0/1
+   B usual exits:   432 trades  win  17%  avg -0.516R  t  -9.3  total   -222.9R  | 1st half -0.514 2nd half -0.518 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.444R | median spread 0.38R | median bars held 8 | 2022-11 -> 2026-11
+   best market (A): NZDUSD -0.458R on 1131; worst: NZDUSD -0.458R
+
+== 11 CANDLE tweezer (at 2-touch S/R; stop beyond -1 ATR, 2R)  [H1]
+   A video exits:  1300 trades  win  26%  avg -0.243R  t  -6.7  total   -315.3R  | 1st half -0.255 2nd half -0.230 | markets + 0/1
+   B usual exits:   495 trades  win  26%  avg -0.240R  t  -4.1  total   -118.9R  | 1st half -0.257 2nd half -0.223 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.206R | median spread 0.19R | median bars held 8 | 2010-10 -> 2026-10
+   best market (A): NZDUSD -0.243R on 1300; worst: NZDUSD -0.243R
+
+== 11 CANDLE tweezer (at 2-touch S/R; stop beyond -1 ATR, 2R)  [H4]
+   A video exits:   539 trades  win  34%  avg +0.013R  t  +0.2  total     +7.0R  | 1st half +0.111 2nd half -0.085 | markets + 1/1
+   B usual exits:   205 trades  win  33%  avg -0.021R  t  -0.2  total     -4.3R  | 1st half +0.044 2nd half -0.086 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.131R | median spread 0.09R | median bars held 11 | 2000-01 -> 2026-10
+   best market (A): NZDUSD +0.013R on 539; worst: NZDUSD +0.013R
+
+== 11 CANDLE tweezer (at 2-touch S/R; stop beyond -1 ATR, 2R)  [D1]
+   A video exits:   100 trades  win  27%  avg -0.227R  t  -1.7  total    -22.7R  | 1st half -0.137 2nd half -0.317 | markets + 0/1
+   B usual exits:    41 trades  win  24%  avg -0.308R  t  -1.5  total    -12.6R  | 1st half -0.141 2nd half -0.468 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.112R | median spread 0.04R | median bars held 7 | 2000-05 -> 2026-10
+   best market (A): NZDUSD -0.227R on 100; worst: NZDUSD -0.227R
+
+== 12 S/R FORMULA (H1 zone tag + lower-chart swing/EMA20/pivot break, target next level)  [M5]
+   A video exits:   438 trades  win  25%  avg -0.501R  t  -8.8  total   -219.5R  | 1st half -0.698 2nd half -0.304 | markets + 0/1
+   B usual exits:   387 trades  win   3%  avg -0.924R  t -38.1  total   -357.5R  | 1st half -0.938 2nd half -0.910 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.490R | median spread 0.45R | median bars held 9 | 2025-07 -> 2026-11
+   best market (A): NZDUSD -0.501R on 438; worst: NZDUSD -0.501R
+
+== 12 S/R FORMULA (H1 zone tag + lower-chart swing/EMA20/pivot break, target next level)  [M15]
+   A video exits:   949 trades  win  39%  avg -0.319R  t  -8.5  total   -303.0R  | 1st half -0.338 2nd half -0.301 | markets + 0/1
+   B usual exits:   674 trades  win  16%  avg -0.529R  t -12.3  total   -356.4R  | 1st half -0.523 2nd half -0.535 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.301R | median spread 0.24R | median bars held 9 | 2022-11 -> 2026-11
+   best market (A): NZDUSD -0.319R on 949; worst: NZDUSD -0.319R
+
+== 13 SUPPLY/DEMAND risk entry (BOS + limit at zone middle, target leg low)  [H1]
+   A video exits:   593 trades  win   7%  avg -0.698R  t -14.6  total   -414.0R  | 1st half -0.727 2nd half -0.670 | markets + 0/1
+   B usual exits:   581 trades  win  25%  avg -0.255R  t  -4.7  total   -147.9R  | 1st half -0.269 2nd half -0.240 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.493R | median spread 0.65R | median bars held nan | 2010-10 -> 2026-10
+   best market (A): NZDUSD -0.698R on 593; worst: NZDUSD -0.698R
+
+== 13 SUPPLY/DEMAND risk entry (BOS + limit at zone middle, target leg low)  [H4]
+   A video exits:   216 trades  win  12%  avg -0.509R  t  -5.3  total   -109.9R  | 1st half -0.428 2nd half -0.590 | markets + 0/1
+   B usual exits:   213 trades  win  25%  avg -0.251R  t  -2.8  total    -53.4R  | 1st half -0.164 2nd half -0.337 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): +0.003R | median spread 0.28R | median bars held nan | 2000-02 -> 2026-11
+   best market (A): NZDUSD -0.509R on 216; worst: NZDUSD -0.509R
+
+== 13 SUPPLY/DEMAND risk entry (BOS + limit at zone middle, target leg low)  [D1]
+   A video exits:    27 trades  win  19%  avg -0.165R  t  -0.4  total     -4.4R  | 1st half +0.179 2nd half -0.483 | markets + 0/1
+   B usual exits:    27 trades  win  22%  avg -0.356R  t  -1.5  total     -9.6R  | 1st half +0.121 2nd half -0.800 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): +0.110R | median spread 0.12R | median bars held nan | 2000-11 -> 2026-05
+   best market (A): NZDUSD -0.165R on 27; worst: NZDUSD -0.165R
+
+== 14 FAKEOUT + 2 LOWER LOWS + FVG 50% limit  [M15]
+   A video exits:   874 trades  win  18%  avg -0.545R  t -14.2  total   -476.2R  | 1st half -0.560 2nd half -0.529 | markets + 0/1
+   B usual exits:   349 trades  win  14%  avg -0.590R  t -10.6  total   -205.8R  | 1st half -0.708 2nd half -0.472 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.512R | median spread 0.51R | median bars held nan | 2022-11 -> 2026-11
+   best market (A): NZDUSD -0.545R on 874; worst: NZDUSD -0.545R
+
+== 14 FAKEOUT + 2 LOWER LOWS + FVG 50% limit  [H1]
+   A video exits:   852 trades  win  27%  avg -0.161R  t  -2.8  total   -137.2R  | 1st half -0.146 2nd half -0.177 | markets + 0/1
+   B usual exits:   294 trades  win  24%  avg -0.280R  t  -3.7  total    -82.4R  | 1st half -0.290 2nd half -0.270 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.261R | median spread 0.22R | median bars held nan | 2010-10 -> 2026-11
+   best market (A): NZDUSD -0.161R on 852; worst: NZDUSD -0.161R
+
+== 14 FAKEOUT + 2 LOWER LOWS + FVG 50% limit  [H4]
+   A video exits:   361 trades  win  24%  avg -0.247R  t  -3.0  total    -89.2R  | 1st half -0.179 2nd half -0.314 | markets + 0/1
+   B usual exits:   127 trades  win  27%  avg -0.212R  t  -1.8  total    -26.9R  | 1st half -0.257 2nd half -0.167 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.144R | median spread 0.10R | median bars held nan | 1999-04 -> 2026-11
+   best market (A): NZDUSD -0.247R on 361; worst: NZDUSD -0.247R
+
+== 15a MANIPULATION volume >= 2x avg + candle < 0.5 ATR -> long  [M15]
+   A video exits:    57 trades  win   5%  avg -0.851R  t  -9.5  total    -48.5R  | 1st half -0.903 2nd half -0.800 | markets + 0/1
+   B usual exits:    27 trades  win  11%  avg -0.678R  t  -3.7  total    -18.3R  | 1st half -0.782 2nd half -0.581 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.799R | median spread 0.63R | median bars held 2 | 2022-11 -> 2026-09
+   best market (A): NZDUSD -0.851R on 57; worst: NZDUSD -0.851R
+
+== 15a MANIPULATION volume >= 2x avg + candle < 0.5 ATR -> long  [H1]
+   A video exits:    11 trades  win  27%  avg -0.212R  t  -0.5  total     -2.3R  | 1st half +0.176 2nd half -0.536 | markets + 0/1
+   B usual exits:     7 trades  win  43%  avg +0.259R  t  +0.4  total     +1.8R  | 1st half -0.022 2nd half +0.471 | markets + 1/1
+   coin (random side, same entry/stop/exit bar): -0.324R | median spread 0.25R | median bars held 10 | 2016-12 -> 2025-07
+
+== 15a MANIPULATION volume >= 2x avg + candle < 0.5 ATR -> long  [H4]
+   A video exits:     6 trades  win  33%  avg -0.051R  t  -0.1  total     -0.3R  | 1st half -0.022 2nd half -0.079 | markets + 0/1
+   B usual exits:     4 trades  win  25%  avg -0.280R  t  -0.4  total     -1.1R  | 1st half -1.015 2nd half +0.454 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.051R | median spread 0.13R | median bars held 8 | 2016-12 -> 2025-11
+
+== 15b same, looser (volume >= 1.5x, candle < 0.8 ATR)  [M15]
+   A video exits:  1494 trades  win  15%  avg -0.564R  t -20.3  total   -843.2R  | 1st half -0.614 2nd half -0.515 | markets + 0/1
+   B usual exits:   726 trades  win  14%  avg -0.587R  t -15.0  total   -426.4R  | 1st half -0.654 2nd half -0.521 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.549R | median spread 0.52R | median bars held 2 | 2022-11 -> 2026-11
+   best market (A): NZDUSD -0.564R on 1494; worst: NZDUSD -0.564R
+
+== 15b same, looser (volume >= 1.5x, candle < 0.8 ATR)  [H1]
+   A video exits:   984 trades  win  24%  avg -0.316R  t  -7.8  total   -311.4R  | 1st half -0.267 2nd half -0.366 | markets + 0/1
+   B usual exits:   476 trades  win  24%  avg -0.313R  t  -5.4  total   -149.1R  | 1st half -0.326 2nd half -0.300 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.235R | median spread 0.23R | median bars held 6 | 2010-10 -> 2026-11
+   best market (A): NZDUSD -0.316R on 984; worst: NZDUSD -0.316R
+
+== 15b same, looser (volume >= 1.5x, candle < 0.8 ATR)  [H4]
+   A video exits:   349 trades  win  30%  avg -0.147R  t  -2.0  total    -51.4R  | 1st half -0.197 2nd half -0.098 | markets + 0/1
+   B usual exits:   162 trades  win  32%  avg -0.071R  t  -0.6  total    -11.5R  | 1st half -0.061 2nd half -0.080 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.199R | median spread 0.13R | median bars held 9 | 2000-01 -> 2026-11
+   best market (A): NZDUSD -0.147R on 349; worst: NZDUSD -0.147R
+
+== 15b same, looser (volume >= 1.5x, candle < 0.8 ATR)  [D1]
+   A video exits:    29 trades  win  17%  avg -0.544R  t  -2.5  total    -15.8R  | 1st half -0.412 2nd half -0.668 | markets + 0/1
+   B usual exits:    11 trades  win   9%  avg -0.837R  t  -3.0  total     -9.2R  | 1st half -0.496 2nd half -1.121 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.184R | median spread 0.04R | median bars held 7 | 2000-01 -> 2026-06
+   best market (A): NZDUSD -0.544R on 29; worst: NZDUSD -0.544R
+
+== 16 TRIANGLE breakout, measured-move target  [H1]
+   A video exits:  1162 trades  win  22%  avg -0.318R  t  -7.2  total   -369.5R  | 1st half -0.315 2nd half -0.321 | markets + 0/1
+   B usual exits:   618 trades  win  25%  avg -0.275R  t  -5.3  total   -170.0R  | 1st half -0.176 2nd half -0.374 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.277R | median spread 0.22R | median bars held 5 | 2010-10 -> 2026-11
+   best market (A): NZDUSD -0.318R on 1162; worst: NZDUSD -0.318R
+
+== 16 TRIANGLE breakout, measured-move target  [H4]
+   A video exits:   481 trades  win  29%  avg +0.004R  t  +0.0  total     +2.0R  | 1st half +0.134 2nd half -0.125 | markets + 1/1
+   B usual exits:   267 trades  win  34%  avg +0.006R  t  +0.1  total     +1.6R  | 1st half +0.087 2nd half -0.074 | markets + 1/1
+   coin (random side, same entry/stop/exit bar): -0.128R | median spread 0.11R | median bars held 8 | 1999-03 -> 2026-11
+   best market (A): NZDUSD +0.004R on 481; worst: NZDUSD +0.004R
+
+== 16 TRIANGLE breakout, measured-move target  [D1]
+   A video exits:    78 trades  win  22%  avg -0.268R  t  -1.5  total    -20.9R  | 1st half -0.240 2nd half -0.296 | markets + 0/1
+   B usual exits:    54 trades  win  24%  avg -0.320R  t  -1.8  total    -17.3R  | 1st half -0.383 2nd half -0.256 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.125R | median spread 0.04R | median bars held 8 | 1999-03 -> 2026-11
+   best market (A): NZDUSD -0.268R on 78; worst: NZDUSD -0.268R
+
+== 17 DIVERGENCE N=10 RSI(14), exit close > prior high / 10 days  [D1]
+   A video exits:   148 trades  win  63%  avg -0.025R  t  -0.7  total     -3.7R  | 1st half +0.016 2nd half -0.067 | markets + 0/1
+   B usual exits:    24 trades  win  50%  avg +0.421R  t  +1.4  total    +10.1R  | 1st half +0.443 2nd half +0.399 | markets + 1/1
+   coin (random side, same entry/stop/exit bar): -0.029R | median spread 0.02R | median bars held 4 | 1999-04 -> 2026-10
+   best market (A): NZDUSD -0.025R on 148; worst: NZDUSD -0.025R
+
+== 17 DIVERGENCE N=10 RSI(2), exit close > prior high / 10 days  [D1]
+   A video exits:   261 trades  win  57%  avg -0.064R  t  -2.4  total    -16.7R  | 1st half -0.052 2nd half -0.076 | markets + 0/1
+   B usual exits:    89 trades  win  39%  avg +0.103R  t  +0.7  total     +9.1R  | 1st half +0.292 2nd half -0.082 | markets + 1/1
+   coin (random side, same entry/stop/exit bar): -0.030R | median spread 0.02R | median bars held 4 | 1999-02 -> 2026-11
+   best market (A): NZDUSD -0.064R on 261; worst: NZDUSD -0.064R
+
+== 17 DIVERGENCE N=2 RSI(14), exit close > prior high / 10 days  [D1]
+   A video exits:    76 trades  win  59%  avg -0.063R  t  -1.2  total     -4.8R  | 1st half -0.005 2nd half -0.120 | markets + 0/1
+   B usual exits:     9 trades  win  44%  avg +0.252R  t  +0.5  total     +2.3R  | 1st half +1.181 2nd half -0.492 | markets + 1/1
+   coin (random side, same entry/stop/exit bar): -0.027R | median spread 0.02R | median bars held 3 | 1999-03 -> 2026-10
+   best market (A): NZDUSD -0.063R on 76; worst: NZDUSD -0.063R
+
+== 17 DIVERGENCE N=2 RSI(2), exit close > prior high / 10 days  [D1]
+   A video exits:   145 trades  win  62%  avg -0.026R  t  -0.7  total     -3.7R  | 1st half -0.000 2nd half -0.050 | markets + 0/1
+   B usual exits:    53 trades  win  45%  avg +0.281R  t  +1.4  total    +14.9R  | 1st half +0.661 2nd half -0.086 | markets + 1/1
+   coin (random side, same entry/stop/exit bar): -0.026R | median spread 0.02R | median bars held 3 | 1999-05 -> 2026-10
+   best market (A): NZDUSD -0.026R on 145; worst: NZDUSD -0.026R
+
+== 17 DIVERGENCE N=5 RSI(14), exit close > prior high / 10 days  [D1]
+   A video exits:   128 trades  win  62%  avg -0.034R  t  -0.9  total     -4.4R  | 1st half +0.004 2nd half -0.073 | markets + 0/1
+   B usual exits:    18 trades  win  56%  avg +0.595R  t  +1.7  total    +10.7R  | 1st half +0.595 2nd half +0.596 | markets + 1/1
+   coin (random side, same entry/stop/exit bar): -0.028R | median spread 0.02R | median bars held 4 | 1999-07 -> 2026-10
+   best market (A): NZDUSD -0.034R on 128; worst: NZDUSD -0.034R
+
+== 17 DIVERGENCE N=5 RSI(2), exit close > prior high / 10 days  [D1]
+   A video exits:   250 trades  win  58%  avg -0.042R  t  -1.6  total    -10.6R  | 1st half -0.032 2nd half -0.053 | markets + 0/1
+   B usual exits:    96 trades  win  38%  avg +0.052R  t  +0.4  total     +5.0R  | 1st half +0.121 2nd half -0.017 | markets + 1/1
+   coin (random side, same entry/stop/exit bar): -0.029R | median spread 0.02R | median bars held 4 | 1999-05 -> 2026-11
+   best market (A): NZDUSD -0.042R on 250; worst: NZDUSD -0.042R
+
+== 18a FIB 1040% (0.5-0.618 box, retest, limit 0.88, target the high)  [M30]
+   A video exits:   358 trades  win   4%  avg -0.666R  t  -8.1  total   -238.5R  | 1st half -0.749 2nd half -0.583 | markets + 0/1
+   B usual exits:   209 trades  win  22%  avg -0.330R  t  -3.8  total    -69.0R  | 1st half -0.257 2nd half -0.402 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.461R | median spread 0.70R | median bars held nan | 2018-11 -> 2026-11
+   best market (A): NZDUSD -0.666R on 358; worst: NZDUSD -0.666R
+
+== 18a FIB 1040% (0.5-0.618 box, retest, limit 0.88, target the high)  [H1]
+   A video exits:   344 trades  win   7%  avg -0.489R  t  -4.5  total   -168.2R  | 1st half -0.498 2nd half -0.480 | markets + 0/1
+   B usual exits:   203 trades  win  28%  avg -0.176R  t  -1.9  total    -35.8R  | 1st half -0.290 2nd half -0.063 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.196R | median spread 0.45R | median bars held nan | 2010-10 -> 2026-10
+   best market (A): NZDUSD -0.489R on 344; worst: NZDUSD -0.489R
+
+== 18a FIB 1040% (0.5-0.618 box, retest, limit 0.88, target the high)  [H4]
+   A video exits:   134 trades  win   9%  avg -0.362R  t  -2.0  total    -48.6R  | 1st half -0.370 2nd half -0.355 | markets + 0/1
+   B usual exits:    86 trades  win  21%  avg -0.383R  t  -2.9  total    -32.9R  | 1st half -0.245 2nd half -0.520 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.182R | median spread 0.18R | median bars held nan | 1999-04 -> 2026-05
+   best market (A): NZDUSD -0.362R on 134; worst: NZDUSD -0.362R
+
+== 18b same with 0.886  [M30]
+   A video exits:   357 trades  win   4%  avg -0.649R  t  -7.5  total   -231.8R  | 1st half -0.735 2nd half -0.564 | markets + 0/1
+   B usual exits:   209 trades  win  23%  avg -0.301R  t  -3.4  total    -63.0R  | 1st half -0.257 2nd half -0.345 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.468R | median spread 0.73R | median bars held nan | 2018-11 -> 2026-11
+   best market (A): NZDUSD -0.649R on 357; worst: NZDUSD -0.649R
+
+== 18b same with 0.886  [H1]
+   A video exits:   341 trades  win   6%  avg -0.531R  t  -4.9  total   -180.9R  | 1st half -0.604 2nd half -0.458 | markets + 0/1
+   B usual exits:   200 trades  win  26%  avg -0.224R  t  -2.4  total    -44.8R  | 1st half -0.373 2nd half -0.075 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.207R | median spread 0.47R | median bars held nan | 2010-10 -> 2026-10
+   best market (A): NZDUSD -0.531R on 341; worst: NZDUSD -0.531R
+
+== 18b same with 0.886  [H4]
+   A video exits:   134 trades  win   9%  avg -0.334R  t  -1.8  total    -44.7R  | 1st half -0.342 2nd half -0.325 | markets + 0/1
+   B usual exits:    86 trades  win  21%  avg -0.383R  t  -2.9  total    -32.9R  | 1st half -0.245 2nd half -0.520 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.198R | median spread 0.19R | median bars held nan | 1999-04 -> 2026-05
+   best market (A): NZDUSD -0.334R on 134; worst: NZDUSD -0.334R
+
+== 19 LIQUIDITY GRAB reversal (close back + break of grab candle, target recent high)  [M15]
+   A video exits:  1260 trades  win  28%  avg -0.492R  t -18.2  total   -619.8R  | 1st half -0.510 2nd half -0.473 | markets + 0/1
+   B usual exits:   486 trades  win  14%  avg -0.580R  t -12.2  total   -281.7R  | 1st half -0.625 2nd half -0.534 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.462R | median spread 0.40R | median bars held 3 | 2022-11 -> 2026-11
+   best market (A): NZDUSD -0.492R on 1260; worst: NZDUSD -0.492R
+
+== 19 LIQUIDITY GRAB reversal (close back + break of grab candle, target recent high)  [H1]
+   A video exits:  1283 trades  win  39%  avg -0.240R  t  -7.5  total   -307.7R  | 1st half -0.252 2nd half -0.227 | markets + 0/1
+   B usual exits:   509 trades  win  24%  avg -0.284R  t  -5.0  total   -144.5R  | 1st half -0.251 2nd half -0.317 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.218R | median spread 0.20R | median bars held 4 | 2010-10 -> 2026-11
+   best market (A): NZDUSD -0.240R on 1283; worst: NZDUSD -0.240R
+
+== 19 LIQUIDITY GRAB reversal (close back + break of grab candle, target recent high)  [H4]
+   A video exits:   422 trades  win  39%  avg -0.162R  t  -2.4  total    -68.5R  | 1st half -0.230 2nd half -0.095 | markets + 0/1
+   B usual exits:   155 trades  win  32%  avg -0.069R  t  -0.6  total    -10.8R  | 1st half +0.065 2nd half -0.202 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.113R | median spread 0.10R | median bars held 4 | 1999-06 -> 2026-11
+   best market (A): NZDUSD -0.162R on 422; worst: NZDUSD -0.162R
+
+== 19 LIQUIDITY GRAB reversal (close back + break of grab candle, target recent high)  [D1]
+   A video exits:    99 trades  win  48%  avg +0.238R  t  +1.5  total    +23.6R  | 1st half +0.262 2nd half +0.215 | markets + 1/1
+   B usual exits:    40 trades  win  32%  avg -0.057R  t  -0.3  total     -2.3R  | 1st half -0.289 2nd half +0.175 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): +0.024R | median spread 0.04R | median bars held 5 | 1999-06 -> 2026-10
+   best market (A): NZDUSD +0.238R on 99; worst: NZDUSD +0.238R
+
+== 20 ORDER BLOCK + confirmation candle (first touch)  [M15]
+   A video exits:  1003 trades  win  31%  avg -0.459R  t -15.2  total   -460.4R  | 1st half -0.396 2nd half -0.522 | markets + 0/1
+   B usual exits:   604 trades  win  14%  avg -0.597R  t -14.1  total   -360.6R  | 1st half -0.619 2nd half -0.575 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.459R | median spread 0.40R | median bars held 3 | 2022-11 -> 2026-11
+   best market (A): NZDUSD -0.459R on 1003; worst: NZDUSD -0.459R
+
+== 20 ORDER BLOCK + confirmation candle (first touch)  [H1]
+   A video exits:   992 trades  win  39%  avg -0.301R  t  -9.3  total   -299.0R  | 1st half -0.245 2nd half -0.357 | markets + 0/1
+   B usual exits:   611 trades  win  26%  avg -0.225R  t  -4.2  total   -137.7R  | 1st half -0.211 2nd half -0.240 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.276R | median spread 0.20R | median bars held 3 | 2010-10 -> 2026-11
+   best market (A): NZDUSD -0.301R on 992; worst: NZDUSD -0.301R
+
+== 20 ORDER BLOCK + confirmation candle (first touch)  [H4]
+   A video exits:   402 trades  win  42%  avg -0.197R  t  -3.5  total    -79.0R  | 1st half -0.248 2nd half -0.145 | markets + 0/1
+   B usual exits:   269 trades  win  27%  avg -0.210R  t  -2.6  total    -56.6R  | 1st half -0.297 2nd half -0.124 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.153R | median spread 0.10R | median bars held 4 | 2000-01 -> 2026-08
+   best market (A): NZDUSD -0.197R on 402; worst: NZDUSD -0.197R
+
+== 21a SUPPLY/DEMAND zone first return (limit at zone edge)  [M15]
+   A video exits:  3033 trades  win  10%  avg -0.781R  t -59.1  total  -2369.3R  | 1st half -0.747 2nd half -0.815 | markets + 0/1
+   B usual exits:  2052 trades  win  15%  avg -0.549R  t -23.0  total  -1126.2R  | 1st half -0.538 2nd half -0.559 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.732R | median spread 0.85R | median bars held nan | 2022-11 -> 2026-11
+   best market (A): NZDUSD -0.781R on 3033; worst: NZDUSD -0.781R
+
+== 21a SUPPLY/DEMAND zone first return (limit at zone edge)  [H1]
+   A video exits:  2686 trades  win  21%  avg -0.438R  t -18.4  total  -1176.7R  | 1st half -0.373 2nd half -0.503 | markets + 0/1
+   B usual exits:  1863 trades  win  25%  avg -0.270R  t  -9.0  total   -502.6R  | 1st half -0.241 2nd half -0.299 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.355R | median spread 0.37R | median bars held nan | 2010-10 -> 2026-11
+   best market (A): NZDUSD -0.438R on 2686; worst: NZDUSD -0.438R
+
+== 21a SUPPLY/DEMAND zone first return (limit at zone edge)  [H4]
+   A video exits:   995 trades  win  27%  avg -0.291R  t  -6.7  total   -289.6R  | 1st half -0.242 2nd half -0.340 | markets + 0/1
+   B usual exits:   712 trades  win  28%  avg -0.176R  t  -3.5  total   -125.6R  | 1st half -0.160 2nd half -0.193 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.108R | median spread 0.17R | median bars held nan | 1999-11 -> 2026-11
+   best market (A): NZDUSD -0.291R on 995; worst: NZDUSD -0.291R
+
+== 21a SUPPLY/DEMAND zone first return (limit at zone edge)  [D1]
+   A video exits:   169 trades  win  36%  avg +0.055R  t  +0.4  total     +9.4R  | 1st half +0.133 2nd half -0.022 | markets + 1/1
+   B usual exits:   116 trades  win  37%  avg +0.072R  t  +0.5  total     +8.4R  | 1st half +0.411 2nd half -0.267 | markets + 1/1
+   coin (random side, same entry/stop/exit bar): -0.106R | median spread 0.06R | median bars held nan | 1999-11 -> 2026-11
+   best market (A): NZDUSD +0.055R on 169; worst: NZDUSD +0.055R
+
+== 21b same, only zones with a fair value gap (video trick)  [M15]
+   A video exits:  1041 trades  win   6%  avg -0.816R  t -34.2  total   -849.4R  | 1st half -0.765 2nd half -0.867 | markets + 0/1
+   B usual exits:   714 trades  win  15%  avg -0.559R  t -14.0  total   -399.3R  | 1st half -0.549 2nd half -0.569 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.796R | median spread 0.96R | median bars held nan | 2022-11 -> 2026-11
+   best market (A): NZDUSD -0.816R on 1041; worst: NZDUSD -0.816R
+
+== 21b same, only zones with a fair value gap (video trick)  [H1]
+   A video exits:   929 trades  win  16%  avg -0.463R  t -10.4  total   -430.2R  | 1st half -0.360 2nd half -0.566 | markets + 0/1
+   B usual exits:   644 trades  win  26%  avg -0.228R  t  -4.4  total   -146.8R  | 1st half -0.102 2nd half -0.354 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.396R | median spread 0.41R | median bars held nan | 2010-10 -> 2026-11
+   best market (A): NZDUSD -0.463R on 929; worst: NZDUSD -0.463R
+
+== 21b same, only zones with a fair value gap (video trick)  [H4]
+   A video exits:   354 trades  win  16%  avg -0.469R  t  -6.7  total   -166.1R  | 1st half -0.430 2nd half -0.509 | markets + 0/1
+   B usual exits:   252 trades  win  25%  avg -0.271R  t  -3.3  total    -68.2R  | 1st half -0.246 2nd half -0.296 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.157R | median spread 0.19R | median bars held nan | 2000-01 -> 2026-10
+   best market (A): NZDUSD -0.469R on 354; worst: NZDUSD -0.469R
+
+== 21b same, only zones with a fair value gap (video trick)  [D1]
+   A video exits:    62 trades  win  24%  avg -0.246R  t  -1.3  total    -15.2R  | 1st half -0.287 2nd half -0.204 | markets + 0/1
+   B usual exits:    38 trades  win  37%  avg +0.072R  t  +0.3  total     +2.7R  | 1st half +0.221 2nd half -0.077 | markets + 1/1
+   coin (random side, same entry/stop/exit bar): -0.155R | median spread 0.07R | median bars held nan | 2001-02 -> 2026-08
+   best market (A): NZDUSD -0.246R on 62; worst: NZDUSD -0.246R
+
+== 22 WICK sentiment (long lower wick -> up)  [M15]
+   A video exits:  8575 trades  win  13%  avg -0.612R  t -55.0  total  -5250.9R  | 1st half -0.617 2nd half -0.608 | markets + 0/1
+   B usual exits:  4208 trades  win  13%  avg -0.623R  t -39.6  total  -2622.0R  | 1st half -0.635 2nd half -0.611 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.587R | median spread 0.57R | median bars held 1 | 2022-11 -> 2026-11
+   best market (A): NZDUSD -0.612R on 8575; worst: NZDUSD -0.612R
+
+== 22 WICK sentiment (long lower wick -> up)  [H1]
+   A video exits:  6769 trades  win  25%  avg -0.261R  t -16.6  total  -1769.9R  | 1st half -0.229 2nd half -0.294 | markets + 0/1
+   B usual exits:  3205 trades  win  25%  avg -0.250R  t -10.9  total   -802.7R  | 1st half -0.216 2nd half -0.285 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.245R | median spread 0.23R | median bars held 6 | 2010-10 -> 2026-11
+   best market (A): NZDUSD -0.261R on 6769; worst: NZDUSD -0.261R
+
+== 22 WICK sentiment (long lower wick -> up)  [H4]
+   A video exits:  2756 trades  win  24%  avg -0.302R  t -12.4  total   -831.0R  | 1st half -0.427 2nd half -0.176 | markets + 0/1
+   B usual exits:  1324 trades  win  24%  avg -0.285R  t  -8.1  total   -376.9R  | 1st half -0.358 2nd half -0.211 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.170R | median spread 0.10R | median bars held 6 | 1999-02 -> 2026-11
+   best market (A): NZDUSD -0.302R on 2756; worst: NZDUSD -0.302R
+
+== 22 WICK sentiment (long lower wick -> up)  [D1]
+   A video exits:   457 trades  win  34%  avg -0.018R  t  -0.3  total     -8.3R  | 1st half +0.042 2nd half -0.078 | markets + 0/1
+   B usual exits:   237 trades  win  34%  avg -0.017R  t  -0.2  total     -4.0R  | 1st half +0.176 2nd half -0.208 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.017R | median spread 0.04R | median bars held 8 | 1999-02 -> 2026-10
+   best market (A): NZDUSD -0.018R on 457; worst: NZDUSD -0.018R
+
+== 23a FIB GOLDEN ZONE (fractals 10, limit 0.382, stop below 0.618)  [H1]
+   A video exits:  2042 trades  win  24%  avg -0.357R  t -13.4  total   -728.9R  | 1st half -0.280 2nd half -0.434 | markets + 0/1
+   B usual exits:  1346 trades  win  26%  avg -0.236R  t  -6.6  total   -317.8R  | 1st half -0.210 2nd half -0.262 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.340R | median spread 0.26R | median bars held nan | 2010-10 -> 2026-11
+   best market (A): NZDUSD -0.357R on 2042; worst: NZDUSD -0.357R
+
+== 23a FIB GOLDEN ZONE (fractals 10, limit 0.382, stop below 0.618)  [H4]
+   A video exits:   771 trades  win  27%  avg -0.222R  t  -4.4  total   -171.5R  | 1st half -0.208 2nd half -0.237 | markets + 0/1
+   B usual exits:   528 trades  win  31%  avg -0.092R  t  -1.5  total    -48.6R  | 1st half -0.003 2nd half -0.182 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.185R | median spread 0.12R | median bars held nan | 1999-03 -> 2026-10
+   best market (A): NZDUSD -0.222R on 771; worst: NZDUSD -0.222R
+
+== 23b same + 200 EMA confluence  [H1]
+   A video exits:  1405 trades  win  24%  avg -0.348R  t -11.0  total   -489.2R  | 1st half -0.257 2nd half -0.439 | markets + 0/1
+   B usual exits:  1405 trades  win  26%  avg -0.234R  t  -6.7  total   -328.9R  | 1st half -0.209 2nd half -0.259 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.313R | median spread 0.23R | median bars held nan | 2010-10 -> 2026-11
+   best market (A): NZDUSD -0.348R on 1405; worst: NZDUSD -0.348R
+
+== 23b same + 200 EMA confluence  [H4]
+   A video exits:   535 trades  win  30%  avg -0.172R  t  -2.9  total    -92.1R  | 1st half -0.131 2nd half -0.213 | markets + 0/1
+   B usual exits:   535 trades  win  31%  avg -0.093R  t  -1.6  total    -49.8R  | 1st half -0.003 2nd half -0.183 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.167R | median spread 0.10R | median bars held nan | 1999-03 -> 2026-10
+   best market (A): NZDUSD -0.172R on 535; worst: NZDUSD -0.172R
+

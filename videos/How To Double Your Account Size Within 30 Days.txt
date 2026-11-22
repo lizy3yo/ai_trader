@@ -1,0 +1,124 @@
+# How To Double Your Account Size Within 30 Days
+# duration 6.1 min
+
+[00:00] I spent the past few days testing this one specific strategy I found.
+[00:04] The results?
+[00:05] Well, they were pretty good.
+[00:06] So good that you would double your account size within 30 days of trading with this strategy.
+[00:10] And to prove that point, I'm going to show you the exact indicators this strategy uses,
+[00:14] how to know when to enter a trade, how to know when to exit a trade, and at the end
+[00:18] of the video, I'll tell you how this strategy can be improved and show you how this strategy
+[00:22] performed when tested with a hundred different trades.
+[00:25] Let's get straight into it.
+[00:26] To first get started, we have to hop on TradingView.
+[00:28] If you don't have it already, I'll leave a link in the description.
+[00:30] First, you're going to want to go to the indicators tab, type in SSL channel, and add this one
+[00:35] right here.
+[00:36] The second indicator is the Chaikin money flow indicator.
+[00:38] Then the third and final indicator is a volatility oscillator.
+[00:42] So now that we have all the indicators added, let's change the settings a bit.
+[00:45] Go to the SSL channel indicator first, change both the periods from 10 to 20.
+[00:50] Then I'm also going to change the colors to blue and yellow, so they're easier to
+[00:54] see on the chart.
+[00:55] Was it blue?
+[00:56] Yellow.
+[00:57] Next, go to the settings of the Chaikin money flow indicator.
+[01:00] You can keep these inputs at default.
+[01:01] Just go to the style tab, change it from line to area.
+[01:04] Then I'm also going to change the zero line from a dotted line to a solid line.
+[01:08] Then finally, you can keep the settings for the volatility oscillator at default.
+[01:12] Then just like that, we've optimized our indicator settings for this strategy.
+[01:16] Now, let's go into detail on when to actually enter a trade.
+[01:19] But first, I want to show you this really cool site I found.
+[01:21] It's called Trader A.
+[01:23] It's a really cool site if you want to manually back test trading strategies and see the results
+[01:28] instantly.
+[01:29] For example, let's say we want to start with $1,000.
+[01:31] You can change the increments to dollars or percents, then what you would do is go through
+[01:35] each and every trade when the indicator is given an entry signal and record if it was
+[01:38] a winning trade or a losing trade on the website.
+[01:41] Once you have the amount of trades you're happy with, you can check out some really
+[01:44] cool statistics like the P&L, the win rate, most consecutive wins, most consecutive losses,
+[01:49] and so many other neat statistics.
+[01:51] If you find a good strategy, you can even save it to your strategy library.
+[01:54] They are even running a really cool promo where the first 100 people to sign up for
+[01:58] a free trial will get a free back testing plan and a full course, which is recorded
+[02:03] at $350 of value.
+[02:06] Plus, it's a free seven-day trial, so if you don't like the site, you can cancel
+[02:10] any time.
+[02:11] If you're interested, I'll leave a link in the description.
+[02:13] Now, let's get back to the strategy.
+[02:14] So, the whole idea behind this strategy is to get us in the best possible price in
+[02:18] a confirmed uptrend.
+[02:19] Well, trying to stay out of trades when the market is consolidating and moving
+[02:23] sideways.
+[02:24] So, let's go over when to actually enter a trade.
+[02:26] Then, after that, I'll tell you how you can possibly improve this strategy to
+[02:30] make it even better.
+[02:31] First, you want a bullish cross on the SSL channel, which means you want the
+[02:34] yellow line crossing above the blue line, like it is here.
+[02:37] Next, you want the Chalk and Money Flow indicator to be above the zero line,
+[02:41] like this.
+[02:41] Then finally, you want the Volatility Oscillator's white line to be above
+[02:45] the upper band.
+[02:46] If all these rules are met, you enter a trade.
+[02:48] So, you're going to want to set your stop loss at a recent swing low.
+[02:51] So, one of the reasons why this strategy is so profitable is because we let our
+[02:55] winners ride in trending markets.
+[02:57] I said, let it ride.
+[03:00] What I mean by this is, we will sell once the SSL channel gives us a
+[03:04] bearish crossover, meaning the yellow line crosses below the blue line.
+[03:07] So, we aren't necessarily going to have an exact take profit.
+[03:10] We're simply going to exit the trade when the market starts losing momentum.
+[03:14] So, let's see what happens with this trade.
+[03:15] We've entered our trade and have our stop loss set up.
+[03:18] Price goes up for a while, and then we see a bearish cross in the SSL channel right here.
+[03:22] So, we exit our position.
+[03:24] Let's quickly go over how to do a short trade, then I'll tell you how this
+[03:27] strategy can be improved so we can raise the win rate just a little bit more.
+[03:31] First, you want a bearish cross of the SSL channel.
+[03:34] So, the blue line crossing above the yellow line.
+[03:36] Next, you want the Chalk and Money Flow to be below the zero line.
+[03:39] Then finally, you want the Volatility Oscillator's white line to be
+[03:43] below the lower band.
+[03:44] If all these rules are met, enter a trade.
+[03:46] Say your stop loss at the most recent swing high.
+[03:49] Then you're going to exit the trade when the SSL channel makes a bullish cross.
+[03:52] So, when the blue line crosses below the yellow line.
+[03:55] So, we wait, and then a bullish cross occurs, so we exit the trade.
+[03:59] Now, it's time to go into some tips on how to make this strategy even better.
+[04:03] Now, I know everyone doesn't have the paid version of TradingView,
+[04:06] so a lot of you can't have more than three indicators.
+[04:12] Yeah, it's a three.
+[04:16] But if you can have more than three, you should definitely add a 200 EMA to this strategy.
+[04:21] This will significantly increase the win rate.
+[04:23] Just add it to your chart, and you will only take long trades if the price is above the 200 EMA.
+[04:28] And you will only take short trades when the price is below the 200 EMA.
+[04:32] So, as an example, even though all the steps needed to the original strategy are met for a long trade here,
+[04:38] you would not take this trade because price is below the 200 EMA.
+[04:42] This will help out a lot in decreasing the amount of false signals.
+[04:45] If you would like to completely maximize profits, incorporate support and resistances.
+[04:49] So, say if you were to enter a trade because you got all three signals,
+[04:52] but it was coming up to a key resistance,
+[04:54] you might want to sell a little bit early or sell 50% of your shares,
+[04:58] as price is likely to reverse at this point.
+[05:00] That's just one example.
+[05:01] You can also use some other key trading factors to really verify trades,
+[05:05] like divergences, volume, or even trend lines.
+[05:09] All of these will greatly increase the chance of a winning trade.
+[05:11] As for the results of the strategy,
+[05:13] I backtested just the original rules without the extra tips to make the strategy better,
+[05:17] so these results are just with the basic rules.
+[05:20] Out of 100 trades, this strategy profited 279.58%,
+[05:25] having 60 wins and 40 losses, giving a total win rate of 60%.
+[05:30] This strategy also took two and a half months to enter 100 trades,
+[05:33] which means, theoretically, you would have doubled your account size within 30 days.
+[05:37] If you would like to see some of the more advanced backtest results,
+[05:40] like what it was tested on, the timeframe, most consecutive wins, most consecutive losses, etc.,
+[05:46] I'll leave the backtest results to this strategy in my Discord.
+[05:49] I'll leave that link in my description.
+[05:50] If you do use TradingView,
+[05:52] I made a video of the 10 most epic hidden gems on their website.
+[05:55] Some of them helped me tons in saving time and even increasing my win rate.
+[05:59] So go check that out.
+[06:00] Thanks for watching, and I'll see you guys next time.

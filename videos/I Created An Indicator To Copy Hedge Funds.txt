@@ -1,0 +1,100 @@
+# I Created An Indicator To Copy Hedge Funds
+# duration 8.0 min
+
+[00:00] Each of these institutions are using a sneaky trick to invest in the market every single day.
+[00:04] What if you can make an indicator showing you where these institutions had a high probability
+[00:09] of entering and exiting the market? That would be pretty cool, right? Well, that's exactly what
+[00:13] I did. And to be honest, it's one of the best performing tools I've made in my trading career.
+[00:18] Alright, enter here, set or take profit, set or stop loss. Like, this is the best indicator
+[00:24] I've ever made. I'm gonna show you guys exactly how to use this indicator, and not only that,
+[00:28] but I'm gonna show you a few sneaky tricks you can use when entering to raise the probability of
+[00:33] this indicator working. Because there are a few different ways you can use it, and it's not very
+[00:37] smart to enter just in any order block, as you'll see why. Alright, enough talk. Let's get straight
+[00:42] into it, shall we? So what is an order block? An order block is considered a market behavior that
+[00:47] indicates the pileup of orders from banks and institutions. As you may already know, me, you,
+[00:53] your Uncle Rob, players like us do not control the direction of the market at all. We are just
+[00:58] a pure guppy in the ocean of whales when it comes to trading. These ginormous banks and institutions
+[01:04] with infinite amounts of cash are the ones that control the direction of the market. So if you
+[01:08] put one and two together, it's pretty important to know when these institutions are entering and
+[01:13] exiting. Now sure, this indicator isn't hacking a hedge fund's computer to see when they're
+[01:17] entering a trade. No, it's not doing that. But what it is doing is finding spots in the market
+[01:22] where most of the investing is taking place, providing really pivotal points in the market.
+[01:27] The market tends to make sharp moves on either side once the order block is completed. So the
+[01:32] main thing to take away from all this is order blocks tend to show when these giant institutions
+[01:37] are buying and selling. And we can use them ourselves to profit greatly, as you're trading
+[01:42] with the flow of big money, not against it. So now that you have a basic understanding of
+[01:52] what order blocks are, let's move into how to actually use the indicator. First things first,
+[01:57] you're gonna need the indicator. You can either go to TradingLab.ai or click the link in the
+[02:01] description. Now that you have the indicator, you need to go to the settings of it and set
+[02:04] order blocks to true. This will enable the order blocks. Now I am going to go over how to use these,
+[02:10] but make sure you watch all the way through because I am going to go over what not to do
+[02:14] as well, which is just as important. So as you can see, the indicator has put a bunch of red and
+[02:19] green rectangles on our chart. These are the order blocks themselves. Green are the bullish
+[02:24] order blocks and red are the bearish order blocks. Now, just looking from this chart
+[02:28] right now, you can see how accurate they are. These will work in absolutely any market with
+[02:33] sufficient volume. So stocks, forex, crypto, whatever. It will also work on any timeframe.
+[02:39] What I found to be the most accurate is using this on the one hour timeframe. But like I said,
+[02:44] it can be used on any timeframe, but the one hour has done the best in my testing.
+[02:48] How I would use this is you would enter a long trade once price comes down to a green order
+[02:53] block. So you would enter right here, set your stop loss right below the order block and set
+[02:58] your take profit at a recent swing high. And as you can see, price bounced exactly at the order block
+[03:03] and we made the easiest trade of our lives. Same exact thing goes with short trades. Enter short
+[03:08] once it hits a red order block, set your stop loss right above the order block and set your take
+[03:13] profit at a recent swing low. Easy trade. So it looks extremely easy to use, which it is,
+[03:19] but these order blocks aren't absolutely perfect. You are going to have times where price breaks
+[03:23] through the block like a slice of cheese, which would end up making this a losing trade.
+[03:32] There is a way to solve this problem though. And the solution is confirmation. Hold for
+[03:37] confirmation. I will only enter a trade if there's a confirmation candle. So for example,
+[03:43] when price hits the green order block, I first want to see some type of slowing down when
+[03:47] price hits it. So in this example, there's a big bottom wick showing there's a lot of buyers at
+[03:52] this level slowing down the selling. If you see something like this where price just breaks
+[03:56] through it with strong big selling candles, you would ignore this order block. So you want to see
+[04:01] some type of slowing down. That's the first sign we're looking for the next sign. If we are going
+[04:06] long on a green order block is we want to see a green candle close right at the order block like
+[04:12] this. So we have signs of price slowing down right at the order block and we see a green
+[04:17] confirmation candle that closes right at the order block. It's even better if that green candle
+[04:23] is a bullish candle pattern like a bullish engulfing candle for example. If we get both of these
+[04:27] confirmations there's an extremely high chance the market will head in the direction we want it to
+[04:33] which is exactly what it does. Same exact thing when it comes to shorting. You want to see price
+[04:37] slowing down and start resisting at the red order block. So a big wick at the top of the candle.
+[04:43] Then you want to see a red confirmation candle exactly at the order block. Again,
+[04:47] it's very important you wait for this red candle to close before entering. Boom,
+[04:52] you got another winning short trade. So that's how to improve the success of the order blocks.
+[04:56] Let's go over when not to enter into an order block. But wait, aren't you forgetting something?
+[05:01] Who the hell are you? Well, I'm Mr. Double Your Money of course. Mr. Wait, what? How are you
+[05:07] doubling your money? It's simple. Have you heard of hankertrade? Hankertrade, which is the forex
+[05:12] broker I use, is running a special promotion where if you deposit money using the link
+[05:17] in my description, they will match it up to 25 grand. So if you deposit say $6,969, the first time
+[05:25] you deposit, they will match that and give you $6,969. And that's just one of the benefits of
+[05:32] using them. They have some of the lowest fees on the market. They have up to 500x leverage.
+[05:36] They have extremely low spreads, negative balance protection, and overall just a really great broker
+[05:41] if you need one for forex. I cannot recommend them enough. So yeah, if you want to be like Mr.
+[05:46] Double Your Money, go to the link in my description and get that first time deposit bonus. Like,
+[05:51] seriously, it's free money. Okay, back to the video. So when should you not enter into an order
+[05:55] block? Like I said earlier, if price breaks through an order block very strongly like this,
+[06:00] do everything within your power to ignore that order block. If the order block is very small
+[06:05] like this, ignore that order block. These order blocks are usually not that strong,
+[06:09] so it's best just to ignore them. The third and final reason to ignore an order block is if
+[06:14] it's already been touched before. So right here, there's an order block, but it has already been
+[06:19] touched. So even though price is hitting it again, we ignore it because it's already been touched
+[06:24] before. And that's it. So now that we know all the rules, let's do some live trades. If you
+[06:29] follow all these rules to a tee, this indicator in itself is extremely powerful. So first example,
+[06:34] price comes down. We see it slowing down at the order block with the bottom width. Good sign.
+[06:39] You then see a bullish green confirmation candle. We only enter once the candle closes.
+[06:44] Once it does, set your stop loss right below the low of the candle and set our take profit at the
+[06:49] recent swing high. Easy trade. Same thing here. Price starts slowly coming down exactly at the
+[06:54] order block. We get a nice big green bullish candle, enter at the close, set our stop loss
+[06:59] below the order block, set our take profit at the recent high, easy profit. Here,
+[07:04] price is starting to come down to the order block. It is slowing down a decent bit, but we never get
+[07:08] a green confirmation candle that closes. So we never enter the trade and look what ends up
+[07:13] happening. It breaks the order block. So we really dodged a bullet there. Here,
+[07:17] we're looking for a short trade on a bearish order block. Price starts coming up to it,
+[07:20] but it breaks through it way too fast with a very bullish candle. So we ignore the signal.
+[07:25] Here's another short example. We see a bearish order block is made. Press comes up to it,
+[07:30] starts slowing down, leaving a big upper wick. Good sign. We then wait for the close of a
+[07:34] red bearish candle. Once it closes, we enter, set our stop loss right above the high of the
+[07:39] order block, set our take profit at the swing, more, easy profit. All in all, I honestly think
+[07:45] this is one of the best tools I've ever made, especially if you pair it with technical analysis
+[07:49] and other trading strategies. If you want to test it out for yourself, you can go to
+[07:53] tradinglab.ai or click the link in the description. Thanks for watching and I'll see you guys next
+[07:57] time. Well, I'm Mr. W. Money, of course.

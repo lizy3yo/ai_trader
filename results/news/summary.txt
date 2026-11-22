@@ -1,0 +1,103 @@
+== 1. SIZE (H1, 2016-2026): release-hour range and whole-day range vs normal, in daily-ATR units
+   US100Cash  NFP hour 0.41 vs 0.20 (2.1x) | CPI hour 0.47 vs 0.19 (2.4x) | FOMC hour 0.66 vs 0.24 (2.8x)
+   US500Cash  NFP hour 0.45 vs 0.20 (2.2x) | CPI hour 0.50 vs 0.20 (2.4x) | FOMC hour 0.73 vs 0.26 (2.8x)
+   GOLD       NFP hour 0.71 vs 0.33 (2.2x) | CPI hour 0.58 vs 0.33 (1.7x) | FOMC hour 0.80 vs 0.16 (4.9x)
+   BTCUSD     NFP hour 0.30 vs 0.21 (1.4x) | CPI hour 0.40 vs 0.21 (1.9x) | FOMC hour 0.45 vs 0.20 (2.2x)
+   EURUSD     NFP hour 0.74 vs 0.31 (2.4x) | CPI hour 0.62 vs 0.31 (2.0x) | FOMC hour 0.90 vs 0.16 (5.6x)
+   GBPUSD     NFP hour 0.61 vs 0.29 (2.1x) | CPI hour 0.56 vs 0.29 (1.9x) | FOMC hour 0.72 vs 0.15 (4.7x)
+   USDJPY     NFP hour 0.70 vs 0.27 (2.6x) | CPI hour 0.58 vs 0.28 (2.1x) | FOMC hour 0.75 vs 0.15 (4.9x)
+   USDCHF     NFP hour 0.73 vs 0.30 (2.4x) | CPI hour 0.59 vs 0.31 (1.9x) | FOMC hour 0.83 vs 0.16 (5.1x)
+   USDCAD     NFP hour 0.71 vs 0.31 (2.3x) | CPI hour 0.54 vs 0.32 (1.7x) | FOMC hour 0.76 vs 0.19 (4.0x)
+   AUDUSD     NFP hour 0.64 vs 0.26 (2.4x) | CPI hour 0.62 vs 0.26 (2.3x) | FOMC hour 0.88 vs 0.15 (5.7x)
+   NZDUSD     NFP hour 0.66 vs 0.27 (2.5x) | CPI hour 0.62 vs 0.27 (2.3x) | FOMC hour 0.88 vs 0.16 (5.6x)
+   Weekly (D1): average absolute weekly move, weeks with NFP+CPI+FOMC news vs weeks with none
+   US500Cash  weeks with 2+ events 1.71% | 1 event 1.70% | none 1.55%
+   US100Cash  weeks with 2+ events 2.30% | 1 event 2.22% | none 2.03%
+   GOLD       weeks with 2+ events 1.43% | 1 event 1.72% | none 1.50%
+   EURUSD     weeks with 2+ events 0.69% | 1 event 0.78% | none 0.74%
+   USDJPY     weeks with 2+ events 1.23% | 1 event 0.98% | none 0.85%
+   BTCUSD     weeks with 2+ events 7.32% | 1 event 6.52% | none 6.16%
+
+== 2. PRE-EVENT DRIFT (H1): buy 16:00 the day before, sell at the bar before the release; vs all other days
+  -- FOMC
+     US100Cash  event days   83  avg +0.137 ATR (t +2.9) | other days avg +0.015 (t +1.0)
+     US500Cash  event days   83  avg +0.061 ATR (t +1.3) | other days avg +0.017 (t +1.2)
+     GOLD       event days   86  avg +0.063 ATR (t +1.2) | other days avg +0.026 (t +1.8)
+     BTCUSD     event days   78  avg +0.082 ATR (t +1.2) | other days avg -0.059 (t -3.4)
+     EURUSD     event days   86  avg +0.014 ATR (t +0.3) | other days avg -0.046 (t -3.3)
+     GBPUSD     event days   86  avg +0.057 ATR (t +1.1) | other days avg -0.043 (t -3.0)
+     USDJPY     event days   86  avg -0.137 ATR (t -2.3) | other days avg -0.035 (t -2.2)
+     USDCHF     event days   86  avg -0.135 ATR (t -2.4) | other days avg -0.070 (t -4.9)
+     USDCAD     event days   86  avg -0.133 ATR (t -2.5) | other days avg -0.027 (t -2.0)
+     AUDUSD     event days   86  avg +0.040 ATR (t +0.6) | other days avg -0.077 (t -5.5)
+     NZDUSD     event days   86  avg -0.004 ATR (t -0.1) | other days avg -0.098 (t -6.9)
+     ALL        event days  932  avg +0.003 ATR (t +0.2) | other days -0.037
+  -- NFP
+     US100Cash  event days  122  avg +0.005 ATR (t +0.2) | other days avg +0.019 (t +2.4)
+     US500Cash  event days  122  avg +0.007 ATR (t +0.2) | other days avg +0.004 (t +0.5)
+     GOLD       event days  125  avg -0.000 ATR (t -0.0) | other days avg +0.029 (t +3.2)
+     BTCUSD     event days  116  avg -0.070 ATR (t -1.5) | other days avg -0.053 (t -4.1)
+     EURUSD     event days  130  avg -0.050 ATR (t -1.6) | other days avg -0.051 (t -5.3)
+     GBPUSD     event days  130  avg -0.042 ATR (t -1.3) | other days avg -0.046 (t -4.5)
+     USDJPY     event days  130  avg +0.002 ATR (t +0.1) | other days avg -0.034 (t -3.0)
+     USDCHF     event days  130  avg -0.062 ATR (t -1.6) | other days avg -0.052 (t -5.2)
+     USDCAD     event days  130  avg +0.005 ATR (t +0.2) | other days avg -0.027 (t -3.2)
+     AUDUSD     event days  130  avg -0.100 ATR (t -2.4) | other days avg -0.064 (t -6.2)
+     NZDUSD     event days  130  avg -0.093 ATR (t -2.4) | other days avg -0.091 (t -8.3)
+     ALL        event days 1395  avg -0.037 ATR (t -3.5) | other days -0.034
+  -- CPI
+     US100Cash  event days  122  avg +0.021 ATR (t +0.8) | other days avg +0.018 (t +2.2)
+     US500Cash  event days  122  avg +0.003 ATR (t +0.1) | other days avg +0.004 (t +0.5)
+     GOLD       event days  127  avg +0.080 ATR (t +2.6) | other days avg +0.024 (t +2.7)
+     BTCUSD     event days  115  avg -0.032 ATR (t -0.6) | other days avg -0.055 (t -4.3)
+     EURUSD     event days  129  avg +0.018 ATR (t +0.5) | other days avg -0.055 (t -5.8)
+     GBPUSD     event days  130  avg +0.026 ATR (t +0.7) | other days avg -0.050 (t -4.9)
+     USDJPY     event days  129  avg -0.028 ATR (t -0.7) | other days avg -0.032 (t -2.8)
+     USDCHF     event days  130  avg -0.135 ATR (t -3.8) | other days avg -0.047 (t -4.8)
+     USDCAD     event days  130  avg -0.036 ATR (t -1.3) | other days avg -0.025 (t -3.0)
+     AUDUSD     event days  130  avg +0.010 ATR (t +0.3) | other days avg -0.071 (t -6.8)
+     NZDUSD     event days  130  avg -0.023 ATR (t -0.6) | other days avg -0.096 (t -8.8)
+     ALL        event days 1394  avg -0.009 ATR (t -0.8) | other days -0.036
+
+== 3-5. AFTER THE RELEASE (H1): follow / fade the release bar, in daily-ATR units after costs
+   CPI  3A follow, stop other end of release bar, exit 16:00   n 1392 avg -0.084 ATR t  -7.6 | markets + 0/11 | halves -0.071 -0.098
+   CPI  3B follow, no stop, exit 16:00                         n 1392 avg -0.102 ATR t  -6.5 | markets + 0/11 | halves -0.124 -0.081
+   CPI  3C follow, exit 16:00, 2x spread                       n 1392 avg -0.144 ATR t  -9.0 | markets + 0/11 | halves -0.174 -0.115
+   CPI  4A fade, exit after 1 hour                             n 1392 avg -0.019 ATR t  -2.6 | markets + 3/11 | halves -0.045 +0.007
+   CPI  4B fade, exit 16:00                                    n 1392 avg +0.018 ATR t  +1.2 | markets + 8/11 | halves +0.025 +0.011
+   FOMC 3A follow, stop other end of release bar, exit 16:00   n  932 avg -0.010 ATR t  -1.1 | markets + 4/11 | halves -0.035 +0.014
+   FOMC 3B follow, no stop, exit 16:00                         n  932 avg -0.022 ATR t  -2.1 | markets + 1/11 | halves -0.044 +0.000
+   FOMC 3C follow, exit 16:00, 2x spread                       n  932 avg -0.065 ATR t  -6.0 | markets + 1/11 | halves -0.095 -0.034
+   FOMC 4A fade, exit after 1 hour                             n  932 avg -0.064 ATR t  -6.2 | markets + 0/11 | halves -0.058 -0.069
+   FOMC 4B fade, exit 16:00                                    n  932 avg -0.064 ATR t  -6.2 | markets + 0/11 | halves -0.058 -0.069
+   NFP  3A follow, stop other end of release bar, exit 16:00   n 1385 avg -0.061 ATR t  -5.6 | markets + 0/11 | halves -0.055 -0.067
+   NFP  3B follow, no stop, exit 16:00                         n 1385 avg -0.075 ATR t  -5.5 | markets + 0/11 | halves -0.048 -0.102
+   NFP  3C follow, exit 16:00, 2x spread                       n 1385 avg -0.117 ATR t  -8.5 | markets + 0/11 | halves -0.098 -0.137
+   NFP  4A fade, exit after 1 hour                             n 1385 avg -0.032 ATR t  -4.6 | markets + 1/11 | halves -0.059 -0.004
+   NFP  4B fade, exit 16:00                                    n 1385 avg -0.011 ATR t  -0.8 | markets + 4/11 | halves -0.053 +0.031
+
+== 3-5. AFTER THE RELEASE (M15): follow / fade the release bar, in daily-ATR units after costs
+   CPI  3A follow, stop other end of release bar, exit 16:00   n  509 avg -0.066 ATR t  -3.3 | markets + 0/11 | halves -0.010 -0.121
+   CPI  3B follow, no stop, exit 16:00                         n  509 avg -0.054 ATR t  -2.3 | markets + 3/11 | halves +0.033 -0.141
+   CPI  3C follow, exit 16:00, 2x spread                       n  509 avg -0.088 ATR t  -3.7 | markets + 0/11 | halves -0.000 -0.176
+   CPI  4A fade, exit after 1 hour                             n  509 avg -0.007 ATR t  -0.6 | markets + 4/11 | halves -0.014 +0.000
+   CPI  4B fade, exit 16:00                                    n  509 avg -0.014 ATR t  -0.6 | markets + 4/11 | halves -0.100 +0.070
+   CPI  5 30-min range breakout, stop other side, exit 16:00   n  479 avg -0.052 ATR t  -2.6 | markets + 2/11 | halves -0.029 -0.074
+   FOMC 3A follow, stop other end of release bar, exit 16:00   n  356 avg -0.005 ATR t  -0.2 | markets + 4/11 | halves -0.098 +0.088
+   FOMC 3B follow, no stop, exit 16:00                         n  356 avg +0.024 ATR t  +0.8 | markets + 7/11 | halves -0.005 +0.053
+   FOMC 3C follow, exit 16:00, 2x spread                       n  356 avg -0.011 ATR t  -0.4 | markets + 4/11 | halves -0.038 +0.016
+   FOMC 4A fade, exit after 1 hour                             n  356 avg -0.090 ATR t  -3.9 | markets + 1/11 | halves -0.045 -0.134
+   FOMC 4B fade, exit 16:00                                    n  356 avg -0.094 ATR t  -3.1 | markets + 1/11 | halves -0.062 -0.126
+   FOMC 5 30-min range breakout, stop other side, exit 16:00   n  288 avg -0.020 ATR t  -0.7 | markets + 4/11 | halves -0.179 +0.139
+   NFP  3A follow, stop other end of release bar, exit 16:00   n  512 avg -0.070 ATR t  -3.1 | markets + 1/11 | halves -0.033 -0.108
+   NFP  3B follow, no stop, exit 16:00                         n  512 avg -0.113 ATR t  -3.9 | markets + 1/11 | halves -0.108 -0.117
+   NFP  3C follow, exit 16:00, 2x spread                       n  512 avg -0.148 ATR t  -5.1 | markets + 1/11 | halves -0.143 -0.153
+   NFP  4A fade, exit after 1 hour                             n  512 avg +0.019 ATR t  +1.4 | markets + 8/11 | halves +0.014 +0.024
+   NFP  4B fade, exit 16:00                                    n  512 avg +0.042 ATR t  +1.5 | markets + 6/11 | halves +0.040 +0.044
+   NFP  5 30-min range breakout, stop other side, exit 16:00   n  475 avg +0.009 ATR t  +0.4 | markets + 6/11 | halves +0.081 -0.063
+
+== 6. NEWS FILTER FOR THE PROVEN BOTS (whole-history replay, trades closed 2016+)
+   sp500  held over a news day            :   61 trades avg -0.023R | other  134 trades avg +0.109R | difference t +2.1 | total if skipped: +14.6R vs all +13.2R
+   sp500  opened on / the day before news :   38 trades avg -0.020R | other  157 trades avg +0.089R | difference t +1.4 | total if skipped: +14.0R vs all +13.2R
+   gold   held over a news day            :   58 trades avg +0.210R | other  149 trades avg +0.381R | difference t +0.8 | total if skipped: +56.7R vs all +68.9R
+   gold   opened on / the day before news :   49 trades avg +0.193R | other  158 trades avg +0.376R | difference t +0.8 | total if skipped: +59.4R vs all +68.9R

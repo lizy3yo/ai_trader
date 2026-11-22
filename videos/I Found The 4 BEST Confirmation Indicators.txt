@@ -1,0 +1,248 @@
+# I Found The 4 BEST Confirmation Indicators
+# duration 8.8 min
+
+[00:00] Everybody hates false breakouts.
+[00:03] Why are you the way that you are?
+[00:04] But what if I told you there were indicators out there to one not only give you confirmation on your trades
+[00:10] But also help prevent you from entering trades like this
+[00:15] That would be pretty cool, right?
+[00:16] God damn, that would be awesome.
+[00:18] Well, luckily for you
+[00:19] I've been scavenging trading view the last couple weeks for indicators for this exact purpose.
+[00:25] Trading view default indicators, community scripts, custom scripts, private indicators
+[00:30] And oh boy have I found some good ones.
+[00:32] You can add any one of these indicators to your already made strategy to improve it
+[00:37] and hopefully increase the win rate of your very own strategy.
+[00:40] I'll be showing you confirmation indicators for lower timeframes like the one minute and five minute
+[00:44] and I'll also be showing you ones that are for longer timeframes like the one hour or daily.
+[00:49] All of these indicators I'm about to show you are complete game changers
+[00:52] and will forever change the way you trade.
+[00:54] Let's get straight to it.
+[00:56] To start our list off strong, we're gonna start with the trend meter indicator.
+[00:59] Now, if you've watched my videos before, I've used this indicator in many of my strategies
+[01:03] and there's a reason for that.
+[01:05] It's a f***ing good indicator.
+[01:06] To add it to your chart, go to trading view, click the indicators tab and type in trend meter
+[01:11] and click this one by this guy.
+[01:13] Once you have it added to your chart, this little guy will show up.
+[01:17] Now, this one is extremely easy to use.
+[01:20] All you need to do is have all these dots and lines green
+[01:22] including this dot up here that will occasionally show up.
+[01:25] Every single one of them must be green.
+[01:29] This is important as this will confirm the signal is strong.
+[01:32] Each one of these dots or lines represents a specific indicator.
+[01:35] When green, that means the indicator is giving a bullish signal.
+[01:38] When red, that means the indicator is giving a bearish signal.
+[01:41] If you go to the settings of the indicator, it'll show you all the indicators it uses.
+[01:45] I personally keep all these settings at default, but you can change them if you desire.
+[01:49] The one setting I do like to change is go to the styles tab and uncheck the signals one box.
+[01:54] Now, I already know I'm gonna get this question.
+[01:56] What timeframe does this indicator work best on?
+[01:59] So, I might as well answer it now.
+[02:01] This indicator will work for all timeframes.
+[02:03] But, after using it for many trades myself,
+[02:06] I figured that it works best on larger timeframes like the one hour or daily.
+[02:10] Let me show you an example of how we can use this indicator
+[02:12] to get more profitable trades and not get as many false breakouts.
+[02:16] But first, it would be pretty rude of me not to talk about today's sponsor.
+[02:19] CEX.io, the C-E-X-iest crypto exchange on the internet.
+[02:24] See what I did there?
+[02:25] Now, you might be asking.
+[02:27] What makes them so C-E-X-y?
+[02:28] Well, for starters, they have instant buy and sell for all cryptos.
+[02:32] And they accept basically every payment method out there.
+[02:35] Credit and debit cards, bank transfers, e-wallets, everything.
+[02:38] They have a hundred cryptocurrencies to choose from,
+[02:41] instant crypto and fiat withdrawals,
+[02:42] and they've been in the game since 2013.
+[02:45] So, yeah, they know what they're doing.
+[02:46] They also have a really nice API.
+[02:48] So, if you've ever wanted to make a bot to automate your trades,
+[02:51] you could easily hook it up to their exchange.
+[02:53] On top of that, they have one of the most user-friendly interfaces I've ever seen.
+[02:57] And one of the coolest parts is they offer a staking program
+[03:00] to where you can get up to 23% APY, 23%.
+[03:05] So, just choose whichever coin you want to stake,
+[03:08] sit on your couch for a year,
+[03:09] and you made 23% of what you put in for doing absolutely nothing,
+[03:13] which is pretty crazy.
+[03:15] So, go check them out.
+[03:16] I'll leave a link in the description back to the video.
+[03:18] Let me show you an example of how we can use this indicator
+[03:20] to get more profitable trades and not get as many false breakouts.
+[03:24] For this example, my base trading strategy
+[03:26] will be one that you would learn from straight out of kindergarten.
+[03:29] Just a simple moving average strategy
+[03:31] where I have a 50 EMA and a 200 EMA,
+[03:33] and I only enter a trade when the 50 EMA crosses above the 200 EMA.
+[03:38] Now, here's the problem.
+[03:39] With this strategy,
+[03:40] you're going to have times when the market is consolidating
+[03:43] and it's going to give you an entry point.
+[03:44] But it turns out it was a false signal
+[03:46] and you're going to have a losing trade.
+[03:48] We do not like this.
+[03:50] How do you fix this?
+[03:51] Add the trend meter.
+[03:52] So, you will only enter
+[03:53] if the base strategy gives you an entry signal
+[03:56] and all the dots and lines are green on the trend meter.
+[03:58] So, as an example,
+[04:00] the EMA is crossed giving us an entry signal for our base strategy,
+[04:03] but not all the dots were green on the trend meter.
+[04:05] So, we wouldn't enter this trade
+[04:07] and look what happens.
+[04:08] It was a false signal.
+[04:09] Then this time we see the EMA is crossed
+[04:11] and gave us another entry signal.
+[04:13] We look at the trend meter
+[04:14] and all the dots and lines are green.
+[04:16] So, we would enter in this trade.
+[04:18] This time it works out and the chart goes up.
+[04:20] You can do the same exact thing with shorts.
+[04:22] Just make sure all the dots and lines are red.
+[04:24] This will insanely increase the chance
+[04:26] of your chart going in the direction you want it to.
+[04:28] You can replace the moving averages
+[04:30] with whatever strategy you personally use.
+[04:32] Now, it's time to move on to the next confirmation indicator
+[04:35] and this one is one of my all-time favorites.
+[04:38] Go to the indicators tab
+[04:39] and type in Donchin Trend Ribbon.
+[04:41] This one right here.
+[04:43] Once you have it added to your chart,
+[04:44] you'll get something that looks like this.
+[04:46] It's a pretty straightforward indicator,
+[04:47] but it gives so much value.
+[04:50] When the bars are green, you should be buying.
+[04:52] When the bars are red, you should be selling.
+[04:54] But what timeframe does it work on?
+[04:55] You again?
+[04:56] Well, this indicator actually works on all timeframes
+[04:59] a lot better than the last one.
+[05:00] So, it can be used to filter out trades
+[05:03] on shorter timeframes like the one minute or five minute,
+[05:06] but it can also be used on the one hour or the daily.
+[05:08] Whatever you want, really.
+[05:09] Of course, this indicator will perform better
+[05:12] on higher timeframes.
+[05:13] So, just keep that in mind.
+[05:14] Let me show you an example of how to use this indicator.
+[05:17] So, for this example,
+[05:18] I'm going to be using the Supertrend indicator
+[05:20] as my base strategy.
+[05:21] It just gives you very basic buy and sell signals.
+[05:24] If we look at this Bitcoin chart,
+[05:25] you can see that the Supertrend indicator
+[05:27] gives you a buy signal.
+[05:28] But if we look at the Donchin indicator,
+[05:30] it has red bars.
+[05:31] So, we would not end up taking this trade.
+[05:34] If we move a little bit forward,
+[05:35] the Supertrend indicator gives a sell signal.
+[05:37] If we scroll down, the Donchin is also red.
+[05:40] So, we would enter a short here
+[05:42] and look what happens.
+[05:43] Price falls.
+[05:44] So, you could have very easily predicted
+[05:46] the fall of Bitcoin with this simple strategy.
+[05:48] Here's another example.
+[05:49] Supertrend just turned green.
+[05:50] So, we take a look at the Donchin indicator
+[05:52] to confirm the signal.
+[05:54] We see that it is also green.
+[05:55] So, we enter a trade.
+[05:56] Look what happens.
+[05:57] A huge uptrend.
+[05:58] With this indicator,
+[05:59] I like to keep all the settings at default.
+[06:01] On to the next one.
+[06:04] For this next one,
+[06:05] go to the indicators tab
+[06:06] and type in FMUS system.
+[06:08] Three different indicators will show up.
+[06:10] You can choose any one of them
+[06:11] as they're all the same.
+[06:12] When you add it to your chart,
+[06:14] it'll look like this.
+[06:15] There are gonna be many rows of rectangles.
+[06:17] Each rectangle represents a different indicator.
+[06:19] With this specific indicator,
+[06:20] you can add up to 10 different indicators,
+[06:23] including, but not limited to,
+[06:25] EMA Cross, RSI, EMA 20, EMA 50, EMA 55, EMA 75,
+[06:29] SMA 100, SMA 200, Pivot, and MACD.
+[06:31] You have the option to enable or disable
+[06:34] any indicator you sow, please.
+[06:36] If for some reason you've had an absolute hatred
+[06:38] for RSI since you were four years old,
+[06:40] you can simply just uncheck the checked box
+[06:42] and it won't show up on the indicator.
+[06:43] So just like the other confirmation indicators,
+[06:45] this one is very easy to use.
+[06:48] But what time frame?
+[06:49] All time frames.
+[06:50] This indicator works on all time frames.
+[06:52] Remember, higher time frames will work better though.
+[06:54] So with this indicator,
+[06:56] a buy signal would be every single rectangle's green
+[06:58] for a strong bullish uptrend.
+[07:00] So here we have our super trend indicator again
+[07:02] for the base strategy.
+[07:03] We see a buy signal,
+[07:05] but we look at our FMUS system
+[07:06] and see that not all the rectangles are green.
+[07:08] So we do not enter this trade.
+[07:11] And that actually ended up being a good decision
+[07:13] because the market was consolidating
+[07:15] and this ended up being a false signal.
+[07:17] Here's an example where we get a buy signal
+[07:18] from the super trend indicator.
+[07:20] We then check the FMUS system
+[07:21] and it has all green rectangles
+[07:23] confirming that we are good to go.
+[07:25] So we enter.
+[07:26] The price heads upwards
+[07:27] making this a successful trade yet again.
+[07:30] Now it's time for the fourth and final indicator.
+[07:33] This last and final indicator works wonders
+[07:36] for long-term trades.
+[07:37] When I say long-term,
+[07:38] I mean a trade that is on the one hour time frame or higher.
+[07:41] Just like the other indicators,
+[07:42] the higher the time frame,
+[07:44] the more accurate this indicator will be.
+[07:46] Go to the indicators tab
+[07:47] and type in hakult, hakult?
+[07:49] Yeah, this one right here.
+[07:50] Same type of strategy applies.
+[07:52] You only buy when the indicator is green
+[07:54] and you only short when the indicator is red.
+[07:56] As you can see,
+[07:57] this indicator is pretty accurate
+[07:58] on the higher time frames.
+[08:00] When this indicator is green,
+[08:01] the market is trending up.
+[08:02] When the indicator is red,
+[08:03] the market is trending downwards.
+[08:05] All of these indicators I share with you
+[08:07] are really great at confirming entries and exits,
+[08:09] but none of them should be used by themselves.
+[08:11] These are confirmation indicators,
+[08:13] not entry indicators.
+[08:14] Pair them with whatever strategy you're currently using
+[08:17] and it'll help you make better confirmed trading decisions.
+[08:20] Test them out with your own strategies
+[08:21] and let our community know
+[08:23] which one worked best for you.
+[08:24] You can do that by joining the Trading Lab Discord
+[08:27] where you can talk to other like-minded traders
+[08:29] about trading.
+[08:30] I'll leave a link to the Discord in the description.
+[08:32] If you want to see how to double your account size
+[08:34] within 30 days,
+[08:36] watch this video
+[08:37] because I backtested a strategy a hundred times
+[08:39] and the results were pretty good.
+[08:41] Thanks for watching
+[08:42] and I'll see you guys next time.

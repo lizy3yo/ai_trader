@@ -1,0 +1,75 @@
+== A1. COST WALL: real XM Standard spread (ticks) vs the typical 1-minute and 5-minute move
+   (median by hour of the New York day; 'cost share' = spread / median 1-min range)
+   EURUSD      98 days of ticks | best hour 10:00 NY: spread 0.0002, 1-min range 0.00017 (118% cost share), 5-min range 0.00042 (48%) | worst hour cost share 3350% | all-day median spread 0.0002
+   GBPUSD      98 days of ticks | best hour 10:00 NY: spread 0.00023, 1-min range 0.00022 (105% cost share), 5-min range 0.00053 (43%) | worst hour cost share 2167% | all-day median spread 0.00024
+   USDJPY      98 days of ticks | best hour 10:00 NY: spread 0.024, 1-min range 0.027 (89% cost share), 5-min range 0.064 (37%) | worst hour cost share 2867% | all-day median spread 0.025
+   GOLD        99 days of ticks | best hour 09:00 NY: spread 0.55, 1-min range 2.84 (19% cost share), 5-min range 6.69 (8%) | worst hour cost share 65% | all-day median spread 0.55
+   US500Cash   98 days of ticks | best hour 10:00 NY: spread 0.8, 1-min range 2.99 (27% cost share), 5-min range 6.96 (11%) | worst hour cost share 107% | all-day median spread 0.8
+   US100Cash   96 days of ticks | best hour 10:00 NY: spread 2.9, 1-min range 19.545 (15% cost share), 5-min range 44.95 (6%) | worst hour cost share 54% | all-day median spread 2.9
+   BTCUSD     136 days of ticks | best hour 10:00 NY: spread 40, 1-min range 64.9 (62% cost share), 5-min range 169.45 (24%) | worst hour cost share 208% | all-day median spread 40
+   Break-even win rate of a 1:1 scalp = (1 + spread/stop) / 2:
+   EURUSD     at 10:00 NY -> stop = 1x 1-min range: 109% | stop = 2x 1-min range: 79% | stop = 4x 1-min range: 65%
+   GBPUSD     at 10:00 NY -> stop = 1x 1-min range: 102% | stop = 2x 1-min range: 76% | stop = 4x 1-min range: 63%
+   USDJPY     at 10:00 NY -> stop = 1x 1-min range: 94% | stop = 2x 1-min range: 72% | stop = 4x 1-min range: 61%
+   GOLD       at 09:00 NY -> stop = 1x 1-min range: 60% | stop = 2x 1-min range: 55% | stop = 4x 1-min range: 52%
+   US500Cash  at 10:00 NY -> stop = 1x 1-min range: 63% | stop = 2x 1-min range: 57% | stop = 4x 1-min range: 53%
+   US100Cash  at 10:00 NY -> stop = 1x 1-min range: 57% | stop = 2x 1-min range: 54% | stop = 4x 1-min range: 52%
+   BTCUSD     at 10:00 NY -> stop = 1x 1-min range: 81% | stop = 2x 1-min range: 65% | stop = 4x 1-min range: 58%
+
+== A2. RANDOM 1:1 SCALPS at each market's cheapest hour (Aug-Nov 2026 M1 and M5, real bar spreads)
+   = what costs alone take per trade; a scalping edge must be bigger than this just to break even
+   EURUSD     M1 stop = target = 1 ATR: 3000 trades, win   2%, avg -0.967R per trade
+   EURUSD     M1 stop = target = 2 ATR: 3000 trades, win  15%, avg -0.700R per trade
+   EURUSD     M1 stop = target = 3 ATR: 3000 trades, win  25%, avg -0.487R per trade
+   EURUSD     M5 stop = target = 1 ATR: 816 trades, win  19%, avg -0.610R per trade
+   EURUSD     M5 stop = target = 2 ATR: 816 trades, win  33%, avg -0.356R per trade
+   EURUSD     M5 stop = target = 3 ATR: 816 trades, win  40%, avg -0.236R per trade
+   GBPUSD     M1 stop = target = 1 ATR: 3000 trades, win   2%, avg -0.957R per trade
+   GBPUSD     M1 stop = target = 2 ATR: 3000 trades, win  17%, avg -0.661R per trade
+   GBPUSD     M1 stop = target = 3 ATR: 3000 trades, win  28%, avg -0.437R per trade
+   GBPUSD     M5 stop = target = 1 ATR: 828 trades, win  22%, avg -0.567R per trade
+   GBPUSD     M5 stop = target = 2 ATR: 828 trades, win  41%, avg -0.170R per trade
+   GBPUSD     M5 stop = target = 3 ATR: 828 trades, win  37%, avg -0.225R per trade
+   USDJPY     M1 stop = target = 1 ATR: 3000 trades, win   7%, avg -0.852R per trade
+   USDJPY     M1 stop = target = 2 ATR: 3000 trades, win  24%, avg -0.514R per trade
+   USDJPY     M1 stop = target = 3 ATR: 3000 trades, win  32%, avg -0.362R per trade
+   USDJPY     M5 stop = target = 1 ATR: 828 trades, win  27%, avg -0.455R per trade
+   USDJPY     M5 stop = target = 2 ATR: 828 trades, win  36%, avg -0.268R per trade
+   USDJPY     M5 stop = target = 3 ATR: 828 trades, win  42%, avg -0.154R per trade
+   GOLD       M1 stop = target = 1 ATR: 3000 trades, win  39%, avg -0.219R per trade
+   GOLD       M1 stop = target = 2 ATR: 3000 trades, win  46%, avg -0.071R per trade
+   GOLD       M1 stop = target = 3 ATR: 3000 trades, win  47%, avg -0.057R per trade
+   GOLD       M5 stop = target = 1 ATR: 864 trades, win  45%, avg -0.104R per trade
+   GOLD       M5 stop = target = 2 ATR: 864 trades, win  49%, avg -0.036R per trade
+   GOLD       M5 stop = target = 3 ATR: 864 trades, win  47%, avg -0.052R per trade
+   US500Cash  M1 stop = target = 1 ATR: 3000 trades, win  33%, avg -0.347R per trade
+   US500Cash  M1 stop = target = 2 ATR: 3000 trades, win  41%, avg -0.180R per trade
+   US500Cash  M1 stop = target = 3 ATR: 3000 trades, win  46%, avg -0.086R per trade
+   US500Cash  M5 stop = target = 1 ATR: 864 trades, win  45%, avg -0.102R per trade
+   US500Cash  M5 stop = target = 2 ATR: 864 trades, win  50%, avg +0.003R per trade
+   US500Cash  M5 stop = target = 3 ATR: 864 trades, win  45%, avg -0.081R per trade
+   US100Cash  M1 stop = target = 1 ATR: 3000 trades, win  39%, avg -0.214R per trade
+   US100Cash  M1 stop = target = 2 ATR: 3000 trades, win  46%, avg -0.071R per trade
+   US100Cash  M1 stop = target = 3 ATR: 3000 trades, win  45%, avg -0.098R per trade
+   US100Cash  M5 stop = target = 1 ATR: 864 trades, win  46%, avg -0.081R per trade
+   US100Cash  M5 stop = target = 2 ATR: 864 trades, win  45%, avg -0.089R per trade
+   US100Cash  M5 stop = target = 3 ATR: 864 trades, win  49%, avg -0.054R per trade
+   BTCUSD     M1 stop = target = 1 ATR: 3000 trades, win  21%, avg -0.574R per trade
+   BTCUSD     M1 stop = target = 2 ATR: 3000 trades, win  31%, avg -0.387R per trade
+   BTCUSD     M1 stop = target = 3 ATR: 3000 trades, win  35%, avg -0.294R per trade
+   BTCUSD     M5 stop = target = 1 ATR: 828 trades, win  31%, avg -0.381R per trade
+   BTCUSD     M5 stop = target = 2 ATR: 828 trades, win  39%, avg -0.222R per trade
+   BTCUSD     M5 stop = target = 3 ATR: 828 trades, win  43%, avg -0.147R per trade
+
+== A3. DOLLARS PER DAY
+   A scalper risking 2% per trade, 5 trades a day, 250 trading days, with an edge of +0.05R per trade AFTER
+   costs (already better than anything found in 24 rounds):
+     $   300: about $1.50 a day
+     $ 1,000: about $5.00 a day
+     $ 5,000: about $25.00 a day
+     $10,000: about $50.00 a day
+     $25,000: about $125.00 a day
+   Proven bots at 2% risk, average dollars per trading day over their history (results/scaling.json):
+     sp500    $1,000: $0.11/day | $2,500: $0.35/day | $5,000: $0.77/day | $10,000: $1.59/day | $25,000: $4.05/day
+     gold     $1,000: $0.48/day | $2,500: $1.44/day | $5,000: $3.25/day | $10,000: $6.70/day | $25,000: $17.04/day
+     jp225    $1,000: $0.06/day | $2,500: $0.14/day | $5,000: $0.28/day | $10,000: $0.57/day | $25,000: $1.42/day

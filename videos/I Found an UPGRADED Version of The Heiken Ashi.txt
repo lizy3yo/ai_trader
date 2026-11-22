@@ -1,0 +1,78 @@
+# I Found an UPGRADED Version of The Heiken Ashi
+# duration 6.5 min
+
+[00:00] you need to stop using the Hakanashi right now. I found a new indicator that is infinitely better
+[00:05] than the Hakanashi. The Hakanashi is an indicator that a lot of traders use to find the general
+[00:10] direction of the market clearing out the noise of regular candlesticks. But what if I told you I
+[00:14] found a secret indicator that performs way better than a normal Hakanashi? Actually to be specific
+[00:21] I back tested this indicator and it's two times more profitable than a normal Hakanashi. Oh come
+[00:27] on back buddy there you go. This indicator is way better for multiple reasons and I'm going to share
+[00:32] with you what this indicator is, how to use it to its best potential, and I'm going to even share with
+[00:36] you a profitable strategy with this indicator. Let's get straight to it. Okay so this is your typical
+[00:41] normal candlesticks where there's a bunch of red and green everywhere and the chart is pretty hard
+[00:46] to tell which way the price is heading with all this noise. This is bad because it could lead to
+[00:52] a bunch of false signals. This sucks. Now introducing the Hakanashi. It eliminates the
+[00:58] noise to where the candles are replaced and you can clearly see which direction the market is heading
+[01:03] making it a lot easier to read the chart. But this indicator isn't perfect. One of the main
+[01:09] issues with the Hakanashi is it doesn't provide the juicy information normal candlesticks do. It
+[01:14] only provides the smoothed out version of the price not the real price. For example normal
+[01:20] candlesticks have wicks which can tell a lot about where the chart is going to head next. That's
+[01:24] until God himself made this new secret indicator. Actually his name is Jack VMK but you get my point
+[01:31] it's a good indicator. Now the reason this indicator is so good is because instead of
+[01:35] replacing your candlesticks it just adds a Hakanashi overlay so you can see both the price
+[01:41] action of the candles and the Hakanashi all in one so you get the best of both worlds. But
+[01:46] that's not all. Another great thing about this indicator is it's way better at not providing
+[01:50] false signals compared to the normal Hakanashi. For example this is a chart with the normal
+[01:55] Hakanashi. As you can see it provided a lot of green candles in this uptrend but then it
+[01:59] placed some red ones where it could have easily faked you out and made you sell early. Now
+[02:04] this is the same exact chart with the improved version of the Hakanashi and as you can see
+[02:09] it only provided green candles. So there's no fake outs and you would have made way more
+[02:14] profit on this trade. So now that we know why this indicator is so good let's add it to our chart
+[02:20] and give you the best possible settings for this indicator. I'll be using trading view as my
+[02:24] charting platform. If you don't yet have it I'll leave a link in my description. Go to the indicators
+[02:29] tab and type in smooth Hakanashi and click this one by Jack VMK. Next go to this setting.
+[02:34] All right now the optimal settings depends on what type of trader you are. If you're a
+[02:39] short-term trader I would recommend changing these two settings to five and five as this makes
+[02:44] it better at analyzing short-term price movement. If you're more of a long-term trader change these
+[02:50] settings to 20 and 20 as that will make it better at finding long-term trends. For the sake of this
+[02:55] video we're going to be somewhat in the middle so we're going to keep it at default at 10 and 10.
+[03:00] So this is how I use the indicator. Green candles signals an uptrend, red candles signals a
+[03:06] downtrend. This means it's great for signaling possible reversals. But here's a secret trick
+[03:11] you can use in order to raise the chance of you finding these perfect reversals. You can use the
+[03:16] size of the Hakanashi candles as a way to identify strength. For example here the candles start off
+[03:21] small and start to slowly get larger and larger signaling the market is gaining momentum and
+[03:26] strength same thing with weakness. If the candles start to get smaller you can easily identify the
+[03:31] market is losing momentum and is getting ready to reverse. So here the chart is in a downtrend
+[03:36] signaled by the red candle but you can start to see the candles are getting smaller and smaller
+[03:41] showing it's losing the downwards momentum. Then we get a green candle. This signals a market shift
+[03:46] is likely to occur which is exactly what happened. So now you know the basics. You now know why this
+[03:51] new indicator is better than the normal Hakanashi and where to begin to start reading it. Now it's
+[03:56] time to get into some actual profitable strategies using this indicator. But first let me show you
+[04:02] a site called hankertrade. Ever heard of it? They are a forex and crypto broker that have extremely
+[04:07] low spreads and low commissions. Some of the best on the market which who doesn't like saving
+[04:11] money on commissions. They also have an extremely friendly support team who will answer any type of
+[04:17] question you have. And the best part they are running a special promo where if you sign up with
+[04:22] the link in my description they will match whatever you first deposit. So if you put in $100 they will
+[04:28] match that and give you $100. That sounds like a deal. Sign up with my link and make sure you use
+[04:34] that special promo. It's free money. Okay now that that's done let's get into one of my favorite
+[04:38] strategies with this indicator. Now I really want to make this clear. You should not enter a long
+[04:43] just because the Hakanashi turns green and enter a short position because it turns red. This will
+[04:49] not work in the long term. Instead you should do this. First you want to find a strong downtrend.
+[04:55] Again we can do this by finding red Hakanashi candles and we want to see the candles getting
+[05:00] larger and larger. Signaling this is a strong downwards trend. The next step is we want to find
+[05:05] a trend change. We can do that by seeing the red candles starting to get smaller and smaller and
+[05:10] the color shift from red to green. But you don't want to enter just yet. Instead we are
+[05:16] essentially going to use this new Hakanashi candle as a support. You're going to wait for
+[05:20] price to do a pullback and come back down to these Hakanashi candles. But we still need a
+[05:25] little bit more confirmation. So wait for price to show it's going to respect this area by giving
+[05:31] a green candle. Once we get a green candle we can now officially enter the trade. You're going to
+[05:35] want to set your stop loss at the low of where the pullback came to the Hakanashi candles
+[05:40] earlier. Then you're going to want to set your take profit to a 1.5 risk to reward ratio. Next
+[05:46] you're going to wait for price to hit your take profit. But we aren't done yet. Once price hits your
+[05:51] take profit sell half of your position for guaranteed profits. Then move your stop loss to
+[05:57] your entry. We're then going to wait for the Hakanashi to turn red to sell the rest of her
+[06:02] position. Once it does exit the trade fully for some really nice profit. This is an absolute
+[06:08] beautiful strategy. I absolutely love it. Test it out yourself and let me know how it works for
+[06:13] you on Instagram. Next we're going to go over how I made over $70,000 in 60 days using
+[06:20] this specific strategy. This one is one of my absolute favorites I use every day.
+[06:24] Thanks for watching and I'll see you guys next time.

@@ -89,6 +89,8 @@ def load(m: str, tf: str, resample: str | None = None) -> dict | None:
     ny = d.time.dt.tz_localize("Europe/Athens", ambiguous="NaT", nonexistent="NaT").dt.tz_convert("America/New_York")
     d["ny"] = ny.dt.tz_localize(None)
     d = d.dropna(subset=["ny"]).sort_values("ny").reset_index(drop=True)
+    if m not in ("GOLD", "BTCUSD", "US500Cash", "US100Cash"):
+        d = d[d.ny >= "1999-01-01"].reset_index(drop=True)   # pre-1999 FX bars are partly flat (added 2026-11-22)
     C = costs(m)
     d["sp"] = d.spread * C["point"]
     if resample:
@@ -200,10 +202,13 @@ def evaluate(B, fill_i, end, d, entry, stop, tgt, sig_i):
 
 
 def run_orders(B, orders):
-    """orders: (sig_i, start, expire, end, d, limit|None, stop, tgt), one position at a time."""
-    rows, busy = [], -1
-    for sig_i, start, expire, end, d, limit, stop, tgt in sorted(orders, key=lambda x: x[1]):
-        if start <= busy or start >= B["n"]:
+    """orders: (sig_i, start, expire, end, d, limit|None, stop, tgt), one position at a time.
+    Every order's fill is found first; trades are then taken in FILL order (taking them in
+    order-placement order let a later-filling order block earlier fills, which used future
+    information and tended to drop losing trades; fixed 2026-11-21)."""
+    fills = []
+    for sig_i, start, expire, end, d, limit, stop, tgt in orders:
+        if start >= B["n"]:
             continue
         if limit is None:
             fi = start
@@ -213,6 +218,11 @@ def run_orders(B, orders):
             if fi is None:
                 continue
         if (fp - stop) * d <= 0 or (tgt - fp) * d <= 0:
+            continue
+        fills.append((fi, sig_i, end, d, fp, stop, tgt))
+    rows, busy = [], -1
+    for fi, sig_i, end, d, fp, stop, tgt in sorted(fills, key=lambda x: (x[0], x[1])):
+        if fi <= busy:
             continue
         r = evaluate(B, fi, max(end, fi), d, fp, stop, tgt, sig_i)
         busy = r.pop("exit_i")
@@ -445,9 +455,8 @@ def fib_fvg(B15, B4, k=2):
             zones.append((t4[x] + np.timedelta64(4, "h"), -1, h4[x], l4[x - 2], x))
     rows, busy = [], -1
     zi_start = np.searchsorted(t15, np.array([z[0] for z in zones], dtype="datetime64[ns]"))
+    cands = []
     for (zt, d, zb, ztop, x4), i0 in zip(zones, zi_start):
-        if i0 <= busy:
-            continue
         i_end = min(i0 + 60 * 16, B15["n"] - 2)         # zone lives ~60 H4 bars
         state, ext, ext_i = 0, None, -1
         i = i0
@@ -482,11 +491,15 @@ def fib_fvg(B15, B4, k=2):
                             fi, fp = j, max(lim, o[j]); break
                         far = max(far, h[j]) if d > 0 else min(far, l[j])
                     if fi is not None and (fp - ext) * d > 0 and (far - fp) * d > 0:
-                        r = evaluate(B15, fi, fi + 96, d, fp, ext, far, i)
-                        busy = r.pop("exit_i")
-                        rows.append(r)
+                        cands.append((fi, i, d, fp, ext, far))
                     break
             i += 1
+    for fi, i, d, fp, ext, far in sorted(cands):      # take trades in FILL order
+        if fi <= busy:
+            continue
+        r = evaluate(B15, fi, fi + 96, d, fp, ext, far, i)
+        busy = r.pop("exit_i")
+        rows.append(r)
     return rows
 
 

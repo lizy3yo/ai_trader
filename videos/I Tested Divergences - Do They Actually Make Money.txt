@@ -1,0 +1,170 @@
+# I Tested Divergences - Do They Actually Make Money
+# duration 9.2 min
+
+[00:00] I studied for the past week testing divergences, and to my surprise, I found some pretty groundbreaking information.
+[00:06] Look, I make tons of videos on different trading strategies, different indicators, and trading tips in general.
+[00:12] And a lot of those said strategies use divergences in them.
+[00:15] So it got me thinking. If my strategies use divergences, I think it'd be safe to say I should test them to make sure they actually work.
+[00:22] Not just believe they work because some guy on the internet told me they would.
+[00:25] Whippin' up some sales!
+[00:28] So that's exactly what I did. I wanted to know exactly what you're thinking right now.
+[00:33] Do divergences actually work? Can you use them to predict market reversals?
+[00:37] And most importantly, do they make money?
+[00:40] To test divergences, we need to go deep down to the core of what they actually are.
+[00:45] What is a divergence?
+[00:47] Google says...
+[00:48] Divergence. The process or state of diverging.
+[00:52] Thanks, Google.
+[00:53] A divergence is simply when price is moving in one direction on the chart, and an indicator is moving in the opposite direction.
+[00:59] So, for example, the market here is making higher highs, and the RSI indicator is making lower highs.
+[01:05] This is an example of... divergence.
+[01:08] See, when price is going up, it should only make sense that the indicator is going up with it.
+[01:14] That would be a strong uptrend.
+[01:16] When that doesn't happen, the indicator is out of phase, which, in return, creates a dilemma.
+[01:20] This is usually a sign that the market has hit a wall and is likely to reverse in the opposite direction.
+[01:25] Divergences work with momentum indicators.
+[01:27] So, whenever the price swings and the indicator doesn't correlate, the price is losing momentum,
+[01:32] which can be either upwards momentum or downwards momentum.
+[01:35] And what this does is hints a reversal is about to happen, even if it's just a temporary retracement.
+[01:40] If you use divergences, you could have predicted the reversal of the COVID-19 crash.
+[01:45] As you can see, price was making lower lows, but the RSI indicator was making higher lows.
+[01:49] Which indicates strength and reversal is about to happen, which is exactly what did happen.
+[01:54] You could have predicted this crash on the S&P 500.
+[01:57] The chart was making higher highs, but the RSI was making lower highs, showing signs of losing momentum.
+[02:02] Which, if we look forward, it crashed pretty hard after this,
+[02:05] and you could have entered a short at the very beginning of that crash.
+[02:09] Well, they seem pretty convenient.
+[02:11] So, if divergences actually work, that would make them extremely helpful,
+[02:15] as you can literally predict when the market is about to move in the opposite direction.
+[02:19] That's a lot of power at your fingertips.
+[02:21] Now, this is where I hit a roadblock in my testing.
+[02:25] As said before, a divergence looks at what direction price is moving,
+[02:29] but then it also looks at the momentum indicator to see what direction that is heading.
+[02:33] Now, you may be asking,
+[02:34] How is that a problem?
+[02:35] That's a problem because how do we know what momentum indicator to use?
+[02:39] Many momentum oscillators generate different divergence signals.
+[02:43] You could use price-based indicators like RSI, Stochastics, Commodity Channel Index, MACD, Rate of Change,
+[02:49] or you could even use volume-based indicators like On Balance Volume, Volume RSI,
+[02:54] Shock and Money Flow, Volume Price Trend Indicator,
+[02:57] Negative Volume Index, Force Index, Money Flow Index, Ease of Movement Indicator.
+[03:02] Okay, I'm done.
+[03:03] My main point is there's a lot of choices,
+[03:05] and every indicator is going to give different results.
+[03:08] So, I'd recommend choosing one you prefer and back-test the s*** out of it.
+[03:12] Test it on markets you trade the most and see what works best for that specific market.
+[03:16] RSI may work well for stocks, but not so well for commodity futures.
+[03:20] In the same way, Stochastic or CCI may work well for commodity trading
+[03:24] but perform poorly for stock trading.
+[03:26] Only back-testing can sort this out for you.
+[03:28] So, yeah, do that.
+[03:29] In these back-tests, I use the RSI indicator for my divergences.
+[03:33] As you might imagine, back-testing divergence strategies
+[03:36] with specific quantifiable trading rules is not an easy task.
+[03:40] Actually, when I made this video testing the MACD to see if it actually made money or not,
+[03:44] divergences were a part of one of the MACD strategies.
+[03:47] And what I decided to do was completely take it out as a whole
+[03:51] just because it was way too complicated to test and, to be honest, I was too lazy.
+[03:55] But I've gained some courage over these past months and said,
+[03:58] f*** it, let's do it.
+[04:00] It's now time to go into the moment you've all been waiting for, the back-test data.
+[04:06] But before we get to that, check this out.
+[04:12] I found this indicator from Chart Prime, which is actually today's sponsor.
+[04:16] How I would describe this indicator is like the mega-ultra version of everything divergence.
+[04:21] It will basically find any and all divergences, no matter how big or small.
+[04:25] But this indicator basically does all the work for you when it comes to divergences.
+[04:29] For example, it'll automatically identify all bullish and bearish normal and hidden divergences.
+[04:35] So you don't even have to look for them yourself.
+[04:37] It will tell you when there's a multi-indicator divergence detected by this blue dot,
+[04:41] which means if there's a divergence on RSI, MACD, and a bunch of different oscillators all at once,
+[04:46] you'll know about it.
+[04:47] It'll tell you when there's a high chance of reversal by displaying this triangle,
+[04:50] which signals the market is getting ready to reverse.
+[04:53] It'll give you entry and take profit points based on divergences themselves.
+[04:57] And this is really just the beginning.
+[04:58] It comes with over 12 points of confluence, 12.
+[05:01] So if you use divergences and want another tool to up your charting game,
+[05:05] I would definitely recommend checking their indicator out.
+[05:07] It's a game changer when it comes to divergences.
+[05:10] I'll leave Chart Prime's link in my description.
+[05:12] Okay, back to the video.
+[05:13] Now, I want to say this right from the start.
+[05:15] This is a very simple backtest.
+[05:17] I'm not this huge hedge fund that can hire thousands of analysts
+[05:20] to check different quantifiable strategies and use different formulas to...
+[05:24] No, I'm just a guy with the trading YouTube.
+[05:26] But with that said, I think I found a ton of useful metrics
+[05:29] and powerful information while doing this testing.
+[05:32] What I did was tested different divergences on the SMP 500,
+[05:36] the spy to be more specific.
+[05:37] So one of the hardest parts for this backtest
+[05:40] was trying to figure out how to quantify divergence.
+[05:43] It's kind of hard to tell a computer,
+[05:45] hey, this right here, this is a divergence.
+[05:47] But I think I found a pretty simple way to do it.
+[05:49] I had to quantify what a divergence actually was.
+[05:52] First, the close is setting a new day's low.
+[05:55] Second, the RSI indicator is not setting a new low.
+[05:58] Third, we sell at the close based on mean reversion.
+[06:01] The first column in this backtest is the number of days.
+[06:04] So as you can see, I tested up to 30 days for a divergence.
+[06:08] So say, for example, we were on five.
+[06:10] A divergence would only be calculated if it closed at the five day low
+[06:14] and the RSI indicator did not make a new low within those five days.
+[06:19] Hopefully that makes sense.
+[06:20] The second column is number of trades.
+[06:22] This is how many trades it took.
+[06:24] Or in other words, how many divergences it found.
+[06:27] Pretty self-explanatory.
+[06:28] This next column is where it starts getting juicy.
+[06:31] The profit factor.
+[06:33] The profit factor is just calculated as the gross profit divided by the gross loss.
+[06:37] So basically the amount of profit per unit of risk,
+[06:41] which means values greater than one indicate a profitable system.
+[06:45] In general, I like my trading strategies to have a profit factor of 1.75 or higher,
+[06:50] which as you can see, a lot of these were higher than 1.75
+[06:54] with two day divergences being the highest at 4.93.
+[06:58] Also, notice how all of these had a profit factor above one.
+[07:02] Next, we have the sharp ratio.
+[07:04] Sharp ratio compares the return of investment with its risk.
+[07:07] Here's the formula if you want to check it out.
+[07:09] Basically, the higher the number is, the better,
+[07:11] which again, the two day divergence took the lead with a sharp ratio of 4.01,
+[07:16] which is really impressive.
+[07:18] Next column is percent of winners, which this one was really surprising,
+[07:22] like really surprising.
+[07:24] Boom, look at the amount of times the divergences were right.
+[07:27] Again, the two day divergence took the lead at being right 81.16% of the time.
+[07:34] Let me say that again, 81.16% of the time, which is absolutely insane.
+[07:40] And if you look at all of these, they all had insanely high win percentages,
+[07:44] which I found pretty interesting.
+[07:46] Then the last column is the one that you've all been waiting for,
+[07:49] the average profit or loss percentage.
+[07:52] In other words, how much money did it make?
+[07:54] Three, two, one, nothing crazy.
+[07:59] But let me explain.
+[08:00] So the highest again was the two day divergence with a profit of 1.09% gain.
+[08:06] But the cool thing was none of these traded for a loss,
+[08:09] which is pretty impressive for just following a strategy blindly
+[08:12] based off zero price action or any other trading techniques.
+[08:16] But with that said, the earnings weren't absolutely crazy.
+[08:19] Here's the equity curve of the highest performing one,
+[08:21] which was the two day divergence.
+[08:23] Pretty steady, but not any insane profit returns.
+[08:26] Now, the key thing to take away from all this divergences
+[08:29] are correct a huge percentage of the time.
+[08:31] So the idea is right.
+[08:33] But what I found from these tests is the profit taking could have been improved by a lot.
+[08:37] So if you implemented a strategy and mixed divergences
+[08:40] with other trading techniques like price actions,
+[08:43] support and resistances, trend lines, level two data,
+[08:46] you can make it an insanely profitable trading strategy using them.
+[08:50] So do divergences actually work?
+[08:52] I'm going to say, yeah, hell yeah.
+[08:54] I did the same type of video with the MACD indicator
+[08:56] to see if it actually made money or not
+[08:58] and the results were pretty surprising.
+[09:00] If you use MACD, you have to watch this video.
+[09:03] I'm warning you right now, watch it.
+[09:05] Go check that out.
+[09:06] Thanks for watching and I'll see you guys next time.

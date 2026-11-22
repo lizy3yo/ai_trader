@@ -1,0 +1,202 @@
+# The Most Powerful Strategy I’ve Found Yet...
+# duration 8.8 min
+
+[00:00] I just found a brand new strategy that I myself personally use all the time.
+[00:04] It involves, drumroll please,
+[00:14] if you don't know what fair value gaps are, well, you're in for a treat.
+[00:17] If you do know what fair value gaps are, well, you're even luckier.
+[00:20] Because I'm about to show you an amazing strategy using them.
+[00:23] And most of the trades have a risk to reward ratio like this.
+[00:29] And the crazy thing is, a good majority of the time, it succeeds.
+[00:33] What? Why have I not heard about this before?
+[00:36] Well, you know me. I like to get straight to the point with these videos.
+[00:39] Let's see how this strategy works.
+[00:41] First off, we're trading EuroUSD.
+[00:43] This trading strategy will work in all markets,
+[00:45] including stocks, crypto, forex, whatever you're trading.
+[00:49] Also, as a quick side note, I just hit 100,000 subscribers recently
+[00:53] and I want to say from the bottom of my heart, thank you.
+[00:56] Seriously, I love you guys.
+[00:57] As a way to say thanks,
+[00:58] hankertrade has agreed to help post a forex trading competition with me.
+[01:02] Which means, there's a prize pool, baby.
+[01:05] I'm hosting a trading competition where the top two people
+[01:08] with the highest percentage gain on their account after two weeks of trading
+[01:12] will receive $1,000 cash each.
+[01:15] So we are giving away a total of $2,000 to you guys.
+[01:21] The only requirements is that you need to deposit a minimum of $100 on hankertrade,
+[01:26] follow both me and hankertrade on Instagram,
+[01:28] and of course get first or second place.
+[01:30] That's it.
+[01:31] If you do all of those things, you get a free $1,000.
+[01:35] It's free real estate.
+[01:37] Hell, you could even use this strategy that I'm about to share with you to help you win it.
+[01:41] Hankertrade is a great broker and I've been using them for a long time.
+[01:44] You can get up to 500x leverage.
+[01:46] They have extremely low spreads starting at 0.0 pips.
+[01:50] Yes, you heard me correctly.
+[01:51] Low commissions, negative balance protection,
+[01:53] and they'll match 100% of whatever you deposit.
+[01:56] So yeah, they're pretty awesome.
+[01:58] If you're interested in joining the forex trading competition,
+[02:00] I'll leave the sign up link in my description.
+[02:02] It'll start once this video gets released.
+[02:04] So yeah, enter now.
+[02:06] Go, go, go, go!
+[02:08] It'll end in two weeks.
+[02:09] You can also check out my Discord where I'll be updating a live leaderboard of the competition.
+[02:14] Good luck.
+[02:15] Thanks again for 100k subscribers.
+[02:16] Back to the strategy.
+[02:17] So the very first step for the strategy is finding a key support resistance
+[02:22] depending on if you want to go long or short.
+[02:24] For this example, we want to do a short trade.
+[02:26] So we need to find a key resistance.
+[02:29] You can do this by finding a recent swing high
+[02:31] or by going on a higher timeframe like the one hour and finding a key resistance there.
+[02:36] So here, price just made a recent swing high.
+[02:38] It also had a pretty strong resistance on the one hour timeframe.
+[02:41] So we mark a line on our chart to let us know there's a strong resistance right here.
+[02:46] The next step to make this strategy a high probability setup is we want to fake out.
+[02:50] A fake out is simply when price breaks your resistance or support
+[02:53] and ends up being a false breakout and starts heading the opposite direction.
+[02:57] The reason why we want to fake out is this.
+[03:00] There are going to be people entering long positions for this break of this recent high.
+[03:04] So you know what they're going to do?
+[03:05] Set stop losses down in this area.
+[03:07] So if price does end up doing the false breakout,
+[03:10] once price comes down, it'll hit all their stop losses,
+[03:13] adding fuel to the fire, giving price momentum to keep heading downwards,
+[03:17] which is exactly what we want when going short.
+[03:19] So we have a resistance.
+[03:21] Price starts coming back up towards it but doesn't quite break it.
+[03:23] So it's not considered a breakout.
+[03:25] Price rejects then tries to break the resistance again.
+[03:28] This time it does end up breaking the resistance just barely though.
+[03:31] Then it starts falling.
+[03:33] This is the false breakout we are looking for.
+[03:35] Oh, this is exactly what I was looking for.
+[03:39] So that is step two completed.
+[03:41] The next thing we're looking for is price to confirm it's heading downwards.
+[03:45] How we confirm this is we want price to make two lower lows like this.
+[03:49] If price ends up making two lower lows,
+[03:51] we can confirm that there's a high probability of price to continue to head lower,
+[03:55] considering this is the start of what's considered a downtrend.
+[03:58] So here, price had a false breakout,
+[04:00] price makes a low, goes up a little bit, then makes another low.
+[04:03] Look closely to what's happening.
+[04:05] Price came to this resistance area,
+[04:07] and not only that, but it also did a false breakout,
+[04:09] which is an extremely bearish sign.
+[04:11] Then on top of that, we made two lower lows.
+[04:14] All of these signs are extreme indicators of price wanting to move downwards.
+[04:19] It's extreme.
+[04:20] Now you may be asking,
+[04:21] Okay, price made two lower lows, but when do I enter?
+[04:24] We are going to get our optimal entry from a fair value gap.
+[04:27] A fair value gap is just when price makes a huge move in one direction
+[04:31] and doesn't give the buyers or sellers enough time to counteract the movement,
+[04:35] creating an imbalance in the market.
+[04:37] Price will naturally want to come back to this area to test it again.
+[04:40] You can get this area by getting the big movement
+[04:43] and going from the candle wick before the move
+[04:45] and the candle wick after the move, and this is the fair value gap area.
+[04:50] Now what's cool is my private indicator has an option
+[04:53] to where you can enable fair value gaps
+[04:55] and it'll automatically showcase all the fair value gaps on the chart.
+[04:58] So you don't have to do any of the work and it does it all for you.
+[05:01] It will also color code the fair value gaps
+[05:04] to tell you if they are bullish or bearish.
+[05:06] So that's what all these rectangles are on my chart, fair value gaps.
+[05:09] If you're interested in the indicator, I'll leave a link in the description
+[05:12] so you can go check it out and use it for yourself.
+[05:15] So price did a false breakout then made two lower lows
+[05:18] and you can also see on the second low, it made a bearish fair value gap,
+[05:22] which is exactly what we're looking for.
+[05:24] This will be your entry signal.
+[05:26] Sometimes price will create multiple fair value gaps on the second low.
+[05:29] If you want a short and it does this, always just aim for the entry
+[05:33] of the highest fair value gap as this will give you the best entry.
+[05:36] You will have cases where price doesn't make it there
+[05:39] and you will miss out on the trade,
+[05:40] but you'll have a better risk to reward ratio
+[05:42] by trading off the highest fair value gap.
+[05:44] Anyways, so we have our fair value gap target.
+[05:46] What I like to do is use the tool on trading view, the GAN box.
+[05:50] Place it anywhere on your chart, click on it, and then go to the settings.
+[05:54] Pause the video and make sure your settings match mine.
+[05:56] Once you have the correct settings,
+[05:58] display the GAN box exactly on the ends of the fair value gap.
+[06:01] This will draw a line exactly in the middle of the fair value gap.
+[06:05] This is our entry point.
+[06:06] Price will often go to this 50% mark and reject here.
+[06:10] So we wait for price to hit this line.
+[06:12] Price ends up coming back up and hitting the fair value gap
+[06:15] just as we expected.
+[06:16] This is where we enter our trade.
+[06:18] You can set your stop loss at the recent swing high
+[06:20] or if you want to be a little more risky,
+[06:22] you can set it above the original resistance.
+[06:24] I usually set it at the recent swing high.
+[06:26] You'll get stopped out a little more,
+[06:28] but the risk to reward ratio is way better.
+[06:30] In the end, it's up to you.
+[06:32] Then you're going to set your take profit
+[06:33] at the low of the whole move.
+[06:35] What makes this strategy so successful is the risk to reward ratio.
+[06:39] With most of these styles of trades,
+[06:40] you're going to have huge room for gains and little room for losses.
+[06:44] So basically, you only need one out of every four trades
+[06:47] to be successful in order to make money with this strategy.
+[06:50] Oftentimes, when price has a huge spike up like this
+[06:52] and starts consolidating at the top,
+[06:54] price will usually come down and mirror
+[06:56] what the move did while it was going up.
+[06:58] So it'll hesitate usually at the same exact spots
+[07:01] it did while going up.
+[07:02] The end goal is where the move started,
+[07:04] which is where we will set our take profit.
+[07:06] I also recommend to increase the win rate of the strategy
+[07:09] to take profit at key hesitation levels.
+[07:11] So here during the move up, price hesitated here and here.
+[07:15] These are potential areas to sell a percentage of your position
+[07:18] to get guaranteed profits rather than wait for price
+[07:21] to make it all the way down here.
+[07:23] As a quick hint, another way to find potential take profits
+[07:26] is by going on a higher time frame
+[07:27] and looking for bullish fair value gaps
+[07:29] and use the GAN box tool again.
+[07:31] These could also be good areas to take profit.
+[07:34] It's really important to incorporate risk management
+[07:36] when dealing with strategies like this.
+[07:38] So we have our stop loss set up, our take profit set up
+[07:41] and we entered into a short trade.
+[07:43] Price starts heading downwards right after hitting the fair value gap
+[07:47] just like we expected.
+[07:48] Then it hits our first take profit area and starts hesitating.
+[07:51] Also just like we expected.
+[07:53] So we sell 25% of our position right here.
+[07:56] Then we let price and its momentum do the rest of its magic.
+[07:59] It starts heading downwards some more
+[08:01] and hits our second take profit
+[08:03] and starts hesitating again at our take profit area.
+[08:05] So we sell another 25% of our position.
+[08:08] This way we are guaranteeing these profits.
+[08:10] Then finally price ends up hitting our final take profit
+[08:13] and we exit the trade making an absolute killing
+[08:16] off this one single trade.
+[08:18] That's the thing with this strategy.
+[08:19] You get these massive wins
+[08:21] and because of all the precautions we take
+[08:23] before entering the trade
+[08:24] it makes an extremely high probability set up.
+[08:27] If you wanted to do a long trade
+[08:28] just do the complete opposite of everything we just did.
+[08:31] Again if you want to check out the indicator
+[08:33] to help show fair value gaps
+[08:35] go to tradinglab.ai
+[08:36] and if you want a chance to use this strategy
+[08:39] in a trading competition and win a free $1000
+[08:42] sign up for it in the description.
+[08:43] It starts right now.
+[08:45] Good luck.

@@ -1,0 +1,45 @@
+== MACD_GAME (daily MACD 12/26/9 histogram; long-only / short-only vs buy-and-hold, price only)
+   US100Cash  2011-2026: buy&hold +17.72%/yr | long-only  +4.42%/yr (162 trades) | short-only  -9.42%/yr (162)
+   US500Cash  2011-2026: buy&hold +12.80%/yr | long-only  +1.70%/yr (174 trades) | short-only  -7.37%/yr (174)
+   GOLD       2001-2026: buy&hold +11.35%/yr | long-only  +3.91%/yr (257 trades) | short-only  -3.76%/yr (258)
+   BTCUSD     2013-2026: buy&hold +65.63%/yr | long-only +57.89%/yr (134 trades) | short-only -19.32%/yr (134)
+   EURUSD     1999-2026: buy&hold  +0.15%/yr | long-only  -1.81%/yr (299 trades) | short-only  -0.77%/yr (298)
+   GBPUSD     1999-2026: buy&hold  -0.74%/yr | long-only  -0.91%/yr (284 trades) | short-only  -0.56%/yr (284)
+   USDJPY     1999-2026: buy&hold  +0.98%/yr | long-only  -0.11%/yr (295 trades) | short-only  -4.83%/yr (295)
+   USDCHF     1999-2026: buy&hold  -2.05%/yr | long-only  -0.62%/yr (283 trades) | short-only  -3.18%/yr (283)
+   USDCAD     1999-2026: buy&hold  -0.22%/yr | long-only  -0.69%/yr (302 trades) | short-only  -2.31%/yr (302)
+   AUDUSD     1999-2026: buy&hold  +0.25%/yr | long-only  -0.21%/yr (282 trades) | short-only  -1.74%/yr (282)
+   NZDUSD     1999-2026: buy&hold  +0.13%/yr | long-only  -1.24%/yr (286 trades) | short-only  -0.53%/yr (286)
+
+== MACD_EXT (histogram/price in the top / bottom 5% of all past readings -> next 10 days)
+   US500Cash  all days +0.50% | top-5% days +1.22% (n 227) | bottom-5% days +0.68% (n 236)
+   GOLD       all days +0.46% | top-5% days +0.30% (n 360) | bottom-5% days +0.44% (n 315)
+   EURUSD     all days +0.03% | top-5% days +0.25% (n 239) | bottom-5% days +0.15% (n 259)
+   USDJPY     all days +0.08% | top-5% days -0.05% (n 329) | bottom-5% days +0.43% (n 309)
+   (EURUSD up = dollar down; USDJPY up = dollar up)
+
+== MACD_BEST (video's optimised settings, S&P 500, long while histogram > 0)
+   2011-2026 (all)                  buy&hold +12.48%/yr | daily 2/60/2  +0.57% | weekly 30/57/27  +3.89% | default 12/26/9  +1.65%
+   2011-2018 (inside their sample)  buy&hold +10.00%/yr | daily 2/60/2  +0.99% | weekly 30/57/27  +3.69% | default 12/26/9  -1.24%
+   2019-2026 (after their sample)   buy&hold +14.81%/yr | daily 2/60/2  +0.25% | weekly 30/57/27  +4.08% | default 12/26/9  +4.30%
+   (video claim, 1928-2018: daily 2/60/2 +9.41%/yr, weekly +6.12%/yr, buy&hold +5.78%/yr)
+
+== BUFFETT (S&P 500, $200 every month-start, 2012-2026, price only, cash earns 0%)
+   always buy (Buffett: index fund, ignore headlines)   paid   35,200 ->     92,793 (2.64x), cash left 0
+   wait in cash while > 10% above 200-day               paid   35,200 ->     92,626 (2.63x), cash left 0
+   wait in cash while > 5% above 200-day                paid   35,200 ->     91,864 (2.61x), cash left 0
+
+== FINVIZ presets on 54 US stocks (daily, usual exits: stop 1.5 ATR, target 2R; 0.10%/side cost)
+C:\00-SideProject\AI_Trading\tools\video_r24_extra.py:175: RuntimeWarning: divide by zero encountered in divide
+  rv = v / av
+C:\00-SideProject\AI_Trading\tools\video_r24_extra.py:175: RuntimeWarning: invalid value encountered in divide
+  rv = v / av
+C:\00-SideProject\AI_Trading\tools\video_r24_extra.py:175: RuntimeWarning: divide by zero encountered in divide
+  rv = v / av
+C:\00-SideProject\AI_Trading\tools\video_r24_extra.py:175: RuntimeWarning: invalid value encountered in divide
+  rv = v / av
+   oversold bounce                       98 trades  win  38%  avg +0.057R  t  +0.4
+   breakout 50-day high                 435 trades  win  34%  avg -0.056R  t  -0.8
+   MA bounce (20 < price < 50)          197 trades  win  30%  avg -0.147R  t  -1.5
+   random long entries (same exits)    3240 trades  win  38%  avg +0.059R  t  +2.2
+

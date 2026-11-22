@@ -1,0 +1,754 @@
+ROUND 24 - Trading Lab videos, exact rules (A = video exits, B = usual exits: 1.5 ATR stop, 2R, EMA200 direction).
+Real spread + swap, stop-first, exits at the next open after a close signal.
+
+== 01 CHART-DOES-THIS (3 shrinking drops + RSI div + EMA50/pivot/level break)  [M15]
+   A video exits:    77 trades  win  18%  avg -0.212R  t  -1.6  total    -16.3R  | 1st half -0.409 2nd half -0.020 | markets + 0/1
+   B usual exits:    55 trades  win  11%  avg -0.697R  t  -5.5  total    -38.3R  | 1st half -0.802 2nd half -0.596 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.178R | median spread 0.15R | median bars held 11 | 2022-11 -> 2026-11
+   best market (A): USDCHF -0.212R on 77; worst: USDCHF -0.212R
+
+== 01 CHART-DOES-THIS (3 shrinking drops + RSI div + EMA50/pivot/level break)  [H1]
+   A video exits:   107 trades  win  23%  avg -0.188R  t  -2.7  total    -20.1R  | 1st half -0.102 2nd half -0.272 | markets + 0/1
+   B usual exits:    48 trades  win  21%  avg -0.388R  t  -2.2  total    -18.6R  | 1st half -0.504 2nd half -0.273 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.085R | median spread 0.07R | median bars held 14 | 2010-10 -> 2026-08
+   best market (A): USDCHF -0.188R on 107; worst: USDCHF -0.188R
+
+== 01 CHART-DOES-THIS (3 shrinking drops + RSI div + EMA50/pivot/level break)  [H4]
+   A video exits:    72 trades  win  21%  avg -0.059R  t  -0.8  total     -4.3R  | 1st half -0.072 2nd half -0.046 | markets + 0/1
+   B usual exits:    29 trades  win  31%  avg -0.114R  t  -0.4  total     -3.3R  | 1st half -0.142 2nd half -0.089 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.030R | median spread 0.03R | median bars held 7 | 1999-03 -> 2026-11
+   best market (A): USDCHF -0.059R on 72; worst: USDCHF -0.059R
+
+== 01 CHART-DOES-THIS (3 shrinking drops + RSI div + EMA50/pivot/level break)  [D1]
+   A video exits:    15 trades  win   7%  avg -0.174R  t  -2.0  total     -2.6R  | 1st half -0.289 2nd half -0.073 | markets + 0/1
+   B usual exits:     6 trades  win  17%  avg -0.619R  t  -1.5  total     -3.7R  | 1st half -0.244 2nd half -0.994 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.030R | median spread 0.01R | median bars held 4 | 2001-03 -> 2026-10
+
+== 05a DEMA200 + SUPERTREND(12,3), exit on flip  [M15]
+   A video exits:  2152 trades  win  25%  avg -0.271R  t -10.5  total   -584.1R  | 1st half -0.252 2nd half -0.291 | markets + 0/1
+   B usual exits:  1433 trades  win  17%  avg -0.514R  t -17.3  total   -737.2R  | 1st half -0.454 2nd half -0.575 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.226R | median spread 0.17R | median bars held 21 | 2022-11 -> 2026-11
+   best market (A): USDCHF -0.271R on 2152; worst: USDCHF -0.271R
+
+== 05a DEMA200 + SUPERTREND(12,3), exit on flip  [H1]
+   A video exits:  1845 trades  win  32%  avg -0.094R  t  -3.0  total   -174.0R  | 1st half -0.086 2nd half -0.103 | markets + 0/1
+   B usual exits:  1239 trades  win  26%  avg -0.228R  t  -6.1  total   -282.1R  | 1st half -0.158 2nd half -0.297 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.087R | median spread 0.08R | median bars held 26 | 2010-10 -> 2026-11
+   best market (A): USDCHF -0.094R on 1845; worst: USDCHF -0.094R
+
+== 05a DEMA200 + SUPERTREND(12,3), exit on flip  [H4]
+   A video exits:   780 trades  win  34%  avg -0.052R  t  -1.1  total    -40.3R  | 1st half -0.077 2nd half -0.027 | markets + 0/1
+   B usual exits:   512 trades  win  33%  avg -0.032R  t  -0.5  total    -16.2R  | 1st half -0.102 2nd half +0.038 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.063R | median spread 0.03R | median bars held 29 | 1999-04 -> 2026-11
+   best market (A): USDCHF -0.052R on 780; worst: USDCHF -0.052R
+
+== 05b DEMA200 + SUPERTREND + Fib-Bollinger exit  [M15]
+   A video exits:  2243 trades  win  27%  avg -0.284R  t -12.7  total   -637.4R  | 1st half -0.274 2nd half -0.294 | markets + 0/1
+   B usual exits:  1481 trades  win  17%  avg -0.513R  t -17.5  total   -759.3R  | 1st half -0.448 2nd half -0.577 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.230R | median spread 0.17R | median bars held 17 | 2022-11 -> 2026-11
+   best market (A): USDCHF -0.284R on 2243; worst: USDCHF -0.284R
+
+== 05b DEMA200 + SUPERTREND + Fib-Bollinger exit  [H1]
+   A video exits:  1932 trades  win  34%  avg -0.104R  t  -3.6  total   -200.7R  | 1st half -0.081 2nd half -0.126 | markets + 0/1
+   B usual exits:  1274 trades  win  26%  avg -0.238R  t  -6.5  total   -303.6R  | 1st half -0.169 2nd half -0.308 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.092R | median spread 0.08R | median bars held 23 | 2010-10 -> 2026-11
+   best market (A): USDCHF -0.104R on 1932; worst: USDCHF -0.104R
+
+== 05b DEMA200 + SUPERTREND + Fib-Bollinger exit  [H4]
+   A video exits:   806 trades  win  34%  avg -0.072R  t  -1.8  total    -57.7R  | 1st half -0.113 2nd half -0.031 | markets + 0/1
+   B usual exits:   522 trades  win  33%  avg -0.044R  t  -0.7  total    -23.1R  | 1st half -0.120 2nd half +0.031 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.067R | median spread 0.03R | median bars held 25 | 1999-04 -> 2026-11
+   best market (A): USDCHF -0.072R on 806; worst: USDCHF -0.072R
+
+== 06 RSI SCALP (Chandelier 1/2.3 + RSI25>SMA150 + EMA200, 4 targets)  [M5]
+   A video exits:   674 trades  win  19%  avg -0.529R  t -13.5  total   -356.3R  | 1st half -0.486 2nd half -0.572 | markets + 0/1
+   B usual exits:   674 trades  win   8%  avg -0.758R  t -23.8  total   -510.6R  | 1st half -0.709 2nd half -0.806 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.443R | median spread 0.38R | median bars held 12 | 2025-07 -> 2026-11
+   best market (A): USDCHF -0.529R on 674; worst: USDCHF -0.529R
+
+== 06 RSI SCALP (Chandelier 1/2.3 + RSI25>SMA150 + EMA200, 4 targets)  [M15]
+   A video exits:   684 trades  win  29%  avg -0.291R  t  -6.7  total   -198.7R  | 1st half -0.210 2nd half -0.371 | markets + 0/1
+   B usual exits:   684 trades  win  16%  avg -0.527R  t -12.4  total   -360.2R  | 1st half -0.485 2nd half -0.568 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.288R | median spread 0.21R | median bars held 20 | 2022-11 -> 2026-11
+   best market (A): USDCHF -0.291R on 684; worst: USDCHF -0.291R
+
+== 06 RSI SCALP (Chandelier 1/2.3 + RSI25>SMA150 + EMA200, 4 targets)  [H1]
+   A video exits:   625 trades  win  33%  avg -0.181R  t  -3.9  total   -113.4R  | 1st half -0.120 2nd half -0.242 | markets + 0/1
+   B usual exits:   625 trades  win  26%  avg -0.246R  t  -4.7  total   -153.8R  | 1st half -0.109 2nd half -0.383 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.154R | median spread 0.10R | median bars held 22 | 2010-10 -> 2026-11
+   best market (A): USDCHF -0.181R on 625; worst: USDCHF -0.181R
+
+== 07a SUPERTREND(10,3) base  [M15]
+   A video exits:  1668 trades  win  26%  avg -0.221R  t  -7.8  total   -368.8R  | 1st half -0.250 2nd half -0.192 | markets + 0/1
+   B usual exits:  1183 trades  win  16%  avg -0.523R  t -16.1  total   -619.1R  | 1st half -0.448 2nd half -0.598 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.178R | median spread 0.15R | median bars held 24 | 2022-11 -> 2026-11
+   best market (A): USDCHF -0.221R on 1668; worst: USDCHF -0.221R
+
+== 07a SUPERTREND(10,3) base  [H1]
+   A video exits:  1402 trades  win  34%  avg -0.077R  t  -2.6  total   -108.2R  | 1st half -0.075 2nd half -0.080 | markets + 0/1
+   B usual exits:   960 trades  win  26%  avg -0.238R  t  -5.6  total   -228.6R  | 1st half -0.178 2nd half -0.298 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.083R | median spread 0.07R | median bars held 28 | 2010-10 -> 2026-11
+   best market (A): USDCHF -0.077R on 1402; worst: USDCHF -0.077R
+
+== 07a SUPERTREND(10,3) base  [H4]
+   A video exits:   595 trades  win  34%  avg -0.064R  t  -1.4  total    -38.0R  | 1st half -0.072 2nd half -0.056 | markets + 0/1
+   B usual exits:   387 trades  win  30%  avg -0.133R  t  -1.9  total    -51.6R  | 1st half -0.236 2nd half -0.031 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.064R | median spread 0.03R | median bars held 30 | 1999-01 -> 2026-10
+   best market (A): USDCHF -0.064R on 595; worst: USDCHF -0.064R
+
+== 07a SUPERTREND(10,3) base  [D1]
+   A video exits:    96 trades  win  30%  avg -0.182R  t  -2.1  total    -17.5R  | 1st half -0.060 2nd half -0.304 | markets + 0/1
+   B usual exits:    61 trades  win  30%  avg -0.202R  t  -1.2  total    -12.3R  | 1st half +0.183 2nd half -0.574 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.100R | median spread 0.01R | median bars held 32 | 1999-07 -> 2026-11
+   best market (A): USDCHF -0.182R on 96; worst: USDCHF -0.182R
+
+== 07b SUPERTREND + Donchian ribbon filter  [M15]
+   A video exits:  1182 trades  win  27%  avg -0.223R  t  -6.4  total   -263.8R  | 1st half -0.256 2nd half -0.190 | markets + 0/1
+   B usual exits:   815 trades  win  18%  avg -0.489R  t -12.1  total   -398.9R  | 1st half -0.399 2nd half -0.580 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.204R | median spread 0.17R | median bars held 23 | 2022-11 -> 2026-11
+   best market (A): USDCHF -0.223R on 1182; worst: USDCHF -0.223R
+
+== 07b SUPERTREND + Donchian ribbon filter  [H1]
+   A video exits:  1067 trades  win  34%  avg -0.045R  t  -1.2  total    -48.0R  | 1st half -0.039 2nd half -0.051 | markets + 0/1
+   B usual exits:   722 trades  win  25%  avg -0.253R  t  -5.2  total   -182.7R  | 1st half -0.243 2nd half -0.264 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.055R | median spread 0.07R | median bars held 27 | 2010-10 -> 2026-11
+   best market (A): USDCHF -0.045R on 1067; worst: USDCHF -0.045R
+
+== 07b SUPERTREND + Donchian ribbon filter  [H4]
+   A video exits:   418 trades  win  36%  avg -0.055R  t  -1.0  total    -22.8R  | 1st half -0.066 2nd half -0.043 | markets + 0/1
+   B usual exits:   266 trades  win  31%  avg -0.105R  t  -1.2  total    -28.0R  | 1st half -0.307 2nd half +0.097 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.076R | median spread 0.03R | median bars held 30 | 1999-01 -> 2026-11
+   best market (A): USDCHF -0.055R on 418; worst: USDCHF -0.055R
+
+== 07b SUPERTREND + Donchian ribbon filter  [D1]
+   A video exits:    70 trades  win  29%  avg -0.183R  t  -1.8  total    -12.8R  | 1st half -0.061 2nd half -0.305 | markets + 0/1
+   B usual exits:    42 trades  win  33%  avg -0.126R  t  -0.6  total     -5.3R  | 1st half +0.017 2nd half -0.269 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.099R | median spread 0.01R | median bars held 32 | 1999-10 -> 2026-11
+   best market (A): USDCHF -0.183R on 70; worst: USDCHF -0.183R
+
+== 07c SUPERTREND + all-green (FMUS-style) filter  [M15]
+   A video exits:   741 trades  win  26%  avg -0.190R  t  -4.1  total   -141.1R  | 1st half -0.177 2nd half -0.204 | markets + 0/1
+   B usual exits:   730 trades  win  16%  avg -0.528R  t -12.7  total   -385.3R  | 1st half -0.447 2nd half -0.609 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.168R | median spread 0.16R | median bars held 23 | 2022-11 -> 2026-11
+   best market (A): USDCHF -0.190R on 741; worst: USDCHF -0.190R
+
+== 07c SUPERTREND + all-green (FMUS-style) filter  [H1]
+   A video exits:   601 trades  win  29%  avg -0.165R  t  -3.8  total    -99.3R  | 1st half -0.130 2nd half -0.201 | markets + 0/1
+   B usual exits:   588 trades  win  26%  avg -0.244R  t  -4.5  total   -143.5R  | 1st half -0.201 2nd half -0.286 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.102R | median spread 0.08R | median bars held 26 | 2010-10 -> 2026-11
+   best market (A): USDCHF -0.165R on 601; worst: USDCHF -0.165R
+
+== 07c SUPERTREND + all-green (FMUS-style) filter  [H4]
+   A video exits:   263 trades  win  36%  avg +0.007R  t  +0.1  total     +1.8R  | 1st half +0.025 2nd half -0.012 | markets + 1/1
+   B usual exits:   258 trades  win  34%  avg -0.022R  t  -0.3  total     -5.7R  | 1st half -0.167 2nd half +0.123 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.057R | median spread 0.03R | median bars held 31 | 1999-03 -> 2026-10
+   best market (A): USDCHF +0.007R on 263; worst: USDCHF +0.007R
+
+== 07c SUPERTREND + all-green (FMUS-style) filter  [D1]
+   A video exits:    49 trades  win  41%  avg -0.077R  t  -0.7  total     -3.8R  | 1st half +0.039 2nd half -0.189 | markets + 0/1
+   B usual exits:    49 trades  win  45%  avg +0.183R  t  +0.9  total     +9.0R  | 1st half +0.340 2nd half +0.033 | markets + 1/1
+   coin (random side, same entry/stop/exit bar): -0.140R | median spread 0.01R | median bars held 34 | 2000-01 -> 2026-11
+   best market (A): USDCHF -0.077R on 49; worst: USDCHF -0.077R
+
+== 07d EMA50/200 cross base  [H1]
+   A video exits:   574 trades  win  11%  avg -0.352R  t  -3.0  total   -202.3R  | 1st half -0.140 2nd half -0.565 | markets + 0/1
+   B usual exits:   574 trades  win  26%  avg -0.243R  t  -4.4  total   -139.4R  | 1st half -0.226 2nd half -0.260 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.278R | median spread 0.16R | median bars held 12 | 2010-10 -> 2026-11
+   best market (A): USDCHF -0.352R on 574; worst: USDCHF -0.352R
+
+== 07d EMA50/200 cross base  [H4]
+   A video exits:   249 trades  win  13%  avg -0.289R  t  -1.8  total    -72.1R  | 1st half +0.031 2nd half -0.607 | markets + 0/1
+   B usual exits:   249 trades  win  28%  avg -0.198R  t  -2.3  total    -49.3R  | 1st half -0.174 2nd half -0.222 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.170R | median spread 0.08R | median bars held 12 | 1999-07 -> 2026-11
+   best market (A): USDCHF -0.289R on 249; worst: USDCHF -0.289R
+
+== 07d EMA50/200 cross base  [D1]
+   A video exits:    39 trades  win   5%  avg -1.118R  t  -5.3  total    -43.6R  | 1st half -0.733 2nd half -1.484 | markets + 0/1
+   B usual exits:    39 trades  win  31%  avg -0.171R  t  -0.8  total     -6.7R  | 1st half -0.474 2nd half +0.116 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.550R | median spread 0.03R | median bars held 11 | 2001-01 -> 2025-04
+   best market (A): USDCHF -1.118R on 39; worst: USDCHF -1.118R
+
+== 07e EMA50/200 cross + Donchian ribbon filter  [H1]
+   A video exits:   495 trades  win  12%  avg -0.256R  t  -1.9  total   -126.6R  | 1st half -0.017 2nd half -0.494 | markets + 0/1
+   B usual exits:   495 trades  win  27%  avg -0.218R  t  -3.6  total   -107.8R  | 1st half -0.231 2nd half -0.204 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.230R | median spread 0.16R | median bars held 14 | 2010-10 -> 2026-11
+   best market (A): USDCHF -0.256R on 495; worst: USDCHF -0.256R
+
+== 07e EMA50/200 cross + Donchian ribbon filter  [H4]
+   A video exits:   229 trades  win  12%  avg -0.352R  t  -2.2  total    -80.5R  | 1st half -0.083 2nd half -0.618 | markets + 0/1
+   B usual exits:   229 trades  win  26%  avg -0.243R  t  -2.8  total    -55.6R  | 1st half -0.231 2nd half -0.254 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.194R | median spread 0.08R | median bars held 12 | 1999-07 -> 2026-11
+   best market (A): USDCHF -0.352R on 229; worst: USDCHF -0.352R
+
+== 07e EMA50/200 cross + Donchian ribbon filter  [D1]
+   A video exits:    34 trades  win   6%  avg -1.169R  t  -4.8  total    -39.8R  | 1st half -0.686 2nd half -1.653 | markets + 0/1
+   B usual exits:    34 trades  win  32%  avg -0.142R  t  -0.6  total     -4.8R  | 1st half -0.396 2nd half +0.112 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.536R | median spread 0.03R | median bars held 12 | 2001-01 -> 2025-04
+   best market (A): USDCHF -1.169R on 34; worst: USDCHF -1.169R
+
+== 07f EMA50/200 cross + all-green filter  [H1]
+   A video exits:   389 trades  win  12%  avg -0.313R  t  -2.1  total   -121.7R  | 1st half -0.192 2nd half -0.433 | markets + 0/1
+   B usual exits:   389 trades  win  27%  avg -0.229R  t  -3.4  total    -89.3R  | 1st half -0.275 2nd half -0.184 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.260R | median spread 0.16R | median bars held 14 | 2010-10 -> 2026-11
+   best market (A): USDCHF -0.313R on 389; worst: USDCHF -0.313R
+
+== 07f EMA50/200 cross + all-green filter  [H4]
+   A video exits:   180 trades  win  11%  avg -0.565R  t  -4.1  total   -101.8R  | 1st half -0.371 2nd half -0.760 | markets + 0/1
+   B usual exits:   180 trades  win  24%  avg -0.303R  t  -3.2  total    -54.5R  | 1st half -0.282 2nd half -0.324 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.259R | median spread 0.08R | median bars held 12 | 1999-08 -> 2026-11
+   best market (A): USDCHF -0.565R on 180; worst: USDCHF -0.565R
+
+== 07f EMA50/200 cross + all-green filter  [D1]
+   A video exits:    21 trades  win   5%  avg -1.188R  t  -6.4  total    -24.9R  | 1st half -0.911 2nd half -1.439 | markets + 0/1
+   B usual exits:    21 trades  win  24%  avg -0.346R  t  -1.4  total     -7.3R  | 1st half -0.486 2nd half -0.219 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.409R | median spread 0.04R | median bars held 4 | 2001-01 -> 2024-07
+   best market (A): USDCHF -1.188R on 21; worst: USDCHF -1.188R
+
+== 09 FIB GUIDE (respected level + confirmation, half at 0%, rest 161.8%)  [M15]
+   A video exits:  2578 trades  win  37%  avg -0.394R  t -21.9  total  -1014.8R  | 1st half -0.359 2nd half -0.428 | markets + 0/1
+   B usual exits:  1675 trades  win  19%  avg -0.448R  t -15.2  total   -750.4R  | 1st half -0.422 2nd half -0.474 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.387R | median spread 0.31R | median bars held 6 | 2022-11 -> 2026-11
+   best market (A): USDCHF -0.394R on 2578; worst: USDCHF -0.394R
+
+== 09 FIB GUIDE (respected level + confirmation, half at 0%, rest 161.8%)  [H1]
+   A video exits:  2736 trades  win  45%  avg -0.191R  t  -9.3  total   -522.2R  | 1st half -0.188 2nd half -0.193 | markets + 0/1
+   B usual exits:  1793 trades  win  26%  avg -0.225R  t  -7.2  total   -402.8R  | 1st half -0.286 2nd half -0.163 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.176R | median spread 0.16R | median bars held 7 | 2010-10 -> 2026-11
+   best market (A): USDCHF -0.191R on 2736; worst: USDCHF -0.191R
+
+== 09 FIB GUIDE (respected level + confirmation, half at 0%, rest 161.8%)  [H4]
+   A video exits:  1342 trades  win  49%  avg -0.108R  t  -3.7  total   -144.9R  | 1st half -0.129 2nd half -0.087 | markets + 0/1
+   B usual exits:   886 trades  win  30%  avg -0.145R  t  -3.2  total   -128.2R  | 1st half -0.101 2nd half -0.188 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.082R | median spread 0.07R | median bars held 6 | 1999-01 -> 2026-11
+   best market (A): USDCHF -0.108R on 1342; worst: USDCHF -0.108R
+
+== 09 FIB GUIDE (respected level + confirmation, half at 0%, rest 161.8%)  [D1]
+   A video exits:   186 trades  win  51%  avg -0.035R  t  -0.4  total     -6.5R  | 1st half +0.002 2nd half -0.072 | markets + 0/1
+   B usual exits:   128 trades  win  34%  avg -0.053R  t  -0.4  total     -6.8R  | 1st half +0.039 2nd half -0.145 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.026R | median spread 0.03R | median bars held 6 | 1999-04 -> 2026-10
+   best market (A): USDCHF -0.035R on 186; worst: USDCHF -0.035R
+
+== 10a SSL(20) + CMF + volatility osc., exit opposite SSL  [M15]
+   A video exits:  1682 trades  win  22%  avg -0.311R  t -12.7  total   -523.2R  | 1st half -0.323 2nd half -0.300 | markets + 0/1
+   B usual exits:  1028 trades  win  18%  avg -0.468R  t -13.0  total   -481.0R  | 1st half -0.401 2nd half -0.535 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.264R | median spread 0.21R | median bars held 11 | 2022-11 -> 2026-11
+   best market (A): USDCHF -0.311R on 1682; worst: USDCHF -0.311R
+
+== 10a SSL(20) + CMF + volatility osc., exit opposite SSL  [H1]
+   A video exits:  1796 trades  win  27%  avg -0.207R  t  -8.3  total   -372.1R  | 1st half -0.220 2nd half -0.194 | markets + 0/1
+   B usual exits:  1074 trades  win  27%  avg -0.219R  t  -5.4  total   -235.0R  | 1st half -0.196 2nd half -0.241 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.155R | median spread 0.10R | median bars held 15 | 2010-10 -> 2026-11
+   best market (A): USDCHF -0.207R on 1796; worst: USDCHF -0.207R
+
+== 10a SSL(20) + CMF + volatility osc., exit opposite SSL  [H4]
+   A video exits:   710 trades  win  34%  avg -0.040R  t  -0.9  total    -28.2R  | 1st half -0.032 2nd half -0.047 | markets + 0/1
+   B usual exits:   411 trades  win  35%  avg +0.019R  t  +0.3  total     +8.0R  | 1st half +0.066 2nd half -0.027 | markets + 1/1
+   coin (random side, same entry/stop/exit bar): -0.084R | median spread 0.04R | median bars held 17 | 1999-03 -> 2026-10
+   best market (A): USDCHF -0.040R on 710; worst: USDCHF -0.040R
+
+== 10b same + EMA200 filter (video tip)  [M15]
+   A video exits:  1122 trades  win  21%  avg -0.323R  t -10.6  total   -362.2R  | 1st half -0.312 2nd half -0.334 | markets + 0/1
+   B usual exits:  1122 trades  win  17%  avg -0.501R  t -14.8  total   -562.0R  | 1st half -0.431 2nd half -0.571 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.257R | median spread 0.20R | median bars held 11 | 2022-11 -> 2026-11
+   best market (A): USDCHF -0.323R on 1122; worst: USDCHF -0.323R
+
+== 10b same + EMA200 filter (video tip)  [H1]
+   A video exits:  1203 trades  win  28%  avg -0.179R  t  -5.7  total   -215.1R  | 1st half -0.138 2nd half -0.219 | markets + 0/1
+   B usual exits:  1203 trades  win  26%  avg -0.224R  t  -5.9  total   -269.2R  | 1st half -0.168 2nd half -0.279 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.142R | median spread 0.10R | median bars held 15 | 2010-10 -> 2026-11
+   best market (A): USDCHF -0.179R on 1203; worst: USDCHF -0.179R
+
+== 10b same + EMA200 filter (video tip)  [H4]
+   A video exits:   479 trades  win  33%  avg -0.047R  t  -0.9  total    -22.4R  | 1st half -0.011 2nd half -0.082 | markets + 0/1
+   B usual exits:   479 trades  win  35%  avg +0.007R  t  +0.1  total     +3.2R  | 1st half +0.023 2nd half -0.009 | markets + 1/1
+   coin (random side, same entry/stop/exit bar): -0.063R | median spread 0.04R | median bars held 15 | 1999-03 -> 2026-09
+   best market (A): USDCHF -0.047R on 479; worst: USDCHF -0.047R
+
+== 11 CANDLE doji (at 2-touch S/R; stop beyond -1 ATR, 2R)  [M15]
+   A video exits:   222 trades  win  18%  avg -0.473R  t  -6.1  total   -105.0R  | 1st half -0.468 2nd half -0.477 | markets + 0/1
+   B usual exits:    84 trades  win  21%  avg -0.376R  t  -2.7  total    -31.6R  | 1st half -0.362 2nd half -0.391 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.348R | median spread 0.22R | median bars held 14 | 2022-11 -> 2026-11
+   best market (A): USDCHF -0.473R on 222; worst: USDCHF -0.473R
+
+== 11 CANDLE doji (at 2-touch S/R; stop beyond -1 ATR, 2R)  [H1]
+   A video exits:   277 trades  win  28%  avg -0.193R  t  -2.4  total    -53.5R  | 1st half -0.167 2nd half -0.219 | markets + 0/1
+   B usual exits:   118 trades  win  26%  avg -0.223R  t  -1.9  total    -26.4R  | 1st half -0.047 2nd half -0.400 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.107R | median spread 0.11R | median bars held 14 | 2010-10 -> 2026-11
+   best market (A): USDCHF -0.193R on 277; worst: USDCHF -0.193R
+
+== 11 CANDLE doji (at 2-touch S/R; stop beyond -1 ATR, 2R)  [H4]
+   A video exits:   134 trades  win  26%  avg -0.252R  t  -2.2  total    -33.7R  | 1st half -0.081 2nd half -0.423 | markets + 0/1
+   B usual exits:    47 trades  win  36%  avg +0.050R  t  +0.2  total     +2.4R  | 1st half +0.150 2nd half -0.045 | markets + 1/1
+   coin (random side, same entry/stop/exit bar): -0.140R | median spread 0.05R | median bars held 14 | 1999-03 -> 2026-11
+   best market (A): USDCHF -0.252R on 134; worst: USDCHF -0.252R
+
+== 11 CANDLE doji (at 2-touch S/R; stop beyond -1 ATR, 2R)  [D1]
+   A video exits:    21 trades  win  43%  avg +0.182R  t  +0.6  total     +3.8R  | 1st half +0.049 2nd half +0.302 | markets + 1/1
+   B usual exits:     9 trades  win  22%  avg -0.310R  t  -0.7  total     -2.8R  | 1st half -0.984 2nd half +0.230 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.002R | median spread 0.02R | median bars held 14 | 2003-10 -> 2025-11
+   best market (A): USDCHF +0.182R on 21; worst: USDCHF +0.182R
+
+== 11 CANDLE engulfing (at 2-touch S/R; stop beyond -1 ATR, 2R)  [M15]
+   A video exits:   912 trades  win  21%  avg -0.404R  t -10.0  total   -368.4R  | 1st half -0.421 2nd half -0.387 | markets + 0/1
+   B usual exits:   430 trades  win  15%  avg -0.572R  t -11.1  total   -245.8R  | 1st half -0.521 2nd half -0.622 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.344R | median spread 0.25R | median bars held 13 | 2022-11 -> 2026-11
+   best market (A): USDCHF -0.404R on 912; worst: USDCHF -0.404R
+
+== 11 CANDLE engulfing (at 2-touch S/R; stop beyond -1 ATR, 2R)  [H1]
+   A video exits:  1079 trades  win  28%  avg -0.197R  t  -4.8  total   -213.1R  | 1st half -0.133 2nd half -0.262 | markets + 0/1
+   B usual exits:   468 trades  win  26%  avg -0.251R  t  -4.1  total   -117.3R  | 1st half -0.049 2nd half -0.453 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.152R | median spread 0.14R | median bars held 12 | 2010-11 -> 2026-11
+   best market (A): USDCHF -0.197R on 1079; worst: USDCHF -0.197R
+
+== 11 CANDLE engulfing (at 2-touch S/R; stop beyond -1 ATR, 2R)  [H4]
+   A video exits:   465 trades  win  31%  avg -0.094R  t  -1.5  total    -43.8R  | 1st half -0.068 2nd half -0.121 | markets + 0/1
+   B usual exits:   197 trades  win  27%  avg -0.202R  t  -2.1  total    -39.8R  | 1st half -0.166 2nd half -0.238 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.070R | median spread 0.06R | median bars held 11 | 1999-04 -> 2026-11
+   best market (A): USDCHF -0.094R on 465; worst: USDCHF -0.094R
+
+== 11 CANDLE engulfing (at 2-touch S/R; stop beyond -1 ATR, 2R)  [D1]
+   A video exits:    70 trades  win  49%  avg +0.391R  t  +2.1  total    +27.4R  | 1st half +0.414 2nd half +0.367 | markets + 1/1
+   B usual exits:    43 trades  win  49%  avg +0.403R  t  +1.7  total    +17.3R  | 1st half +0.523 2nd half +0.289 | markets + 1/1
+   coin (random side, same entry/stop/exit bar): -0.006R | median spread 0.02R | median bars held 16 | 2000-06 -> 2026-06
+   best market (A): USDCHF +0.391R on 70; worst: USDCHF +0.391R
+
+== 11 CANDLE hammer (at 2-touch S/R; stop beyond -1 ATR, 2R)  [M15]
+   A video exits:  1022 trades  win  21%  avg -0.397R  t -10.4  total   -405.7R  | 1st half -0.387 2nd half -0.407 | markets + 0/1
+   B usual exits:   423 trades  win  17%  avg -0.492R  t  -8.9  total   -208.3R  | 1st half -0.473 2nd half -0.512 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.362R | median spread 0.30R | median bars held 8 | 2022-11 -> 2026-11
+   best market (A): USDCHF -0.397R on 1022; worst: USDCHF -0.397R
+
+== 11 CANDLE hammer (at 2-touch S/R; stop beyond -1 ATR, 2R)  [H1]
+   A video exits:  1144 trades  win  28%  avg -0.178R  t  -4.5  total   -203.6R  | 1st half -0.183 2nd half -0.173 | markets + 0/1
+   B usual exits:   440 trades  win  26%  avg -0.236R  t  -3.8  total   -103.8R  | 1st half -0.163 2nd half -0.308 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.165R | median spread 0.16R | median bars held 10 | 2010-10 -> 2026-11
+   best market (A): USDCHF -0.178R on 1144; worst: USDCHF -0.178R
+
+== 11 CANDLE hammer (at 2-touch S/R; stop beyond -1 ATR, 2R)  [H4]
+   A video exits:   585 trades  win  32%  avg -0.087R  t  -1.5  total    -50.9R  | 1st half -0.016 2nd half -0.158 | markets + 0/1
+   B usual exits:   212 trades  win  29%  avg -0.172R  t  -1.8  total    -36.4R  | 1st half +0.010 2nd half -0.354 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.075R | median spread 0.07R | median bars held 8 | 1999-03 -> 2026-11
+   best market (A): USDCHF -0.087R on 585; worst: USDCHF -0.087R
+
+== 11 CANDLE hammer (at 2-touch S/R; stop beyond -1 ATR, 2R)  [D1]
+   A video exits:    83 trades  win  35%  avg -0.076R  t  -0.5  total     -6.3R  | 1st half -0.114 2nd half -0.039 | markets + 0/1
+   B usual exits:    29 trades  win  31%  avg -0.181R  t  -0.7  total     -5.2R  | 1st half -0.446 2nd half +0.067 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.130R | median spread 0.03R | median bars held 9 | 2000-06 -> 2026-08
+   best market (A): USDCHF -0.076R on 83; worst: USDCHF -0.076R
+
+== 11 CANDLE marubozu (at 2-touch S/R; stop beyond -1 ATR, 2R)  [M15]
+   A video exits:   785 trades  win  24%  avg -0.307R  t  -6.7  total   -241.3R  | 1st half -0.341 2nd half -0.274 | markets + 0/1
+   B usual exits:   497 trades  win  15%  avg -0.567R  t -11.8  total   -281.8R  | 1st half -0.516 2nd half -0.617 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.263R | median spread 0.23R | median bars held 13 | 2022-11 -> 2026-11
+   best market (A): USDCHF -0.307R on 785; worst: USDCHF -0.307R
+
+== 11 CANDLE marubozu (at 2-touch S/R; stop beyond -1 ATR, 2R)  [H1]
+   A video exits:   472 trades  win  29%  avg -0.165R  t  -2.7  total    -78.0R  | 1st half -0.171 2nd half -0.159 | markets + 0/1
+   B usual exits:   325 trades  win  24%  avg -0.303R  t  -4.3  total    -98.3R  | 1st half -0.220 2nd half -0.384 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.118R | median spread 0.10R | median bars held 21 | 2010-10 -> 2026-11
+   best market (A): USDCHF -0.165R on 472; worst: USDCHF -0.165R
+
+== 11 CANDLE marubozu (at 2-touch S/R; stop beyond -1 ATR, 2R)  [H4]
+   A video exits:   136 trades  win  32%  avg -0.133R  t  -1.1  total    -18.1R  | 1st half -0.126 2nd half -0.139 | markets + 0/1
+   B usual exits:    99 trades  win  28%  avg -0.186R  t  -1.4  total    -18.4R  | 1st half -0.224 2nd half -0.149 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.113R | median spread 0.05R | median bars held 24 | 1999-03 -> 2026-11
+   best market (A): USDCHF -0.133R on 136; worst: USDCHF -0.133R
+
+== 11 CANDLE marubozu (at 2-touch S/R; stop beyond -1 ATR, 2R)  [D1]
+   A video exits:     6 trades  win  33%  avg -0.165R  t  -0.3  total     -1.0R  | 1st half -0.333 2nd half +0.002 | markets + 0/1
+   B usual exits: 2 trades
+   coin (random side, same entry/stop/exit bar): -0.143R | median spread 0.02R | median bars held 24 | 2001-04 -> 2026-10
+
+== 11 CANDLE momentum (at 2-touch S/R; stop beyond -1 ATR, 2R)  [M15]
+   A video exits:   705 trades  win  25%  avg -0.257R  t  -5.2  total   -180.9R  | 1st half -0.200 2nd half -0.313 | markets + 0/1
+   B usual exits:   493 trades  win  22%  avg -0.363R  t  -6.6  total   -179.2R  | 1st half -0.392 2nd half -0.335 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.234R | median spread 0.19R | median bars held 20 | 2022-11 -> 2026-11
+   best market (A): USDCHF -0.257R on 705; worst: USDCHF -0.257R
+
+== 11 CANDLE momentum (at 2-touch S/R; stop beyond -1 ATR, 2R)  [H1]
+   A video exits:   748 trades  win  31%  avg -0.099R  t  -2.0  total    -74.1R  | 1st half -0.047 2nd half -0.151 | markets + 0/1
+   B usual exits:   505 trades  win  25%  avg -0.261R  t  -4.5  total   -132.0R  | 1st half -0.273 2nd half -0.249 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.086R | median spread 0.08R | median bars held 29 | 2010-10 -> 2026-11
+   best market (A): USDCHF -0.099R on 748; worst: USDCHF -0.099R
+
+== 11 CANDLE momentum (at 2-touch S/R; stop beyond -1 ATR, 2R)  [H4]
+   A video exits:   419 trades  win  34%  avg -0.061R  t  -0.9  total    -25.6R  | 1st half -0.151 2nd half +0.028 | markets + 0/1
+   B usual exits:   275 trades  win  32%  avg -0.064R  t  -0.8  total    -17.7R  | 1st half -0.205 2nd half +0.076 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.086R | median spread 0.04R | median bars held 32 | 1999-03 -> 2026-09
+   best market (A): USDCHF -0.061R on 419; worst: USDCHF -0.061R
+
+== 11 CANDLE momentum (at 2-touch S/R; stop beyond -1 ATR, 2R)  [D1]
+   A video exits:    24 trades  win  29%  avg -0.296R  t  -1.0  total     -7.1R  | 1st half -0.102 2nd half -0.490 | markets + 0/1
+   B usual exits:    16 trades  win  44%  avg +0.284R  t  +0.7  total     +4.5R  | 1st half +0.122 2nd half +0.445 | markets + 1/1
+   coin (random side, same entry/stop/exit bar): -0.100R | median spread 0.01R | median bars held 28 | 2000-04 -> 2015-01
+   best market (A): USDCHF -0.296R on 24; worst: USDCHF -0.296R
+
+== 11 CANDLE multi_wick (at 2-touch S/R; stop beyond -1 ATR, 2R)  [M15]
+   A video exits:   638 trades  win  22%  avg -0.355R  t  -7.2  total   -226.8R  | 1st half -0.348 2nd half -0.362 | markets + 0/1
+   B usual exits:   249 trades  win  19%  avg -0.457R  t  -6.1  total   -113.8R  | 1st half -0.425 2nd half -0.489 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.375R | median spread 0.28R | median bars held 9 | 2022-11 -> 2026-11
+   best market (A): USDCHF -0.355R on 638; worst: USDCHF -0.355R
+
+== 11 CANDLE multi_wick (at 2-touch S/R; stop beyond -1 ATR, 2R)  [H1]
+   A video exits:   669 trades  win  27%  avg -0.216R  t  -4.2  total   -144.7R  | 1st half -0.175 2nd half -0.257 | markets + 0/1
+   B usual exits:   245 trades  win  21%  avg -0.379R  t  -4.8  total    -92.9R  | 1st half -0.270 2nd half -0.488 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.147R | median spread 0.15R | median bars held 11 | 2010-10 -> 2026-10
+   best market (A): USDCHF -0.216R on 669; worst: USDCHF -0.216R
+
+== 11 CANDLE multi_wick (at 2-touch S/R; stop beyond -1 ATR, 2R)  [H4]
+   A video exits:   381 trades  win  30%  avg -0.135R  t  -1.9  total    -51.3R  | 1st half -0.055 2nd half -0.214 | markets + 0/1
+   B usual exits:   130 trades  win  40%  avg +0.163R  t  +1.3  total    +21.2R  | 1st half +0.109 2nd half +0.216 | markets + 1/1
+   coin (random side, same entry/stop/exit bar): -0.095R | median spread 0.07R | median bars held 9 | 1999-03 -> 2026-10
+   best market (A): USDCHF -0.135R on 381; worst: USDCHF -0.135R
+
+== 11 CANDLE multi_wick (at 2-touch S/R; stop beyond -1 ATR, 2R)  [D1]
+   A video exits:    59 trades  win  32%  avg -0.153R  t  -0.8  total     -9.0R  | 1st half +0.032 2nd half -0.332 | markets + 0/1
+   B usual exits:    25 trades  win  20%  avg -0.509R  t  -2.1  total    -12.7R  | 1st half -0.269 2nd half -0.730 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.052R | median spread 0.03R | median bars held 7 | 2000-04 -> 2026-09
+   best market (A): USDCHF -0.153R on 59; worst: USDCHF -0.153R
+
+== 11 CANDLE tweezer (at 2-touch S/R; stop beyond -1 ATR, 2R)  [M15]
+   A video exits:  1058 trades  win  21%  avg -0.399R  t -10.6  total   -421.8R  | 1st half -0.415 2nd half -0.382 | markets + 0/1
+   B usual exits:   419 trades  win  18%  avg -0.482R  t  -8.5  total   -201.8R  | 1st half -0.435 2nd half -0.528 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.378R | median spread 0.29R | median bars held 9 | 2022-11 -> 2026-11
+   best market (A): USDCHF -0.399R on 1058; worst: USDCHF -0.399R
+
+== 11 CANDLE tweezer (at 2-touch S/R; stop beyond -1 ATR, 2R)  [H1]
+   A video exits:  1299 trades  win  26%  avg -0.253R  t  -6.9  total   -328.6R  | 1st half -0.273 2nd half -0.233 | markets + 0/1
+   B usual exits:   505 trades  win  26%  avg -0.259R  t  -4.4  total   -130.8R  | 1st half -0.246 2nd half -0.272 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.199R | median spread 0.16R | median bars held 11 | 2010-10 -> 2026-11
+   best market (A): USDCHF -0.253R on 1299; worst: USDCHF -0.253R
+
+== 11 CANDLE tweezer (at 2-touch S/R; stop beyond -1 ATR, 2R)  [H4]
+   A video exits:   646 trades  win  32%  avg -0.069R  t  -1.3  total    -44.5R  | 1st half -0.094 2nd half -0.044 | markets + 0/1
+   B usual exits:   238 trades  win  32%  avg -0.090R  t  -1.0  total    -21.4R  | 1st half -0.029 2nd half -0.150 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.061R | median spread 0.07R | median bars held 8 | 1999-03 -> 2026-11
+   best market (A): USDCHF -0.069R on 646; worst: USDCHF -0.069R
+
+== 11 CANDLE tweezer (at 2-touch S/R; stop beyond -1 ATR, 2R)  [D1]
+   A video exits:    99 trades  win  36%  avg +0.000R  t  +0.0  total     +0.0R  | 1st half -0.105 2nd half +0.103 | markets + 1/1
+   B usual exits:    48 trades  win  44%  avg +0.201R  t  +1.0  total     +9.6R  | 1st half -0.037 2nd half +0.439 | markets + 1/1
+   coin (random side, same entry/stop/exit bar): -0.070R | median spread 0.03R | median bars held 11 | 2000-04 -> 2026-08
+   best market (A): USDCHF +0.000R on 99; worst: USDCHF +0.000R
+
+== 12 S/R FORMULA (H1 zone tag + lower-chart swing/EMA20/pivot break, target next level)  [M5]
+   A video exits:   483 trades  win  26%  avg -0.512R  t -11.2  total   -247.1R  | 1st half -0.490 2nd half -0.533 | markets + 0/1
+   B usual exits:   418 trades  win   7%  avg -0.782R  t -20.2  total   -326.9R  | 1st half -0.791 2nd half -0.773 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.445R | median spread 0.34R | median bars held 9 | 2025-07 -> 2026-11
+   best market (A): USDCHF -0.512R on 483; worst: USDCHF -0.512R
+
+== 12 S/R FORMULA (H1 zone tag + lower-chart swing/EMA20/pivot break, target next level)  [M15]
+   A video exits:   924 trades  win  41%  avg -0.327R  t  -9.9  total   -302.4R  | 1st half -0.308 2nd half -0.347 | markets + 0/1
+   B usual exits:   736 trades  win  16%  avg -0.539R  t -13.1  total   -396.9R  | 1st half -0.519 2nd half -0.560 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.296R | median spread 0.20R | median bars held 7 | 2022-11 -> 2026-11
+   best market (A): USDCHF -0.327R on 924; worst: USDCHF -0.327R
+
+== 13 SUPPLY/DEMAND risk entry (BOS + limit at zone middle, target leg low)  [H1]
+   A video exits:   573 trades  win   9%  avg -0.650R  t -12.2  total   -372.3R  | 1st half -0.609 2nd half -0.690 | markets + 0/1
+   B usual exits:   558 trades  win  25%  avg -0.277R  t  -5.1  total   -154.8R  | 1st half -0.230 2nd half -0.324 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.457R | median spread 0.58R | median bars held nan | 2010-10 -> 2026-11
+   best market (A): USDCHF -0.650R on 573; worst: USDCHF -0.650R
+
+== 13 SUPPLY/DEMAND risk entry (BOS + limit at zone middle, target leg low)  [H4]
+   A video exits:   232 trades  win  12%  avg -0.470R  t  -4.6  total   -109.1R  | 1st half -0.498 2nd half -0.442 | markets + 0/1
+   B usual exits:   230 trades  win  29%  avg -0.167R  t  -1.9  total    -38.5R  | 1st half -0.194 2nd half -0.140 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): +0.141R | median spread 0.21R | median bars held nan | 1999-03 -> 2026-08
+   best market (A): USDCHF -0.470R on 232; worst: USDCHF -0.470R
+
+== 13 SUPPLY/DEMAND risk entry (BOS + limit at zone middle, target leg low)  [D1]
+   A video exits:    24 trades  win  21%  avg -0.096R  t  -0.2  total     -2.3R  | 1st half -0.022 2nd half -0.171 | markets + 0/1
+   B usual exits:    23 trades  win  26%  avg -0.385R  t  -1.4  total     -8.8R  | 1st half -0.254 2nd half -0.504 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): +0.304R | median spread 0.08R | median bars held nan | 2000-10 -> 2026-08
+   best market (A): USDCHF -0.096R on 24; worst: USDCHF -0.096R
+
+== 14 FAKEOUT + 2 LOWER LOWS + FVG 50% limit  [M15]
+   A video exits:   870 trades  win  20%  avg -0.459R  t  -9.3  total   -398.9R  | 1st half -0.405 2nd half -0.512 | markets + 0/1
+   B usual exits:   320 trades  win  19%  avg -0.455R  t  -6.9  total   -145.5R  | 1st half -0.469 2nd half -0.440 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.448R | median spread 0.38R | median bars held nan | 2022-11 -> 2026-11
+   best market (A): USDCHF -0.459R on 870; worst: USDCHF -0.459R
+
+== 14 FAKEOUT + 2 LOWER LOWS + FVG 50% limit  [H1]
+   A video exits:   825 trades  win  27%  avg -0.235R  t  -4.0  total   -194.0R  | 1st half -0.129 2nd half -0.341 | markets + 0/1
+   B usual exits:   281 trades  win  26%  avg -0.228R  t  -2.9  total    -63.9R  | 1st half -0.088 2nd half -0.366 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.232R | median spread 0.16R | median bars held nan | 2010-10 -> 2026-11
+   best market (A): USDCHF -0.235R on 825; worst: USDCHF -0.235R
+
+== 14 FAKEOUT + 2 LOWER LOWS + FVG 50% limit  [H4]
+   A video exits:   372 trades  win  30%  avg -0.068R  t  -0.7  total    -25.4R  | 1st half +0.063 2nd half -0.199 | markets + 0/1
+   B usual exits:   126 trades  win  25%  avg -0.268R  t  -2.3  total    -33.8R  | 1st half -0.119 2nd half -0.417 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.178R | median spread 0.07R | median bars held nan | 1999-02 -> 2026-10
+   best market (A): USDCHF -0.068R on 372; worst: USDCHF -0.068R
+
+== 15a MANIPULATION volume >= 2x avg + candle < 0.5 ATR -> long  [M15]
+   A video exits:   103 trades  win  17%  avg -0.452R  t  -4.0  total    -46.6R  | 1st half -0.444 2nd half -0.460 | markets + 0/1
+   B usual exits:    61 trades  win  16%  avg -0.482R  t  -3.3  total    -29.4R  | 1st half -0.576 2nd half -0.390 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.464R | median spread 0.47R | median bars held 7 | 2022-12 -> 2026-08
+   best market (A): USDCHF -0.452R on 103; worst: USDCHF -0.452R
+
+== 15a MANIPULATION volume >= 2x avg + candle < 0.5 ATR -> long  [H1]
+   A video exits:    30 trades  win  20%  avg -0.394R  t  -1.8  total    -11.8R  | 1st half -0.383 2nd half -0.405 | markets + 0/1
+   B usual exits:    19 trades  win  21%  avg -0.352R  t  -1.2  total     -6.7R  | 1st half -0.321 2nd half -0.379 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.250R | median spread 0.21R | median bars held 6 | 2015-02 -> 2026-04
+   best market (A): USDCHF -0.394R on 30; worst: USDCHF -0.394R
+
+== 15a MANIPULATION volume >= 2x avg + candle < 0.5 ATR -> long  [H4]
+   A video exits:     9 trades  win  33%  avg +0.032R  t  +0.1  total     +0.3R  | 1st half -0.195 2nd half +0.214 | markets + 1/1
+   B usual exits:     3 trades  win  33%  avg +0.033R  t  +0.0  total     +0.1R  | 1st half -0.988 2nd half +0.544 | markets + 1/1
+   coin (random side, same entry/stop/exit bar): -0.020R | median spread 0.09R | median bars held 8 | 2009-06 -> 2026-07
+
+== 15a MANIPULATION volume >= 2x avg + candle < 0.5 ATR -> long  [D1]
+   A video exits:     3 trades  win  33%  avg +0.068R  t  +0.1  total     +0.2R  | 1st half -1.000 2nd half +0.602 | markets + 1/1
+   B usual exits: 0 trades
+   coin (random side, same entry/stop/exit bar): -0.158R | median spread 0.01R | median bars held 28 | 2009-09 -> 2025-04
+
+== 15b same, looser (volume >= 1.5x, candle < 0.8 ATR)  [M15]
+   A video exits:  1505 trades  win  18%  avg -0.439R  t -14.6  total   -661.1R  | 1st half -0.462 2nd half -0.417 | markets + 0/1
+   B usual exits:   735 trades  win  16%  avg -0.494R  t -11.9  total   -362.8R  | 1st half -0.463 2nd half -0.524 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.443R | median spread 0.43R | median bars held 4 | 2022-11 -> 2026-11
+   best market (A): USDCHF -0.439R on 1505; worst: USDCHF -0.439R
+
+== 15b same, looser (volume >= 1.5x, candle < 0.8 ATR)  [H1]
+   A video exits:   732 trades  win  26%  avg -0.205R  t  -4.2  total   -150.0R  | 1st half -0.223 2nd half -0.187 | markets + 0/1
+   B usual exits:   369 trades  win  24%  avg -0.257R  t  -3.8  total    -94.8R  | 1st half -0.265 2nd half -0.249 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.196R | median spread 0.17R | median bars held 8 | 2010-10 -> 2026-11
+   best market (A): USDCHF -0.205R on 732; worst: USDCHF -0.205R
+
+== 15b same, looser (volume >= 1.5x, candle < 0.8 ATR)  [H4]
+   A video exits:   259 trades  win  30%  avg -0.062R  t  -0.7  total    -16.1R  | 1st half +0.002 2nd half -0.126 | markets + 0/1
+   B usual exits:   133 trades  win  29%  avg -0.082R  t  -0.7  total    -10.9R  | 1st half +0.170 2nd half -0.330 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.109R | median spread 0.07R | median bars held 9 | 1999-01 -> 2026-07
+   best market (A): USDCHF -0.062R on 259; worst: USDCHF -0.062R
+
+== 15b same, looser (volume >= 1.5x, candle < 0.8 ATR)  [D1]
+   A video exits:    26 trades  win  46%  avg +0.480R  t  +1.6  total    +12.5R  | 1st half +0.224 2nd half +0.736 | markets + 1/1
+   B usual exits:    10 trades  win  50%  avg +0.595R  t  +1.2  total     +5.9R  | 1st half +0.876 2nd half +0.313 | markets + 1/1
+   coin (random side, same entry/stop/exit bar): +0.062R | median spread 0.03R | median bars held 11 | 2007-03 -> 2025-04
+   best market (A): USDCHF +0.480R on 26; worst: USDCHF +0.480R
+
+== 16 TRIANGLE breakout, measured-move target  [H1]
+   A video exits:  1091 trades  win  23%  avg -0.264R  t  -5.5  total   -288.1R  | 1st half -0.222 2nd half -0.306 | markets + 0/1
+   B usual exits:   615 trades  win  25%  avg -0.257R  t  -4.9  total   -158.2R  | 1st half -0.217 2nd half -0.297 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.240R | median spread 0.19R | median bars held 5 | 2010-10 -> 2026-11
+   best market (A): USDCHF -0.264R on 1091; worst: USDCHF -0.264R
+
+== 16 TRIANGLE breakout, measured-move target  [H4]
+   A video exits:   494 trades  win  27%  avg -0.177R  t  -2.5  total    -87.6R  | 1st half -0.079 2nd half -0.276 | markets + 0/1
+   B usual exits:   284 trades  win  31%  avg -0.084R  t  -1.0  total    -23.9R  | 1st half -0.056 2nd half -0.112 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.120R | median spread 0.07R | median bars held 6 | 1999-02 -> 2026-11
+   best market (A): USDCHF -0.177R on 494; worst: USDCHF -0.177R
+
+== 16 TRIANGLE breakout, measured-move target  [D1]
+   A video exits:    79 trades  win  33%  avg +0.052R  t  +0.3  total     +4.1R  | 1st half +0.112 2nd half -0.007 | markets + 1/1
+   B usual exits:    55 trades  win  36%  avg -0.025R  t  -0.1  total     -1.4R  | 1st half +0.051 2nd half -0.099 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.026R | median spread 0.03R | median bars held 11 | 1999-05 -> 2026-08
+   best market (A): USDCHF +0.052R on 79; worst: USDCHF +0.052R
+
+== 17 DIVERGENCE N=10 RSI(14), exit close > prior high / 10 days  [D1]
+   A video exits:   159 trades  win  67%  avg +0.007R  t  +0.2  total     +1.2R  | 1st half -0.045 2nd half +0.059 | markets + 1/1
+   B usual exits:    19 trades  win  32%  avg +0.013R  t  +0.0  total     +0.3R  | 1st half +0.730 2nd half -0.631 | markets + 1/1
+   coin (random side, same entry/stop/exit bar): -0.024R | median spread 0.01R | median bars held 3 | 1999-08 -> 2026-01
+   best market (A): USDCHF +0.007R on 159; worst: USDCHF +0.007R
+
+== 17 DIVERGENCE N=10 RSI(2), exit close > prior high / 10 days  [D1]
+   A video exits:   274 trades  win  62%  avg -0.017R  t  -0.6  total     -4.7R  | 1st half -0.057 2nd half +0.023 | markets + 0/1
+   B usual exits:    64 trades  win  23%  avg -0.238R  t  -1.5  total    -15.3R  | 1st half -0.213 2nd half -0.264 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.032R | median spread 0.02R | median bars held 4 | 1999-03 -> 2026-11
+   best market (A): USDCHF -0.017R on 274; worst: USDCHF -0.017R
+
+== 17 DIVERGENCE N=2 RSI(14), exit close > prior high / 10 days  [D1]
+   A video exits:    79 trades  win  63%  avg -0.029R  t  -0.5  total     -2.3R  | 1st half -0.026 2nd half -0.031 | markets + 0/1
+   B usual exits:     9 trades  win  22%  avg -0.251R  t  -0.6  total     -2.3R  | 1st half -0.201 2nd half -0.292 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.017R | median spread 0.01R | median bars held 4 | 2000-10 -> 2026-01
+   best market (A): USDCHF -0.029R on 79; worst: USDCHF -0.029R
+
+== 17 DIVERGENCE N=2 RSI(2), exit close > prior high / 10 days  [D1]
+   A video exits:   150 trades  win  62%  avg -0.015R  t  -0.4  total     -2.2R  | 1st half +0.025 2nd half -0.055 | markets + 0/1
+   B usual exits:    43 trades  win  40%  avg +0.238R  t  +1.0  total    +10.2R  | 1st half +0.177 2nd half +0.296 | markets + 1/1
+   coin (random side, same entry/stop/exit bar): -0.036R | median spread 0.01R | median bars held 4 | 1999-06 -> 2026-11
+   best market (A): USDCHF -0.015R on 150; worst: USDCHF -0.015R
+
+== 17 DIVERGENCE N=5 RSI(14), exit close > prior high / 10 days  [D1]
+   A video exits:   130 trades  win  62%  avg -0.012R  t  -0.3  total     -1.5R  | 1st half -0.019 2nd half -0.005 | markets + 0/1
+   B usual exits:    17 trades  win  29%  avg -0.038R  t  -0.1  total     -0.6R  | 1st half +0.570 2nd half -0.577 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.023R | median spread 0.01R | median bars held 4 | 1999-08 -> 2026-01
+   best market (A): USDCHF -0.012R on 130; worst: USDCHF -0.012R
+
+== 17 DIVERGENCE N=5 RSI(2), exit close > prior high / 10 days  [D1]
+   A video exits:   257 trades  win  63%  avg -0.026R  t  -0.9  total     -6.7R  | 1st half -0.029 2nd half -0.023 | markets + 0/1
+   B usual exits:    66 trades  win  30%  avg -0.037R  t  -0.2  total     -2.4R  | 1st half +0.040 2nd half -0.115 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.033R | median spread 0.02R | median bars held 4 | 1999-03 -> 2026-11
+   best market (A): USDCHF -0.026R on 257; worst: USDCHF -0.026R
+
+== 18a FIB 1040% (0.5-0.618 box, retest, limit 0.88, target the high)  [M30]
+   A video exits:   292 trades  win   3%  avg -0.789R  t -10.7  total   -230.5R  | 1st half -0.914 2nd half -0.664 | markets + 0/1
+   B usual exits:   179 trades  win  19%  avg -0.444R  t  -5.0  total    -79.4R  | 1st half -0.336 2nd half -0.551 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.417R | median spread 0.55R | median bars held nan | 2018-11 -> 2026-11
+   best market (A): USDCHF -0.789R on 292; worst: USDCHF -0.789R
+
+== 18a FIB 1040% (0.5-0.618 box, retest, limit 0.88, target the high)  [H1]
+   A video exits:   286 trades  win   6%  avg -0.584R  t  -5.7  total   -166.9R  | 1st half -0.440 2nd half -0.728 | markets + 0/1
+   B usual exits:   198 trades  win  22%  avg -0.349R  t  -3.9  total    -69.0R  | 1st half -0.252 2nd half -0.445 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.034R | median spread 0.35R | median bars held nan | 2010-10 -> 2026-11
+   best market (A): USDCHF -0.584R on 286; worst: USDCHF -0.584R
+
+== 18a FIB 1040% (0.5-0.618 box, retest, limit 0.88, target the high)  [H4]
+   A video exits:   132 trades  win  13%  avg -0.100R  t  -0.5  total    -13.2R  | 1st half -0.045 2nd half -0.154 | markets + 0/1
+   B usual exits:    87 trades  win  34%  avg +0.007R  t  +0.0  total     +0.6R  | 1st half -0.125 2nd half +0.137 | markets + 1/1
+   coin (random side, same entry/stop/exit bar): +0.185R | median spread 0.15R | median bars held nan | 1999-05 -> 2026-09
+   best market (A): USDCHF -0.100R on 132; worst: USDCHF -0.100R
+
+== 18b same with 0.886  [M30]
+   A video exits:   292 trades  win   2%  avg -0.834R  t -12.2  total   -243.5R  | 1st half -0.915 2nd half -0.753 | markets + 0/1
+   B usual exits:   179 trades  win  18%  avg -0.479R  t  -5.6  total    -85.8R  | 1st half -0.407 2nd half -0.552 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.417R | median spread 0.58R | median bars held nan | 2018-11 -> 2026-11
+   best market (A): USDCHF -0.834R on 292; worst: USDCHF -0.834R
+
+== 18b same with 0.886  [H1]
+   A video exits:   283 trades  win   5%  avg -0.641R  t  -6.5  total   -181.4R  | 1st half -0.512 2nd half -0.769 | markets + 0/1
+   B usual exits:   195 trades  win  23%  avg -0.323R  t  -3.6  total    -63.1R  | 1st half -0.299 2nd half -0.348 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.117R | median spread 0.36R | median bars held nan | 2010-10 -> 2026-11
+   best market (A): USDCHF -0.641R on 283; worst: USDCHF -0.641R
+
+== 18b same with 0.886  [H4]
+   A video exits:   133 trades  win  14%  avg +0.004R  t  +0.0  total     +0.6R  | 1st half +0.131 2nd half -0.121 | markets + 1/1
+   B usual exits:    88 trades  win  34%  avg +0.001R  t  +0.0  total     +0.1R  | 1st half -0.141 2nd half +0.143 | markets + 1/1
+   coin (random side, same entry/stop/exit bar): +0.179R | median spread 0.15R | median bars held nan | 1999-05 -> 2026-09
+   best market (A): USDCHF +0.004R on 133; worst: USDCHF +0.004R
+
+== 19 LIQUIDITY GRAB reversal (close back + break of grab candle, target recent high)  [M15]
+   A video exits:  1306 trades  win  34%  avg -0.342R  t -10.9  total   -446.5R  | 1st half -0.354 2nd half -0.330 | markets + 0/1
+   B usual exits:   498 trades  win  21%  avg -0.391R  t  -7.1  total   -194.6R  | 1st half -0.281 2nd half -0.500 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.371R | median spread 0.32R | median bars held 3 | 2022-11 -> 2026-11
+   best market (A): USDCHF -0.342R on 1306; worst: USDCHF -0.342R
+
+== 19 LIQUIDITY GRAB reversal (close back + break of grab candle, target recent high)  [H1]
+   A video exits:  1270 trades  win  40%  avg -0.241R  t  -7.3  total   -306.4R  | 1st half -0.189 2nd half -0.293 | markets + 0/1
+   B usual exits:   503 trades  win  28%  avg -0.185R  t  -3.1  total    -92.9R  | 1st half -0.172 2nd half -0.197 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.208R | median spread 0.15R | median bars held 4 | 2010-10 -> 2026-11
+   best market (A): USDCHF -0.241R on 1270; worst: USDCHF -0.241R
+
+== 19 LIQUIDITY GRAB reversal (close back + break of grab candle, target recent high)  [H4]
+   A video exits:   495 trades  win  44%  avg -0.141R  t  -2.5  total    -69.6R  | 1st half -0.049 2nd half -0.232 | markets + 0/1
+   B usual exits:   187 trades  win  35%  avg +0.005R  t  +0.1  total     +1.0R  | 1st half -0.095 2nd half +0.105 | markets + 1/1
+   coin (random side, same entry/stop/exit bar): -0.092R | median spread 0.07R | median bars held 5 | 1999-01 -> 2026-10
+   best market (A): USDCHF -0.141R on 495; worst: USDCHF -0.141R
+
+== 19 LIQUIDITY GRAB reversal (close back + break of grab candle, target recent high)  [D1]
+   A video exits:   103 trades  win  32%  avg -0.398R  t  -2.8  total    -41.0R  | 1st half -0.254 2nd half -0.540 | markets + 0/1
+   B usual exits:    40 trades  win  20%  avg -0.574R  t  -2.9  total    -22.9R  | 1st half -0.567 2nd half -0.580 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.097R | median spread 0.03R | median bars held 3 | 1999-02 -> 2026-10
+   best market (A): USDCHF -0.398R on 103; worst: USDCHF -0.398R
+
+== 20 ORDER BLOCK + confirmation candle (first touch)  [M15]
+   A video exits:  1044 trades  win  32%  avg -0.469R  t -17.1  total   -489.5R  | 1st half -0.444 2nd half -0.494 | markets + 0/1
+   B usual exits:   681 trades  win  21%  avg -0.380R  t  -8.0  total   -258.6R  | 1st half -0.283 2nd half -0.476 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.422R | median spread 0.34R | median bars held 2 | 2022-11 -> 2026-11
+   best market (A): USDCHF -0.469R on 1044; worst: USDCHF -0.469R
+
+== 20 ORDER BLOCK + confirmation candle (first touch)  [H1]
+   A video exits:  1178 trades  win  42%  avg -0.270R  t  -9.0  total   -317.7R  | 1st half -0.267 2nd half -0.272 | markets + 0/1
+   B usual exits:   741 trades  win  25%  avg -0.260R  t  -5.4  total   -192.5R  | 1st half -0.351 2nd half -0.169 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.220R | median spread 0.16R | median bars held 3 | 2010-10 -> 2026-11
+   best market (A): USDCHF -0.270R on 1178; worst: USDCHF -0.270R
+
+== 20 ORDER BLOCK + confirmation candle (first touch)  [H4]
+   A video exits:   353 trades  win  41%  avg -0.179R  t  -2.8  total    -63.1R  | 1st half -0.206 2nd half -0.152 | markets + 0/1
+   B usual exits:   218 trades  win  30%  avg -0.119R  t  -1.3  total    -26.0R  | 1st half -0.113 2nd half -0.125 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.153R | median spread 0.08R | median bars held 4 | 1999-03 -> 2026-10
+   best market (A): USDCHF -0.179R on 353; worst: USDCHF -0.179R
+
+== 21a SUPPLY/DEMAND zone first return (limit at zone edge)  [M15]
+   A video exits:  3139 trades  win  12%  avg -0.708R  t -44.2  total  -2223.0R  | 1st half -0.662 2nd half -0.754 | markets + 0/1
+   B usual exits:  2141 trades  win  18%  avg -0.462R  t -18.4  total   -989.7R  | 1st half -0.455 2nd half -0.469 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.631R | median spread 0.68R | median bars held nan | 2022-11 -> 2026-11
+   best market (A): USDCHF -0.708R on 3139; worst: USDCHF -0.708R
+
+== 21a SUPPLY/DEMAND zone first return (limit at zone edge)  [H1]
+   A video exits:  3129 trades  win  24%  avg -0.381R  t -16.7  total  -1193.2R  | 1st half -0.382 2nd half -0.380 | markets + 0/1
+   B usual exits:  2122 trades  win  28%  avg -0.179R  t  -6.1  total   -380.0R  | 1st half -0.192 2nd half -0.166 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.338R | median spread 0.29R | median bars held nan | 2010-10 -> 2026-11
+   best market (A): USDCHF -0.381R on 3129; worst: USDCHF -0.381R
+
+== 21a SUPPLY/DEMAND zone first return (limit at zone edge)  [H4]
+   A video exits:  1063 trades  win  25%  avg -0.256R  t  -5.6  total   -272.0R  | 1st half -0.267 2nd half -0.245 | markets + 0/1
+   B usual exits:   727 trades  win  26%  avg -0.237R  t  -4.8  total   -172.6R  | 1st half -0.247 2nd half -0.228 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.114R | median spread 0.13R | median bars held nan | 1999-03 -> 2026-10
+   best market (A): USDCHF -0.256R on 1063; worst: USDCHF -0.256R
+
+== 21a SUPPLY/DEMAND zone first return (limit at zone edge)  [D1]
+   A video exits:   179 trades  win  39%  avg -0.036R  t  -0.3  total     -6.5R  | 1st half +0.004 2nd half -0.076 | markets + 0/1
+   B usual exits:   131 trades  win  30%  avg -0.202R  t  -1.7  total    -26.4R  | 1st half -0.083 2nd half -0.318 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): +0.010R | median spread 0.05R | median bars held nan | 2000-01 -> 2026-11
+   best market (A): USDCHF -0.036R on 179; worst: USDCHF -0.036R
+
+== 21b same, only zones with a fair value gap (video trick)  [M15]
+   A video exits:  1005 trades  win   8%  avg -0.748R  t -24.1  total   -751.8R  | 1st half -0.706 2nd half -0.790 | markets + 0/1
+   B usual exits:   677 trades  win  18%  avg -0.485R  t -11.1  total   -328.6R  | 1st half -0.453 2nd half -0.518 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.636R | median spread 0.79R | median bars held nan | 2022-11 -> 2026-11
+   best market (A): USDCHF -0.748R on 1005; worst: USDCHF -0.748R
+
+== 21b same, only zones with a fair value gap (video trick)  [H1]
+   A video exits:   982 trades  win  19%  avg -0.378R  t  -8.2  total   -371.4R  | 1st half -0.336 2nd half -0.421 | markets + 0/1
+   B usual exits:   665 trades  win  27%  avg -0.201R  t  -3.9  total   -133.7R  | 1st half -0.238 2nd half -0.164 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.309R | median spread 0.31R | median bars held nan | 2010-10 -> 2026-11
+   best market (A): USDCHF -0.378R on 982; worst: USDCHF -0.378R
+
+== 21b same, only zones with a fair value gap (video trick)  [H4]
+   A video exits:   416 trades  win  20%  avg -0.314R  t  -4.0  total   -130.8R  | 1st half -0.369 2nd half -0.260 | markets + 0/1
+   B usual exits:   271 trades  win  26%  avg -0.259R  t  -3.2  total    -70.3R  | 1st half -0.353 2nd half -0.166 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.055R | median spread 0.14R | median bars held nan | 1999-03 -> 2026-10
+   best market (A): USDCHF -0.314R on 416; worst: USDCHF -0.314R
+
+== 21b same, only zones with a fair value gap (video trick)  [D1]
+   A video exits:    69 trades  win  35%  avg +0.017R  t  +0.1  total     +1.1R  | 1st half +0.128 2nd half -0.092 | markets + 1/1
+   B usual exits:    52 trades  win  35%  avg -0.074R  t  -0.4  total     -3.8R  | 1st half +0.056 2nd half -0.204 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): +0.095R | median spread 0.05R | median bars held nan | 2000-02 -> 2026-08
+   best market (A): USDCHF +0.017R on 69; worst: USDCHF +0.017R
+
+== 22 WICK sentiment (long lower wick -> up)  [M15]
+   A video exits:  7059 trades  win  16%  avg -0.541R  t -41.5  total  -3819.2R  | 1st half -0.561 2nd half -0.522 | markets + 0/1
+   B usual exits:  3434 trades  win  16%  avg -0.547R  t -29.4  total  -1879.3R  | 1st half -0.575 2nd half -0.520 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.491R | median spread 0.42R | median bars held 2 | 2022-11 -> 2026-11
+   best market (A): USDCHF -0.541R on 7059; worst: USDCHF -0.541R
+
+== 22 WICK sentiment (long lower wick -> up)  [H1]
+   A video exits:  6200 trades  win  26%  avg -0.229R  t -13.6  total  -1418.0R  | 1st half -0.228 2nd half -0.229 | markets + 0/1
+   B usual exits:  2983 trades  win  27%  avg -0.218R  t  -9.0  total   -650.1R  | 1st half -0.205 2nd half -0.231 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.207R | median spread 0.19R | median bars held 5 | 2010-10 -> 2026-11
+   best market (A): USDCHF -0.229R on 6200; worst: USDCHF -0.229R
+
+== 22 WICK sentiment (long lower wick -> up)  [H4]
+   A video exits:  2703 trades  win  30%  avg -0.134R  t  -5.1  total   -363.3R  | 1st half -0.152 2nd half -0.117 | markets + 0/1
+   B usual exits:  1265 trades  win  29%  avg -0.154R  t  -4.0  total   -194.5R  | 1st half -0.165 2nd half -0.143 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.108R | median spread 0.08R | median bars held 7 | 1999-01 -> 2026-11
+   best market (A): USDCHF -0.134R on 2703; worst: USDCHF -0.134R
+
+== 22 WICK sentiment (long lower wick -> up)  [D1]
+   A video exits:   473 trades  win  31%  avg -0.151R  t  -2.4  total    -71.2R  | 1st half -0.134 2nd half -0.167 | markets + 0/1
+   B usual exits:   218 trades  win  33%  avg -0.128R  t  -1.4  total    -27.9R  | 1st half -0.044 2nd half -0.212 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.079R | median spread 0.03R | median bars held 7 | 1999-02 -> 2026-11
+   best market (A): USDCHF -0.151R on 473; worst: USDCHF -0.151R
+
+== 23a FIB GOLDEN ZONE (fractals 10, limit 0.382, stop below 0.618)  [H1]
+   A video exits:  2025 trades  win  26%  avg -0.298R  t -10.3  total   -602.7R  | 1st half -0.276 2nd half -0.319 | markets + 0/1
+   B usual exits:  1302 trades  win  26%  avg -0.250R  t  -6.9  total   -325.7R  | 1st half -0.195 2nd half -0.306 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.308R | median spread 0.20R | median bars held nan | 2010-10 -> 2026-11
+   best market (A): USDCHF -0.298R on 2025; worst: USDCHF -0.298R
+
+== 23a FIB GOLDEN ZONE (fractals 10, limit 0.382, stop below 0.618)  [H4]
+   A video exits:   873 trades  win  28%  avg -0.201R  t  -3.7  total   -175.1R  | 1st half -0.125 2nd half -0.276 | markets + 0/1
+   B usual exits:   620 trades  win  30%  avg -0.135R  t  -2.5  total    -84.0R  | 1st half -0.034 2nd half -0.237 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.119R | median spread 0.09R | median bars held nan | 1999-01 -> 2026-11
+   best market (A): USDCHF -0.201R on 873; worst: USDCHF -0.201R
+
+== 23b same + 200 EMA confluence  [H1]
+   A video exits:  1376 trades  win  26%  avg -0.303R  t  -8.8  total   -417.3R  | 1st half -0.235 2nd half -0.371 | markets + 0/1
+   B usual exits:  1376 trades  win  25%  avg -0.266R  t  -7.6  total   -365.4R  | 1st half -0.204 2nd half -0.327 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.273R | median spread 0.18R | median bars held nan | 2010-10 -> 2026-11
+   best market (A): USDCHF -0.303R on 1376; worst: USDCHF -0.303R
+
+== 23b same + 200 EMA confluence  [H4]
+   A video exits:   638 trades  win  29%  avg -0.170R  t  -2.6  total   -108.6R  | 1st half -0.040 2nd half -0.300 | markets + 0/1
+   B usual exits:   638 trades  win  30%  avg -0.133R  t  -2.4  total    -84.6R  | 1st half -0.034 2nd half -0.231 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.100R | median spread 0.08R | median bars held nan | 1999-01 -> 2026-11
+   best market (A): USDCHF -0.170R on 638; worst: USDCHF -0.170R

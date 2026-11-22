@@ -1,0 +1,90 @@
+# I Tested This Strategy And It Profited 1040
+# duration 7.7 min
+
+[00:00] Okay, so one of the trading analysts in my Discord named Kruger found an absolutely amazing trading
+[00:05] strategy. When he first found it, it performed extremely well. So well that he had to backtest
+[00:10] the strategy himself to see if it actually was as good as he thought it was. He himself
+[00:15] personally took tons of trades within real markets to see how this strategy would perform
+[00:19] in the long term. The results were absolutely incredible. The moment he realized how powerful
+[00:26] this strategy actually was, he instantly shared it with me and all the premium members in the Discord.
+[00:31] And when I say this thing is powerful, it's powerful. So good that a robot from the year 2075
+[00:37] would top it all in weaponry would personally fly down to planet earth just to destroy it with a
+[00:42] 20 ton nuclear bomb because of the pure chaos this strategy would cause. I'm gonna have to edit this
+[00:48] in now, huh? I swear I spend way too much time on these videos. Now we were originally going to
+[01:01] keep the strategy between just us and the premium members in the Discord, but we decided, f**k it.
+[01:06] Let's share it with the whole community. So here we are, sharing it with the whole community. Now,
+[01:10] I'm gonna share how this strategy works, all the settings you need to know, and we'll also be
+[01:14] sharing the backtest results with you at the end of the video. Let's get straight to it. Alright,
+[01:18] to start us off, we're gonna go over the settings of the strategy. The strategy utilizes the
+[01:22] Fibonacci retracement tool. So let's start there. Click the Fibonacci retracement tool,
+[01:30] place it on your chart, click on it, then click settings. Have zero, zero point eight eight,
+[01:35] zero point three eight two, zero point five, zero point six one eight, zero point seven eight six,
+[01:40] and one enabled. Also, feel free to pause the video and make sure to have all the same colors
+[01:45] as mine. So you know what lines I'm talking about when we go over the actual strategy later.
+[01:50] So now that we have all the settings in place, it's now time to go over the actual strategy
+[01:54] itself. We will be training with Forex as that's what all the backtests and trades were
+[01:58] taken on when testing this strategy. Speaking of Forex, if you need a broker for Forex, I would
+[02:03] definitely recommend Hanger Trade as that's what I personally use myself. They have some of the
+[02:07] lowest fees on the market, and that's really saying something. Their spreads go as low as zero
+[02:12] point zero pips, and if you're an absolute maniac, you can use up to 500x leverage with them. 500x.
+[02:20] They also have negative balance protection, and to top it off, they have a hundred percent deposit
+[02:25] bonus. So if you deposit, say, $500, an additional $500 will be credited to your trading account.
+[02:31] How cool is that? How neat is that? That's pretty neat. I can sincerely say they are one
+[02:37] of the best brokers out there. If you haven't tried them yet, I would definitely recommend it.
+[02:42] You will not regret it. Now, let's go over how to actually calculate entries with this strategy.
+[02:47] So this first example is going to be for a long trade. This strategy has four parts.
+[02:51] I'm going to call them A, B, C, and D. The very first thing you want to do is find a large bullish
+[02:57] trend moving upwards. Once you find one, grab your Fibonacci retracement tool and draw a Fibonacci
+[03:02] level from the bottom to the top of the trend like this. This creates step A. Once we have
+[03:07] drawn your Fibonacci levels, you're going to draw up a rectangle between the 0.5 level to the 0.618
+[03:14] level. This is a very important level. In order for this to be a successful trade,
+[03:18] we're going to need price to enter into this rectangle area and not go past it. Price should
+[03:23] come down and reach this rectangle. If price goes out of the rectangle or creates a wick that goes
+[03:28] outside the rectangle, the trade will no longer be valid. We want a full candle or at least a wick
+[03:33] to enter into the rectangle and not go past it. Once this has been done, we have successfully
+[03:39] passed step B. If step B is confirmed, we will then draw another rectangle from 0.382 to 0.
+[03:45] It's the same type of idea. We want price to enter this area without going past the 0 level. If it does
+[03:51] go past the 0 level, the entry is no longer valid. This creates step C. If all the conditions are met
+[03:57] from every single step, we will enter once price reaches the 0.88 level. This is step D. Price
+[04:05] should come to this level, stop, then reverse and head towards your take profit, which should be
+[04:09] placed at the top of the original move. You will be sending your stop loss right below the low
+[04:14] of the entire move as well. Then wait for that profit baby. Here's how you do a short trade. Find a
+[04:19] big trend moving downwards, grab the Fibonacci tool, mark from the high to the low. Draw a rectangle
+[04:24] between 0.5 and 0.618. This is where price has to get to and reject. If it goes past this rectangle,
+[04:31] it's an invalid entry. Once it reaches, then draw another rectangle area from 0 to 0.382.
+[04:38] Price then has to head here, reverse yet again. If it goes past, it's a false signal. Once it
+[04:43] reaches this area, wait for price to come all the way back up to 0.88. This is where you enter your
+[04:49] trade. Set your take profit at the low and set your stop loss right above the high. Then wait
+[04:54] for that profit baby. Okay, so that's the strategy summed up. Let's go over a real trade example that
+[04:59] I took in a real market so you can get a better understanding of how to use this strategy.
+[05:04] Then we'll go over the backtest results and some extra tips you can use to make this strategy
+[05:08] even better. Here's the perfect example of a long trade on USDJPY on the 30 minute time frame.
+[05:15] So here you can see price made an uptrend. So we grab our Fibonacci tool and drag from the low
+[05:20] to the high of the moon. After that, we want the price to come to the 0.5 and the 0.618 area,
+[05:26] which it ends up barely wicking in, but it still counts as a successful signal. Next,
+[05:31] we want price to come to the 0.382 to the 0 area, which it does. Then finally,
+[05:37] we want price to come all the way back down to the 0.88 level to be able to enter the trade.
+[05:43] We wait a little bit and price ends up coming all the way back down to the 0.88 level.
+[05:48] Considering all the steps were met perfectly, we enter the trade, set our take profit at the top
+[05:52] of the move, then set our stop loss right below the bottom of the move. And look what happens,
+[05:57] it was a winning trade. Here's a short example. We have a downtrend, market from the top to the
+[06:01] bottom with the Fibonacci tool. We then want price to come back up to the 0.5 to the 0.618 level.
+[06:08] We wait a little bit and the very top of this candle's wick gets to this area, which we can
+[06:12] still count it as long as it doesn't go past the area. Next, we need price to reverse back down
+[06:17] to the 0.382 to the 0 level. We wait a little bit and price does just that. Now the price has
+[06:23] completed most of the steps, we then have to wait for price to come back all the way up
+[06:27] to the 0.88 level, which it does, so we enter the trade, set our take profit at the low,
+[06:33] then set our stop loss right above the high. Then look what happens, it was a winning trade.
+[06:37] Now it's time to go over the back test results. So we ended up testing this strategy with 77 trades.
+[06:43] 48 were winners, 29 were losers, giving this a 62% win rate. Out of all the trades,
+[06:49] this strategy profited 1040%, which is absolutely insane. If you want to see the
+[06:55] rest of the back test results, like the time frame, consecutive wins, consecutive losses,
+[06:59] I'll be leaving the rest of the back test results in my discord. I'll leave a link in the description.
+[07:04] Here are some extra tips you can incorporate into the strategy to make it perform so much better.
+[07:09] First tip, I found that if you take partial take profits at the 0.5 level,
+[07:13] this strategy's win rate and the profit rate go way up. So I would recommend taking some profit
+[07:18] off the table at the 0.5 level to guarantee those profits. The next tip I'm going to share
+[07:24] is how to know exactly where to place your stop loss. If you incorporate this tip,
+[07:28] your stop loss will be hit way less often and will save you from losing a ton of trades you
+[07:33] shouldn't. Incorporate this video's stop loss strategy into this and it'll make this strategy
+[07:38] perform so much better. Thanks for watching and I'll see you guys next time.

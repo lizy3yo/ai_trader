@@ -1,0 +1,146 @@
+# Youre Using The RSI WRONG...
+# duration 8.2 min
+
+[00:00] The RSI.
+[00:01] Or, if you're fancy, the relative strength in debt.
+[00:04] The RSI is one of the most popular trading indicators out there.
+[00:07] Yeah, well it wasn't popular until I made it popular.
+[00:10] If you even had the slightest clue about trading, you have heard about this indicator.
+[00:15] Books, websites, videos, there's tons of information about this one specific indicator.
+[00:21] Hell, even your Uncle Rob probably knows about it.
+[00:24] But with that said, 99% of people are actually using this indicator completely wrong.
+[00:30] For example, if I could guess correctly, you probably have used the RSI for finding overbought
+[00:35] and oversold areas.
+[00:37] The lower line being oversold and the upper line being overbought.
+[00:41] Now if you've actually used it like this, you probably quickly figured out that sure
+[00:46] it works sometimes, but half the time it doesn't work very well at all.
+[00:50] But what if I told you this is the completely wrong way to use this indicator?
+[00:55] And what if I also told you the default settings for the RSI that everybody uses are actually
+[01:01] not the best setting?
+[01:03] Well, I'm going to show you how to actually use this indicator correctly and I'll also
+[01:07] go over the most optimal settings for it.
+[01:10] Let's get straight into it.
+[01:11] Okay, so as a little history lesson, the RSI indicator measures strength.
+[01:16] After all, it's called the relative strength in debt.
+[01:18] This indicator is a momentum oscillator.
+[01:21] It measures the speed and change over a set number of bars and it oscillates between zero
+[01:27] and a hundred.
+[01:28] So here's where most traders run into a problem.
+[01:30] They plop the RSI on their chart and use it for mean reversion strategies.
+[01:35] For example, overbought and oversold.
+[01:37] So if the RSI went like this, the normal average trader would consider this oversold.
+[01:43] So they would enter into a long position here.
+[01:45] But just because something is quote unquote oversold, that doesn't mean it can't get
+[01:51] more oversold.
+[01:52] So there's an obvious flaw in this style of thinking, but it's not completely wrong.
+[01:57] We just have to perfect it.
+[01:59] So here's the RSI on a chart and you can see if we were doing the original style of
+[02:03] thinking, it gave us five signals.
+[02:06] And if you look closely, four of those five signals were losing trades.
+[02:10] Now every indicator ever is going to provide false signals.
+[02:14] That's just how the world works.
+[02:18] I know, it's a sad world.
+[02:19] But our goal is to limit those false signals so we don't get as many, so it provides
+[02:25] more winning signals.
+[02:26] A way I found to do this with the RSI is by making a couple tweaks to the settings
+[02:32] specifically.
+[02:33] But before we go over that, let me show you this site called Fintura.
+[02:36] Fintura is a forex and crypto broker, but damn, it's a good one at that.
+[02:41] First of all, they don't have KYC requirement, which is nice, so you can sign up literally
+[02:46] if you're anywhere in the world.
+[02:48] Even if you're on an island with a volleyball, you can use Fintura.
+[02:51] They also have extremely low commissions and spreads, so you're not wasting money like
+[02:57] you would with a normal broker.
+[02:58] And to top it all off, they have 100% deposit bonus.
+[03:02] All you have to do is use the link in my description and if it's your first time
+[03:06] signing up, they will match whatever you first deposit.
+[03:10] Yeah, I know.
+[03:11] That's literally free money.
+[03:12] Go create an account with them if you trade crypto or forex and at the very least get the
+[03:17] deposit bonus and see if you like it.
+[03:19] Okay, back to the video.
+[03:20] To do this, go to the settings of the RSI.
+[03:23] Now the default settings are 70 and 30 for those overbought and oversold areas.
+[03:29] I like to change these numbers to 80 and 20.
+[03:32] Doing this will give us less signals, but these signals we do have are going to be stronger
+[03:38] and less likely to be wrong.
+[03:39] The next step I like to do is confirm these signals with multiple timeframes.
+[03:44] For example, here this chart on the hourly timeframe gave us two signals.
+[03:49] So we're also going to check the RSI on the daily timeframe and see what the signals
+[03:54] are on that.
+[03:55] As you can see here, we have zero signals.
+[03:57] So we wouldn't enter any of these trades because we don't have any confirmation on
+[04:02] the higher timeframe.
+[04:03] So now that we've created a process to raise the quality of these signals, how can we
+[04:08] use this to spot some great trades?
+[04:10] Okay, so here we're in a one minute timeframe and it does a parabolic move upwards and the
+[04:15] RSI goes in the oversold area.
+[04:18] A pretty good sign to enter a short.
+[04:20] But then we do what we were talking about earlier and go to the next highest timeframe,
+[04:24] the five minute.
+[04:25] Here, the RSI has not yet reached the oversold area, so we wait some more.
+[04:31] We go back to the one minute timeframe and the price does a little pullback and continues
+[04:35] to head upwards.
+[04:36] So good thing we waited on that short.
+[04:39] Price then hits the oversold area again.
+[04:41] We then check the five minute timeframe and this time the RSI is in the oversold area
+[04:46] on the five minute as well.
+[04:48] So that's good confirmation.
+[04:50] For good measure, we check the 15 minute timeframe as well and it is also in the oversold
+[04:55] area.
+[04:56] So these are all good signs to enter a short.
+[04:59] But just because the RSI is providing signals to enter a short on multiple timeframes,
+[05:04] it doesn't quite mean it's time to enter yet.
+[05:06] We still need some more confirmation on this trade to raise our odds of entering in a good
+[05:11] quality trade.
+[05:12] A nice way to do this is to add some price action confirmation.
+[05:16] Here the chart does a double barbering, meaning there are two candles here showing signs of
+[05:20] hesitation then price breaks the low of both these bars to the downside.
+[05:26] Also as a side note, I do not wait for the close of this candle.
+[05:30] We already have the confirmation, we just need price to break the low of these two
+[05:34] candles.
+[05:35] As it does, we enter immediately.
+[05:37] As the cherry on top, when this break happens, the RSI returns back to normal.
+[05:42] So now instead of being overbought, it returned to the middle zone, which is also a bearish
+[05:47] indication.
+[05:48] What I like to do is set my stop loss right above this bar.
+[05:52] Now you can use your take profit in multiple ways.
+[05:55] I personally like to do this.
+[05:57] Go to your indicators tab and type in VWAP.
+[05:59] The VWAP is now on your chart right here.
+[06:02] So what I like to do is take partial profits, say 50% of my trade, when the price comes back
+[06:08] to the midline of the RSI.
+[06:10] So right here.
+[06:11] I would have taken partial profits because the RSI returned to the midline.
+[06:15] Then I would take the rest of my profits when price returns to the VWAP.
+[06:19] But this isn't actually my favorite way to use it.
+[06:22] The RSI actually wasn't made for finding overbought and oversold areas like how everyone
+[06:28] uses it.
+[06:29] It's actually made as a way to find strength, as the name suggests, relative strength index.
+[06:35] So you can use the RSI for pullback.
+[06:38] Now when I started to use the RSI, I started to notice on very strong trends, the RSI would
+[06:44] just live between 50 and 80.
+[06:47] The chart was strong.
+[06:48] The RSI would live in the upper quadrant and just bounce from the midline to the
+[06:53] upper line.
+[06:54] Same thing with wheat charts.
+[06:55] It would just live in the lower quadrant.
+[06:57] Now for the strategy to work, the chart needs to be trending.
+[07:01] If the chart is moving sideways like this, this strategy will not work.
+[07:05] We need the chart to be trending like this.
+[07:08] While the price is going up, make sure it's living in this upper quadrant on the RSI.
+[07:13] We then want price to come down to this midline on the RSI.
+[07:18] Once it does, we can enter the trade expecting this to be a pullback and wait for price
+[07:22] to bounce off this midline.
+[07:24] And as you can see, it works absolutely beautifully.
+[07:27] Same thing with shorting.
+[07:28] You want to find a strong downtrend and you want the RSI to be living in the lower quadrant.
+[07:33] Then wait for the RSI to hit the midline, enter the trade expecting this to be a pullback
+[07:38] and boom, you have a glorious short trade.
+[07:41] Just like the other strategies though, you shouldn't use this strategy just by itself.
+[07:44] What I found is if you incorporate some price action signals with this, it works phenomenal.
+[07:50] Next I'm going to show you some price action strategies you can use to pair with these
+[07:54] RSI strategies.
+[07:55] If you do both what I'm about to teach you in this video and combine it with these RSI
+[08:01] strategies, your trading profits will skyrocket.
+[08:03] Thanks for watching and I'll see you guys next time.

@@ -1,0 +1,161 @@
+# The Trading Strategy That Made Him 153 Million
+# duration 12.9 min
+
+[00:10] You wouldn't be able to tell that this guy has a hundred eighty million dollars
+[00:13] He nailed it perfectly and the reaction
+[00:25] Did I spend too much time on that intro?
+[00:30] Eh, probably. This is the Kashi Kodagawa coat
+[00:36] uh, gah, wah
+[00:38] Kodagawa, I think that's how you pronounce it
+[00:40] He's one of the most famous intraday traders on the stock market who made millions of dollars in the early 2000s to be specific
+[00:47] He traded from just $13,000 to a hundred and fifty three million dollars
+[00:53] Are you serious right now? Yes, you heard me, right?
+[00:56] 153 million and what's even crazier he did all of this in the span of just eight years. That's fucking saying
+[01:03] How did he find the stocks to enter in? Did he use specific indicators? What strategy did he use?
+[01:08] Well, I scavenged the internet for days looking for those exact answers
+[01:13] And I found some secret site releasing his exact strategy and I gotta say it's pretty smart since I'm the awesome youtuber
+[01:21] I am I'm gonna share it with you for absolutely free. Let's get straight to now
+[01:24] I recently released a video like this about Larry Williams who is also a professional trader
+[01:30] And I went over how he made his millions in trading as well and you guys loved it
+[01:35] I think I'm gonna make this whole go over million dollar trader strategies video a series because I think that's one of the easiest
+[01:42] ways to become successful at trading is by actually learning from people who were actually successful at it makes sense
+[01:48] So I'm kind of excited about this. I think we can learn a lot from videos like this
+[01:53] So to understand Takashi strategy, we first have to understand what type of trader he was Takashi had specific
+[02:00] Conditions he was looking for when trying to find stocks to enter he was mainly looking for stocks that were in a long-term
+[02:06] Down trend and his goal was to find the exact bottom of that down trend to then profit from a short-term
+[02:12] Reverse now as you may know finding the bottom of a trend is a lot easier said than done actually
+[02:18] It's pretty hard
+[02:18] But with the help of his secret strategy it raises the odds a ton of you finding the exact reversal point
+[02:24] So knowing that Takashi like downtrends
+[02:26] He really liked bear markets as he actually stated in an interview bear markets present the most opportunity
+[02:33] But he also traded in bull markets as well
+[02:35] He just fine-tuned his strategy to whatever the current market sentiment was which we'll go over how to do that in a little bit
+[02:42] But he mainly preferred bear markets now in the articles
+[02:45] I read Takashi on average was in his trades for about two to six days
+[02:49] But oftentimes he would hold his position for a week or two
+[02:53] Depending on the conditions of the market and how volatile it was but what conditions was he specifically looking for?
+[02:59] Well Takashi actually said this in an interview himself in the bear market of 2001 and 2002
+[03:05] I would only look at stocks at least 20% below the 25 day moving average
+[03:11] 35% being somewhat safe level to buy at I also love trading labs YouTube channel
+[03:16] Okay, you didn't say that but if my YouTube channel was around when he traded he might have probably said that but he also mentioned
+[03:23] There's a slight problem with this whole concept
+[03:26] not all stocks are gonna react the same and the sensitivity of the rebound levels greatly depend on multiple factors like
+[03:34] Market sentiment in the sector you're trading in for example a stock is way less likely to bounce at a key level if that day
+[03:41] The market is insanely red and everything is dropping. It also depends on the sector
+[03:46] For example stocks in the tech and biotech sectors are much more volatile than say stocks in the utility sector
+[03:53] Which are a lot less volatile and don't move as much
+[03:56] So he said a big part of his strategy was finding the right moving average threshold for specific conditions
+[04:02] For example, you would have a bigger gap on tech companies and a smaller gap on utility companies
+[04:08] So with this strategy, there's not really a one size fits all this requires a bit of judgment from the trader
+[04:15] To help you out a bit
+[04:16] I did some research of my own and ranked the most volatile sectors to the least volatile sector oil and biotech being the most volatile
+[04:24] And utilities and consumer staples being the least volatile
+[04:27] So just keep this in mind when using this strategy
+[04:30] So now that we know all the conditions for using this strategy
+[04:34] Let's move on to how to actually find the stocks themselves
+[04:37] But first let me show you a site called hanker trade ever heard of it
+[04:41] There are forex and crypto broker that have extremely low spreads and low commissions some of the best on the market
+[04:46] Which who doesn't like saving money on commissions?
+[04:49] They also have an extremely friendly support team who will answer any type of question you have and the best part
+[04:55] They are running a special promo where if you sign up with the link in my description
+[04:59] They will match whatever you first deposit
+[05:02] So if you put in a hundred dollars, they will match that and give you a hundred dollars
+[05:06] That sounds like a deal sign up with my link and make sure you use that special promo. It's free money
+[05:12] All right. So how do we find the stocks themselves now takashi didn't really explain this part
+[05:17] But I myself found a great way to do this. We're gonna need to go on trading view
+[05:21] I'll leave a link in my description if you don't yet use it. We're gonna be using trading view stock screener
+[05:26] I think you need trading view pro in order to use this
+[05:29] But if you don't have that or don't feel like paying for it
+[05:32] There are some free scanners out there you can use instead
+[05:35] But we'll be using trading view for this example
+[05:38] Once you're on the screener change the time frame to four hours
+[05:42] Go to the settings make sure we're only looking at common stock these exchanges price change percentage is below negative 20
+[05:49] Price is above one dollar mark the current trading day and price is below the 20 ema by 20 percent
+[05:56] You can also filter out specific sectors if you want to trade stocks in a specific sector
+[06:01] This will give you a full list of stocks in our criteria now takashi said himself
+[06:05] He likes stocks that were gradually down trending no sharp movement
+[06:09] So oftentimes from this biggest losers list you'll have penny stocks that have sharp down movements like this
+[06:15] We want to disregard these stocks what we are looking for is something like this where the move is very gradual downwards
+[06:23] So just go through this list and try to find a couple stocks that are gradually moving downwards next
+[06:28] We need to figure out the market sentiment
+[06:30] There are multiple ways to do this
+[06:32] But the way that I personally do it is by using my private indicator trading lab.ai to do this
+[06:38] Open the private indicator. I will also leave a link to that in the description as well
+[06:43] Now we want the market sentiment of the whole stock market
+[06:46] Not just the stock we're trading an easy way to do this is by looking at the smp 500 to do this
+[06:52] Go to empty five and type in us 500
+[06:55] We then want to get a current long-term read on the market
+[06:59] So go to the time frames and make it to one of the higher time frames like the four hour
+[07:04] Once you have done that check the trend table
+[07:06] It will instantly tell you how the current market is trending if it's green and says strong long
+[07:12] The market is up trending if it's red, it's down trending
+[07:15] This makes it insanely easy to check the current market sentiment
+[07:18] And you don't have to fool around with a bunch of different tools
+[07:21] You just instantly get a read on the market
+[07:22] Remember all of this for later because we will be using it to optimize this strategy
+[07:27] It's even better if you get the specific sector for the stock you're looking at for example
+[07:32] If you were looking at a company like google which is in the tech sector
+[07:36] We would only want to see the market sentiment of that specific sector to do this
+[07:40] Just find a tech sector fund like xlk which is measuring only the tech stocks
+[07:46] You then would do the exact same process we just did but just with xlk check the table and see how it's currently trending
+[07:54] So that's how you can find the stocks to trade
+[07:56] But what's the actual strategy itself to do this go back to trading so we now have the stocks
+[08:02] We're looking at it's in a gradual downtrend and we know the stock sector specific sentiment
+[08:07] We now want to add some indicators to our chart go to the indicators tab and type in
+[08:12] Ema now takashi use very specific settings
+[08:16] So go to the settings of the ema and change the length to 25 next go back to the indicators tab and type in
+[08:22] Rsi and then add it to your chart then finally we're gonna add one more indicator
+[08:27] And that is the mac d we can keep all of these settings at default
+[08:32] Nice
+[08:33] So we now have the indicator set up now as said before takashi was looking for a big gap
+[08:39] Between the current price and the ema so we want to go to a larger time frame like the four hour
+[08:46] We can then measure the gap between the ema and the current price to do this
+[08:50] Just go to the toolbar on the left grab the measuring tool and mark from the ema to the price now takashi said
+[08:56] He would only look at stocks with a gap bigger than 20 percent and 35 percent being more safe
+[09:02] But this is when the trader's judgment starts to come into play
+[09:06] So say if we were looking at the trend table from before and it said bearish meaning the current market is in a downtrend
+[09:12] We can start to shoot for larger percentage gaps like 30 or 35 percent
+[09:18] But say if the current market is bullish we would shoot for smaller percentage gaps like 20 percent or 25 percent
+[09:25] This is also when the sector concept comes into play same thing
+[09:29] If you're in a more volatile sector like tech or biotech you would shoot for larger gaps
+[09:35] You're in a less volatile sector like utilities you would shoot for smaller gaps
+[09:40] We found a gradual downtrend
+[09:41] We measure the sectors and we found a suitable gap
+[09:44] We now move to the next part of the strategy which is support and resistances go to a larger time frame
+[09:50] Like the four hour or daily mark out all the key levels
+[09:54] You should only mark the very strong level
+[09:57] So by the time you're done your chart should look something like this with very few lines only marking the major levels
+[10:04] It shouldn't look like this where you have tons of levels and marking weak levels
+[10:08] We only want the major level we then want to wait for price to hit one of these major levels now again
+[10:15] This part takes some judgment
+[10:17] If you're in a bear market price can easily hit one of these higher levels and break right through it
+[10:22] So we would want to wait for some of these lower more major levels
+[10:26] But say if we're in a bull market price is more likely to respect these levels
+[10:30] And we can aim for some of these higher less strong levels
+[10:34] So again, there's some traders judgment with the strategy, but I personally think that's why it works so well next
+[10:40] We want to also look at our rsi indicator and make sure the line is in the oversold area
+[10:46] Once prices buy the support so now that our chart is set up
+[10:49] We're gonna wait for price to hit one of these levels and enter into a trade live
+[10:53] Okay, so it's been a couple days and press hit our level
+[10:57] So we're gonna take a trade live so price hit our level and we're happy with the current conditions
+[11:02] We're now gonna go to a lower time frame takashi himself use the 15 minute time frame for this specific part
+[11:08] What we are looking for is for price to start bouncing and we want confirmation that it's happening
+[11:14] So in this specific chart, you can see right before the correction
+[11:17] There was a big gap between the ema and the price
+[11:20] We are also seeing in an uptrend starting to form on the smaller time frame showing a bounce is starting to occur
+[11:27] And the chart is starting to gain momentum as some extra confirmation
+[11:30] We check our mac d and this is also showing signs that the market is getting ready to turn bullish by the histogram turning green
+[11:38] Once we get all this confirmation on the lower time frame
+[11:41] We can now enter the trade now takashi said his take profit and stop loss would be dynamic
+[11:46] Depending on the current market condition. So in a bear market
+[11:50] We would obviously want smaller take profits in a bull market. We can have slightly larger take profits
+[11:56] So we enter the trade right here as it's starting to retest this now made support on the lower time frame
+[12:02] What I found works really well is setting your take profit at the next highest resistance
+[12:07] We marked on the higher time frame and set your stop loss right below the current low
+[12:12] So we're now in the trade and we can wait to see what price does a couple days past and as you can see
+[12:17] This trade went perfectly as planned and price bounced exactly where we thought it would in hit or take profit with ease
+[12:24] I think this strategy works really well as the proof is in the pudding and takashi made his millions doing exactly this
+[12:31] And I think one of the major reasons it does work
+[12:33] So well is because it goes off current market conditions
+[12:36] Not just a one size fits all strategy like most trading strategies on youtube
+[12:41] Try it out dm me on instagram and share with me how it works for you. Thanks for watching and i'll see you guys next time

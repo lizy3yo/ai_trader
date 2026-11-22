@@ -1,0 +1,52 @@
+Fed decisions with a rate surprise (actual != forecast): 2 of 75 -> too few to trade
+Surprises: 232 (NFP 112, CPI 120), zero-surprise releases 21
+
+Check: first 15-minute bar moved the way the NFP surprise says on 71% of releases (M15)
+Check: first 15-minute bar moved the way the CPI surprise says on 82% of releases (M15)
+
+44 surprise variants (search 2016-2024; entry after the first reaction). Passing: 3. Positive average: 13.
+chart event                                    group           exit   n    avg      t    mk     h1     h2    ok  exam_n  exam_avg
+  M15   CPI                                      all          10:00 215  0.082  3.557  9/11  0.108  0.057  True      99    -0.038
+  M15   CPI misread (first bar against the surprise)          12:00  40  0.166  3.095 10/11  0.171  0.161  True      17     0.150
+  M15   CPI                                      all          12:00 215  0.103  3.078  9/11  0.111  0.095  True      99    -0.091
+  M15   CPI misread (first bar against the surprise)          10:00  40  0.158  2.982  9/11  0.064  0.251 False      17    -0.009
+  M15   CPI misread (first bar against the surprise) next day 16:00  40  0.332  2.752  8/11  0.643  0.022 False      13     0.070
+   H1   CPI                               big |z|>=1 next day 16:00 176  0.140  2.146  8/11 -0.109  0.388 False      11     0.445
+  M15   NFP                            small |z|<0.5          10:00  81  0.064  1.561   6/8  0.120  0.009 False      16     0.022
+  M15   CPI                                      all next day 16:00 215  0.097  1.397  7/11  0.579 -0.382 False      79    -0.186
+  M15   NFP misread (first bar against the surprise)          10:00  67  0.052  1.185   5/8 -0.115  0.213 False       4     0.159
+  M15   CPI misread (first bar against the surprise)          16:00  40  0.057  1.058  9/11  0.028  0.087 False      17    -0.023
+  M15   CPI                                      all          16:00 215  0.042  1.002  8/11  0.165 -0.080 False      99    -0.169
+  M15   NFP                            small |z|<0.5          12:00  81  0.058  0.742   6/8  0.081  0.036 False      16    -0.197
+  M15   NFP misread (first bar against the surprise)          12:00  67  0.054  0.646   4/8 -0.287  0.385 False       4    -0.305
+   H1   CPI misread (first bar against the surprise) next day 16:00 267 -0.013 -0.220  4/11 -0.165  0.139 False      18     0.076
+  M15   NFP                            small |z|<0.5          16:00  81 -0.019 -0.222   4/8 -0.005 -0.032 False      16    -0.190
+  M15   NFP misread (first bar against the surprise)          16:00  67 -0.047 -0.461   3/8 -0.463  0.357 False       4    -0.202
+  M15   NFP                               big |z|>=1          10:00  72 -0.019 -0.489   4/8 -0.066  0.029 False      16    -0.071
+  M15   NFP                               big |z|>=1          16:00  72 -0.050 -0.600   3/8  0.066 -0.167 False      16     0.402
+   H1   NFP                            small |z|<0.5          10:00 343 -0.010 -0.744   2/8 -0.075  0.054 False      16     0.162
+   H1   NFP                            small |z|<0.5          16:00 343 -0.023 -0.929   2/8 -0.094  0.047 False      16    -0.050
+  M15   NFP                                      all          10:00 209 -0.028 -1.061   2/8 -0.054 -0.002 False      32    -0.024
+  M15   NFP                               big |z|>=1          12:00  72 -0.081 -1.089   2/8 -0.045 -0.118 False      16     0.197
+   H1   NFP                            small |z|<0.5          12:00 343 -0.029 -1.287   2/8 -0.090  0.031 False      16    -0.057
+   H1   CPI                               big |z|>=1          16:00 202 -0.060 -1.453  1/11 -0.071 -0.049 False      11    -0.169
+  M15   NFP                                      all          12:00 209 -0.092 -1.999   1/8 -0.126 -0.057 False      32    -0.000
+   H1   NFP misread (first bar against the surprise)          12:00 303 -0.049 -2.016   2/8 -0.070 -0.029 False      15    -0.037
+   H1   NFP misread (first bar against the surprise)          16:00 303 -0.066 -2.229   1/8 -0.097 -0.034 False      15     0.033
+  M15   NFP                                      all          16:00 209 -0.118 -2.362   1/8 -0.157 -0.079 False      32     0.106
+   H1   CPI                                      all next day 16:00 830 -0.083 -2.414  2/11 -0.214  0.048 False      84    -0.072
+   H1   NFP misread (first bar against the surprise)          10:00 303 -0.039 -2.631   0/8 -0.082  0.004 False      15     0.176
+   H1   CPI misread (first bar against the surprise)          12:00 299 -0.064 -3.015  3/11 -0.070 -0.058 False      27     0.207
+   H1   NFP                               big |z|>=1          16:00 311 -0.090 -3.153   0/8 -0.032 -0.147 False      16     0.449
+   H1   NFP                               big |z|>=1          12:00 311 -0.082 -3.218   0/8 -0.036 -0.128 False      16     0.243
+   H1   CPI                               big |z|>=1          12:00 202 -0.103 -3.245  1/11 -0.078 -0.129 False      11    -0.140
+   H1   CPI misread (first bar against the surprise)          10:00 299 -0.049 -3.298  1/11 -0.054 -0.044 False      27     0.052
+   H1   CPI misread (first bar against the surprise)          16:00 299 -0.110 -3.730  0/11 -0.138 -0.083 False      27     0.100
+   H1   NFP                               big |z|>=1          10:00 311 -0.065 -4.487   0/8 -0.025 -0.104 False      16    -0.024
+   H1   NFP                                      all          10:00 854 -0.041 -4.751   0/8 -0.037 -0.045 False      32     0.069
+   H1   NFP                                      all          12:00 854 -0.071 -4.824   0/8 -0.063 -0.079 False      32     0.093
+   H1   NFP                                      all          16:00 854 -0.081 -4.970   0/8 -0.073 -0.090 False      32     0.199
+   H1   CPI                                      all          12:00 960 -0.085 -6.288  0/11 -0.114 -0.057 False     104    -0.009
+   H1   CPI                                      all          16:00 960 -0.121 -6.482  0/11 -0.183 -0.058 False     104    -0.095
+   H1   CPI                               big |z|>=1          10:00 202 -0.131 -6.586  1/11 -0.108 -0.153 False      11     0.023
+   H1   CPI                                      all          10:00 960 -0.060 -6.750  0/11 -0.068 -0.051 False     104     0.016

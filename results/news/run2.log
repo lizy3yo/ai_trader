@@ -1,0 +1,44 @@
+Event table: 3711 event x market rows, 339 event days (2016-01 -> 2026-11)
+Fed statements parsed: 89/89 with a rate range; hikes 20, cuts 11, holds 57
+
+224 variants tested on 2016-2024 (search years). PASS = t >= 3, > half the markets positive, both halves positive.
+Passing: 1. Positive average: 44 of 224.
+
+Top 25 by luck score (exam = 2025-2026, never used in the search):
+                                                     name   n   avg     t    mk     h1     h2    ok  exam_n  exam_avg  exam_t
+                    1 SIZE FOMC quintile 5 follow exit f1 154 0.260 3.433 10/11  0.333  0.186  True      26     0.684   2.442
+               8 SQUEEZE FOMC busy before, follow exit f1 256 0.154 2.680 11/11  0.043  0.265 False      57     0.131   1.423
+                       1 SIZE CPI quintile 3 fade exit 16 231 0.078 2.358  9/11  0.121  0.035 False      42     0.167   2.785
+            3 TREND CPI spike against trend, fade exit f1 331 0.134 2.337  8/11  0.081  0.188 False      52    -0.090  -0.695
+                              4 DRIFT FOMC follow hold f1 767 0.064 1.945  8/11  0.034  0.095 False     162     0.176   2.119
+                       1 SIZE CPI quintile 3 fade exit f1 188 0.132 1.913  8/11  0.145  0.120 False      34     0.096   0.704
+               2 AGREE FOMC full agreement follow exit f1 521 0.075 1.875  7/11  0.062  0.087 False     129     0.121   1.217
+                  8 SQUEEZE NFP busy before, fade exit 16 385 0.044 1.709  7/11  0.002  0.085 False      87     0.016   0.241
+6 STRADDLE CPI +-0.15 ATR, 3x spread, stop other side, 2R 276 0.055 1.683  9/11  0.104  0.006 False     216    -0.157  -5.945
+                 8 SQUEEZE CPI quiet before, fade exit f1 333 0.079 1.634  9/11  0.117  0.040 False      72     0.076   0.729
+                              4 DRIFT FOMC follow hold f3  56 0.281 1.620  9/11 -0.105  0.667 False      15     0.064   0.130
+                              4 DRIFT FOMC follow hold f5 757 0.086 1.459  9/11  0.128  0.044 False     165     0.192   1.403
+                                 4 DRIFT CPI fade hold f1 993 0.043 1.369  8/11  0.062  0.024 False     196    -0.061  -0.980
+                       1 SIZE CPI quintile 3 fade exit 4h 231 0.032 1.256  9/11  0.058  0.006 False      42     0.118   1.944
+            3 TREND CPI spike against trend, fade exit 16 397 0.037 1.112  6/11  0.103 -0.029 False      59     0.127   2.481
+                       1 SIZE CPI quintile 2 fade exit f1 201 0.067 1.049  7/11  0.116  0.018 False      32    -0.345  -2.881
+            3 TREND FOMC spike with trend, follow exit f1 289 0.050 1.044  8/11  0.057  0.044 False      47     0.201   1.171
+            3 TREND FOMC spike with trend, follow exit f5 282 0.087 1.037  6/11  0.197 -0.022 False      47     0.138   0.553
+                    1 SIZE FOMC quintile 2 follow exit f1 153 0.075 1.008  7/11 -0.178  0.325 False      31     0.004   0.018
+            3 TREND CPI spike against trend, fade exit f3 251 0.066 0.941  8/11 -0.005  0.136 False      29    -0.145  -0.788
+                 8 SQUEEZE CPI quiet before, fade exit 16 385 0.025 0.884  8/11  0.022  0.027 False      83     0.121   2.609
+             3 TREND CPI spike with trend, follow exit f3 273 0.063 0.881  6/11  0.077  0.048 False      76    -0.140  -1.166
+            3 TREND FOMC spike with trend, follow exit f3  26 0.186 0.788   6/9 -0.226  0.598 False       4     1.921   1.630
+                  2 AGREE CPI full agreement fade exit f1 504 0.031 0.768  5/11 -0.001  0.063 False     124     0.020   0.258
+               2 AGREE FOMC full agreement follow exit f3  38 0.162 0.733  8/11  0.247  0.078 False      12     0.031   0.057
+
+Per idea, best variant:
+   idea 1: 110 variants, best t +3.4 avg +0.260 (1 SIZE FOMC quintile 5 follow exit f1)
+   idea 2:  32 variants, best t +1.9 avg +0.075 (2 AGREE FOMC full agreement follow exit f1)
+   idea 3:  29 variants, best t +2.3 avg +0.134 (3 TREND CPI spike against trend, fade exit f1)
+   idea 4:  18 variants, best t +1.9 avg +0.064 (4 DRIFT FOMC follow hold f1)
+   idea 5:   2 variants, best t -0.7 avg -0.033 (5 PRESSER FOMC 14:00-14:30 move, follow 14:30 -> 16:00)
+   idea 6:   6 variants, best t +1.7 avg +0.055 (6 STRADDLE CPI +-0.15 ATR, 3x spread, stop other side, 2R)
+   idea 7:   6 variants, best t -0.4 avg -0.014 (7 FED WORDS all meetings, trade 15:00 exit f1)
+   idea 8:  20 variants, best t +2.7 avg +0.154 (8 SQUEEZE FOMC busy before, follow exit f1)
+   idea 9:   1 variants, best t -3.4 avg -0.045 (9 ML logistic walk-forward (2018-2024 test years), exit 16:00)

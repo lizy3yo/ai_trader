@@ -1,0 +1,63 @@
+ForexFactory high-impact events with actual + forecast + direction, 2016 -> 2025-04-07: 4819 (98 event types). By currency: {'USD': 2243, 'CAD': 667, 'GBP': 658, 'AUD': 574, 'EUR': 379, 'NZD': 225, 'CHF': 47, 'JPY': 26}
+Release time found for 131 of 131 event groups (clear spike >= 2x the normal bar)
+   USD | Unemployment Claims                     +04:30: release at +8h30 from the raw date, spike 3.2x (56 dates)
+   USD | Unemployment Claims                     +03:30: release at +8h30 from the raw date, spike 2.9x (51 dates)
+   CAD | CPI m/m                                 +03:30: release at +8h30 from the raw date, spike 3.3x (18 dates)
+   CAD | Employment Change                       +03:30: release at +8h30 from the raw date, spike 4.5x (18 dates)
+   CAD | GDP m/m                                 +03:30: release at +8h30 from the raw date, spike 3.0x (18 dates)
+   CAD | Median CPI y/y                          +03:30: release at +8h30 from the raw date, spike 3.3x (18 dates)
+   CAD | Trimmed CPI y/y                         +03:30: release at +8h30 from the raw date, spike 3.3x (18 dates)
+   CAD | Unemployment Rate                       +03:30: release at +8h30 from the raw date, spike 4.5x (18 dates)
+Trades simulated: 102762 rows from 1266 event occurrences (M15, 2022-08 -> 2025-04)
+
+36 rule x stop/target combinations (search 2022-08 -> 2024-06, exam 2024-07 -> 2025-04).
+Win rate >= 60% AND profitable: 0. Full PASS: 0.
+
+                                           rule  stop    target  trades  events    win   avgR  t_event  stress2x     h1     h2  exam_trades  exam_win  exam_avgR  exam_t  PASS  win>=60 & profit
+4 FADE: small surprise |z|<0.5 + huge first bar 3 ATR   2x stop     501     136 32.934 -0.208   -0.868    -0.364 -0.308 -0.108          240    34.167     -0.205  -1.840 False             False
+4 FADE: small surprise |z|<0.5 + huge first bar 2 ATR   2x stop     501     136 25.749 -0.302   -1.062    -0.536 -0.365 -0.239          240    29.583     -0.220  -1.655 False             False
+4 FADE: small surprise |z|<0.5 + huge first bar 3 ATR   1x stop     501     136 37.325 -0.226   -1.770    -0.382 -0.273 -0.178          240    36.667     -0.225  -2.437 False             False
+                3 BIG surprise |z|>=1.5, follow 3 ATR   1x stop     577     136 42.634 -0.175   -1.903    -0.323 -0.099 -0.250          142    45.775     -0.048   0.536 False             False
+4 FADE: small surprise |z|<0.5 + huge first bar 2 ATR   1x stop     501     136 35.529 -0.280   -1.997    -0.514 -0.306 -0.254          240    35.833     -0.274  -3.097 False             False
+                3 BIG surprise |z|>=1.5, follow 3 ATR   2x stop     577     136 38.648 -0.156   -2.469    -0.304 -0.061 -0.250          142    37.324     -0.110   0.535 False             False
+4 FADE: small surprise |z|<0.5 + huge first bar 3 ATR 0.5x stop     501     136 50.499 -0.202   -2.540    -0.359 -0.218 -0.186          240    47.500     -0.232  -3.022 False             False
+                3 BIG surprise |z|>=1.5, follow 3 ATR 0.5x stop     577     136 50.780 -0.210   -3.025    -0.359 -0.152 -0.268          142    52.817     -0.130  -0.513 False             False
+                3 BIG surprise |z|>=1.5, follow 2 ATR   2x stop     577     136 30.503 -0.254   -3.044    -0.477 -0.164 -0.344          142    31.690     -0.188   0.237 False             False
+2 MISREAD: first bar against -> follow surprise 3 ATR   2x stop    1518     416 37.615 -0.157   -3.168    -0.308 -0.160 -0.154          650    44.615     -0.018  -1.211 False             False
+                3 BIG surprise |z|>=1.5, follow 2 ATR   1x stop     577     136 36.049 -0.296   -3.612    -0.519 -0.265 -0.328          142    38.732     -0.213  -0.301 False             False
+               1 FOLLOW when first bar confirms 3 ATR   2x stop    2509     663 39.139 -0.109   -4.040    -0.261 -0.093 -0.125         1014    31.262     -0.285  -4.071 False             False
+4 FADE: small surprise |z|<0.5 + huge first bar 2 ATR 0.5x stop     501     136 44.311 -0.326   -4.219    -0.561 -0.332 -0.321          240    44.583     -0.324  -4.156 False             False
+               1 FOLLOW when first bar confirms 3 ATR   1x stop    2509     663 43.643 -0.124   -4.365    -0.276 -0.124 -0.124         1014    37.771     -0.219  -5.140 False             False
+2 MISREAD: first bar against -> follow surprise 2 ATR   2x stop    1518     416 31.423 -0.237   -4.560    -0.463 -0.220 -0.253          650    37.846     -0.089  -2.105 False             False
+                3 BIG surprise |z|>=1.5, follow 1 ATR   2x stop     577     136 19.237 -0.447   -4.655    -0.892 -0.424 -0.471          142    18.310     -0.486  -2.890 False             False
+2 MISREAD: first bar against -> follow surprise 3 ATR   1x stop    1518     416 41.107 -0.171   -4.720    -0.322 -0.145 -0.197          650    47.385     -0.054  -1.998 False             False
+4 FADE: small surprise |z|<0.5 + huge first bar 1 ATR   2x stop     501     136 14.371 -0.567   -4.949    -1.036 -0.564 -0.570          240    16.250     -0.526  -6.047 False             False
+               1 FOLLOW when first bar confirms 2 ATR   2x stop    2509     663 29.972 -0.234   -5.368    -0.462 -0.279 -0.188         1014    25.542     -0.376  -4.937 False             False
+                3 BIG surprise |z|>=1.5, follow 2 ATR 0.5x stop     577     136 42.634 -0.353   -6.279    -0.576 -0.326 -0.381          142    43.662     -0.319  -1.923 False             False
+2 MISREAD: first bar against -> follow surprise 3 ATR 0.5x stop    1518     416 50.659 -0.180   -6.774    -0.331 -0.144 -0.217          650    57.077     -0.089  -2.242 False             False
+               1 FOLLOW when first bar confirms 3 ATR 0.5x stop    2509     663 51.495 -0.182   -6.916    -0.334 -0.169 -0.194         1014    47.732     -0.213  -6.947 False             False
+2 MISREAD: first bar against -> follow surprise 2 ATR   1x stop    1518     416 37.484 -0.255   -6.929    -0.481 -0.209 -0.301          650    43.231     -0.135  -2.477 False             False
+               1 FOLLOW when first bar confirms 2 ATR   1x stop    2509     663 35.233 -0.297   -8.073    -0.525 -0.316 -0.279         1014    35.207     -0.291  -6.582 False             False
+                3 BIG surprise |z|>=1.5, follow 1 ATR   1x stop     577     136 22.357 -0.551   -8.569    -0.997 -0.528 -0.575          142    22.535     -0.549  -3.970 False             False
+4 FADE: small surprise |z|<0.5 + huge first bar 1 ATR   1x stop     501     136 17.565 -0.649   -8.759    -1.118 -0.632 -0.665          240    21.250     -0.575  -6.964 False             False
+2 MISREAD: first bar against -> follow surprise 2 ATR 0.5x stop    1518     416 46.311 -0.290   -9.490    -0.516 -0.245 -0.335          650    53.077     -0.190  -4.878 False             False
+2 MISREAD: first bar against -> follow surprise 1 ATR   2x stop    1518     416 17.062 -0.506  -10.873    -0.958 -0.472 -0.539          650    22.462     -0.346  -4.864 False             False
+                3 BIG surprise |z|>=1.5, follow 1 ATR 0.5x stop     577     136 25.130 -0.623  -12.150    -1.068 -0.599 -0.647          142    22.535     -0.662  -6.617 False             False
+               1 FOLLOW when first bar confirms 2 ATR 0.5x stop    2509     663 43.404 -0.341  -12.819    -0.569 -0.316 -0.367         1014    44.181     -0.324  -9.056 False             False
+4 FADE: small surprise |z|<0.5 + huge first bar 1 ATR 0.5x stop     501     136 19.561 -0.707  -12.889    -1.176 -0.706 -0.707          240    21.667     -0.675 -10.940 False             False
+               1 FOLLOW when first bar confirms 1 ATR   2x stop    2509     663 17.338 -0.490  -14.754    -0.946 -0.481 -0.499         1014    16.765     -0.508  -9.943 False             False
+2 MISREAD: first bar against -> follow surprise 1 ATR   1x stop    1518     416 22.134 -0.556  -16.632    -1.009 -0.526 -0.587          650    28.615     -0.429  -8.234 False             False
+               1 FOLLOW when first bar confirms 1 ATR   1x stop    2509     663 21.443 -0.571  -23.476    -1.027 -0.540 -0.603         1014    22.091     -0.557 -14.160 False             False
+2 MISREAD: first bar against -> follow surprise 1 ATR 0.5x stop    1518     416 24.704 -0.630  -24.003    -1.083 -0.604 -0.656          650    31.538     -0.527 -11.750 False             False
+               1 FOLLOW when first bar confirms 1 ATR 0.5x stop    2509     663 23.436 -0.648  -32.928    -1.104 -0.630 -0.667         1014    25.740     -0.614 -19.900 False             False
+
+Per currency, rule 1 (follow when confirmed), stop 2 ATR, target 1x stop (search years):
+     trades     win   avgR
+cur                       
+AUD      56  37.500 -0.288
+CAD      77  46.753 -0.065
+CHF      15  20.000 -0.600
+EUR      48  39.583 -0.208
+GBP      60  38.333 -0.240
+NZD      11  45.455 -0.204
+USD    2242  34.657 -0.308

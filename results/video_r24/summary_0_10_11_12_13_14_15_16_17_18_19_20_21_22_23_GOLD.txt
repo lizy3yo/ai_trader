@@ -1,0 +1,740 @@
+ROUND 24 - Trading Lab videos, exact rules (A = video exits, B = usual exits: 1.5 ATR stop, 2R, EMA200 direction).
+Real spread + swap, stop-first, exits at the next open after a close signal.
+
+== 01 CHART-DOES-THIS (3 shrinking drops + RSI div + EMA50/pivot/level break)  [M15]
+   A video exits:    80 trades  win  20%  avg +0.011R  t  +0.1  total     +0.9R  | 1st half +0.006 2nd half +0.015 | markets + 1/1
+   B usual exits:    52 trades  win  29%  avg -0.135R  t  -0.7  total     -7.0R  | 1st half +0.270 2nd half -0.539 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.026R | median spread 0.02R | median bars held 14 | 2022-09 -> 2026-11
+   best market (A): GOLD +0.011R on 80; worst: GOLD +0.011R
+
+== 01 CHART-DOES-THIS (3 shrinking drops + RSI div + EMA50/pivot/level break)  [H1]
+   A video exits:    83 trades  win  19%  avg -0.138R  t  -1.9  total    -11.5R  | 1st half -0.073 2nd half -0.202 | markets + 0/1
+   B usual exits:    41 trades  win  27%  avg -0.255R  t  -1.2  total    -10.4R  | 1st half +0.011 2nd half -0.507 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.038R | median spread 0.02R | median bars held 11 | 2001-12 -> 2026-09
+   best market (A): GOLD -0.138R on 83; worst: GOLD -0.138R
+
+== 01 CHART-DOES-THIS (3 shrinking drops + RSI div + EMA50/pivot/level break)  [H4]
+   A video exits:    37 trades  win  30%  avg +0.030R  t  +0.2  total     +1.1R  | 1st half +0.091 2nd half -0.029 | markets + 1/1
+   B usual exits:    19 trades  win  32%  avg -0.075R  t  -0.2  total     -1.4R  | 1st half -0.053 2nd half -0.095 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): +0.001R | median spread 0.01R | median bars held 6 | 2001-12 -> 2026-08
+   best market (A): GOLD +0.030R on 37; worst: GOLD +0.030R
+
+== 01 CHART-DOES-THIS (3 shrinking drops + RSI div + EMA50/pivot/level break)  [D1]
+   A video exits:    10 trades  win  20%  avg -0.105R  t  -1.6  total     -1.1R  | 1st half -0.098 2nd half -0.113 | markets + 0/1
+   B usual exits:     6 trades  win  50%  avg +0.402R  t  +0.6  total     +2.4R  | 1st half +0.911 2nd half -0.107 | markets + 1/1
+   coin (random side, same entry/stop/exit bar): -0.079R | median spread 0.00R | median bars held 6 | 2001-12 -> 2026-08
+
+== 05a DEMA200 + SUPERTREND(12,3), exit on flip  [M15]
+   A video exits:  1840 trades  win  32%  avg -0.009R  t  -0.3  total    -17.0R  | 1st half -0.042 2nd half +0.023 | markets + 0/1
+   B usual exits:  1200 trades  win  32%  avg -0.051R  t  -1.3  total    -61.0R  | 1st half -0.090 2nd half -0.012 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.021R | median spread 0.03R | median bars held 29 | 2022-08 -> 2026-11
+   best market (A): GOLD -0.009R on 1840; worst: GOLD -0.009R
+
+== 05a DEMA200 + SUPERTREND(12,3), exit on flip  [H1]
+   A video exits:  1467 trades  win  35%  avg +0.035R  t  +0.9  total    +51.6R  | 1st half +0.027 2nd half +0.043 | markets + 1/1
+   B usual exits:   980 trades  win  33%  avg -0.019R  t  -0.4  total    -18.6R  | 1st half +0.024 2nd half -0.062 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.018R | median spread 0.02R | median bars held 28 | 2003-02 -> 2026-11
+   best market (A): GOLD +0.035R on 1467; worst: GOLD +0.035R
+
+== 05a DEMA200 + SUPERTREND(12,3), exit on flip  [H4]
+   A video exits:   435 trades  win  35%  avg +0.059R  t  +0.9  total    +25.5R  | 1st half +0.062 2nd half +0.055 | markets + 1/1
+   B usual exits:   287 trades  win  37%  avg +0.061R  t  +0.7  total    +17.4R  | 1st half +0.043 2nd half +0.078 | markets + 1/1
+   coin (random side, same entry/stop/exit bar): +0.002R | median spread 0.01R | median bars held 27 | 2003-02 -> 2026-11
+   best market (A): GOLD +0.059R on 435; worst: GOLD +0.059R
+
+== 05b DEMA200 + SUPERTREND + Fib-Bollinger exit  [M15]
+   A video exits:  1918 trades  win  35%  avg -0.033R  t  -1.2  total    -62.9R  | 1st half -0.052 2nd half -0.014 | markets + 0/1
+   B usual exits:  1227 trades  win  32%  avg -0.057R  t  -1.4  total    -69.8R  | 1st half -0.109 2nd half -0.005 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.036R | median spread 0.03R | median bars held 22 | 2022-08 -> 2026-11
+   best market (A): GOLD -0.033R on 1918; worst: GOLD -0.033R
+
+== 05b DEMA200 + SUPERTREND + Fib-Bollinger exit  [H1]
+   A video exits:  1514 trades  win  37%  avg +0.005R  t  +0.1  total     +7.8R  | 1st half +0.004 2nd half +0.007 | markets + 1/1
+   B usual exits:   988 trades  win  34%  avg -0.006R  t  -0.1  total     -6.0R  | 1st half +0.040 2nd half -0.052 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.028R | median spread 0.02R | median bars held 24 | 2003-02 -> 2026-11
+   best market (A): GOLD +0.005R on 1514; worst: GOLD +0.005R
+
+== 05b DEMA200 + SUPERTREND + Fib-Bollinger exit  [H4]
+   A video exits:   442 trades  win  36%  avg +0.042R  t  +0.6  total    +18.7R  | 1st half +0.084 2nd half +0.000 | markets + 1/1
+   B usual exits:   291 trades  win  37%  avg +0.066R  t  +0.8  total    +19.1R  | 1st half +0.048 2nd half +0.083 | markets + 1/1
+   coin (random side, same entry/stop/exit bar): +0.002R | median spread 0.01R | median bars held 23 | 2003-02 -> 2026-11
+   best market (A): GOLD +0.042R on 442; worst: GOLD +0.042R
+
+== 06 RSI SCALP (Chandelier 1/2.3 + RSI25>SMA150 + EMA200, 4 targets)  [M5]
+   A video exits:   677 trades  win  42%  avg +0.047R  t  +1.0  total    +31.8R  | 1st half +0.053 2nd half +0.041 | markets + 1/1
+   B usual exits:   677 trades  win  34%  avg +0.020R  t  +0.4  total    +13.6R  | 1st half -0.005 2nd half +0.045 | markets + 1/1
+   coin (random side, same entry/stop/exit bar): -0.010R | median spread 0.05R | median bars held 25 | 2025-06 -> 2026-11
+   best market (A): GOLD +0.047R on 677; worst: GOLD +0.047R
+
+== 06 RSI SCALP (Chandelier 1/2.3 + RSI25>SMA150 + EMA200, 4 targets)  [M15]
+   A video exits:   662 trades  win  38%  avg -0.035R  t  -0.7  total    -23.1R  | 1st half -0.057 2nd half -0.013 | markets + 0/1
+   B usual exits:   662 trades  win  30%  avg -0.104R  t  -1.9  total    -68.7R  | 1st half -0.129 2nd half -0.079 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.024R | median spread 0.03R | median bars held 26 | 2022-08 -> 2026-10
+   best market (A): GOLD -0.035R on 662; worst: GOLD -0.035R
+
+== 06 RSI SCALP (Chandelier 1/2.3 + RSI25>SMA150 + EMA200, 4 targets)  [H1]
+   A video exits:   517 trades  win  41%  avg +0.015R  t  +0.3  total     +7.7R  | 1st half -0.032 2nd half +0.062 | markets + 1/1
+   B usual exits:   517 trades  win  34%  avg -0.006R  t  -0.1  total     -3.1R  | 1st half +0.012 2nd half -0.024 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.057R | median spread 0.03R | median bars held 27 | 2002-09 -> 2026-11
+   best market (A): GOLD +0.015R on 517; worst: GOLD +0.015R
+
+== 07a SUPERTREND(10,3) base  [M15]
+   A video exits:  1460 trades  win  34%  avg +0.028R  t  +0.8  total    +41.0R  | 1st half -0.030 2nd half +0.086 | markets + 1/1
+   B usual exits:   998 trades  win  31%  avg -0.075R  t  -1.7  total    -75.2R  | 1st half -0.176 2nd half +0.026 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.003R | median spread 0.03R | median bars held 30 | 2022-08 -> 2026-11
+   best market (A): GOLD +0.028R on 1460; worst: GOLD +0.028R
+
+== 07a SUPERTREND(10,3) base  [H1]
+   A video exits:  1118 trades  win  38%  avg +0.071R  t  +1.8  total    +79.3R  | 1st half +0.056 2nd half +0.086 | markets + 1/1
+   B usual exits:   793 trades  win  36%  avg +0.047R  t  +0.9  total    +37.0R  | 1st half +0.104 2nd half -0.011 | markets + 1/1
+   coin (random side, same entry/stop/exit bar): -0.015R | median spread 0.02R | median bars held 32 | 2001-11 -> 2026-11
+   best market (A): GOLD +0.071R on 1118; worst: GOLD +0.071R
+
+== 07a SUPERTREND(10,3) base  [H4]
+   A video exits:   325 trades  win  36%  avg +0.114R  t  +1.5  total    +36.9R  | 1st half +0.117 2nd half +0.110 | markets + 1/1
+   B usual exits:   219 trades  win  36%  avg +0.023R  t  +0.2  total     +4.9R  | 1st half +0.072 2nd half -0.027 | markets + 1/1
+   coin (random side, same entry/stop/exit bar): +0.013R | median spread 0.01R | median bars held 28 | 2001-11 -> 2026-10
+   best market (A): GOLD +0.114R on 325; worst: GOLD +0.114R
+
+== 07a SUPERTREND(10,3) base  [D1]
+   A video exits:    85 trades  win  41%  avg +0.123R  t  +1.0  total    +10.5R  | 1st half +0.280 2nd half -0.030 | markets + 1/1
+   B usual exits:    60 trades  win  47%  avg +0.318R  t  +1.7  total    +19.1R  | 1st half +0.265 2nd half +0.371 | markets + 1/1
+   coin (random side, same entry/stop/exit bar): -0.037R | median spread 0.00R | median bars held 31 | 2001-11 -> 2026-08
+   best market (A): GOLD +0.123R on 85; worst: GOLD +0.123R
+
+== 07b SUPERTREND + Donchian ribbon filter  [M15]
+   A video exits:  1103 trades  win  32%  avg +0.018R  t  +0.4  total    +19.3R  | 1st half -0.050 2nd half +0.085 | markets + 1/1
+   B usual exits:   755 trades  win  33%  avg -0.023R  t  -0.5  total    -17.5R  | 1st half -0.087 2nd half +0.040 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.016R | median spread 0.03R | median bars held 29 | 2022-08 -> 2026-11
+   best market (A): GOLD +0.018R on 1103; worst: GOLD +0.018R
+
+== 07b SUPERTREND + Donchian ribbon filter  [H1]
+   A video exits:   877 trades  win  35%  avg +0.022R  t  +0.5  total    +19.6R  | 1st half -0.011 2nd half +0.056 | markets + 1/1
+   B usual exits:   614 trades  win  34%  avg -0.021R  t  -0.4  total    -12.9R  | 1st half -0.010 2nd half -0.032 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.012R | median spread 0.02R | median bars held 29 | 2001-11 -> 2026-11
+   best market (A): GOLD +0.022R on 877; worst: GOLD +0.022R
+
+== 07b SUPERTREND + Donchian ribbon filter  [H4]
+   A video exits:   231 trades  win  36%  avg +0.158R  t  +1.7  total    +36.4R  | 1st half +0.006 2nd half +0.308 | markets + 1/1
+   B usual exits:   166 trades  win  39%  avg +0.126R  t  +1.1  total    +21.0R  | 1st half +0.027 2nd half +0.226 | markets + 1/1
+   coin (random side, same entry/stop/exit bar): +0.004R | median spread 0.01R | median bars held 29 | 2001-11 -> 2026-10
+   best market (A): GOLD +0.158R on 231; worst: GOLD +0.158R
+
+== 07b SUPERTREND + Donchian ribbon filter  [D1]
+   A video exits:    65 trades  win  40%  avg +0.144R  t  +1.0  total     +9.4R  | 1st half +0.288 2nd half +0.005 | markets + 1/1
+   B usual exits:    49 trades  win  45%  avg +0.260R  t  +1.2  total    +12.7R  | 1st half +0.227 2nd half +0.291 | markets + 1/1
+   coin (random side, same entry/stop/exit bar): -0.018R | median spread 0.00R | median bars held 31 | 2001-11 -> 2026-08
+   best market (A): GOLD +0.144R on 65; worst: GOLD +0.144R
+
+== 07c SUPERTREND + all-green (FMUS-style) filter  [M15]
+   A video exits:   671 trades  win  35%  avg +0.119R  t  +2.0  total    +79.7R  | 1st half +0.072 2nd half +0.165 | markets + 1/1
+   B usual exits:   660 trades  win  33%  avg -0.020R  t  -0.4  total    -13.0R  | 1st half -0.070 2nd half +0.031 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): +0.024R | median spread 0.03R | median bars held 29 | 2022-08 -> 2026-11
+   best market (A): GOLD +0.119R on 671; worst: GOLD +0.119R
+
+== 07c SUPERTREND + all-green (FMUS-style) filter  [H1]
+   A video exits:   522 trades  win  40%  avg +0.178R  t  +2.7  total    +92.7R  | 1st half +0.266 2nd half +0.089 | markets + 1/1
+   B usual exits:   514 trades  win  38%  avg +0.108R  t  +1.7  total    +55.7R  | 1st half +0.099 2nd half +0.118 | markets + 1/1
+   coin (random side, same entry/stop/exit bar): +0.027R | median spread 0.02R | median bars held 31 | 2002-09 -> 2026-11
+   best market (A): GOLD +0.178R on 522; worst: GOLD +0.178R
+
+== 07c SUPERTREND + all-green (FMUS-style) filter  [H4]
+   A video exits:   157 trades  win  43%  avg +0.373R  t  +2.9  total    +58.6R  | 1st half +0.316 2nd half +0.430 | markets + 1/1
+   B usual exits:   156 trades  win  40%  avg +0.153R  t  +1.3  total    +23.8R  | 1st half +0.109 2nd half +0.196 | markets + 1/1
+   coin (random side, same entry/stop/exit bar): +0.077R | median spread 0.01R | median bars held 29 | 2002-09 -> 2026-10
+   best market (A): GOLD +0.373R on 157; worst: GOLD +0.373R
+
+== 07c SUPERTREND + all-green (FMUS-style) filter  [D1]
+   A video exits:    43 trades  win  56%  avg +0.512R  t  +2.3  total    +22.0R  | 1st half +0.828 2nd half +0.211 | markets + 1/1
+   B usual exits:    43 trades  win  49%  avg +0.391R  t  +1.7  total    +16.8R  | 1st half +0.336 2nd half +0.444 | markets + 1/1
+   coin (random side, same entry/stop/exit bar): +0.053R | median spread 0.00R | median bars held 37 | 2002-09 -> 2025-12
+   best market (A): GOLD +0.512R on 43; worst: GOLD +0.512R
+
+== 07d EMA50/200 cross base  [H1]
+   A video exits:   407 trades  win  12%  avg -0.058R  t  -0.4  total    -23.6R  | 1st half +0.069 2nd half -0.185 | markets + 0/1
+   B usual exits:   407 trades  win  34%  avg -0.008R  t  -0.1  total     -3.1R  | 1st half +0.014 2nd half -0.030 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.069R | median spread 0.05R | median bars held 13 | 2008-09 -> 2026-10
+   best market (A): GOLD -0.058R on 407; worst: GOLD -0.058R
+
+== 07d EMA50/200 cross base  [H4]
+   A video exits:   107 trades  win  18%  avg +1.055R  t  +1.5  total   +112.9R  | 1st half -0.001 2nd half +2.092 | markets + 1/1
+   B usual exits:   107 trades  win  36%  avg +0.065R  t  +0.5  total     +6.9R  | 1st half +0.160 2nd half -0.029 | markets + 1/1
+   coin (random side, same entry/stop/exit bar): +0.416R | median spread 0.03R | median bars held 21 | 2008-09 -> 2026-08
+   best market (A): GOLD +1.055R on 107; worst: GOLD +1.055R
+
+== 07d EMA50/200 cross base  [D1]
+   A video exits:    20 trades  win  20%  avg +1.309R  t  +1.0  total    +26.2R  | 1st half +3.491 2nd half -0.874 | markets + 1/1
+   B usual exits:    20 trades  win  50%  avg +0.434R  t  +1.3  total     +8.7R  | 1st half +0.726 2nd half +0.143 | markets + 1/1
+   coin (random side, same entry/stop/exit bar): +0.556R | median spread 0.01R | median bars held 17 | 2008-09 -> 2026-10
+   best market (A): GOLD +1.309R on 20; worst: GOLD +1.309R
+
+== 07e EMA50/200 cross + Donchian ribbon filter  [H1]
+   A video exits:   358 trades  win  11%  avg -0.132R  t  -0.8  total    -47.2R  | 1st half +0.080 2nd half -0.344 | markets + 0/1
+   B usual exits:   358 trades  win  34%  avg -0.012R  t  -0.2  total     -4.4R  | 1st half +0.070 2nd half -0.095 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.098R | median spread 0.05R | median bars held 14 | 2008-09 -> 2026-10
+   best market (A): GOLD -0.132R on 358; worst: GOLD -0.132R
+
+== 07e EMA50/200 cross + Donchian ribbon filter  [H4]
+   A video exits:    96 trades  win  18%  avg +1.242R  t  +1.6  total   +119.2R  | 1st half +0.038 2nd half +2.446 | markets + 1/1
+   B usual exits:    96 trades  win  34%  avg +0.001R  t  +0.0  total     +0.1R  | 1st half +0.033 2nd half -0.031 | markets + 1/1
+   coin (random side, same entry/stop/exit bar): +0.545R | median spread 0.03R | median bars held 18 | 2008-09 -> 2026-08
+   best market (A): GOLD +1.242R on 96; worst: GOLD +1.242R
+
+== 07e EMA50/200 cross + Donchian ribbon filter  [D1]
+   A video exits:    20 trades  win  20%  avg +1.309R  t  +1.0  total    +26.2R  | 1st half +3.491 2nd half -0.874 | markets + 1/1
+   B usual exits:    20 trades  win  50%  avg +0.434R  t  +1.3  total     +8.7R  | 1st half +0.726 2nd half +0.143 | markets + 1/1
+   coin (random side, same entry/stop/exit bar): +0.556R | median spread 0.01R | median bars held 17 | 2008-09 -> 2026-10
+   best market (A): GOLD +1.309R on 20; worst: GOLD +1.309R
+
+== 07f EMA50/200 cross + all-green filter  [H1]
+   A video exits:   280 trades  win  14%  avg -0.067R  t  -0.4  total    -18.8R  | 1st half +0.143 2nd half -0.277 | markets + 0/1
+   B usual exits:   280 trades  win  35%  avg +0.033R  t  +0.4  total     +9.2R  | 1st half +0.135 2nd half -0.069 | markets + 1/1
+   coin (random side, same entry/stop/exit bar): -0.094R | median spread 0.04R | median bars held 15 | 2012-05 -> 2026-10
+   best market (A): GOLD -0.067R on 280; worst: GOLD -0.067R
+
+== 07f EMA50/200 cross + all-green filter  [H4]
+   A video exits:    69 trades  win  17%  avg +0.609R  t  +1.0  total    +42.0R  | 1st half -0.258 2nd half +1.452 | markets + 1/1
+   B usual exits:    69 trades  win  32%  avg -0.078R  t  -0.5  total     -5.4R  | 1st half +0.020 2nd half -0.174 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): +0.262R | median spread 0.03R | median bars held 21 | 2012-05 -> 2026-08
+   best market (A): GOLD +0.609R on 69; worst: GOLD +0.609R
+
+== 07f EMA50/200 cross + all-green filter  [D1]
+   A video exits:    14 trades  win   7%  avg +0.360R  t  +0.2  total     +5.0R  | 1st half +1.744 2nd half -1.025 | markets + 1/1
+   B usual exits:    14 trades  win  36%  avg +0.040R  t  +0.1  total     +0.6R  | 1st half +0.263 2nd half -0.183 | markets + 1/1
+   coin (random side, same entry/stop/exit bar): +0.183R | median spread 0.01R | median bars held 14 | 2012-05 -> 2023-10
+
+== 09 FIB GUIDE (respected level + confirmation, half at 0%, rest 161.8%)  [M15]
+   A video exits:  2708 trades  win  47%  avg -0.112R  t  -4.9  total   -303.9R  | 1st half -0.112 2nd half -0.112 | markets + 0/1
+   B usual exits:  1784 trades  win  31%  avg -0.097R  t  -3.0  total   -173.8R  | 1st half -0.132 2nd half -0.063 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.067R | median spread 0.06R | median bars held 7 | 2022-08 -> 2026-11
+   best market (A): GOLD -0.112R on 2708; worst: GOLD -0.112R
+
+== 09 FIB GUIDE (respected level + confirmation, half at 0%, rest 161.8%)  [H1]
+   A video exits:  2241 trades  win  47%  avg -0.076R  t  -3.0  total   -169.7R  | 1st half -0.112 2nd half -0.039 | markets + 0/1
+   B usual exits:  1436 trades  win  31%  avg -0.090R  t  -2.5  total   -129.6R  | 1st half -0.147 2nd half -0.033 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.043R | median spread 0.05R | median bars held 7 | 2001-07 -> 2026-11
+   best market (A): GOLD -0.076R on 2241; worst: GOLD -0.076R
+
+== 09 FIB GUIDE (respected level + confirmation, half at 0%, rest 161.8%)  [H4]
+   A video exits:   658 trades  win  51%  avg -0.027R  t  -0.6  total    -17.8R  | 1st half +0.006 2nd half -0.060 | markets + 0/1
+   B usual exits:   423 trades  win  32%  avg -0.067R  t  -1.0  total    -28.3R  | 1st half -0.067 2nd half -0.066 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.037R | median spread 0.02R | median bars held 6 | 2001-07 -> 2026-11
+   best market (A): GOLD -0.027R on 658; worst: GOLD -0.027R
+
+== 09 FIB GUIDE (respected level + confirmation, half at 0%, rest 161.8%)  [D1]
+   A video exits:   174 trades  win  49%  avg +0.050R  t  +0.5  total     +8.7R  | 1st half -0.024 2nd half +0.124 | markets + 1/1
+   B usual exits:   103 trades  win  35%  avg -0.053R  t  -0.4  total     -5.5R  | 1st half -0.126 2nd half +0.019 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): +0.019R | median spread 0.01R | median bars held 7 | 2001-07 -> 2026-04
+   best market (A): GOLD +0.050R on 174; worst: GOLD +0.050R
+
+== 10a SSL(20) + CMF + volatility osc., exit opposite SSL  [M15]
+   A video exits:  1570 trades  win  31%  avg -0.019R  t  -0.5  total    -30.0R  | 1st half -0.061 2nd half +0.022 | markets + 0/1
+   B usual exits:   981 trades  win  32%  avg -0.045R  t  -1.0  total    -44.0R  | 1st half -0.099 2nd half +0.009 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.039R | median spread 0.04R | median bars held 14 | 2022-08 -> 2026-11
+   best market (A): GOLD -0.019R on 1570; worst: GOLD -0.019R
+
+== 10a SSL(20) + CMF + volatility osc., exit opposite SSL  [H1]
+   A video exits:  1277 trades  win  32%  avg -0.040R  t  -1.2  total    -51.3R  | 1st half -0.008 2nd half -0.073 | markets + 0/1
+   B usual exits:   839 trades  win  33%  avg -0.024R  t  -0.5  total    -20.5R  | 1st half +0.063 2nd half -0.112 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.038R | median spread 0.03R | median bars held 15 | 2002-07 -> 2026-11
+   best market (A): GOLD -0.040R on 1277; worst: GOLD -0.040R
+
+== 10a SSL(20) + CMF + volatility osc., exit opposite SSL  [H4]
+   A video exits:   360 trades  win  31%  avg +0.047R  t  +0.6  total    +16.8R  | 1st half +0.019 2nd half +0.075 | markets + 1/1
+   B usual exits:   242 trades  win  38%  avg +0.102R  t  +1.1  total    +24.8R  | 1st half +0.152 2nd half +0.053 | markets + 1/1
+   coin (random side, same entry/stop/exit bar): -0.000R | median spread 0.01R | median bars held 14 | 2002-07 -> 2026-10
+   best market (A): GOLD +0.047R on 360; worst: GOLD +0.047R
+
+== 10b same + EMA200 filter (video tip)  [M15]
+   A video exits:  1086 trades  win  31%  avg -0.011R  t  -0.3  total    -11.8R  | 1st half -0.079 2nd half +0.057 | markets + 0/1
+   B usual exits:  1086 trades  win  32%  avg -0.046R  t  -1.1  total    -50.4R  | 1st half -0.071 2nd half -0.022 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.031R | median spread 0.04R | median bars held 14 | 2022-08 -> 2026-11
+   best market (A): GOLD -0.011R on 1086; worst: GOLD -0.011R
+
+== 10b same + EMA200 filter (video tip)  [H1]
+   A video exits:   921 trades  win  32%  avg -0.054R  t  -1.4  total    -49.5R  | 1st half -0.025 2nd half -0.082 | markets + 0/1
+   B usual exits:   921 trades  win  33%  avg -0.031R  t  -0.7  total    -28.8R  | 1st half +0.038 2nd half -0.100 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.035R | median spread 0.03R | median bars held 16 | 2002-07 -> 2026-11
+   best market (A): GOLD -0.054R on 921; worst: GOLD -0.054R
+
+== 10b same + EMA200 filter (video tip)  [H4]
+   A video exits:   273 trades  win  33%  avg +0.087R  t  +1.0  total    +23.7R  | 1st half +0.026 2nd half +0.147 | markets + 1/1
+   B usual exits:   273 trades  win  38%  avg +0.092R  t  +1.1  total    +25.2R  | 1st half +0.151 2nd half +0.034 | markets + 1/1
+   coin (random side, same entry/stop/exit bar): +0.000R | median spread 0.01R | median bars held 15 | 2002-07 -> 2026-10
+   best market (A): GOLD +0.087R on 273; worst: GOLD +0.087R
+
+== 11 CANDLE doji (at 2-touch S/R; stop beyond -1 ATR, 2R)  [M15]
+   A video exits:   253 trades  win  33%  avg -0.021R  t  -0.2  total     -5.2R  | 1st half +0.119 2nd half -0.159 | markets + 0/1
+   B usual exits:   108 trades  win  31%  avg -0.096R  t  -0.7  total    -10.3R  | 1st half +0.038 2nd half -0.229 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.038R | median spread 0.04R | median bars held 21 | 2022-08 -> 2026-10
+   best market (A): GOLD -0.021R on 253; worst: GOLD -0.021R
+
+== 11 CANDLE doji (at 2-touch S/R; stop beyond -1 ATR, 2R)  [H1]
+   A video exits:   233 trades  win  33%  avg -0.049R  t  -0.5  total    -11.4R  | 1st half -0.047 2nd half -0.051 | markets + 0/1
+   B usual exits:   110 trades  win  33%  avg -0.039R  t  -0.3  total     -4.3R  | 1st half +0.077 2nd half -0.155 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.020R | median spread 0.03R | median bars held 15 | 2004-05 -> 2026-10
+   best market (A): GOLD -0.049R on 233; worst: GOLD -0.049R
+
+== 11 CANDLE doji (at 2-touch S/R; stop beyond -1 ATR, 2R)  [H4]
+   A video exits:    58 trades  win  26%  avg -0.276R  t  -1.6  total    -16.0R  | 1st half -0.344 2nd half -0.207 | markets + 0/1
+   B usual exits:    24 trades  win  25%  avg -0.268R  t  -1.0  total     -6.4R  | 1st half -0.263 2nd half -0.273 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.133R | median spread 0.02R | median bars held 14 | 2004-05 -> 2026-10
+   best market (A): GOLD -0.276R on 58; worst: GOLD -0.276R
+
+== 11 CANDLE doji (at 2-touch S/R; stop beyond -1 ATR, 2R)  [D1]
+   A video exits:     6 trades  win  33%  avg -0.109R  t  -0.2  total     -0.7R  | 1st half -0.076 2nd half -0.141 | markets + 0/1
+   B usual exits: 1 trades
+   coin (random side, same entry/stop/exit bar): -0.014R | median spread 0.01R | median bars held 9 | 2004-05 -> 2026-07
+
+== 11 CANDLE engulfing (at 2-touch S/R; stop beyond -1 ATR, 2R)  [M15]
+   A video exits:   850 trades  win  31%  avg -0.092R  t  -1.9  total    -78.3R  | 1st half -0.091 2nd half -0.093 | markets + 0/1
+   B usual exits:   376 trades  win  30%  avg -0.122R  t  -1.7  total    -45.8R  | 1st half -0.120 2nd half -0.123 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.055R | median spread 0.05R | median bars held 14 | 2022-08 -> 2026-11
+   best market (A): GOLD -0.092R on 850; worst: GOLD -0.092R
+
+== 11 CANDLE engulfing (at 2-touch S/R; stop beyond -1 ATR, 2R)  [H1]
+   A video exits:   843 trades  win  30%  avg -0.117R  t  -2.5  total    -98.6R  | 1st half -0.132 2nd half -0.102 | markets + 0/1
+   B usual exits:   359 trades  win  30%  avg -0.129R  t  -1.8  total    -46.3R  | 1st half -0.098 2nd half -0.160 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.061R | median spread 0.04R | median bars held 12 | 2002-10 -> 2026-11
+   best market (A): GOLD -0.117R on 843; worst: GOLD -0.117R
+
+== 11 CANDLE engulfing (at 2-touch S/R; stop beyond -1 ATR, 2R)  [H4]
+   A video exits:   220 trades  win  33%  avg -0.032R  t  -0.3  total     -7.0R  | 1st half +0.036 2nd half -0.099 | markets + 0/1
+   B usual exits:   104 trades  win  37%  avg +0.074R  t  +0.5  total     +7.7R  | 1st half +0.132 2nd half +0.016 | markets + 1/1
+   coin (random side, same entry/stop/exit bar): -0.031R | median spread 0.02R | median bars held 12 | 2002-10 -> 2026-10
+   best market (A): GOLD -0.032R on 220; worst: GOLD -0.032R
+
+== 11 CANDLE engulfing (at 2-touch S/R; stop beyond -1 ATR, 2R)  [D1]
+   A video exits:    39 trades  win  28%  avg -0.250R  t  -1.2  total     -9.8R  | 1st half -0.479 2nd half -0.033 | markets + 0/1
+   B usual exits:    18 trades  win  28%  avg -0.234R  t  -0.7  total     -4.2R  | 1st half +0.193 2nd half -0.662 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.093R | median spread 0.01R | median bars held 16 | 2002-10 -> 2026-09
+   best market (A): GOLD -0.250R on 39; worst: GOLD -0.250R
+
+== 11 CANDLE hammer (at 2-touch S/R; stop beyond -1 ATR, 2R)  [M15]
+   A video exits:   994 trades  win  32%  avg -0.041R  t  -0.9  total    -40.4R  | 1st half -0.052 2nd half -0.029 | markets + 0/1
+   B usual exits:   438 trades  win  32%  avg -0.055R  t  -0.8  total    -24.3R  | 1st half -0.022 2nd half -0.089 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.060R | median spread 0.06R | median bars held 11 | 2022-08 -> 2026-11
+   best market (A): GOLD -0.041R on 994; worst: GOLD -0.041R
+
+== 11 CANDLE hammer (at 2-touch S/R; stop beyond -1 ATR, 2R)  [H1]
+   A video exits:   861 trades  win  32%  avg -0.055R  t  -1.2  total    -47.5R  | 1st half -0.048 2nd half -0.062 | markets + 0/1
+   B usual exits:   319 trades  win  36%  avg +0.043R  t  +0.5  total    +13.9R  | 1st half +0.029 2nd half +0.058 | markets + 1/1
+   coin (random side, same entry/stop/exit bar): -0.070R | median spread 0.04R | median bars held 11 | 2002-09 -> 2026-11
+   best market (A): GOLD -0.055R on 861; worst: GOLD -0.055R
+
+== 11 CANDLE hammer (at 2-touch S/R; stop beyond -1 ATR, 2R)  [H4]
+   A video exits:   264 trades  win  35%  avg +0.025R  t  +0.3  total     +6.5R  | 1st half -0.002 2nd half +0.052 | markets + 1/1
+   B usual exits:   102 trades  win  37%  avg +0.080R  t  +0.6  total     +8.2R  | 1st half -0.072 2nd half +0.232 | markets + 1/1
+   coin (random side, same entry/stop/exit bar): -0.017R | median spread 0.02R | median bars held 8 | 2002-09 -> 2026-11
+   best market (A): GOLD +0.025R on 264; worst: GOLD +0.025R
+
+== 11 CANDLE hammer (at 2-touch S/R; stop beyond -1 ATR, 2R)  [D1]
+   A video exits:    36 trades  win  36%  avg +0.061R  t  +0.3  total     +2.2R  | 1st half +0.309 2nd half -0.187 | markets + 1/1
+   B usual exits:    18 trades  win  33%  avg -0.019R  t  -0.1  total     -0.3R  | 1st half -0.025 2nd half -0.012 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): +0.134R | median spread 0.01R | median bars held 8 | 2002-09 -> 2026-10
+   best market (A): GOLD +0.061R on 36; worst: GOLD +0.061R
+
+== 11 CANDLE marubozu (at 2-touch S/R; stop beyond -1 ATR, 2R)  [M15]
+   A video exits:   565 trades  win  32%  avg -0.063R  t  -1.1  total    -35.6R  | 1st half -0.111 2nd half -0.016 | markets + 0/1
+   B usual exits:   351 trades  win  31%  avg -0.072R  t  -1.0  total    -25.3R  | 1st half -0.147 2nd half +0.002 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.022R | median spread 0.04R | median bars held 18 | 2022-08 -> 2026-11
+   best market (A): GOLD -0.063R on 565; worst: GOLD -0.063R
+
+== 11 CANDLE marubozu (at 2-touch S/R; stop beyond -1 ATR, 2R)  [H1]
+   A video exits:   319 trades  win  35%  avg +0.013R  t  +0.2  total     +4.2R  | 1st half -0.000 2nd half +0.026 | markets + 1/1
+   B usual exits:   232 trades  win  34%  avg +0.003R  t  +0.0  total     +0.6R  | 1st half +0.065 2nd half -0.060 | markets + 1/1
+   coin (random side, same entry/stop/exit bar): +0.004R | median spread 0.02R | median bars held 21 | 2003-02 -> 2026-11
+   best market (A): GOLD +0.013R on 319; worst: GOLD +0.013R
+
+== 11 CANDLE marubozu (at 2-touch S/R; stop beyond -1 ATR, 2R)  [H4]
+   A video exits:    91 trades  win  29%  avg -0.191R  t  -1.4  total    -17.4R  | 1st half -0.523 2nd half +0.134 | markets + 0/1
+   B usual exits:    65 trades  win  35%  avg +0.030R  t  +0.2  total     +1.9R  | 1st half -0.474 2nd half +0.518 | markets + 1/1
+   coin (random side, same entry/stop/exit bar): -0.076R | median spread 0.01R | median bars held 17 | 2003-02 -> 2026-10
+   best market (A): GOLD -0.191R on 91; worst: GOLD -0.191R
+
+== 11 CANDLE marubozu (at 2-touch S/R; stop beyond -1 ATR, 2R)  [D1]
+   A video exits:    31 trades  win  32%  avg -0.173R  t  -0.7  total     -5.4R  | 1st half -0.634 2nd half +0.258 | markets + 0/1
+   B usual exits:    26 trades  win  35%  avg -0.102R  t  -0.4  total     -2.6R  | 1st half -0.554 2nd half +0.351 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): +0.035R | median spread 0.00R | median bars held 16 | 2003-02 -> 2026-09
+   best market (A): GOLD -0.173R on 31; worst: GOLD -0.173R
+
+== 11 CANDLE momentum (at 2-touch S/R; stop beyond -1 ATR, 2R)  [M15]
+   A video exits:   852 trades  win  32%  avg -0.043R  t  -0.9  total    -37.0R  | 1st half -0.058 2nd half -0.029 | markets + 0/1
+   B usual exits:   604 trades  win  30%  avg -0.112R  t  -2.0  total    -67.7R  | 1st half -0.083 2nd half -0.142 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.044R | median spread 0.03R | median bars held 23 | 2022-08 -> 2026-11
+   best market (A): GOLD -0.043R on 852; worst: GOLD -0.043R
+
+== 11 CANDLE momentum (at 2-touch S/R; stop beyond -1 ATR, 2R)  [H1]
+   A video exits:   418 trades  win  36%  avg +0.059R  t  +0.9  total    +24.9R  | 1st half +0.015 2nd half +0.104 | markets + 1/1
+   B usual exits:   287 trades  win  34%  avg -0.009R  t  -0.1  total     -2.5R  | 1st half +0.033 2nd half -0.051 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): +0.026R | median spread 0.01R | median bars held 32 | 2002-10 -> 2026-11
+   best market (A): GOLD +0.059R on 418; worst: GOLD +0.059R
+
+== 11 CANDLE momentum (at 2-touch S/R; stop beyond -1 ATR, 2R)  [H4]
+   A video exits:   124 trades  win  34%  avg -0.034R  t  -0.3  total     -4.3R  | 1st half -0.088 2nd half +0.019 | markets + 0/1
+   B usual exits:    81 trades  win  40%  avg +0.141R  t  +0.9  total    +11.4R  | 1st half +0.009 2nd half +0.270 | markets + 1/1
+   coin (random side, same entry/stop/exit bar): -0.064R | median spread 0.01R | median bars held 29 | 2002-10 -> 2026-10
+   best market (A): GOLD -0.034R on 124; worst: GOLD -0.034R
+
+== 11 CANDLE momentum (at 2-touch S/R; stop beyond -1 ATR, 2R)  [D1]
+   A video exits:    33 trades  win  30%  avg -0.097R  t  -0.4  total     -3.2R  | 1st half -0.263 2nd half +0.060 | markets + 0/1
+   B usual exits:    14 trades  win  43%  avg +0.238R  t  +0.6  total     +3.3R  | 1st half +0.210 2nd half +0.267 | markets + 1/1
+   coin (random side, same entry/stop/exit bar): -0.155R | median spread 0.00R | median bars held 27 | 2002-10 -> 2026-11
+   best market (A): GOLD -0.097R on 33; worst: GOLD -0.097R
+
+== 11 CANDLE multi_wick (at 2-touch S/R; stop beyond -1 ATR, 2R)  [M15]
+   A video exits:   623 trades  win  28%  avg -0.170R  t  -3.1  total   -105.8R  | 1st half -0.167 2nd half -0.173 | markets + 0/1
+   B usual exits:   238 trades  win  29%  avg -0.138R  t  -1.6  total    -32.8R  | 1st half -0.072 2nd half -0.203 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.070R | median spread 0.06R | median bars held 11 | 2022-08 -> 2026-11
+   best market (A): GOLD -0.170R on 623; worst: GOLD -0.170R
+
+== 11 CANDLE multi_wick (at 2-touch S/R; stop beyond -1 ATR, 2R)  [H1]
+   A video exits:   555 trades  win  28%  avg -0.173R  t  -3.0  total    -95.8R  | 1st half -0.032 2nd half -0.312 | markets + 0/1
+   B usual exits:   208 trades  win  31%  avg -0.107R  t  -1.1  total    -22.2R  | 1st half -0.014 2nd half -0.199 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.083R | median spread 0.04R | median bars held 11 | 2002-11 -> 2026-11
+   best market (A): GOLD -0.173R on 555; worst: GOLD -0.173R
+
+== 11 CANDLE multi_wick (at 2-touch S/R; stop beyond -1 ATR, 2R)  [H4]
+   A video exits:   176 trades  win  38%  avg +0.091R  t  +0.8  total    +16.0R  | 1st half +0.039 2nd half +0.143 | markets + 1/1
+   B usual exits:    60 trades  win  37%  avg +0.065R  t  +0.3  total     +3.9R  | 1st half -0.025 2nd half +0.156 | markets + 1/1
+   coin (random side, same entry/stop/exit bar): +0.009R | median spread 0.02R | median bars held 7 | 2002-11 -> 2026-11
+   best market (A): GOLD +0.091R on 176; worst: GOLD +0.091R
+
+== 11 CANDLE multi_wick (at 2-touch S/R; stop beyond -1 ATR, 2R)  [D1]
+   A video exits:    27 trades  win  52%  avg +0.507R  t  +1.8  total    +13.7R  | 1st half +1.017 2nd half +0.032 | markets + 1/1
+   B usual exits:    10 trades  win  50%  avg +0.453R  t  +0.9  total     +4.5R  | 1st half +1.323 2nd half -0.417 | markets + 1/1
+   coin (random side, same entry/stop/exit bar): +0.213R | median spread 0.01R | median bars held 8 | 2002-11 -> 2024-01
+   best market (A): GOLD +0.507R on 27; worst: GOLD +0.507R
+
+== 11 CANDLE tweezer (at 2-touch S/R; stop beyond -1 ATR, 2R)  [M15]
+   A video exits:  1130 trades  win  30%  avg -0.120R  t  -2.9  total   -135.3R  | 1st half -0.089 2nd half -0.151 | markets + 0/1
+   B usual exits:   447 trades  win  28%  avg -0.174R  t  -2.7  total    -77.9R  | 1st half -0.143 2nd half -0.206 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.066R | median spread 0.06R | median bars held 11 | 2022-08 -> 2026-11
+   best market (A): GOLD -0.120R on 1130; worst: GOLD -0.120R
+
+== 11 CANDLE tweezer (at 2-touch S/R; stop beyond -1 ATR, 2R)  [H1]
+   A video exits:  1019 trades  win  32%  avg -0.057R  t  -1.3  total    -58.5R  | 1st half -0.008 2nd half -0.107 | markets + 0/1
+   B usual exits:   403 trades  win  35%  avg +0.039R  t  +0.5  total    +15.8R  | 1st half +0.130 2nd half -0.051 | markets + 1/1
+   coin (random side, same entry/stop/exit bar): -0.073R | median spread 0.05R | median bars held 10 | 2002-08 -> 2026-11
+   best market (A): GOLD -0.057R on 1019; worst: GOLD -0.057R
+
+== 11 CANDLE tweezer (at 2-touch S/R; stop beyond -1 ATR, 2R)  [H4]
+   A video exits:   307 trades  win  35%  avg +0.018R  t  +0.2  total     +5.4R  | 1st half -0.067 2nd half +0.102 | markets + 1/1
+   B usual exits:   112 trades  win  39%  avg +0.152R  t  +1.1  total    +17.0R  | 1st half +0.099 2nd half +0.205 | markets + 1/1
+   coin (random side, same entry/stop/exit bar): -0.011R | median spread 0.02R | median bars held 7 | 2002-08 -> 2026-11
+   best market (A): GOLD +0.018R on 307; worst: GOLD +0.018R
+
+== 11 CANDLE tweezer (at 2-touch S/R; stop beyond -1 ATR, 2R)  [D1]
+   A video exits:    68 trades  win  32%  avg -0.105R  t  -0.6  total     -7.1R  | 1st half -0.005 2nd half -0.205 | markets + 0/1
+   B usual exits:    26 trades  win  42%  avg +0.156R  t  +0.5  total     +4.1R  | 1st half +0.091 2nd half +0.222 | markets + 1/1
+   coin (random side, same entry/stop/exit bar): -0.004R | median spread 0.01R | median bars held 7 | 2002-08 -> 2026-09
+   best market (A): GOLD -0.105R on 68; worst: GOLD -0.105R
+
+== 12 S/R FORMULA (H1 zone tag + lower-chart swing/EMA20/pivot break, target next level)  [M5]
+   A video exits:   376 trades  win  39%  avg -0.045R  t  -0.5  total    -17.1R  | 1st half -0.102 2nd half +0.011 | markets + 0/1
+   B usual exits:   329 trades  win  27%  avg -0.201R  t  -2.7  total    -66.1R  | 1st half -0.252 2nd half -0.150 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.018R | median spread 0.04R | median bars held 16 | 2025-06 -> 2026-11
+   best market (A): GOLD -0.045R on 376; worst: GOLD -0.045R
+
+== 12 S/R FORMULA (H1 zone tag + lower-chart swing/EMA20/pivot break, target next level)  [M15]
+   A video exits:   850 trades  win  48%  avg -0.062R  t  -1.1  total    -53.1R  | 1st half -0.075 2nd half -0.050 | markets + 0/1
+   B usual exits:   638 trades  win  30%  avg -0.104R  t  -1.9  total    -66.4R  | 1st half -0.035 2nd half -0.173 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.034R | median spread 0.04R | median bars held 9 | 2022-08 -> 2026-11
+   best market (A): GOLD -0.062R on 850; worst: GOLD -0.062R
+
+== 13 SUPPLY/DEMAND risk entry (BOS + limit at zone middle, target leg low)  [H1]
+   A video exits:   433 trades  win  14%  avg -0.330R  t  -3.5  total   -142.7R  | 1st half -0.380 2nd half -0.280 | markets + 0/1
+   B usual exits:   420 trades  win  27%  avg -0.193R  t  -3.0  total    -81.2R  | 1st half -0.249 2nd half -0.138 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): +0.136R | median spread 0.15R | median bars held nan | 2002-10 -> 2026-10
+   best market (A): GOLD -0.330R on 433; worst: GOLD -0.330R
+
+== 13 SUPPLY/DEMAND risk entry (BOS + limit at zone middle, target leg low)  [H4]
+   A video exits:   124 trades  win  17%  avg -0.255R  t  -1.5  total    -31.6R  | 1st half -0.074 2nd half -0.435 | markets + 0/1
+   B usual exits:   122 trades  win  23%  avg -0.325R  t  -2.8  total    -39.6R  | 1st half -0.274 2nd half -0.375 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): +0.399R | median spread 0.05R | median bars held nan | 2002-10 -> 2026-10
+   best market (A): GOLD -0.255R on 124; worst: GOLD -0.255R
+
+== 13 SUPPLY/DEMAND risk entry (BOS + limit at zone middle, target leg low)  [D1]
+   A video exits:    14 trades  win  21%  avg -0.102R  t  -0.2  total     -1.4R  | 1st half -1.036 2nd half +0.831 | markets + 0/1
+   B usual exits:    14 trades  win  14%  avg -0.658R  t  -2.3  total     -9.2R  | 1st half -1.051 2nd half -0.266 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): +0.397R | median spread 0.02R | median bars held nan | 2002-10 -> 2022-01
+
+== 14 FAKEOUT + 2 LOWER LOWS + FVG 50% limit  [M15]
+   A video exits:   791 trades  win  28%  avg -0.097R  t  -1.4  total    -76.9R  | 1st half -0.094 2nd half -0.100 | markets + 0/1
+   B usual exits:   292 trades  win  33%  avg -0.052R  t  -0.6  total    -15.2R  | 1st half -0.035 2nd half -0.069 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.089R | median spread 0.06R | median bars held nan | 2022-08 -> 2026-11
+   best market (A): GOLD -0.097R on 791; worst: GOLD -0.097R
+
+== 14 FAKEOUT + 2 LOWER LOWS + FVG 50% limit  [H1]
+   A video exits:   635 trades  win  30%  avg -0.135R  t  -2.1  total    -85.9R  | 1st half -0.123 2nd half -0.147 | markets + 0/1
+   B usual exits:   247 trades  win  34%  avg -0.008R  t  -0.1  total     -1.9R  | 1st half -0.040 2nd half +0.024 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.099R | median spread 0.04R | median bars held nan | 2001-08 -> 2026-11
+   best market (A): GOLD -0.135R on 635; worst: GOLD -0.135R
+
+== 14 FAKEOUT + 2 LOWER LOWS + FVG 50% limit  [H4]
+   A video exits:   189 trades  win  32%  avg -0.128R  t  -1.1  total    -24.3R  | 1st half +0.080 2nd half -0.334 | markets + 0/1
+   B usual exits:    67 trades  win  46%  avg +0.355R  t  +1.9  total    +23.8R  | 1st half +0.502 2nd half +0.212 | markets + 1/1
+   coin (random side, same entry/stop/exit bar): -0.118R | median spread 0.02R | median bars held nan | 2001-08 -> 2026-10
+   best market (A): GOLD -0.128R on 189; worst: GOLD -0.128R
+
+== 15a MANIPULATION volume >= 2x avg + candle < 0.5 ATR -> long  [M15]
+   A video exits: 2 trades
+   B usual exits: 1 trades
+   coin (random side, same entry/stop/exit bar): -0.388R | median spread 0.06R | median bars held 16 | 2022-11 -> 2025-11
+
+== 15a MANIPULATION volume >= 2x avg + candle < 0.5 ATR -> long  [H1]
+   A video exits: 1 trades
+   B usual exits: 1 trades
+   coin (random side, same entry/stop/exit bar): -0.013R | median spread 0.02R | median bars held 15 | 2013-12 -> 2013-12
+
+== 15b same, looser (volume >= 1.5x, candle < 0.8 ATR)  [M15]
+   A video exits:   744 trades  win  32%  avg -0.077R  t  -1.5  total    -57.2R  | 1st half -0.162 2nd half +0.009 | markets + 0/1
+   B usual exits:   403 trades  win  32%  avg -0.066R  t  -0.9  total    -26.5R  | 1st half -0.182 2nd half +0.050 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.053R | median spread 0.07R | median bars held 7 | 2022-08 -> 2026-11
+   best market (A): GOLD -0.077R on 744; worst: GOLD -0.077R
+
+== 15b same, looser (volume >= 1.5x, candle < 0.8 ATR)  [H1]
+   A video exits:   532 trades  win  28%  avg -0.208R  t  -3.6  total   -110.4R  | 1st half -0.306 2nd half -0.109 | markets + 0/1
+   B usual exits:   292 trades  win  31%  avg -0.123R  t  -1.5  total    -35.8R  | 1st half -0.293 2nd half +0.047 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.080R | median spread 0.04R | median bars held 13 | 2002-10 -> 2026-10
+   best market (A): GOLD -0.208R on 532; worst: GOLD -0.208R
+
+== 15b same, looser (volume >= 1.5x, candle < 0.8 ATR)  [H4]
+   A video exits:   156 trades  win  31%  avg -0.142R  t  -1.3  total    -22.1R  | 1st half -0.276 2nd half -0.008 | markets + 0/1
+   B usual exits:    91 trades  win  34%  avg -0.059R  t  -0.4  total     -5.4R  | 1st half -0.215 2nd half +0.094 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.039R | median spread 0.02R | median bars held 8 | 2002-10 -> 2026-08
+   best market (A): GOLD -0.142R on 156; worst: GOLD -0.142R
+
+== 15b same, looser (volume >= 1.5x, candle < 0.8 ATR)  [D1]
+   A video exits:    31 trades  win  32%  avg -0.171R  t  -0.7  total     -5.3R  | 1st half -0.097 2nd half -0.241 | markets + 0/1
+   B usual exits:    26 trades  win  31%  avg -0.207R  t  -0.8  total     -5.4R  | 1st half -0.171 2nd half -0.243 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.121R | median spread 0.01R | median bars held 10 | 2002-10 -> 2025-08
+   best market (A): GOLD -0.171R on 31; worst: GOLD -0.171R
+
+== 16 TRIANGLE breakout, measured-move target  [H1]
+   A video exits:   972 trades  win  27%  avg -0.010R  t  -0.1  total     -9.4R  | 1st half -0.091 2nd half +0.072 | markets + 0/1
+   B usual exits:   566 trades  win  33%  avg -0.038R  t  -0.6  total    -21.5R  | 1st half -0.107 2nd half +0.031 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.074R | median spread 0.06R | median bars held 6 | 2001-09 -> 2026-11
+   best market (A): GOLD -0.010R on 972; worst: GOLD -0.010R
+
+== 16 TRIANGLE breakout, measured-move target  [H4]
+   A video exits:   284 trades  win  27%  avg +0.088R  t  +0.6  total    +25.0R  | 1st half +0.053 2nd half +0.122 | markets + 1/1
+   B usual exits:   164 trades  win  35%  avg +0.009R  t  +0.1  total     +1.5R  | 1st half +0.090 2nd half -0.072 | markets + 1/1
+   coin (random side, same entry/stop/exit bar): +0.010R | median spread 0.03R | median bars held 6 | 2001-09 -> 2026-10
+   best market (A): GOLD +0.088R on 284; worst: GOLD +0.088R
+
+== 16 TRIANGLE breakout, measured-move target  [D1]
+   A video exits:    79 trades  win  30%  avg +0.138R  t  +0.6  total    +10.9R  | 1st half -0.029 2nd half +0.302 | markets + 1/1
+   B usual exits:    47 trades  win  38%  avg +0.057R  t  +0.3  total     +2.7R  | 1st half +0.070 2nd half +0.045 | markets + 1/1
+   coin (random side, same entry/stop/exit bar): +0.151R | median spread 0.01R | median bars held 9 | 2001-09 -> 2026-10
+   best market (A): GOLD +0.138R on 79; worst: GOLD +0.138R
+
+== 17 DIVERGENCE N=10 RSI(14), exit close > prior high / 10 days  [D1]
+   A video exits:    84 trades  win  65%  avg -0.041R  t  -0.8  total     -3.4R  | 1st half +0.028 2nd half -0.109 | markets + 0/1
+   B usual exits:    34 trades  win  50%  avg +0.235R  t  +0.9  total     +8.0R  | 1st half +0.879 2nd half -0.410 | markets + 1/1
+   coin (random side, same entry/stop/exit bar): -0.013R | median spread 0.00R | median bars held 4 | 2001-10 -> 2026-10
+   best market (A): GOLD -0.041R on 84; worst: GOLD -0.041R
+
+== 17 DIVERGENCE N=10 RSI(2), exit close > prior high / 10 days  [D1]
+   A video exits:   197 trades  win  64%  avg +0.000R  t  +0.0  total     +0.0R  | 1st half +0.039 2nd half -0.038 | markets + 1/1
+   B usual exits:   112 trades  win  43%  avg +0.086R  t  +0.6  total     +9.7R  | 1st half +0.235 2nd half -0.063 | markets + 1/1
+   coin (random side, same entry/stop/exit bar): -0.013R | median spread 0.00R | median bars held 3 | 2001-07 -> 2026-09
+   best market (A): GOLD +0.000R on 197; worst: GOLD +0.000R
+
+== 17 DIVERGENCE N=2 RSI(14), exit close > prior high / 10 days  [D1]
+   A video exits:    52 trades  win  63%  avg -0.125R  t  -1.8  total     -6.5R  | 1st half -0.025 2nd half -0.225 | markets + 0/1
+   B usual exits:    22 trades  win  45%  avg +0.020R  t  +0.1  total     +0.4R  | 1st half +0.364 2nd half -0.324 | markets + 1/1
+   coin (random side, same entry/stop/exit bar): +0.002R | median spread 0.00R | median bars held 3 | 2001-10 -> 2026-06
+   best market (A): GOLD -0.125R on 52; worst: GOLD -0.125R
+
+== 17 DIVERGENCE N=2 RSI(2), exit close > prior high / 10 days  [D1]
+   A video exits:   123 trades  win  61%  avg -0.065R  t  -1.5  total     -8.0R  | 1st half -0.111 2nd half -0.020 | markets + 0/1
+   B usual exits:    71 trades  win  35%  avg -0.148R  t  -0.9  total    -10.5R  | 1st half +0.001 2nd half -0.292 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.012R | median spread 0.00R | median bars held 3 | 2001-07 -> 2026-09
+   best market (A): GOLD -0.065R on 123; worst: GOLD -0.065R
+
+== 17 DIVERGENCE N=5 RSI(14), exit close > prior high / 10 days  [D1]
+   A video exits:    80 trades  win  62%  avg -0.052R  t  -1.0  total     -4.2R  | 1st half +0.040 2nd half -0.145 | markets + 0/1
+   B usual exits:    33 trades  win  48%  avg +0.183R  t  +0.7  total     +6.0R  | 1st half +0.657 2nd half -0.263 | markets + 1/1
+   coin (random side, same entry/stop/exit bar): -0.012R | median spread 0.00R | median bars held 3 | 2001-10 -> 2026-10
+   best market (A): GOLD -0.052R on 80; worst: GOLD -0.052R
+
+== 17 DIVERGENCE N=5 RSI(2), exit close > prior high / 10 days  [D1]
+   A video exits:   194 trades  win  61%  avg -0.019R  t  -0.6  total     -3.7R  | 1st half -0.002 2nd half -0.037 | markets + 0/1
+   B usual exits:   119 trades  win  38%  avg -0.048R  t  -0.4  total     -5.7R  | 1st half +0.187 2nd half -0.279 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.013R | median spread 0.00R | median bars held 3 | 2001-07 -> 2026-09
+   best market (A): GOLD -0.019R on 194; worst: GOLD -0.019R
+
+== 18a FIB 1040% (0.5-0.618 box, retest, limit 0.88, target the high)  [M30]
+   A video exits:   351 trades  win   9%  avg -0.336R  t  -2.9  total   -117.8R  | 1st half -0.298 2nd half -0.372 | markets + 0/1
+   B usual exits:   204 trades  win  27%  avg -0.204R  t  -2.2  total    -41.5R  | 1st half -0.097 2nd half -0.310 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): +0.254R | median spread 0.11R | median bars held nan | 2018-05 -> 2026-11
+   best market (A): GOLD -0.336R on 351; worst: GOLD -0.336R
+
+== 18a FIB 1040% (0.5-0.618 box, retest, limit 0.88, target the high)  [H1]
+   A video exits:   296 trades  win   9%  avg -0.355R  t  -2.9  total   -105.1R  | 1st half -0.432 2nd half -0.278 | markets + 0/1
+   B usual exits:   184 trades  win  28%  avg -0.173R  t  -1.8  total    -31.9R  | 1st half -0.296 2nd half -0.051 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): +0.231R | median spread 0.09R | median bars held nan | 2004-10 -> 2026-11
+   best market (A): GOLD -0.355R on 296; worst: GOLD -0.355R
+
+== 18a FIB 1040% (0.5-0.618 box, retest, limit 0.88, target the high)  [H4]
+   A video exits:    73 trades  win   8%  avg -0.458R  t  -2.1  total    -33.5R  | 1st half -0.093 2nd half -0.814 | markets + 0/1
+   B usual exits:    44 trades  win  27%  avg -0.207R  t  -1.0  total     -9.1R  | 1st half -0.212 2nd half -0.201 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): +0.456R | median spread 0.04R | median bars held nan | 2004-10 -> 2026-03
+   best market (A): GOLD -0.458R on 73; worst: GOLD -0.458R
+
+== 18b same with 0.886  [M30]
+   A video exits:   347 trades  win   8%  avg -0.387R  t  -3.4  total   -134.1R  | 1st half -0.392 2nd half -0.381 | markets + 0/1
+   B usual exits:   202 trades  win  27%  avg -0.211R  t  -2.3  total    -42.6R  | 1st half -0.087 2nd half -0.335 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): +0.282R | median spread 0.11R | median bars held nan | 2018-05 -> 2026-11
+   best market (A): GOLD -0.387R on 347; worst: GOLD -0.387R
+
+== 18b same with 0.886  [H1]
+   A video exits:   295 trades  win   9%  avg -0.348R  t  -2.8  total   -102.8R  | 1st half -0.403 2nd half -0.295 | markets + 0/1
+   B usual exits:   183 trades  win  28%  avg -0.169R  t  -1.7  total    -30.9R  | 1st half -0.223 2nd half -0.115 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): +0.162R | median spread 0.10R | median bars held nan | 2004-10 -> 2026-11
+   best market (A): GOLD -0.348R on 295; worst: GOLD -0.348R
+
+== 18b same with 0.886  [H4]
+   A video exits:    73 trades  win   8%  avg -0.435R  t  -1.9  total    -31.7R  | 1st half -0.054 2nd half -0.805 | markets + 0/1
+   B usual exits:    44 trades  win  25%  avg -0.276R  t  -1.4  total    -12.1R  | 1st half -0.349 2nd half -0.202 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): +0.517R | median spread 0.04R | median bars held nan | 2004-10 -> 2026-03
+   best market (A): GOLD -0.435R on 73; worst: GOLD -0.435R
+
+== 19 LIQUIDITY GRAB reversal (close back + break of grab candle, target recent high)  [M15]
+   A video exits:  1322 trades  win  44%  avg -0.095R  t  -2.7  total   -126.1R  | 1st half -0.094 2nd half -0.097 | markets + 0/1
+   B usual exits:   512 trades  win  33%  avg -0.032R  t  -0.5  total    -16.5R  | 1st half -0.047 2nd half -0.017 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.056R | median spread 0.06R | median bars held 4 | 2022-08 -> 2026-11
+   best market (A): GOLD -0.095R on 1322; worst: GOLD -0.095R
+
+== 19 LIQUIDITY GRAB reversal (close back + break of grab candle, target recent high)  [H1]
+   A video exits:   926 trades  win  46%  avg -0.074R  t  -1.8  total    -68.8R  | 1st half -0.022 2nd half -0.126 | markets + 0/1
+   B usual exits:   431 trades  win  36%  avg +0.056R  t  +0.8  total    +24.2R  | 1st half +0.088 2nd half +0.024 | markets + 1/1
+   coin (random side, same entry/stop/exit bar): -0.049R | median spread 0.04R | median bars held 5 | 2001-08 -> 2026-10
+   best market (A): GOLD -0.074R on 926; worst: GOLD -0.074R
+
+== 19 LIQUIDITY GRAB reversal (close back + break of grab candle, target recent high)  [H4]
+   A video exits:   232 trades  win  47%  avg -0.040R  t  -0.4  total     -9.3R  | 1st half +0.027 2nd half -0.107 | markets + 0/1
+   B usual exits:   105 trades  win  34%  avg -0.023R  t  -0.2  total     -2.4R  | 1st half +0.178 2nd half -0.221 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.023R | median spread 0.02R | median bars held 5 | 2001-08 -> 2026-11
+   best market (A): GOLD -0.040R on 232; worst: GOLD -0.040R
+
+== 19 LIQUIDITY GRAB reversal (close back + break of grab candle, target recent high)  [D1]
+   A video exits:    62 trades  win  44%  avg +0.144R  t  +0.6  total     +8.9R  | 1st half +0.610 2nd half -0.322 | markets + 1/1
+   B usual exits:    22 trades  win  59%  avg +0.667R  t  +2.0  total    +14.7R  | 1st half +1.084 2nd half +0.251 | markets + 1/1
+   coin (random side, same entry/stop/exit bar): +0.047R | median spread 0.01R | median bars held 6 | 2001-08 -> 2026-10
+   best market (A): GOLD +0.144R on 62; worst: GOLD +0.144R
+
+== 20 ORDER BLOCK + confirmation candle (first touch)  [M15]
+   A video exits:  1077 trades  win  42%  avg -0.182R  t  -4.9  total   -195.8R  | 1st half -0.201 2nd half -0.162 | markets + 0/1
+   B usual exits:   661 trades  win  30%  avg -0.115R  t  -2.2  total    -76.0R  | 1st half -0.099 2nd half -0.131 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.095R | median spread 0.06R | median bars held 3 | 2022-08 -> 2026-11
+   best market (A): GOLD -0.182R on 1077; worst: GOLD -0.182R
+
+== 20 ORDER BLOCK + confirmation candle (first touch)  [H1]
+   A video exits:   834 trades  win  42%  avg -0.150R  t  -3.5  total   -125.3R  | 1st half -0.248 2nd half -0.052 | markets + 0/1
+   B usual exits:   525 trades  win  32%  avg -0.054R  t  -0.9  total    -28.1R  | 1st half -0.149 2nd half +0.041 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.087R | median spread 0.04R | median bars held 4 | 2003-02 -> 2026-11
+   best market (A): GOLD -0.150R on 834; worst: GOLD -0.150R
+
+== 20 ORDER BLOCK + confirmation candle (first touch)  [H4]
+   A video exits:   208 trades  win  47%  avg +0.040R  t  +0.4  total     +8.4R  | 1st half -0.044 2nd half +0.124 | markets + 1/1
+   B usual exits:   123 trades  win  37%  avg +0.085R  t  +0.7  total    +10.5R  | 1st half +0.135 2nd half +0.036 | markets + 1/1
+   coin (random side, same entry/stop/exit bar): -0.007R | median spread 0.02R | median bars held 4 | 2003-02 -> 2026-10
+   best market (A): GOLD +0.040R on 208; worst: GOLD +0.040R
+
+== 21a SUPPLY/DEMAND zone first return (limit at zone edge)  [M15]
+   A video exits:  2774 trades  win  29%  avg -0.187R  t  -6.5  total   -519.5R  | 1st half -0.196 2nd half -0.178 | markets + 0/1
+   B usual exits:  1888 trades  win  31%  avg -0.085R  t  -2.7  total   -159.7R  | 1st half -0.108 2nd half -0.061 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.131R | median spread 0.11R | median bars held nan | 2022-08 -> 2026-11
+   best market (A): GOLD -0.187R on 2774; worst: GOLD -0.187R
+
+== 21a SUPPLY/DEMAND zone first return (limit at zone edge)  [H1]
+   A video exits:  2313 trades  win  29%  avg -0.136R  t  -3.9  total   -313.9R  | 1st half -0.198 2nd half -0.073 | markets + 0/1
+   B usual exits:  1560 trades  win  32%  avg -0.058R  t  -1.6  total    -90.6R  | 1st half -0.046 2nd half -0.071 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.075R | median spread 0.08R | median bars held nan | 2002-07 -> 2026-11
+   best market (A): GOLD -0.136R on 2313; worst: GOLD -0.136R
+
+== 21a SUPPLY/DEMAND zone first return (limit at zone edge)  [H4]
+   A video exits:   623 trades  win  30%  avg -0.114R  t  -1.7  total    -71.2R  | 1st half -0.089 2nd half -0.139 | markets + 0/1
+   B usual exits:   439 trades  win  32%  avg -0.067R  t  -1.0  total    -29.4R  | 1st half -0.027 2nd half -0.107 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): +0.011R | median spread 0.04R | median bars held nan | 2002-07 -> 2026-11
+   best market (A): GOLD -0.114R on 623; worst: GOLD -0.114R
+
+== 21a SUPPLY/DEMAND zone first return (limit at zone edge)  [D1]
+   A video exits:   161 trades  win  30%  avg -0.140R  t  -1.1  total    -22.5R  | 1st half -0.189 2nd half -0.091 | markets + 0/1
+   B usual exits:   109 trades  win  33%  avg -0.072R  t  -0.5  total     -7.9R  | 1st half -0.179 2nd half +0.033 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): +0.001R | median spread 0.01R | median bars held nan | 2002-07 -> 2026-11
+   best market (A): GOLD -0.140R on 161; worst: GOLD -0.140R
+
+== 21b same, only zones with a fair value gap (video trick)  [M15]
+   A video exits:   897 trades  win  22%  avg -0.215R  t  -3.9  total   -193.1R  | 1st half -0.312 2nd half -0.119 | markets + 0/1
+   B usual exits:   580 trades  win  30%  avg -0.101R  t  -1.8  total    -58.5R  | 1st half -0.276 2nd half +0.074 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.128R | median spread 0.13R | median bars held nan | 2022-08 -> 2026-11
+   best market (A): GOLD -0.215R on 897; worst: GOLD -0.215R
+
+== 21b same, only zones with a fair value gap (video trick)  [H1]
+   A video exits:   787 trades  win  23%  avg -0.112R  t  -1.6  total    -88.4R  | 1st half -0.186 2nd half -0.039 | markets + 0/1
+   B usual exits:   525 trades  win  32%  avg -0.060R  t  -1.0  total    -31.3R  | 1st half +0.002 2nd half -0.121 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): +0.014R | median spread 0.09R | median bars held nan | 2003-02 -> 2026-11
+   best market (A): GOLD -0.112R on 787; worst: GOLD -0.112R
+
+== 21b same, only zones with a fair value gap (video trick)  [H4]
+   A video exits:   245 trades  win  23%  avg -0.219R  t  -2.2  total    -53.8R  | 1st half -0.095 2nd half -0.343 | markets + 0/1
+   B usual exits:   170 trades  win  30%  avg -0.126R  t  -1.2  total    -21.4R  | 1st half +0.169 2nd half -0.422 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): +0.011R | median spread 0.04R | median bars held nan | 2003-02 -> 2026-11
+   best market (A): GOLD -0.219R on 245; worst: GOLD -0.219R
+
+== 21b same, only zones with a fair value gap (video trick)  [D1]
+   A video exits:    61 trades  win  16%  avg -0.322R  t  -1.3  total    -19.7R  | 1st half -0.497 2nd half -0.154 | markets + 0/1
+   B usual exits:    42 trades  win  24%  avg -0.355R  t  -1.8  total    -14.9R  | 1st half -0.230 2nd half -0.480 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): +0.128R | median spread 0.01R | median bars held nan | 2003-02 -> 2026-08
+   best market (A): GOLD -0.322R on 61; worst: GOLD -0.322R
+
+== 22 WICK sentiment (long lower wick -> up)  [M15]
+   A video exits:  5293 trades  win  29%  avg -0.130R  t  -6.9  total   -688.4R  | 1st half -0.162 2nd half -0.099 | markets + 0/1
+   B usual exits:  2613 trades  win  31%  avg -0.082R  t  -3.0  total   -213.2R  | 1st half -0.097 2nd half -0.066 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.072R | median spread 0.06R | median bars held 6 | 2022-08 -> 2026-11
+   best market (A): GOLD -0.130R on 5293; worst: GOLD -0.130R
+
+== 22 WICK sentiment (long lower wick -> up)  [H1]
+   A video exits:  4866 trades  win  32%  avg -0.069R  t  -3.4  total   -333.9R  | 1st half -0.086 2nd half -0.051 | markets + 0/1
+   B usual exits:  2408 trades  win  34%  avg -0.018R  t  -0.6  total    -42.8R  | 1st half -0.033 2nd half -0.003 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.062R | median spread 0.05R | median bars held 7 | 2001-07 -> 2026-11
+   best market (A): GOLD -0.069R on 4866; worst: GOLD -0.069R
+
+== 22 WICK sentiment (long lower wick -> up)  [H4]
+   A video exits:  1472 trades  win  34%  avg -0.017R  t  -0.5  total    -25.4R  | 1st half -0.042 2nd half +0.008 | markets + 0/1
+   B usual exits:   739 trades  win  35%  avg +0.019R  t  +0.4  total    +14.1R  | 1st half -0.015 2nd half +0.053 | markets + 1/1
+   coin (random side, same entry/stop/exit bar): -0.030R | median spread 0.02R | median bars held 7 | 2001-07 -> 2026-11
+   best market (A): GOLD -0.017R on 1472; worst: GOLD -0.017R
+
+== 22 WICK sentiment (long lower wick -> up)  [D1]
+   A video exits:   384 trades  win  35%  avg +0.008R  t  +0.1  total     +3.1R  | 1st half +0.177 2nd half -0.161 | markets + 1/1
+   B usual exits:   194 trades  win  40%  avg +0.113R  t  +1.1  total    +22.0R  | 1st half +0.349 2nd half -0.122 | markets + 1/1
+   coin (random side, same entry/stop/exit bar): -0.046R | median spread 0.01R | median bars held 8 | 2001-07 -> 2026-10
+   best market (A): GOLD +0.008R on 384; worst: GOLD +0.008R
+
+== 23a FIB GOLDEN ZONE (fractals 10, limit 0.382, stop below 0.618)  [H1]
+   A video exits:  1732 trades  win  29%  avg -0.162R  t  -4.4  total   -280.4R  | 1st half -0.181 2nd half -0.143 | markets + 0/1
+   B usual exits:  1138 trades  win  30%  avg -0.111R  t  -2.7  total   -126.6R  | 1st half -0.122 2nd half -0.101 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.133R | median spread 0.06R | median bars held nan | 2001-07 -> 2026-11
+   best market (A): GOLD -0.162R on 1732; worst: GOLD -0.162R
+
+== 23a FIB GOLDEN ZONE (fractals 10, limit 0.382, stop below 0.618)  [H4]
+   A video exits:   523 trades  win  35%  avg +0.062R  t  +0.8  total    +32.6R  | 1st half -0.044 2nd half +0.168 | markets + 1/1
+   B usual exits:   342 trades  win  41%  avg +0.178R  t  +2.2  total    +60.7R  | 1st half +0.164 2nd half +0.191 | markets + 1/1
+   coin (random side, same entry/stop/exit bar): +0.015R | median spread 0.03R | median bars held nan | 2001-07 -> 2026-11
+   best market (A): GOLD +0.062R on 523; worst: GOLD +0.062R
+
+== 23b same + 200 EMA confluence  [H1]
+   A video exits:  1207 trades  win  30%  avg -0.134R  t  -3.0  total   -161.6R  | 1st half -0.162 2nd half -0.106 | markets + 0/1
+   B usual exits:  1207 trades  win  30%  avg -0.108R  t  -2.7  total   -129.8R  | 1st half -0.122 2nd half -0.094 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.123R | median spread 0.05R | median bars held nan | 2001-09 -> 2026-11
+   best market (A): GOLD -0.134R on 1207; worst: GOLD -0.134R
+
+== 23b same + 200 EMA confluence  [H4]
+   A video exits:   362 trades  win  36%  avg +0.058R  t  +0.7  total    +20.8R  | 1st half -0.046 2nd half +0.161 | markets + 1/1
+   B usual exits:   362 trades  win  40%  avg +0.153R  t  +2.0  total    +55.4R  | 1st half +0.167 2nd half +0.139 | markets + 1/1
+   coin (random side, same entry/stop/exit bar): -0.023R | median spread 0.02R | median bars held nan | 2001-09 -> 2026-11
+   best market (A): GOLD +0.058R on 362; worst: GOLD +0.058R

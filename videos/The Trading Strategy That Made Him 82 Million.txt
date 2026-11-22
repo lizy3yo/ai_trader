@@ -1,0 +1,89 @@
+# The Trading Strategy That Made Him 82 Million
+# duration 7.7 min
+
+[00:00] which he now uses for fast cars, multi-million dollar yachts, and luxurious mansions.
+[00:07] But what does this prestigious day trader look like? This. This is him.
+[00:12] But don't let his looks fool you. This guy is an absolute genius when it comes to trading.
+[00:16] His name is Christian Callimagi, and he made a 5-step trading strategy that let him trade
+[00:21] from just 9,100 dollars to 82 million dollars in just 8 years. But how did a guy like this
+[00:29] grow his account size to 82 million? Did he use specific indicators? Was there a specific
+[00:35] strategy he followed? Yes. Yes there was. And luckily for you, I scavenged the internet for
+[00:41] weeks trying to find this exact information. And I found exactly how he finds his stocks,
+[00:46] what he looks for, and his exact 5-step strategy that he follows to make sure he's entering
+[00:51] into profitable trades. In order to follow this strategy, we have to start from the very beginning.
+[00:57] Step 1. Christian had very specific conditions he looked for when trying to find the right stock.
+[01:02] His first condition was he wanted to find a stock with a very strong move to the upside,
+[01:07] specifically a move that was between 30% and 100%. That specifically happened within the last 3
+[01:14] months. An easy way you can do that is by going to the trading views screener. I'll leave a link
+[01:18] in the description if you don't yet have it. Go to the screener, click the filters tab. Make
+[01:23] sure we're only looking at common stock and make sure the change of the last month is above 30%. This
+[01:28] will give you a list of stocks to choose from that have gone up 30% or more recently. That
+[01:34] is step 1 complete. Step 2 is the fun part, adding the indicator. Go to the indicators tab
+[01:39] and type in moving average. We're going to need 2 of them so click it twice. Go to the settings
+[01:45] of the moving average and change the length to 10 and also make sure you're using a simple
+[01:50] moving average. Then go to the other moving average and change the length to 20 and also
+[01:55] make sure you're using a simple moving average again. I'm also going to change the colors of
+[01:59] the moving averages so we can see them a lot better. Now Christian added these moving averages for a
+[02:04] couple of reasons. The first reason is to make sure the stock was currently consolidating or
+[02:10] as he called it, surfing the moving average. Just like you pull in and you just get spit
+[02:16] right out of them and you just drop in and just smack the whole bag. When looking at these big
+[02:21] moves, Christian was looking for some consolidation right after. Meaning he wanted this big move
+[02:26] and then a pullback where price started to move sideways. He said that he specifically wanted this
+[02:31] consolidation to last between 2 weeks and 2 months. So when looking for this consolidation,
+[02:37] make sure it fits that time frame. Now when Christian mentioned surfing the moving average,
+[02:42] he meant that he wanted to see the price holding around the moving averages. Not going too much
+[02:47] higher or lower than where the moving averages were. It's even better if say the S&P 500,
+[02:53] which is an indication of the general market, is falling a lot and the stock you're looking at
+[02:58] is still holding the moving average. As that's showing immense signs of strength as it's still
+[03:03] holding even though the market is falling. Just a little tip. So what you want to do
+[03:07] is mark the consolidation period, again make sure this move lasts between 2 weeks and 2 months.
+[03:13] That is step 2, complete. Step 3 is when we start getting into the real interesting stuff
+[03:18] where the strategy starts to take place. But first, let me show you a site called
+[03:23] hankertrade. Ever heard of it? They are a forex and crypto broker that have extremely
+[03:27] low spreads and low commissions. Some of the best on the market, which who doesn't like saving
+[03:32] money on commissions. They also have an extremely friendly support team who will answer
+[03:36] any type of question you have. And the best part, they are running a special promo where if you sign
+[03:42] up with the link in my description, they will match whatever you first deposit. So if you put
+[03:47] in $100, they will match that and give you $100. That sounds like a deal. Sign up with my link
+[03:53] and make sure you use that special promo. It's free money. Okay, back to step 3. Now what Christian
+[03:58] was looking for was a breakout of this consolidation period. He wanted to see a candle break the
+[04:03] resistance of this zone. Now a lot of traders would say wait for a break, then a retest, then enter as
+[04:09] soon as price comes back down to the resistance. But Christian said he liked taking a different
+[04:14] approach, which brings me to step 4. Christian would go to a higher time frame like the daily.
+[04:19] He would then enter as soon as the candle broke the resistance. Once that happened,
+[04:24] he would now be entered into the trade. He would then proceed to set his stop
+[04:28] loss right below the low of the daily candle that broke the resistance. But for his take profit,
+[04:34] he did something that I've never seen before. Unlike the usual route of setting your take
+[04:39] profit at a 2 to 1 risk to reward ratio or setting your take profit at a certain percentage,
+[04:44] Christian set his take profit based off the amount of time that has passed. He said specifically he
+[04:49] would sell a third of his position after 3 to 5 days. So since we're on the daily time frame,
+[04:55] we just wait for 3 to 5 candles to appear. Once they do, we can now sell a third of her
+[05:00] position for guaranteed profit. But what happens next is where the real profits start coming into
+[05:05] play. Which brings me to step 5, the trailing stop loss. Now remember when I said this earlier,
+[05:16] now Christian added these moving averages for a couple of reasons. Well the second reason why
+[05:21] Christian uses moving averages was for a trailing stop loss. Let me explain. So in this current
+[05:26] trade, we sold a third of her position after the close of this fifth candle. What he would do next
+[05:31] is raise his stop loss to the entry. This way if the trade ends up going down, we still made our
+[05:37] money on the trade and we can move on to the next one. But then he would also allow the moving
+[05:42] average to act as a trailing stop loss so he would still get the benefit if there was a
+[05:46] humongous move. You see, one of the main reasons why this strategy works so good is because it's
+[05:52] very good at catching monster moves. When doing my testing with this strategy, I saw that it wasn't
+[05:57] odd to see this specific strategy catch 100, 200, 300% move. Which catching these moves is where
+[06:04] the strategy really shines. So he would move his stop loss to break even, then he would only sell
+[06:10] the rest of his position once price broke the 20 day moving average. It's also very important to
+[06:16] note, the body of the candle must break the moving average. If a wick like this breaks the
+[06:20] moving average, we do not sell the position. We only sell once the body of the candle like this
+[06:27] has broke the moving average. So going back to the trade, we let price ride the huge amounts of
+[06:32] momentum and wait for it to break the 20 EMA. After a couple of weeks, it finally breaks the
+[06:38] moving average, which we then exit the trade completely resulting in an astonishing 438% move.
+[06:45] Now I'm going to be honest, when testing this strategy with hundreds of trades, I found it
+[06:49] actually lost more than it won. But since the stop loss is so low and the profits are so
+[06:55] ginormous, it actually made way more profit than it lost. For example, if we have 7 losing trades
+[07:02] and just 3 winning trades, that's a win rate of 30%. Pretty shitty, right? But if those losing
+[07:08] trades are only 1% and the winning trades are around 20% each, that means you're still
+[07:14] profiting 53%. So he actually said this himself. His trading journal at times is mostly a sea of
+[07:21] red, but then he gets a big winner saying, yeah, you could be wrong 8 out of 10 times with this
+[07:27] strategy, but it still makes huge amounts of money in the end. Next, we'll be looking at
+[07:31] Takashi Korogawa, who made 153 million with his trading strategy. And I gotta say, that
+[07:37] strategy is absolutely mind blowing. Go check that out. Thanks for watching and I'll see you guys
+[07:42] next time.

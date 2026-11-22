@@ -1,0 +1,78 @@
+# How I Avoid False Breakouts New Technique
+# duration 6.5 min
+
+[00:00] Has this ever happened to you? You get this very classic chart set up where price made a high,
+[00:04] retracted back down, and came back to test that high again. You watch closely as this candle slowly
+[00:11] starts to come to this resistance point. Tons of volume starts coming in and more and more buyers
+[00:16] are starting to enter. The candle is getting bigger and bigger. You wait eagerly to enter as
+[00:22] once price breaks this high, you expect the price to skyrocket and make tons of money.
+[00:27] And then suddenly it happens. You quickly rush to your broker and buy as many shares as possible.
+[00:34] You are ready to sit back and watch the gains come into your account. Oh wait, what's happening?
+[00:39] The price. It's starting to slow down. What? Sellers are starting to enter. Oh no,
+[00:43] it's starting to reverse. What? It's crashing. And it turns out you entered into a false breakout
+[00:49] and lost all your money. Well, what if I told you this is one of the most common ways traders
+[00:55] lose money? If only there was a way to avoid these false breakouts completely and make sure
+[01:00] this never happens to you again. Well, actually there is. What if I told you I found a brand new
+[01:05] technique to make sure this never happens to you ever again and you can actually capitalize on
+[01:10] moves just like this one and know they are coming before they even happen. That would be
+[01:15] pretty cool, right? Well, to understand why this move happened, we first have to understand
+[01:20] what caused it. And the answer is liquidity. You see, the markets are ran based off liquidity.
+[01:26] In other words, liquidity is basically fuel for the market to move. Without liquidity,
+[01:31] the market wouldn't move. So let me paint you a picture. If you were in a long trade in this
+[01:35] specific example, where would you set your stop loss? Well, most traders are going to set their
+[01:40] stop loss right below this low, probably, as if price goes below this low, you'd expect the
+[01:45] price action to turn bearish and continue to head downward. And the funny thing is a majority of the
+[01:51] market has the exact same style of thinking. So what ends up happening is a lot of stop loss
+[01:57] orders are going to be set in this area. So price is naturally going to want to head towards it.
+[02:03] And once price breaks this low, all hell breaks loose and it's going to trigger all these
+[02:08] stop losses. But the big hedge funds and private equity firms know this and they use all these
+[02:13] stop losses as liquidity to enter big positions. So oftentimes price will do this break, the big
+[02:20] companies will enter their positions and the price will end up reversing, resulting in a false
+[02:25] breakout. Or in other words, creating liquidity. The market is ran by liquidity. Once you realize
+[02:30] this, it will change the way you trade forever. So how can we make a strategy based off of this
+[02:36] information to make sure we can capitalize on moves just like this one? Well, that's why you
+[02:41] click this video, right? It's actually pretty simple. So this is a pretty common chart set up.
+[02:46] You'll have equal highs right here and equal lows right here. Now most new traders will call these
+[02:51] points support or resistance, but actually these points are liquidity. And this is where the
+[02:57] strategy actually starts to take place. But before we get into the actual strategy,
+[03:02] we first have to understand another core concept, which is fair value gap. A fair value gap is
+[03:07] simply when price moves up or down an insane amount, creating an imbalance in the market.
+[03:13] You can mark this area by simply marking the wick before the big candle to the wick
+[03:18] after the big candle. Then we can see an area where price hasn't touched. This candle moved
+[03:23] up so quickly that it didn't give sellers the chance to correct this move, creating an
+[03:28] imbalance in the market. So naturally price will want to come back to this area to test again.
+[03:34] Remember this because it's important to the strategy. So going back to the example before,
+[03:39] oftentimes if you go on a higher timeframe, like the one hour or daily, there will usually be a
+[03:44] bullish fair value gap right below this liquidity somewhere right here. And there will also be a
+[03:51] bearish fair value gap above these highs somewhere right here. So going back to the point I made
+[03:56] earlier, price will naturally want to come down to this point to test this fair value gap. So
+[04:02] we now have that information we can work around. Once it hits this fair value gap, it will want to
+[04:08] repeat the process. Well, you may ask, where's the new liquidity? The liquidity is right here
+[04:13] at these equal highs. So price will naturally want to come take out this liquidity now. And while
+[04:19] doing that price will usually move up so fast that it'll leave another fair value gap. Then
+[04:24] we'll naturally want to reverse back down to this new fair value gap. Once price gets here,
+[04:30] it'll naturally want to take out more liquidity. And where else to do that other than the highs
+[04:35] and made in the beginning. Right about now, you should be getting that light bulb in your head.
+[04:39] Price will naturally want to take out these highs creating liquidity and then hit that bearish
+[04:43] fair value gap. It will eventually hit this bearish fair value gap and then repeat the whole
+[04:48] entire process to the downside. I actually shared a trade exactly like this with my private
+[04:54] discord group. The private discord is basically where me and a bunch of other professional
+[04:59] analysts share all of our trades in real time, both entries and exit. We even keep track of all
+[05:05] the trades we place and share the monthly results every month so you can see how good the analysts
+[05:10] are doing. It's also a great place to talk to other traders and ask questions about your own
+[05:14] trading. And not to mention, people are absolutely loving the signal. If you want to become a
+[05:19] better trader and want to see exactly what I'm trading at all times, join the discord. I'll leave
+[05:25] a link in the description. But here's the thing, the chart doesn't even necessarily need to look
+[05:29] exactly like this. For example, here we have this chart. We have a high right here and a low right
+[05:34] here. Both are liquidity. Then on a higher time frame, we have a fair value gap right here.
+[05:39] Price takes out this liquidity which gives it fuel to head downwards. While it comes down,
+[05:44] it leaves a small fair value gap. Price comes back up to it, continues to fall. Now price
+[05:48] breaks this liquidity and we know it has an end goal of trying to get to this fair value gap
+[05:54] on a higher time frame. While doing this, it left a huge fair value gap to the downside.
+[05:58] Price comes back to this fair value gap to test it then reverses back down. So now we have two
+[06:04] points of liquidity left and the market will continue to do this forever. One thing you
+[06:08] should take from this video is price will always look for two things, liquidity and imbalances.
+[06:14] The best moves occur after liquidity has been swept. If you want price to go higher,
+[06:19] you actually need price to go lower first. If you want price to go lower,
+[06:23] you want price to go higher first. Once you understand this concept, your trading will change
+[06:27] forever.

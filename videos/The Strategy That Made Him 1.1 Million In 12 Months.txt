@@ -1,0 +1,152 @@
+# The Strategy That Made Him 1.1 Million In 12 Months
+# duration 8.5 min
+
+[00:00] This is Larry Williams, a professional trader who turned $10,000 into $1.1 million in just 12 months of trading.
+[00:09] Which, if you do the math, that is 11,300% in 12 months.
+[00:14] God damn!
+[00:16] Now, if you're like me, you're thinking, how did he do it?
+[00:19] Well, I decided to look for the answer of that specific question,
+[00:23] scavenging the internet for the strategy he used to get those massive gains.
+[00:28] And oh boy, did I find something.
+[00:30] I found the exact trading strategy he used to make those gains.
+[00:34] And I gotta say, Larry's an absolute G for making this because it works insanely well.
+[00:39] And I'm gonna share it with you guys.
+[00:41] Let's get straight to it.
+[00:42] So the strategy he used to make these gains is called the LW Volatility Breakout Strategy.
+[00:48] LW for Larry Williams.
+[00:50] Makes sense.
+[00:51] So this specific strategy basically forms around one specific indicator.
+[00:55] And that indicator is the Dungeon Channels indicator.
+[01:01] To add it to your chart, go to the Indicators tab and type in Dungeon Channels.
+[01:06] Click this one right here.
+[01:08] Now, the Dungeon indicator by itself is pretty nice.
+[01:11] But in order for it to work just how we want it, we gotta change the setting.
+[01:15] Go to the settings of the indicator and change this link to 96.
+[01:19] Then I'm also gonna go to the Styles tab and change the colors of the lines to red
+[01:24] so they're easier to see.
+[01:25] Also, something very important.
+[01:27] All of these settings I'm about to tell you are for specifically the 5 minute time frame.
+[01:32] As that's the time frame Larry used for this specific strategy.
+[01:36] If you want to use a different time frame, please do your own testing with different indicator values.
+[01:40] So this is what the Dungeon indicator looks like by itself.
+[01:43] There are gonna be three lines.
+[01:45] The middle line, which basically acts as a mean reversion point for the market.
+[01:49] Which means the price will always be naturally attracted to this line.
+[01:53] Almost kinda like a mag.
+[01:55] You can also use it to tell the momentum of the chart.
+[01:57] So if price is above the line, it's bullish.
+[02:00] If price is below the line, it's bearish.
+[02:02] Next is the upper and lower band.
+[02:04] These bands can act as both support and resistances.
+[02:08] And often times price will hit these and reject.
+[02:11] But we can also use them as breakout points.
+[02:14] As if price breaks this upper band, often times price will continue to head upwards.
+[02:19] Which is exactly how Larry used it.
+[02:22] That's a little foreshadowing.
+[02:23] But there is a small problem with this strategy.
+[02:26] Actually, it's a pretty big problem.
+[02:28] Let me explain.
+[02:29] You see, so normally how you use this indicator is once price breaks this upper band,
+[02:34] you enter along, say your stop loss right below this middle line,
+[02:37] and say your take profit to something like a 2 to 1 risk to reward ratio.
+[02:41] And you get a winning trade.
+[02:43] But if the market is consolidating like this and moving sideways,
+[02:47] this is when we start seeing problems with this strategy.
+[02:50] Because when the market is consolidating,
+[02:53] this upper and lower band are going to be very, very close together like they are here.
+[02:58] Which means they are a lot more likely to break even from a small tiny incy move
+[03:04] that doesn't have a lot of momentum behind it.
+[03:06] Which in the end would give you a false signal and you would lose that on the trade.
+[03:12] So we need to find a way to stop this from happening.
+[03:15] So we only enter in high quality trades that have a lot of momentum behind them.
+[03:20] In order to do that, we need to add two more confirmations.
+[03:23] But before that, have you tried?
+[03:29] Pinkertrade is one of my favorite brokers of all time because of these reasons.
+[03:33] Some of the absolute lowest fees on the market, their spreads go as low as 0.0 pips.
+[03:37] And if you're an absolute maniac, you can use up to 500X leverage with them.
+[03:42] 500X.
+[03:43] They also have negative balance protection in case, you know, you blow up your account.
+[03:47] I'm talking to you 500X leverage people.
+[03:49] And to put the cherry on top, they have 100% deposit bonus.
+[03:53] So whatever you initially deposit, they will match up to 25 grand.
+[03:56] Plus, if you click the link in my description, it not only gives you all those benefits,
+[04:00] but it also helps me out.
+[04:02] So click it.
+[04:03] Where was I?
+[04:04] We need to add two more confirmation indicators to get higher probability trade.
+[04:08] So the first confirmation indicator we're going to be adding is the LWTI
+[04:13] or the Larry Williams large trade index.
+[04:15] Once you have it added, go to the settings of the indicator
+[04:18] and change the period to 25.
+[04:20] The higher this number is, the more long-term trends it'll look for.
+[04:24] If you're looking for confirmation for shorter-term trends, a smaller number is better.
+[04:29] I found 25 works the best at a five-minute time frame.
+[04:32] Then you're going to want to change the smoothing period to 20.
+[04:35] Then for the final indicator, add a simple volume indicator.
+[04:41] I know, I know, pretty boring.
+[04:43] But this will help us a ton with avoiding false signals.
+[04:46] Go to the settings of the volume indicator and change the MA length to 30.
+[04:50] Then go to the styles tab and enable the volume moving average and change the color to white.
+[04:55] This volume indicator will help us identify when the market actually has momentum behind it
+[05:01] and not just a small move.
+[05:02] The strategy itself is pretty simple and I'm going to teach you just how to do it.
+[05:07] Then at the end, I'll give you a secret trick to make it perform even better.
+[05:12] First, again, make sure you're on the five-minute time frame.
+[05:14] For a long trade, you want to do this.
+[05:16] First, you want price to come up and touch this upper red line.
+[05:20] Once that happens, the next step is you want the LWTI indicator to be green.
+[05:25] If it is red, you would not enter into the trade.
+[05:29] Then finally, you want the volume bars to be above the white line and you also want them to be green.
+[05:34] If they aren't above the white line or not green, you would not enter into the trade.
+[05:39] This is going to be showing the market is not consolidating and there's enough volume to enter the trade.
+[05:44] All three of these criteria need to be met at the exact same time in order for you to enter the trade.
+[05:50] So, you would enter here.
+[05:51] Now, the stop loss kind of depends on the setup.
+[05:54] Usually, you would set your stop loss right below the middle orange line,
+[05:58] but there are some scenarios where you would not do that.
+[06:01] For instance, when the upper band and the orange line have a huge gap like this,
+[06:06] where if you did set your stop loss here, the stop loss would be huge.
+[06:10] If this is the case, you would just set your stop loss at the recent swing low like this,
+[06:15] but for the most part, you'll be setting it right below the middle line.
+[06:18] Once you have your stop loss, set your take profit at a 2 to 1 risk to reward ratio
+[06:23] and just like that, you have a profitable trade.
+[06:26] Let's do a short example and then I'll give you the secret trick to make the strategy even better.
+[06:31] First, you want price to hit the lower band.
+[06:33] Check the LWTI indicator and make sure it's red.
+[06:36] Then finally, you want the volume again to be above the white line,
+[06:40] but this time, you want the bars to be red.
+[06:43] Enter here, set your stop loss right above the middle orange line
+[06:46] and set your take profit at a 2 to 1 risk to reward ratio
+[06:50] and just like that, you have another winning trick.
+[06:52] Now, it's time to go over the secret trick.
+[06:56] Another small problem I found with the strategy
+[06:59] is when it's near a major support or resistance.
+[07:02] For example, here all of the requirements were met.
+[07:05] Price touched the upper band, the LWTI indicator is green
+[07:08] and the volume is above the line and also green.
+[07:11] So we entered our trade like normal and set our take profit and stop loss.
+[07:15] But if you look here, it was actually a losing trade.
+[07:18] If we take a closer look and zoom out,
+[07:20] you can see again all of our criteria was met,
+[07:23] but it was met right at a clear strong resistance level.
+[07:27] So yeah, we got all of our signals,
+[07:29] but since this was such a strong level, price bounced here.
+[07:33] So in order to fix this, you would go on a higher timeframe like the one hour.
+[07:37] Then you would set all your major support and resistance levels.
+[07:40] Once you have that done, do not enter trades close to those major levels.
+[07:45] So in the trade I was talking about before,
+[07:47] so sure our criteria was met,
+[07:49] but since it was close to this resistance level,
+[07:51] we would have skipped this trade.
+[07:52] Actually, what I found works really well
+[07:55] is if price is currently breaking a resistance level,
+[07:58] then all the indicator requirements were met.
+[08:00] This would be a great time to enter
+[08:03] as there's a ton of confluence and bullish momentum in this trade.
+[08:07] So yeah, if you pair the strategy with basic support and resistances
+[08:11] or even supply and demand, it works absolutely great.
+[08:15] If you guys want to learn how to draw the perfect supply and demand zones
+[08:18] for this strategy, watch this video
+[08:21] because I basically tell you specifically
+[08:23] on how to draw the best zones possible.
+[08:26] Thanks for watching and I'll see you guys next time.

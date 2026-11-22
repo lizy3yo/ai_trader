@@ -1,0 +1,794 @@
+[r24] EURUSD done (94447 rows)
+C:\Users\User\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\numpy\lib\_nanfunctions_impl.py:1214: RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+C:\Users\User\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\numpy\lib\_nanfunctions_impl.py:1214: RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+C:\Users\User\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\numpy\lib\_nanfunctions_impl.py:1214: RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+C:\Users\User\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\numpy\lib\_nanfunctions_impl.py:1214: RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+C:\Users\User\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\numpy\lib\_nanfunctions_impl.py:1214: RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+C:\Users\User\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\numpy\lib\_nanfunctions_impl.py:1214: RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+C:\Users\User\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\numpy\lib\_nanfunctions_impl.py:1214: RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+C:\Users\User\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\numpy\lib\_nanfunctions_impl.py:1214: RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+C:\Users\User\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\numpy\lib\_nanfunctions_impl.py:1214: RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+C:\Users\User\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\numpy\lib\_nanfunctions_impl.py:1214: RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+C:\Users\User\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\numpy\lib\_nanfunctions_impl.py:1214: RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+C:\Users\User\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\numpy\lib\_nanfunctions_impl.py:1214: RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+C:\Users\User\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\numpy\lib\_nanfunctions_impl.py:1214: RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+C:\Users\User\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\numpy\lib\_nanfunctions_impl.py:1214: RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+C:\Users\User\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\numpy\lib\_nanfunctions_impl.py:1214: RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+C:\Users\User\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\numpy\lib\_nanfunctions_impl.py:1214: RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+C:\Users\User\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\numpy\lib\_nanfunctions_impl.py:1214: RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+C:\Users\User\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\numpy\lib\_nanfunctions_impl.py:1214: RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+C:\Users\User\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\numpy\lib\_nanfunctions_impl.py:1214: RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+C:\Users\User\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\numpy\lib\_nanfunctions_impl.py:1214: RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+C:\Users\User\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\numpy\lib\_nanfunctions_impl.py:1214: RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+C:\Users\User\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\numpy\lib\_nanfunctions_impl.py:1214: RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+C:\Users\User\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\numpy\lib\_nanfunctions_impl.py:1214: RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+C:\Users\User\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\numpy\lib\_nanfunctions_impl.py:1214: RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+ROUND 24 - Trading Lab videos, exact rules (A = video exits, B = usual exits: 1.5 ATR stop, 2R, EMA200 direction).
+Real spread + swap, stop-first, exits at the next open after a close signal.
+
+== 01 CHART-DOES-THIS (3 shrinking drops + RSI div + EMA50/pivot/level break)  [M15]
+   A video exits:    83 trades  win  23%  avg -0.120R  t  -1.2  total     -9.9R  | 1st half -0.018 2nd half -0.219 | markets + 0/1
+   B usual exits:    57 trades  win  21%  avg -0.370R  t  -2.3  total    -21.1R  | 1st half -0.251 2nd half -0.485 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.131R | median spread 0.11R | median bars held 18 | 2022-11 -> 2026-10
+   best market (A): EURUSD -0.120R on 83; worst: EURUSD -0.120R
+
+== 01 CHART-DOES-THIS (3 shrinking drops + RSI div + EMA50/pivot/level break)  [H1]
+   A video exits:   130 trades  win  29%  avg -0.066R  t  -1.2  total     -8.6R  | 1st half -0.140 2nd half +0.008 | markets + 0/1
+   B usual exits:    58 trades  win  22%  avg -0.353R  t  -2.1  total    -20.5R  | 1st half -0.276 2nd half -0.429 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.058R | median spread 0.04R | median bars held 18 | 2010-10 -> 2026-10
+   best market (A): EURUSD -0.066R on 130; worst: EURUSD -0.066R
+
+== 01 CHART-DOES-THIS (3 shrinking drops + RSI div + EMA50/pivot/level break)  [H4]
+   A video exits:    75 trades  win  23%  avg -0.034R  t  -0.5  total     -2.6R  | 1st half -0.037 2nd half -0.031 | markets + 0/1
+   B usual exits:    28 trades  win  32%  avg -0.048R  t  -0.2  total     -1.3R  | 1st half -0.154 2nd half +0.058 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.049R | median spread 0.02R | median bars held 9 | 1999-03 -> 2026-05
+   best market (A): EURUSD -0.034R on 75; worst: EURUSD -0.034R
+
+== 01 CHART-DOES-THIS (3 shrinking drops + RSI div + EMA50/pivot/level break)  [D1]
+   A video exits:     9 trades  win  11%  avg -0.194R  t  -3.3  total     -1.7R  | 1st half -0.298 2nd half -0.111 | markets + 0/1
+   B usual exits:     3 trades  win   0%  avg -1.095R  t -21.2  total     -3.3R  | 1st half -1.041 2nd half -1.121 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.019R | median spread 0.01R | median bars held 4 | 2001-03 -> 2026-01
+
+== 05a DEMA200 + SUPERTREND(12,3), exit on flip  [M15]
+   A video exits:  1953 trades  win  30%  avg -0.164R  t  -5.9  total   -320.0R  | 1st half -0.157 2nd half -0.171 | markets + 0/1
+   B usual exits:  1302 trades  win  23%  avg -0.307R  t  -8.7  total   -399.4R  | 1st half -0.315 2nd half -0.299 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.150R | median spread 0.12R | median bars held 24 | 2022-11 -> 2026-11
+   best market (A): EURUSD -0.164R on 1953; worst: EURUSD -0.164R
+
+== 05a DEMA200 + SUPERTREND(12,3), exit on flip  [H1]
+   A video exits:  1836 trades  win  33%  avg -0.058R  t  -1.9  total   -106.0R  | 1st half -0.079 2nd half -0.037 | markets + 0/1
+   B usual exits:  1232 trades  win  30%  avg -0.121R  t  -3.1  total   -149.3R  | 1st half -0.064 2nd half -0.179 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.058R | median spread 0.05R | median bars held 26 | 2010-10 -> 2026-11
+   best market (A): EURUSD -0.058R on 1836; worst: EURUSD -0.058R
+
+== 05a DEMA200 + SUPERTREND(12,3), exit on flip  [H4]
+   A video exits:   772 trades  win  34%  avg -0.044R  t  -1.0  total    -34.1R  | 1st half +0.056 2nd half -0.145 | markets + 0/1
+   B usual exits:   512 trades  win  35%  avg +0.040R  t  +0.6  total    +20.4R  | 1st half +0.086 2nd half -0.007 | markets + 1/1
+   coin (random side, same entry/stop/exit bar): -0.055R | median spread 0.02R | median bars held 29 | 1999-04 -> 2026-11
+   best market (A): EURUSD -0.044R on 772; worst: EURUSD -0.044R
+
+== 05b DEMA200 + SUPERTREND + Fib-Bollinger exit  [M15]
+   A video exits:  2039 trades  win  32%  avg -0.143R  t  -5.5  total   -290.7R  | 1st half -0.157 2nd half -0.128 | markets + 0/1
+   B usual exits:  1348 trades  win  23%  avg -0.308R  t  -8.9  total   -415.4R  | 1st half -0.316 2nd half -0.300 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.142R | median spread 0.12R | median bars held 20 | 2022-11 -> 2026-11
+   best market (A): EURUSD -0.143R on 2039; worst: EURUSD -0.143R
+
+== 05b DEMA200 + SUPERTREND + Fib-Bollinger exit  [H1]
+   A video exits:  1903 trades  win  34%  avg -0.066R  t  -2.4  total   -125.1R  | 1st half -0.087 2nd half -0.044 | markets + 0/1
+   B usual exits:  1261 trades  win  30%  avg -0.120R  t  -3.1  total   -151.8R  | 1st half -0.066 2nd half -0.175 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.059R | median spread 0.05R | median bars held 24 | 2010-10 -> 2026-11
+   best market (A): EURUSD -0.066R on 1903; worst: EURUSD -0.066R
+
+== 05b DEMA200 + SUPERTREND + Fib-Bollinger exit  [H4]
+   A video exits:   786 trades  win  34%  avg -0.067R  t  -1.7  total    -52.8R  | 1st half -0.005 2nd half -0.130 | markets + 0/1
+   B usual exits:   514 trades  win  35%  avg +0.042R  t  +0.7  total    +21.4R  | 1st half +0.105 2nd half -0.022 | markets + 1/1
+   coin (random side, same entry/stop/exit bar): -0.058R | median spread 0.02R | median bars held 25 | 1999-04 -> 2026-11
+   best market (A): EURUSD -0.067R on 786; worst: EURUSD -0.067R
+
+== 06 RSI SCALP (Chandelier 1/2.3 + RSI25>SMA150 + EMA200, 4 targets)  [M5]
+   A video exits:   554 trades  win  24%  avg -0.420R  t  -9.6  total   -232.7R  | 1st half -0.309 2nd half -0.531 | markets + 0/1
+   B usual exits:   554 trades  win  16%  avg -0.518R  t -11.0  total   -287.2R  | 1st half -0.447 2nd half -0.590 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.375R | median spread 0.28R | median bars held 17 | 2023-04 -> 2024-08
+   best market (A): EURUSD -0.420R on 554; worst: EURUSD -0.420R
+
+== 06 RSI SCALP (Chandelier 1/2.3 + RSI25>SMA150 + EMA200, 4 targets)  [M15]
+   A video exits:   579 trades  win  30%  avg -0.230R  t  -4.7  total   -133.4R  | 1st half -0.220 2nd half -0.241 | markets + 0/1
+   B usual exits:   579 trades  win  21%  avg -0.399R  t  -7.8  total   -230.8R  | 1st half -0.444 2nd half -0.353 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.189R | median spread 0.15R | median bars held 22 | 2022-11 -> 2026-10
+   best market (A): EURUSD -0.230R on 579; worst: EURUSD -0.230R
+
+== 06 RSI SCALP (Chandelier 1/2.3 + RSI25>SMA150 + EMA200, 4 targets)  [H1]
+   A video exits:   629 trades  win  39%  avg -0.051R  t  -1.1  total    -32.0R  | 1st half -0.042 2nd half -0.060 | markets + 0/1
+   B usual exits:   629 trades  win  31%  avg -0.069R  t  -1.2  total    -43.6R  | 1st half +0.014 2nd half -0.153 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.093R | median spread 0.06R | median bars held 27 | 2010-10 -> 2026-10
+   best market (A): EURUSD -0.051R on 629; worst: EURUSD -0.051R
+
+== 07a SUPERTREND(10,3) base  [M15]
+   A video exits:  1517 trades  win  31%  avg -0.160R  t  -5.8  total   -243.4R  | 1st half -0.154 2nd half -0.166 | markets + 0/1
+   B usual exits:  1052 trades  win  22%  avg -0.340R  t  -8.8  total   -357.7R  | 1st half -0.339 2nd half -0.341 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.144R | median spread 0.11R | median bars held 27 | 2022-10 -> 2026-11
+   best market (A): EURUSD -0.160R on 1517; worst: EURUSD -0.160R
+
+== 07a SUPERTREND(10,3) base  [H1]
+   A video exits:  1424 trades  win  35%  avg -0.029R  t  -0.9  total    -41.3R  | 1st half +0.018 2nd half -0.076 | markets + 0/1
+   B usual exits:   943 trades  win  31%  avg -0.094R  t  -2.1  total    -88.6R  | 1st half +0.024 2nd half -0.212 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.044R | median spread 0.05R | median bars held 27 | 2010-09 -> 2026-11
+   best market (A): EURUSD -0.029R on 1424; worst: EURUSD -0.029R
+
+== 07a SUPERTREND(10,3) base  [H4]
+   A video exits:   626 trades  win  35%  avg -0.036R  t  -0.8  total    -22.8R  | 1st half -0.019 2nd half -0.054 | markets + 0/1
+   B usual exits:   415 trades  win  34%  avg +0.011R  t  +0.2  total     +4.5R  | 1st half +0.160 2nd half -0.138 | markets + 1/1
+   coin (random side, same entry/stop/exit bar): -0.034R | median spread 0.02R | median bars held 29 | 1999-01 -> 2026-11
+   best market (A): EURUSD -0.036R on 626; worst: EURUSD -0.036R
+
+== 07a SUPERTREND(10,3) base  [D1]
+   A video exits:    95 trades  win  35%  avg -0.049R  t  -0.5  total     -4.6R  | 1st half +0.050 2nd half -0.146 | markets + 0/1
+   B usual exits:    59 trades  win  36%  avg -0.011R  t  -0.1  total     -0.6R  | 1st half +0.093 2nd half -0.111 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.038R | median spread 0.01R | median bars held 32 | 1999-07 -> 2026-08
+   best market (A): EURUSD -0.049R on 95; worst: EURUSD -0.049R
+
+== 07b SUPERTREND + Donchian ribbon filter  [M15]
+   A video exits:  1104 trades  win  33%  avg -0.139R  t  -4.1  total   -153.1R  | 1st half -0.164 2nd half -0.113 | markets + 0/1
+   B usual exits:   765 trades  win  22%  avg -0.362R  t  -8.1  total   -276.9R  | 1st half -0.378 2nd half -0.346 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.145R | median spread 0.11R | median bars held 28 | 2022-10 -> 2026-11
+   best market (A): EURUSD -0.139R on 1104; worst: EURUSD -0.139R
+
+== 07b SUPERTREND + Donchian ribbon filter  [H1]
+   A video exits:  1086 trades  win  35%  avg -0.031R  t  -0.9  total    -33.8R  | 1st half -0.011 2nd half -0.052 | markets + 0/1
+   B usual exits:   712 trades  win  32%  avg -0.046R  t  -0.9  total    -32.6R  | 1st half +0.078 2nd half -0.170 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.048R | median spread 0.05R | median bars held 28 | 2010-09 -> 2026-11
+   best market (A): EURUSD -0.031R on 1086; worst: EURUSD -0.031R
+
+== 07b SUPERTREND + Donchian ribbon filter  [H4]
+   A video exits:   465 trades  win  33%  avg -0.081R  t  -1.6  total    -37.9R  | 1st half -0.032 2nd half -0.131 | markets + 0/1
+   B usual exits:   283 trades  win  33%  avg -0.040R  t  -0.5  total    -11.3R  | 1st half +0.067 2nd half -0.146 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.036R | median spread 0.02R | median bars held 28 | 1999-01 -> 2026-11
+   best market (A): EURUSD -0.081R on 465; worst: EURUSD -0.081R
+
+== 07b SUPERTREND + Donchian ribbon filter  [D1]
+   A video exits:    66 trades  win  36%  avg +0.058R  t  +0.5  total     +3.8R  | 1st half +0.152 2nd half -0.037 | markets + 1/1
+   B usual exits:    33 trades  win  33%  avg -0.037R  t  -0.2  total     -1.2R  | 1st half +0.097 2nd half -0.164 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.045R | median spread 0.01R | median bars held 35 | 1999-07 -> 2026-09
+   best market (A): EURUSD +0.058R on 66; worst: EURUSD +0.058R
+
+== 07c SUPERTREND + all-green (FMUS-style) filter  [M15]
+   A video exits:   638 trades  win  32%  avg -0.152R  t  -3.4  total    -97.3R  | 1st half -0.154 2nd half -0.151 | markets + 0/1
+   B usual exits:   632 trades  win  22%  avg -0.341R  t  -6.8  total   -215.5R  | 1st half -0.334 2nd half -0.348 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.132R | median spread 0.11R | median bars held 26 | 2022-11 -> 2026-11
+   best market (A): EURUSD -0.152R on 638; worst: EURUSD -0.152R
+
+== 07c SUPERTREND + all-green (FMUS-style) filter  [H1]
+   A video exits:   612 trades  win  35%  avg -0.072R  t  -1.6  total    -44.1R  | 1st half -0.033 2nd half -0.111 | markets + 0/1
+   B usual exits:   602 trades  win  30%  avg -0.116R  t  -2.1  total    -69.9R  | 1st half -0.033 2nd half -0.199 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.049R | median spread 0.05R | median bars held 27 | 2010-10 -> 2026-11
+   best market (A): EURUSD -0.072R on 612; worst: EURUSD -0.072R
+
+== 07c SUPERTREND + all-green (FMUS-style) filter  [H4]
+   A video exits:   274 trades  win  39%  avg +0.102R  t  +1.3  total    +28.0R  | 1st half +0.166 2nd half +0.039 | markets + 1/1
+   B usual exits:   268 trades  win  33%  avg -0.016R  t  -0.2  total     -4.2R  | 1st half +0.063 2nd half -0.095 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.019R | median spread 0.02R | median bars held 31 | 1999-03 -> 2026-10
+   best market (A): EURUSD +0.102R on 274; worst: EURUSD +0.102R
+
+== 07c SUPERTREND + all-green (FMUS-style) filter  [D1]
+   A video exits:    50 trades  win  48%  avg +0.276R  t  +1.7  total    +13.8R  | 1st half +0.476 2nd half +0.076 | markets + 1/1
+   B usual exits:    50 trades  win  38%  avg +0.092R  t  +0.4  total     +4.6R  | 1st half +0.387 2nd half -0.204 | markets + 1/1
+   coin (random side, same entry/stop/exit bar): +0.014R | median spread 0.01R | median bars held 48 | 2000-01 -> 2026-06
+   best market (A): EURUSD +0.276R on 50; worst: EURUSD +0.276R
+
+== 07d EMA50/200 cross base  [H1]
+   A video exits:   527 trades  win  11%  avg +0.006R  t  +0.0  total     +3.4R  | 1st half +0.311 2nd half -0.297 | markets + 1/1
+   B usual exits:   527 trades  win  32%  avg -0.051R  t  -0.8  total    -27.1R  | 1st half +0.074 2nd half -0.176 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.073R | median spread 0.10R | median bars held 13 | 2010-10 -> 2026-11
+   best market (A): EURUSD +0.006R on 527; worst: EURUSD +0.006R
+
+== 07d EMA50/200 cross base  [H4]
+   A video exits:   213 trades  win   9%  avg -0.220R  t  -1.1  total    -46.9R  | 1st half +0.017 2nd half -0.455 | markets + 0/1
+   B usual exits:   213 trades  win  31%  avg -0.104R  t  -1.1  total    -22.2R  | 1st half -0.114 2nd half -0.095 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.186R | median spread 0.06R | median bars held 11 | 1999-07 -> 2026-08
+   best market (A): EURUSD -0.220R on 213; worst: EURUSD -0.220R
+
+== 07d EMA50/200 cross base  [D1]
+   A video exits:    31 trades  win  16%  avg +1.073R  t  +0.9  total    +33.3R  | 1st half -0.487 2nd half +2.535 | markets + 1/1
+   B usual exits:    31 trades  win  32%  avg -0.054R  t  -0.2  total     -1.7R  | 1st half -0.038 2nd half -0.070 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): +0.437R | median spread 0.02R | median bars held 12 | 2001-01 -> 2025-04
+   best market (A): EURUSD +1.073R on 31; worst: EURUSD +1.073R
+
+== 07e EMA50/200 cross + Donchian ribbon filter  [H1]
+   A video exits:   472 trades  win  11%  avg +0.054R  t  +0.3  total    +25.3R  | 1st half +0.330 2nd half -0.223 | markets + 1/1
+   B usual exits:   472 trades  win  32%  avg -0.067R  t  -1.0  total    -31.6R  | 1st half +0.045 2nd half -0.179 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.039R | median spread 0.10R | median bars held 13 | 2010-10 -> 2026-11
+   best market (A): EURUSD +0.054R on 472; worst: EURUSD +0.054R
+
+== 07e EMA50/200 cross + Donchian ribbon filter  [H4]
+   A video exits:   184 trades  win  10%  avg -0.156R  t  -0.7  total    -28.7R  | 1st half +0.180 2nd half -0.491 | markets + 0/1
+   B usual exits:   184 trades  win  30%  avg -0.124R  t  -1.2  total    -22.8R  | 1st half -0.042 2nd half -0.206 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.139R | median spread 0.06R | median bars held 12 | 1999-07 -> 2026-08
+   best market (A): EURUSD -0.156R on 184; worst: EURUSD -0.156R
+
+== 07e EMA50/200 cross + Donchian ribbon filter  [D1]
+   A video exits:    27 trades  win  15%  avg +1.258R  t  +0.9  total    +34.0R  | 1st half -0.390 2nd half +2.788 | markets + 1/1
+   B usual exits:    27 trades  win  30%  avg -0.132R  t  -0.5  total     -3.6R  | 1st half -0.119 2nd half -0.144 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): +0.587R | median spread 0.02R | median bars held 12 | 2001-03 -> 2026-06
+   best market (A): EURUSD +1.258R on 27; worst: EURUSD +1.258R
+
+== 07f EMA50/200 cross + all-green filter  [H1]
+   A video exits:   374 trades  win  10%  avg -0.170R  t  -0.9  total    -63.7R  | 1st half -0.024 2nd half -0.317 | markets + 0/1
+   B usual exits:   374 trades  win  32%  avg -0.052R  t  -0.7  total    -19.6R  | 1st half +0.032 2nd half -0.137 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.167R | median spread 0.10R | median bars held 14 | 2010-10 -> 2026-11
+   best market (A): EURUSD -0.170R on 374; worst: EURUSD -0.170R
+
+== 07f EMA50/200 cross + all-green filter  [H4]
+   A video exits:   134 trades  win  10%  avg -0.061R  t  -0.2  total     -8.1R  | 1st half +0.185 2nd half -0.307 | markets + 0/1
+   B usual exits:   134 trades  win  31%  avg -0.099R  t  -0.8  total    -13.3R  | 1st half +0.010 2nd half -0.208 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.064R | median spread 0.06R | median bars held 12 | 1999-08 -> 2026-09
+   best market (A): EURUSD -0.061R on 134; worst: EURUSD -0.061R
+
+== 07f EMA50/200 cross + all-green filter  [D1]
+   A video exits:    16 trades  win  19%  avg +1.986R  t  +0.9  total    +31.8R  | 1st half +0.115 2nd half +3.856 | markets + 1/1
+   B usual exits:    16 trades  win  38%  avg +0.105R  t  +0.3  total     +1.7R  | 1st half +0.109 2nd half +0.100 | markets + 1/1
+   coin (random side, same entry/stop/exit bar): +0.991R | median spread 0.02R | median bars held 11 | 2001-03 -> 2026-06
+
+== 09 FIB GUIDE (respected level + confirmation, half at 0%, rest 161.8%)  [M15]
+   A video exits:  2535 trades  win  41%  avg -0.288R  t -14.7  total   -729.0R  | 1st half -0.280 2nd half -0.295 | markets + 0/1
+   B usual exits:  1650 trades  win  23%  avg -0.320R  t -10.2  total   -528.7R  | 1st half -0.287 2nd half -0.354 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.270R | median spread 0.22R | median bars held 6 | 2022-10 -> 2026-11
+   best market (A): EURUSD -0.288R on 2535; worst: EURUSD -0.288R
+
+== 09 FIB GUIDE (respected level + confirmation, half at 0%, rest 161.8%)  [H1]
+   A video exits:  2893 trades  win  46%  avg -0.161R  t  -8.0  total   -465.7R  | 1st half -0.147 2nd half -0.175 | markets + 0/1
+   B usual exits:  1883 trades  win  28%  avg -0.178R  t  -5.7  total   -334.7R  | 1st half -0.173 2nd half -0.182 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.138R | median spread 0.10R | median bars held 7 | 2010-09 -> 2026-11
+   best market (A): EURUSD -0.161R on 2893; worst: EURUSD -0.161R
+
+== 09 FIB GUIDE (respected level + confirmation, half at 0%, rest 161.8%)  [H4]
+   A video exits:  1373 trades  win  50%  avg -0.049R  t  -1.6  total    -67.1R  | 1st half -0.034 2nd half -0.064 | markets + 0/1
+   B usual exits:   890 trades  win  33%  avg -0.038R  t  -0.8  total    -33.8R  | 1st half -0.027 2nd half -0.049 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.045R | median spread 0.05R | median bars held 6 | 1999-01 -> 2026-11
+   best market (A): EURUSD -0.049R on 1373; worst: EURUSD -0.049R
+
+== 09 FIB GUIDE (respected level + confirmation, half at 0%, rest 161.8%)  [D1]
+   A video exits:   179 trades  win  50%  avg -0.031R  t  -0.4  total     -5.6R  | 1st half -0.161 2nd half +0.097 | markets + 0/1
+   B usual exits:   111 trades  win  37%  avg +0.052R  t  +0.4  total     +5.8R  | 1st half +0.062 2nd half +0.042 | markets + 1/1
+   coin (random side, same entry/stop/exit bar): -0.079R | median spread 0.02R | median bars held 8 | 1999-04 -> 2026-10
+   best market (A): EURUSD -0.031R on 179; worst: EURUSD -0.031R
+
+== 10a SSL(20) + CMF + volatility osc., exit opposite SSL  [M15]
+   A video exits:  1576 trades  win  27%  avg -0.195R  t  -6.7  total   -308.0R  | 1st half -0.245 2nd half -0.146 | markets + 0/1
+   B usual exits:   970 trades  win  23%  avg -0.320R  t  -7.9  total   -310.8R  | 1st half -0.359 2nd half -0.282 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.179R | median spread 0.15R | median bars held 13 | 2022-11 -> 2026-11
+   best market (A): EURUSD -0.195R on 1576; worst: EURUSD -0.195R
+
+== 10a SSL(20) + CMF + volatility osc., exit opposite SSL  [H1]
+   A video exits:  1732 trades  win  31%  avg -0.104R  t  -3.9  total   -180.3R  | 1st half -0.075 2nd half -0.133 | markets + 0/1
+   B usual exits:  1058 trades  win  29%  avg -0.131R  t  -3.1  total   -138.8R  | 1st half -0.122 2nd half -0.141 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.083R | median spread 0.07R | median bars held 16 | 2010-10 -> 2026-11
+   best market (A): EURUSD -0.104R on 1732; worst: EURUSD -0.104R
+
+== 10a SSL(20) + CMF + volatility osc., exit opposite SSL  [H4]
+   A video exits:   762 trades  win  34%  avg +0.004R  t  +0.1  total     +2.7R  | 1st half +0.047 2nd half -0.040 | markets + 1/1
+   B usual exits:   439 trades  win  37%  avg +0.085R  t  +1.2  total    +37.2R  | 1st half +0.240 2nd half -0.070 | markets + 1/1
+   coin (random side, same entry/stop/exit bar): -0.011R | median spread 0.03R | median bars held 16 | 1999-03 -> 2026-11
+   best market (A): EURUSD +0.004R on 762; worst: EURUSD +0.004R
+
+== 10b same + EMA200 filter (video tip)  [M15]
+   A video exits:  1066 trades  win  28%  avg -0.182R  t  -5.2  total   -194.3R  | 1st half -0.229 2nd half -0.135 | markets + 0/1
+   B usual exits:  1066 trades  win  23%  avg -0.324R  t  -8.4  total   -345.6R  | 1st half -0.349 2nd half -0.299 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.169R | median spread 0.15R | median bars held 13 | 2022-11 -> 2026-11
+   best market (A): EURUSD -0.182R on 1066; worst: EURUSD -0.182R
+
+== 10b same + EMA200 filter (video tip)  [H1]
+   A video exits:  1208 trades  win  31%  avg -0.101R  t  -3.2  total   -122.3R  | 1st half -0.081 2nd half -0.121 | markets + 0/1
+   B usual exits:  1208 trades  win  29%  avg -0.143R  t  -3.6  total   -172.7R  | 1st half -0.112 2nd half -0.174 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.076R | median spread 0.07R | median bars held 15 | 2010-10 -> 2026-10
+   best market (A): EURUSD -0.101R on 1208; worst: EURUSD -0.101R
+
+== 10b same + EMA200 filter (video tip)  [H4]
+   A video exits:   502 trades  win  36%  avg +0.042R  t  +0.8  total    +21.3R  | 1st half +0.073 2nd half +0.011 | markets + 1/1
+   B usual exits:   502 trades  win  36%  avg +0.066R  t  +1.0  total    +33.3R  | 1st half +0.211 2nd half -0.079 | markets + 1/1
+   coin (random side, same entry/stop/exit bar): -0.018R | median spread 0.03R | median bars held 16 | 1999-03 -> 2026-11
+   best market (A): EURUSD +0.042R on 502; worst: EURUSD +0.042R
+
+== 11 CANDLE doji (at 2-touch S/R; stop beyond -1 ATR, 2R)  [M15]
+   A video exits:   222 trades  win  29%  avg -0.135R  t  -1.5  total    -30.0R  | 1st half -0.073 2nd half -0.197 | markets + 0/1
+   B usual exits:    92 trades  win  23%  avg -0.329R  t  -2.5  total    -30.3R  | 1st half -0.431 2nd half -0.227 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.125R | median spread 0.16R | median bars held 20 | 2022-11 -> 2026-10
+   best market (A): EURUSD -0.135R on 222; worst: EURUSD -0.135R
+
+== 11 CANDLE doji (at 2-touch S/R; stop beyond -1 ATR, 2R)  [H1]
+   A video exits:   247 trades  win  28%  avg -0.181R  t  -2.1  total    -44.6R  | 1st half -0.305 2nd half -0.057 | markets + 0/1
+   B usual exits:    89 trades  win  30%  avg -0.106R  t  -0.7  total     -9.4R  | 1st half -0.334 2nd half +0.117 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.083R | median spread 0.07R | median bars held 16 | 2010-10 -> 2026-09
+   best market (A): EURUSD -0.181R on 247; worst: EURUSD -0.181R
+
+== 11 CANDLE doji (at 2-touch S/R; stop beyond -1 ATR, 2R)  [H4]
+   A video exits:   115 trades  win  30%  avg -0.104R  t  -0.8  total    -11.9R  | 1st half -0.223 2nd half +0.014 | markets + 0/1
+   B usual exits:    45 trades  win  29%  avg -0.146R  t  -0.7  total     -6.6R  | 1st half -0.473 2nd half +0.166 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.065R | median spread 0.04R | median bars held 16 | 1999-06 -> 2026-11
+   best market (A): EURUSD -0.104R on 115; worst: EURUSD -0.104R
+
+== 11 CANDLE doji (at 2-touch S/R; stop beyond -1 ATR, 2R)  [D1]
+   A video exits:    13 trades  win  31%  avg -0.155R  t  -0.4  total     -2.0R  | 1st half -0.046 2nd half -0.248 | markets + 0/1
+   B usual exits:     5 trades  win  20%  avg -0.410R  t  -0.7  total     -2.1R  | 1st half -1.019 2nd half -0.005 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.022R | median spread 0.01R | median bars held 14 | 2002-03 -> 2024-05
+
+== 11 CANDLE engulfing (at 2-touch S/R; stop beyond -1 ATR, 2R)  [M15]
+   A video exits:   892 trades  win  24%  avg -0.301R  t  -6.9  total   -268.4R  | 1st half -0.323 2nd half -0.279 | markets + 0/1
+   B usual exits:   415 trades  win  22%  avg -0.351R  t  -5.8  total   -145.7R  | 1st half -0.345 2nd half -0.357 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.244R | median spread 0.18R | median bars held 15 | 2022-11 -> 2026-11
+   best market (A): EURUSD -0.301R on 892; worst: EURUSD -0.301R
+
+== 11 CANDLE engulfing (at 2-touch S/R; stop beyond -1 ATR, 2R)  [H1]
+   A video exits:  1031 trades  win  28%  avg -0.178R  t  -4.2  total   -183.8R  | 1st half -0.164 2nd half -0.193 | markets + 0/1
+   B usual exits:   449 trades  win  33%  avg -0.013R  t  -0.2  total     -5.7R  | 1st half +0.001 2nd half -0.026 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.117R | median spread 0.09R | median bars held 13 | 2010-10 -> 2026-11
+   best market (A): EURUSD -0.178R on 1031; worst: EURUSD -0.178R
+
+== 11 CANDLE engulfing (at 2-touch S/R; stop beyond -1 ATR, 2R)  [H4]
+   A video exits:   422 trades  win  31%  avg -0.109R  t  -1.6  total    -46.2R  | 1st half -0.164 2nd half -0.055 | markets + 0/1
+   B usual exits:   179 trades  win  27%  avg -0.197R  t  -2.0  total    -35.3R  | 1st half -0.307 2nd half -0.088 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.062R | median spread 0.05R | median bars held 12 | 1999-03 -> 2026-11
+   best market (A): EURUSD -0.109R on 422; worst: EURUSD -0.109R
+
+== 11 CANDLE engulfing (at 2-touch S/R; stop beyond -1 ATR, 2R)  [D1]
+   A video exits:    69 trades  win  32%  avg -0.095R  t  -0.6  total     -6.6R  | 1st half -0.255 2nd half +0.060 | markets + 0/1
+   B usual exits:    26 trades  win  38%  avg +0.102R  t  +0.3  total     +2.6R  | 1st half -0.113 2nd half +0.316 | markets + 1/1
+   coin (random side, same entry/stop/exit bar): -0.041R | median spread 0.02R | median bars held 14 | 2000-09 -> 2026-08
+   best market (A): EURUSD -0.095R on 69; worst: EURUSD -0.095R
+
+== 11 CANDLE hammer (at 2-touch S/R; stop beyond -1 ATR, 2R)  [M15]
+   A video exits:  1030 trades  win  25%  avg -0.271R  t  -6.6  total   -278.7R  | 1st half -0.215 2nd half -0.327 | markets + 0/1
+   B usual exits:   420 trades  win  19%  avg -0.434R  t  -7.5  total   -182.1R  | 1st half -0.400 2nd half -0.468 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.229R | median spread 0.21R | median bars held 9 | 2022-11 -> 2026-11
+   best market (A): EURUSD -0.271R on 1030; worst: EURUSD -0.271R
+
+== 11 CANDLE hammer (at 2-touch S/R; stop beyond -1 ATR, 2R)  [H1]
+   A video exits:  1136 trades  win  29%  avg -0.152R  t  -3.8  total   -172.4R  | 1st half -0.133 2nd half -0.171 | markets + 0/1
+   B usual exits:   436 trades  win  30%  avg -0.118R  t  -1.8  total    -51.4R  | 1st half -0.128 2nd half -0.108 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.102R | median spread 0.10R | median bars held 11 | 2010-10 -> 2026-11
+   best market (A): EURUSD -0.152R on 1136; worst: EURUSD -0.152R
+
+== 11 CANDLE hammer (at 2-touch S/R; stop beyond -1 ATR, 2R)  [H4]
+   A video exits:   512 trades  win  28%  avg -0.182R  t  -3.0  total    -93.0R  | 1st half -0.174 2nd half -0.189 | markets + 0/1
+   B usual exits:   201 trades  win  32%  avg -0.063R  t  -0.6  total    -12.7R  | 1st half -0.031 2nd half -0.095 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.090R | median spread 0.05R | median bars held 8 | 1999-05 -> 2026-11
+   best market (A): EURUSD -0.182R on 512; worst: EURUSD -0.182R
+
+== 11 CANDLE hammer (at 2-touch S/R; stop beyond -1 ATR, 2R)  [D1]
+   A video exits:    75 trades  win  41%  avg +0.213R  t  +1.2  total    +15.9R  | 1st half +0.196 2nd half +0.229 | markets + 1/1
+   B usual exits:    30 trades  win  53%  avg +0.584R  t  +2.1  total    +17.5R  | 1st half +0.589 2nd half +0.579 | markets + 1/1
+   coin (random side, same entry/stop/exit bar): +0.028R | median spread 0.02R | median bars held 10 | 2000-08 -> 2026-09
+   best market (A): EURUSD +0.213R on 75; worst: EURUSD +0.213R
+
+== 11 CANDLE marubozu (at 2-touch S/R; stop beyond -1 ATR, 2R)  [M15]
+   A video exits:   694 trades  win  24%  avg -0.305R  t  -6.3  total   -211.5R  | 1st half -0.315 2nd half -0.295 | markets + 0/1
+   B usual exits:   430 trades  win  18%  avg -0.477R  t  -8.6  total   -205.2R  | 1st half -0.462 2nd half -0.492 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.205R | median spread 0.17R | median bars held 16 | 2022-11 -> 2026-11
+   best market (A): EURUSD -0.305R on 694; worst: EURUSD -0.305R
+
+== 11 CANDLE marubozu (at 2-touch S/R; stop beyond -1 ATR, 2R)  [H1]
+   A video exits:   446 trades  win  31%  avg -0.097R  t  -1.5  total    -43.1R  | 1st half -0.067 2nd half -0.126 | markets + 0/1
+   B usual exits:   291 trades  win  25%  avg -0.257R  t  -3.3  total    -74.8R  | 1st half -0.204 2nd half -0.310 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.066R | median spread 0.06R | median bars held 20 | 2010-10 -> 2026-10
+   best market (A): EURUSD -0.097R on 446; worst: EURUSD -0.097R
+
+== 11 CANDLE marubozu (at 2-touch S/R; stop beyond -1 ATR, 2R)  [H4]
+   A video exits:   118 trades  win  41%  avg +0.185R  t  +1.4  total    +21.9R  | 1st half +0.454 2nd half -0.083 | markets + 1/1
+   B usual exits:    73 trades  win  34%  avg +0.018R  t  +0.1  total     +1.3R  | 1st half +0.321 2nd half -0.278 | markets + 1/1
+   coin (random side, same entry/stop/exit bar): +0.004R | median spread 0.03R | median bars held 27 | 2000-04 -> 2026-11
+   best market (A): EURUSD +0.185R on 118; worst: EURUSD +0.185R
+
+== 11 CANDLE marubozu (at 2-touch S/R; stop beyond -1 ATR, 2R)  [D1]
+   A video exits:    14 trades  win  43%  avg +0.236R  t  +0.6  total     +3.3R  | 1st half +0.202 2nd half +0.270 | markets + 1/1
+   B usual exits:     8 trades  win  25%  avg -0.336R  t  -0.7  total     -2.7R  | 1st half -0.315 2nd half -0.357 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): +0.131R | median spread 0.01R | median bars held 28 | 2003-05 -> 2026-02
+
+== 11 CANDLE momentum (at 2-touch S/R; stop beyond -1 ATR, 2R)  [M15]
+   A video exits:   771 trades  win  26%  avg -0.229R  t  -4.8  total   -176.5R  | 1st half -0.223 2nd half -0.235 | markets + 0/1
+   B usual exits:   567 trades  win  21%  avg -0.368R  t  -7.1  total   -208.7R  | 1st half -0.345 2nd half -0.391 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.134R | median spread 0.13R | median bars held 21 | 2022-11 -> 2026-11
+   best market (A): EURUSD -0.229R on 771; worst: EURUSD -0.229R
+
+== 11 CANDLE momentum (at 2-touch S/R; stop beyond -1 ATR, 2R)  [H1]
+   A video exits:   787 trades  win  33%  avg -0.034R  t  -0.7  total    -26.6R  | 1st half +0.011 2nd half -0.078 | markets + 0/1
+   B usual exits:   543 trades  win  30%  avg -0.098R  t  -1.7  total    -53.5R  | 1st half -0.055 2nd half -0.142 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.055R | median spread 0.05R | median bars held 36 | 2010-10 -> 2026-10
+   best market (A): EURUSD -0.034R on 787; worst: EURUSD -0.034R
+
+== 11 CANDLE momentum (at 2-touch S/R; stop beyond -1 ATR, 2R)  [H4]
+   A video exits:   440 trades  win  35%  avg +0.013R  t  +0.2  total     +5.7R  | 1st half +0.036 2nd half -0.010 | markets + 1/1
+   B usual exits:   303 trades  win  36%  avg +0.059R  t  +0.7  total    +17.8R  | 1st half +0.115 2nd half +0.003 | markets + 1/1
+   coin (random side, same entry/stop/exit bar): -0.023R | median spread 0.03R | median bars held 34 | 1999-03 -> 2026-10
+   best market (A): EURUSD +0.013R on 440; worst: EURUSD +0.013R
+
+== 11 CANDLE momentum (at 2-touch S/R; stop beyond -1 ATR, 2R)  [D1]
+   A video exits:    45 trades  win  36%  avg -0.038R  t  -0.2  total     -1.7R  | 1st half +0.029 2nd half -0.102 | markets + 0/1
+   B usual exits:    24 trades  win  54%  avg +0.553R  t  +1.8  total    +13.3R  | 1st half -0.052 2nd half +1.158 | markets + 1/1
+   coin (random side, same entry/stop/exit bar): -0.108R | median spread 0.01R | median bars held 23 | 2000-04 -> 2026-07
+   best market (A): EURUSD -0.038R on 45; worst: EURUSD -0.038R
+
+== 11 CANDLE multi_wick (at 2-touch S/R; stop beyond -1 ATR, 2R)  [M15]
+   A video exits:   556 trades  win  24%  avg -0.299R  t  -5.4  total   -166.4R  | 1st half -0.271 2nd half -0.328 | markets + 0/1
+   B usual exits:   225 trades  win  23%  avg -0.318R  t  -3.8  total    -71.4R  | 1st half -0.318 2nd half -0.317 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.284R | median spread 0.21R | median bars held 10 | 2022-11 -> 2026-11
+   best market (A): EURUSD -0.299R on 556; worst: EURUSD -0.299R
+
+== 11 CANDLE multi_wick (at 2-touch S/R; stop beyond -1 ATR, 2R)  [H1]
+   A video exits:   683 trades  win  30%  avg -0.110R  t  -2.1  total    -75.2R  | 1st half -0.020 2nd half -0.200 | markets + 0/1
+   B usual exits:   229 trades  win  35%  avg +0.046R  t  +0.5  total    +10.5R  | 1st half +0.008 2nd half +0.083 | markets + 1/1
+   coin (random side, same entry/stop/exit bar): -0.090R | median spread 0.10R | median bars held 10 | 2010-10 -> 2026-11
+   best market (A): EURUSD -0.110R on 683; worst: EURUSD -0.110R
+
+== 11 CANDLE multi_wick (at 2-touch S/R; stop beyond -1 ATR, 2R)  [H4]
+   A video exits:   340 trades  win  26%  avg -0.227R  t  -3.1  total    -77.3R  | 1st half -0.113 2nd half -0.341 | markets + 0/1
+   B usual exits:   116 trades  win  23%  avg -0.326R  t  -2.7  total    -37.8R  | 1st half -0.136 2nd half -0.516 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.110R | median spread 0.05R | median bars held 8 | 1999-03 -> 2026-11
+   best market (A): EURUSD -0.227R on 340; worst: EURUSD -0.227R
+
+== 11 CANDLE multi_wick (at 2-touch S/R; stop beyond -1 ATR, 2R)  [D1]
+   A video exits:    49 trades  win  31%  avg -0.120R  t  -0.6  total     -5.9R  | 1st half -0.028 2nd half -0.209 | markets + 0/1
+   B usual exits:    21 trades  win  38%  avg +0.125R  t  +0.4  total     +2.6R  | 1st half -0.123 2nd half +0.349 | markets + 1/1
+   coin (random side, same entry/stop/exit bar): -0.050R | median spread 0.02R | median bars held 9 | 2000-12 -> 2026-09
+   best market (A): EURUSD -0.120R on 49; worst: EURUSD -0.120R
+
+== 11 CANDLE tweezer (at 2-touch S/R; stop beyond -1 ATR, 2R)  [M15]
+   A video exits:  1017 trades  win  26%  avg -0.253R  t  -6.1  total   -257.2R  | 1st half -0.226 2nd half -0.280 | markets + 0/1
+   B usual exits:   406 trades  win  22%  avg -0.337R  t  -5.4  total   -136.7R  | 1st half -0.213 2nd half -0.461 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.248R | median spread 0.21R | median bars held 11 | 2022-11 -> 2026-11
+   best market (A): EURUSD -0.253R on 1017; worst: EURUSD -0.253R
+
+== 11 CANDLE tweezer (at 2-touch S/R; stop beyond -1 ATR, 2R)  [H1]
+   A video exits:  1268 trades  win  31%  avg -0.072R  t  -1.8  total    -91.7R  | 1st half -0.099 2nd half -0.046 | markets + 0/1
+   B usual exits:   482 trades  win  31%  avg -0.073R  t  -1.2  total    -35.4R  | 1st half -0.178 2nd half +0.031 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.095R | median spread 0.10R | median bars held 11 | 2010-10 -> 2026-11
+   best market (A): EURUSD -0.072R on 1268; worst: EURUSD -0.072R
+
+== 11 CANDLE tweezer (at 2-touch S/R; stop beyond -1 ATR, 2R)  [H4]
+   A video exits:   581 trades  win  32%  avg -0.049R  t  -0.8  total    -28.3R  | 1st half -0.050 2nd half -0.047 | markets + 0/1
+   B usual exits:   210 trades  win  31%  avg -0.076R  t  -0.8  total    -15.9R  | 1st half +0.014 2nd half -0.166 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.056R | median spread 0.06R | median bars held 7 | 1999-03 -> 2026-10
+   best market (A): EURUSD -0.049R on 581; worst: EURUSD -0.049R
+
+== 11 CANDLE tweezer (at 2-touch S/R; stop beyond -1 ATR, 2R)  [D1]
+   A video exits:    97 trades  win  25%  avg -0.307R  t  -2.3  total    -29.8R  | 1st half -0.223 2nd half -0.391 | markets + 0/1
+   B usual exits:    29 trades  win  28%  avg -0.195R  t  -0.8  total     -5.7R  | 1st half -0.169 2nd half -0.221 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.112R | median spread 0.02R | median bars held 9 | 2001-05 -> 2026-08
+   best market (A): EURUSD -0.307R on 97; worst: EURUSD -0.307R
+
+== 12 S/R FORMULA (H1 zone tag + lower-chart swing/EMA20/pivot break, target next level)  [M5]
+   A video exits:   335 trades  win  25%  avg -0.446R  t  -6.4  total   -149.5R  | 1st half -0.497 2nd half -0.396 | markets + 0/1
+   B usual exits:   275 trades  win  17%  avg -0.480R  t  -7.0  total   -131.9R  | 1st half -0.497 2nd half -0.463 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.339R | median spread 0.24R | median bars held 16 | 2023-04 -> 2024-08
+   best market (A): EURUSD -0.446R on 335; worst: EURUSD -0.446R
+
+== 12 S/R FORMULA (H1 zone tag + lower-chart swing/EMA20/pivot break, target next level)  [M15]
+   A video exits:   870 trades  win  41%  avg -0.269R  t  -7.1  total   -234.0R  | 1st half -0.291 2nd half -0.247 | markets + 0/1
+   B usual exits:   638 trades  win  25%  avg -0.263R  t  -5.0  total   -167.8R  | 1st half -0.322 2nd half -0.204 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.192R | median spread 0.13R | median bars held 9 | 2022-11 -> 2026-11
+   best market (A): EURUSD -0.269R on 870; worst: EURUSD -0.269R
+
+== 13 SUPPLY/DEMAND risk entry (BOS + limit at zone middle, target leg low)  [H1]
+   A video exits:   608 trades  win  11%  avg -0.483R  t  -6.9  total   -293.8R  | 1st half -0.396 2nd half -0.571 | markets + 0/1
+   B usual exits:   595 trades  win  27%  avg -0.209R  t  -3.8  total   -124.5R  | 1st half -0.246 2nd half -0.172 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.165R | median spread 0.41R | median bars held nan | 2010-10 -> 2026-11
+   best market (A): EURUSD -0.483R on 608; worst: EURUSD -0.483R
+
+== 13 SUPPLY/DEMAND risk entry (BOS + limit at zone middle, target leg low)  [H4]
+   A video exits:   223 trades  win  11%  avg -0.466R  t  -4.2  total   -103.8R  | 1st half -0.525 2nd half -0.407 | markets + 0/1
+   B usual exits:   212 trades  win  28%  avg -0.164R  t  -1.8  total    -34.8R  | 1st half -0.247 2nd half -0.082 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): +0.061R | median spread 0.15R | median bars held nan | 1999-03 -> 2026-10
+   best market (A): EURUSD -0.466R on 223; worst: EURUSD -0.466R
+
+== 13 SUPPLY/DEMAND risk entry (BOS + limit at zone middle, target leg low)  [D1]
+   A video exits:    19 trades  win  21%  avg +0.544R  t  +0.6  total    +10.3R  | 1st half +1.881 2nd half -0.659 | markets + 1/1
+   B usual exits:    19 trades  win  26%  avg -0.226R  t  -0.7  total     -4.3R  | 1st half -0.360 2nd half -0.105 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.091R | median spread 0.08R | median bars held nan | 2000-04 -> 2021-08
+
+== 14 FAKEOUT + 2 LOWER LOWS + FVG 50% limit  [M15]
+   A video exits:   808 trades  win  22%  avg -0.291R  t  -4.6  total   -235.2R  | 1st half -0.266 2nd half -0.316 | markets + 0/1
+   B usual exits:   299 trades  win  21%  avg -0.372R  t  -5.3  total   -111.3R  | 1st half -0.362 2nd half -0.383 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.339R | median spread 0.28R | median bars held nan | 2022-11 -> 2026-11
+   best market (A): EURUSD -0.291R on 808; worst: EURUSD -0.291R
+
+== 14 FAKEOUT + 2 LOWER LOWS + FVG 50% limit  [H1]
+   A video exits:   797 trades  win  30%  avg -0.149R  t  -2.5  total   -118.9R  | 1st half -0.052 2nd half -0.246 | markets + 0/1
+   B usual exits:   295 trades  win  32%  avg -0.038R  t  -0.5  total    -11.1R  | 1st half -0.004 2nd half -0.071 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.197R | median spread 0.10R | median bars held nan | 2010-09 -> 2026-11
+   best market (A): EURUSD -0.149R on 797; worst: EURUSD -0.149R
+
+== 14 FAKEOUT + 2 LOWER LOWS + FVG 50% limit  [H4]
+   A video exits:   336 trades  win  32%  avg -0.110R  t  -1.3  total    -36.9R  | 1st half -0.204 2nd half -0.015 | markets + 0/1
+   B usual exits:   129 trades  win  39%  avg +0.147R  t  +1.1  total    +19.0R  | 1st half +0.063 2nd half +0.230 | markets + 1/1
+   coin (random side, same entry/stop/exit bar): -0.075R | median spread 0.05R | median bars held nan | 1999-03 -> 2026-11
+   best market (A): EURUSD -0.110R on 336; worst: EURUSD -0.110R
+
+== 15a MANIPULATION volume >= 2x avg + candle < 0.5 ATR -> long  [M15]
+   A video exits:    22 trades  win   9%  avg -0.739R  t  -4.0  total    -16.3R  | 1st half -0.475 2nd half -1.004 | markets + 0/1
+   B usual exits:    11 trades  win   9%  avg -0.752R  t  -2.9  total     -8.3R  | 1st half -0.444 2nd half -1.008 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.586R | median spread 0.40R | median bars held 4 | 2023-01 -> 2026-10
+   best market (A): EURUSD -0.739R on 22; worst: EURUSD -0.739R
+
+== 15a MANIPULATION volume >= 2x avg + candle < 0.5 ATR -> long  [H1]
+   A video exits: 1 trades
+   B usual exits: 0 trades
+   coin (random side, same entry/stop/exit bar): -0.457R | median spread 0.21R | median bars held 4 | 2026-04 -> 2026-04
+
+== 15a MANIPULATION volume >= 2x avg + candle < 0.5 ATR -> long  [H4]
+   A video exits: 1 trades
+   B usual exits: 1 trades
+   coin (random side, same entry/stop/exit bar): -0.239R | median spread 0.07R | median bars held 3 | 2006-12 -> 2006-12
+
+== 15b same, looser (volume >= 1.5x, candle < 0.8 ATR)  [M15]
+   A video exits:  1053 trades  win  22%  avg -0.355R  t  -9.3  total   -374.2R  | 1st half -0.379 2nd half -0.332 | markets + 0/1
+   B usual exits:   550 trades  win  21%  avg -0.376R  t  -7.2  total   -206.7R  | 1st half -0.486 2nd half -0.265 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.334R | median spread 0.30R | median bars held 4 | 2022-10 -> 2026-11
+   best market (A): EURUSD -0.355R on 1053; worst: EURUSD -0.355R
+
+== 15b same, looser (volume >= 1.5x, candle < 0.8 ATR)  [H1]
+   A video exits:   591 trades  win  29%  avg -0.175R  t  -3.1  total   -103.1R  | 1st half -0.102 2nd half -0.247 | markets + 0/1
+   B usual exits:   289 trades  win  28%  avg -0.186R  t  -2.3  total    -53.7R  | 1st half -0.088 2nd half -0.283 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.101R | median spread 0.11R | median bars held 13 | 2010-10 -> 2026-11
+   best market (A): EURUSD -0.175R on 591; worst: EURUSD -0.175R
+
+== 15b same, looser (volume >= 1.5x, candle < 0.8 ATR)  [H4]
+   A video exits:   181 trades  win  27%  avg -0.227R  t  -2.3  total    -41.2R  | 1st half -0.196 2nd half -0.258 | markets + 0/1
+   B usual exits:    82 trades  win  34%  avg -0.013R  t  -0.1  total     -1.1R  | 1st half +0.063 2nd half -0.089 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.100R | median spread 0.05R | median bars held 6 | 1999-02 -> 2026-10
+   best market (A): EURUSD -0.227R on 181; worst: EURUSD -0.227R
+
+== 15b same, looser (volume >= 1.5x, candle < 0.8 ATR)  [D1]
+   A video exits:    15 trades  win  13%  avg -0.723R  t  -2.8  total    -10.8R  | 1st half -0.670 2nd half -0.769 | markets + 0/1
+   B usual exits:     9 trades  win  11%  avg -0.811R  t  -2.7  total     -7.3R  | 1st half -1.142 2nd half -0.545 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.405R | median spread 0.02R | median bars held 11 | 2006-12 -> 2026-03
+
+== 16 TRIANGLE breakout, measured-move target  [H1]
+   A video exits:  1039 trades  win  22%  avg -0.212R  t  -3.7  total   -220.5R  | 1st half -0.177 2nd half -0.248 | markets + 0/1
+   B usual exits:   573 trades  win  29%  avg -0.152R  t  -2.7  total    -87.2R  | 1st half -0.202 2nd half -0.102 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.166R | median spread 0.14R | median bars held 5 | 2010-09 -> 2026-11
+   best market (A): EURUSD -0.212R on 1039; worst: EURUSD -0.212R
+
+== 16 TRIANGLE breakout, measured-move target  [H4]
+   A video exits:   484 trades  win  30%  avg +0.016R  t  +0.2  total     +7.9R  | 1st half +0.009 2nd half +0.024 | markets + 1/1
+   B usual exits:   286 trades  win  33%  avg -0.037R  t  -0.4  total    -10.5R  | 1st half -0.004 2nd half -0.069 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.015R | median spread 0.06R | median bars held 7 | 1999-01 -> 2026-11
+   best market (A): EURUSD +0.016R on 484; worst: EURUSD +0.016R
+
+== 16 TRIANGLE breakout, measured-move target  [D1]
+   A video exits:    77 trades  win  31%  avg -0.066R  t  -0.3  total     -5.1R  | 1st half -0.308 2nd half +0.171 | markets + 0/1
+   B usual exits:    51 trades  win  37%  avg +0.070R  t  +0.3  total     +3.6R  | 1st half +0.146 2nd half -0.003 | markets + 1/1
+   coin (random side, same entry/stop/exit bar): +0.040R | median spread 0.02R | median bars held 8 | 1999-09 -> 2026-09
+   best market (A): EURUSD -0.066R on 77; worst: EURUSD -0.066R
+
+== 17 DIVERGENCE N=10 RSI(14), exit close > prior high / 10 days  [D1]
+   A video exits:   171 trades  win  58%  avg -0.054R  t  -1.5  total     -9.2R  | 1st half +0.031 2nd half -0.138 | markets + 0/1
+   B usual exits:    26 trades  win  31%  avg -0.153R  t  -0.6  total     -4.0R  | 1st half -0.377 2nd half +0.070 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.022R | median spread 0.01R | median bars held 4 | 1999-02 -> 2026-10
+   best market (A): EURUSD -0.054R on 171; worst: EURUSD -0.054R
+
+== 17 DIVERGENCE N=10 RSI(2), exit close > prior high / 10 days  [D1]
+   A video exits:   296 trades  win  57%  avg -0.051R  t  -1.9  total    -15.0R  | 1st half -0.016 2nd half -0.085 | markets + 0/1
+   B usual exits:    97 trades  win  38%  avg +0.051R  t  +0.3  total     +4.9R  | 1st half +0.101 2nd half +0.002 | markets + 1/1
+   coin (random side, same entry/stop/exit bar): -0.023R | median spread 0.01R | median bars held 4 | 1999-02 -> 2026-10
+   best market (A): EURUSD -0.051R on 296; worst: EURUSD -0.051R
+
+== 17 DIVERGENCE N=2 RSI(14), exit close > prior high / 10 days  [D1]
+   A video exits:    84 trades  win  64%  avg -0.007R  t  -0.1  total     -0.6R  | 1st half +0.039 2nd half -0.052 | markets + 0/1
+   B usual exits:    13 trades  win  31%  avg -0.178R  t  -0.5  total     -2.3R  | 1st half -0.595 2nd half +0.180 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.028R | median spread 0.01R | median bars held 4 | 1999-02 -> 2026-10
+   best market (A): EURUSD -0.007R on 84; worst: EURUSD -0.007R
+
+== 17 DIVERGENCE N=2 RSI(2), exit close > prior high / 10 days  [D1]
+   A video exits:   151 trades  win  60%  avg -0.011R  t  -0.3  total     -1.7R  | 1st half +0.033 2nd half -0.055 | markets + 0/1
+   B usual exits:    55 trades  win  40%  avg +0.117R  t  +0.6  total     +6.4R  | 1st half +0.250 2nd half -0.011 | markets + 1/1
+   coin (random side, same entry/stop/exit bar): -0.025R | median spread 0.01R | median bars held 4 | 1999-02 -> 2026-10
+   best market (A): EURUSD -0.011R on 151; worst: EURUSD -0.011R
+
+== 17 DIVERGENCE N=5 RSI(14), exit close > prior high / 10 days  [D1]
+   A video exits:   158 trades  win  61%  avg -0.025R  t  -0.7  total     -3.9R  | 1st half +0.053 2nd half -0.103 | markets + 0/1
+   B usual exits:    24 trades  win  29%  avg -0.222R  t  -0.8  total     -5.3R  | 1st half -0.348 2nd half -0.096 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.022R | median spread 0.01R | median bars held 4 | 1999-02 -> 2026-10
+   best market (A): EURUSD -0.025R on 158; worst: EURUSD -0.025R
+
+== 17 DIVERGENCE N=5 RSI(2), exit close > prior high / 10 days  [D1]
+   A video exits:   274 trades  win  58%  avg -0.035R  t  -1.3  total     -9.5R  | 1st half -0.003 2nd half -0.066 | markets + 0/1
+   B usual exits:    98 trades  win  35%  avg -0.055R  t  -0.4  total     -5.3R  | 1st half -0.048 2nd half -0.061 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.024R | median spread 0.01R | median bars held 4 | 1999-02 -> 2026-10
+   best market (A): EURUSD -0.035R on 274; worst: EURUSD -0.035R
+
+== 18a FIB 1040% (0.5-0.618 box, retest, limit 0.88, target the high)  [M30]
+   A video exits:   333 trades  win  10%  avg -0.301R  t  -2.5  total   -100.2R  | 1st half -0.253 2nd half -0.348 | markets + 0/1
+   B usual exits:   199 trades  win  25%  avg -0.251R  t  -2.7  total    -50.0R  | 1st half -0.428 2nd half -0.077 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.100R | median spread 0.34R | median bars held nan | 2018-11 -> 2026-11
+   best market (A): EURUSD -0.301R on 333; worst: EURUSD -0.301R
+
+== 18a FIB 1040% (0.5-0.618 box, retest, limit 0.88, target the high)  [H1]
+   A video exits:   298 trades  win  11%  avg -0.214R  t  -1.6  total    -63.7R  | 1st half -0.056 2nd half -0.372 | markets + 0/1
+   B usual exits:   206 trades  win  27%  avg -0.191R  t  -2.0  total    -39.3R  | 1st half -0.017 2nd half -0.365 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): +0.049R | median spread 0.21R | median bars held nan | 2010-10 -> 2026-11
+   best market (A): EURUSD -0.214R on 298; worst: EURUSD -0.214R
+
+== 18a FIB 1040% (0.5-0.618 box, retest, limit 0.88, target the high)  [H4]
+   A video exits:   132 trades  win  10%  avg -0.298R  t  -1.6  total    -39.3R  | 1st half -0.464 2nd half -0.132 | markets + 0/1
+   B usual exits:    88 trades  win  35%  avg +0.039R  t  +0.3  total     +3.4R  | 1st half -0.130 2nd half +0.207 | markets + 1/1
+   coin (random side, same entry/stop/exit bar): +0.030R | median spread 0.11R | median bars held nan | 1999-01 -> 2026-10
+   best market (A): EURUSD -0.298R on 132; worst: EURUSD -0.298R
+
+== 18b same with 0.886  [M30]
+   A video exits:   331 trades  win   9%  avg -0.310R  t  -2.6  total   -102.6R  | 1st half -0.215 2nd half -0.404 | markets + 0/1
+   B usual exits:   198 trades  win  26%  avg -0.232R  t  -2.5  total    -46.0R  | 1st half -0.398 2nd half -0.067 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.111R | median spread 0.36R | median bars held nan | 2018-11 -> 2026-11
+   best market (A): EURUSD -0.310R on 331; worst: EURUSD -0.310R
+
+== 18b same with 0.886  [H1]
+   A video exits:   296 trades  win  10%  avg -0.225R  t  -1.7  total    -66.5R  | 1st half -0.110 2nd half -0.339 | markets + 0/1
+   B usual exits:   205 trades  win  27%  avg -0.187R  t  -2.0  total    -38.3R  | 1st half -0.035 2nd half -0.337 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): +0.027R | median spread 0.22R | median bars held nan | 2010-10 -> 2026-11
+   best market (A): EURUSD -0.225R on 296; worst: EURUSD -0.225R
+
+== 18b same with 0.886  [H4]
+   A video exits:   131 trades  win   9%  avg -0.311R  t  -1.6  total    -40.8R  | 1st half -0.430 2nd half -0.194 | markets + 0/1
+   B usual exits:    87 trades  win  36%  avg +0.052R  t  +0.3  total     +4.5R  | 1st half -0.108 2nd half +0.209 | markets + 1/1
+   coin (random side, same entry/stop/exit bar): -0.030R | median spread 0.12R | median bars held nan | 1999-01 -> 2026-10
+   best market (A): EURUSD -0.311R on 131; worst: EURUSD -0.311R
+
+== 19 LIQUIDITY GRAB reversal (close back + break of grab candle, target recent high)  [M15]
+   A video exits:  1283 trades  win  37%  avg -0.257R  t  -7.7  total   -330.0R  | 1st half -0.194 2nd half -0.320 | markets + 0/1
+   B usual exits:   523 trades  win  20%  avg -0.407R  t  -7.6  total   -212.9R  | 1st half -0.398 2nd half -0.416 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.257R | median spread 0.24R | median bars held 4 | 2022-11 -> 2026-11
+   best market (A): EURUSD -0.257R on 1283; worst: EURUSD -0.257R
+
+== 19 LIQUIDITY GRAB reversal (close back + break of grab candle, target recent high)  [H1]
+   A video exits:  1203 trades  win  43%  avg -0.191R  t  -5.5  total   -229.9R  | 1st half -0.215 2nd half -0.167 | markets + 0/1
+   B usual exits:   461 trades  win  29%  avg -0.149R  t  -2.4  total    -68.8R  | 1st half -0.213 2nd half -0.086 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.092R | median spread 0.10R | median bars held 4 | 2010-09 -> 2026-11
+   best market (A): EURUSD -0.191R on 1203; worst: EURUSD -0.191R
+
+== 19 LIQUIDITY GRAB reversal (close back + break of grab candle, target recent high)  [H4]
+   A video exits:   483 trades  win  46%  avg -0.153R  t  -3.1  total    -74.1R  | 1st half -0.106 2nd half -0.201 | markets + 0/1
+   B usual exits:   207 trades  win  39%  avg +0.139R  t  +1.4  total    +28.8R  | 1st half +0.090 2nd half +0.188 | markets + 1/1
+   coin (random side, same entry/stop/exit bar): -0.104R | median spread 0.05R | median bars held 5 | 1999-01 -> 2026-11
+   best market (A): EURUSD -0.153R on 483; worst: EURUSD -0.153R
+
+== 19 LIQUIDITY GRAB reversal (close back + break of grab candle, target recent high)  [D1]
+   A video exits:    76 trades  win  54%  avg +0.221R  t  +1.2  total    +16.8R  | 1st half +0.191 2nd half +0.250 | markets + 1/1
+   B usual exits:    25 trades  win  48%  avg +0.397R  t  +1.3  total     +9.9R  | 1st half +0.186 2nd half +0.592 | markets + 1/1
+   coin (random side, same entry/stop/exit bar): +0.068R | median spread 0.02R | median bars held 5 | 1999-10 -> 2026-11
+   best market (A): EURUSD +0.221R on 76; worst: EURUSD +0.221R
+
+== 20 ORDER BLOCK + confirmation candle (first touch)  [M15]
+   A video exits:  1064 trades  win  38%  avg -0.309R  t  -9.5  total   -329.1R  | 1st half -0.312 2nd half -0.306 | markets + 0/1
+   B usual exits:   634 trades  win  20%  avg -0.401R  t  -8.3  total   -254.5R  | 1st half -0.372 2nd half -0.431 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.271R | median spread 0.24R | median bars held 2 | 2022-11 -> 2026-11
+   best market (A): EURUSD -0.309R on 1064; worst: EURUSD -0.309R
+
+== 20 ORDER BLOCK + confirmation candle (first touch)  [H1]
+   A video exits:  1127 trades  win  43%  avg -0.144R  t  -3.9  total   -162.4R  | 1st half -0.136 2nd half -0.153 | markets + 0/1
+   B usual exits:   681 trades  win  31%  avg -0.078R  t  -1.5  total    -53.1R  | 1st half -0.064 2nd half -0.092 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.141R | median spread 0.11R | median bars held 4 | 2010-10 -> 2026-11
+   best market (A): EURUSD -0.144R on 1127; worst: EURUSD -0.144R
+
+== 20 ORDER BLOCK + confirmation candle (first touch)  [H4]
+   A video exits:   393 trades  win  43%  avg -0.083R  t  -1.2  total    -32.6R  | 1st half -0.039 2nd half -0.126 | markets + 0/1
+   B usual exits:   243 trades  win  31%  avg -0.079R  t  -0.9  total    -19.3R  | 1st half -0.122 2nd half -0.037 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.090R | median spread 0.05R | median bars held 4 | 1999-03 -> 2026-11
+   best market (A): EURUSD -0.083R on 393; worst: EURUSD -0.083R
+
+== 21a SUPPLY/DEMAND zone first return (limit at zone edge)  [M15]
+   A video exits:  2971 trades  win  19%  avg -0.522R  t -25.6  total  -1549.6R  | 1st half -0.515 2nd half -0.529 | markets + 0/1
+   B usual exits:  2040 trades  win  22%  avg -0.361R  t -13.2  total   -737.2R  | 1st half -0.393 2nd half -0.330 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.461R | median spread 0.45R | median bars held nan | 2022-10 -> 2026-11
+   best market (A): EURUSD -0.522R on 2971; worst: EURUSD -0.522R
+
+== 21a SUPPLY/DEMAND zone first return (limit at zone edge)  [H1]
+   A video exits:  3043 trades  win  27%  avg -0.245R  t  -9.5  total   -745.6R  | 1st half -0.193 2nd half -0.297 | markets + 0/1
+   B usual exits:  2025 trades  win  28%  avg -0.155R  t  -5.1  total   -313.6R  | 1st half -0.163 2nd half -0.147 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.192R | median spread 0.18R | median bars held nan | 2010-10 -> 2026-11
+   best market (A): EURUSD -0.245R on 3043; worst: EURUSD -0.245R
+
+== 21a SUPPLY/DEMAND zone first return (limit at zone edge)  [H4]
+   A video exits:  1096 trades  win  28%  avg -0.148R  t  -3.0  total   -162.2R  | 1st half -0.179 2nd half -0.117 | markets + 0/1
+   B usual exits:   747 trades  win  30%  avg -0.121R  t  -2.4  total    -90.7R  | 1st half -0.063 2nd half -0.179 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.076R | median spread 0.10R | median bars held nan | 1999-03 -> 2026-11
+   best market (A): EURUSD -0.148R on 1096; worst: EURUSD -0.148R
+
+== 21a SUPPLY/DEMAND zone first return (limit at zone edge)  [D1]
+   A video exits:   164 trades  win  34%  avg -0.117R  t  -1.1  total    -19.2R  | 1st half -0.062 2nd half -0.173 | markets + 0/1
+   B usual exits:   118 trades  win  34%  avg -0.030R  t  -0.2  total     -3.5R  | 1st half +0.123 2nd half -0.182 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.050R | median spread 0.03R | median bars held nan | 1999-12 -> 2026-08
+   best market (A): EURUSD -0.117R on 164; worst: EURUSD -0.117R
+
+== 21b same, only zones with a fair value gap (video trick)  [M15]
+   A video exits:   962 trades  win  12%  avg -0.600R  t -15.9  total   -577.0R  | 1st half -0.607 2nd half -0.593 | markets + 0/1
+   B usual exits:   667 trades  win  22%  avg -0.353R  t  -7.3  total   -235.4R  | 1st half -0.415 2nd half -0.291 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.496R | median spread 0.48R | median bars held nan | 2022-11 -> 2026-11
+   best market (A): EURUSD -0.600R on 962; worst: EURUSD -0.600R
+
+== 21b same, only zones with a fair value gap (video trick)  [H1]
+   A video exits:   981 trades  win  23%  avg -0.206R  t  -4.0  total   -201.9R  | 1st half -0.162 2nd half -0.249 | markets + 0/1
+   B usual exits:   671 trades  win  31%  avg -0.090R  t  -1.7  total    -60.7R  | 1st half -0.139 2nd half -0.042 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.181R | median spread 0.20R | median bars held nan | 2010-10 -> 2026-11
+   best market (A): EURUSD -0.206R on 981; worst: EURUSD -0.206R
+
+== 21b same, only zones with a fair value gap (video trick)  [H4]
+   A video exits:   418 trades  win  26%  avg -0.144R  t  -1.7  total    -60.0R  | 1st half -0.255 2nd half -0.032 | markets + 0/1
+   B usual exits:   285 trades  win  32%  avg -0.065R  t  -0.8  total    -18.4R  | 1st half -0.018 2nd half -0.111 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.089R | median spread 0.11R | median bars held nan | 1999-03 -> 2026-11
+   best market (A): EURUSD -0.144R on 418; worst: EURUSD -0.144R
+
+== 21b same, only zones with a fair value gap (video trick)  [D1]
+   A video exits:    52 trades  win  29%  avg -0.078R  t  -0.3  total     -4.1R  | 1st half +0.127 2nd half -0.283 | markets + 0/1
+   B usual exits:    37 trades  win  32%  avg -0.068R  t  -0.3  total     -2.5R  | 1st half +0.296 2nd half -0.413 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.070R | median spread 0.04R | median bars held nan | 2000-01 -> 2026-08
+   best market (A): EURUSD -0.078R on 52; worst: EURUSD -0.078R
+
+== 22 WICK sentiment (long lower wick -> up)  [M15]
+   A video exits:  5750 trades  win  22%  avg -0.342R  t -20.7  total  -1968.5R  | 1st half -0.351 2nd half -0.334 | markets + 0/1
+   B usual exits:  2877 trades  win  22%  avg -0.358R  t -15.4  total  -1030.1R  | 1st half -0.378 2nd half -0.338 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.313R | median spread 0.27R | median bars held 4 | 2022-10 -> 2026-11
+   best market (A): EURUSD -0.342R on 5750; worst: EURUSD -0.342R
+
+== 22 WICK sentiment (long lower wick -> up)  [H1]
+   A video exits:  6241 trades  win  28%  avg -0.185R  t -10.9  total  -1157.5R  | 1st half -0.177 2nd half -0.194 | markets + 0/1
+   B usual exits:  2947 trades  win  27%  avg -0.197R  t  -8.0  total   -580.3R  | 1st half -0.201 2nd half -0.193 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.138R | median spread 0.12R | median bars held 5 | 2010-09 -> 2026-11
+   best market (A): EURUSD -0.185R on 6241; worst: EURUSD -0.185R
+
+== 22 WICK sentiment (long lower wick -> up)  [H4]
+   A video exits:  2796 trades  win  30%  avg -0.122R  t  -4.7  total   -340.5R  | 1st half -0.135 2nd half -0.109 | markets + 0/1
+   B usual exits:  1324 trades  win  31%  avg -0.100R  t  -2.6  total   -131.9R  | 1st half -0.101 2nd half -0.099 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.083R | median spread 0.06R | median bars held 7 | 1999-01 -> 2026-11
+   best market (A): EURUSD -0.122R on 2796; worst: EURUSD -0.122R
+
+== 22 WICK sentiment (long lower wick -> up)  [D1]
+   A video exits:   452 trades  win  35%  avg +0.003R  t  +0.0  total     +1.4R  | 1st half +0.108 2nd half -0.101 | markets + 1/1
+   B usual exits:   230 trades  win  38%  avg +0.116R  t  +1.2  total    +26.7R  | 1st half +0.264 2nd half -0.032 | markets + 1/1
+   coin (random side, same entry/stop/exit bar): -0.032R | median spread 0.02R | median bars held 7 | 1999-02 -> 2026-10
+   best market (A): EURUSD +0.003R on 452; worst: EURUSD +0.003R
+
+== 23a FIB GOLDEN ZONE (fractals 10, limit 0.382, stop below 0.618)  [H1]
+   A video exits:  2053 trades  win  28%  avg -0.196R  t  -6.1  total   -402.0R  | 1st half -0.234 2nd half -0.157 | markets + 0/1
+   B usual exits:  1378 trades  win  27%  avg -0.188R  t  -5.2  total   -258.8R  | 1st half -0.175 2nd half -0.201 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.221R | median spread 0.13R | median bars held nan | 2010-10 -> 2026-11
+   best market (A): EURUSD -0.196R on 2053; worst: EURUSD -0.196R
+
+== 23a FIB GOLDEN ZONE (fractals 10, limit 0.382, stop below 0.618)  [H4]
+   A video exits:   891 trades  win  29%  avg -0.095R  t  -1.7  total    -84.5R  | 1st half -0.123 2nd half -0.067 | markets + 0/1
+   B usual exits:   586 trades  win  32%  avg -0.052R  t  -0.9  total    -30.4R  | 1st half +0.014 2nd half -0.117 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.100R | median spread 0.07R | median bars held nan | 1999-01 -> 2026-11
+   best market (A): EURUSD -0.095R on 891; worst: EURUSD -0.095R
+
+== 23b same + 200 EMA confluence  [H1]
+   A video exits:  1445 trades  win  29%  avg -0.185R  t  -5.0  total   -266.8R  | 1st half -0.226 2nd half -0.144 | markets + 0/1
+   B usual exits:  1445 trades  win  28%  avg -0.182R  t  -5.2  total   -263.4R  | 1st half -0.171 2nd half -0.193 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.206R | median spread 0.12R | median bars held nan | 2010-10 -> 2026-11
+   best market (A): EURUSD -0.185R on 1445; worst: EURUSD -0.185R
+
+== 23b same + 200 EMA confluence  [H4]
+   A video exits:   609 trades  win  31%  avg -0.063R  t  -0.9  total    -38.5R  | 1st half -0.089 2nd half -0.038 | markets + 0/1
+   B usual exits:   609 trades  win  32%  avg -0.059R  t  -1.0  total    -35.9R  | 1st half +0.005 2nd half -0.123 | markets + 0/1
+   coin (random side, same entry/stop/exit bar): -0.091R | median spread 0.06R | median bars held nan | 1999-02 -> 2026-11
+   best market (A): EURUSD -0.063R on 609; worst: EURUSD -0.063R
+

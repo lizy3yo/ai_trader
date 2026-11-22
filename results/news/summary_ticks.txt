@@ -1,0 +1,20 @@
+         cases  win_pct  avg_pnl_share
+delay_s                               
+0.2         33   90.909          0.520
+1.0         33   93.939          0.524
+1.5         33   69.697          0.101
+2.0         33   60.606          0.064
+3.0         33   60.606          0.025
+5.0         33   51.515         -0.028
+30.0        33   45.455         -0.021
+60.0        33   45.455         -0.103
+300.0       33   48.485         -0.034
+
+Seconds after 08:30:00 when XM's quote jumps (median per market):
+m
+EURUSD       1.50
+GBPUSD       1.25
+GOLD         1.50
+US100Cash    6.75
+US500Cash    4.25
+USDJPY       1.25
