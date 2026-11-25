@@ -1,0 +1,67 @@
+# How To Identify Trends in Markets Never Guess Again
+# duration 5.7 min
+
+[00:00] by itself has some problems. Let me explain. As you can see here, this indicator is doing
+[00:04] a great job at finding the trend. It's great at showing when the market has high momentum
+[00:09] in either direction. The problem is the indicator is also giving buy and sell signals even when
+[00:15] the market is moving sideways and doesn't have a lot of momentum. And as we all know,
+[00:19] when the market is moving sideways with little momentum, it's very risky and very hard to
+[00:25] predict which direction it will go. That's exactly why if you just use this indicator
+[00:29] by itself and went in every time it said buy, your portfolio probably wouldn't look too hot.
+[00:35] But I'm going to show you a solution to this problem so we only go in if the market is truly
+[00:40] in a trend. The first strategy I'm going to share with you is a great one to have in your trading
+[00:45] arsenal and that involves adding three super trend indicators. Let's go a little more in depth.
+[00:50] Once you have three super trend indicators added to your chart, you're going to want to change
+[00:54] the settings a bit. Go to the inputs tab and change the ATR period to 12 and the ATR multiplier to
+[01:00] 3. The next one you're going to set it as 10 and then to 1, then the third one you're going to set
+[01:05] it as 11 then 2. Then go to the style tab and turn off all these long and short icons. So when
+[01:11] you're done, your chart should look something like this. Now how this strategy works is we will
+[01:16] only go in if all the lines are the same color. Let me show you an example. So here you can see
+[01:21] two of the lines are green but one of the lines are red. This is telling us that the market isn't
+[01:27] in full momentum yet and it's moving sideways so we don't go in yet. We wait for a little bit until
+[01:33] all the lines turn green. We enter a long position here and look what happens. The chart goes up.
+[01:38] Let's look at one more example. Here we're looking for a short trade. Two of the top lines
+[01:42] are red but the bottom line is still green. We wait it out until the lines all turn red. Enter
+[01:48] a short trade here, profit. Now you may be asking yourself, but how do I know when to exit the trade?
+[01:54] Well that's a very good question. There are actually a lot of different ways to know
+[01:58] when to exit the trade. You can do the classic set a take profit at 1.5 ratio. Whenever the price
+[02:03] hits that mark you exit the trade. Another exit strategy is where one of the lines change color.
+[02:09] So here you can see all the lines turn the same color. We entered, we got a bunch of profit. Then
+[02:14] once one of the lines turn red we exit the trade. Another strategy we can use is pairing the super
+[02:20] trend indicator with the 200 day moving average. Why this strategy is so powerful is because the
+[02:25] super trend indicator is very good at finding short term trends and the 200 day is good at
+[02:31] finding long term trends. That's why pairing both of these indicators is like magic. Let's add
+[02:36] these indicators to our chart. Go to the indicators tab, add the super trend indicator,
+[02:40] and just keep the default settings. Next, add the exponential moving average and change the length
+[02:46] to 200. Now that we have the indicator set up, let's move to how to actually use this strategy.
+[02:51] The strategy is pretty simple. We will only enter a long trade if the super trend line is green
+[02:56] and the price is above the 200 day moving average. We only enter a short trade if the super trend
+[03:01] line is red and the price is below the 200 day moving average. Let me show you an example. So
+[03:07] here you can see the super trend line is green but the price is not above the 200 day moving
+[03:11] average yet, so we wait. Once the price is over the 200 day and the line is still green, this is
+[03:17] where we enter the trade. You can exit the trade by doing a 1.5 profit ratio or by selling simply
+[03:24] when the super trend line turns red. Let's take a look at a short example. As you can see the super
+[03:29] trend line is red but the price is still above the 200 day. We wait for the price to go below
+[03:34] the 200 day, make sure the super trend line is still red, and then we enter the trade.
+[03:39] Next, I'm going to show you a bonus strategy using the Ichimoku indicator. To add this indicator,
+[03:44] go to the indicators tab and type in Ichimoku. We are also going to clean up our chart a bit
+[03:49] because this indicator's default settings are really messy. Just uncheck the top five boxes
+[03:54] and then change these plot backgrounds to purple so it's easier to read. Now that we have that set
+[03:59] up, let me explain how the strategy works. So this purple area is called the Kumo Cloud. We will only
+[04:05] enter a long trade if the super trend line is green and the price is above the Kumo Cloud. We
+[04:11] will not enter the trade if the price is in or below the cloud. It's the exact opposite for shorting.
+[04:17] We will only enter a short trade if the super trend line is red and the price is below the
+[04:22] Kumo Cloud. Let me show you an example. So here the super trend line is green but the price is
+[04:27] still below the Kumo Cloud. So we wait. Then the price enters the Kumo Cloud but we still wait
+[04:33] until it's above the Kumo Cloud. We wait, then it finally goes up. We make sure the super trend
+[04:38] line is still green and then we enter the trade. Here's a short example. The super trend line is
+[04:44] red. We don't enter until the price goes below the Kumo Cloud. Once it does, we enter the trade.
+[04:51] For exit strategies, you can again do the 1.5 profit ratio or you can exit the trade once the price
+[04:57] goes inside the Kumo Cloud. So here we entered a trade because the super trend line was green
+[05:03] and the price was above the Kumo Cloud. The price starts to go, then heads back down into
+[05:08] the Kumo Cloud. The moment the price hits that cloud, we exit the trade. I just showed you
+[05:13] three different strategies to use with the super trend indicator. All I ask in return is if you
+[05:18] take two seconds out of your day and like this video. Try these three strategies and let me know
+[05:22] which one works best for you. If you want to see four price action secrets that only the top 5%
+[05:28] of traders know, watch this video because I give away some pretty insane secrets.
+[05:33] Thanks for watching and I'll see you guys next time.

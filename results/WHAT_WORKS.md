@@ -1,4 +1,4 @@
-# What works — master log (updated 2026-11-22, after round 24)
+# What works — master log (updated 2026-11-23, after round 25)
 
 After 21 research rounds and 50,000+ tested setups (gold, silver, BTC, ETH, S&P 500, Nasdaq,
 10 other indices, 7 FX majors, 735 US stocks, 30+ YouTube strategies), these are the only
@@ -66,7 +66,10 @@ Note: the "presidential cycle" timing trick did **worse** than just holding (+97
 | Rule | "Gold Scalping" video entry (1-hour + 15-minute trend, 15-minute zone, 1-minute sweep + close back) on **US100Cash**, with the usual exits: stop 1.5 × ATR(15-minute), target 1.5 × stop, EMA200 direction, flat 16:00 NY |
 | Result | 341 trades, +0.223R/trade, luck score 3.4, positive in all 9 stop/target settings and every month Jul–Nov 2026 |
 | Why not proven | Only 4 months of data; best of ~900 combinations; loses on the S&P 500 |
-| Next step | Demo forward test only |
+| Recheck 2026-11-24 | `results/NASDAQ_LEAD_CHECK.md`: code clean (no look-ahead); best of 1,782 combinations (luck alone
+  gives a best score ~3.9, it has 4.0); per-day luck score 2.3; loses on 10/11 markets incl. S&P. Fresh days Nov 12–23:
+  +0.25R on 38 trades (S&P also +0.26R those days → likely market conditions) |
+| Next step | Demo forward test, ~60 trading days; keep if avg > +0.05R and per-day luck score >= 2 |
 
 ### Portfolio of A + B + C (whole history, in-sample)
 Monthly results barely move together (correlations −0.16 to 0.03). To earn **$500/month**
@@ -105,6 +108,12 @@ Launcher: `run_portfolio.bat` (demo first).
   the "best" MACD 2/60/2 makes 4.7%/yr vs 12.5% holding; wider ATR stops get hit less (76% → 64%) but
   still lose; RSI divergence N=2 matches the 81% win rate but on only 22 trades in 15 years; waiting in
   cash when the S&P looks stretched ended level with plain monthly buying (2.63x vs 2.64x)
+- Round 25 (7 Trading Lab videos, `results/R25_PROTOCOL.md`, `results/video_r25/summary.txt`): MACD "86% win rate"
+  (cross beyond zero + EMA200; real win rate 23–43%), Bollinger(30,2) + RSI(13) and its divergence version,
+  1-minute Williams-fractal scalping (−0.62R per trade on M1), Heikin Ashi doji + Stochastic, marubozu levels,
+  mean reversion to SMA50, weak vs strong pullbacks, 3 SuperTrends / SuperTrend + EMA200 / + Ichimoku cloud,
+  momentum-candle breakouts with a Chandelier trail: **0 of 160 pass; every rule loses in every session**
+  (the London + NY overlap is again the least bad)
 - Confluence setups, EMA universe (5,760 combos), macro filters, US single stocks, broad
   multi-market trend following, BTC breakouts, presidential cycle timing
 

@@ -1,0 +1,59 @@
+# EASY Scalping Strategy For Day Trading High Win Rate Strategy
+# duration 4.6 min
+
+[00:00] In this video, I'm going to show you a simple scalping strategy that works perfect for the one minute time frame
+[00:05] It uses a special indicator called the Williams fractals indicator
+[00:09] And we're gonna combine it with some other indicators to make it that much more effective
+[00:13] It's easy to use works in almost all markets and most importantly it works
+[00:18] Let's dive straight into it first things first get on trading view or whatever trading chart platform you use right now
+[00:24] I have my time frame set to one minute, but this strategy will work for almost all time frames
+[00:29] Let's add the Williams fractals indicator first to do that go to the indicators tab type in Williams fractals
+[00:35] And it's gonna be the one right here the default settings will work perfect
+[00:39] Just make sure the period is set to 2 and for the colors
+[00:42] It's originally red then green, but I flipped them to green and then red so it's easier to understand when reading the chart next
+[00:50] We're gonna add some moving averages go back to the indicators tab and type in three moving averages
+[00:56] It should be this one by advent trading once you have that added
+[00:59] We're gonna change the settings a bit go up to the settings of that indicator change length 1 to 20 change length 2 to 50
+[01:07] And length 3 to 100 then for simplicity sake I'm gonna change the colors of the lines to green
+[01:13] Yellow and red in that order now that we have the indicators added
+[01:17] Let's go on to how the strategy actually works
+[01:19] The first rule of this strategy is you can only go long if the 20 day the green line is above the 50 day
+[01:27] The yellow line and the 50 day is above the hundred day if they are crossing each other like this
+[01:32] Then you should not enter the trade
+[01:34] It's the complete opposite for a short trade
+[01:37] So the 100 should be on the top the 50 in the middle and the 20 on the bottom now that we know how the
+[01:43] Moving averages should look let's move on to know when to enter into a trade to enter a long trade
+[01:48] The price has to pull back under the 20 day moving average or under the 50 day moving average
+[01:54] Then you also have to see a Williams fractal green arrow. This will be your entry signal
+[02:00] Let me show you an example so you can better understand what I'm talking about
+[02:04] So first things first, we made sure the moving averages are in the correct order and they are not crossing each other
+[02:10] Then we wait for the price to cross under the 20 day moving average
+[02:14] We keep waiting till the Williams fractal indicator gives us the green arrow for the go-ahead to enter the trade
+[02:21] Once it does we create a long position put the stop-loss right below the 50 day and then have a
+[02:26] 1.5 profit ratio as you can see in this example
+[02:30] The strategy worked out perfect and we made money if the price keeps moving down before the Williams fractal gives a green arrow
+[02:36] And crosses the 50 day then gives a green arrow
+[02:39] You're gonna do the same thing and enter the trade here
+[02:42] But this time you're gonna add a stop-loss right below the hundred day and still set a 1.5 ratio
+[02:48] Now there's a very important rule
+[02:51] You must follow for this trading strategy to be profitable if the price moves below the hundred day moving average
+[02:57] You do not enter a trade on the green arrow from the Williams fractal indicator
+[03:02] So as you can see here the price moves below the hundred day
+[03:05] Then the Williams fractal gives a green arrow and as you can see the price drops again
+[03:10] So if the price ever closes below the hundred day just disregard the next green arrow
+[03:15] Because the chance that it'll drop even more is a lot higher now
+[03:19] Let's take an example of a short trade with this strategy first
+[03:22] Make sure all the lines are in the correct order with the hundred day on top and the 20 on bottom
+[03:27] Then we wait for the price to cross above the 20 day then wait for a red arrow from the Williams fractal indicator
+[03:34] Once we get the signal we enter the trade here add a stop-loss right above the 50 day
+[03:39] And then set a 1.5 profit ratio
+[03:42] You should also understand that you have to trust this strategy
+[03:45] It may take some time before the price hits your profit mark
+[03:49] You have to trust this strategy and stay in it as an important note
+[03:52] You should also realize that you will get a ton of buy signals
+[03:56] Especially if you're trading on the one-minute time frame if you are it's extremely important
+[04:01] You make sure that your broker or exchange has very low fees
+[04:05] Otherwise the fees will ruin the gains because of the volume of trades you're taking
+[04:09] I just showed you a winning strategy using moving averages and Williams fractal indicator
+[04:14] All I ask in return is if you take two seconds out of your day and like this video if you want to see
+[04:19] One of my top favorite strategies I use on a daily basis. Check out this video and I'll see you guys next time

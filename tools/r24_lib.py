@@ -144,7 +144,7 @@ def walk_custom(B, fi, d, fp, stop, exit_sig=None, targets=(), be_after_first=Fa
     stop: initial stop price. targets: [(price, fraction)], scaled out in order (not on the fill bar).
     exit_sig: bool array, True on bar k's close -> exit the rest at bar k+1's open.
     trail_line: optional array; the stop ratchets to it (in the trade's favour only).
-    be_after_first: move the stop to the entry once the first target fills.
+    be_after_first: move the stop to the entry once the first target fills ("tp1": to that target).
     dyn_target: optional array; the rest exits at dyn_target[k] when bar k reaches it (not on the fill bar).
     Shorts pay the spread on exit (ask = bid + spread). Swap per night held, weighted by size."""
     o, h, l, c, sp, n = B["o"], B["h"], B["l"], B["c"], B["sp"], B["n"]
@@ -184,7 +184,8 @@ def walk_custom(B, fi, d, fp, stop, exit_sig=None, targets=(), be_after_first=Fa
                     left -= q
                     ti += 1
                     if ti == 1 and be_after_first:
-                        st = max(st, fp) if d > 0 else min(st, fp)
+                        lock = tp if be_after_first == "tp1" else fp      # "tp1": stop to the first target (r25)
+                        st = max(st, lock) if d > 0 else min(st, lock)
                 else:
                     break
             if left <= 1e-9:

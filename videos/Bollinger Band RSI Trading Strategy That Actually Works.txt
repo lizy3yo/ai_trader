@@ -1,0 +1,119 @@
+# Bollinger Band RSI Trading Strategy That Actually Works
+# duration 6.7 min
+
+[00:00] In this video, I'm going to show you a trading strategy that works so good,
+[00:03] I just have to tell you guys. And it involves using Bollinger Bands and RSI. It's simple,
+[00:10] easy to use, and has a pretty high success rate if you use it correctly.
+[00:13] Well enough talk, let's get straight to it.
+[00:16] The first step for this strategy is setting up the Bollinger Bands.
+[00:19] If you've never used Bollinger Bands before, you're lucky you clicked this video.
+[00:22] Because this indicator is absolutely incredible,
+[00:26] and it's a pretty great way to find support and resistance levels.
+[00:29] So the first thing we want to do is go to Trading View or whatever trading chart platform you use.
+[00:34] Click the indicators tab and type in Bollinger Bands.
+[00:37] Now the default settings Trading View will give you are pretty nice,
+[00:41] but we want to change them for this specific strategy.
+[00:44] First thing you want to do is go to the length section and change the value to 30.
+[00:48] Make sure the standard deviation is set to 2.
+[00:51] Then I'm also going to remove the background of the indicator.
+[00:54] This is all personal preference, you can do whatever you prefer here.
+[00:57] So if you didn't know, this is how Bollinger Bands work.
+[01:00] The center line is a moving average.
+[01:02] So whatever amount that length is,
+[01:04] this indicator is going back that many candlesticks and finding the average between them.
+[01:10] So for this strategy, we are going back 30 candlesticks.
+[01:13] The lower and upper lines are standard deviation lines.
+[01:17] Alright, we got the Bollinger Bands set up, now let's add RSI.
+[01:20] To do this, just go to your indicators tab, type in RSI,
+[01:24] and then click this top one that says relative strength index.
+[01:27] Now that we have RSI added, let's modify the settings a bit.
+[01:31] Make sure the upper band is set to 70 and the lower band is set to 30.
+[01:35] Then the length is probably set to 14.
+[01:37] For this specific strategy, we want it to be set to 13.
+[01:41] If you haven't used RSI before,
+[01:43] it's a great indicator to tell you if a certain security is being overbought or oversold.
+[01:48] If the line is above the 70 value, it's being overbought.
+[01:51] If the line is below the 30 value, it's being oversold.
+[01:55] Now it's time to pair these two indicators together and get some profitable trades going.
+[01:59] Make sure you watch the rest of this video because I'm going to explain a crucial tip
+[02:04] to make this strategy go from working just okay to turn it into a money-making machine.
+[02:09] So there are two different strategies you can choose from when using these indicators.
+[02:13] Both of these strategies are built around the concept called mean reversion.
+[02:18] What's mean reversion you may ask?
+[02:20] Well, mean refers to the word average and the word reversion means returning to.
+[02:26] So to put it simply, the phrase mean reversion just means returning to the average,
+[02:31] which is exactly what we're going to be shooting for with this strategy.
+[02:35] So as an example, in most cases, if there's an extreme price movement in one direction,
+[02:40] whether it's up or down, we can pretty much predict after that big price movement
+[02:45] that the price will return back to the average, the moving average right here.
+[02:49] So if the price goes above the upper Bollinger Band, we want to enter a short trade.
+[02:54] If the price goes below the bottom Bollinger Band, we want to enter a long trade.
+[02:59] Simple enough, right?
+[03:00] Well, if you did this by itself, odds are it wouldn't work too good.
+[03:04] That's why we added the RSI earlier.
+[03:06] So as you can see in this example, the price went above or below the Bollinger Bands
+[03:11] many times, giving lots of false signals.
+[03:13] So if you went in every time here, you probably lost money.
+[03:17] To solve this issue, we are going to add one more requirement.
+[03:21] You can only go in if the RSI hits an extreme value,
+[03:25] meaning we can only enter a long trade if the price moves below the lower Bollinger Band
+[03:30] and the RSI goes below the value of 25.
+[03:34] For shorting, we will only enter a trade if the price goes above the upper Bollinger Band
+[03:39] and the RSI goes over the value of 75.
+[03:42] So as an example here, we are looking at Apple
+[03:45] and the price starts going below the bottom Bollinger Band.
+[03:48] But at this point in time, the RSI is still not where we want it to be.
+[03:52] So we wait it out a bit until the line goes below 25,
+[03:56] which it proceeds to go down all the way to 20.
+[03:59] We enter a long trade at this point and the price returns to the average
+[04:04] just like we predicted it would.
+[04:05] Now there's some crucial information you need to know about this strategy
+[04:09] or else it simply just won't work.
+[04:11] This next tip I'm about to tell you is the difference between
+[04:14] making this strategy profitable or making it a money loser.
+[04:18] Where this strategy has its faults is when the market is moving sideways.
+[04:22] For almost all trading strategies, when the market is moving sideways,
+[04:26] it's a lot harder to predict.
+[04:27] So as an example here, the price goes below the lower Bollinger Bands
+[04:31] and the RSI is below 25, but the price just keeps on dropping and dropping.
+[04:37] So if you entered here, you would have an absolute massive loss.
+[04:41] So now I'm going to show you a nice little trick
+[04:42] so you know what the price is going to do before it even happens.
+[04:46] So in this example, notice how skinny the Bollinger Bands are at this point in time.
+[04:51] They are very close together and there's barely any price movement
+[04:54] and the market is moving sideways.
+[04:57] You can also see that the RSI is being very tame
+[05:01] and staying in between the purple rectangle
+[05:04] and not going above or below the major points we made before.
+[05:07] This alone should immediately raise a huge red flag.
+[05:11] Most times when the market is like this moving sideways for a while,
+[05:15] when the price does break in a certain direction,
+[05:17] it goes in that direction with huge amounts of momentum.
+[05:21] So in these types of examples,
+[05:23] you never want to trade trying to catch a falling knife
+[05:26] when the price starts acting like this.
+[05:28] Let me show you another strategy we can use to help solve this
+[05:31] that works like absolute magic.
+[05:33] Here you can see the price starts to drop to the lower Bollinger Band
+[05:37] and then reverses.
+[05:38] The next time it comes down,
+[05:39] it makes a new lower low from the previous low,
+[05:42] but something interesting is happening.
+[05:44] The RSI made a higher low.
+[05:47] So we have price making a lower low,
+[05:49] but the RSI is making a higher low.
+[05:51] This right here is called divergence
+[05:53] and it's an absolute great sign to enter a trade,
+[05:56] especially if RSI was previously below 25
+[06:01] and the price went below the lower Bollinger Band.
+[06:03] If this happens, there's an extremely great chance
+[06:06] the price will reverse and make a new higher high.
+[06:09] I just showed you how to pair the Bollinger Bands with RSI
+[06:12] and make it a profitable trading strategy.
+[06:15] All I ask in return is if you can take two seconds
+[06:17] out of your day and like this video.
+[06:19] You should also watch my other video
+[06:21] where I go over my MACD strategy,
+[06:23] which gets an 86% win rate,
+[06:25] which is absolutely insane when it comes to trading.
+[06:28] So go check that out and I'll see you guys next time.

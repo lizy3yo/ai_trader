@@ -1,0 +1,77 @@
+# The Heikin Ashi Trading Strategy Simple Effective
+# duration 6.1 min
+
+[00:00] In this video, I'm gonna show you a strategy using the Hakanashi indicator.
+[00:04] It's great at finding trends and even better at finding reversals.
+[00:07] I'm also gonna be adding another indicator to this strategy to make it that much more effective.
+[00:12] Let's get straight to it. For all the beginners out there or for the people who don't know what the Hakanashi indicator is,
+[00:19] let me give you a quick overview. So what we're looking at now looks as if it's just a normal chart, right?
+[00:25] Well, actually we're looking at the Hakanashi indicator at work. Hakanashi actually means average bar in Japanese.
+[00:32] So that's exactly what it's doing, finding the average in the candlesticks.
+[00:36] So this is the real-time chart and this is the Hakanashi chart.
+[00:40] So just make sure in the back of your head, you know the Hakanashi is not the real price.
+[00:45] It's the average price. Instead of just looking at the Hakanashi candles,
+[00:49] we're gonna be looking at both the real-time and the Hakanashi at the same time.
+[00:53] So we can read and understand the chart better. To do this, just go to trading view, go to the indicators tab and type in Hakanashi.
+[01:01] This will show both the real-time candles above and the Hakanashi candlesticks right below it.
+[01:06] Now that we have the indicator added, let's move on to the strategy.
+[01:09] So when trading, it's a lot harder to find trends than you might think.
+[01:13] Not all trends are gonna look this simple and just have all green candlesticks going up.
+[01:18] Most of the time, they're gonna look like this. A strong trend going up,
+[01:21] but having multiple pullbacks with red candlesticks, which also might give you false signals on when to sell.
+[01:28] That's where the Hakanashi comes in. Instead of looking at this trend with a bunch of false signals that may get you to panic sell,
+[01:34] we're gonna be looking at the Hakanashi. In most cases, it'll have all the same color candlesticks and a strong trend.
+[01:40] This way, it's easier to identify the trend in real time. That's exactly what the Hakanashi is for.
+[01:46] It helps eliminate unwanted noise and shows a clearer version of the price movement.
+[01:50] Let's move on to how to identify the trend. There are three simple rules you must follow.
+[01:56] To identify an uptrend, the Hakanashi candlesticks must be green, they must have large bodies, and they have no lower wicks.
+[02:04] In this example, this would be a strong long trend. All the candles are green, they have large bodies, and they don't have lower wicks.
+[02:11] It's the complete opposite for a downtrend. All the candlesticks must be red, have large bodies, and have no upper wicks.
+[02:18] So we all know charts gain and lose momentum all the time. After a strong upwards trend, most of the time,
+[02:24] the chart will lose momentum and do a reversal in the opposite direction.
+[02:28] Luckily, the Hakanashi is great at finding when that moment is about to happen.
+[02:33] You can identify when a reversal is about to happen by this, a doji candle.
+[02:38] A doji candle is a candlestick with wicks on both sides, has a small body, and it can be either color depending if you want to go long or short.
+[02:46] So we're going to take advantage of what we just learned. The only rule you have to follow is you only enter after you see a doji candle,
+[02:54] and you wait for two candles in the opposite direction with opposite features.
+[02:59] Let me show you an example so you know what I mean. So here you can see the price is making a downtrend.
+[03:04] Then we see the chart make a doji candle in the opposite color, which indicates that there's a very good chance the price will make a reversal.
+[03:12] Then we wait for two green candles with only wicks on the top to appear to confirm the reversal.
+[03:18] If the candle has a wick on the top and the bottom, we do not count that candle.
+[03:23] Once the second candle with a wick only on the top appears, we enter the trade.
+[03:28] So this right here will be our entry signal. Let me show you an example of a short.
+[03:32] The market is in an uptrend. We wait to see a doji candle appear in the opposite color.
+[03:37] We then wait for two large red candles to appear with only wicks on the bottom.
+[03:42] Once we see the two candlesticks, we enter the trade.
+[03:45] So that's the Hakanashi indicator explained simply in a nutshell.
+[03:48] Now I'm going to show you how to add another indicator to this strategy to make it that much more effective and more importantly, more profitable.
+[03:56] The indicator we're going to be adding to the strategy is the Stochastics indicator.
+[04:00] I'm not going to be going too in depth with this indicator because one, it's very simple to use.
+[04:06] And two, I don't want this video to be too long to describe it simply.
+[04:10] The Stochastics indicator is a lot like RSI, as in if the lines are crossing above the top line, the market is being overbought.
+[04:18] If the lines are crossing below the bottom line, the market is being oversold.
+[04:22] So as an example, here, the lines are crossing below the bottom line, indicating the market is oversold.
+[04:28] And it's likely to reverse upwards.
+[04:30] Just like most indicators, though, this indicator by itself isn't very good.
+[04:35] But combined with other indicators, it's extremely powerful.
+[04:38] To add this indicator, go to the indicators tab, type in Stochastics, and click this one right here.
+[04:44] Now let me show you how to combine these two indicators to make a very powerful strategy.
+[04:49] First things first, if we want to go long, we want to find a point in the chart where the Scholastics indicator is crossing below the bottom line and there is weak downwards momentum.
+[04:59] We do not want to enter a trade if the Scholastics lines are crossing below the bottom line and there is strong downwards momentum.
+[05:07] Because odds are the price will keep on falling.
+[05:10] Here's a perfect example.
+[05:11] The Scholastic lines are crossing below the bottom line.
+[05:14] There's a downtrend, but a very weak downtrend.
+[05:17] We then wait for a doji candle to appear.
+[05:19] Once it does, wait for two large body candlesticks with only wicks at the top.
+[05:24] Then we enter the trade.
+[05:26] Here's one more example.
+[05:27] Scholastic lines are crossing below the bottom line.
+[05:30] There's a weak downtrend.
+[05:31] Wait for the doji candle.
+[05:32] Wait for two large green candles with only wicks on top.
+[05:35] Enter the trade, profit.
+[05:37] I just showed you a profitable trading strategy using the Hakanashi and Scholastics indicator.
+[05:43] All I ask in return is if you take two seconds out of your day and like this video.
+[05:47] If you want to see one of the strategies I use when day trading, check out this video right here because this strategy works great on the one minute time frame.
+[05:55] I'll see you guys next time.

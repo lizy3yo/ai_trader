@@ -1,0 +1,202 @@
+ROUND 25 - 7 Trading Lab videos (A = video exits, B = usual exits). Real XM spread + swap.
+Columns: trades, win%, avg R, luck score t, markets positive, halves, coin, 2025-26 (held back).
+
+                                                rule  tf ex     n    win   avgR        t   mk     h1     h2   coin  r2526  PASS
+1a MACD cross beyond zero + EMA200, stop past EMA200  D1  A   640 37.812 -0.134   -2.848 2/11 -0.080 -0.189 -0.082 -0.540 False
+1a MACD cross beyond zero + EMA200, stop past EMA200  D1  B   640 34.062 -0.062   -1.121 3/11  0.011 -0.135 -0.082 -0.349 False
+1a MACD cross beyond zero + EMA200, stop past EMA200  H1  A  9104 32.821 -0.199  -16.184 0/11 -0.212 -0.186 -0.177 -0.251 False
+1a MACD cross beyond zero + EMA200, stop past EMA200  H1  B  9104 28.976 -0.148  -10.346 1/11 -0.137 -0.158 -0.177 -0.204 False
+1a MACD cross beyond zero + EMA200, stop past EMA200  H4  A  3501 35.418 -0.147   -7.292 1/11 -0.155 -0.139 -0.129 -0.153 False
+1a MACD cross beyond zero + EMA200, stop past EMA200  H4  B  3501 31.648 -0.078   -3.312 4/11 -0.091 -0.064 -0.129 -0.105 False
+1a MACD cross beyond zero + EMA200, stop past EMA200 M15  A 10603 27.983 -0.312  -28.564 0/11 -0.315 -0.308 -0.281 -0.306 False
+1a MACD cross beyond zero + EMA200, stop past EMA200 M15  B 10603 22.437 -0.342  -27.939 0/11 -0.332 -0.351 -0.281 -0.356 False
+1a MACD cross beyond zero + EMA200, stop past EMA200  M5  A 10346 23.265 -0.433  -41.074 0/11 -0.444 -0.421 -0.416 -0.421 False
+1a MACD cross beyond zero + EMA200, stop past EMA200  M5  B 10346 15.475 -0.549  -49.455 0/11 -0.578 -0.521 -0.416 -0.539 False
+           1b same + at a 2-touch support/resistance  D1  A   124 43.548 -0.002   -0.016 5/11  0.012 -0.016 -0.098 -0.883 False
+           1b same + at a 2-touch support/resistance  D1  B   124 41.129  0.142    1.101 6/11  0.307 -0.023 -0.098 -0.661 False
+           1b same + at a 2-touch support/resistance  H1  A  1651 33.131 -0.191   -6.609 2/11 -0.211 -0.170 -0.173 -0.204 False
+           1b same + at a 2-touch support/resistance  H1  B  1651 29.316 -0.136   -4.072 3/11 -0.149 -0.124 -0.173 -0.134 False
+           1b same + at a 2-touch support/resistance  H4  A   718 36.769 -0.113   -2.506 2/11 -0.129 -0.096 -0.092 -0.132 False
+           1b same + at a 2-touch support/resistance  H4  B   718 31.337 -0.088   -1.702 5/11 -0.133 -0.043 -0.092 -0.236 False
+           1b same + at a 2-touch support/resistance M15  A  2006 28.764 -0.294  -11.623 0/11 -0.303 -0.286 -0.269 -0.288 False
+           1b same + at a 2-touch support/resistance M15  B  2006 22.034 -0.355  -12.728 0/11 -0.343 -0.367 -0.269 -0.377 False
+           1b same + at a 2-touch support/resistance  M5  A  2095 23.294 -0.431  -18.559 0/11 -0.449 -0.412 -0.406 -0.421 False
+           1b same + at a 2-touch support/resistance  M5  B  2095 15.704 -0.538  -22.296 0/11 -0.528 -0.547 -0.406 -0.525 False
+     2a BB(30,2) + RSI(13) 25/75, target middle band  D1  A   878 41.686 -0.138   -3.679 2/11 -0.129 -0.147 -0.066  0.168 False
+     2a BB(30,2) + RSI(13) 25/75, target middle band  D1  B    26 30.769 -0.125   -0.454 5/11  0.113 -0.363 -0.066    NaN False
+     2a BB(30,2) + RSI(13) 25/75, target middle band  H1  A 15260 41.737 -0.172  -20.110 0/11 -0.170 -0.174 -0.123 -0.137 False
+     2a BB(30,2) + RSI(13) 25/75, target middle band  H1  B   636 29.245 -0.137   -2.530 3/11 -0.173 -0.100 -0.123  0.197 False
+     2a BB(30,2) + RSI(13) 25/75, target middle band  H4  A  5371 45.392 -0.113   -7.913 1/11 -0.095 -0.130 -0.073 -0.050 False
+     2a BB(30,2) + RSI(13) 25/75, target middle band  H4  B   196 34.184 -0.006   -0.059 5/11  0.111 -0.123 -0.073  0.245 False
+     2a BB(30,2) + RSI(13) 25/75, target middle band M15  A 16354 38.621 -0.192  -22.587 0/11 -0.186 -0.198 -0.181 -0.199 False
+     2a BB(30,2) + RSI(13) 25/75, target middle band M15  B   753 25.232 -0.249   -5.224 1/11 -0.252 -0.246 -0.181 -0.218 False
+                          2b same, skip narrow bands  D1  A   871 41.791 -0.134   -3.555 4/11 -0.129 -0.139 -0.065  0.164 False
+                          2b same, skip narrow bands  D1  B    25 32.000 -0.089   -0.313 5/10  0.208 -0.363 -0.065    NaN False
+                          2b same, skip narrow bands  H1  A 14964 41.894 -0.169  -19.661 0/11 -0.168 -0.171 -0.122 -0.132 False
+                          2b same, skip narrow bands  H1  B   615 28.943 -0.145   -2.652 3/11 -0.183 -0.108 -0.122  0.203 False
+                          2b same, skip narrow bands  H4  A  5269 45.379 -0.113   -7.863 0/11 -0.093 -0.133 -0.072 -0.048 False
+                          2b same, skip narrow bands  H4  B   191 34.555  0.005    0.049 6/11  0.083 -0.072 -0.072  0.245 False
+                          2b same, skip narrow bands M15  A 16060 38.767 -0.191  -22.247 0/11 -0.188 -0.193 -0.179 -0.194 False
+                          2b same, skip narrow bands M15  B   717 24.686 -0.266   -5.472 1/11 -0.281 -0.250 -0.179 -0.219 False
+          2c BB + RSI divergence, target middle band  D1  A   328 34.756 -0.184   -2.665 2/11 -0.359 -0.008 -0.051 -0.165 False
+          2c BB + RSI divergence, target middle band  D1  B     4  0.000 -1.031  -50.280  0/3 -1.042 -1.021 -0.051    NaN False
+          2c BB + RSI divergence, target middle band  H1  A  4507 38.141 -0.174  -10.281 1/11 -0.178 -0.171 -0.151 -0.093 False
+          2c BB + RSI divergence, target middle band  H1  B    83 28.916 -0.144   -0.961 4/11 -0.136 -0.151 -0.151  0.491 False
+          2c BB + RSI divergence, target middle band  H4  A  1871 40.460 -0.073   -2.597 4/11 -0.081 -0.065 -0.089 -0.227 False
+          2c BB + RSI divergence, target middle band  H4  B    16 62.500  0.858    2.293  5/9  0.857  0.858 -0.089  0.464 False
+          2c BB + RSI divergence, target middle band M15  A  5745 37.128 -0.180  -11.904 0/11 -0.177 -0.183 -0.211 -0.195 False
+          2c BB + RSI divergence, target middle band M15  B   165 27.273 -0.186   -1.785 3/11 -0.086 -0.285 -0.211 -0.423 False
+                3a FRACTAL SCALP SMA 20/50/100, 1.5R  H1  A 14072 36.335 -0.116  -11.419 0/11 -0.109 -0.123 -0.116 -0.124 False
+                3a FRACTAL SCALP SMA 20/50/100, 1.5R  H1  B 12783 28.874 -0.153  -12.693 0/11 -0.155 -0.150 -0.116 -0.114 False
+                3a FRACTAL SCALP SMA 20/50/100, 1.5R  M1  A 16288 15.398 -0.622  -87.270 0/11 -0.641 -0.603 -0.607 -0.622 False
+                3a FRACTAL SCALP SMA 20/50/100, 1.5R  M1  B 15056  6.761 -0.798 -130.039 0/11 -0.801 -0.795 -0.607 -0.798 False
+                3a FRACTAL SCALP SMA 20/50/100, 1.5R M15  A 14225 32.499 -0.206  -20.825 0/11 -0.214 -0.197 -0.194 -0.198 False
+                3a FRACTAL SCALP SMA 20/50/100, 1.5R M15  B 12878 23.824 -0.305  -26.846 0/11 -0.335 -0.274 -0.194 -0.274 False
+                3a FRACTAL SCALP SMA 20/50/100, 1.5R  M5  A 14156 26.031 -0.365  -39.288 1/11 -0.367 -0.363 -0.350 -0.359 False
+                3a FRACTAL SCALP SMA 20/50/100, 1.5R  M5  B 12846 16.480 -0.514  -51.922 0/11 -0.501 -0.527 -0.350 -0.508 False
+                3b FRACTAL SCALP EMA 20/50/100, 1.5R  H1  A 16490 34.833 -0.150  -16.180 0/11 -0.164 -0.137 -0.136 -0.127 False
+                3b FRACTAL SCALP EMA 20/50/100, 1.5R  H1  B 15994 28.204 -0.173  -16.211 0/11 -0.191 -0.156 -0.136 -0.108 False
+                3b FRACTAL SCALP EMA 20/50/100, 1.5R  M1  A 19646 13.855 -0.659 -106.121 0/11 -0.672 -0.646 -0.647 -0.659 False
+                3b FRACTAL SCALP EMA 20/50/100, 1.5R  M1  B 19157  7.125 -0.787 -141.117 0/11 -0.795 -0.780 -0.647 -0.787 False
+                3b FRACTAL SCALP EMA 20/50/100, 1.5R M15  A 17462 30.323 -0.259  -29.458 0/11 -0.268 -0.249 -0.234 -0.250 False
+                3b FRACTAL SCALP EMA 20/50/100, 1.5R M15  B 16867 22.926 -0.331  -33.787 0/11 -0.362 -0.299 -0.234 -0.299 False
+                3b FRACTAL SCALP EMA 20/50/100, 1.5R  M5  A 17513 22.994 -0.441  -54.329 0/11 -0.450 -0.432 -0.414 -0.433 False
+                3b FRACTAL SCALP EMA 20/50/100, 1.5R  M5  B 16889 15.454 -0.547  -64.544 0/11 -0.545 -0.549 -0.414 -0.540 False
+               4a HEIKIN ASHI doji + 2 candles, 1.5R  D1  A  1039 39.365 -0.075   -1.973 1/11 -0.049 -0.101 -0.076 -0.023 False
+               4a HEIKIN ASHI doji + 2 candles, 1.5R  D1  B   573 36.824  0.034    0.570 8/11  0.153 -0.085 -0.076 -0.325 False
+               4a HEIKIN ASHI doji + 2 candles, 1.5R  H1  A 12960 35.216 -0.139  -13.247 1/11 -0.149 -0.129 -0.117 -0.089 False
+               4a HEIKIN ASHI doji + 2 candles, 1.5R  H1  B  7071 28.539 -0.164  -10.124 0/11 -0.167 -0.160 -0.117 -0.170 False
+               4a HEIKIN ASHI doji + 2 candles, 1.5R  H4  A  5467 37.992 -0.078   -4.771 2/11 -0.073 -0.083 -0.067 -0.140 False
+               4a HEIKIN ASHI doji + 2 candles, 1.5R  H4  B  3041 30.352 -0.116   -4.646 2/11 -0.135 -0.097 -0.067 -0.145 False
+               4a HEIKIN ASHI doji + 2 candles, 1.5R M15  A 14887 31.041 -0.241  -25.218 0/11 -0.237 -0.244 -0.212 -0.245 False
+               4a HEIKIN ASHI doji + 2 candles, 1.5R M15  B  8048 22.130 -0.353  -25.297 0/11 -0.368 -0.339 -0.212 -0.334 False
+               4a HEIKIN ASHI doji + 2 candles, 1.5R  M5  A 14548 25.564 -0.378  -40.917 0/11 -0.397 -0.360 -0.349 -0.375 False
+               4a HEIKIN ASHI doji + 2 candles, 1.5R  M5  B  7807 16.280 -0.520  -41.302 0/11 -0.548 -0.492 -0.349 -0.508 False
+            4b same + stochastic oversold/overbought  D1  A   751 38.881 -0.089   -1.989 2/11 -0.079 -0.099 -0.093  0.066 False
+            4b same + stochastic oversold/overbought  D1  B   343 37.318  0.049    0.631 8/11  0.208 -0.109 -0.093 -0.016 False
+            4b same + stochastic oversold/overbought  H1  A  8820 35.306 -0.137  -10.768 1/11 -0.147 -0.128 -0.118 -0.127 False
+            4b same + stochastic oversold/overbought  H1  B  3860 29.067 -0.150   -6.835 2/11 -0.142 -0.159 -0.118 -0.258 False
+            4b same + stochastic oversold/overbought  H4  A  3796 38.593 -0.063   -3.186 1/11 -0.023 -0.103 -0.062 -0.029 False
+            4b same + stochastic oversold/overbought  H4  B  1656 30.737 -0.105   -3.102 1/11 -0.069 -0.141 -0.062  0.007 False
+            4b same + stochastic oversold/overbought M15  A 10592 31.911 -0.217  -19.085 0/11 -0.207 -0.227 -0.207 -0.228 False
+            4b same + stochastic oversold/overbought M15  B  4731 22.934 -0.326  -17.700 0/11 -0.320 -0.332 -0.207 -0.329 False
+            4b same + stochastic oversold/overbought  M5  A 10546 25.754 -0.371  -34.479 0/11 -0.395 -0.347 -0.350 -0.367 False
+            4b same + stochastic oversold/overbought  M5  B  4665 15.970 -0.529  -32.678 0/11 -0.569 -0.489 -0.350 -0.517 False
+                      5a MARUBOZU level retest, 1.5R  D1  A   120 47.500  0.146    1.263 7/11 -0.038  0.329 -0.001  0.549 False
+                      5a MARUBOZU level retest, 1.5R  D1  B    68 38.235  0.058    0.328 7/11  0.051  0.065 -0.001  1.005 False
+                      5a MARUBOZU level retest, 1.5R  H1  A  2620 33.473 -0.175   -7.598 1/11 -0.180 -0.171 -0.154 -0.195 False
+                      5a MARUBOZU level retest, 1.5R  H1  B  1413 30.361 -0.106   -2.877 2/11 -0.116 -0.096 -0.154 -0.150 False
+                      5a MARUBOZU level retest, 1.5R  H4  A   652 36.196 -0.119   -2.535 3/11 -0.154 -0.084 -0.081 -0.034 False
+                      5a MARUBOZU level retest, 1.5R  H4  B   350 31.143 -0.100   -1.353 4/11 -0.170 -0.030 -0.081 -0.097 False
+                      5a MARUBOZU level retest, 1.5R M15  A  5076 26.615 -0.341  -21.993 0/11 -0.340 -0.343 -0.301 -0.346 False
+                      5a MARUBOZU level retest, 1.5R M15  B  2578 21.024 -0.378  -15.681 0/11 -0.343 -0.413 -0.301 -0.416 False
+    5b MEAN REVERSION 3 ATR from SMA50, target SMA50  D1  A  1658 43.185 -0.119   -4.539 1/11 -0.088 -0.151 -0.060 -0.098 False
+    5b MEAN REVERSION 3 ATR from SMA50, target SMA50  D1  B   141 42.553  0.210    1.698 8/11  0.436 -0.012 -0.060  0.724 False
+    5b MEAN REVERSION 3 ATR from SMA50, target SMA50  H1  A 26283 40.517 -0.138  -20.476 0/11 -0.134 -0.141 -0.119 -0.132 False
+    5b MEAN REVERSION 3 ATR from SMA50, target SMA50  H1  B  3330 29.910 -0.113   -4.737 2/11 -0.110 -0.115 -0.119 -0.016 False
+    5b MEAN REVERSION 3 ATR from SMA50, target SMA50  H4  A  9305 43.890 -0.087   -7.753 1/11 -0.084 -0.091 -0.070 -0.013 False
+    5b MEAN REVERSION 3 ATR from SMA50, target SMA50  H4  B   886 31.377 -0.084   -1.801 2/11  0.045 -0.213 -0.070 -0.217 False
+    5b MEAN REVERSION 3 ATR from SMA50, target SMA50 M15  A 29326 37.687 -0.216  -34.963 0/11 -0.198 -0.233 -0.232 -0.233 False
+    5b MEAN REVERSION 3 ATR from SMA50, target SMA50 M15  B  4244 23.044 -0.320  -16.493 0/11 -0.318 -0.322 -0.232 -0.306 False
+        5c WEAK pullback (<38.2%) continuation, 1.5R  D1  A   739 39.783 -0.059   -1.314 4/11 -0.052 -0.065 -0.075 -0.018 False
+        5c WEAK pullback (<38.2%) continuation, 1.5R  D1  B   612 35.131 -0.020   -0.347 4/11  0.109 -0.149 -0.075 -0.259 False
+        5c WEAK pullback (<38.2%) continuation, 1.5R  H1  A 15566 32.687 -0.196  -20.838 0/11 -0.234 -0.158 -0.190 -0.142 False
+        5c WEAK pullback (<38.2%) continuation, 1.5R  H1  B 12279 29.229 -0.139  -11.236 0/11 -0.170 -0.108 -0.190 -0.104 False
+        5c WEAK pullback (<38.2%) continuation, 1.5R  H4  A  5008 37.380 -0.088   -5.133 1/11 -0.100 -0.076 -0.095 -0.142 False
+        5c WEAK pullback (<38.2%) continuation, 1.5R  H4  B  4214 33.128 -0.034   -1.573 5/11 -0.042 -0.027 -0.095 -0.124 False
+        5c WEAK pullback (<38.2%) continuation, 1.5R M15  A 14175 26.152 -0.375  -39.629 0/11 -0.376 -0.374 -0.334 -0.366 False
+        5c WEAK pullback (<38.2%) continuation, 1.5R M15  B 10719 22.959 -0.344  -27.738 0/11 -0.347 -0.340 -0.334 -0.332 False
+5d STRONG pullback (>38.2%) continuation, 1.5R (comp  D1  A  2013 38.400 -0.085   -3.159 2/11 -0.103 -0.068 -0.067 -0.195 False
+5d STRONG pullback (>38.2%) continuation, 1.5R (comp  D1  B  1353 33.112 -0.075   -1.970 3/11 -0.103 -0.048 -0.067 -0.355 False
+5d STRONG pullback (>38.2%) continuation, 1.5R (comp  H1  A 27627 32.421 -0.206  -29.071 0/11 -0.209 -0.203 -0.180 -0.199 False
+5d STRONG pullback (>38.2%) continuation, 1.5R (comp  H1  B 17225 28.122 -0.175  -16.981 0/11 -0.177 -0.173 -0.180 -0.146 False
+5d STRONG pullback (>38.2%) continuation, 1.5R (comp  H4  A 12004 35.538 -0.131  -12.037 0/11 -0.134 -0.129 -0.101 -0.127 False
+5d STRONG pullback (>38.2%) continuation, 1.5R (comp  H4  B  7680 31.628 -0.077   -4.874 1/11 -0.082 -0.073 -0.101 -0.106 False
+5d STRONG pullback (>38.2%) continuation, 1.5R (comp M15  A 29642 27.164 -0.335  -51.677 0/11 -0.336 -0.335 -0.303 -0.337 False
+5d STRONG pullback (>38.2%) continuation, 1.5R (comp M15  B 18680 23.565 -0.312  -33.283 0/11 -0.324 -0.300 -0.303 -0.303 False
+            6a 3 SUPERTRENDS agree, exit on any flip  D1  A  4057 36.283 -0.005   -0.441 2/11 -0.001 -0.009 -0.025 -0.055 False
+            6a 3 SUPERTRENDS agree, exit on any flip  D1  B  2700 35.333 -0.010   -0.377 5/11  0.024 -0.045 -0.025 -0.220 False
+            6a 3 SUPERTRENDS agree, exit on any flip  H1  A 55601 32.463 -0.068  -21.968 0/11 -0.074 -0.061 -0.065 -0.058 False
+            6a 3 SUPERTRENDS agree, exit on any flip  H1  B 37818 28.293 -0.167  -23.971 0/11 -0.156 -0.177 -0.065 -0.180 False
+            6a 3 SUPERTRENDS agree, exit on any flip  H4  A 21156 35.191 -0.029   -5.975 2/11 -0.030 -0.027 -0.037 -0.032 False
+            6a 3 SUPERTRENDS agree, exit on any flip  H4  B 14412 32.327 -0.058   -4.990 3/11 -0.059 -0.057 -0.037 -0.054 False
+            6a 3 SUPERTRENDS agree, exit on any flip M15  A 66651 27.691 -0.148  -52.878 0/11 -0.148 -0.149 -0.131 -0.151 False
+            6a 3 SUPERTRENDS agree, exit on any flip M15  B 45309 22.978 -0.323  -54.318 0/11 -0.321 -0.326 -0.131 -0.326 False
+                        6b 3 SUPERTRENDS agree, 1.5R  D1  A  1104 41.123 -0.059   -1.613 3/11 -0.097 -0.022 -0.087 -0.129 False
+                        6b 3 SUPERTRENDS agree, 1.5R  D1  B   703 34.851 -0.022   -0.405 3/11  0.027 -0.070 -0.087 -0.304 False
+                        6b 3 SUPERTRENDS agree, 1.5R  H1  A 15939 38.321 -0.067   -6.937 1/11 -0.087 -0.046 -0.068 -0.066 False
+                        6b 3 SUPERTRENDS agree, 1.5R  H1  B 10613 28.390 -0.164  -12.499 0/11 -0.150 -0.179 -0.068 -0.203 False
+                        6b 3 SUPERTRENDS agree, 1.5R  H4  A  6280 39.427 -0.056   -3.624 1/11 -0.058 -0.054 -0.059  0.010 False
+                        6b 3 SUPERTRENDS agree, 1.5R  H4  B  4107 32.092 -0.065   -2.979 4/11 -0.088 -0.042 -0.059  0.034 False
+                        6b 3 SUPERTRENDS agree, 1.5R M15  A 16379 34.715 -0.147  -15.736 1/11 -0.149 -0.144 -0.120 -0.145 False
+                        6b 3 SUPERTRENDS agree, 1.5R M15  B 11040 24.312 -0.284  -23.103 0/11 -0.304 -0.264 -0.120 -0.259 False
+                6c SUPERTREND + EMA200, exit on flip  D1  A  1141 35.057  0.035    0.723 5/11  0.077 -0.006 -0.037 -0.216 False
+                6c SUPERTREND + EMA200, exit on flip  D1  B  1141 34.356 -0.046   -1.106 4/11 -0.063 -0.029 -0.037 -0.150 False
+                6c SUPERTREND + EMA200, exit on flip  H1  A 17169 33.514 -0.061   -6.253 2/11 -0.066 -0.057 -0.066 -0.078 False
+                6c SUPERTREND + EMA200, exit on flip  H1  B 17169 29.023 -0.146  -14.059 1/11 -0.134 -0.159 -0.066 -0.181 False
+                6c SUPERTREND + EMA200, exit on flip  H4  A  6590 34.537 -0.039   -2.545 2/11 -0.037 -0.041 -0.053 -0.064 False
+                6c SUPERTREND + EMA200, exit on flip  H4  B  6590 32.185 -0.063   -3.682 3/11 -0.075 -0.051 -0.053 -0.022 False
+                6c SUPERTREND + EMA200, exit on flip M15  A 20835 29.311 -0.138  -14.985 1/11 -0.140 -0.137 -0.118 -0.138 False
+                6c SUPERTREND + EMA200, exit on flip M15  B 20835 23.120 -0.317  -35.984 0/11 -0.304 -0.330 -0.118 -0.329 False
+                        6d SUPERTREND + EMA200, 1.5R  D1  A   700 42.857 -0.049   -1.038 4/11 -0.062 -0.035 -0.090 -0.089 False
+                        6d SUPERTREND + EMA200, 1.5R  D1  B   700 34.286 -0.052   -0.975 4/11 -0.071 -0.033 -0.090 -0.071 False
+                        6d SUPERTREND + EMA200, 1.5R  H1  A 10279 38.885 -0.055   -4.550 1/11 -0.055 -0.054 -0.061 -0.050 False
+                        6d SUPERTREND + EMA200, 1.5R  H1  B 10279 29.040 -0.147  -10.926 0/11 -0.140 -0.154 -0.061 -0.198 False
+                        6d SUPERTREND + EMA200, 1.5R  H4  A  3833 40.021 -0.047   -2.395 3/11 -0.068 -0.027 -0.063 -0.039 False
+                        6d SUPERTREND + EMA200, 1.5R  H4  B  3833 31.985 -0.068   -3.016 2/11 -0.077 -0.059 -0.063 -0.070 False
+                        6d SUPERTREND + EMA200, 1.5R M15  A 11443 34.484 -0.152  -13.649 0/11 -0.170 -0.134 -0.113 -0.135 False
+                        6d SUPERTREND + EMA200, 1.5R M15  B 11443 23.447 -0.307  -25.763 0/11 -0.302 -0.311 -0.113 -0.313 False
+6e SUPERTREND + outside Ichimoku cloud, exit in clou  D1  A  2495 21.202  0.032    0.720 3/11  0.058  0.005 -0.018 -0.056 False
+6e SUPERTREND + outside Ichimoku cloud, exit in clou  D1  B  1567 34.716 -0.032   -0.899 2/11  0.014 -0.079 -0.018 -0.285 False
+6e SUPERTREND + outside Ichimoku cloud, exit in clou  H1  A 35249 20.633 -0.082  -12.214 0/11 -0.089 -0.075 -0.089 -0.073 False
+6e SUPERTREND + outside Ichimoku cloud, exit in clou  H1  B 22883 30.066 -0.117  -12.807 3/11 -0.106 -0.128 -0.089 -0.125 False
+6e SUPERTREND + outside Ichimoku cloud, exit in clou  H4  A 13695 21.650 -0.041   -3.650 2/11 -0.025 -0.057 -0.053 -0.115 False
+6e SUPERTREND + outside Ichimoku cloud, exit in clou  H4  B  8850 34.000 -0.008   -0.512 5/11 -0.028  0.012 -0.053 -0.074 False
+6e SUPERTREND + outside Ichimoku cloud, exit in clou M15  A 42811 17.844 -0.164  -26.487 0/11 -0.170 -0.158 -0.154 -0.159 False
+6e SUPERTREND + outside Ichimoku cloud, exit in clou M15  B 27956 22.900 -0.325  -42.941 0/11 -0.325 -0.326 -0.154 -0.320 False
+  7 MOMENTUM-CANDLE BREAKOUT, half 1.5R + Chandelier  D1  A  1599 35.084 -0.091   -2.655 1/11 -0.087 -0.095 -0.075 -0.098 False
+  7 MOMENTUM-CANDLE BREAKOUT, half 1.5R + Chandelier  D1  B  1339 33.383 -0.069   -1.798 3/11  0.017 -0.155 -0.075 -0.304 False
+  7 MOMENTUM-CANDLE BREAKOUT, half 1.5R + Chandelier  H1  A 23709 28.019 -0.260  -33.863 0/11 -0.265 -0.255 -0.242 -0.258 False
+  7 MOMENTUM-CANDLE BREAKOUT, half 1.5R + Chandelier  H1  B 19691 29.841 -0.122  -12.447 2/11 -0.113 -0.130 -0.242 -0.165 False
+  7 MOMENTUM-CANDLE BREAKOUT, half 1.5R + Chandelier  H4  A  9497 31.926 -0.155  -11.183 2/11 -0.176 -0.135 -0.148 -0.150 False
+  7 MOMENTUM-CANDLE BREAKOUT, half 1.5R + Chandelier  H4  B  7871 33.033 -0.038   -2.372 3/11 -0.036 -0.039 -0.148 -0.059 False
+  7 MOMENTUM-CANDLE BREAKOUT, half 1.5R + Chandelier M15  A 26631 22.816 -0.390  -58.104 0/11 -0.386 -0.394 -0.360 -0.393 False
+  7 MOMENTUM-CANDLE BREAKOUT, half 1.5R + Chandelier M15  B 21877 23.797 -0.302  -34.732 0/11 -0.308 -0.296 -0.360 -0.291 False
+
+PASS: 0 of 160. Positive average: 10.
+
+BY SESSION (intraday charts, 2016+, A exits): average R per trade (trades)
+sess                                                      Asia 19-03    London 03-08   Overlap 08-12     NY pm 12-17 Rollover 17-19
+1a MACD cross beyond zero + EMA200, stop past EMA200   -0.322 (9335)   -0.279 (6419)    -0.26 (5832)   -0.398 (5497)  -0.376 (2409)
+1b same + at a 2-touch support/resistance              -0.345 (1956)    -0.23 (1297)    -0.241 (946)   -0.343 (1058)   -0.423 (446)
+2a BB(30,2) + RSI(13) 25/75, target middle band        -0.201 (6797)     -0.2 (6600)  -0.163 (10316)   -0.193 (5469)  -0.172 (1404)
+2b same, skip narrow bands                             -0.197 (6585)   -0.197 (6466)  -0.163 (10179)   -0.193 (5395)  -0.169 (1378)
+2c BB + RSI divergence, target middle band             -0.156 (1752)   -0.211 (2160)   -0.184 (3529)   -0.132 (2155)   -0.052 (498)
+3a FRACTAL SCALP SMA 20/50/100, 1.5R                  -0.357 (16340)  -0.332 (11483)   -0.28 (10633)  -0.373 (11758)  -0.503 (4853)
+3b FRACTAL SCALP EMA 20/50/100, 1.5R                  -0.422 (20572)  -0.373 (14210)  -0.318 (12211)  -0.425 (14293)  -0.534 (5612)
+4a HEIKIN ASHI doji + 2 candles, 1.5R                 -0.235 (13390)    -0.24 (8629)   -0.187 (7283)    -0.32 (8964)  -0.337 (3465)
+4b same + stochastic oversold/overbought                -0.23 (9594)   -0.213 (6064)   -0.186 (5114)   -0.304 (6423)  -0.365 (2417)
+5a MARUBOZU level retest, 1.5R                         -0.359 (2130)   -0.226 (1709)   -0.247 (1998)   -0.266 (1018)   -0.311 (583)
+5b MEAN REVERSION 3 ATR from SMA50, target SMA50      -0.209 (16534)  -0.168 (11898)  -0.138 (12827)   -0.175 (9224)  -0.259 (3172)
+5c WEAK pullback (<38.2%) continuation, 1.5R          -0.219 (12289)   -0.222 (5211)   -0.212 (2735)   -0.398 (5774)  -0.392 (2243)
+5d STRONG pullback (>38.2%) continuation, 1.5R (comp  -0.287 (20258)  -0.239 (11028)   -0.225 (8087)  -0.297 (12025)  -0.253 (4718)
+6a 3 SUPERTRENDS agree, exit on any flip              -0.123 (32622)   -0.11 (28153)  -0.078 (30633)  -0.097 (20155)  -0.203 (7205)
+6b 3 SUPERTRENDS agree, 1.5R                           -0.114 (7088)   -0.102 (6496)   -0.079 (9633)   -0.113 (6290)  -0.168 (1980)
+6c SUPERTREND + EMA200, exit on flip                   -0.126 (8586)   -0.119 (8636)  -0.064 (11350)   -0.098 (6561)  -0.168 (1942)
+6d SUPERTREND + EMA200, 1.5R                           -0.123 (4496)   -0.116 (4556)   -0.096 (6897)   -0.092 (4006)  -0.159 (1155)
+6e SUPERTREND + outside Ichimoku cloud, exit in clou  -0.141 (21550)  -0.125 (17392)  -0.093 (18250)  -0.123 (13870)  -0.188 (4793)
+7 MOMENTUM-CANDLE BREAKOUT, half 1.5R + Chandelier    -0.351 (13546)  -0.313 (10894)   -0.26 (11631)  -0.331 (10431)  -0.392 (2538)
+
+Best 10 rule x chart x session cells (>= 100 trades), A exits:
+                                                                          mean  size
+rule                                                  tf sess                       
+2c BB + RSI divergence, target middle band            H4 Asia 19-03      0.068   191
+6b 3 SUPERTRENDS agree, 1.5R                          H4 Rollover 17-19  0.053   509
+1b same + at a 2-touch support/resistance             H1 London 03-08    0.019   313
+6d SUPERTREND + EMA200, 1.5R                          H4 Rollover 17-19  0.018   311
+6c SUPERTREND + EMA200, exit on flip                  H4 Rollover 17-19  0.015   517
+5c WEAK pullback (<38.2%) continuation, 1.5R          H4 NY pm 12-17     0.011   213
+6d SUPERTREND + EMA200, 1.5R                          H4 Asia 19-03     -0.001   370
+7 MOMENTUM-CANDLE BREAKOUT, half 1.5R + Chandelier    H4 London 03-08   -0.002   814
+6a 3 SUPERTRENDS agree, exit on any flip              H4 NY pm 12-17    -0.010  2886
+6e SUPERTREND + outside Ichimoku cloud, exit in cloud H4 Rollover 17-19 -0.011  1002
