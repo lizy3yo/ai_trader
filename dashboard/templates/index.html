@@ -1,0 +1,343 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<title>Trading Desk</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Sora:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="{{ url_for('static', filename='app.css', v=v) }}">
+<link rel="stylesheet" href="{{ url_for('static', filename='invest.css', v=v) }}">
+<script src="https://unpkg.com/lightweight-charts@4.2.0/dist/lightweight-charts.standalone.production.js"></script>
+</head>
+<body>
+<!-- Lucide icons (ISC licence), one set, stroke 2, used through <use href="#i-name"> -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-pulse" viewBox="0 0 24 24"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></symbol>
+  <symbol id="i-dashboard" viewBox="0 0 24 24"><rect width="7" height="9" x="3" y="3" rx="1"/><rect width="7" height="5" x="14" y="3" rx="1"/><rect width="7" height="9" x="14" y="12" rx="1"/><rect width="7" height="5" x="3" y="16" rx="1"/></symbol>
+  <symbol id="i-chart" viewBox="0 0 24 24"><path d="M3 3v16a2 2 0 0 0 2 2h16"/><path d="m19 9-5 5-4-4-3 3"/></symbol>
+  <symbol id="i-history" viewBox="0 0 24 24"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/><path d="M12 7v5l4 2"/></symbol>
+  <symbol id="i-wallet" viewBox="0 0 24 24"><path d="M19 7V4a1 1 0 0 0-1-1H5a2 2 0 0 0 0 4h15a1 1 0 0 1 1 1v4h-3a2 2 0 0 0 0 4h3a1 1 0 0 0 1-1v-2a1 1 0 0 0-1-1"/><path d="M3 5v14a2 2 0 0 0 2 2h15a1 1 0 0 0 1-1v-4"/></symbol>
+  <symbol id="i-play" viewBox="0 0 24 24"><polygon points="6 3 20 12 6 21 6 3"/></symbol>
+  <symbol id="i-stop" viewBox="0 0 24 24"><rect width="16" height="16" x="4" y="4" rx="2"/></symbol>
+  <symbol id="i-log" viewBox="0 0 24 24"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M16 13H8"/><path d="M16 17H8"/><path d="M10 9H8"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></symbol>
+  <symbol id="i-alert" viewBox="0 0 24 24"><path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3"/><path d="M12 9v4"/><path d="M12 17h.01"/></symbol>
+  <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></symbol>
+  <symbol id="i-switch" viewBox="0 0 24 24"><path d="M8 3 4 7l4 4"/><path d="M4 7h16"/><path d="m16 21 4-4-4-4"/><path d="M20 17H4"/></symbol>
+  <symbol id="i-edit" viewBox="0 0 24 24"><path d="M21.174 6.812a1 1 0 0 0-3.986-3.987L3.842 16.174a2 2 0 0 0-.5.83l-1.321 4.352a.5.5 0 0 0 .623.622l4.353-1.32a2 2 0 0 0 .83-.497z"/><path d="m15 5 4 4"/></symbol>
+  <symbol id="i-trash" viewBox="0 0 24 24"><path d="M3 6h18"/><path d="M19 6v14c0 1-1 2-2 2H7c-1 0-2-1-2-2V6"/><path d="M8 6V4c0-1 1-2 2-2h4c1 0 2 1 2 2v2"/></symbol>
+  <symbol id="i-plus" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="M12 5v14"/></symbol>
+  <symbol id="i-up" viewBox="0 0 24 24"><path d="m5 12 7-7 7 7"/><path d="M12 19V5"/></symbol>
+  <symbol id="i-down" viewBox="0 0 24 24"><path d="M12 5v14"/><path d="m19 12-7 7-7-7"/></symbol>
+  <symbol id="i-trend" viewBox="0 0 24 24"><path d="M22 7 13.5 15.5 8.5 10.5 2 17"/><path d="M16 7h6v6"/></symbol>
+  <symbol id="i-star" viewBox="0 0 24 24"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"/></symbol>
+  <symbol id="i-left" viewBox="0 0 24 24"><path d="m12 19-7-7 7-7"/><path d="M19 12H5"/></symbol>
+  <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></symbol>
+  <symbol id="i-retry" viewBox="0 0 24 24"><path d="M3 12a9 9 0 0 1 9-9 9.75 9.75 0 0 1 6.74 2.74L21 8"/><path d="M21 3v5h-5"/><path d="M21 12a9 9 0 0 1-9 9 9.75 9.75 0 0 1-6.74-2.74L3 16"/><path d="M8 16H3v5"/></symbol>
+</svg>
+
+<div class="shell">
+  <aside class="nav">
+    <div class="brand"><span class="brand-mark"><svg class="ic" aria-hidden="true"><use href="#i-pulse"/></svg></span><span class="brand-name">Trading Desk</span></div>
+    <nav aria-label="Main">
+      <a href="#overview" data-view="overview" aria-label="Dashboard"><svg class="ic" aria-hidden="true"><use href="#i-dashboard"/></svg><span>Dashboard</span></a>
+      <a href="#strategies" data-view="strategies" aria-label="Backtested strategies"><svg class="ic" aria-hidden="true"><use href="#i-chart"/></svg><span>Backtested strategies</span></a>
+      <a href="#results" data-view="results" aria-label="Results"><svg class="ic" aria-hidden="true"><use href="#i-history"/></svg><span>Results</span></a>
+      <a href="#invest" data-view="invest" aria-label="Invest"><svg class="ic" aria-hidden="true"><use href="#i-trend"/></svg><span>Invest</span></a>
+      <a href="#accounts" data-view="accounts" aria-label="Accounts"><svg class="ic" aria-hidden="true"><use href="#i-wallet"/></svg><span>Accounts</span></a>
+    </nav>
+    <div class="nav-foot"><svg class="ic sm" aria-hidden="true"><use href="#i-info"/></svg><span>Backtests are past results, not a promise of future profit. Not financial advice.</span></div>
+  </aside>
+
+  <main>
+    <header class="topbar">
+      <div class="acct-switch">
+        <label for="acctSelect" class="muted">Account</label>
+        <select id="acctSelect"></select>
+        <span id="acctBadge" class="badge">Checking</span>
+      </div>
+      <div class="topbar-stats" id="topStats" aria-live="polite"></div>
+      <div class="topbar-actions">
+        <span class="conn"><span id="connDot" class="dot"></span><span id="serverTime" class="mono">Connecting to MT5</span></span>
+        <button id="startAllBtn" class="btn primary" type="button"><svg class="ic sm" aria-hidden="true"><use href="#i-play"/></svg><span>Start bots</span></button>
+        <button id="stopAllBtn" class="btn" type="button"><svg class="ic sm" aria-hidden="true"><use href="#i-stop"/></svg><span>Stop all</span></button>
+      </div>
+    </header>
+    <div id="banner" class="banner" role="alert" hidden></div>
+
+    <!-- ===================== DASHBOARD ===================== -->
+    <section id="view-overview" class="view" aria-labelledby="h-overview">
+      <div class="view-head"><h1 id="h-overview">Dashboard</h1><p>Live account and bots, refreshed every 5 seconds</p></div>
+      <div class="kpis" id="ovKpis"></div>
+      <div class="grid-2">
+        <div class="card">
+          <div class="card-head"><h3>Equity</h3><span class="card-note" id="ovEqNote"></span></div>
+          <div class="chart" id="ovEquity"></div>
+        </div>
+        <div class="card">
+          <div class="card-head"><h3>Expected from the backtest</h3><span class="card-note" id="ovExpNote"></span></div>
+          <div id="ovExpected"></div>
+        </div>
+      </div>
+      <div class="card">
+        <div class="card-head"><h3>Bots</h3><span class="card-note">Each bot risks 2% of the account's capital per trade</span></div>
+        <div class="table-wrap"><table class="table" id="botTable"></table></div>
+      </div>
+      <div class="card">
+        <div class="card-head"><h3>Open positions</h3></div>
+        <div class="table-wrap"><table class="table" id="ovPositions"></table></div>
+      </div>
+    </section>
+
+    <!-- ===================== STRATEGIES ===================== -->
+    <section id="view-strategies" class="view" aria-labelledby="h-strategies" hidden>
+      <div class="view-head"><h1 id="h-strategies">Backtested strategies</h1><p>XM spreads and swaps, fixed size, no compounding</p></div>
+      <div class="toolbar">
+        <div class="seg" id="stratTabs" role="group" aria-label="Strategy"></div>
+        <div class="sim">
+          <label class="muted" for="simCapital">Simulate at</label>
+          <div class="input-prefix"><span aria-hidden="true">$</span><input id="simCapital" type="number" min="50" step="50" inputmode="numeric" aria-describedby="simHint"></div>
+          <span id="simHint" class="sr-only">Minimum $50</span>
+        </div>
+      </div>
+      <div class="strat-head card" id="stratHead"></div>
+      <div class="kpis" id="stratKpis"></div>
+      <div class="card">
+        <div class="card-head"><h3>Equity curve and drawdown</h3><span class="card-note" id="stratRange"></span></div>
+        <div class="chart tall" id="stratEquity"></div>
+        <div class="chart short" id="stratDD"></div>
+      </div>
+      <div class="grid-2">
+        <div class="card">
+          <div class="card-head"><h3>Monthly P&amp;L</h3></div>
+          <div class="chart" id="stratMonthly"></div>
+        </div>
+        <div class="card">
+          <div class="card-head"><h3>By test period</h3><span class="card-note">Built on 2017-22, checked on 2023-24, unseen exam 2025-26</span></div>
+          <div class="table-wrap"><table class="table" id="stratPeriods"></table></div>
+          <div class="card-head sub"><h3>By year</h3></div>
+          <div class="years" id="stratYears"></div>
+        </div>
+      </div>
+      <div class="card">
+        <div class="card-head"><h3>Full statistics</h3></div>
+        <div class="stats-grid" id="stratStats"></div>
+      </div>
+    </section>
+
+    <!-- ===================== RESULTS ===================== -->
+    <section id="view-results" class="view" aria-labelledby="h-results" hidden>
+      <div class="view-head"><h1 id="h-results">Results</h1><p>Closed bot trades on the logged-in account</p></div>
+      <div class="kpis" id="resKpis"></div>
+      <div class="grid-2 wide-right">
+        <div class="card">
+          <div class="card-head"><h3>Account equity from closed bot trades</h3></div>
+          <div class="chart" id="resEquity"></div>
+        </div>
+        <div class="card">
+          <div class="card-head"><h3>Live vs backtest</h3><span class="card-note">Per trade, at this account's capital</span></div>
+          <div class="table-wrap"><table class="table" id="resCompare"></table></div>
+        </div>
+      </div>
+      <div class="card">
+        <div class="card-head"><h3>Trade history</h3>
+          <label class="sr-only" for="resFilter">Filter by bot</label>
+          <select id="resFilter" class="select-sm"><option value="">All bots</option></select></div>
+        <div class="table-wrap scroll"><table class="table" id="resTrades"></table></div>
+      </div>
+    </section>
+
+    <!-- ===================== INVEST ===================== -->
+    <section id="view-invest" class="view" aria-labelledby="h-invest" hidden>
+      <div class="view-head"><h1 id="h-invest">Invest</h1><p>Long-term research and recurring-investment plans. Total returns with dividends reinvested.</p></div>
+      <div class="inv-toolbar">
+        <div class="seg" role="group" aria-label="Invest section">
+          <button type="button" data-invtab="research" aria-pressed="true">Research</button>
+          <button type="button" data-invtab="plan" aria-pressed="false">Portfolio plan<span class="count" id="invCount"></span></button>
+        </div>
+        <div class="combo" id="invSearch">
+          <svg class="ic sm" aria-hidden="true"><use href="#i-search"/></svg>
+          <label class="sr-only" for="invQ">Search stocks, ETFs and crypto</label>
+          <input id="invQ" type="search" autocomplete="off" spellcheck="false" placeholder="Search a stock, ETF or crypto: Apple, VOO, BTC-USD"
+                 role="combobox" aria-expanded="false" aria-controls="invList" aria-autocomplete="list">
+          <ul class="combo-list" id="invList" role="listbox" aria-label="Search results" hidden></ul>
+        </div>
+      </div>
+
+      <!-- Research -->
+      <div id="invResearch" class="view" style="padding-top:0">
+        <div class="card inv-start" id="invStart"></div>
+        <div class="card" id="invDirCard">
+          <div class="card-head"><h3>Browse A to Z</h3><span class="card-note">S&amp;P 500 companies, popular ETFs, large non-US companies and top crypto. Search finds everything else.</span></div>
+          <div id="invDir"></div>
+        </div>
+        <div id="invAsset" class="view" style="padding-top:0" hidden>
+          <div><button class="btn sm" type="button" id="invBack"><svg class="ic sm" aria-hidden="true"><use href="#i-left"/></svg><span>Back to browse</span></button></div>
+          <div class="card asset-head" id="invHead"></div>
+          <div class="kpis" id="invKpis"></div>
+          <div class="card">
+            <div class="card-head"><h3>Growth of $10,000</h3>
+              <div class="legend" id="invLegend"></div>
+              <label class="toggle"><input type="checkbox" id="invLog" checked>Log scale</label></div>
+            <div class="chart tall" id="invGrowth"></div>
+            <div class="card-head sub" style="margin-top:12px"><h3>Fall from previous high</h3><span class="card-note" id="invDDNote"></span></div>
+            <div class="chart short" id="invDD" style="height:150px"></div>
+          </div>
+          <div class="grid-2">
+            <div class="card">
+              <div class="card-head"><h3>Returns</h3><span class="card-note">A year, compounded (YTD and 1 year are plain)</span></div>
+              <div class="table-wrap"><table class="table" id="invTrailing"></table></div>
+            </div>
+            <div class="card">
+              <div class="card-head"><h3>Scorecard</h3><span class="card-note" id="invScoreNote"></span></div>
+              <div id="invScore"></div>
+            </div>
+          </div>
+          <div class="card">
+            <div class="card-head"><h3>Calendar-year returns</h3><span class="card-note">Dashed: part year</span></div>
+            <div class="years inv" id="invYears"></div>
+          </div>
+          <div class="card">
+            <div class="card-head"><h3>Holding-period returns</h3><span class="card-note">Every start month in history: how a buy-and-hold for N years turned out, a year compounded</span></div>
+            <div class="table-wrap"><table class="table" id="invRolling"></table></div>
+          </div>
+          <div class="grid-2">
+            <div class="card">
+              <div class="card-head"><h3>Risk and return statistics</h3><span class="card-note" id="invStatsNote"></span></div>
+              <div class="stat-groups" id="invStats"></div>
+            </div>
+            <div class="card">
+              <div class="card-head"><h3>Fundamentals</h3><span class="card-note">Yahoo Finance, latest reported</span></div>
+              <div class="stat-groups" id="invFund"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Portfolio plan -->
+      <div id="invPlan" class="view" style="padding-top:0" hidden>
+        <div class="grid-2 plan-top">
+          <div class="card">
+            <div class="card-head"><h3>Holdings</h3><button class="btn sm" type="button" id="eqWeights">Equal weights</button></div>
+            <div class="hold-add">
+              <div class="combo" id="holdSearch">
+                <svg class="ic sm" aria-hidden="true"><use href="#i-search"/></svg>
+                <label class="sr-only" for="holdQ">Add a holding</label>
+                <input id="holdQ" type="search" autocomplete="off" spellcheck="false" placeholder="Add a holding: VOO, MSFT, BTC-USD"
+                       role="combobox" aria-expanded="false" aria-controls="holdList" aria-autocomplete="list">
+                <ul class="combo-list" id="holdList" role="listbox" aria-label="Search results" hidden></ul>
+              </div>
+            </div>
+            <div class="table-wrap"><table class="table" id="holdTable"></table></div>
+            <div class="w-total" id="wTotal"></div>
+          </div>
+          <form class="card plan-form" id="planForm" novalidate>
+            <fieldset><legend class="first">Money in</legend>
+              <label class="field">Starting amount ($)<input name="initial" type="number" min="0" step="any" inputmode="decimal"></label>
+              <label class="field">Recurring amount ($)
+                <div class="pair"><input name="amount" type="number" min="0" step="any" inputmode="decimal" aria-label="Recurring amount in dollars">
+                  <select name="frequency" aria-label="How often"><option value="weekly">Every week</option><option value="biweekly">Every 2 weeks</option>
+                    <option value="monthly">Every month</option><option value="quarterly">Every quarter</option></select></div></label>
+              <label class="field">Raise the amount each year (%)<input name="step_up" type="number" min="0" max="50" step="any" inputmode="decimal">
+                <span class="hint">e.g. 3 to keep up with pay rises</span></label>
+              <label class="field">Extra yearly fees (%)<input name="fee" type="number" min="0" max="5" step="any" inputmode="decimal">
+                <span class="hint">Platform or advisor fees. Fund expense ratios are already in the prices.</span></label>
+            </fieldset>
+            <fieldset><legend>Backtest</legend>
+              <label class="field">Start from<select name="start" id="planStart"></select></label>
+              <label class="field">Rebalance to target weights<select name="rebalance"><option value="annual">Every year</option>
+                <option value="quarterly">Every quarter</option><option value="none">Never</option></select></label>
+            </fieldset>
+            <fieldset><legend>Projection</legend>
+              <label class="field">Years ahead<input name="years" type="number" min="1" max="50" step="1" inputmode="numeric"></label>
+              <label class="field">Inflation (% a year)<input name="inflation" type="number" min="0" max="20" step="any" inputmode="decimal"></label>
+              <label class="field">Goal, in today's dollars ($)<input name="goal" type="number" min="0" step="any" inputmode="decimal">
+                <span class="hint">Optional. Shows what you'd need to invest to reach it.</span></label>
+              <label class="field">Future returns<select name="assumption" id="planAssumption">
+                <option value="historical">Repeat this portfolio's history</option><option value="custom">My own assumption</option></select></label>
+              <div class="pair full" id="customFields">
+                <label class="field">Yearly return (%)<input name="exp_return" type="number" min="-20" max="50" step="any" inputmode="decimal"></label>
+                <label class="field">Yearly volatility (%)<input name="exp_vol" type="number" min="1" max="150" step="any" inputmode="decimal">
+                  <span class="hint">S&amp;P 500 is about 15-17</span></label>
+              </div>
+            </fieldset>
+            <div class="form-foot full">
+              <button class="btn primary" type="submit" id="planRun"><svg class="ic sm" aria-hidden="true"><use href="#i-play"/></svg><span>Run backtest and projection</span></button>
+              <span class="form-msg" id="planMsg" role="status"></span>
+            </div>
+          </form>
+        </div>
+        <div class="plan-out" id="planOut"></div>
+      </div>
+      <p class="disclaimer">Data from Yahoo Finance, may be delayed or contain errors. Past returns do not predict future returns. Taxes, trading costs and currency
+        conversion are not modelled. Scores are fixed rules applied to public data, not buy or sell ratings. This is a research tool, not financial advice.</p>
+    </section>
+
+    <!-- ===================== ACCOUNTS ===================== -->
+    <section id="view-accounts" class="view" aria-labelledby="h-accounts" hidden>
+      <div class="view-head"><h1 id="h-accounts">Accounts</h1><p>MetaTrader 5 runs one account at a time. Stop the bots before switching.</p></div>
+      <div class="card">
+        <div class="table-wrap"><table class="table" id="acctTable"></table></div>
+      </div>
+      <div class="grid-2">
+        <div class="card">
+          <div class="card-head"><h3>Add an account</h3></div>
+          <form id="addAcct" class="form" novalidate>
+            <label class="field">Name
+              <input name="label" placeholder="e.g. XM Real" required autocomplete="off">
+              <span class="err" hidden></span></label>
+            <label class="field">Login (account number)
+              <input name="login" type="number" inputmode="numeric" required autocomplete="off">
+              <span class="err" hidden></span></label>
+            <label class="field">Server
+              <input name="server" placeholder="e.g. XMGlobal-MT5 7" required autocomplete="off">
+              <span class="err" hidden></span></label>
+            <label class="field">Capital the bots trade ($)
+              <input name="capital" type="number" inputmode="numeric" min="1" step="1" required>
+              <span class="hint">Each bot risks 2% of this per trade</span>
+              <span class="err" hidden></span></label>
+            <div class="form-foot">
+              <button class="btn primary" type="submit"><svg class="ic sm" aria-hidden="true"><use href="#i-plus"/></svg><span>Add account</span></button>
+              <span class="form-msg" id="addAcctMsg" role="status"></span>
+            </div>
+          </form>
+        </div>
+        <div class="card">
+          <div class="card-head"><h3>How switching works</h3></div>
+          <ul class="notes">
+            <li>The dashboard stores no passwords. Log in to each account once in the MT5 terminal with <b>Save password</b> ticked; switching then uses MT5's saved login.</li>
+            <li>Demo or real is read from MetaTrader 5 itself, not from the name you type.</li>
+            <li>Starting bots on a <b>real-money</b> account asks you to type the account number first.</li>
+            <li>Each account keeps its own trade journal, so demo and real results never mix.</li>
+            <li><b>Capital</b> is what the bots size trades from: 2% of it is the risk per trade.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+</div>
+
+<dialog id="modal" aria-labelledby="modalTitle">
+  <form method="dialog" class="modal-box">
+    <h3 id="modalTitle"></h3>
+    <div id="modalBody"></div>
+    <div class="modal-actions">
+      <button class="btn" id="modalCancel" type="button" onclick="this.closest('dialog').close('cancel')">Cancel</button>
+      <button class="btn primary" id="modalOk" value="ok" type="submit">Confirm</button>
+    </div>
+  </form>
+</dialog>
+<dialog id="drawer" class="drawer" aria-labelledby="drawerTitle">
+  <div class="drawer-head"><h3 id="drawerTitle"></h3>
+    <button class="btn ghost icon" id="drawerClose" type="button" aria-label="Close log"><svg class="ic" aria-hidden="true"><use href="#i-x"/></svg></button></div>
+  <pre id="drawerBody" class="log" tabindex="0"></pre>
+</dialog>
+<div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+<script src="{{ url_for('static', filename='app.js', v=v) }}"></script>
+<script src="{{ url_for('static', filename='invest.js', v=v) }}"></script>
+</body>
+</html>

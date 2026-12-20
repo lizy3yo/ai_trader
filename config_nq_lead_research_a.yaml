@@ -1,0 +1,76 @@
+# ============================================================
+# Nasdaq lead (US100Cash, 1-minute chart) - DEMO FORWARD TEST ONLY. NOT PROVEN.
+# Research: results/NASDAQ_LEAD_CHECK.md (entry from the "Gold Scalping" video, usual exits).
+#
+# Rule: 1-hour and 15-minute structure agree -> price touches a fresh 15-minute swing zone ->
+# a 1-minute swing is swept and a 1-minute close comes back -> enter at the next open.
+# Only with the 1-hour EMA(200) side. Stop 1.5 x ATR(14) of 15-minute bars, target 1.5R,
+# flat at 16:00 New York. No entries 16:00-19:00 NY.
+#
+# Backtest Jul-Nov 2026: 341 trades, +0.22R, about 3.8 trades a day. Why unproven: only 4 months,
+# best of 1,782 combinations, per-day luck score 2.3, loses on 10 of 11 other markets.
+# Keep it only if, over ~60 trading days on DEMO, it averages more than +0.05R per trade.
+# The bot holds one position at a time (the backtest allowed overlapping trades).
+# ============================================================
+
+mt5:
+  login: 0
+  password: ""
+  server: ""
+  terminal_path: ""
+
+symbol: "US100Cash"
+magic: 620073            # unique - never share a magic between configs
+
+capital:
+  allocated: 50000.0
+  hard_max: 50000.0
+
+risk:
+  base_risk_pct: 2.0      # $10 at $500; min lot 0.1 usually risks ~$11 (allowed up to 1.5x)
+  max_risk_pct: 2.0
+  step_up_pct: 0.0
+  step_up_after_wins: 3
+  drop_to_base_on_loss: true
+  daily_loss_limit: 1000000.0
+  close_positions_on_limit: true
+  max_open_positions: 1
+  max_spread_points: 600      # normal ~290 points (2.9 index points); blocks blowouts
+  min_equity_stop: 0.0
+
+strategy:
+  name: "nq_lead"
+  params:
+    k: 1.5                # stop = 1.5 x ATR(14) of completed 15-minute bars
+    rr: 1.5               # target = 1.5 x stop
+    ema_h1: 200
+    server_tz: "Europe/Athens"   # XM server time
+  timeframe: "M1"
+  ema_trend: 200          # unused (the strategy computes its own 1-hour EMA)
+  atr_period: 14          # unused
+  atr_sl_mult: 1.5        # unused: the strategy sets the stop
+  atr_tp_mult: 2.25       # unused
+  cooldown_bars: 0
+
+session:
+  trade_start: "00:00"
+  trade_end: "23:59"
+  friday_close: "22:45"
+  weekends: false
+  poll_seconds: 5
+
+tracking:
+  db_path: "data/trades_nq_lead_research.db"
+  csv_path: "data/trades_nq_lead_research.csv"
+
+backtest:
+  data_csv: "data/us100cash_m1_full.csv"   # 2016-10 -> now (MT5 max bars raised 2026-11-27)
+  bars: 4000000
+  spread_points: 290
+  use_bar_spread: true
+  spread_ref_price: 26775.0
+  commission_per_lot: 0.0
+  swap_long_points: -4.48
+  swap_short_points: 0.65
+  swap_triple_weekday: 4
+  swap_ref_price: 26775.0

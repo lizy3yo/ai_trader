@@ -1,0 +1,43 @@
+fit FX S1 10R: BUILD AUC 0.619 base 0.057 top10% 0.107, CHECK AUC 0.581 base 0.057 top10% 0.080, EXAM AUC 0.593 base 0.054 top10% 0.081
+fit FX S1 20R: BUILD AUC 0.652 base 0.027 top10% 0.062, CHECK AUC 0.572 base 0.026 top10% 0.035, EXAM AUC 0.582 base 0.024 top10% 0.034
+fit FX S1 30R: BUILD AUC 0.733 base 0.012 top10% 0.040, CHECK AUC 0.597 base 0.010 top10% 0.016, EXAM AUC 0.579 base 0.009 top10% 0.012
+fit FX S2 10R: BUILD AUC 0.681 base 0.052 top10% 0.132, CHECK AUC 0.559 base 0.049 top10% 0.061, EXAM AUC 0.573 base 0.047 top10% 0.061
+fit FX S2 20R: BUILD AUC 0.889 base 0.005 top10% 0.035, CHECK AUC 0.671 base 0.004 top10% 0.005, EXAM AUC 0.646 base 0.004 top10% 0.007
+fit FX S2 30R: BUILD AUC 0.994 base 0.001 top10% 0.010, CHECK AUC 0.645 base 0.000 top10% 0.000, EXAM AUC 0.593 base 0.001 top10% 0.001
+fit GOLD S1 10R: BUILD AUC 0.697 base 0.084 top10% 0.229, CHECK AUC 0.491 base 0.087 top10% 0.084, EXAM AUC 0.526 base 0.098 top10% 0.141
+fit GOLD S1 20R: BUILD AUC 0.780 base 0.040 top10% 0.157, CHECK AUC 0.521 base 0.044 top10% 0.043, EXAM AUC 0.552 base 0.048 top10% 0.067
+fit GOLD S1 30R: BUILD AUC 0.879 base 0.019 top10% 0.115, CHECK AUC 0.581 base 0.020 top10% 0.030, EXAM AUC 0.590 base 0.025 top10% 0.056
+fit GOLD S2 10R: BUILD AUC 0.841 base 0.063 top10% 0.294, CHECK AUC 0.530 base 0.067 top10% 0.067, EXAM AUC 0.614 base 0.075 top10% 0.164
+fit GOLD S2 20R: BUILD AUC 0.982 base 0.008 top10% 0.079, CHECK AUC 0.511 base 0.015 top10% 0.024, EXAM AUC 0.518 base 0.018 top10% 0.028
+fit GOLD S2 30R: BUILD AUC 1.000 base 0.002 top10% 0.016, CHECK AUC 0.683 base 0.004 top10% 0.014, EXAM AUC 0.549 base 0.003 top10% 0.004
+fit CRYPTO S1 10R: BUILD AUC 0.675 base 0.082 top10% 0.207, CHECK AUC 0.586 base 0.056 top10% 0.075, EXAM AUC 0.565 base 0.064 top10% 0.081
+fit CRYPTO S1 20R: BUILD AUC 0.745 base 0.041 top10% 0.145, CHECK AUC 0.553 base 0.029 top10% 0.035, EXAM AUC 0.571 base 0.031 top10% 0.043
+fit CRYPTO S1 30R: BUILD AUC 0.791 base 0.023 top10% 0.105, CHECK AUC 0.569 base 0.016 top10% 0.022, EXAM AUC 0.590 base 0.017 top10% 0.026
+fit CRYPTO S2 10R: BUILD AUC 0.772 base 0.077 top10% 0.279, CHECK AUC 0.537 base 0.073 top10% 0.089, EXAM AUC 0.570 base 0.068 top10% 0.090
+fit CRYPTO S2 20R: BUILD AUC 0.917 base 0.021 top10% 0.151, CHECK AUC 0.668 base 0.021 top10% 0.052, EXAM AUC 0.635 base 0.020 top10% 0.044
+fit CRYPTO S2 30R: BUILD AUC 0.983 base 0.008 top10% 0.071, CHECK AUC 0.689 base 0.009 top10% 0.025, EXAM AUC 0.756 base 0.006 top10% 0.024
+g       sk  ex    
+CRYPTO  S1  10R       2126
+            20R       2148
+            30R       1759
+            runner    2066
+        S2  10R       1861
+            20R       1169
+            30R        795
+            runner    1764
+FX      S1  10R        550
+            20R        804
+            30R        703
+            runner     549
+        S2  10R        589
+            20R        317
+            30R        277
+            runner     586
+GOLD    S1  10R       2118
+            20R       2093
+            30R       1388
+            runner    2149
+        S2  10R        850
+            20R        221
+            30R         34
+            runner     832

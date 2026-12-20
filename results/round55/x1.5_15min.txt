@@ -1,0 +1,1 @@
+[today_x1.5] 15-minute bars: BUILD 1174 tr +0.072R | CHECK 493 tr -0.009R | EXAM 459 tr -0.181R

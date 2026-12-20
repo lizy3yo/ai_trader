@@ -1,0 +1,12 @@
+Round 44: crypto breakout after the Friday options expiry (plan: results/ROUND44_PLAN.md). Today's XM costs; 1R = the distance to the stop; $ = R x $33.
+
+   WEEKLY: fail; coins up 1/2; random copies -0.026R (beat 88%); x1.5 -0.005 / -0.001; old spreads 2017-22 -0.019
+        BUILD: 371 trades, win 46%, avg +0.010R, $+2/month, t 0.25, years up 2/6
+        CHECK: 169 trades, win 40%, avg +0.018R, $+4/month, t 0.35, years up 1/2
+        EXAM: 167 trades, win 40%, avg -0.026R, $-6/month, t -0.38, years up 1/2
+   MONTHLY: fail; coins up 2/2; random copies -0.036R (beat 86%); x1.5 +0.022 / -0.189; old spreads 2017-22 -0.013
+        BUILD: 83 trades, win 48%, avg +0.040R, $+2/month, t 0.51, years up 2/6
+        CHECK: 44 trades, win 25%, avg -0.174R, $-10/month, t -1.69, years up 0/2
+        EXAM: 34 trades, win 47%, avg -0.073R, $-4/month, t -0.70, years up 1/2
+
+Summary: 0 of 2 pass.

@@ -1,0 +1,33 @@
+A. Elder Triple Screen (0zojFghDnsw / Z6DBjN9_CVs)
+   SPY A1 video (FI2 dips below 0 and turns up): 244 trades, win 43%, avg +0.137R, t +1.8, halves +0.123/+0.152, beats 76% of random entries (random avg +0.067R) | 2.1%/yr invested 41% of the time vs hold 10.5%/yr -> fail
+   SPY A2 book (FI2 < 0): 253 trades, win 39%, avg +0.086R, t +1.1, halves +0.012/+0.158, beats 61% of random entries (random avg +0.064R) | 1.0%/yr invested 42% of the time vs hold 10.5%/yr -> fail
+   XLK A1 video (FI2 dips below 0 and turns up): 209 trades, win 40%, avg +0.101R, t +1.3, halves +0.012/+0.190, beats 52% of random entries (random avg +0.100R) | 1.9%/yr invested 41% of the time vs hold 9.3%/yr -> fail
+   XLK A2 book (FI2 < 0): 211 trades, win 37%, avg +0.042R, t +0.5, halves -0.094/+0.176, beats 28% of random entries (random avg +0.101R) | 0.1%/yr invested 41% of the time vs hold 9.3%/yr -> fail
+   11 markets D1 A1 video: 3724 trades, win 34%, avg -0.086R, t -4.5, markets + 2/11, halves -0.113/-0.059, coin -0.056 -> fail
+   11 markets D1 A2 book: 3547 trades, win 34%, avg -0.088R, t -4.5, markets + 2/11, halves -0.112/-0.064, coin -0.049 -> failB. Elder Force Index pullback, 4h trend / 1h entry (SeW6cWJ_m4A)
+   USDJPY H1 (video): 2690 trades, win 22%, avg -0.114R, t -2.7, markets + 0/1, halves -0.073/-0.156, coin -0.121 | best session London 03-08 (-0.106) -> fail
+   11 markets H1: 27907 trades, win 21%, avg -0.184R, t -13.4, markets + 1/11, halves -0.206/-0.163, coin -0.167 | best session Overlap 08-12 (-0.122) -> failC. COT rules (CFTC history 1986/2006-2026, yfinance continuous futures, 0.05% per side)
+ C1 managed-money change trend-follow, 20 commodities (RWNf7VSJndY)
+   C1 window 26w: 14148 trades in 1041 weeks, avg -0.204%/trade, weekly avg -0.211%, t -4.7, markets + 5/20, halves -0.188/-0.234% (coin = -0.100%) -> fail
+   C1 window 13w: 12712 trades in 1054 weeks, avg -0.154%/trade, weekly avg -0.156%, t -3.3, markets + 6/20, halves -0.157/-0.154% (coin = -0.100%) -> fail
+   C1 window 52w: 13965 trades in 1016 weeks, avg -0.229%/trade, weekly avg -0.227%, t -4.9, markets + 2/20, halves -0.211/-0.244% (coin = -0.100%) -> fail
+ C2 speculator crowding fade, S&P / gold / crude / euro / 10y note (UQKtdkwYJYA)
+   C2 crowding fade, 4-week hold: 626 trades, win 47%, avg -0.059%/trade, t -0.3, beats 71% of random week sets (random avg -0.188%) -> fail
+     ES: 4 weeks after crowded short +1.70% (n 63), after crowded long +0.44% (n 55)
+     GC: 4 weeks after crowded short +0.63% (n 43), after crowded long +1.40% (n 67)
+     CL: 4 weeks after crowded short +1.59% (n 52), after crowded long -0.08% (n 74)
+     6E: 4 weeks after crowded short -0.75% (n 59), after crowded long +0.39% (n 59)
+     ZN: 4 weeks after crowded short -0.30% (n 93), after crowded long -0.26% (n 61)
+ C3 net z-score, commercials minus managed money (Sk5ymMnx38Q)
+   C3 copper 156w net Z 0..+2, hold 30 days: 85 trades, win 54%, avg -0.02%, t -0.0, beats 19% of random entries (random avg +0.59%) -> fail
+   C3 copper 156w net Z 0..+2, hold 45 days: 65 trades, win 52%, avg +0.52%, t +0.5, beats 31% of random entries (random avg +0.96%) -> fail
+   C3 copper 156w net Z < -3, hold 14 days: 85 trades, win 53%, avg +0.73%, t +1.8, beats 84% of random entries (random avg +0.25%) -> fail
+   C3 copper 156w net Z < -3, hold 7 days: 160 trades, win 51%, avg +0.28%, t +1.2, beats 84% of random entries (random avg +0.02%) -> fail
+   C3 copper 52w net Z 0..+2, hold 30 days: 97 trades, win 52%, avg +0.53%, t +0.9, beats 59% of random entries (random avg +0.40%) -> fail
+   C3 copper 52w net Z 0..+2, hold 45 days: 73 trades, win 53%, avg +0.98%, t +1.1, beats 62% of random entries (random avg +0.66%) -> fail
+   C3 copper 52w net Z < -3, hold 14 days: 80 trades, win 51%, avg +0.64%, t +1.3, beats 85% of random entries (random avg +0.12%) -> fail
+   C3 copper 52w net Z < -3, hold 7 days: 146 trades, win 49%, avg +0.36%, t +1.4, beats 90% of random entries (random avg +0.01%) -> fail
+   C3 20 commodities 156w net Z 0..+2, hold 30 days: 1744 trades, win 51%, avg +0.31%, t +1.4, beats 9% of random entries (random avg +0.58%) -> fail
+   C3 20 commodities 156w net Z 0..+2, hold 45 days: 1307 trades, win 51%, avg +0.80%, t +2.4, beats 33% of random entries (random avg +0.92%) -> fail
+   C3 20 commodities 156w net Z < -3, hold 14 days: 1117 trades, win 51%, avg +0.02%, t +0.1, beats 18% of random entries (random avg +0.20%) -> fail
+   C3 20 commodities 156w net Z < -3, hold 7 days: 2055 trades, win 50%, avg -0.04%, t -0.4, beats 22% of random entries (random avg +0.03%) -> failVerdict: no pass in batch 29 (Elder Triple Screen, Force Index pullback, three COT rules all fail).

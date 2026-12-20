@@ -1,0 +1,43 @@
+1400 setups (Part A 800, Part B 600)
+
+== Part A: G1 0, G1+G2 0
+   average setup BUILD: -0.070R after spread, -0.006R before spread; share of setups positive after spread 15%
+   average setup CHECK: -0.079R after spread, -0.087R before spread
+   quota none         :  384 setups, BUILD avg -0.070R, trades 235
+   quota 1w2l         :  384 setups, BUILD avg -0.071R, trades 235
+   quota 1w2l-account :   32 setups, BUILD avg -0.060R, trades 1204
+   by market (best BUILD t of its setups, average BUILD R):
+      ALL        best t +0.4, avg -0.060R (before spread -0.000R)
+      AUDUSD     best t +1.6, avg -0.012R (before spread +0.055R)
+      BTCUSD     best t -0.7, avg -0.257R (before spread -0.298R)
+      EURUSD     best t +0.4, avg -0.094R (before spread -0.034R)
+      GBPUSD     best t +1.5, avg -0.006R (before spread +0.063R)
+      GOLD       best t +0.9, avg -0.079R (before spread -0.016R)
+      NZDUSD     best t -0.8, avg -0.162R (before spread +0.235R)
+      US100Cash  best t +0.8, avg -0.018R (before spread +0.017R)
+      US500Cash  best t +0.4, avg -0.077R (before spread -0.038R)
+      USDCAD     best t +1.0, avg -0.066R (before spread +0.019R)
+      USDCHF     best t +0.9, avg -0.058R (before spread -0.016R)
+      USDJPY     best t +0.4, avg -0.135R (before spread -0.063R)
+
+== Part B: G1 0, G1+G2 0
+   average setup BUILD: -0.064R after spread, +0.021R before spread; share of setups positive after spread 14%
+   average setup CHECK: -0.064R after spread, -0.058R before spread
+   quota none         :  288 setups, BUILD avg -0.065R, trades 593
+   quota 1w2l         :  288 setups, BUILD avg -0.065R, trades 565
+   quota 1w2l-account :   24 setups, BUILD avg -0.052R, trades 2448
+   by market (best BUILD t of its setups, average BUILD R):
+      ALL        best t -0.9, avg -0.052R (before spread +0.014R)
+      AUDUSD     best t +0.2, avg -0.115R (before spread -0.047R)
+      BTCUSD     best t +0.5, avg -0.149R (before spread -0.079R)
+      EURUSD     best t +0.2, avg -0.100R (before spread -0.016R)
+      GBPUSD     best t +0.9, avg -0.046R (before spread +0.025R)
+      GOLD       best t -0.1, avg -0.061R (before spread -0.004R)
+      NZDUSD     best t +3.5, avg +0.183R (before spread +0.349R)
+      US100Cash  best t +2.6, avg +0.060R (before spread +0.106R)
+      US500Cash  best t +1.3, avg -0.007R (before spread +0.044R)
+      USDCAD     best t -0.8, avg -0.120R (before spread -0.034R)
+      USDCHF     best t -0.0, avg -0.161R (before spread -0.080R)
+      USDJPY     best t -0.6, avg -0.087R (before spread -0.021R)
+
+== G1 survivors (BUILD 2017-22) and their CHECK 2023-24

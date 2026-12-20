@@ -190,6 +190,14 @@ def account_equity() -> float:
     return float(info.equity)
 
 
+def account_balance() -> float:
+    """Closed-trade balance of the whole account (for capital.compound: account)."""
+    info = mt5.account_info()
+    if info is None:
+        raise MT5Error(f"account_info failed: {mt5.last_error()}")
+    return float(info.balance)
+
+
 def bot_positions(symbol: str, magic: int) -> list:
     positions = mt5.positions_get(symbol=symbol)
     if positions is None:
@@ -305,6 +313,22 @@ def market_order(
     if last is not None:
         return last
     raise MT5Error(f"order_send failed outright: {mt5.last_error()}")
+
+
+def modify_sl(position, sl: float) -> OrderResult:
+    """Move an open position's stop-loss (take-profit kept)."""
+    digits = _symbol_info_or_raise(position.symbol).digits
+    result = _try_send({
+        "action": mt5.TRADE_ACTION_SLTP,
+        "symbol": position.symbol,
+        "position": position.ticket,
+        "sl": round(float(sl), digits),
+        "tp": float(position.tp),
+        "magic": position.magic,
+    })
+    if result is None:
+        raise MT5Error(f"modify order_send failed outright: {mt5.last_error()}")
+    return result
 
 
 def close_position(position, comment: str = ORDER_COMMENT) -> OrderResult:

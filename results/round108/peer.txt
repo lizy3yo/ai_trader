@@ -1,0 +1,7 @@
+Sell 0.01 lot GOLD (1 oz) at the hour, buy back 23 h later, NO stop, spread + swap paid. Real dollars.
+ 07:00 NY | Sep-Nov 2026: 63 sells, win 65%, $+594, worst night $-141, longest win streak 10 | 2017-Aug 2026 win 47%, $-2922; 2024 $-546, 2025 $-1274; worst drop $-3935
+ 08:00 NY | Sep-Nov 2026: 62 sells, win 61%, $+795, worst night $-110, longest win streak 10 | 2017-Aug 2026 win 48%, $-2727; 2024 $-733, 2025 $-1152; worst drop $-4154
+ 09:00 NY | Sep-Nov 2026: 62 sells, win 61%, $+661, worst night $-113, longest win streak 12 | 2017-Aug 2026 win 47%, $-2678; 2024 $-667, 2025 $-1032; worst drop $-3805
+ 10:00 NY | Sep-Nov 2026: 62 sells, win 52%, $+583, worst night $-108, longest win streak 8 | 2017-Aug 2026 win 46%, $-3409; 2024 $-850, 2025 $-1440; worst drop $-4688
+ 20:00 NY | Sep-Nov 2026: 62 sells, win 61%, $+830, worst night $-134, longest win streak 9 | 2017-Aug 2026 win 46%, $-2773; 2024 $-600, 2025 $-1634; worst drop $-4110
+ 22:00 NY | Sep-Nov 2026: 62 sells, win 60%, $+750, worst night $-190, longest win streak 8 | 2017-Aug 2026 win 47%, $-3171; 2024 $-616, 2025 $-1626; worst drop $-4040

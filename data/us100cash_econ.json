@@ -10,7 +10,7 @@
  "volume_max": 240.0,
  "volume_step": 0.1,
  "swap_mode": 3,
- "swap_long_points": -4.83,
+ "swap_long_points": -4.48,
  "swap_short_points": 0.65,
  "swap_rollover3days_mt5": 5
 }

@@ -1,0 +1,6 @@
+US100Cash@Europe: 1919 trades, $-0.23/tr, per-day t -0.8 | build $-0.46 (n 1177) check $+0.02 (n 374) exam $+0.27 (n 368) | bot fill $-0.41 | build t -1.4 -> fail
+US100Cash@Asia: session crosses midnight - handled below
+US500Cash@Europe: 1741 trades, $-0.55/tr, per-day t -1.9 | build $-0.54 (n 997) check $-0.22 (n 384) exam $-0.94 (n 360) | bot fill $-0.82 | build t -1.5 -> fail
+US500Cash@Asia: session crosses midnight - handled below
+US100Cash@Asia (Tokyo 09:00-15:55 = NY ~19:00/20:00-02:55): 1981 trades, $-0.55/tr, per-day t -2.1 | build $-1.20 (n 1212) check $-0.38 (n 400) exam $+1.39 (n 369) | bot fill $-0.76 | build t -3.9 -> fail
+US500Cash@Asia (Tokyo 09:00-15:55 = NY ~19:00/20:00-02:55): 1615 trades, $-0.28/tr, per-day t -0.9 | build $-0.66 (n 841) check $-0.95 (n 402) exam $+1.32 (n 372) | bot fill $-0.44 | build t -1.7 -> fail

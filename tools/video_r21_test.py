@@ -68,7 +68,7 @@ OUT = ROOT / "results/video_r21"
 MARKETS = ["US100Cash", "US500Cash", "GOLD", "BTCUSD", "EURUSD", "GBPUSD", "USDJPY",
            "USDCHF", "USDCAD", "AUDUSD", "NZDUSD"]
 YAML = {"GOLD": "research_gold.yaml", "US500Cash": "research_us500.yaml",
-        "US100Cash": "research_us100.yaml", "BTCUSD": "research_btc.yaml"}
+        "US100Cash": "research_us100.yaml", "BTCUSD": "research_btc.yaml", "ETHUSD": "research_eth.yaml"}
 BIG = 10 ** 9
 
 

@@ -1,0 +1,27 @@
+Round 35: storm-timed breakout on the trend side only (plan: results/ROUND35_PLAN.md). Today's XM costs; 1R = the distance to the stop (~0.5 ATR); $ = R x $33.
+
+   group  storm trend | 2023-24: trades  win%   avg R  $/mo    t  mkts+ random avg(beat) x1.5  ALL-hours | 2025-26: trades  avg R  $/mo  x1.5  ALL-hours | gate
+   FX     S10  EMA  |   1009   40%  -0.081  -112 -1.66  1/7 -0.071(38%)  -0.110  -0.099 |   1032  -0.109  -162  -0.139  -0.113 | fail
+   FX     S10  MOM  |   1028   40%  -0.077  -108 -2.17  0/7 -0.066(37%)  -0.104  -0.084 |   1019  -0.088  -129  -0.116  -0.108 | fail
+   FX     S30  EMA  |   2201   42%  -0.086  -262 -2.87  0/7 -0.050(4%)  -0.124  -0.099 |   2135  -0.115  -354  -0.143  -0.113 | fail
+   FX     S30  MOM  |   2252   43%  -0.068  -209 -2.96  1/7 -0.060(40%)  -0.103  -0.084 |   2149  -0.111  -343  -0.143  -0.108 | fail
+   GOLD   S10  EMA  |    127   42%  -0.013    -2 -0.13  0/1 +0.018(40%)  -0.024  -0.013 |    142  +0.125   +25  +0.115  +0.123 | fail
+   GOLD   S10  MOM  |    133   46%  +0.066   +12  0.62  1/1 -0.011(73%)  +0.055  -0.009 |    141  +0.091   +18  +0.082  +0.090 | fail
+   GOLD   S30  EMA  |    306   44%  +0.003    +1  0.05  1/1 +0.019(38%)  -0.016  -0.013 |    261  +0.153   +57  +0.141  +0.123 | fail
+   GOLD   S30  MOM  |    308   44%  -0.012    -5 -0.18  0/1 +0.050(18%)  -0.023  -0.009 |    259  +0.099   +37  +0.086  +0.090 | fail
+   CRYPTO S10  EMA  |    441   44%  +0.103   +62  1.60  2/2 +0.015(93%)  +0.071  -0.041 |    406  +0.011    +6  -0.023  -0.021 | fail
+   CRYPTO S10  MOM  |    438   42%  +0.056   +34  0.90  1/2 +0.031(68%)  +0.026  -0.057 |    407  +0.030   +18  -0.007  -0.025 | fail
+   CRYPTO S30  EMA  |    878   42%  +0.012   +14  0.28  1/2 -0.011(70%)  -0.017  -0.041 |    869  +0.012   +15  -0.015  -0.021 | fail
+   CRYPTO S30  MOM  |    886   40%  -0.030   -37 -0.85  1/2 -0.007(31%)  -0.055  -0.057 |    874  +0.023   +28  -0.006  -0.025 | fail
+
+Detail (unseen years) for the 4 best by 2023-24 average:
+   CRYPTO S10/EMA CHECK: 441 trades, win 44%, avg +0.103R, $+62/month, t 1.60, longest losing streak 11, worst drop $-504
+   CRYPTO S10/EMA EXAM: 406 trades, win 40%, avg +0.011R, $+6/month, t 0.14, longest losing streak 12, worst drop $-807
+   GOLD S10/MOM CHECK: 133 trades, win 46%, avg +0.066R, $+12/month, t 0.62, longest losing streak 8, worst drop $-378
+   GOLD S10/MOM EXAM: 141 trades, win 46%, avg +0.091R, $+18/month, t 1.26, longest losing streak 5, worst drop $-236
+   CRYPTO S10/MOM CHECK: 438 trades, win 42%, avg +0.056R, $+34/month, t 0.90, longest losing streak 8, worst drop $-959
+   CRYPTO S10/MOM EXAM: 407 trades, win 41%, avg +0.030R, $+18/month, t 0.41, longest losing streak 11, worst drop $-744
+   CRYPTO S30/EMA CHECK: 878 trades, win 42%, avg +0.012R, $+14/month, t 0.28, longest losing streak 13, worst drop $-1,118
+   CRYPTO S30/EMA EXAM: 869 trades, win 41%, avg +0.012R, $+15/month, t 0.23, longest losing streak 15, worst drop $-1,168
+
+Summary: 0 pass 2023-24, 0 pass both (of 12).

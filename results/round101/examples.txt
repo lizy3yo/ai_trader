@@ -1,0 +1,20 @@
+Recent GOLD 1-hour structure signals (New York time; XM server = NY + 7 h). Entry = next bar's open.
+
+== S1: break of structure (close above last swing high)
+   signal candle 2026-11-16 00:00  SELL  close 3836.84  stop 3902.99
+   signal candle 2026-11-18 12:00  SELL  close 3735.62  stop 3792.23
+   signal candle 2026-11-18 21:00  SELL  close 3709.04  stop 3792.51
+   signal candle 2026-11-19 10:00  SELL  close 3672.68  stop 3760.43
+   signal candle 2026-11-23 08:00  BUY   close 3654.19  stop 3598.11
+   signal candle 2026-11-24 10:00  SELL  close 3568.84  stop 3648.58
+   signal candle 2026-11-25 00:00  SELL  close 3522.93  stop 3576.94
+   signal candle 2026-11-25 06:00  SELL  close 3490.35  stop 3577.00
+== S2: buy the new higher low (sell the lower high)
+   signal candle 2026-11-20 13:00  SELL  close 3534.89  stop 3588.45
+   signal candle 2026-11-23 06:00  BUY   close 3618.85  stop 3598.01
+   signal candle 2026-11-23 11:00  BUY   close 3672.12  stop 3609.14
+   signal candle 2026-11-23 21:00  BUY   close 3640.28  stop 3617.01
+   signal candle 2026-11-24 10:00  SELL  close 3568.84  stop 3648.58
+   signal candle 2026-11-25 00:00  SELL  close 3522.93  stop 3576.94
+   signal candle 2026-11-26 04:00  BUY   close 3574.87  stop 3558.81
+   signal candle 2026-11-26 12:00  SELL  close 3567.06  stop 3587.80

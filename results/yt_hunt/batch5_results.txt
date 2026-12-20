@@ -1,0 +1,63 @@
+HUNT BATCH 5 - results (plan: results/yt_hunt/batch5_PLAN.md)
+
+== 1 Turtle Soup, daily (Strange Labs; Raschke/Connors)
+   US100 D1 20-day, 4 old, exit after 2 days: 275 trades, win 22%, avg +0.159R, t +0.8, markets + 1/1, halves +0.332/-0.012, coin +0.062 -> fail
+   11 markets D1 20-day, 4 old, exit after 2 days: 4741 trades, win 26%, avg +0.131R, t +3.4, markets + 7/11, halves +0.069/+0.192, coin -0.004 -> PASS
+   US100 D1 20-day, 4 old, 3R or 5 days: 273 trades, win 25%, avg -0.087R, t -0.8, markets + 0/1, halves -0.108/-0.067, coin +0.068 -> fail
+   11 markets D1 20-day, 4 old, 3R or 5 days: 4600 trades, win 26%, avg -0.077R, t -3.1, markets + 2/11, halves -0.103/-0.051, coin -0.004 -> fail
+   US100 D1 10-day, no age, exit day 10: 726 trades, win 14%, avg +0.237R, t +1.4, markets + 1/1, halves -0.004/+0.478, coin -0.197 -> fail
+   11 markets D1 10-day, no age, exit day 10: 11091 trades, win 16%, avg +0.345R, t +7.8, markets + 11/11, halves +0.252/+0.437, coin -0.249 -> PASS
+   US100 D1 10-day, no age, half day 10 / half day 20: 625 trades, win 12%, avg +0.052R, t +0.3, markets + 1/1, halves -0.183/+0.287, coin -0.181 -> fail
+   11 markets D1 10-day, no age, half day 10 / half day 20: 9120 trades, win 15%, avg +0.249R, t +5.3, markets + 11/11, halves +0.190/+0.308, coin -0.258 -> PASS
+
+== 2 Laguerre RSI (0.8) pullback above EMA50, London hours, 80-bar exit (Trading Tact)
+   120 pips on AUDUSD = 9.2 x median H1 ATR; same multiple used elsewhere
+   AUDUSD H1 longs (video): 331 trades, win 54%, avg +0.033R, t +0.8, markets + 1/1, halves +0.052/+0.013, coin -0.032 | best session London 03-08 (+0.130) -> fail
+   11 markets H1 longs: 3629 trades, win 49%, avg +0.004R, t +0.3, markets + 6/11, halves -0.005/+0.012, coin -0.034 | best session London 03-08 (+0.009) -> fail
+   11 markets H1 long + short: 5501 trades, win 47%, avg -0.019R, t -1.7, markets + 5/11, halves -0.025/-0.012, coin -0.035 | best session London 03-08 (-0.024) -> fail
+
+== 3 Waddah Attar + Kijun + SSL, H4, half at 1 ATR, rest on SSL flip (Trade Pro)
+   11 markets H4: 13391 trades, win 54%, avg -0.052R, t -5.9, markets + 1/11, halves -0.039/-0.065, coin -0.065 | best session Asia 19-03 (-0.033) -> fail
+      share of trades that reached the first target or better (video counts these as wins?): 54% (video: 73%)
+
+== 4 Connors RSI < 10 x2 + 50-bar low, buy limit at the low, 60 pips TP = SL (Trading Tact)
+   60 pips on USDCAD = 10.7 x median M15 ATR
+   USDCAD M15 (video): 220 trades, win 46%, avg -0.104R, t -1.5, markets + 0/1, halves -0.161/-0.047, coin -0.075 | best session NY pm 12-17 (+0.033) -> fail
+   11 markets M15: 2496 trades, win 47%, avg -0.080R, t -4.0, markets + 1/11, halves -0.097/-0.064, coin -0.050 | best session London 03-08 (-0.051) -> fail
+
+== 5 S&P 5-min momentum pullback, long only, flat 15:55 (Profectus AI)
+   US500Cash M5 k 0.001 stop/target 3/5: 668 trades, win 21%, avg -0.441R, t -10.5, markets + 0/1, halves -0.433/-0.449, coin -0.350 | best session Overlap 08-12 (-0.441) -> fail
+   US500Cash M5 k 0.001 stop/target 30/50: 294 trades, win 52%, avg +0.003R, t +0.1, markets + 1/1, halves +0.020/-0.014, coin -0.013 | best session Overlap 08-12 (+0.009) -> fail
+   US500Cash M5 k 0.002 stop/target 3/5: 472 trades, win 22%, avg -0.407R, t -8.0, markets + 0/1, halves -0.480/-0.333, coin -0.331 | best session NY pm 12-17 (-0.392) -> fail
+   US500Cash M5 k 0.002 stop/target 30/50: 236 trades, win 50%, avg +0.001R, t +0.0, markets + 1/1, halves -0.006/+0.008, coin -0.012 | best session NY pm 12-17 (+0.012) -> fail
+   US500Cash M5 k 0.003 stop/target 3/5: 271 trades, win 22%, avg -0.410R, t -6.1, markets + 0/1, halves -0.427/-0.392, coin -0.349 | best session NY pm 12-17 (-0.365) -> fail
+   US500Cash M5 k 0.003 stop/target 30/50: 151 trades, win 51%, avg +0.023R, t +0.3, markets + 1/1, halves +0.053/-0.006, coin -0.020 | best session NY pm 12-17 (+0.123) -> fail
+   US500Cash M15 k 0.001 stop/target 3/5: 877 trades, win 22%, avg -0.419R, t -11.3, markets + 0/1, halves -0.342/-0.495, coin -0.259 | best session NY pm 12-17 (-0.384) -> fail
+   US500Cash M15 k 0.001 stop/target 30/50: 584 trades, win 50%, avg +0.005R, t +0.1, markets + 1/1, halves +0.002/+0.008, coin -0.013 | best session NY pm 12-17 (+0.026) -> fail
+   US500Cash M15 k 0.002 stop/target 3/5: 458 trades, win 22%, avg -0.406R, t -7.8, markets + 0/1, halves -0.255/-0.557, coin -0.236 | best session NY pm 12-17 (-0.373) -> fail
+   US500Cash M15 k 0.002 stop/target 30/50: 370 trades, win 51%, avg +0.031R, t +0.7, markets + 1/1, halves +0.070/-0.009, coin -0.008 | best session Overlap 08-12 (+0.051) -> fail
+   US500Cash M15 k 0.003 stop/target 3/5: 253 trades, win 20%, avg -0.473R, t -7.1, markets + 0/1, halves -0.280/-0.664, coin -0.281 | best session NY pm 12-17 (-0.390) -> fail
+   US500Cash M15 k 0.003 stop/target 30/50: 217 trades, win 49%, avg -0.014R, t -0.2, markets + 0/1, halves +0.062/-0.089, coin -0.026 | best session NY pm 12-17 (+0.028) -> fail
+   US100Cash M5 k 0.001 stop/target 10.5/17.5: 692 trades, win 15%, avg -0.599R, t -16.5, markets + 0/1, halves -0.499/-0.699, coin -0.337 | best session Overlap 08-12 (-0.592) -> fail
+   US100Cash M5 k 0.001 stop/target 105/175: 356 trades, win 48%, avg -0.003R, t -0.1, markets + 0/1, halves -0.009/+0.002, coin -0.041 | best session Overlap 08-12 (+0.034) -> fail
+   US100Cash M5 k 0.002 stop/target 10.5/17.5: 594 trades, win 15%, avg -0.605R, t -15.6, markets + 0/1, halves -0.488/-0.722, coin -0.346 | best session NY pm 12-17 (-0.600) -> fail
+   US100Cash M5 k 0.002 stop/target 105/175: 320 trades, win 45%, avg -0.046R, t -0.8, markets + 0/1, halves -0.054/-0.038, coin -0.036 | best session Overlap 08-12 (+0.004) -> fail
+   US100Cash M5 k 0.003 stop/target 10.5/17.5: 449 trades, win 14%, avg -0.638R, t -14.8, markets + 0/1, halves -0.571/-0.704, coin -0.401 | best session Overlap 08-12 (-0.629) -> fail
+   US100Cash M5 k 0.003 stop/target 105/175: 257 trades, win 45%, avg -0.035R, t -0.5, markets + 0/1, halves -0.031/-0.039, coin -0.040 | best session Overlap 08-12 (+0.006) -> fail
+   US100Cash M15 k 0.001 stop/target 10.5/17.5: 1032 trades, win 18%, avg -0.531R, t -16.8, markets + 0/1, halves -0.444/-0.618, coin -0.276 | best session NY pm 12-17 (-0.476) -> fail
+   US100Cash M15 k 0.001 stop/target 105/175: 689 trades, win 46%, avg -0.029R, t -0.8, markets + 0/1, halves +0.032/-0.090, coin -0.002 | best session Overlap 08-12 (-0.015) -> fail
+   US100Cash M15 k 0.002 stop/target 10.5/17.5: 674 trades, win 18%, avg -0.533R, t -13.6, markets + 0/1, halves -0.430/-0.636, coin -0.245 | best session NY pm 12-17 (-0.482) -> fail
+   US100Cash M15 k 0.002 stop/target 105/175: 525 trades, win 46%, avg -0.024R, t -0.6, markets + 0/1, halves +0.082/-0.130, coin +0.001 | best session Overlap 08-12 (-0.008) -> fail
+   US100Cash M15 k 0.003 stop/target 10.5/17.5: 438 trades, win 16%, avg -0.586R, t -12.7, markets + 0/1, halves -0.501/-0.671, coin -0.204 | best session NY pm 12-17 (-0.539) -> fail
+   US100Cash M15 k 0.003 stop/target 105/175: 374 trades, win 45%, avg -0.005R, t -0.1, markets + 0/1, halves +0.139/-0.149, coin +0.002 | best session NY pm 12-17 (+0.039) -> fail
+
+== 6 TQQQ DCA, $1,000 + $150/month (Henrique Wealth Academy)
+   A: TQQQ only above SMA200        invested $31,000 -> $616,721 (x19.9), worst account drop -50%
+   B: buy only below SMA200, hold   invested $31,000 -> $1,107,446 (x35.7), worst account drop -82%
+   plain monthly TQQQ               invested $31,000 -> $1,141,275 (x36.8), worst account drop -82%
+   plain monthly QQQ                invested $31,000 -> $176,856 (x5.7), worst account drop -34%
+   plain monthly SPY                invested $31,000 -> $115,276 (x3.7), worst account drop -33%
+
+== 7 Bollinger mean reversion with 4h RSI direction + ADX 1h/4h, 4.5 ATR stop, opposite-band exit (Quant Tactics)
+   BTC + ETH H1: 736 trades, win 57%, avg -0.049R, t -1.8, markets + 0/2, halves -0.085/-0.013, coin -0.097 | best session NY pm 12-17 (+0.093) -> fail
+   11 markets H1: 4843 trades, win 58%, avg -0.020R, t -1.9, markets + 3/11, halves -0.005/-0.036, coin -0.053 | best session NY pm 12-17 (-0.008) -> fail

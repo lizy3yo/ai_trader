@@ -1,0 +1,93 @@
+{
+ "PGX-BznIm7s_m1": {
+  "trades": 14980,
+  "dir_pct": 46.9,
+  "avg_atr": -2.894
+ },
+ "PGX-BznIm7s_m5": {
+  "trades": 14672,
+  "dir_pct": 48.5,
+  "avg_atr": -0.943
+ },
+ "PGX-BznIm7s_m15": {
+  "trades": 15080,
+  "dir_pct": 48.1,
+  "avg_atr": -0.458
+ },
+ "of6vtldEeYY_m1": {
+  "trades": 15815,
+  "avgR": -0.601,
+  "t": -73.17,
+  "win": 13.5,
+  "mkts": "0/11",
+  "best_session": "Overlap 08-12 (-0.519)",
+  "pass": false
+ },
+ "of6vtldEeYY_m5": {
+  "trades": 17535,
+  "avgR": -0.442,
+  "t": -49.43,
+  "win": 19.0,
+  "mkts": "0/11",
+  "best_session": "Overlap 08-12 (-0.324)",
+  "pass": false
+ },
+ "of6vtldEeYY_m15": {
+  "trades": 17681,
+  "avgR": -0.296,
+  "t": -30.73,
+  "win": 23.9,
+  "mkts": "0/11",
+  "best_session": "Overlap 08-12 (-0.178)",
+  "pass": false
+ },
+ "GX3kMJI3PgU": {
+  "markets_up": "2/11",
+  "btc_growth": 0.25
+ },
+ "yJAKpqx0kvg_100": {
+  "cagr": 10.8,
+  "dd": -32.6,
+  "sharpe": 0.83,
+  "bh_cagr": 10.81,
+  "bh_dd": -51.9,
+  "bh_sharpe": 0.76,
+  "pass": true
+ },
+ "yJAKpqx0kvg_35": {
+  "cagr": 10.83,
+  "dd": -29.1,
+  "sharpe": 0.94,
+  "bh_cagr": 10.81,
+  "bh_dd": -51.9,
+  "bh_sharpe": 0.76,
+  "pass": true
+ },
+ "yJAKpqx0kvg_eq": {
+  "cagr": 9.6,
+  "dd": -32.7,
+  "sharpe": 0.85,
+  "bh_cagr": 10.81,
+  "bh_dd": -51.9,
+  "bh_sharpe": 0.76,
+  "pass": false
+ },
+ "yJAKpqx0kvg_6040": {
+  "cagr": 8.29,
+  "dd": -27.6,
+  "sharpe": 0.83,
+  "bh_cagr": 10.81,
+  "bh_dd": -51.9,
+  "bh_sharpe": 0.76,
+  "pass": false
+ },
+ "r-0gpBTHAKo": {
+  "trades": 90808,
+  "avgR": -0.261,
+  "t": -60.33,
+  "win": 24.9,
+  "mkts": "0/11",
+  "best_session": "NY pm 12-17 (-0.213)",
+  "pass": false
+ }
+}

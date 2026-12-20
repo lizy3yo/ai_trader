@@ -1,0 +1,11 @@
+A. Presidential Election Cycle (2JrqplU9wLc): S&P from October of the midterm year to the end of the pre-election year
+   S&P 500 index 1928-2026 (price only; cash 0 before 1960): in-window months +1.22% vs other months +0.40%, Welch t +2.5, gap halves +0.88/+0.75% | strategy 6.2%/yr, worst -63%, Sharpe 0.35 vs hold 6.3%/yr, worst -86%, Sharpe 0.26 | window ranks 1/48 -> fail
+   S&P 500 index 1960-2026: in-window months +1.48% vs other months +0.35%, Welch t +3.4, gap halves +1.47/+0.78% | strategy 8.3%/yr, worst -34%, Sharpe 0.45 vs hold 7.4%/yr, worst -57%, Sharpe 0.26 | window ranks 1/48 -> would pass (extra cut, not in the plan - does not count)
+   SPY total return 1993-2026: in-window months +1.47% vs other months +0.70%, Welch t +1.8, gap halves +1.80/-0.24% | strategy 6.8%/yr, worst -19%, Sharpe 0.49 vs hold 10.6%/yr, worst -55%, Sharpe 0.50 | window ranks 1/48 -> fail
+B. Gotobi days, USDJPY: buy at 03:00 Tokyo, sell at 10:00 Tokyo (~9:55 fix)
+   Gotobi mornings: 971 trades, win 54%, avg +1.38 bp after spread, t +1.8 | ordinary mornings 2353 avg -1.88 bp | gap Welch t +3.5 | halves +4.25/-1.30 bp -> fail
+     2010-2017: Gotobi 439 avg +4.50 bp win 57% | ordinary avg -1.46 bp
+     2018-2021: Gotobi 239 avg +1.33 bp win 59% | ordinary avg -2.60 bp
+     2022-2026: Gotobi 293 avg -3.26 bp win 46% | ordinary avg -1.92 bp
+   Post-fix fade (sell 10:00, buy back 12:00 Tokyo) on Gotobi days: 1133 trades, avg -0.26 bp, t -0.5 (report only)
+Verdict: no pass in batch 30

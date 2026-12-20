@@ -1,0 +1,31 @@
+HUNT BATCH 7 - results (plan: results/yt_hunt/batch7_PLAN.md)
+
+== 1 EMA 10/34 + momentum zero-line re-cross, NY session, 2R (Trading Test Lab / Trader DNA)
+   US100 M1: 40 trades, win 20%, avg -0.400R, t -2.1, markets + 0/1, halves -0.400/-0.400, coin -0.201 | best session NY pm 12-17 (+0.167) -> fail
+   US100 M5: 50 trades, win 48%, avg +0.090R, t +0.5, markets + 1/1, halves +0.090/+0.089, coin -0.124 | best session Overlap 08-12 (+0.389) -> fail
+   11 markets M5: 600 trades, win 26%, avg -0.354R, t -8.4, markets + 2/11, halves -0.455/-0.252, coin -0.353 | best session Overlap 08-12 (-0.216) -> fail
+   10 markets M1: 448 trades, win 15%, avg -0.600R, t -12.9, markets + 0/11, halves -0.659/-0.540, coin -0.543 | best session NY pm 12-17 (-0.535) -> fail
+
+== 2 All-Weather 40 TLT / 30 SPY / 15 IEF / 7.5 GLD / 7.5 DBC (The Honest Backtest)
+   All-Weather yearly rebalance 2006-03+: CAGR 6.4%, worst drop -23%, Sharpe 0.81 | SPY 10.6%, -55%, 0.74 -> fail
+   All-Weather quarterly rebalance 2006-03+: CAGR 6.6%, worst drop -24%, Sharpe 0.82 | SPY 10.6%, -55%, 0.74 -> fail
+
+== 3 Bollinger 200/4 breakout, exit below BB 200/0.5, index > SMA300, 10 slots (Rayner Teo)
+   54 XM US stocks 2012-2026 vs equal-weight hold of the same: CAGR -1.4%, worst drop -30%, Sharpe -0.21 | equal-weight 54 10.6%, -54%, 0.64 -> fail
+   same vs SPY: CAGR -1.4%, worst drop -30%, Sharpe -0.21 | SPY 10.6%, -55%, 0.74 -> fail
+      8 trades, win 25%, avg -7.4% per trade, t -1.0
+
+== 4 Fibonacci 0.618 limit after a break of structure, target the swing high, London-NY (The Moving Average)
+   EURUSD M1: 1100 trades, win 3%, avg -0.935R, t -76.9, markets + 0/1, halves -0.963/-0.907, coin -0.904 | best session Overlap 08-12 (-0.899) -> fail
+   10 markets M1: 11941 trades, win 9%, avg -0.771R, t -109.5, markets + 0/11, halves -0.777/-0.765, coin -0.745 | best session Overlap 08-12 (-0.747) -> fail
+   11 markets M5: 11669 trades, win 18%, avg -0.547R, t -57.4, markets + 0/11, halves -0.552/-0.541, coin -0.520 | best session Asia 19-03 (-0.475) -> fail
+
+== 5 Ichimoku cloud break + Hull 180 direction, 10-bar swing stop, 1.5R (Trading Camp)
+   10 markets M1: 12199 trades, win 15%, avg -0.620R, t -75.5, markets + 0/11, halves -0.659/-0.582, coin -0.599 | best session Overlap 08-12 (-0.519) -> fail
+   11 markets M5: 12481 trades, win 24%, avg -0.409R, t -42.4, markets + 0/11, halves -0.427/-0.392, coin -0.379 | best session Overlap 08-12 (-0.291) -> fail
+
+== 6 Wyckoff spring / upthrust: 20-bar range break, 5-bar stop entry back inside, 0.3% stop, 4R (Profectus AI)
+   0.3% of GBPUSD = 2.2 x median H1 ATR; same multiple elsewhere
+   GBPUSD H1 (video): 712 trades, win 18%, avg -0.130R, t -1.8, markets + 0/1, halves -0.051/-0.208, coin -0.045 | best session NY pm 12-17 (+0.060) -> fail
+   11 markets H1: 7509 trades, win 15%, avg -0.261R, t -12.7, markets + 0/11, halves -0.241/-0.282, coin -0.072 | best session London 03-08 (-0.150) -> fail
+   11 markets H4: 3714 trades, win 8%, avg -0.631R, t -29.2, markets + 0/11, halves -0.740/-0.522, coin +0.002 | best session Asia 19-03 (-0.382) -> fail

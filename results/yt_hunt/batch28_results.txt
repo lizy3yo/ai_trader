@@ -1,0 +1,40 @@
+HUNT BATCH 28 - re-tests after the full-model transcript check (plan: results/yt_hunt/batch28_PLAN.md)
+
+== 1 Failed opening-range fade + VIX Fix, trend EMAs from the 15-minute chart (Chad Trades, VNQbHIa5KE8)
+   US100 + US500 M5, M15 trend, normal candles: 169 trades, win 62%, avg -0.056R, t -0.9, markets + 0/2, halves -0.218/+0.105, coin -0.042 | best session NY pm 12-17 (+0.312) -> fail
+   US100 + US500 M5, M15 trend, Heikin Ashi candles: 147 trades, win 61%, avg -0.075R, t -1.2, markets + 0/2, halves -0.261/+0.109, coin -0.052 | best session NY pm 12-17 (+0.354) -> fail
+
+== 6 The Strat: SPY/QQQ/DIA/IWM proxies all inside on the same :30 hour, continuity, magnitude target, trail to the hour open (RNP18fVDZ54)
+   four-index inside hours in the session: 164
+   US500 + US100 traded, M15 2022-26: 59 trades, win 34%, avg -0.112R, t -2.2, markets + 0/2, halves -0.033/-0.188, coin -0.037 | best session NY pm 12-17 (-0.097) -> fail
+
+== 3 ZigZag channel turning inside out (peak line crosses the trough line), 72-hour chase filter (nOnMtJr87WY); R = 2 ATR
+   7 FX majors H1, filter, step 1% FX / 2% gold+indices / 5% BTC: 20 trades, win 45%, avg -8.845R, t -1.0, markets + 3/7, halves -4.007/-13.684, coin -8.631 | best session Overlap 08-12 (+9.141) -> fail
+   11 markets H1, filter, step 1% FX / 2% gold+indices / 5% BTC: 44 trades, win 45%, avg +9.617R, t +0.8, markets + 6/11, halves +16.737/+2.497, coin +0.868 | best session Rollover 17-19 (+78.811) -> fail
+   7 FX majors H1, filter, half step: 43 trades, win 37%, avg -8.908R, t -2.8, markets + 1/7, halves -7.695/-10.065, coin -3.274 | best session London 03-08 (-0.786) -> fail
+   11 markets H1, filter, half step: 73 trades, win 40%, avg +0.101R, t +0.0, markets + 3/11, halves +5.394/-5.049, coin -0.726 | best session London 03-08 (+15.581) -> fail
+
+== 5 15-minute opening candle fade, 38.2% target, stop HALF the target distance (1:2 risk:reward) (qDtlJZE3Bvo)
+   US100 + US500 M15 2022-26: 747 trades, win 25%, avg -0.262R, t -5.5, markets + 0/2, halves -0.294/-0.230, coin -0.158 | best session Overlap 08-12 (-0.262) -> fail
+
+== 2 Yen SMA60 turn, stop $2,000 / target $1,000 on the e-mini yen = 0.00032 / 0.00016 USD per yen (SoloQuantTrader, laNeMMUs5Uo)
+   yen (short USDJPY) D1, fixed yen-price stop/target: 102 trades, win 63%, avg -0.044R, t -1.3, markets + 0/1, halves -0.065/-0.022, coin -0.021 -> fail
+   11 markets D1, 3.6% stop / 1.8% target (the yen's at USDJPY 113): 899 trades, win 68%, avg +0.009R, t +0.7, markets + 8/11, halves -0.010/+0.028, coin -0.016 -> fail
+
+   7 FX majors H1, filter, step x0.25: 136 trades, win 43%, avg -2.264R, t -1.8, markets + 1/7, halves -0.905/-3.622, coin -1.910 | best session Rollover 17-19 (+0.389) -> fail
+   11 markets H1, filter, step x0.25: 218 trades, win 44%, avg -2.180R, t -2.1, markets + 2/11, halves -1.504/-2.856, coin -1.771 | best session London 03-08 (-1.473) -> fail
+   step x0.15: FX keys ['ny', 'dir', 'R', 'coin', 'bars', 'risk', 'atr', 'market', 'tf']
+   7 FX majors H1, filter, step x0.15: 294 trades, win 51%, avg +0.440R, t +0.8, markets + 4/7, halves +1.527/-0.647, coin -0.718 | best session Asia 19-03 (+1.282) -> fail
+   11 markets H1, filter, step x0.15: 455 trades, win 48%, avg +0.458R, t +0.8, markets + 7/11, halves +1.694/-0.772, coin -0.575 | best session Asia 19-03 (+0.582) -> fail
+   step x0.1: FX keys ['ny', 'dir', 'R', 'coin', 'bars', 'risk', 'atr', 'market', 'tf']
+   7 FX majors H1, filter, step x0.1: 586 trades, win 46%, avg -0.016R, t -0.1, markets + 3/7, halves -0.328/+0.296, coin -0.450 | best session Overlap 08-12 (+0.793) -> fail
+   11 markets H1, filter, step x0.1: 858 trades, win 46%, avg +0.062R, t +0.2, markets + 5/11, halves +0.010/+0.114, coin -0.461 | best session Rollover 17-19 (+1.205) -> fail
+== 4 Minervini trend template + volatility contraction pattern, breakout on 1.5x volume (WJS0YjrdJac)
+   all members, 2R target, 1996-2026: 338 trades, win 42%, avg +0.220R (+1.77% per trade), t +2.7, halves +0.316/+0.125, random entries same exits +0.300R, held 29 days -> fail
+   all members, 3R target, 1996-2026: 336 trades, win 35%, avg +0.358R (+2.88% per trade), t +3.4, halves +0.489/+0.228, random entries same exits +0.512R, held 42 days -> fail
+   all members, close under the 50-day average, 1996-2026: 338 trades, win 39%, avg +0.329R (+2.65% per trade), t +2.7, halves +0.533/+0.125, random entries same exits +0.073R, held 35 days -> fail
+   joined-index only, 2R target, 1996-2026: 157 trades, win 41%, avg +0.179R (+1.43% per trade), t +1.5, halves +0.427/-0.066, random entries same exits +0.326R, held 35 days -> fail
+   joined-index only, 3R target, 1996-2026: 156 trades, win 36%, avg +0.395R (+3.17% per trade), t +2.5, halves +0.560/+0.231, random entries same exits +0.480R, held 51 days -> fail
+   joined-index only, close under the 50-day average, 1996-2026: 157 trades, win 41%, avg +0.309R (+2.49% per trade), t +2.1, halves +0.483/+0.136, random entries same exits +0.160R, held 37 days -> fail
+
+Verdict: all six re-tests fail -> the old verdicts stand (ZigZag: none of the steps passes, so the hold-time pick does not matter).

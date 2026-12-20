@@ -21,10 +21,11 @@ symbol: "GOLD"         # This broker's spot gold vs USD (auto-detected).
 magic: 620031          # Bot's ID stamped on every order. Do not reuse for other EAs.
 
 capital:
-  allocated: 500.0     # Max capital the bot manages. It sizes trades off THIS
+  allocated: 1650.0     # Base capital. With compound: bot it sizes trades off THIS
                        # (plus its own accumulated profit = compounding),
-                       # never off the full account balance.
-  hard_max: 500.0      # Upper bound on the allocated base (must be >= allocated).
+                       # never off the full account balance; with compound: account it sizes off the whole balance.
+  hard_max: 1650.0      # Upper bound on the allocated base (must be >= allocated).
+  compound: account     # size off the WHOLE account balance: all bots compound together (2026-12-06)
 
 risk:
   # --- per-trade risk (adaptive, compounding) ---

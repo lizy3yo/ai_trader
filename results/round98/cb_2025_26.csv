@@ -1,0 +1,84 @@
+bank,local_date,local_time,tz,decision,source
+RBNZ,2025-04-09,14:00,Pacific/Auckland,cut to 3.50%,rbnz OCR timeline (search)
+BoC,2025-04-16,09:45,America/Toronto,hold 2.75%,bankofcanada.ca
+ECB,2025-04-17,14:15,Europe/Berlin,cut DFR to 2.25%,ecb.europa.eu
+BoJ,2025-05-01,12:02,Asia/Tokyo,hold 0.50%,boj.or.jp
+BoE,2025-05-08,12:00,Europe/London,cut to 4.25%,bankofengland.co.uk
+RBA,2025-05-20,14:30,Australia/Sydney,cut to 3.85%,rba.gov.au
+RBNZ,2025-05-28,14:00,Pacific/Auckland,cut to 3.25%,rbnz.govt.nz
+BoC,2025-06-04,09:45,America/Toronto,hold 2.75%,bankofcanada.ca
+ECB,2025-06-05,14:15,Europe/Berlin,cut DFR to 2.00%,ecb.europa.eu
+BoJ,2025-06-17,12:31,Asia/Tokyo,hold 0.50%,boj.or.jp
+SNB,2025-06-19,09:30,Europe/Zurich,cut to 0.00%,snb.ch
+BoE,2025-06-19,12:00,Europe/London,hold 4.25%,bankofengland.co.uk
+RBA,2025-07-08,14:30,Australia/Sydney,hold 3.85%,rba.gov.au
+RBNZ,2025-07-09,14:00,Pacific/Auckland,hold 3.25%,rbnz.govt.nz
+ECB,2025-07-24,14:15,Europe/Berlin,hold DFR 2.00%,ecb.europa.eu
+BoC,2025-07-30,09:45,America/Toronto,hold 2.75%,bankofcanada.ca
+BoJ,2025-07-31,11:57,Asia/Tokyo,hold 0.50%,boj.or.jp
+BoE,2025-08-07,12:00,Europe/London,cut to 4.00%,bankofengland.co.uk
+RBA,2025-08-12,14:30,Australia/Sydney,cut to 3.60%,rba.gov.au
+RBNZ,2025-08-20,14:00,Pacific/Auckland,cut to 3.00%,rbnz.govt.nz
+ECB,2025-09-11,14:15,Europe/Berlin,hold DFR 2.00%,ecb.europa.eu
+BoC,2025-09-17,09:45,America/Toronto,cut to 2.50%,bankofcanada.ca
+BoE,2025-09-18,12:00,Europe/London,hold 4.00%,bankofengland.co.uk
+BoJ,2025-09-19,12:47,Asia/Tokyo,hold 0.50%,boj.or.jp
+SNB,2025-09-25,09:30,Europe/Zurich,hold 0.00%,snb.ch
+RBA,2025-09-30,14:30,Australia/Sydney,hold 3.60%,rba.gov.au
+RBNZ,2025-10-08,14:00,Pacific/Auckland,cut to 2.50%,rbnz.govt.nz
+BoC,2025-10-29,09:45,America/Toronto,cut to 2.25%,bankofcanada.ca
+BoJ,2025-10-30,12:15,Asia/Tokyo,hold 0.50%,boj.or.jp
+ECB,2025-10-30,14:15,Europe/Berlin,hold DFR 2.00%,ecb.europa.eu
+RBA,2025-11-04,14:30,Australia/Sydney,hold 3.60%,rba.gov.au
+BoE,2025-11-06,12:00,Europe/London,hold 4.00%,bankofengland.co.uk
+RBNZ,2025-11-26,14:00,Pacific/Auckland,cut to 2.25%,rbnz.govt.nz
+RBA,2025-12-09,14:30,Australia/Sydney,hold 3.60%,rba.gov.au
+BoC,2025-12-10,09:45,America/Toronto,hold 2.25%,bankofcanada.ca
+SNB,2025-12-11,09:30,Europe/Zurich,hold 0.00%,snb.ch
+BoE,2025-12-18,12:00,Europe/London,cut to 3.75%,bankofengland.co.uk
+ECB,2025-12-18,14:15,Europe/Berlin,hold DFR 2.00%,ecb.europa.eu
+BoJ,2025-12-19,12:19,Asia/Tokyo,hike to 0.75%,boj.or.jp
+BoJ,2026-01-23,12:07,Asia/Tokyo,hold 0.75%,boj.or.jp
+BoC,2026-01-28,09:45,America/Toronto,hold 2.25%,bankofcanada.ca
+RBA,2026-02-03,14:30,Australia/Sydney,hike to 3.85%,rba.gov.au
+BoE,2026-02-05,12:00,Europe/London,hold 3.75%,bankofengland.co.uk
+ECB,2026-02-05,14:15,Europe/Berlin,hold DFR 2.00%,ecb.europa.eu
+RBNZ,2026-02-18,14:00,Pacific/Auckland,hold 2.25%,rbnz.govt.nz
+RBA,2026-03-17,14:30,Australia/Sydney,hike to 4.10%,rba.gov.au
+BoC,2026-03-18,09:45,America/Toronto,hold 2.25%,bankofcanada.ca
+BoJ,2026-03-19,11:46,Asia/Tokyo,hold 0.75%,boj.or.jp
+SNB,2026-03-19,09:30,Europe/Zurich,hold 0.00%,snb.ch
+BoE,2026-03-19,12:00,Europe/London,hold 3.75%,bankofengland.co.uk
+ECB,2026-03-19,14:15,Europe/Berlin,hold DFR 2.00%,ecb.europa.eu
+RBNZ,2026-04-08,14:00,Pacific/Auckland,hold 2.25%,rbnz.govt.nz
+BoJ,2026-04-28,12:04,Asia/Tokyo,hold 0.75%,news timestamps
+BoC,2026-04-29,09:45,America/Toronto,hold 2.25%,bankofcanada.ca
+BoE,2026-04-30,12:00,Europe/London,hold 3.75%,bankofengland.co.uk
+ECB,2026-04-30,14:15,Europe/Berlin,hold DFR 2.00%,ecb.europa.eu
+RBA,2026-05-05,14:30,Australia/Sydney,hike to 4.35%,rba.gov.au
+RBNZ,2026-05-27,14:00,Pacific/Auckland,hold 2.25%,rbnz.govt.nz
+BoC,2026-06-10,09:45,America/Toronto,hold 2.25%,bankofcanada.ca
+ECB,2026-06-11,14:15,Europe/Berlin,hike DFR to 2.25%,ecb.europa.eu
+BoJ,2026-06-16,12:19,Asia/Tokyo,hike to 1.00%,news timestamps
+RBA,2026-06-16,14:30,Australia/Sydney,hold 4.35%,rba.gov.au
+SNB,2026-06-18,09:30,Europe/Zurich,hold 0.00%,snb.ch
+BoE,2026-06-18,12:00,Europe/London,hold 3.75%,bankofengland.co.uk
+RBNZ,2026-07-08,14:00,Pacific/Auckland,hike to 2.50%,rbnz.govt.nz
+BoC,2026-07-15,09:45,America/Toronto,hold 2.25%,bankofcanada.ca
+ECB,2026-07-23,14:15,Europe/Berlin,hold DFR 2.25%,ecb.europa.eu
+BoE,2026-07-30,12:00,Europe/London,hold 3.75%,bankofengland.co.uk
+BoJ,2026-07-31,12:11,Asia/Tokyo,hold 1.00%,boj.or.jp (search index)
+RBA,2026-08-11,14:30,Australia/Sydney,hold 4.35%,rba.gov.au
+RBNZ,2026-09-02,14:00,Pacific/Auckland,hike to 2.75%,rbnz.govt.nz
+BoC,2026-09-02,09:45,America/Toronto,hold 2.25%,bankofcanada.ca
+ECB,2026-09-10,14:15,Europe/Berlin,hike DFR to 2.50%,ecb.europa.eu
+BoE,2026-09-17,12:00,Europe/London,hold 3.75%,bankofengland.co.uk
+BoJ,2026-09-18,11:54,Asia/Tokyo,hike to 1.25%,news timestamps
+SNB,2026-09-24,09:30,Europe/Zurich,hold 0.00%,snb.ch
+RBA,2026-09-29,14:30,Australia/Sydney,hike to 4.60%,rba.gov.au
+RBNZ,2026-10-28,14:00,Pacific/Auckland,hold 2.75%,rbnz.govt.nz
+BoC,2026-10-28,09:45,America/Toronto,hike to 2.50%,bankofcanada.ca
+ECB,2026-10-29,14:15,Europe/Berlin,hold DFR 2.50%,ecb.europa.eu
+BoJ,2026-10-30,12:02,Asia/Tokyo,hold 1.25%,news timestamps
+RBA,2026-11-03,14:30,Australia/Sydney,hike to 4.85%,rba.gov.au
+BoE,2026-11-05,12:00,Europe/London,hike to 4.00%,bankofengland.co.uk

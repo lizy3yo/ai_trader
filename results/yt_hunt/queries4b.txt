@@ -1,0 +1,40 @@
+# round 4 remainder (resume after file-lock crash; 'crypto DCA bot backtest' redone)
+crypto DCA bot backtest
+bitcoin trend following strategy tested
+asian session range breakout strategy
+DAX opening strategy backtest
+FTSE trading strategy backtest
+silver trading strategy backtest
+natural gas trading strategy
+gold miners strategy backtest
+forex correlation strategy backtest
+USDJPY trading strategy backtest
+EURUSD strategy backtest results
+GBPJPY strategy backtest
+stop loss vs no stop loss backtest
+trailing stop backtest results
+take profit vs trailing stop tested
+position sizing strategy backtest
+walk forward optimization trading strategy
+monte carlo trading strategy test
+tradingview strategy tester results
+pine script strategy backtest
+python backtest trading strategy results
+AI trading strategy backtest results
+chatgpt trading strategy tested
+prop firm strategy backtest
+expert advisor backtest results MT5
+I automated this trading strategy
+I coded a trading strategy and tested it
+trading strategy tested on 10 years of data
+trading strategy tested on every market
+Jesse Livermore strategy backtest
+Nicolas Darvas strategy
+Victor Sperandeo 123 rule
+Toby Crabel strategy
+John Carter strategy backtest
+Al Brooks strategy backtest
+Adam Grimes strategy
+Peter Brandt strategy rules
+William O'Neil cup and handle backtest
+Ray Dalio strategy backtest

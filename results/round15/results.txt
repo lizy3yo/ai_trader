@@ -1,0 +1,50 @@
+ROUND 15 - FX cross-sectional momentum, 10-market time-series momentum, gold London auctions (plan: results/ROUND15_PLAN.md)
+$ = R x $33.
+
+A / B. MONTHLY PORTFOLIOS (monthly sum of R; gate on the portfolio)
+  A XS momentum L1
+    BUILD months  72 mean -0.092R t -1.76 yrs up 1/6 months up 42% = $  -3.0/mo, worst drop $  -299 -> fail
+           legs (sum of R, BUILD): EURUSD +0.33, GBPUSD +0.31, AUDUSD -0.78, NZDUSD -1.17, USDJPY -3.56, USDCHF -1.24, USDCAD -0.54
+    CHECK months  24 mean -0.110R t -1.68 yrs up 0/2 months up 42% = $  -3.6/mo, worst drop $   -92 -> fail
+    EXAM : not shown (failed BUILD or CHECK)
+  A XS momentum L3
+    BUILD months  72 mean -0.179R t -2.86 yrs up 1/6 months up 33% = $  -5.9/mo, worst drop $  -474 -> fail
+           legs (sum of R, BUILD): EURUSD +2.40, GBPUSD -1.51, AUDUSD -2.52, NZDUSD -3.00, USDJPY -1.77, USDCHF -2.71, USDCAD -3.75
+    CHECK months  24 mean -0.166R t -1.96 yrs up 0/2 months up 25% = $  -5.5/mo, worst drop $  -133 -> fail
+    EXAM : not shown (failed BUILD or CHECK)
+  A XS momentum L12
+    BUILD months  72 mean -0.087R t -1.23 yrs up 2/6 months up 43% = $  -2.9/mo, worst drop $  -280 -> fail
+           legs (sum of R, BUILD): EURUSD +1.76, GBPUSD -0.59, AUDUSD +0.38, NZDUSD -1.87, USDJPY +1.40, USDCHF -1.27, USDCAD -6.08
+    CHECK months  24 mean -0.107R t -1.18 yrs up 1/2 months up 38% = $  -3.5/mo, worst drop $  -121 -> fail
+    EXAM : not shown (failed BUILD or CHECK)
+  B TS momentum L3
+    BUILD months  72 mean +0.296R t +0.49 yrs up 4/6 months up 50% = $  +9.8/mo, worst drop $ -1422 -> fail
+           legs (sum of R, BUILD): EURUSD +0.82, GBPUSD -0.23, AUDUSD -1.76, NZDUSD -1.77, USDJPY +0.06, USDCHF -2.57, USDCAD -1.64, GOLD -2.08, BTCUSD +4.39, ETHUSD +26.05
+    CHECK months  24 mean -0.133R t -1.34 yrs up 0/2 months up 46% = $  -4.4/mo, worst drop $  -126 -> fail
+    EXAM : not shown (failed BUILD or CHECK)
+  B TS momentum L12
+    BUILD months  72 mean -0.016R t -0.10 yrs up 3/6 months up 46% = $  -0.5/mo, worst drop $  -291 -> fail
+           legs (sum of R, BUILD): EURUSD +0.47, GBPUSD -0.82, AUDUSD -0.13, NZDUSD -0.78, USDJPY -0.93, USDCHF -1.86, USDCAD -1.42, GOLD -2.07, BTCUSD +2.98, ETHUSD +3.38
+    CHECK months  24 mean +0.044R t +0.30 yrs up 1/2 months up 54% = $  +1.4/mo, worst drop $  -108 -> fail
+    EXAM : not shown (failed BUILD or CHECK)
+
+C. GOLD AROUND THE LONDON AUCTIONS (AM 10:30, PM 15:00 London)
+  C1 short 14:00-15:00
+    BUILD pooled n 1548 avg -0.079R day-t -2.96 yrs up 1/6 months up 33% = $ -2.59/trade $ -55.8/mo -> fail
+    CHECK pooled n  516 avg +0.000R day-t +0.01 yrs up 1/2 months up 46% = $ +0.01/trade $  +0.3/mo -> fail
+    EXAM : not shown (failed BUILD or CHECK)
+  C2 long 15:00-16:00
+    BUILD pooled n 1548 avg -0.050R day-t -1.86 yrs up 0/6 months up 36% = $ -1.63/trade $ -35.1/mo -> fail
+    CHECK pooled n  516 avg -0.054R day-t -1.22 yrs up 0/2 months up 42% = $ -1.79/trade $ -38.6/mo -> fail
+    EXAM : not shown (failed BUILD or CHECK)
+  C3 short 10:00-10:30
+    BUILD pooled n 1548 avg -0.271R day-t -10.28 yrs up 0/6 months up 18% = $ -8.96/trade $-192.6/mo -> fail
+    CHECK pooled n  516 avg -0.164R day-t -3.63 yrs up 0/2 months up 38% = $ -5.40/trade $-116.0/mo -> fail
+    EXAM : not shown (failed BUILD or CHECK)
+  C4 long 10:30-11:30
+    BUILD pooled n 1548 avg -0.216R day-t -8.11 yrs up 0/6 months up 24% = $ -7.13/trade $-153.2/mo -> fail
+    CHECK pooled n  516 avg -0.001R day-t -0.02 yrs up 0/2 months up 58% = $ -0.03/trade $  -0.7/mo -> fail
+    EXAM : not shown (failed BUILD or CHECK)
+
+PASSES: 0 -> none
+(run time 11 s)

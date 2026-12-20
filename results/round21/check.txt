@@ -1,0 +1,21 @@
+ROUND 21 - post-hoc robustness of crypto Keltner pyramiding ($33 a unit). Not part of any verdict.
+
+Neighbouring add-on triggers (portfolio BTC + ETH): $/mo at the base's worst drop, add-on average R
+  +1.5 ATR: BUILD $108.3 vs $ 82.9 (Sharpe 1.30 vs 1.35, add-ons 119 avg +1.10R) | CHECK $ 91.7 vs $ 75.1 (Sharpe 1.30 vs 1.31, add-ons 54 avg +0.75R) | EXAM $ 26.8 vs $ 17.2 (Sharpe 0.49 vs 0.32, add-ons 35 avg +0.48R)
+  +2.0 ATR: BUILD $101.9 vs $ 82.9 (Sharpe 1.27 vs 1.35, add-ons 111 avg +1.10R) | CHECK $ 92.0 vs $ 75.1 (Sharpe 1.36 vs 1.31, add-ons 44 avg +0.89R) | EXAM $ 25.9 vs $ 17.2 (Sharpe 0.47 vs 0.32, add-ons 30 avg +0.50R)
+  +2.5 ATR: BUILD $ 96.6 vs $ 82.9 (Sharpe 1.22 vs 1.35, add-ons 103 avg +1.03R) | CHECK $107.7 vs $ 75.1 (Sharpe 1.38 vs 1.31, add-ons 40 avg +0.99R) | EXAM $ 34.2 vs $ 17.2 (Sharpe 0.54 vs 0.32, add-ons 23 avg +0.79R)
+  +3.0 ATR: BUILD $ 86.1 vs $ 82.9 (Sharpe 1.23 vs 1.35, add-ons 96 avg +1.00R) | CHECK $104.1 vs $ 75.1 (Sharpe 1.35 vs 1.31, add-ons 36 avg +1.05R) | EXAM $ 33.0 vs $ 17.2 (Sharpe 0.52 vs 0.32, add-ons 22 avg +0.77R)
+
+Each coin alone, +2 ATR (P1): $/mo raw and at the coin's own base drop
+  BTCUSD: BUILD base $ 34.3 -> P1 $ 57.3 (at equal drop $ 46.5; add-ons +0.91R) | CHECK base $ 49.4 -> P1 $ 87.6 (at equal drop $ 66.5; add-ons +1.21R) | EXAM base $  2.2 -> P1 $ 10.1 (at equal drop $  7.2; add-ons +0.40R)
+  ETHUSD: BUILD base $ 48.5 -> P1 $ 81.5 (at equal drop $ 65.2; add-ons +1.29R) | CHECK base $ 25.6 -> P1 $ 41.4 (at equal drop $ 28.4; add-ons +0.55R) | EXAM base $ 15.0 -> P1 $ 28.6 (at equal drop $ 17.8; add-ons +0.59R)
+
+Control: one add-on at a RANDOM bar of each trade (no profit condition), 200 draws, add-on average R
+  BUILD: random add-ons avg -0.12R (5-95%: -0.24 to -0.02); +2 ATR add-ons +1.10R; random beats it 0% of the time
+  CHECK: random add-ons avg -0.16R (5-95%: -0.31 to -0.02); +2 ATR add-ons +0.89R; random beats it 0% of the time
+  EXAM: random add-ons avg -0.29R (5-95%: -0.39 to -0.18); +2 ATR add-ons +0.50R; random beats it 0% of the time
+
+Drawdown at $33 a unit on the $1,650 demo, and the unit size that keeps the current bots' worst drop
+  BUILD: base drop $  -278 (17% of $1,650) | P1 drop $  -378 (23%) | same drop as today at $24.2 a unit -> $101.9/mo vs $ 82.9/mo
+  CHECK: base drop $  -338 (20% of $1,650) | P1 drop $  -474 (29%) | same drop as today at $23.5 a unit -> $ 92.0/mo vs $ 75.1/mo
+  EXAM: base drop $  -542 (33% of $1,650) | P1 drop $  -810 (49%) | same drop as today at $22.1 a unit -> $ 25.9/mo vs $ 17.2/mo

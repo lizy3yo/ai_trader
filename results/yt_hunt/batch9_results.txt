@@ -1,0 +1,25 @@
+HUNT BATCH 9 - results (plan: results/yt_hunt/batch9_PLAN.md)
+
+== 1 VWAP + EMA600 (M5) + Williams Alligator reverse alignment, close back over the teeth, 2R (Trade Pro)
+   EURUSD + GBPUSD M1 (video): 1858 trades, win 8%, avg -0.773R, t -39.3, markets + 0/2, halves -0.825/-0.721, coin -0.758 | best session Overlap 08-12 (-0.590) -> fail
+   11 markets M1: 9356 trades, win 12%, avg -0.640R, t -62.8, markets + 0/11, halves -0.667/-0.612, coin -0.637 | best session Overlap 08-12 (-0.520) -> fail
+   EURUSD + GBPUSD M5 (video): 1870 trades, win 20%, avg -0.402R, t -14.3, markets + 0/2, halves -0.440/-0.364, coin -0.351 | best session London 03-08 (-0.247) -> fail
+   11 markets M5: 10529 trades, win 23%, avg -0.319R, t -25.5, markets + 0/11, halves -0.324/-0.314, coin -0.311 | best session Overlap 08-12 (-0.187) -> fail
+
+== 2 ADX > 50 + close above 30 bars ago + SMA200, H1 (Altcoin Pinoy; exits not spoken)
+   BTC H1 exit on opposite signal, 3 ATR stop: 136 trades, win 24%, avg +1.278R, t +2.0, markets + 1/1, halves +2.165/+0.391, coin +0.456 | best session Asia 19-03 (+1.811) -> fail
+   11 markets H1 exit on opposite signal, 3 ATR stop: 1570 trades, win 15%, avg +0.105R, t +0.9, markets + 5/11, halves +0.158/+0.052, coin -0.013 | best session Overlap 08-12 (+0.262) -> fail
+   BTC H1 exit on close back across SMA200, 3 ATR stop: 208 trades, win 30%, avg +0.499R, t +2.0, markets + 1/1, halves +0.590/+0.408, coin +0.084 | best session Asia 19-03 (+0.688) -> fail
+   11 markets H1 exit on close back across SMA200, 3 ATR stop: 2123 trades, win 24%, avg +0.020R, t +0.4, markets + 6/11, halves +0.026/+0.014, coin -0.047 | best session Rollover 17-19 (+0.165) -> fail
+
+== 3 RSI(14) crosses its EMA(50) above/below 50 + engulfing within 3 bars, 5-bar stop, 2R (RSI Pro via Backtested FX)
+   video's own EURUSD H1 test 2023-11 -> 2026-11: 238 trades, win 31.9%, -20.7%
+   EURUSD H1 full history: 1272 trades, win 30%, avg -0.122R, t -3.2, markets + 0/1, halves -0.130/-0.114, coin -0.071 | best session Asia 19-03 (-0.077) -> fail
+   EURUSD H1 2023-11+ (video window): 234 trades, win 30%, avg -0.121R, t -1.3, markets + 0/1, halves -0.074/-0.167, coin -0.064 | best session Overlap 08-12 (+0.182) -> fail
+   11 markets H1: 12286 trades, win 29%, avg -0.138R, t -11.2, markets + 1/11, halves -0.163/-0.113, coin -0.130 | best session Overlap 08-12 (-0.100) -> fail
+
+== 4 Gold H4: 12/8 swing, armed after a 0.65% move away, stop order at the swing, 0.5% stop, 6R, stop to entry at 1R (Transparent Fx)
+   GOLD H4 (video): 804 trades, win 11%, avg -0.438R, t -7.8, markets + 0/1, halves -0.543/-0.333, coin +0.197 | best session Rollover 17-19 (+0.032) -> fail
+      last 5 years (video window): 253 trades, avg -0.317R, t -2.8
+   11 markets H4 (distances scaled by daily ATR%): 13204 trades, win 8%, avg -0.623R, t -54.6, markets + 0/11, halves -0.706/-0.540, coin +0.049 | best session Asia 19-03 (-0.407) -> fail
+      grouped by day (overlapping trades): 5976 days, avg -1.376R per day, t -47.1

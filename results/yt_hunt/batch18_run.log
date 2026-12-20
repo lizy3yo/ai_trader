@@ -1,0 +1,28 @@
+HUNT BATCH 18 - results (plan: results/yt_hunt/batch18_PLAN.md) - round-4 transcript screen
+
+== 1 Failed opening-range fade with Williams VIX Fix (Chad Trades)
+   US100 + US500 M5: 122 trades, win 70%, avg -0.006R, t -0.1, markets + 1/2, halves -0.119/+0.108, coin -0.044 | best session Overlap 08-12 (-0.003) -> fail
+   US100 + US500 M15: 169 trades, win 61%, avg -0.141R, t -3.1, markets + 0/2, halves -0.231/-0.053, coin -0.016 | best session Overlap 08-12 (-0.118) -> fail
+
+== 2 Gann Square of 9 levels from the last swing, close back through a level, 2R, 30 bars (Equity Global)
+   11 markets H1: 42025 trades, win 32%, avg -0.139R, t -22.3, markets + 0/11, halves -0.169/-0.109, coin -0.122 | best session Asia 19-03 (-0.110) -> fail
+   11 markets H4: 28485 trades, win 33%, avg -0.087R, t -11.1, markets + 0/11, halves -0.094/-0.080, coin -0.087 | best session NY pm 12-17 (-0.047) -> fail
+   11 markets D1: 5645 trades, win 35%, avg -0.050R, t -2.8, markets + 2/11, halves -0.070/-0.029, coin -0.059 -> fail
+   11 markets H4 with the EMA200: 23153 trades, win 33%, avg -0.087R, t -10.1, markets + 0/11, halves -0.099/-0.075, coin -0.087 | best session Asia 19-03 (-0.045) -> fail
+
+== 3 Gold trend with a Treasury filter (Quantified Strategies)
+   gold only when gold AND 10y bonds 12m return > 0: 6.7%/yr, worst drop -34%, Sharpe 0.53 | GLD hold 7.4%/yr, -46%, Sharpe 0.49 -> PASS
+   gold only when gold 12m return > 0: 6.2%/yr, worst drop -34%, Sharpe 0.47 | GLD hold 7.4%/yr, -46%, Sharpe 0.49 -> fail
+     same, from 2007: 6.7%/yr, worst drop -34%, Sharpe 0.53 | GLD hold 7.4%/yr, -46%, Sharpe 0.49 -> PASS
+     same, from 2016: 9.1%/yr, worst drop -26%, Sharpe 0.73 | GLD hold 10.9%/yr, -35%, Sharpe 0.72 -> fail
+
+== 4 Risk parity with volatility targeting (Perspicium Analytics)
+   risk parity SPY/TLT/GLD, 10% vol target, max 2x: 10.8%/yr, worst drop -21%, Sharpe 0.95 | SPY 10.6%/yr, -55%, Sharpe 0.73 -> PASS
+     same vs 60/40 SPY/TLT (monthly rebalance): 10.8%/yr, worst drop -21%, Sharpe 0.95 | 60/40 8.4%/yr, -30%, Sharpe 0.83 -> PASS
+      leverage used: median 1.25x, max 2.00x
+
+== 5 Crypto weekly 4-week momentum, spot, no swaps (screened video C_h6WzGDyuA)
+   BTCUSD 2013-2026: 4-week momentum 87.7%/yr, worst drop -76%, Sharpe 0.83, in market 56% | hold 81.7%/yr, -91%, Sharpe 0.80 -> PASS
+      since 2021: momentum 26.7%/yr, -29%, Sharpe 0.67 | hold 18.3%/yr, -75%, Sharpe 0.50
+   ETHUSD 2016-2026: 4-week momentum 111.7%/yr, worst drop -67%, Sharpe 1.00, in market 54% | hold 76.2%/yr, -94%, Sharpe 0.89 -> PASS
+      since 2021: momentum 65.0%/yr, -44%, Sharpe 0.97 | hold 21.2%/yr, -77%, Sharpe 0.46

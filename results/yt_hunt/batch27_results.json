@@ -1,0 +1,52 @@
+{
+ "SoqRHI5ldXs_A": {
+  "trades": 335,
+  "avg_pct": 0.467,
+  "t": 4.25,
+  "beats_random": 100,
+  "pass": true
+ },
+ "SoqRHI5ldXs_B": {
+  "trades": 327,
+  "avg_pct": 0.485,
+  "t": 3.8,
+  "beats_random": 100,
+  "pass": true
+ },
+ "xxXqTzVu7bw_crypto": {
+  "trades": 296,
+  "avgR": 0.499,
+  "t": 3.27,
+  "win": 50.3,
+  "mkts": "2/2",
+  "best_session": "",
+  "pass": true
+ },
+ "xxXqTzVu7bw_11": {
+  "trades": 3098,
+  "avgR": 0.018,
+  "t": 0.69,
+  "win": 46.4,
+  "mkts": "6/11",
+  "best_session": "",
+  "pass": false
+ },
+ "RNP18fVDZ54_idx": {
+  "trades": 1647,
+  "avgR": -0.29,
+  "t": -6.89,
+  "win": 20.6,
+  "mkts": "0/2",
+  "best_session": "London 03-08 (-0.157)",
+  "pass": false
+ },
+ "RNP18fVDZ54_11": {
+  "trades": 13281,
+  "avgR": -0.376,
+  "t": -30.13,
+  "win": 20.2,
+  "mkts": "0/11",
+  "best_session": "London 03-08 (-0.296)",
+  "pass": false
+ }
+}

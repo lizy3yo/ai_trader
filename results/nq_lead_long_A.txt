@@ -1,0 +1,35 @@
+[config] WARNING: daily_loss_limit $1000000 is 2000% of allocated capital. That allows losing the account in a few bad days. Consider 5-10% ($2500-5000).
+[backtest] loading bars from data/us100cash_m1_full.csv
+[backtest] 3521220 bars: 2016-01-04 00:00:00 -> 2026-11-27 12:17:00
+
+==========================================================
+  BACKTEST REPORT — reuses the live strategy & risk code
+==========================================================
+  start equity      : $50,000.00
+  end equity        : $6.50
+  total return      : -100.0%
+  trades            : 775  (win rate 19.0%)
+  profit factor     : 0.22
+  gross profit/loss : $14,256.29 / $-64,249.80
+  max drawdown      : $51,493.47
+  daily-breaker hit : 0 day(s) (limit $1000000)
+----------------------------------------------------------
+  MONTHLY P&L
+    2016-11    -14020.27   equity $35,979.73
+    2016-12    -23733.62   equity $12,246.12
+    2017-01     -7415.98   equity $4,830.14
+    2017-02     -2260.83   equity $2,569.31
+    2017-03     -2026.24   equity $543.07
+    2017-04      -273.95   equity $269.12
+    2017-05      -145.76   equity $123.37
+    2017-06       -33.47   equity $89.90
+    2017-07       -33.19   equity $56.71
+    2017-08       -25.06   equity $31.65
+    2017-09       -16.06   equity $15.59
+    2017-10        -8.35   equity $7.25
+    2017-11        -0.50   equity $6.75
+    2017-12        -0.25   equity $6.50
+==========================================================
+  Past performance in a backtest does NOT guarantee future profit.
+==========================================================
+[backtest] every simulated trade logged to data/trades_nq_lead_research.db and data/trades_nq_lead_research.csv (mode='backtest')

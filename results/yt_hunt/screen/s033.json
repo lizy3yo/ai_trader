@@ -1,0 +1,134 @@
+[
+ {
+  "id": "uDGI-PCXK6w",
+  "verdict": "not_testable",
+  "family": "SEPA + GMMA weekly",
+  "style": "Investing",
+  "market_tf": "stocks, weekly (title only)",
+  "claim": "21% CAGR in 18-year backtest (title only)",
+  "rule": "",
+  "own_test": "",
+  "note": "Transcript is empty (header only); no rule spoken. Minervini SEPA is fundamentals plus discretionary chart criteria."
+ },
+ {
+  "id": "_wYsrSZgM14",
+  "verdict": "not_strategy",
+  "family": "Concentrated stock DCA",
+  "style": "Investing",
+  "market_tf": "TSLA, GOOGL, META, NVDA vs QQQ, daily DCA",
+  "claim": "Big four DCA up 303.2% vs QQQ since 2020",
+  "rule": "Split $1 a day equally across Tesla, Google, Meta, NVIDIA versus QQQ; hindsight picks, no entry or exit rule.",
+  "own_test": "",
+  "note": "Hindsight stock picking DCA, survivorship bias; no mechanical entry rule."
+ },
+ {
+  "id": "eFrhuQ-QNNk",
+  "verdict": "not_testable",
+  "family": "Magic formula value screen",
+  "style": "Investing",
+  "market_tf": "4200 stocks, annual rebalance",
+  "claim": "1000 pounds to 4.87 million 2000-2025, one-year 20.14% test",
+  "rule": "Rank stocks by magic formula (earnings yield, return on capital), buy top 14 equal weight each January, sell after one year.",
+  "own_test": "",
+  "note": "Fundamentals screen needing fundamentals data; also includes microcaps like Microvision. Possible survivorship bias."
+ },
+ {
+  "id": "nlOMtJ2vgmA",
+  "verdict": "duplicate",
+  "family": "SuperTrend (single, 3x, + EMA, + Ichimoku, DEMA)",
+  "style": "Trend",
+  "market_tf": "Bitcoin, TradingView",
+  "claim": "Indicator finds 900% breakout (title)",
+  "rule": "SuperTrend AI (adaptive-MA SuperTrend variant) flip as entry, with stop loss and take profit; parameters not intelligible.",
+  "own_test": "",
+  "note": "Transcript largely garbled (base.en). Entry is a SuperTrend flip variant, covered by the SuperTrend family."
+ },
+ {
+  "id": "m8kX8U-__GE",
+  "verdict": "duplicate",
+  "family": "data-mined EAs (StrategyQuant genetic builds)",
+  "style": "Day trading",
+  "market_tf": "USDJPY 1h",
+  "claim": "PF 1.6, return/maxDD about 7 in and out of sample, 43.5% win rate, payoff 2",
+  "rule": "Long: 50 SMA rising 10 bars, OSMA (EMA3-EMA10 minus its 58 SMA) crosses above zero; buy stop at previous day high valid 5 bars; 20 pip stop, 11 bar time stop. Shorts mirrored.",
+  "own_test": "",
+  "note": "Genetic builder output on 10 years, prone to curve fitting; SMA slope plus MACD-histogram cross plus daily high breakout."
+ },
+ {
+  "id": "wA7ZuHZws5g",
+  "verdict": "not_strategy",
+  "family": "AI-generated Pine strategies",
+  "style": "Day trading",
+  "market_tf": "1h, TradingView",
+  "claim": "ChatGPT and DeepSeek strategies compared; one with 5104 trades and 33.31% win rate",
+  "rule": "",
+  "own_test": "LLM-written EMA/RSI/ATR and Gaussian breakout strategies, marginal; most failed to compile or ran with zero commission.",
+  "note": "Comparison of AI coding models; no single stated mechanical rule, results without costs."
+ },
+ {
+  "id": "auzwLTIKe04",
+  "verdict": "not_testable",
+  "family": "Binary options RSI(4) + Bollinger",
+  "style": "Scalping",
+  "market_tf": "AUDCHF 1 min binary options",
+  "claim": "Source claims 91-92.7% win rate, $1,127 in 10 minutes",
+  "rule": "Binary option: bet down when price closes above upper Bollinger and RSI(4) above 80; bet up when below lower band and RSI(4) below 20; 1 minute expiry.",
+  "own_test": "Reviewer doubted the 90% win rate as a serious overestimate; fixed payout of 0.78 needs about 56% wins.",
+  "note": "Binary options with fixed payout; cannot be modelled on OHLC data. Indicator logic also in failed Bollinger+RSI family."
+ },
+ {
+  "id": "rEvJdk_2wYI",
+  "verdict": "not_strategy",
+  "family": "Stop loss vs no stop loss demo",
+  "style": "Day trading",
+  "market_tf": "AUDUSD and FX, MetaTrader demo",
+  "claim": "With stop loss account up $21.74; no-stop account hit about -$266 drawdown",
+  "rule": "",
+  "own_test": "20-order demo comparing stop vs no stop on MACD plus key levels; no-stop account went deeply negative on one trade.",
+  "note": "Risk-management demo; MACD plus key levels entry not specified mechanically."
+ },
+ {
+  "id": "MUqW9zzeHro",
+  "verdict": "not_strategy",
+  "family": "20 pips a day challenge (compounding sizing)",
+  "style": "Day trading",
+  "market_tf": "any, simulated bots",
+  "claim": "At 60% win rate 99.5% of 1000 bots reach $52,000; at 50% only about 30%",
+  "rule": "",
+  "own_test": "Simulation of 1000 bots, risk 23% win 30% (1.3 RR); needs 60% win rate to succeed, 50% mostly fails.",
+  "note": "Position-sizing challenge, no entry rule; MACD or Donchian mentioned only as assumed 60% win rate."
+ },
+ {
+  "id": "ngV0dGe3eqM",
+  "verdict": "new",
+  "family": "Bill Williams Market Facilitation Index (range/volume) filter",
+  "style": "Swing",
+  "market_tf": "S&P 500 daily, 1993 to today",
+  "claim": "358 trades, 4.7% annual return, invested 25% of time, max drawdown under 10%",
+  "rule": "Daily: MFI = (high-low)/volume. Enter long when MFI is above yesterday's, volume below yesterday's, and MFI below its 21-day SMA. Exit rule not stated in the transcript.",
+  "own_test": "",
+  "note": "Volume-ratio entry idea not in tested list; exit unspecified so needs an assumed exit. Low return, mainly time-in-market saving."
+ },
+ {
+  "id": "Car7n3Rro6I",
+  "verdict": "duplicate",
+  "family": "Static portfolios (90/10, 60/40, permanent, all-weather...) / TQQQ rules",
+  "style": "Investing",
+  "market_tf": "UPRO + TMF, daily, quarterly rebalance",
+  "claim": "Real-fund 55/45 ends $4.27M at 24.44% a year vs S&P 15.18%; max drawdown 70.75%",
+  "rule": "Hold 55% UPRO (3x S&P) and 45% TMF (3x long Treasury); rebalance to 55/45 at first trading day close of Jan, Apr, Jul, Oct.",
+  "own_test": "Video's own test on real funds 2009-2026: 24.44% a year, 70.7% drawdown; from Aug 2019 only 9.94% vs market 16.89%.",
+  "note": "Static fixed-weight portfolio with leverage; 2022 stock-bond collapse. Static portfolio family."
+ },
+ {
+  "id": "6wBAj76De60",
+  "verdict": "duplicate",
+  "family": "Asian range breakout",
+  "style": "Day trading",
+  "market_tf": "EURUSD, GBPUSD, gold, Brent 5 min",
+  "claim": "90 days: 52.4% win rate, PF 1.96 on EURUSD; 42% in 90 days",
+  "rule": "Tokyo range 1am-7am Warsaw time on 5 min; breakout of range after 7am, stop at 50% of range, take profit 2R, one trade a day.",
+  "own_test": "",
+  "note": "Overnight Tokyo range breakout; only 90 days of data tested, author dismisses longer history."
+ }
+]

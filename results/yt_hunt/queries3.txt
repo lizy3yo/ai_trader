@@ -1,0 +1,21 @@
+# round 3 terms (2026-11-26)
+dividend capture strategy backtest
+sector rotation strategy backtest
+dollar cost averaging vs lump sum backtest
+crypto momentum strategy backtest
+funding rate arbitrage backtest
+crypto mean reversion strategy backtest
+volatility breakout strategy backtest
+gold seasonality backtest
+oil seasonality backtest
+commodity momentum strategy backtest
+currency momentum strategy backtest
+machine learning trading strategy backtest results
+trend following ETF strategy backtest
+moving average envelope strategy backtest
+weekly chart strategy backtest
+monthly rebalancing strategy backtest
+quality factor ETF backtest
+equal weight vs market cap backtest
+bitcoin weekly RSI strategy backtest
+forex swing trading strategy backtest 10 years

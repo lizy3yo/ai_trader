@@ -1,0 +1,145 @@
+[
+ {
+  "id": "u2fj6lPocts",
+  "verdict": "duplicate",
+  "family": "MA pullbacks (EMA ribbons/stacks) + candle patterns",
+  "style": "Scalping",
+  "market_tf": "Solana 5m",
+  "claim": "61% win rate, +176% over 100 trades, PF 2.35",
+  "rule": "Long: Hoffman retracement-bar signal (bar retraces >45%) with price above MA lines and purple line above green with none between; buy stop above bar high, stop at purple line, 1.5R target; shorts mirrored.",
+  "own_test": "100 manual trades, no costs; own result is the claim above.",
+  "note": "MA stack plus pullback-bar entry; line periods unspoken. Falls in MA pullback / candle families."
+ },
+ {
+  "id": "oeZ1Gpx-x6A",
+  "verdict": "not_testable",
+  "family": "Neural Network TradingView script",
+  "style": "Scalping",
+  "market_tf": "BTCUSDT 5m Heikin Ashi signals",
+  "claim": "56 wins of 100, +33.19% at 1% risk",
+  "rule": "Black-box ensemble indicator (EMA, SuperTrend, SAR, RSI, MACD, WaveTrend weighted); enter on signal close, 3x ATR stop, exit on opposite signal.",
+  "own_test": "100 trades, +33%, no costs mentioned.",
+  "note": "Indicator formula/weights not given; ensemble of failed indicators."
+ },
+ {
+  "id": "qIjY2feaMZg",
+  "verdict": "not_testable",
+  "family": "SFX ALGO toolkit",
+  "style": "Swing",
+  "market_tf": "BTC daily 2017-2025",
+  "claim": "+277%, max DD 16.88%, 46.6% win, PF 2.7, 30 trades",
+  "rule": "Paid sponsored indicator: weighted-majority adaptive signals, enter on step-1 signal, exit on opposite signal, key-level stop.",
+  "own_test": "Own sponsored backtest, 30 trades, optimizer on.",
+  "note": "Paid indicator, no formula, sponsored."
+ },
+ {
+  "id": "BTQ-SzFbcJI",
+  "verdict": "duplicate",
+  "family": "SuperTrend (single) + volume",
+  "style": "Day trading",
+  "market_tf": "BTC perp 1h, Jan 2024-Nov 2025",
+  "claim": "13.7% profit on 100 trades, 45% win, PF 1.30",
+  "rule": "SuperTrend(10,3) flip signal with relative volume reading >=70%; stop beyond ST line, 1.5R target with trailing stop; both directions.",
+  "own_test": "+13.7% over 100 trades, mostly longs in bull run; top 10 trades 47% of profit.",
+  "note": "SuperTrend plus volume filter; both tested families."
+ },
+ {
+  "id": "RZLu40cPLNo",
+  "verdict": "duplicate",
+  "family": "ATR-sized false-breakout fade / opening-range fade",
+  "style": "Scalping",
+  "market_tf": "EURUSD 5m, 4h range",
+  "claim": "Creator claims 72-83% win; own test 28.8% win",
+  "rule": "Mark first 4h NY candle (00:00-04:00) high/low; on 5m wait for close outside then close back inside; fade, stop at breakout extreme, target 2R.",
+  "own_test": "59 sessions, 125 trades, 28.8% win, -3.2% return.",
+  "note": "Failed-breakout fade of a range; transcript garbled but rule matches tested fades."
+ },
+ {
+  "id": "1lZevqJsVZE",
+  "verdict": "duplicate",
+  "family": "Opening range breakout (London/NY open) + break-and-retest",
+  "style": "Day trading",
+  "market_tf": "FX majors 1m/M15, London and NY open",
+  "claim": "Test result: PF 0.85 over 22 years, profit in 6 of 22 years",
+  "rule": "Mark first 30 min high/low at London and NY open; break by 1 pip, retest, bounce 3 pips, enter; 17 pip stop, 34 pip target; 200 EMA and Asian high/low filters.",
+  "own_test": "EURUSD 22 years: 1,573 trades, PF 0.85; coin-flip direction PF 0.92.",
+  "note": "Own test failed; family already tested."
+ },
+ {
+  "id": "SI2PRY2iYeQ",
+  "verdict": "duplicate",
+  "family": "ATR-sized false-breakout fade / opening-range fade",
+  "style": "Scalping",
+  "market_tf": "BTC and ETH 5m, 4h range",
+  "claim": "Creator claimed ~72% win; own test PF 0.57",
+  "rule": "First 4h NY candle range; 5m close outside then close back inside; fade, stop at breakout extreme, 2R target, flat at NY midnight.",
+  "own_test": "BTC 2,329 trades PF 0.57, ETH PF 0.66, every year lost; beat 53% of random entries.",
+  "note": "Same rule as RZLu40cPLNo; fails after fees."
+ },
+ {
+  "id": "fSSCC91htUM",
+  "verdict": "duplicate",
+  "family": "90% win rate small-target rules",
+  "style": "Scalping",
+  "market_tf": "EURUSD 5m",
+  "claim": "85 of 100 wins but net negative after 1.2 pip cost",
+  "rule": "Buy: price above rising 200 EMA, close back above 20 EMA, Stoch(8,5,3) crossed up within 3 bars; stop 2 ATR, target 0.5 ATR (quarter of stop), 24-bar time exit.",
+  "own_test": "85 wins, 15 losses; -0.75R after 1.2 pip cost, +3.6R at 0.6 pip.",
+  "note": "Small target, large stop; tested family."
+ },
+ {
+  "id": "SxmKiWJD80k",
+  "verdict": "duplicate",
+  "family": "Donchian / Turtle breakouts (+ MA stack filter)",
+  "style": "Trend",
+  "market_tf": "USDCAD daily",
+  "claim": "Manual 4-trade replay, +$525 net",
+  "rule": "Enter on first close beyond ~20-bar high/low when 50/100/200 MAs aligned; stop at price-action swing; exit when MAs stop being aligned.",
+  "own_test": "4 manual trades, +$525 at $100 risk; too small to mean anything.",
+  "note": "20-day breakout plus trend filter; Donchian and EMA stack both tested."
+ },
+ {
+  "id": "Uy1CRHdUAXA",
+  "verdict": "not_testable",
+  "family": "Zifer Long/Short Finder + WAE",
+  "style": "Day trading",
+  "market_tf": "Unspecified (crypto-like) intraday",
+  "claim": "42% win, +5% before costs over 100 trades",
+  "rule": "Zifer long/short signal (uptrend longs, downtrend shorts) confirmed by Waddah Attar Explosion; stop 2 ATR, target 1.5R.",
+  "own_test": "42 wins of 100, +5% without fees; loses after costs.",
+  "note": "Custom indicator formula not given; WAE tested family; own result negative."
+ },
+ {
+  "id": "ffSujZvbQs4",
+  "verdict": "duplicate",
+  "family": "EMA/SMA crosses (9/21, golden cross) and MACD, RSI, Bollinger, Donchian, break-and-retest, SuperTrend",
+  "style": "Trend",
+  "market_tf": "SPY, EURUSD, BTC daily 2018-2026",
+  "claim": "Only EMA 9/21 cross made money on all 3 markets after costs",
+  "rule": "Eight famous rules at defaults; EMA9/21 long when 9 above 21, short otherwise; signals on close, fill next open.",
+  "own_test": "EMA9/21: +21% SPY, +5% EURUSD, +466% BTC; lost to buy and hold on SPY.",
+  "note": "Compilation of tested families; the lone winner is the 9/21 cross, already tested."
+ },
+ {
+  "id": "WKA-kZOmqpE",
+  "verdict": "duplicate",
+  "family": "EMA/SMA crosses (9/21) and MACD, RSI, Bollinger, Donchian, SuperTrend",
+  "style": "Trend",
+  "market_tf": "4 FX majors + gold, daily 2008-2026",
+  "claim": "25 of 35 tests lost; only EMA9/21 on EURUSD survived, +46% in 18 years",
+  "rule": "Seven beginner rules at defaults on daily closes, next-open fill; EMA9/21 cross long/short.",
+  "own_test": "EMA9/21 EURUSD +46% over 18 years, under 1%/yr since 2017; 25 of 35 lost.",
+  "note": "Tested families; surviving edge is tiny."
+ },
+ {
+  "id": "yBafvJviwro",
+  "verdict": "duplicate",
+  "family": "SuperTrend + Chandelier Exit",
+  "style": "Scalping",
+  "market_tf": "Unspecified, 1-15 min",
+  "claim": "76% profit, nearly 60% win over 100 trades",
+  "rule": "Long when price above SuperTrend and Chandelier Exit buy signal; stop at SuperTrend line, target 2x stop; shorts mirrored.",
+  "own_test": "Manual 100 trades, +76%; no costs or details shown.",
+  "note": "SuperTrend and Chandelier both tested families."
+ }
+]

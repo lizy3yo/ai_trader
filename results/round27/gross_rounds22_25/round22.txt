@@ -1,0 +1,43 @@
+ROUND 22 - long trend breakouts mirrored to the short side (plan: results/ROUND22_PLAN.md)
+$ = R x $33 per trade. XM spread floor, shorts sell the bid / buy the ask, XM short swaps.
+
+A. CRYPTO KELTNER BREAKDOWN (BTCUSD + ETHUSD 4h)
+  A1 no filter
+    BUILD: 194 trades avg +0.23R ($+7.6) monthly t +1.35 | BTCUSD +0.21R ETHUSD +0.25R | longs $ 100.5/mo drop $ -179 Sharpe 1.60 -> with shorts at equal drop $  83.2/mo (raw $ 121.0, drop $ -260, Sharpe 1.81) -> x
+           $ by year: 2017 -358, 2018 +1441, 2019 +138, 2020 -73, 2021 +78, 2022 +250
+    CHECK:  86 trades avg -0.00R ($-0.1) monthly t -0.02 | BTCUSD -0.14R ETHUSD +0.14R | longs $  86.3/mo drop $ -298 Sharpe 1.47 -> with shorts at equal drop $  72.1/mo (raw $  86.1, drop $ -356, Sharpe 1.49) -> x
+           $ by year: 2023 -174, 2024 +169
+    EXAM : not shown (failed BUILD / CHECK)
+    -> fail
+  A2 daily close < 200-day average
+    BUILD:  89 trades avg +0.53R ($+17.5) monthly t +1.52 | BTCUSD +0.44R ETHUSD +0.63R | longs $ 100.5/mo drop $ -179 Sharpe 1.60 -> with shorts at equal drop $  87.7/mo (raw $ 122.2, drop $ -249, Sharpe 1.78) -> x
+           $ by year: 2018 +1195, 2019 +46, 2020 +138, 2021 -33, 2022 +216
+    CHECK:  28 trades avg -0.19R ($-6.2) monthly t -1.16 | BTCUSD -0.42R ETHUSD +0.01R | longs $  86.3/mo drop $ -298 Sharpe 1.47 -> with shorts at equal drop $  58.9/mo (raw $  79.2, drop $ -400, Sharpe 1.33) -> x
+           $ by year: 2023 -132, 2024 -40
+    EXAM : not shown (failed BUILD / CHECK)
+    -> fail
+  A3 4h close < EMA200
+    BUILD: 145 trades avg +0.39R ($+13.0) monthly t +1.80 | BTCUSD +0.33R ETHUSD +0.46R | longs $ 100.5/mo drop $ -179 Sharpe 1.60 -> with shorts at equal drop $  96.1/mo (raw $ 126.6, drop $ -235, Sharpe 1.85) -> x
+           $ by year: 2017 -89, 2018 +1386, 2019 +210, 2020 +164, 2021 -38, 2022 +245
+    CHECK:  68 trades avg -0.00R ($-0.0) monthly t -0.01 | BTCUSD -0.06R ETHUSD +0.04R | longs $  86.3/mo drop $ -298 Sharpe 1.47 -> with shorts at equal drop $  59.2/mo (raw $  86.2, drop $ -434, Sharpe 1.43) -> x
+           $ by year: 2023 -150, 2024 +147
+    EXAM : not shown (failed BUILD / CHECK)
+    -> fail
+
+B. GOLD 360-BAR BREAKDOWN (GOLD 1h)
+  B1 no filter
+    BUILD:  82 trades avg +0.14R ($+4.7) monthly t +1.19 | GOLD +0.14R | longs $  17.0/mo drop $ -209 Sharpe 0.89 -> with shorts at equal drop $  15.1/mo (raw $  22.3, drop $ -308, Sharpe 0.97) -> x
+           $ by year: 2017 +217, 2018 +132, 2019 +88, 2020 +0, 2021 -22, 2022 -33
+    CHECK:  25 trades avg -0.15R ($-4.8) monthly t -0.50 | GOLD -0.15R | longs $  30.2/mo drop $ -110 Sharpe 1.62 -> with shorts at equal drop $   9.7/mo (raw $  25.2, drop $ -286, Sharpe 1.03) -> x
+           $ by year: 2023 -0, 2024 -121
+    EXAM : not shown (failed BUILD / CHECK)
+    -> fail
+  B2 daily close < 200-day average
+    BUILD:  48 trades avg +0.06R ($+1.8) monthly t +0.36 | GOLD +0.06R | longs $  17.0/mo drop $ -209 Sharpe 0.89 -> with shorts at equal drop $  14.4/mo (raw $  18.2, drop $ -264, Sharpe 0.87) -> x
+           $ by year: 2017 -22, 2018 +242, 2020 +22, 2021 -44, 2022 -110
+    CHECK:   7 trades avg +0.52R ($+17.3) monthly t +1.02 | GOLD +0.52R | longs $  30.2/mo drop $ -110 Sharpe 1.62 -> with shorts at equal drop $  35.3/mo (raw $  35.3, drop $ -110, Sharpe 1.76) -> ok
+           $ by year: 2023 +121
+    EXAM : not shown (failed BUILD / CHECK)
+    -> fail
+
+PASSES: 0 -> none

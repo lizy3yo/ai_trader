@@ -1,0 +1,52 @@
+HUNT BATCH 17 - results (plan: results/yt_hunt/batch17_PLAN.md) - search round 4
+
+== 1 Pivot points: first-touch fade of S1/R1 back to P, and first close beyond R1/S1 to R2/S2 (Quantum Algo)
+   11 markets M15 fade S1/R1 -> P: 4803 trades, win 20%, avg -0.343R, t -15.3, markets + 0/11, halves -0.319/-0.367, coin -0.307 | best session NY pm 12-17 (-0.123) -> fail
+   11 markets M15 breakout R1 -> R2: 8708 trades, win 23%, avg -0.313R, t -19.8, markets + 1/11, halves -0.298/-0.328, coin -0.307 | best session Overlap 08-12 (-0.230) -> fail
+   11 markets H1 fade S1/R1 -> P: 17174 trades, win 31%, avg -0.240R, t -24.8, markets + 0/11, halves -0.246/-0.234, coin -0.211 | best session NY pm 12-17 (-0.174) -> fail
+   11 markets H1 breakout R1 -> R2: 26512 trades, win 34%, avg -0.247R, t -35.4, markets + 0/11, halves -0.263/-0.232, coin -0.214 | best session NY pm 12-17 (-0.207) -> fail
+
+== 2 KAMA(10,2,30) slope turn after a flat stretch, exit on a close back through KAMA (Quantum Algo)
+   11 markets H1 slope turn: 49025 trades, win 30%, avg -0.117R, t -22.3, markets + 0/11, halves -0.123/-0.111, coin -0.102 | best session Overlap 08-12 (-0.096) -> fail
+   11 markets H1 slope turn, ER > 0.6: 11736 trades, win 28%, avg -0.105R, t -9.2, markets + 2/11, halves -0.094/-0.116, coin -0.105 | best session Overlap 08-12 (-0.068) -> fail
+   11 markets H1 first pullback: 29823 trades, win 15%, avg -0.357R, t -29.2, markets + 0/11, halves -0.404/-0.310, coin -0.348 | best session Overlap 08-12 (-0.248) -> fail
+   11 markets H4 slope turn: 19511 trades, win 33%, avg -0.057R, t -7.2, markets + 2/11, halves -0.068/-0.045, coin -0.057 | best session Rollover 17-19 (-0.017) -> fail
+   11 markets H4 slope turn, ER > 0.6: 4748 trades, win 34%, avg -0.034R, t -2.1, markets + 2/11, halves -0.071/+0.002, coin -0.057 | best session Overlap 08-12 (+0.039) -> fail
+   11 markets H4 first pullback: 12274 trades, win 18%, avg -0.252R, t -12.5, markets + 1/11, halves -0.286/-0.219, coin -0.216 | best session Asia 19-03 (-0.133) -> fail
+
+== 3 Darvas box breakout, weekly, today's S&P 500 stocks (Financial Wisdom; no quality/growth/volume filter)
+   1996-2026: 2810 trades, win 50%, avg +0.582R (+9.3% per trade, median -1.5%), t +17.0, halves +0.399/+0.765, random entries same exits +0.782R, held 25 weeks -> fail
+   2022-2026 (video's window): 574 trades, win 50%, avg +0.605R (+9.7% per trade, median -0.3%), t +7.8, halves +0.568/+0.642, random entries same exits +0.490R, held 21 weeks -> PASS
+
+== 4 Livermore breakout (duplicate family; engine check vs the video: SPY 6.3%/yr vs 10.9%, -21% vs -55%, 15 trades)
+   SPY 1994-2026: rule 7.5%/yr, worst drop -22%, Sharpe 0.74, 15 trades, win 80% | buy-and-hold 10.5%/yr, -55%, Sharpe 0.75
+   QQQ 2000-2026: rule 2.8%/yr, worst drop -30%, Sharpe 0.33, 26 trades, win 58% | buy-and-hold 7.4%/yr, -83%, Sharpe 0.43
+   IWM 2001-2026: rule 2.6%/yr, worst drop -23%, Sharpe 0.29, 18 trades, win 56% | buy-and-hold 8.2%/yr, -59%, Sharpe 0.50
+   GLD 2005-2026: rule 7.2%/yr, worst drop -26%, Sharpe 0.66, 12 trades, win 67% | buy-and-hold 9.5%/yr, -46%, Sharpe 0.60
+   TLT 2003-2026: rule 1.7%/yr, worst drop -30%, Sharpe 0.22, 11 trades, win 45% | buy-and-hold 3.3%/yr, -48%, Sharpe 0.32
+
+== 5 QQE cross + Connors RSI filter, buy/sell stop at EMA20 typical, 2 ATR stop, Friday exit (Trading Tact)
+   EURUSD H1 2013-2022 (video's data): 822 trades, win 27%, avg +0.034R, t +0.5, markets + 1/1, halves +0.074/-0.006, coin -0.024 | best session NY pm 12-17 (+0.082) -> fail
+   11 markets H1 all data: 13581 trades, win 24%, avg -0.094R, t -5.4, markets + 3/11, halves -0.080/-0.107, coin -0.108 | best session London 03-08 (-0.043) -> fail
+
+== 6 Patrick Wieland opening range: first close outside the 9:30-9:45 box, swing trail, out 15:55 (Backtest The Hype)
+   US100 + US500 M5 stop at the breakout candle: 712 trades, win 30%, avg -0.019R, t -0.3, markets + 1/2, halves +0.026/-0.064, coin -0.057 | best session Overlap 08-12 (-0.019) -> fail
+      without the 5 best days: -82.7R total (all days -13.5R)
+   US100 + US500 M5 stop at the box: 712 trades, win 42%, avg +0.001R, t +0.0, markets + 1/2, halves +0.081/-0.079, coin -0.029 | best session Overlap 08-12 (+0.001) -> fail
+   US100 + US500 M15 stop at the breakout candle: 2099 trades, win 36%, avg +0.044R, t +1.2, markets + 2/2, halves +0.076/+0.013, coin -0.045 | best session Overlap 08-12 (+0.047) -> fail
+      without the 5 best days: +40.8R total (all days +93.0R)
+   US100 + US500 M15 stop at the box: 2101 trades, win 43%, avg +0.042R, t +1.7, markets + 2/2, halves +0.086/-0.002, coin -0.030 | best session Overlap 08-12 (+0.043) -> fail
+
+== 7 Grid trading: buy + sell at every level, close the oldest winner, XM spread + swaps (EcoEngineering)
+   (1 step = the grid size; on EURUSD 1 step = $1 per 0.01 lot)
+   EURUSD grid 0.001, one year at a time 2011-2026: closed profit avg +61900 steps, after closing everything avg -48261 steps (median -45037, 0/16 years positive), worst floating avg -48466 / worst -118925 steps, up to 16407 open positions
+   USDJPY grid 0.1, one year at a time 2011-2026: closed profit avg -6022 steps, after closing everything avg -157418 steps (median -148027, 0/16 years positive), worst floating avg -157726 / worst -347440 steps, up to 13607 open positions
+   GOLD grid 2, one year at a time 2021-2026: closed profit avg +1466477 steps, after closing everything avg -737513 steps (median -232567, 0/6 years positive), worst floating avg -750412 / worst -2506635 steps, up to 74025 open positions
+
+== 8 Small-cap value: ETF proxies vs SPY (Ceta Research's 30-stock screen is not testable here)
+   IJS 2000-07-28 -> 2026-11-25: 9.6%/yr, worst drop -60%, Sharpe 0.56 | SPY 8.2%/yr, -55%, Sharpe 0.60 -> fail
+   IWN 2000-07-28 -> 2026-11-25: 9.1%/yr, worst drop -62%, Sharpe 0.55 | SPY 8.2%/yr, -55%, Sharpe 0.60 -> fail
+   VBR 2004-01-30 -> 2026-11-25: 9.5%/yr, worst drop -62%, Sharpe 0.57 | SPY 10.4%/yr, -55%, Sharpe 0.75 -> fail
+   IJS 2000-07-28 -> 2025-12-31: 9.4%/yr, worst drop -60%, Sharpe 0.54 | SPY 8.3%/yr, -55%, Sharpe 0.60 -> fail
+   IWN 2000-07-28 -> 2025-12-31: 8.8%/yr, worst drop -62%, Sharpe 0.53 | SPY 8.3%/yr, -55%, Sharpe 0.60 -> fail
+   VBR 2004-01-30 -> 2025-12-31: 9.1%/yr, worst drop -62%, Sharpe 0.56 | SPY 10.6%/yr, -55%, Sharpe 0.77 -> fail

@@ -1,0 +1,36 @@
+Round 39: FOLLOW the ETH vs BTC divergence (plan: results/ROUND39_PLAN.md; post-hoc idea). Today's XM costs; 1R = a 2-standard-deviation move of the spread against the trade; $ = R x $33.
+
+   FRESH  Z1.5  lookback 5d  : fail; random copies -0.120R (beat 100%); x1.5 2017-22 +0.102 / 2023-24 -0.182; old spreads 2017-22 -0.607
+        BUILD: 468 trades, win 39%, avg +0.179R, $+38/month, t 1.79, years up 5/6, worst drop $-863
+        CHECK: 230 trades, win 37%, avg -0.052R, $-16/month, t -0.50, years up 1/2, worst drop $-1,212
+        EXAM: 234 trades, win 27%, avg -0.313R, $-105/month, t -3.03, years up 0/2, worst drop $-2,798
+   FRESH  Z3    lookback 5d  : pass 1; random copies -0.099R (beat 100%); x1.5 2017-22 +0.284 / 2023-24 -0.300; old spreads 2017-22 -0.426
+        BUILD: 234 trades, win 49%, avg +0.358R, $+38/month, t 2.29, years up 5/6, worst drop $-508
+        CHECK: 125 trades, win 38%, avg -0.176R, $-30/month, t -1.04, years up 0/2, worst drop $-1,135
+        EXAM: 110 trades, win 37%, avg -0.327R, $-52/month, t -2.28, years up 0/2, worst drop $-1,375
+   mirror Z2    lookback 10d : pass 1; random copies -0.051R (beat 100%); x1.5 2017-22 +0.198 / 2023-24 -0.228; old spreads 2017-22 -0.268
+        BUILD: 286 trades, win 48%, avg +0.249R, $+33/month, t 2.63, years up 5/6, worst drop $-290
+        CHECK: 137 trades, win 39%, avg -0.130R, $-25/month, t -1.73, years up 0/2, worst drop $-712
+        EXAM: 144 trades, win 35%, avg -0.187R, $-39/month, t -1.67, years up 1/2, worst drop $-1,256
+   mirror Z2.5  lookback 10d : pass 1; random copies -0.013R (beat 100%); x1.5 2017-22 +0.222 / 2023-24 -0.227; old spreads 2017-22 -0.254
+        BUILD: 239 trades, win 50%, avg +0.274R, $+30/month, t 2.82, years up 5/6, worst drop $-302
+        CHECK: 115 trades, win 41%, avg -0.131R, $-21/month, t -1.70, years up 0/2, worst drop $-642
+        EXAM: 120 trades, win 37%, avg -0.212R, $-36/month, t -1.83, years up 1/2, worst drop $-1,202
+   FRESH  Z1.5  lookback 20d : pass 1; random copies -0.024R (beat 100%); x1.5 2017-22 +0.109 / 2023-24 -0.144; old spreads 2017-22 -0.087
+        BUILD: 224 trades, win 51%, avg +0.137R, $+14/month, t 2.22, years up 5/6, worst drop $-379
+        CHECK: 97 trades, win 33%, avg -0.088R, $-12/month, t -0.98, years up 1/2, worst drop $-384
+        EXAM: 134 trades, win 38%, avg -0.095R, $-18/month, t -1.32, years up 1/2, worst drop $-676
+   FRESH  Z3    lookback 20d : fail; random copies +0.017R (beat 73%); x1.5 2017-22 +0.032 / 2023-24 -0.246; old spreads 2017-22 -0.193
+        BUILD: 115 trades, win 51%, avg +0.063R, $+3/month, t 0.76, years up 5/6, worst drop $-216
+        CHECK: 62 trades, win 35%, avg -0.181R, $-15/month, t -1.17, years up 1/2, worst drop $-490
+        EXAM: 89 trades, win 47%, avg -0.105R, $-13/month, t -1.28, years up 1/2, worst drop $-484
+   mirror Z2    lookback 30d : fail; random copies +0.025R (beat 81%); x1.5 2017-22 +0.045 / 2023-24 -0.318; old spreads 2017-22 -0.060
+        BUILD: 144 trades, win 48%, avg +0.068R, $+5/month, t 1.04, years up 3/6, worst drop $-247
+        CHECK: 53 trades, win 38%, avg -0.278R, $-20/month, t -2.44, years up 0/2, worst drop $-486
+        EXAM: 86 trades, win 43%, avg -0.090R, $-11/month, t -1.12, years up 1/2, worst drop $-445
+   mirror Z2.5  lookback 30d : fail; random copies +0.030R (beat 90%); x1.5 2017-22 +0.083 / 2023-24 -0.364; old spreads 2017-22 -0.033
+        BUILD: 107 trades, win 51%, avg +0.109R, $+5/month, t 1.31, years up 4/6, worst drop $-142
+        CHECK: 41 trades, win 39%, avg -0.322R, $-18/month, t -2.47, years up 0/2, worst drop $-466
+        EXAM: 71 trades, win 44%, avg -0.115R, $-12/month, t -1.21, years up 1/2, worst drop $-438
+
+Summary: 0 of 8 pass.

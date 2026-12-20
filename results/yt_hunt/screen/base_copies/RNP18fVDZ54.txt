@@ -1,0 +1,438 @@
+# TheSTRAT for 100% Mechanical Trading Strategy
+# channel: The Trading Guide (https://www.youtube.com/channel/UCt1Gq1mUok8n9zOOJbzb9VA)
+# url: https://www.youtube.com/watch?v=RNP18fVDZ54
+# uploaded: 20231111 | views: 19377 | duration 38.6 min | model base.en beam 1
+
+[00:00] Hello traders, today we have Alex from Alex Options as our guest with the topic, The Strad.
+[00:06] He explains your fundamentals of the Strad like broadening formations,
+[00:10] time frame continuity and simultaneous breaks. Once you understand the knowledge that is laid out
+[00:16] in this vid, you can implement a 100% mechanical trading strategy. Watch it carefully, I recommend
+[00:24] to watch it several times. The link to his channel is added to the description below,
+[00:28] check it out, it's amazing. So here we go, enjoy the content.
+[00:58] I'm going to give you the whole strat. And most people don't do that because they want to keep
+[01:02] things themselves and secrets and whatnot. But with the strat, there's only so many things we know
+[01:07] to be true about price. And what Rob tried to do with the strat was fix all the problems that
+[01:12] trading just has inherently, from the way it's being done currently. And the problems he noticed was
+[01:19] in every trading book, there's going to be a pattern and then right next to it a failed pattern.
+[01:23] So he realized that those patterns have no bearing on price. And you'll also see in the
+[01:27] explanation of every stock trading pattern, that the pattern must be apparent in certain market
+[01:33] conditions, which could mean anything, but we have no clue how to know what market condition we're in,
+[01:37] because no one knows. And what else he realized was the broadening formation is happening all the
+[01:45] time, but every single book says it's rare. So every single book is completely 100% backwards
+[01:50] wrong on how price discovery works. So he knew something had to change and he came up with the strat,
+[01:55] which uses three universal truths in order to only allow us to talk about what we know to be true
+[02:01] about current price action and then base our decisions on that. And the first universal truth
+[02:06] is from one bar to the next, there's only three things that can occur. So on any chart,
+[02:12] you're only only going to have three scenarios from one bar to the next. The first scenario you can
+[02:15] have is a scenario one. So what the inside bar is is a consolidation, it's making no new highs and no
+[02:22] new lows to the previous bars range. Once it has closed, we would say that's formed in equilibrium or
+[02:27] a place where buyers and sellers agree on price. Pretty simple. The second scenario that can occur
+[02:32] is a scenario two, this is a trend. So in its directional, so you're going to see a two up right here,
+[02:38] that's a scenario two to the upside higher high, higher low to the previous bars range, that's an
+[02:42] uptrend by definition. We can also have a two down, you're going to see the lower high and lower
+[02:46] low to the previous bars range, that's a two to the downside, that's a down trend without a shadow
+[02:51] of a doubt, lower high, lower low. And then the third scenario, the most important,
+[02:56] and the most important here is a scenario three, and it tells us how price discovery works. And this
+[03:00] is where every book gets it wrong. So what you're going to see is we have a two up that then changes
+[03:06] color, and I'll make sure to change that here goes to up in green, then changes color to red,
+[03:11] and then takes out the other side of that bars range. So it takes out higher high and lower low.
+[03:16] And what this tells us is a lot of things. If a two fails, it's going to be a three. So you cannot
+[03:22] have a three without a two first, very good to know. And once a three always a three. So once you have
+[03:27] a three, there's no changing that that's a three. The three is also a broad information, meaning on
+[03:33] a lower timeframe, this will be a series of higher highs and lower lows, because you can see
+[03:37] it started here, and got bigger, then expanded, and you can see got even bigger again. And broadening
+[03:44] information is occurring a series. So you can see the new high, the new low, and then the new high
+[03:48] again right here. And they'll happen over and over and over again, is that's how price discovery works.
+[03:52] And what the three also tells us is if we take out one side of the range and fail, we'll take out the
+[03:57] other side. And hopefully you can see this actually has a target. So if you go to up in red,
+[04:05] you're going to try and take this out, which means you can be short under that open, and you can target
+[04:10] to take this out. And you can do that on any time frame. So just so you know, I'm not in a
+[04:15] yank in your chain, let me show you what we talked about last year on the spy. So you're going to
+[04:19] see last year on the spy, we went to up in red right there. And right when that happened, about the
+[04:24] first week of the year, I was like, Hey, this is a short to last year's lows. And we got it. So
+[04:29] that was pretty easy. You're also going to see COVID when that happened, it was too up in green at one
+[04:33] point, then it went to down or to open red. So what happened there? 322 to 39. That's going to go and
+[04:39] take this out 246. So we knew that as well in COVID. So that was really easy trading. And
+[04:46] just so you know, we're not in your chain, I also want to show you, if we go and check out
+[04:53] CLX, this is an inside bar equilibrium. That's an uptrend. So we can take a breakout to the upside.
+[04:59] And if that's successful, we can hold on to it because it should continue. And we'll talk about more
+[05:04] of those universal truths. But I want to show you the position I've taken. So I took this on Monday in
+[05:08] preparation for this video in order to show you that yes, you can do this and everything we're
+[05:12] talking about is absolutely the truth, if it's not already apparent in those charts. So now that we've
+[05:18] got that all the way, what is the second universal truth? Since we know the ones two's and threes.
+[05:23] Well, before you get ahead of me, what I want to show you first is how we can then apply these. So
+[05:29] what you're going to see here is this is every single reversal or continuation that
+[05:34] can occur in the market. And the reason this is because if you have a finite amount, three
+[05:39] candlesticks that can occur, you will have a finite amount of reversals and you have a finite amount
+[05:43] of continuations. So there's only so many ways that can happen. And you'll notice every single
+[05:50] reversal to the downside has a two down because that's trending lower. Every single reversal to the
+[05:54] upside has a two up that's trending higher. And they're either going to come off of a one equilibrium
+[06:00] two one two reversal, or you can come off a two which would be a two two reversal. You can see the
+[06:06] same two two reversal, but this is a three two two. So we have a broad information, we made a slight
+[06:11] lower low and then now we're coming back through it to go back to the other side of that range,
+[06:15] because we fail that lower going up there. Then you have the two down two up and that tells you
+[06:19] you're going to do that. You can also see another inside bar three one that is a broad information
+[06:23] goes inside and then reverses that three trying to take out the highs. And then you can see this,
+[06:29] this is really important. And this is one thing ICT got absolutely right. So when you have a
+[06:35] consolidation, it's either going to break and then work or it's going to fail. And the failed breakout
+[06:40] is where people don't understand how to do that. The one two two is a failed breakout, where you get
+[06:46] a two down, then that fails after making a new low to the mother bar of that inside bar.
+[06:52] And then to back up targeting the other side of the mother bar to the inside bar. And the reason
+[06:57] that happens is because you have the equilibrium buyers and sellers agree on price. The two down
+[07:02] tells you sellers were more aggressive. They said, Now we're going to take prices, we're going to push
+[07:06] them lower. They did what they're supposed to by making the new low here, where if you can see the
+[07:10] two one two down, you want to make the new low. Now next day opens buyers said, Nope, we're taking
+[07:16] it the other way. Anyone that sold short, which we know they did because it broke lower and went
+[07:20] lower, they have to get out. And their stop is either going to be the high of the two, the high of
+[07:25] the one or the high of the mother bar. So we look to take all those out and stop those guys out in
+[07:28] the direction of our winning trade. And if you're going to learn to strat, I would suggest three,
+[07:34] two, and one, two, two, those are great, because you have trapped people in the one, two, two, and
+[07:38] the three, two, two is a broad information. So you got that already. And what I also want you to see
+[07:43] is when these targets get hit, you form a broad information. So a two up to down, go these two bars,
+[07:49] go higher, high and lower low to this bar. So that's an outside bar of these, this bar here,
+[07:54] broad information, three, two, two, that hits magnitude. These two bars become an outside bar of
+[07:59] this bar. Pretty simple. A one, two, two, these two bars become an outside bar of the mother bar
+[08:04] and the inside bar. And now a three, one, two and a two, one, two, when you go into the new low,
+[08:09] since we know broadening threesons exist, that's exhaustion risk, meaning if it starts coming back,
+[08:15] then we know we're failing one side of the range. Unlike the other ones that complete a try,
+[08:19] this potentially starts one. And you can also have the one bar reversal, just the outside bar,
+[08:25] because at this point, it was two up and it was going higher, then it made the lower low. Now it's
+[08:29] reversed, it's going lower, lower low, pretty simple. And the same thing to the other side. So we can
+[08:34] look for the one, two, or we can look for the one, three, in either direction, we love to trade those,
+[08:40] because that's failing that equilibrium break right then and there. And those are great to trade.
+[08:45] So now that we have a little bit of familiarity with the signals, we can get on to the second universal
+[08:51] truth. And the second universal truth of the strat is price must trade in the direction of the most
+[08:57] twos and twos going three. And this is a fancy way of saying, we want to see all the four major
+[09:03] timeframes trading in the same direction, all of them above their open or all of them below their
+[09:08] open. And the four timeframes are the 60, the day, the week, and the month. And there's a lot to
+[09:14] uncover here. So when we look at these, we identify these as participation groups. And the reason we do
+[09:20] that is because the month, it only opens at the beginning of the month and closes at the end. So you
+[09:25] have one candle for the whole month, which means this will show us what the monthly group is doing.
+[09:29] If the monthly participants are buying this month, aka anyone who is added to created or exited a
+[09:36] position this month, they're going to be buying if it's green, because it has to be green if they're
+[09:42] buying. That's just how it is. And the reason we know that is because in order to trade above the
+[09:46] open, you have to have a buyer that is more aggressive and willing to pay above the midpoint of whatever
+[09:53] the stock is trading at. So if the offer was 101 and the bids 100, the only way that stocks goes higher
+[09:59] is if the offer gets raised. And the only way that's happening is if the buyers take the
+[10:03] quiddity from the offer. So you have to have more aggressive buyers. So if this is green,
+[10:07] we could say the monthly group is more aggressive. If the week was green, we would say the buyers this
+[10:12] week are more the more aggressive participant. So the buyers are in control. If it was green any of
+[10:17] these days, while the month and week are green, we would say the day, week and month buyers are
+[10:22] more aggressive by definition. Then anytime the 60 is green, while the day, week and month are also
+[10:28] green, we would say that's a period of full time from continuity, meaning each time frame the 60
+[10:34] day, week and month is confirming each other of the same direction. So we call that control,
+[10:40] meaning the buyers are in control of current price action. So if we were to apply the day, week and
+[10:46] month continuity, you would see on a daily basis, we changed into full time from continuity here,
+[10:52] where the day, week and month are all green. And they buy, buy, buy, buy, buy. And then today,
+[10:57] we had a little bit of retracement. So at that point, when that changed, we knew continuity was up.
+[11:04] And what else we knew is we just made a new low to this low. So if we knew the broadening
+[11:08] formation, we would expect a new high. That's what we got. And again, so you know, I'm not
+[11:13] making yank in your chain before we continue. Let me just show you, you're going to see what we talked
+[11:20] about at the beginning of the month and exactly what we were thinking. So if we go to sorry about that,
+[11:25] if we go and scroll down, you're going to see the new monthly continuity opens tomorrow,
+[11:30] lots of setups, looking at the big names like Amazon Netflix. And the reason we're looking at
+[11:34] those is because we have three, two twos. And those are fun to say and fun to do. That's the little
+[11:39] rhyme that goes with it. So we say we love a three, two, two, it's fun to say and fun to do because
+[11:43] you have the broadening formation, you have a two down to upper versatile, and it's going to go up
+[11:47] there. And you can see Amazon did that. And you can see Netflix is also doing that. And we can also
+[11:53] show you the broadening formation that we had drawn coming into this. So we know it's going up
+[11:57] there. So if we fail down here, we're going to take that out. And that's what happened. So it's
+[12:02] very simple to see. And I hope you guys are starting to see that. But more with time from continuity,
+[12:08] time frame continuity. We also want to know what the 60 does. So what the 60 does is it
+[12:13] determines control, because every 60 minutes you're going to confirm what we know on the
+[12:17] higher time frames, or you're going to negate what we know on the higher time frames. And a better way
+[12:21] to view that is right here. So what you're looking at right now shows you the color
+[12:28] of the month, the week, the day, and the 60 at any point in time. And what this allows us to do is
+[12:32] determine control. So when we're looking at this, what we want to do is think what other participants
+[12:39] are doing. So since we know the month shows us the monthly group, we know we want to trade with
+[12:44] the monthly group ideally, because the monthly group is your institutional group who trades most
+[12:48] of the volume in the market, right? So whenever we have a period where the month is
+[12:53] confirming and the week, day and 60 are all confirming that, you can see how they're all
+[12:58] read here. That's when the algorithms are told to sell. And you can see if they all flip green,
+[13:03] that's when they're told to buy. And you can see the really aggressive buying that
+[13:06] occurred last week. And that was amazing. So what I want to illustrate with this is how
+[13:12] you'll either confirm or negate what we know to be true, and how you can use losing participants
+[13:18] in order to make winning trades. So if we go and look at the new week, this was
+[13:23] last week's open, you're going to see the new month is going to open here. So we know about that.
+[13:27] And we know that will change what we know to be true, because that's either going to confirm the
+[13:31] red month by going red or it's going to negate by going green. So the first day of the week,
+[13:37] you're going to have the day and week opens the same, they're coupled together. And what that
+[13:40] means is you will not be decoupled the day in the week open until Tuesday's trading, because day
+[13:46] in the week open on Monday are the same. They open at the same time, they're the same level.
+[13:51] On Tuesday, you have a separate day and week. This decoupling also occurs on every other time for it.
+[13:56] So when the day opens, the first 60 of the day is the same as the daily candle. So you don't have the
+[14:01] 60 minute participation group, you don't have the information there until the second hour of the day.
+[14:06] So the decoupling of the day week and 60 occurs the second hour of trading on a Tuesday,
+[14:12] if the week open is on a Monday. This also happens on a monthly basis. So if the month opens on a
+[14:17] Monday, the month and week open are the same until the second week of trading, which would mean
+[14:22] your decoupling of the day, week, month and 60 actually doesn't occur until the second Tuesday of
+[14:27] trading that month. So it's important to know when these opens are all the same and coupled together,
+[14:32] where you have less information. And then over time, you will get more information. So what we'll
+[14:36] see is the month and week open, they're the same here. They go slightly red. And then the 60
+[14:41] participants counter that changing that to green. And then they buy for three hours. Then you will
+[14:47] see we get an inside bar here. And then they break lower. This is the beginning of the second day.
+[14:53] So the week is still green here. The break lower did occur. It closed red on the 60,
+[14:58] but you'll see the week is still green. You haven't came back below Mondays open so that week is still
+[15:02] green. So they didn't counter what's occurring this week, which means if you shorted here,
+[15:08] or if you shorted here, once that continuity changes where the 60 then goes green, now the week
+[15:13] and 60 participants are buying. And what that means is you're countering the day and the month. So
+[15:20] every 60, hopefully you can see will change control because the previous 60, the day and 60 were selling,
+[15:26] right? So at that point, day and 60 participants, they're in control prices going lower. This 60
+[15:32] changes that. And then the next 60 negates the day. So now the day, week and 60 are all green. That's
+[15:39] a period of control where the day we can 60 are all confirming each other. What this tells us is
+[15:44] whoever was selling before on the month, they're not here anymore. We don't have any evidence of that
+[15:49] right now this 60 minute because we have these three all confirming each other. Next 60 also confirms,
+[15:55] next 60 also confirms, next 60 also confirms. So they bought the close on Tuesday going into the Fed.
+[16:01] Pretty simple. Then what you'll see is the new month opens right here. And we're not coupled
+[16:07] because we already had the decoupling of the week and day. And it opens on a Wednesday. So the month
+[16:12] and week open are not the same. So we have full time from continuity right at the open here. And you
+[16:16] can see they buy. Then what you'll notice is we get one red 60. What this tells us is whoever bought
+[16:22] in the morning, they took some profit. And anyone in here also shorting any 60 minute participants,
+[16:27] their stops are right here. So later in the day, once we have another period of full time from
+[16:31] continuity, once we take this out, if you shorted, you're gonna have to get out. So what you'll see
+[16:36] is they wait for the Fed. They don't do, they don't do much. All of this stuff gets stuck inside of
+[16:41] these two bars. So we would say that's a compound inside bar stuck inside of these two. So if you're
+[16:46] looking at like, let's say a two hour chart, you had two hours up, two hours consolidating here.
+[16:52] And then you can see the next two hours does break higher. But the most important part here is the Fed.
+[16:59] The Fed news comes out right here on the new 60 open. And then you can see it went, it goes two
+[17:05] down and green. So at that point, we know that's a buy. So we can buy that with a stop here. And we
+[17:10] know it should take this high out. And once it does that, if you're short from back there, you're
+[17:13] gonna have to buy to close and they do. Then what we'll see is we have full time from continuity.
+[17:19] So as long as that doesn't change, we want to stay long. And you'll see they go
+[17:24] two up, two up. So they're still buying on the 60s, slight red 60 right here. So this is a chance
+[17:29] for people to get short. The next 60 opens, goes green. Anyone that's short here, inside bar
+[17:35] to the upside, boom. Then another two, then another two, then another two. So they're still buying
+[17:41] day, week, month and 60, new day opens. They buy it again, inside bar, they buy it again,
+[17:46] corrective activity, they squeeze those guys out, some profit taking or corrective activity again.
+[17:51] Then you'll see they buy it again and again, more corrective activity inside bar. And you can see
+[17:56] the 60 right here negates the day and the week back to green, boom. So now you're back into
+[18:01] full time from continuity and you'll see that then continues because you have full time from
+[18:06] continuity. It's going up. And what I want to show you is just you can see they get trapped because
+[18:12] these 60s are selling into nothing. It's like the week and day, they're not bright red. So the
+[18:17] sellers there are not aggressive, but the month really is. So when you see that, you want to just
+[18:22] think these guys are getting short, their stops are getting put, either where they got in or at the
+[18:26] highs of known pivots like this. So if you're getting short and your stops are up here,
+[18:32] once we start triggering in the other direction with the day, week, month, at 60, all buying,
+[18:36] you're going to squeeze all those guys out and you'll see how that happens. They didn't make the new
+[18:40] high here. The next day opens and boom, everyone gets out of their shorts, right? And then you can
+[18:45] see today what happened. They got short. The day and 60 were in control for the first three hours
+[18:51] they did sell. They made the slight lower low here inside bar and up. And you can see it.
+[18:57] It looks like Hughes did go actually outside 60 here. So the day and 60 came in again, two up
+[19:02] in red and sold it. And then the new 60 right here opens. They're attempting to negate the day
+[19:06] so you can get back into full time from continuity. And if you do that, you're going to make the new
+[19:10] high here. So hopefully this shows you the interaction between all the different groups
+[19:15] and how you can have a period of control where there are all the same color, the week, month,
+[19:20] day and 60. That would be full time from continuity. Or you can have a period of control where just
+[19:25] the week, day and 60 are in control. Or you can have a period where just the day and 60,
+[19:29] or you can be so conflicted where you just have the 60. And that's when we trap people and then squeeze
+[19:34] them out. So now that you can see that and you understand time from continuity, the last thing
+[19:41] you need to understand is broadening formations. And then I'll give you a specific setup that
+[19:45] futures traders can use in order to create winning positions using these three universal truths.
+[19:50] So if that sounds good, we'll get right to it. What you're going to want to do, and sorry,
+[19:55] this is what we trade on during the day. So hopefully that looks really crazy. But what we want to do
+[20:01] is we want to use the 60 minute. And if even if you're trading futures, trust me, use the 60 on the
+[20:07] spy cues, Dow Jones and IWM. The reason you want to do that is because this 60 opens at the bottom of
+[20:13] the hour. So if we look at the spy, you can see the two down new 60 opens, they go and start buying,
+[20:18] right? If we go to ES, that didn't happen. They sold it and then it rallies all the way back. So if
+[20:23] you're on the ES, you're like, Oh, I can stay short. And it just comes back in honey. And the reason that
+[20:28] happens is because you get the new 30s here and the inside and up, right? So we don't have the same
+[20:33] opens occurring on ES. And that's because of your overnight or extended hours trading. So I want
+[20:39] you guys using the spy cues and IWM, even if you're not trading them. And what we want to look for is
+[20:45] the broad information first so we can gauge magnitude. So I'll teach you that. And then we'll talk about
+[20:49] the simultaneous break where we can use all these. So drawing the broad information is pretty easy.
+[20:56] What you do is you draw right to left. So we're going to go to one trigger. We'll go to spy,
+[21:03] and we'll go to the day. And what I want to do is just walk you through how we draw them. So one
+[21:09] thing you're going to want to know is when you get stuck inside a previous range, you will start a
+[21:13] new try. And when you identify a previous range, we draw right to left. So if I'm looking at this
+[21:20] price action here, where's the broad information? Well, the two up to non reversal hits its target.
+[21:26] So what does that mean? When it hits its magnitude, these two bars go outside of that. So this is
+[21:30] a broad information. So we can draw this out and we could say, these two bars are outside of this.
+[21:36] And then we can also identify this is stuck inside of everything here. So we need to make a new low,
+[21:41] or we're going to continue consolidating, which means new highs and new lows over and over again.
+[21:45] Because when you go inside, you will start that new price discovery sequence. So we got to see,
+[21:50] do we go two up to take this out or two down to make the new low? Two down to make the new low.
+[21:56] We draw again, once this bar closes, new tries like this, right to left, boom. We can also redraw
+[22:02] this one to here, since now you're no longer stuck inside of this action. So we can include that.
+[22:07] Next day, inside forms an equilibrium. Next day also forms an equilibrium. Now, we have well-known
+[22:15] pivots, meaning when you form an equilibrium, everyone's watching these highs and lows. So you're
+[22:19] either going to break out two up to take this, or you might break down to make a new low to that.
+[22:26] Potentially, you can take one side and fail for the potential three. So we have three scenarios that
+[22:31] we're looking for inside two or three. And the two or three is the only thing we're looking to trade.
+[22:37] So once it's a two, that's when we start trading. You'll see it goes two down. So you can get short
+[22:43] on the inside bar break. But once it goes green, you have to stop out and actually get long,
+[22:46] because now it's going to take this out, because we have failed one side and that means we're going to
+[22:50] the other side. And if we have the broad information, we know it's going up there if this works. So you
+[22:54] can get long with a stop at low a day after stopping out of a failed short, target this. And once it
+[23:00] hits that, as long as it stays green, still good. Now we want to see three, two continuation,
+[23:05] because that could bring us up into this high. That's what we get. So we make the new high,
+[23:09] we redraw right to left. This high also took this out. So now your try looks like this,
+[23:13] where all of these bars here are an outside bar of all of this action to the left. The next bar
+[23:19] goes to up closes outside. So you can either leave this drawn this way or redraw it. I will redraw.
+[23:26] And you'll see now here's your try inside bar. So another equilibrium, we want to see, do we get a
+[23:32] potential to go three or do we get a two? Notice we gap up, make a slight higher high to the mother bar,
+[23:40] and then start going red. What is that? One bar bearish revs are at reversal, where you enter once
+[23:46] you come back into that previous range, or you can go when it's two up in red, right? So if we're
+[23:52] going to short or get out of our lungs, we're going to do it when that flips red or do it when
+[23:55] it comes under this high here, because that's a short, and it's going to take this out, because
+[24:00] you have made the slight higher high, one bar rev strap means you're going to do what? Go outside
+[24:05] of the mother bar, right? And you'll see that's exactly what occurs. Now the question is,
+[24:11] we have a new broadening formation, because this is a three. So are we going to be able to get out
+[24:15] of that? Or are we going to continue to get stuck? They go three, two down, but notice they don't close
+[24:20] out of it. So they're still in this try. They go two up. So now we know we're likely to make new
+[24:25] highs. The gap down goes green. That's a buy to make new highs. And you can see they go outside and
+[24:32] then slight higher high there. So now the top of the try question is, do you go to up continuation to make
+[24:37] this try bigger? Or do you go three, two reversal to start coming back through to take that out?
+[24:42] So now we have a three, two reversal. You can see two down that's trending lower. And if we're
+[24:48] looking at our broadening formation, this one just got slightly bigger. So you can redraw that like
+[24:53] this. Hopefully that makes sense. Now the question is, since we're at the bottom of the of the range,
+[24:57] do we continue making new lows again? Or do we reverse back through? And since we know what a
+[25:03] reversal looks like, we can be short three, two down and say, well, as long as it doesn't take out
+[25:07] for 35 18, it's not reversing because a reversal from here would be a what a three, two down two up,
+[25:13] right? So if it doesn't reverse, we're going to go and take this out. It doesn't reverse. So now we
+[25:20] close out of this, which means this range is now going to get bigger. And if it's going to get bigger,
+[25:24] it's going to go take out previous lows, which would be down here. You can see it expands again. So it's
+[25:30] going for these lows, then they gap it into the lows, go green. So they profit take out lows. Now,
+[25:36] like we said before, once we go into new lows, we don't know that's exhaustion risk, because now you
+[25:41] have made a new low. And since we know price takes out both sides of a range, you've done that. So now
+[25:45] we don't know it's either going to reverse or continue to to up, but doesn't go anywhere. So this
+[25:52] could either go to up again or two to two, which is what a bearish Randy Jackson, where you have a
+[25:58] downtrend triangle layouts or broadening formation, where you make a slight higher high to this high,
+[26:03] and then the two back down to go and make a new low for the two to reversal. And you're going to see
+[26:10] they did not confirm they went to to back down. So back into the bottom of the track question is,
+[26:15] can you stay down there and expand further? Or are you going to reverse? Since we know what
+[26:19] our verse looks like, if we take that short, as long as it doesn't take this out, that's still down,
+[26:24] doesn't take that out continues. You can see another continuation and we can continue redrawing
+[26:30] as this occurs. Then the question is, is are you going to reverse back through this? Or are we just
+[26:37] going to keep puking? They do go to two reversal. So we want to know about that, because if that
+[26:42] doesn't reverse, they're going to take this out. And that's what you need to understand about the
+[26:46] try is it has to not reverse, because we know where it's going, if it doesn't reverse. So that
+[26:53] reverses question is this is Monday. So Monday, the week and the day have the same open. We want to see
+[26:59] does the second day of the week confirm the buy that we had Monday? And it would do that by hitting
+[27:04] its magnitude here. It does. So now the week is nice and green. Since we talked about this before,
+[27:11] we know Wednesday is the new month as well. So we want to see does the new month confirm what
+[27:15] we know to be true down here? It does. You can see the gap up stays green, continues. So what are we
+[27:21] trying to do? Take that out as long as it doesn't reverse. That's where it's going. And since we
+[27:25] already know that into that story, here it is. So you can see from one side of the range to the
+[27:31] other and the broad information started right here, slight higher high and lower low within here,
+[27:36] slight lower low, higher high, lower low, higher high, because over time price trades in a series of
+[27:41] higher highs and lower lows. And now that you know how to draw them and gauge your magnitude,
+[27:47] let's talk about the simultaneous break. We want four separate tickers, the spy, the cues,
+[27:53] the DIA and the IWM. We want the 60 because I want you guys to see this occur more than once
+[27:59] because it can occur every single day and more up more often than not, it actually does occur
+[28:03] every day. And what you want to do is start with these on the 60s so you can understand what a
+[28:10] break is and then you can change to whatever time frame you want because every time frame
+[28:13] trades is the exact same as far as we know. So what we look for, we want to see simultaneous inside bars
+[28:21] and you want to check for those 10 minutes before every new flip or every new 60 that opens. And the
+[28:27] reason we call it the flip is because things change when the flip occurs because you can go from buying
+[28:31] to selling or selling to buying. So I'm going to call it the flip. So when the flip is about to come,
+[28:36] you want to look spy QQQQ, DIA, IWM. What are those doing on the 60 minute time frame? Well,
+[28:42] if we were looking at today's, or actually we'll go to last week just because we've been talking
+[28:46] about last week's action this whole time. So if we're looking at last week's action,
+[28:51] what could we say about spy right here at 1130? It's like, well, that's forming an equilibrium.
+[28:57] Once it has closed, it has formed that equilibrium. It's like, all right, at that point, the month,
+[29:02] week, day and 60 are all green too. All right, good to know. So when this new 60 opens, we want to know,
+[29:07] does that equilibrium break? And since we then see that equilibrium as well on the cues, we would say
+[29:12] that's a simultaneous break. Because if they're all breaking at the same time, that means the algorithms,
+[29:19] which trades 70% of that market volume, we're told trade the whole market, we need to buy to fill
+[29:26] buy orders, we need to do it now by being aggressive and taking offer. And we're going to do that until
+[29:33] the end of the week because that week is bright green. So until that week closes, you still have
+[29:36] the weekly buyers till the day closes, still have the daily buyers, and then every 60 changes, right?
+[29:41] So when this triggers inside 16 up, we can just buy that. And when QQ does it, we can buy that too.
+[29:48] And the reason you want to buy them both, or even any of them that do it. So IWM, you can see they
+[29:53] also did that here as well. The reason why I do that is because we know they're all breaking,
+[29:58] we know those are all buy right then and there. So if they don't reverse, we can just hold on and
+[30:02] say, well, they haven't reversed yet. So you'll see the two, two, one, two, two, two, two, two, so Q is
+[30:09] never reversed. And you might be asking, how do we manage the position or what do we do? Well,
+[30:16] when that 60 breaks, your stop is going to be the change of that 60 minute continuity.
+[30:22] Because as long as that 60 is green, you have a simultaneous break until that 60 closes.
+[30:27] Once the 60 closes, you want to see, does the next 60 reconfirm that by going to to the upside?
+[30:33] Because if it does, then you caught a winner because they're still buying, they bought it here and they
+[30:37] came back for more. So what we do, we throw the stop at the low or the open. Once that is triggered,
+[30:44] we just buy right there on the inside and up. Once this is closed, you can start moving your stop
+[30:49] towards price. Once this confirms, you can have your stop and profit because now we know that's
+[30:53] too up and it shouldn't come back. And you can do that on all of them. So you can buy IWM, you can buy
+[30:57] Qs, you can buy spy and you can swing that because we know all those time frames are confirming each
+[31:01] other. Then you'll see it happens again inside 60 spy inside 60 QQ, inside 60 IWM. So once those
+[31:10] have closed, we look to buy, stop at the open, look to buy, stop at the open. And if that breaks,
+[31:16] where's the magnitude? Right here, make the new high, make the new high. So no one gets up there,
+[31:22] it's done what it needed to do. You also see IWM inside and up, same stops and all. So what do we
+[31:29] do? How do we manage that? Well, goes to up, closes up there, which is good. So we can have our stops
+[31:34] moved to break even. Next candle goes to up closes. So we can put our stop at the lower that candle and
+[31:39] say, well, if it goes to up to down, that's a reversal, if it doesn't, it's not goes inside.
+[31:44] So you can bump our stops again, goes to up, bump your stops again, two down reversal, you can get
+[31:49] out. And obviously you're going to see it's like, well, that wasn't that much move. It's like, well,
+[31:53] when you get a winner, you want to hold on because winners continue to win. So you'll see the 60 break
+[31:58] from this one, that moved seven bucks on the spy, which on ES, I'm not sure 100% might be 70 points,
+[32:06] might be more than that. But you want to hold the winners because if they don't reverse, they
+[32:11] don't reverse. And since you know what it looks like, you can continue to do that. And you'll see,
+[32:16] we had it again. And this was on Monday of this week, the inside 60, you can see these bars all
+[32:23] went outside of this stuff. So if we draw the tryout from right to left, here's your try, boom, boom.
+[32:28] Once this bar is closes, you draw it from here to here. Inside 60 breaks higher. That happens on
+[32:33] the cues that happens on the spy. Where's that going up there? Very simple. And you'll see two,
+[32:39] two, two, two, two, two, two, two, reversal against get out. So it's like, well, can you make money doing
+[32:44] that? I think you can. And since it's so simple, it almost doesn't make sense to just ignore what
+[32:49] we're talking about here, because all you have to do is check 10 minutes before the flip is everything
+[32:54] inside 60. If it is, where's it breaking? Because that'll tell you what you need to do. And it'll get
+[32:59] you in when the whole market is doing the same thing, which is what we like to see,
+[33:02] because then the whole markets reconfirming each other. And there's other things we can do with
+[33:07] the strat, not just this. But I want you guys to look at this, play the simultaneous breaks,
+[33:12] see how this can work. And then you can change timeframes. You can say, I want to be a day trader.
+[33:17] It's like, all right, trade the daily breaks instead. And if we do that, we can go to the day and we can
+[33:22] see did it simultaneously reverse at the lows. It's like, well, let's go to the spy and cues and see.
+[33:28] And this is going to be needs. So you can see two to reversal spy inside day cues. So what does that
+[33:33] mean? Well, cues form an equilibrium. Or actually, no, so spy went too down, cues went inside. So what
+[33:41] does that mean? Cues was too strong to make new lows. So if you talk about an SMT divergence,
+[33:46] that's what it is. This is inside that is too down. This is stronger by definition.
+[33:50] Goes inside and up. This goes to two reversal, both at the same time, we go to the RTY
+[33:56] or the item, you'll see this one was nice and weak on the 27th, went inside day afterwards and then
+[34:06] reversed way after all those. So that one reverse way later. If we go and look at the Dow Jones,
+[34:12] notice this is Friday, the 27th same time as spy, two to reversal Dow Jones, two to reversal spy,
+[34:17] and then inside day to the upside on cues, all three of these reversed at the same time. That's
+[34:24] a simultaneous reversal on the daily basis. And remember, if it doesn't reverse, it's going up there,
+[34:29] and you'll see all of them did that. So you can use this across any time frame,
+[34:33] apply it to anything you want. And I would like to close out with saying, as far as why we trade
+[34:39] stocks, why we've been looking at stocks, the bottom of the hour, we do that because we need
+[34:44] those 60s to open at the right time. And the other reason is with stocks, you get more information.
+[34:51] So if you're just trading indexes, you can only go across these indexes and you can only trade the
+[34:55] indexes. Now, if you're trading as a stock trader, you can then separate things into sectors. So if
+[35:02] we know XLK is a really strong, which is technology, we can just trade technology. And instead of looking
+[35:08] for the simultaneous break on the indexes, we can go into tech and be like, all right, let's go into
+[35:13] two week this week. And if you did that, you'd know about Nividia, which actually didn't go to two
+[35:20] week, but you could see there's your broad information, there's your hammer day increases,
+[35:24] your likelihood of taking that out, it does boom. And then you can see how much that moves. So if
+[35:28] you're trading the indexes, this moves a lot more a lot better. This moves 50 bucks in, you know, six
+[35:34] days, eight days, whatever it is. So we like trading the stocks because you can trade the
+[35:39] outsized returns of the strongest stock within the sector instead of trading the breaks across just
+[35:44] the indexes where you have the average of the strongest and weakest stocks. So we really like
+[35:50] trading those indexes on futures, but we really would prefer trading stocks because you can trade
+[35:57] the stronger stuff. So that's why we do that. And then it also allows us to then play just sectors
+[36:03] by themselves. So like, let's say the whole market's doing nothing, stays inside month or something,
+[36:07] just hopping around, we can go into whatever sector is moving. So if you wanted to play
+[36:12] shorts, we knew this week, you could short XLE. It's like, how do we know that? Well, you're going to see
+[36:18] three, two up to down on the day that occurred on Monday, you can see Tuesday reconfirms that
+[36:23] Wednesday, they're still selling, then we have Thursday, Friday to keep going. So we can go and
+[36:27] have a short play, and we can also long the rest of the market. So we can trade all of it,
+[36:32] instead of having to worry about, Hey, this is going down, dragging the indexes down,
+[36:36] the rest of the tech is going up. So this is going to be flat because they cancel each other out.
+[36:41] We don't have to do that. And before I drag on too long, I would like to close out by saying,
+[36:46] thank you for watching. I hope this gave you something new to understand. If anything, broad
+[36:51] information, you got to know those and time from continuity, that'd be like the second closest, in
+[36:55] my opinion. And now that you know this, if you would like to trade with other stratters and learn
+[37:01] more about how we do this, you can join stat trading's discord for free. If you go to strad alerts.com
+[37:07] slash discord. And if you're interested in the premium stuff paying just to hang out with us during
+[37:13] the day, because we stream almost every day and talk about these signals as they show up,
+[37:18] you can get into that for free in the free side of the discord. So you don't have to pay. If you
+[37:22] join and play the contests that we have every week and win the contest, you get a free month of stat
+[37:28] trading, where you can come and check us out for free. So hopefully that sounds enticing. And if
+[37:34] you want to see more videos like this, where we go a little bit slower, a little bit deeper and a
+[37:38] little bit more specific, you can check out my channel where I have a strat series where I'm going
+[37:43] from the beginning to the end. And this video is kind of like a summarization of what we'll talk about
+[37:47] there. So I'd like to say is thank you for watching. And I hope you guys did get something good from this
+[37:54] video. And I will see you guys hopefully in the next video on my channel or even in the stat discord.
+[37:59] So guys, I hope you liked the video and you should have a good foundation now to trade. But in order
+[38:03] to do it, you need a broker that has low spreads and low commissions like hand code trade that can
+[38:10] highly recommend. The link is added to the description below. Just check out their website,
+[38:15] give it a try and start trading. If you like my channel, then please don't forget to subscribe
+[38:21] if you haven't already. And if you have any questions, then add these to the comments below.
+[38:26] Also join me on X where I'm sharing trading ideas and setups. Again, link in the description.
+[38:32] Thanks for watching and I'll see you in the next one here on the trading guide.

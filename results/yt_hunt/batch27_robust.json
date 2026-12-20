@@ -1,0 +1,119 @@
+{
+ "rb_as tested": {
+  "trades": 296,
+  "avgR": 0.499,
+  "t": 3.27,
+  "win": 50.3,
+  "mkts": "2/2",
+  "best_session": "",
+  "pass": true
+ },
+ "rb_regression 14": {
+  "trades": 356,
+  "avgR": 0.366,
+  "t": 2.9,
+  "win": 49.2,
+  "mkts": "2/2",
+  "best_session": "",
+  "pass": false
+ },
+ "rb_regression 30": {
+  "trades": 270,
+  "avgR": 0.667,
+  "t": 2.61,
+  "win": 46.7,
+  "mkts": "2/2",
+  "best_session": "",
+  "pass": false
+ },
+ "rb_slope look-back 5": {
+  "trades": 382,
+  "avgR": 0.367,
+  "t": 2.93,
+  "win": 48.7,
+  "mkts": "2/2",
+  "best_session": "",
+  "pass": false
+ },
+ "rb_slope look-back 15": {
+  "trades": 279,
+  "avgR": 0.53,
+  "t": 2.15,
+  "win": 46.6,
+  "mkts": "2/2",
+  "best_session": "",
+  "pass": false
+ },
+ "rb_EMA 30": {
+  "trades": 309,
+  "avgR": 0.423,
+  "t": 2.79,
+  "win": 49.5,
+  "mkts": "2/2",
+  "best_session": "",
+  "pass": false
+ },
+ "rb_EMA 100": {
+  "trades": 275,
+  "avgR": 0.526,
+  "t": 3.49,
+  "win": 50.9,
+  "mkts": "2/2",
+  "best_session": "",
+  "pass": true
+ },
+ "rb_spread x2": {
+  "trades": 296,
+  "avgR": 0.467,
+  "t": 3.06,
+  "win": 50.0,
+  "mkts": "2/2",
+  "best_session": "",
+  "pass": true
+ },
+ "rb_longs only": {
+  "trades": 192,
+  "avgR": 0.742,
+  "t": 3.62,
+  "win": 51.6,
+  "mkts": "2/2",
+  "best_session": "",
+  "pass": true
+ },
+ "rb_2 ATR stop": {
+  "trades": 398,
+  "avgR": 0.441,
+  "t": 3.96,
+  "win": 42.5,
+  "mkts": "2/2",
+  "best_session": "",
+  "pass": true
+ },
+ "rb_BTCUSD": {
+  "trades": 163,
+  "avgR": 0.629,
+  "t": 2.85,
+  "win": 50.9,
+  "mkts": "1/1",
+  "best_session": "",
+  "pass": false
+ },
+ "rb_ETHUSD": {
+  "trades": 133,
+  "avgR": 0.341,
+  "t": 1.65,
+  "win": 49.6,
+  "mkts": "1/1",
+  "best_session": "",
+  "pass": false
+ },
+ "rb_2021": {
+  "trades": 182,
+  "avgR": 0.235,
+  "t": 1.72,
+  "win": 46.7,
+  "mkts": "2/2",
+  "best_session": "",
+  "pass": false
+ }
+}

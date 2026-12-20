@@ -1,0 +1,98 @@
+{
+ "base": {
+  "trades": 584,
+  "avg_pct": 0.301,
+  "t": 3.86,
+  "cagr": 6.94,
+  "dd": -22.0,
+  "sharpe": 0.8
+ },
+ "long": {
+  "trades": 292,
+  "avg_pct": 0.297,
+  "t": 3.84,
+  "cagr": 3.52,
+  "dd": -12.7,
+  "sharpe": 0.78
+ },
+ "lf3": {
+  "trades": 292,
+  "avg_pct": 0.243,
+  "t": 3.7,
+  "cagr": 2.88,
+  "dd": -9.0,
+  "sharpe": 0.75
+ },
+ "lf5": {
+  "trades": 292,
+  "avg_pct": 0.284,
+  "t": 3.25,
+  "cagr": 3.33,
+  "dd": -13.1,
+  "sharpe": 0.66
+ },
+ "st5": {
+  "trades": 292,
+  "avg_pct": 0.196,
+  "t": 1.54,
+  "cagr": 2.11,
+  "dd": -17.4,
+  "sharpe": 0.31
+ },
+ "st9": {
+  "trades": 292,
+  "avg_pct": 0.28,
+  "t": 1.86,
+  "cagr": 2.88,
+  "dd": -22.6,
+  "sharpe": 0.36
+ },
+ "cost3": {
+  "trades": 584,
+  "avg_pct": 0.181,
+  "t": 2.32,
+  "cagr": 3.9,
+  "dd": -23.9,
+  "sharpe": 0.48
+ },
+ "IEF": {
+  "trades": 584,
+  "avg_pct": 0.097,
+  "t": 2.61,
+  "cagr": 2.23,
+  "dd": -10.9,
+  "sharpe": 0.56
+ },
+ "IEF_long": {
+  "trades": 292,
+  "avg_pct": 0.164,
+  "t": 4.24,
+  "cagr": 1.96,
+  "dd": -6.3,
+  "sharpe": 0.86
+ },
+ "SHY": {
+  "trades": 584,
+  "avg_pct": -0.029,
+  "t": -3.64,
+  "cagr": -0.69,
+  "dd": -16.2,
+  "sharpe": -0.82
+ },
+ "SHY_long": {
+  "trades": 292,
+  "avg_pct": 0.015,
+  "t": 1.89,
+  "cagr": 0.18,
+  "dd": -2.1,
+  "sharpe": 0.39
+ },
+ "y2016": {
+  "trades": 261,
+  "avg_pct": 0.295,
+  "t": 2.59,
+  "cagr": 6.55,
+  "dd": -16.4,
+  "sharpe": 0.79
+ }
+}

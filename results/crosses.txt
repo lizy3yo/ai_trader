@@ -1,0 +1,31 @@
+1849724 trades, 102 entries x 29 markets
+
+== per market x entry: BUILD t>=3 (>=60 trades, double spread > 0) -> CHECK > 0, t>=1.5 -> EXAM > 0
+   build survivors: 0; full passes: 0
+
+== per entry pooled over the 21 crosses: BUILD t>=3 -> CHECK t>=2 -> EXAM > 0
+   4h F3 keltner 20 2.5 long          build  1783 +0.023R t +0.5 | check   819 -0.071R t -1.0 | exam   856 -0.177R t -3.1
+   4h F4 trend dip rsi2<15 short      build  7402 -0.005R t -0.1 | check  3711 -0.060R t -4.9 | exam  3325 -0.065R t -5.9
+   4h F3 keltner 20 1.5 long          build  4427 -0.003R t -0.1 | check  2240 -0.113R t -2.9 | exam  2188 -0.095R t -2.8
+   4h F3 keltner 50 1.5 long          build  3556 -0.016R t -0.4 | check  1885 -0.141R t -2.8 | exam  1879 -0.133R t -3.4
+   4h F1 donchian 20 long             build  3921 -0.013R t -0.5 | check  1991 -0.094R t -2.7 | exam  1915 -0.087R t -2.5
+   4h F1 donchian 100 long            build  1217 -0.036R t -0.5 | check   592 -0.134R t -1.5 | exam   671 -0.316R t -4.7
+   D F1 donchian 50 long              build   322 -0.057R t -0.5 | check   174 -0.260R t -2.9 | exam   160 -0.056R t -0.4
+   4h F3 keltner 50 2.5 long          build  2306 -0.028R t -0.5 | check  1119 -0.108R t -1.6 | exam  1183 -0.169R t -3.2
+   D F3 keltner 20 2.5 long           build   293 -0.065R t -0.6 | check   133 -0.126R t -1.0 | exam   128 -0.419R t -4.3
+   4h F2 ema 20/100 long              build  1817 -0.039R t -0.8 | check   942 -0.146R t -2.7 | exam   972 -0.172R t -3.4
+   D F5 band revert 2.5 long          build   392 -0.045R t -0.8 | check   211 -0.046R t -0.6 | exam   176 -0.005R t -0.1
+   4h F2 ema 10/40 long               build  3991 -0.024R t -0.9 | check  2087 -0.091R t -2.6 | exam  2032 -0.079R t -2.7
+   D F6 momentum 200 long             build   773 -0.044R t -1.0 | check   410 -0.138R t -3.9 | exam   392 +0.012R t +0.2
+   4h F1 donchian 50 long             build  2013 -0.054R t -1.1 | check   977 -0.120R t -1.9 | exam  1057 -0.177R t -3.5
+   D F3 keltner 20 1.5 long           build   778 -0.066R t -1.1 | check   365 -0.139R t -2.1 | exam   420 -0.296R t -6.3
+   D F1 donchian 20 long              build   681 -0.063R t -1.1 | check   334 -0.162R t -2.7 | exam   364 -0.203R t -3.3
+   D F3 keltner 50 2.5 long           build   380 -0.115R t -1.2 | check   179 -0.173R t -1.6 | exam   195 -0.253R t -2.1
+   D F3 keltner 50 1.5 long           build   632 -0.090R t -1.3 | check   314 -0.228R t -2.9 | exam   346 -0.230R t -2.5
+   D F2 ema 50/200 long               build   161 -0.257R t -1.3 | check    80 -0.423R t -2.7 | exam    56 +0.592R t +1.6
+   4h F2 ema 50/200 long              build   859 -0.109R t -1.4 | check   424 -0.184R t -2.1 | exam   424 -0.203R t -2.2
+   1h F1 donchian 100 long            build  4850 -0.062R t -1.5 | check  2533 -0.200R t -3.7 | exam  2630 -0.235R t -5.2
+   D F5 band revert 2.0 long          build  1015 -0.054R t -1.6 | check   547 -0.045R t -1.0 | exam   469 +0.001R t +0.0
+   1h F2 ema 20/100 long              build  6878 -0.050R t -1.8 | check  3687 -0.147R t -4.0 | exam  3639 -0.190R t -5.8
+   D F1 donchian 100 long             build   220 -0.355R t -1.8 | check   101 -0.281R t -1.9 | exam    86 +0.424R t +1.5
+   D F6 momentum 100 long             build  1064 -0.065R t -1.9 | check   571 -0.149R t -4.4 | exam   552 -0.031R t -0.7

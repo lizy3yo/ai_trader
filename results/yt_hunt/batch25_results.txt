@@ -1,0 +1,14 @@
+HUNT BATCH 25 - results (plan: results/yt_hunt/batch25_PLAN.md)
+
+== 1 Breadth-scaled inverse-volatility allocation (Keller style, BestFolio)
+   as coded (12-month avg, 60-day vol, IEF)   6.5%/yr  -19% Sharpe 0.73 | SPY  11.2%/yr  -51% 0.76 -> fail
+     vs 60/40 SPY/IEF                         6.5%/yr  -19% Sharpe 0.73 | 60/40   8.4%/yr  -30% 0.89 -> fail
+   robustness
+   10-month average                           6.2%/yr  -20% Sharpe 0.68 | SPY  11.5%/yr  -51% 0.78 -> fail
+   20-day volatility                          6.3%/yr  -18% Sharpe 0.71 | SPY  11.2%/yr  -51% 0.76 -> fail
+   120-day volatility                         6.5%/yr  -20% Sharpe 0.73 | SPY  11.2%/yr  -51% 0.76 -> fail
+   TLT instead of IEF                         7.0%/yr  -33% Sharpe 0.63 | SPY  11.2%/yr  -51% 0.76 -> fail
+   half 2007-2016                             5.6%/yr  -19% Sharpe 0.62 | SPY   7.9%/yr  -51% 0.56 -> fail
+   half 2017-2026                             7.3%/yr  -19% Sharpe 0.81 | SPY  14.1%/yr  -34% 0.93 -> fail
+   -> survives 0/6 checks
+   month-by-month correlation with the batch-18 risk-parity pass: +0.52 over 222 months

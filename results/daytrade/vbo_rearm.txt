@@ -1,0 +1,14 @@
+US100Cash: all trades 2315 (19.5/month), first trades 1878, extra trades 437 (3.7/month)
+   first trade: build n 1144 avg +0.120 t +3.4 | check n 371 avg +0.145 t +2.5 | exam n 363 avg +0.104 t +1.7
+   2nd trade: build n 226 avg +0.111 t +1.4 | check n 72 avg +0.199 t +1.1 | exam n 75 avg +0.211 t +1.7
+   3rd trade: build n 38 avg -0.125 t -0.9 | check n 15 | exam n 11
+   extra (2nd+3rd): build n 264 avg +0.077 t +1.1 | check n 87 avg +0.121 t +0.8 | exam n 86 avg +0.170 t +1.4
+   all: build n 1408 avg +0.112 t +3.6 | check n 458 avg +0.140 t +2.6 | exam n 449 avg +0.117 t +2.2
+   extra trades: next-minute fill +0.105 | double spread +0.052 -> FAIL
+US500Cash: all trades 2322 (19.5/month), first trades 1869, extra trades 453 (3.8/month)
+   first trade: build n 1139 avg +0.080 t +2.3 | check n 365 avg +0.071 t +1.2 | exam n 365 avg +0.117 t +1.9
+   2nd trade: build n 229 avg -0.202 t -3.0 | check n 66 avg +0.494 t +2.2 | exam n 69 avg -0.005 t -0.0
+   3rd trade: build n 63 avg -0.057 t -0.5 | check n 11 | exam n 15
+   extra (2nd+3rd): build n 292 avg -0.171 t -2.9 | check n 77 avg +0.389 t +2.0 | exam n 84 avg +0.158 t +1.4
+   all: build n 1431 avg +0.029 t +0.9 | check n 442 avg +0.126 t +2.2 | exam n 449 avg +0.124 t +2.4
+   extra trades: next-minute fill -0.031 | double spread -0.088 -> FAIL

@@ -1,0 +1,74 @@
+Recent GOLD 1-hour pattern signals (New York time, bar start; entry = next bar's open)
+
+double top / bottom SELL: 266 signals since 2016
+   2026-10-21 23:00 close 4092.12 wrong if close beyond 4144.34 -> out 10-26 00:00 +1.41R
+   2026-11-17 19:00 close 3814.57 wrong if close beyond 3890.78 -> out 11-22 21:00 +2.54R
+   2026-11-20 14:00 close 3523.65 wrong if close beyond 3585.62 -> out 11-22 20:08 -1.00R
+triple top / bottom SELL: 100 signals since 2016
+   2026-09-01 04:00 close 4370.57 wrong if close beyond 4461.27 -> out 09-02 22:00 -0.39R
+   2026-09-22 02:00 close 4318.24 wrong if close beyond 4375.83 -> out 09-22 14:00 -0.51R
+   2026-11-17 19:00 close 3814.57 wrong if close beyond 3890.78 -> out 11-22 21:00 +2.54R
+head and shoulders SELL: 96 signals since 2016
+   2026-07-23 02:00 close 4118.39 wrong if close beyond 4140.79 -> out 07-26 19:00 +1.00R
+   2026-09-27 20:00 close 4230.73 wrong if close beyond 4300.05 -> out 09-29 16:00 +0.68R
+   2026-10-06 00:00 close 4121.42 wrong if close beyond 4151.87 -> out 10-06 05:00 -0.91R
+rectangle SELL: 82 signals since 2016
+   2026-09-01 20:00 close 4315.65 wrong if close beyond 4461.27 -> out 09-02 22:00 -0.61R
+   2026-10-19 09:00 close 4154.36 wrong if close beyond 4190.15 -> out 10-21 08:00 +0.34R
+   2026-11-17 19:00 close 3814.57 wrong if close beyond 3890.78 -> out 11-22 21:00 +2.54R
+flat-side triangle SELL: 207 signals since 2016
+   2026-10-13 13:00 close 4148.50 wrong if close beyond 4190.58 -> out 10-13 23:00 -0.41R
+   2026-10-29 13:00 close 4006.93 wrong if close beyond 4039.23 -> out 11-02 09:00 +1.74R
+   2026-11-10 04:00 close 4087.15 wrong if close beyond 4127.81 -> out 11-11 01:00 +0.58R
+symmetrical triangle SELL: 419 signals since 2016
+   2026-09-24 23:00 close 4269.85 wrong if close beyond 4288.28 -> out 09-25 04:46 -1.00R
+   2026-10-09 16:00 close 4194.60 wrong if close beyond 4196.20 -> out 10-11 20:10 -1.00R
+   2026-11-24 01:00 close 3622.99 wrong if close beyond 3678.05 -> out 11-25 18:00 +0.51R
+wedge SELL: 337 signals since 2016
+   2026-10-20 18:00 close 4120.19 wrong if close beyond 4155.20 -> out 10-21 08:00 -0.48R
+   2026-10-27 01:00 close 4008.69 wrong if close beyond 4029.63 -> out 10-27 10:00 -0.80R
+   2026-11-26 05:00 close 3555.58 wrong if close beyond 3606.83 -> out 11-26 21:00 -0.61R
+flag SELL: 147 signals since 2016
+   2026-08-18 10:00 close 4366.29 wrong if close beyond 4403.43 -> out 08-19 07:00 -0.03R
+   2026-09-14 03:00 close 4310.64 wrong if close beyond 4355.24 -> out 09-15 15:00 +0.03R
+   2026-11-25 00:00 close 3522.93 wrong if close beyond 3574.96 -> out 11-25 15:29 -1.00R
+failed breakout SELL: 1434 signals since 2016
+   2026-11-22 18:00 close 3584.21 wrong if close beyond 3587.47 -> out 11-22 20:08 -1.00R
+   2026-11-23 02:00 close 3618.04 wrong if close beyond 3636.88 -> out 11-23 08:56 -1.00R
+   2026-11-25 15:00 close 3574.07 wrong if close beyond 3587.76 -> out 11-25 18:00 -0.53R
+double top / bottom BUY: 284 signals since 2016
+   2026-10-16 03:00 close 4186.64 wrong if close beyond 4147.17 -> out 10-19 10:00 -0.73R
+   2026-11-17 10:00 close 3875.57 wrong if close beyond 3843.51 -> out 11-17 19:23 -1.02R
+   2026-11-22 20:00 close 3600.09 wrong if close beyond 3502.63 -> out 11-24 04:00 +0.15R
+triple top / bottom BUY: 121 signals since 2016
+   2026-09-07 20:00 close 4426.02 wrong if close beyond 4380.94 -> out 09-08 03:00 -0.44R
+   2026-10-05 04:00 close 4166.55 wrong if close beyond 4124.33 -> out 10-05 22:35 -1.02R
+   2026-11-26 21:00 close 3622.26 wrong if close beyond 3551.81 -> out 11-27 06:09 +0.67R
+head and shoulders BUY: 96 signals since 2016
+   2026-09-10 01:00 close 4430.89 wrong if close beyond 4389.61 -> out 09-10 06:36 -1.00R
+   2026-10-15 10:00 close 4157.61 wrong if close beyond 4131.36 -> out 10-19 10:00 -0.16R
+   2026-11-04 00:00 close 3997.48 wrong if close beyond 3917.33 -> out 11-05 11:00 +0.93R
+rectangle BUY: 95 signals since 2016
+   2026-09-07 20:00 close 4426.02 wrong if close beyond 4380.94 -> out 09-08 03:00 -0.44R
+   2026-10-08 21:00 close 4175.05 wrong if close beyond 4105.23 -> out 10-12 04:00 +0.05R
+   2026-11-22 20:00 close 3600.09 wrong if close beyond 3502.63 -> out 11-24 04:00 +0.15R
+flat-side triangle BUY: 249 signals since 2016
+   2026-11-02 08:00 close 3937.21 wrong if close beyond 3890.96 -> out 11-02 23:00 -0.23R
+   2026-11-04 00:00 close 3997.48 wrong if close beyond 3917.33 -> out 11-05 11:00 +0.93R
+   2026-11-23 08:00 close 3654.19 wrong if close beyond 3600.32 -> out 11-24 04:00 -0.56R
+symmetrical triangle BUY: 408 signals since 2016
+   2026-10-09 13:00 close 4195.20 wrong if close beyond 4168.40 -> out 10-12 04:00 -0.48R
+   2026-10-28 08:00 close 4053.14 wrong if close beyond 4027.86 -> out 10-29 01:55 -1.08R
+   2026-11-04 00:00 close 3997.48 wrong if close beyond 3917.33 -> out 11-05 11:00 +0.93R
+wedge BUY: 263 signals since 2016
+   2026-11-18 19:00 close 3753.40 wrong if close beyond 3719.54 -> out 11-18 21:57 -1.00R
+   2026-11-22 18:00 close 3584.21 wrong if close beyond 3502.63 -> out 11-24 04:00 +0.35R
+   2026-11-25 05:00 close 3531.82 wrong if close beyond 3512.35 -> out 11-25 06:58 -1.00R
+flag BUY: 162 signals since 2016
+   2026-08-21 11:00 close 4614.40 wrong if close beyond 4563.30 -> out 08-25 01:00 +0.14R
+   2026-09-09 09:00 close 4414.84 wrong if close beyond 4386.01 -> out 09-09 11:22 -1.00R
+   2026-11-23 08:00 close 3654.19 wrong if close beyond 3600.32 -> out 11-24 04:00 -0.56R
+failed breakout BUY: 1508 signals since 2016
+   2026-11-18 11:00 close 3745.30 wrong if close beyond 3734.77 -> out 11-18 14:31 -1.00R
+   2026-11-20 13:00 close 3534.89 wrong if close beyond 3502.63 -> out 11-24 04:00 +1.77R
+   2026-11-24 01:00 close 3622.99 wrong if close beyond 3613.37 -> out 11-24 10:10 -1.00R

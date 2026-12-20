@@ -1,0 +1,16 @@
+Round 70: the gold staircase step (plan: results/ROUND70_PLAN.md). Today's XM costs; 1R = entry - stop; $ = R x $33. $ moves are per 1 ounce = per 0.01 lot.
+
+   STEP-1M: fail; random copies -0.215R (beat 0%); x1.5 -0.463 / -0.430
+        BUILD: 14415 trades (9.5 a day), win 19%, avg -0.329R, $-2171/month, t -19.42, years up 0/6, worst drop $-156,444 | NO COSTS avg -0.083R | long -0.287R / short -0.375R | median run after entry $0.23, spread $0.16, stop $0.76, hold 5 min
+        CHECK: 4730 trades (9.4 a day), win 21%, avg -0.308R, $-2006/month, t -13.11, years up 0/2, worst drop $-48,206 | NO COSTS avg -0.088R | long -0.264R / short -0.356R | median run after entry $0.42, spread $0.24, stop $1.15, hold 6 min
+        EXAM: 4347 trades (9.0 a day), win 23%, avg -0.213R, $-1328/month, t -13.43, years up 0/2, worst drop $-30,585 | NO COSTS avg -0.046R | long -0.210R / short -0.217R | median run after entry $1.35, spread $0.46, stop $2.99, hold 6 min
+   STEP-5M: fail; random copies -0.111R (beat 2%); x1.5 -0.201 / -0.172
+        BUILD: 3004 trades (2.0 a day), win 24%, avg -0.150R, $-207/month, t -5.15, years up 0/6, worst drop $-15,388 | NO COSTS avg -0.041R | long -0.139R / short -0.164R | median run after entry $0.92, spread $0.16, stop $1.76, hold 35 min
+        CHECK: 995 trades (2.0 a day), win 25%, avg -0.126R, $-173/month, t -2.85, years up 0/2, worst drop $-4,697 | NO COSTS avg -0.042R | long -0.117R / short -0.138R | median run after entry $1.62, spread $0.24, stop $2.72, hold 37 min
+        EXAM: 944 trades (2.0 a day), win 27%, avg -0.114R, $-155/month, t -2.22, years up 0/2, worst drop $-4,858 | NO COSTS avg -0.055R | long -0.068R / short -0.169R | median run after entry $4.06, spread $0.46, stop $6.90, hold 35 min
+   STEP-15M: fail; random copies -0.070R (beat 27%); x1.5 -0.121 / -0.163
+        BUILD: 1041 trades (0.7 a day), win 24%, avg -0.091R, $-43/month, t -2.03, years up 2/6, worst drop $-3,709 | NO COSTS avg -0.013R | long -0.137R / short -0.033R | median run after entry $1.66, spread $0.15, stop $2.76, hold 102 min
+        CHECK: 308 trades (0.6 a day), win 22%, avg -0.144R, $-61/month, t -1.67, years up 0/2, worst drop $-1,768 | NO COSTS avg -0.099R | long -0.206R / short -0.047R | median run after entry $2.43, spread $0.23, stop $4.17, hold 105 min
+        EXAM: 299 trades (0.6 a day), win 27%, avg -0.112R, $-48/month, t -1.47, years up 1/2, worst drop $-1,947 | NO COSTS avg -0.052R | long -0.149R / short -0.063R | median run after entry $7.26, spread $0.47, stop $11.98, hold 109 min
+
+Summary: 0 of 3 pass.

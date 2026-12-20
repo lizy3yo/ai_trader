@@ -1,0 +1,31 @@
+Round 77 (gross): MAX TEST on gold - buy the pullback to catch the big move (plan: results/ROUND77_PLAN.md). 46,080 versions; 1R = entry - stop; $ = R x $33. Grid time 598s.
+
+A. Versions with a positive average, per bar size (2017-22 / 2023-24 / 2025-26), and how many have t >= 2 in 2017-22:
+      1m:  1886 /  3278 /  3427 of 5760; t >= 2 in 2017-22: 79
+      3m:  2196 /  3232 /  2803 of 5760; t >= 2 in 2017-22: 56
+      5m:  2675 /  3180 /  2725 of 5760; t >= 2 in 2017-22: 150
+     15m:  3694 /  2384 /  3819 of 5760; t >= 2 in 2017-22: 290
+     30m:  3168 /  2490 /  3989 of 5760; t >= 2 in 2017-22: 183
+     60m:  2664 /  2697 /  3832 of 5760; t >= 2 in 2017-22: 20
+    120m:  2922 /  2591 /  3538 of 5760; t >= 2 in 2017-22: 7
+    240m:  3136 /  2856 /  3149 of 5760; t >= 2 in 2017-22: 9
+   all : 22341 / 22708 / 27282 of 46080
+   LONG : 11478 / 14714 / 13159 of 23040
+   SHORT: 10863 /  7994 / 14123 of 23040
+   Top 15 by 2017-22 t (>= 100 trades; 2017-22 numbers only):
+      30m wave 3 ATR pullback 24-50% turn 2 LONG RIBBON ACTIVE exit=MM              :   102 trades, avg +0.786R, $+37/month, t 4.27, years up 6/6
+      5m wave 3 ATR pullback 38-62% turn 2 SHORT NONE ALL exit=R2                   :  3603 trades, avg +0.082R, $+135/month, t 3.62, years up 6/6
+      30m wave 4 ATR pullback 24-50% turn 2 LONG RIBBON ACTIVE exit=MM              :   101 trades, avg +0.696R, $+32/month, t 3.53, years up 6/6
+      30m wave 4 ATR pullback 24-79% turn 1 LONG RIBBON ACTIVE exit=MM              :   257 trades, avg +0.389R, $+46/month, t 3.41, years up 6/6
+      5m wave 2 ATR pullback 38-62% turn 5 SHORT HTF ACTIVE exit=R2                 :   305 trades, avg +0.268R, $+37/month, t 3.35, years up 6/6
+      30m wave 2 ATR pullback 24-79% turn 2 LONG RIBBON ACTIVE exit=MM              :   199 trades, avg +0.380R, $+35/month, t 3.34, years up 6/6
+      15m wave 4 ATR pullback 24-50% turn 5 LONG HTF ACTIVE exit=MM                 :   103 trades, avg +0.660R, $+31/month, t 3.34, years up 6/6
+      30m wave 3 ATR pullback 24-79% turn 2 LONG RIBBON ACTIVE exit=MM              :   190 trades, avg +0.406R, $+35/month, t 3.31, years up 6/6
+      5m wave 3 ATR pullback 38-62% turn 5 SHORT NONE ALL exit=R2                   :  2059 trades, avg +0.111R, $+105/month, t 3.29, years up 6/6
+      30m wave 3 ATR pullback 24-50% turn 2 LONG HTF ACTIVE exit=MM                 :   102 trades, avg +0.598R, $+28/month, t 3.28, years up 5/6
+      5m wave 4 ATR pullback 38-62% turn 5 SHORT NONE ALL exit=R2                   :  2049 trades, avg +0.105R, $+99/month, t 3.25, years up 6/6
+      5m wave 4 ATR pullback 38-62% turn 1 SHORT HTF ACTIVE exit=R2                 :   662 trades, avg +0.193R, $+59/month, t 3.24, years up 6/6
+      30m wave 4 ATR pullback 24-79% turn 1 LONG RIBBON ACTIVE exit=SWING           :   228 trades, avg +0.694R, $+73/month, t 3.23, years up 5/6
+      1m wave 3 ATR pullback 24-79% turn 1 SHORT HTF ACTIVE exit=SWING              :  6025 trades, avg +0.098R, $+270/month, t 3.22, years up 5/6
+      5m wave 3 ATR pullback 38-62% turn 5 SHORT HTF ALL exit=R2                    :   744 trades, avg +0.186R, $+63/month, t 3.20, years up 6/6
+   Qualify (>= 100 trades, >= +0.10R, t >= 4.0, >= 4 of 6 years up): 1

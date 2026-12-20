@@ -1,0 +1,42 @@
+== EURUSD: 8 rules with past t > 2; best: SHORT 240min when dpdl bin 5/5 & z20 bin 2/5 (past per-trade t 3.4)
+   best rule   PAST 2017-24: n   321 (  3.4/mo) avg +0.027R t  +0.3 months up  54% | UNSEEN 2025-26: n    83 (  3.6/mo) avg -0.046R t  -0.3 months up  43%
+   top 5 rules PAST 2017-24: n  1055 ( 11.1/mo) avg +0.061R t  +1.0 months up  53% | UNSEEN 2025-26: n   218 (  9.5/mo) avg -0.195R t  -1.5 months up  35%
+== GBPUSD: 5 rules with past t > 2; best: SHORT 240min when dpdh bin 1/5 & dpdl bin 4/5 (past per-trade t 2.8)
+   best rule   PAST 2017-24: n   256 (  2.8/mo) avg -0.011R t  -0.1 months up  51% | UNSEEN 2025-26: n    57 (  2.6/mo) avg -0.282R t  -1.1 months up  32%
+   top 5 rules PAST 2017-24: n  1242 ( 12.9/mo) avg +0.049R t  +1.0 months up  54% | UNSEEN 2025-26: n   356 ( 15.5/mo) avg -0.222R t  -2.4 months up  30%
+== USDJPY: 33 rules with past t > 2; best: LONG 240min when dpdh bin 5/5 & spr bin 3/5 (past per-trade t 4.5)
+   best rule   PAST 2017-24: n   402 (  4.7/mo) avg +0.122R t  +1.9 months up  55% | UNSEEN 2025-26: n   116 (  5.3/mo) avg -0.074R t  -0.6 months up  45%
+   top 5 rules PAST 2017-24: n  1713 ( 17.8/mo) avg +0.098R t  +2.4 months up  64% | UNSEEN 2025-26: n   467 ( 20.3/mo) avg -0.042R t  -0.6 months up  52%
+== USDCHF: 4 rules with past t > 2; best: SHORT 240min when rsi14 bin 5/5 & volr bin 1/5 (past per-trade t 2.7)
+   best rule   PAST 2017-24: n   308 (  3.4/mo) avg +0.104R t  +1.9 months up  60% | UNSEEN 2025-26: n    68 (  3.1/mo) avg -0.041R t  -0.3 months up  45%
+   top 5 rules PAST 2017-24: n  1190 ( 12.4/mo) avg +0.067R t  +1.7 months up  53% | UNSEEN 2025-26: n   233 ( 10.1/mo) avg -0.029R t  -0.3 months up  43%
+== USDCAD: 12 rules with past t > 2; best: LONG 240min when atrr bin 1/5 & spr bin 3/5 (past per-trade t 3.1)
+   best rule   PAST 2017-24: n   349 (  6.2/mo) avg +0.130R t  +1.4 months up  54% | UNSEEN 2025-26: n 18
+   top 5 rules PAST 2017-24: n  2549 ( 26.6/mo) avg +0.044R t  +1.4 months up  59% | UNSEEN 2025-26: n   293 ( 12.7/mo) avg -0.148R t  -1.6 months up  30%
+== AUDUSD: 2 rules with past t > 2; best: SHORT 240min when dpdh bin 2/5 & dpdl bin 5/5 (past per-trade t 4.4)
+   best rule   PAST 2017-24: n   114 (  2.1/mo) avg +0.073R t  +0.6 months up  49% | UNSEEN 2025-26: n    31 (  1.9/mo) avg -0.094R t  -0.3 months up  44%
+   top 5 rules PAST 2017-24: n   440 (  5.4/mo) avg +0.038R t  +0.6 months up  54% | UNSEEN 2025-26: n    43 (  2.7/mo) avg +0.099R t  +0.4 months up  44%
+NZDUSD: no rule
+== GOLD: 19 rules with past t > 2; best: SHORT 240min when r16 bin 5/5 & r48 bin 1/5 (past per-trade t 3.8)
+   best rule   PAST 2017-24: n   167 (  2.2/mo) avg -0.163R t  -1.4 months up  39% | UNSEEN 2025-26: n    39 (  2.3/mo) avg -0.302R t  -1.2 months up  35%
+   top 5 rules PAST 2017-24: n  1290 ( 13.4/mo) avg +0.024R t  +0.6 months up  55% | UNSEEN 2025-26: n   509 ( 22.1/mo) avg -0.027R t  -0.5 months up  43%
+== BTCUSD: 1 rules with past t > 2; best: SHORT 240min when atrr bin 1/5 & spr bin 1/5 (past per-trade t 2.4)
+   best rule   PAST 2017-24: n   106 (  5.6/mo) avg -0.049R t  -0.4 months up  53% | UNSEEN 2025-26: n   200 ( 10.0/mo) avg +0.111R t  +0.9 months up  50%
+   top 5 rules PAST 2017-24: n   106 (  5.6/mo) avg -0.049R t  -0.4 months up  53% | UNSEEN 2025-26: n   200 ( 10.0/mo) avg +0.111R t  +0.9 months up  50%
+== ETHUSD: 1 rules with past t > 2; best: LONG 240min when dpdl bin 4/5 & spr bin 1/5 (past per-trade t 2.4)
+   best rule   PAST 2017-24: n   424 (  9.9/mo) avg +0.095R t  +1.6 months up  49% | UNSEEN 2025-26: n    81 (  5.1/mo) avg -0.181R t  -1.4 months up  25%
+   top 5 rules PAST 2017-24: n   424 (  9.9/mo) avg +0.095R t  +1.6 months up  49% | UNSEEN 2025-26: n    81 (  5.1/mo) avg -0.181R t  -1.4 months up  25%
+== US500Cash: 178 rules with past t > 2; best: LONG 240min when spr bin 2/5 & dow bin 1/5 (past per-trade t 5.2)
+   best rule   PAST 2017-24: n   269 (  4.0/mo) avg +0.114R t  +1.1 months up  49% | UNSEEN 2025-26: n   120 (  5.2/mo) avg +0.204R t  +1.2 months up  65%
+   top 5 rules PAST 2017-24: n  2079 ( 21.7/mo) avg +0.157R t  +3.3 months up  66% | UNSEEN 2025-26: n   563 ( 24.5/mo) avg +0.252R t  +2.3 months up  78%
+== US100Cash: 305 rules with past t > 2; best: LONG 240min when dpdh bin 5/5 & hour bin 4/5 (past per-trade t 6.2)
+   best rule   PAST 2017-24: n   671 (  7.0/mo) avg +0.162R t  +2.9 months up  65% | UNSEEN 2025-26: n   169 (  7.3/mo) avg -0.041R t  -0.4 months up  35%
+   top 5 rules PAST 2017-24: n  2855 ( 29.7/mo) avg +0.139R t  +3.7 months up  68% | UNSEEN 2025-26: n   624 ( 27.1/mo) avg +0.002R t  +0.0 months up  39%
+== US30Cash: 450 rules with past t > 2; best: LONG 240min when atrr bin 1/5 & hour bin 3/5 (past per-trade t 5.4)
+   best rule   PAST 2017-24: n   462 (  5.0/mo) avg +0.289R t  +2.8 months up  59% | UNSEEN 2025-26: n   140 (  6.4/mo) avg -0.133R t  -0.6 months up  36%
+   top 5 rules PAST 2017-24: n  2341 ( 24.4/mo) avg +0.139R t  +3.0 months up  66% | UNSEEN 2025-26: n   671 ( 29.2/mo) avg +0.039R t  +0.4 months up  52%
+== GER40Cash: 1,035 rules with past t > 2; best: LONG 240min when dpdl bin 5/5 & dpos bin 5/5 (past per-trade t 6.1)
+   best rule   PAST 2017-24: n   877 (  9.1/mo) avg +0.225R t  +4.5 months up  62% | UNSEEN 2025-26: n   232 ( 10.1/mo) avg +0.134R t  +1.4 months up  74%
+   top 5 rules PAST 2017-24: n  4653 ( 48.5/mo) avg +0.145R t  +4.2 months up  68% | UNSEEN 2025-26: n  1182 ( 51.4/mo) avg +0.110R t  +1.6 months up  52%
+ALL MARKETS top-5 PAST 2017-24: n 21937 (228.5/mo) avg +0.104R t  +6.7 months up  80% | $500 at $10 a trade: average $+239/month, worst $-957, best $+1121
+ALL MARKETS top-5 UNSEEN 2025-26: n  5440 (236.5/mo) avg +0.019R t  +0.6 months up  57% | $500 at $10 a trade: average $+46/month, worst $-487, best $+634

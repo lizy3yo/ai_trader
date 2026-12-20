@@ -1,0 +1,53 @@
+HUNT BATCH 10 - results (plan: results/yt_hunt/batch10_PLAN.md)
+
+== 1 Larry Williams volatility breakout: open +- 0.5 x yesterday's range, stop = other level, out by 16:00 (TestedNQ)
+   US100Cash M5 k 0.5: 268 trades, win 54%, avg +0.057R, t +1.4, markets + 1/1, halves +0.062/+0.053, coin -0.012 | best session Overlap 08-12 (+0.065) -> fail
+   US100Cash M15 k 0.5: 795 trades, win 54%, avg +0.063R, t +2.7, markets + 1/1, halves +0.074/+0.053, coin -0.011 | best session Overlap 08-12 (+0.071) -> fail
+   US500Cash M5 k 0.5: 270 trades, win 47%, avg +0.002R, t +0.1, markets + 1/1, halves +0.021/-0.017, coin -0.005 | best session Overlap 08-12 (+0.017) -> fail
+   US500Cash M15 k 0.5: 799 trades, win 51%, avg +0.043R, t +1.8, markets + 1/1, halves +0.072/+0.013, coin -0.005 | best session Overlap 08-12 (+0.072) -> fail
+   11 markets M15 k 0.5: 8835 trades, win 44%, avg -0.044R, t -5.9, markets + 3/11, halves -0.039/-0.050, coin -0.071 | best session NY pm 12-17 (-0.031) -> fail
+   US100 M15 k 0.4: 900 trades, win 55%, avg +0.070R, t +2.7, markets + 1/1, halves +0.068/+0.071, coin -0.013 | best session Overlap 08-12 (+0.078) -> fail
+   US100 M15 k 0.6: 688 trades, win 53%, avg +0.058R, t +2.6, markets + 1/1, halves +0.063/+0.053, coin -0.006 | best session Overlap 08-12 (+0.070) -> fail
+   US100 M15 k 0.7: 589 trades, win 52%, avg +0.045R, t +2.2, markets + 1/1, halves +0.044/+0.045, coin -0.007 | best session Overlap 08-12 (+0.048) -> fail
+   US100 M15 spread x2: 798 trades, win 54%, avg +0.050R, t +2.1, markets + 1/1, halves +0.058/+0.042, coin -0.023 | best session Overlap 08-12 (+0.055) -> fail
+   US100 M15 longs only: 460 trades, win 56%, avg +0.049R, t +1.7, markets + 1/1, halves +0.079/+0.018, coin -0.009 | best session Overlap 08-12 (+0.052) -> fail
+   US100 M15 shorts only: 428 trades, win 52%, avg +0.085R, t +2.3, markets + 1/1, halves +0.077/+0.093, coin +0.002 | best session Overlap 08-12 (+0.103) -> fail
+      US100 M15 by year: 2022 +11.2R (74), 2023 +9.2R (186), 2024 +11.7R (182), 2025 +8.6R (191), 2026 +9.6R (162)
+
+== 2 Keltner (EMA20 +- 2 ATR10) close breakout, 2 ATR trailing stop, daily (BacktestedHub)
+   11 markets D1 longs (R per initial 2 ATR): 853 trades, win 39%, avg +0.129R, t +2.4, markets + 5/11, halves +0.195/+0.063, coin -0.083 -> fail
+   11 markets D1 long + short: 1604 trades, win 35%, avg +0.016R, t +0.5, markets + 3/11, halves +0.100/-0.068, coin -0.072 -> fail
+
+== 3 Inside bar with a big-wick inside candle, stop orders at its high/low, H1 replay (Profectus AI)
+   11 markets daily, target 1R: 3456 trades, win 48%, avg -0.055R, t -3.2, markets + 4/11, halves -0.042/-0.067, coin -0.079 -> fail
+   11 markets daily, target 5R: 2425 trades, win 16%, avg -0.120R, t -2.7, markets + 2/11, halves -0.214/-0.026, coin -0.107 -> fail
+
+== 4 Heikin Ashi first green + MFI < 20 above EMA200, 5 ATR stop, 0.25R target (Trader's Landing)
+   EURUSD H4 (video): 34 trades, win 68%, avg -0.162R, t -1.6, markets + 0/1, halves -0.052/-0.272, coin -0.043 | best session NY pm 12-17 (+0.211) -> fail
+   11 markets H4: 374 trades, win 78%, avg -0.040R, t -1.5, markets + 5/11, halves -0.029/-0.051, coin -0.032 | best session London 03-08 (+0.034) -> fail
+
+== 5 RSI crosses 70 / 30 + ADX > 25 + EMA200, stop at EMA21, 1.5R (TRADING RUSH)
+   11 markets H1: 10554 trades, win 38%, avg -0.079R, t -6.7, markets + 1/11, halves -0.087/-0.071, coin -0.089 | best session Rollover 17-19 (-0.017) -> fail
+   11 markets M15: 10242 trades, win 34%, avg -0.168R, t -14.3, markets + 0/11, halves -0.178/-0.157, coin -0.134 | best session Asia 19-03 (-0.145) -> fail
+
+== 6 Parabolic SAR flip + Alligator aligned + SMA200, stop at SAR, 1.5R (TRADING RUSH)
+   GOLD M30 (video): 1157 trades, win 39%, avg -0.027R, t -0.7, markets + 0/1, halves -0.049/-0.004, coin -0.050 | best session NY pm 12-17 (+0.156) -> fail
+   11 markets M30: 12521 trades, win 34%, avg -0.156R, t -14.7, markets + 0/11, halves -0.162/-0.150, coin -0.148 | best session London 03-08 (-0.115) -> fail
+
+== 7 Bullish engulfing above SMA200: buy next open, sell next close (TRADING RUSH)
+   11 markets D1 (ATR units): 2872 trades, win 49%, avg -0.020R, t -1.6, markets + 3/11, halves -0.017/-0.022, coin -0.038 -> fail
+   SPY: 211 signals, next-day open->close avg -0.121% (after 0.1% cost), up 44%, t -2.5 | all days +0.006%
+   QQQ: 161 signals, next-day open->close avg -0.059% (after 0.1% cost), up 47%, t -0.8 | all days -0.002%
+
+== 8 Stochastic 55 oversold/overbought cross at a 50-bar low/high, stop 10-bar extreme +- 2 ATR, 1.5R (Asia Forex Mentor)
+   7 FX D1 at level: 509 trades, win 39%, avg -0.109R, t -2.0, markets + 1/7, halves -0.098/-0.119, coin -0.104 -> fail
+   11 markets D1 at level: 726 trades, win 38%, avg -0.119R, t -2.6, markets + 1/11, halves -0.162/-0.076, coin -0.106 -> fail
+   11 markets D1 no level filter: 1466 trades, win 37%, avg -0.130R, t -4.1, markets + 1/11, halves -0.130/-0.131, coin -0.096 -> fail
+   7 FX H4 at level: 3655 trades, win 38%, avg -0.090R, t -4.5, markets + 0/7, halves -0.071/-0.110, coin -0.071 | best session NY pm 12-17 (+0.015) -> fail
+   11 markets H4 at level: 4522 trades, win 38%, avg -0.097R, t -5.4, markets + 0/11, halves -0.085/-0.108, coin -0.066 | best session NY pm 12-17 (-0.014) -> fail
+   11 markets H4 no level filter: 8110 trades, win 38%, avg -0.092R, t -6.8, markets + 0/11, halves -0.090/-0.093, coin -0.071 | best session NY pm 12-17 (-0.020) -> fail
+
+== 9 Alligator: candle clear of all three lines + engulfing, stop beyond the lines, 1R (Forex Trading Lions)
+   EURUSD M5 (video): 1468 trades, win 33%, avg -0.353R, t -14.3, markets + 0/1, halves -0.322/-0.384, coin -0.302 | best session London 03-08 (-0.230) -> fail
+   EURUSD M1 (video): 1325 trades, win 18%, avg -0.652R, t -28.1, markets + 0/1, halves -0.767/-0.538, coin -0.626 | best session London 03-08 (-0.536) -> fail
+   11 markets M5: 16209 trades, win 36%, avg -0.301R, t -39.4, markets + 0/11, halves -0.298/-0.304, coin -0.276 | best session Overlap 08-12 (-0.217) -> fail

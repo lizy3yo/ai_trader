@@ -1,0 +1,22 @@
+# Hunt batch 28 plan (2026-11-27), written before testing - re-tests after the full-model transcript check
+
+All 23 tested videos of batches 18-27 were re-transcribed with Whisper medium.en and the coded rules compared with what the
+speaker says (`results/yt_hunt/screen/rulecheck_a/b/c.json`). Six coded rules differ in a way that could change the result.
+Each is re-tested here with the speaker's rule; same costs, same pass bar (B1.summarize, or the stock-portfolio line).
+
+| # | Video (id, old batch) | What was wrong | Rule as re-coded | Data |
+|---|---|---|---|---|
+| 1 | 90% win scalping (VNQbHIa5KE8, b18) | trend EMAs were taken on the execution bars; he takes them from a separate 15-minute chart and trades on Heikin Ashi candles | same opening-range fade, but EMA 20/50/100/200 come from completed M15 bars (forward-filled onto M5). A: VIX Fix, pink bar and trigger close on normal candles. B: the same on Heikin Ashi candles (fills still at real prices) | US100, US500 M5 2025-06+ |
+| 2 | Yen SMA60 turn (laNeMMUs5Uo, b19) | stop / target were fixed 2.3% / 1.15%; he uses fixed $2,000 / $1,000 on the e-mini yen (6.25M yen) = 0.00032 / 0.00016 in USD per yen | stop and target at those fixed yen-price distances (about 3.6% / 1.8% at USDJPY 113, 4.8% / 2.4% at 150); entry and close-above-prior-high exit unchanged | USDJPY D1 inverted (video's market); 11 markets with the same percentages at entry for reference |
+| 3 | ZigZag channel (nOnMtJr87WY, b20) | the code traded the channel's slope - the video says that version "went to zero"; the signal is the channel turning inside out | regression lines through the last 8 zigzag peaks and last 8 troughs, valued at the current bar. Inside out = the peak line drops below the trough line (or comes back above). On a flip, go in the direction of the average slope of the two lines; hold until the opposite signal; 72-hour chase filter (skip if price already moved more than half a step that way). Steps 1x and 0.5x as before | 7 FX majors + 11 markets H1 |
+| 4 | Minervini (WJS0YjrdJac, b21) | the pattern was a loose range proxy (about 14,500 trades vs his 29 in 9 years) | trend template as before, plus a volatility contraction pattern: 5% zigzag on closes inside the last 60 days, at least 2 pullbacks, each smaller than the one before, base at least 15 days, last pullback under 10%; buy the next open after a close above the base's highest high on volume above 1.5x its 50-day average. Stop the last pullback low (max 8%), exits tested apart: 2R target, 3R target, close under the 50-day average. A: all current members (as b21). B: a trade only counts once the stock had joined the index ("Date added" in data/sp500_members.csv) - the closest we get to the video's dated membership table (removed stocks are still missing) | S&P 500 stocks 1996-2026 + yfinance volume (download approved for the hunt) |
+| 5 | 15-minute candle fade (qDtlJZE3Bvo, b22) | stop was 2x the target distance; "1 to 2 risk to reward" and his average win $201 vs loss $102 mean the stop is HALF the target distance | same entry and 38.2% target; stop at 0.5 x the target distance (19.1% of the candle) | US100, US500 M15 2022-26 |
+| 6 | The Strat (RNP18fVDZ54, b27) | traded each market alone on bars that open on the hour, 20-bar target | 60-minute bars opening at :30 (cash session). Signal only when SPY, QQQ, DIA and IWM proxies (US500, US100, US30, US2000) ALL print an inside bar on the same hour. Trade US500 and US100 each when its own hour/day/week/month continuity agrees: buy stop at the inside bar's high (sell stop at its low) valid for the next bar; first stop the other side of the inside bar; target the "magnitude" = the high (low) of the bar before the inside bar; the stop then trails to the open of each new 60-minute bar (continuity change); out at 15:55 | M15 2022-08+ built into :30 hourly bars |
+
+Decided now: a re-test that passes goes through the usual robustness and overlap checks before it can count. A fail
+confirms the old verdict. Results replace the old verdict in the tracker only if they change it.
+
+## Amendment after the first run of #3 (before running it)
+The inside-out signal fired only 20-73 times in 12 years at steps 1x / 0.5x, while the video shows ~26,700 trades on 18 pairs
+(about 2.5-day holds); his step is per pair and not stated. Added: steps 0.25x, 0.15x and 0.1x; the one whose average hold is
+closest to 2.5 days (60 H1 bars) on the 7 FX majors is the faithful version - picked by hold time only, never by profit.

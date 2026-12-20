@@ -1,0 +1,74 @@
+Round 36: small stop, big target at last week's / last month's high and low (plan: results/ROUND36_PLAN.md; round 28 engine). Today's XM costs; $ = R x $33.
+
+0. Today's spread as a share of a stop one-tenth of a day's range (2025-26 medians)
+   GOLD    spread 0.4695  daily range (ATR) 85.742  -> spread = 5% of a 1/10-ATR stop
+   BTCUSD  spread 60  daily range (ATR) 2678.5  -> spread = 22% of a 1/10-ATR stop
+   ETHUSD  spread 5.5  daily range (ATR) 123.59  -> spread = 45% of a 1/10-ATR stop
+   EURUSD  spread 0.00019  daily range (ATR) 0.0072507  -> spread = 26% of a 1/10-ATR stop
+   GBPUSD  spread 0.00022085  daily range (ATR) 0.0085114  -> spread = 26% of a 1/10-ATR stop
+   USDJPY  spread 0.022  daily range (ATR) 1.2126  -> spread = 18% of a 1/10-ATR stop
+   USDCHF  spread 0.00024428  daily range (ATR) 0.0057557  -> spread = 42% of a 1/10-ATR stop
+   USDCAD  spread 0.00028443  daily range (ATR) 0.0061307  -> spread = 46% of a 1/10-ATR stop
+   AUDUSD  spread 0.00022891  daily range (ATR) 0.0053857  -> spread = 43% of a 1/10-ATR stop
+   NZDUSD  spread 0.00028138  daily range (ATR) 0.005055  -> spread = 56% of a 1/10-ATR stop
+
+1. Every candidate (2 entries x 4 exits x 3 groups = 24), 2017-22 BUILD, sorted by average R
+   group  entry exit   | trades win%  avg-win  avg R   $/mo   t    yrs  mkts+ random(beat) | old-spread avg | 2023-24 avg  t   | x1.5 spread 17-22 / 23-24 | gate
+   CRYPTO M1    30R    |    189  13.2%  +18.3   +1.470 +127.3  2.53 5/6  2/2  +1.166(74%) |  +1.408 |  +0.488  0.94 |  +1.617 /  +0.615 | fail
+   CRYPTO W1    30R    |    430  12.8%  +18.2   +1.359 +267.8  3.99 6/6  2/2  +0.965(90%) |  +0.945 |  +0.371  0.74 |  +1.276 /  +0.286 | fail
+   CRYPTO M1    20R    |    189  14.3%  +15.8   +1.318 +114.2  2.75 5/6  2/2  +0.873(84%) |  +1.281 |  +0.450  0.93 |  +1.292 /  +0.509 | fail
+   CRYPTO W1    20R    |    430  13.0%  +16.0   +1.114 +219.6  3.94 6/6  2/2  +0.752(96%) |  +0.732 |  +0.292  0.71 |  +1.152 /  +0.148 | pass 1
+   CRYPTO W1    runner |    430  22.3%   +6.9   +0.693 +136.5  3.60 5/6  2/2  +0.532(79%) |  +0.588 |  +0.405  1.29 |  +0.724 /  +0.415 | fail
+   CRYPTO M1    runner |    189  24.3%   +5.9   +0.618  +53.5  2.02 5/6  2/2  +0.493(68%) |  +0.876 |  +0.319  0.73 |  +0.671 /  +0.363 | fail
+   CRYPTO W1    10R    |    430  15.6%   +9.8   +0.611 +120.4  3.37 5/6  2/2  +0.349(94%) |  +0.532 |  -0.069 -0.25 |  +0.607 /  -0.063 | fail
+   CRYPTO M1    10R    |    189  15.9%   +9.5   +0.599  +51.9  1.96 5/6  2/2  +0.429(71%) |  +0.806 |  -0.093 -0.30 |  +0.542 /  +0.051 | fail
+   GOLD   M1    10R    |    126  15.9%   +9.0   +0.547  +31.6  1.81 4/6  1/1  +0.227(86%) |  +0.482 |  -0.524 -1.15 |  +0.545 /  -0.505 | fail
+   GOLD   M1    runner |    126  22.2%   +5.8   +0.494  +28.5  1.64 4/6  1/1  +0.283(74%) |  +0.343 |  +0.234  0.31 |  +0.393 /  +0.218 | fail
+   GOLD   M1    30R    |    126  11.1%  +11.9   +0.379  +21.9  0.87 4/6  1/1  +0.399(47%) |  +0.352 |  -0.344 -0.43 |  +0.349 /  -0.333 | fail
+   GOLD   M1    20R    |    126  11.1%  +11.9   +0.375  +21.6  0.93 4/6  1/1  +0.365(51%) |  +0.516 |  -0.025 -0.03 |  +0.356 /  +0.007 | fail
+   GOLD   W1    runner |    267  20.6%   +5.3   +0.266  +32.5  1.20 4/6  1/1  +0.111(81%) |  +0.121 |  +0.671  1.50 |  +0.194 /  +0.710 | fail
+   GOLD   W1    10R    |    267  12.4%   +9.2   +0.205  +25.1  1.04 4/6  1/1  +0.052(76%) |  +0.136 |  +0.708  1.90 |  +0.161 /  +0.564 | fail
+   GOLD   W1    30R    |    267   9.0%  +11.9   +0.086  +10.6  0.31 4/6  1/1  +0.246(30%) |  +0.040 |  +0.459  0.83 |  +0.065 /  +0.436 | fail
+   GOLD   W1    20R    |    267   9.4%  +11.0   +0.060   +7.3  0.24 4/6  1/1  +0.242(25%) |  +0.013 |  +0.818  1.55 |  +0.035 /  +0.811 | fail
+   FX     M1    20R    |   1083   8.5%  +11.9   +0.047  +23.2  0.27 3/6  5/7  +0.083(36%) |  +0.047 |  -0.356 -1.84 |  -0.032 /  -0.412 | fail
+   FX     W1    20R    |   1873   8.9%  +11.1   +0.027  +22.9  0.20 4/6  4/7  -0.098(92%) |  +0.027 |  -0.048 -0.28 |  -0.022 /  -0.097 | fail
+   FX     M1    30R    |   1083   8.1%  +11.9   -0.002   -1.1 -0.01 3/6  3/7  +0.079(26%) |  -0.002 |  -0.329 -1.67 |  -0.072 /  -0.385 | fail
+   FX     M1    runner |   1083  15.6%   +5.4   -0.029  -14.3 -0.24 3/6  2/7  -0.000(40%) |  -0.029 |  -0.160 -0.89 |  -0.111 /  -0.232 | fail
+   FX     W1    10R    |   1873  10.1%   +9.0   -0.034  -29.1 -0.34 3/6  4/7  -0.105(85%) |  -0.034 |  +0.035  0.25 |  -0.073 /  +0.002 | fail
+   FX     W1    runner |   1873  16.0%   +5.2   -0.044  -38.0 -0.46 2/6  3/7  -0.111(87%) |  -0.045 |  -0.099 -0.80 |  -0.081 /  -0.138 | fail
+   FX     M1    10R    |   1083   9.9%   +9.1   -0.045  -22.3 -0.39 2/6  3/7  +0.040(12%) |  -0.045 |  -0.123 -0.65 |  -0.102 /  -0.172 | fail
+   FX     W1    30R    |   1873   8.5%  +10.7   -0.046  -39.6 -0.36 2/6  5/7  -0.120(80%) |  -0.046 |  -0.024 -0.13 |  -0.087 /  -0.076 | fail
+
+2. Reference only (cannot pass): 3R and 5R targets, 2017-22 average R / 2023-24 average R
+   FX     W1: 3R -0.085 / -0.080 (win 24%)  5R -0.074 / -0.052 (win 16%)
+   FX     M1: 3R -0.049 / -0.112 (win 25%)  5R -0.081 / -0.103 (win 16%)
+   GOLD   W1: 3R +0.146 / +0.388 (win 30%)  5R +0.184 / +0.314 (win 21%)
+   GOLD   M1: 3R +0.209 / -0.034 (win 31%)  5R +0.380 / -0.305 (win 24%)
+   CRYPTO W1: 3R +0.174 / -0.025 (win 30%)  5R +0.289 / +0.125 (win 23%)
+   CRYPTO M1: 3R +0.385 / +0.126 (win 35%)  5R +0.399 / -0.149 (win 24%)
+
+3. Pain check, 2017-22 (eligible exits): longest losing streak and worst drop at $33 a trade
+   CRYPTO M1 30R   : 189 trades, win 13.2%, reached 10R+ 9.5%, longest losing streak 29 ($957), worst drop $-1,106
+   CRYPTO W1 30R   : 430 trades, win 12.8%, reached 10R+ 10.5%, longest losing streak 24 ($792), worst drop $-1,258
+   CRYPTO M1 20R   : 189 trades, win 14.3%, reached 10R+ 11.1%, longest losing streak 27 ($891), worst drop $-1,030
+   CRYPTO W1 20R   : 430 trades, win 13.0%, reached 10R+ 11.2%, longest losing streak 24 ($792), worst drop $-1,258
+   CRYPTO W1 runner: 430 trades, win 22.3%, reached 10R+ 7.0%, longest losing streak 23 ($759), worst drop $-1,614
+   CRYPTO M1 runner: 189 trades, win 24.3%, reached 10R+ 6.3%, longest losing streak 13 ($429), worst drop $-740
+   CRYPTO W1 10R   : 430 trades, win 15.6%, reached 10R+ 14.2%, longest losing streak 24 ($792), worst drop $-1,196
+   CRYPTO M1 10R   : 189 trades, win 15.9%, reached 10R+ 14.8%, longest losing streak 24 ($792), worst drop $-926
+   GOLD   M1 10R   : 126 trades, win 15.9%, reached 10R+ 8.7%, longest losing streak 19 ($627), worst drop $-666
+   GOLD   M1 runner: 126 trades, win 22.2%, reached 10R+ 5.6%, longest losing streak 16 ($528), worst drop $-569
+   GOLD   M1 30R   : 126 trades, win 11.1%, reached 10R+ 6.3%, longest losing streak 28 ($924), worst drop $-987
+   GOLD   M1 20R   : 126 trades, win 11.1%, reached 10R+ 7.1%, longest losing streak 28 ($924), worst drop $-987
+   GOLD   W1 runner: 267 trades, win 20.6%, reached 10R+ 3.4%, longest losing streak 16 ($528), worst drop $-781
+   GOLD   W1 10R   : 267 trades, win 12.4%, reached 10R+ 8.6%, longest losing streak 20 ($660), worst drop $-858
+   GOLD   W1 30R   : 267 trades, win 9.0%, reached 10R+ 5.2%, longest losing streak 37 ($1,221), worst drop $-1,457
+   GOLD   W1 20R   : 267 trades, win 9.4%, reached 10R+ 5.6%, longest losing streak 37 ($1,221), worst drop $-1,457
+   FX     M1 20R   : 1083 trades, win 8.5%, reached 10R+ 4.9%, longest losing streak 62 ($2,046), worst drop $-7,549
+   FX     W1 20R   : 1873 trades, win 8.9%, reached 10R+ 4.8%, longest losing streak 110 ($3,630), worst drop $-6,226
+   FX     M1 30R   : 1083 trades, win 8.1%, reached 10R+ 4.3%, longest losing streak 62 ($2,046), worst drop $-8,056
+   FX     M1 runner: 1083 trades, win 15.6%, reached 10R+ 2.5%, longest losing streak 40 ($1,320), worst drop $-7,034
+
+4. EXAM 2025-26 (only candidates that pass 1-2): 0
+
+Summary: 1 pass step 1, 0 pass steps 1-2, 0 pass all three (of 24).

@@ -1,0 +1,18 @@
+INCOME SYSTEM - variant choice on BUILD 2017-2022 ($1,000 account, fixed-size dollars)
+   V1: avg $107/month, median $104, worst $-249, best $684, months up 69%, worst drop -29% | score 0.428
+   V2: avg $44/month, median $44, worst $-130, best $252, months up 68%, worst drop -14% | score 0.337
+   V3: avg $44/month, median $44, worst $-130, best $252, months up 68%, worst drop -14% | score 0.337
+   V4: avg $13/month, median $12, worst $-37, best $118, months up 61%, worst drop -5% | score 0.356
+   CHOSEN: V1
+CHOSEN V1 unchanged on CHECK + EXAM 2023-2026 and on the full period ($1,000 account)
+   2023-2026: V1: avg $96/month, median $102, worst $-312, best $591, months up 66%, worst drop -13%
+   2017-2026: V1: avg $102/month, median $103, worst $-312, best $684, months up 68%, worst drop -29%
+   $ per year: 2017 +1,462, 2018 +1,070, 2019 +622, 2020 +1,231, 2021 +1,862, 2022 +1,434, 2023 +1,293, 2024 +1,437, 2025 +834, 2026 +934
+   for comparison V1 2023-2026: V1: avg $96/month, median $102, worst $-312, best $591, months up 66%, worst drop -13%
+Monthly income of V1 by account size (2017-2026, fixed-size dollars)
+   $500: avg $41/month, median $45, worst $-152, best $252, months up 66%, worst drop -29% | months >= $100: 27%
+   $1,000: avg $102/month, median $103, worst $-312, best $684, months up 68%, worst drop -29% | months >= $100: 52%
+   $1,500: avg $154/month, median $155, worst $-468, best $1,027, months up 68%, worst drop -29% | months >= $100: 58%
+   $2,000: avg $230/month, median $227, worst $-624, best $1,329, months up 71%, worst drop -30% | months >= $100: 61%
+   $3,000: avg $344/month, median $341, worst $-935, best $1,993, months up 71%, worst drop -30% | months >= $100: 65%
+   $5,000: avg $574/month, median $568, worst $-1,559, best $3,322, months up 71%, worst drop -30% | months >= $100: 68%

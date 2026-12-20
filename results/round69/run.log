@@ -1,0 +1,36 @@
+FAN-5M [today] 12s: 4788 trades
+FAN-15M [today] 7s: 1690 trades
+FAN-1M [today] 22s: 23403 trades
+FAN-RUN-1M [today] 10s: 7113 trades
+FAN-5M [today_x1.5] 7s: 4788 trades
+FAN-1M [today_x1.5] 9s: 23403 trades
+FAN-15M [today_x1.5] 6s: 1690 trades
+FAN-RUN-1M [today_x1.5] 7s: 7113 trades
+FAN-5M [net] 8s: 4788 trades
+FAN-1M [net] 10s: 23403 trades
+FAN-15M [net] 7s: 1690 trades
+FAN-RUN-1M [net] 8s: 7113 trades
+FAN-5M [gross] 7s: 4788 trades
+FAN-1M [gross] 8s: 23402 trades
+FAN-15M [gross] 7s: 1690 trades
+FAN-RUN-1M [gross] 8s: 7113 trades
+Round 69: the gold EMA-fan staircase run (plan: results/ROUND69_PLAN.md). Today's XM costs; 1R = the 2-ATR stop; $ = R x $33. $ moves are per 1 ounce = per 0.01 lot.
+
+   FAN-1M: fail; random copies -0.203R (beat 0%); x1.5 -0.355 / -0.335
+        BUILD: 13454 trades (8.9 a day), win 22%, avg -0.247R, $-1521/month, t -18.94, years up 0/6, worst drop $-109,584 | NO COSTS avg -0.039R | long -0.251R / short -0.242R | median run after entry $0.33, spread $0.16, stop $0.87, hold 7 min
+        CHECK: 4402 trades (8.7 a day), win 22%, avg -0.239R, $-1446/month, t -8.69, years up 0/2, worst drop $-34,833 | NO COSTS avg -0.053R | long -0.241R / short -0.237R | median run after entry $0.52, spread $0.24, stop $1.28, hold 7 min
+        EXAM: 4237 trades (8.8 a day), win 24%, avg -0.184R, $-1117/month, t -8.66, years up 0/2, worst drop $-26,115 | NO COSTS avg -0.049R | long -0.188R / short -0.179R | median run after entry $1.50, spread $0.47, stop $3.45, hold 7 min
+   FAN-5M: fail; random copies -0.085R (beat 14%); x1.5 -0.148 / -0.124
+        BUILD: 2700 trades (1.8 a day), win 26%, avg -0.104R, $-129/month, t -3.60, years up 0/6, worst drop $-10,310 | NO COSTS avg -0.014R | long -0.137R / short -0.071R | median run after entry $1.06, spread $0.16, stop $2.13, hold 35 min
+        CHECK: 925 trades (1.8 a day), win 26%, avg -0.074R, $-94/month, t -1.69, years up 0/2, worst drop $-2,544 | NO COSTS avg +0.003R | long -0.114R / short -0.028R | median run after entry $1.74, spread $0.23, stop $3.04, hold 40 min
+        EXAM: 890 trades (1.8 a day), win 26%, avg -0.077R, $-98/month, t -1.49, years up 0/2, worst drop $-2,743 | NO COSTS avg -0.016R | long -0.112R / short -0.035R | median run after entry $4.49, spread $0.46, stop $7.89, hold 40 min
+   FAN-15M: fail; random copies -0.038R (beat 60%); x1.5 -0.059 / -0.176
+        BUILD: 960 trades (0.6 a day), win 29%, avg -0.032R, $-14/month, t -0.79, years up 1/6, worst drop $-1,718 | NO COSTS avg +0.018R | long -0.025R / short -0.040R | median run after entry $2.39, spread $0.16, stop $3.50, hold 120 min
+        CHECK: 344 trades (0.7 a day), win 24%, avg -0.152R, $-72/month, t -2.39, years up 0/2, worst drop $-2,128 | NO COSTS avg -0.106R | long -0.088R / short -0.213R | median run after entry $3.10, spread $0.23, stop $5.00, hold 95 min
+        EXAM: 286 trades (0.6 a day), win 23%, avg -0.107R, $-44/month, t -1.45, years up 0/2, worst drop $-1,013 | NO COSTS avg -0.077R | long -0.035R / short -0.194R | median run after entry $6.50, spread $0.46, stop $14.46, hold 90 min
+   FAN-RUN-1M: fail; random copies -0.197R (beat 0%); x1.5 -0.365 / -0.330
+        BUILD: 4125 trades (2.7 a day), win 23%, avg -0.280R, $-529/month, t -12.05, years up 0/6, worst drop $-38,362 | NO COSTS avg -0.080R | long -0.271R / short -0.289R | median run after entry $0.41, spread $0.16, stop $0.88, hold 8 min
+        CHECK: 1328 trades (2.6 a day), win 25%, avg -0.242R, $-442/month, t -4.75, years up 0/2, worst drop $-10,665 | NO COSTS avg -0.069R | long -0.261R / short -0.222R | median run after entry $0.76, spread $0.23, stop $1.32, hold 9 min
+        EXAM: 1259 trades (2.6 a day), win 25%, avg -0.231R, $-418/month, t -5.13, years up 0/2, worst drop $-9,860 | NO COSTS avg -0.098R | long -0.163R / short -0.300R | median run after entry $2.11, spread $0.47, stop $3.56, hold 10 min
+
+Summary: 0 of 4 pass.

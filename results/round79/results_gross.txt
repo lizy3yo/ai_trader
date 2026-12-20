@@ -1,0 +1,21 @@
+Round 79: why gold's big moves don't pay (plan: results/ROUND79_PLAN.md). XM costs mode = gross; $ = R x $33.
+Fixed setup: wave 3 ATR, pullback 23.6-50%, 2-bar turn, stop 0.25 ATR beyond the pullback low. Big move = leg >= 10 ATR.
+
+Detector check: 33429 1-minute long signals identical to round 77's.
+B (no costs). Where the money goes - trades inside big moves vs false starts:
+   V1:
+      2017-22: inside big moves 1926 trades (win 52%) $+1454/mo | false starts 5757 (win 13%) $-1411/mo | total $+42/mo
+      2023-24: inside big moves 616 trades (win 52%) $+1345/mo | false starts 1897 (win 16%) $-1052/mo | total $+294/mo
+      2025-26: inside big moves 576 trades (win 55%) $+1277/mo | false starts 1848 (win 13%) $-1425/mo | total $-148/mo
+   V5:
+      2017-22: inside big moves 528 trades (win 45%) $+295/mo | false starts 1113 (win 14%) $-253/mo | total $+42/mo
+      2023-24: inside big moves 177 trades (win 42%) $+289/mo | false starts 385 (win 15%) $-271/mo | total $+18/mo
+      2025-26: inside big moves 131 trades (win 56%) $+347/mo | false starts 376 (win 12%) $-332/mo | total $+15/mo
+   V30:
+      2017-22: inside big moves 61 trades (win 59%) $+98/mo | false starts 123 (win 18%) $-12/mo | total $+86/mo
+      2023-24: inside big moves 19 trades (win 47%) $+39/mo | false starts 45 (win 24%) $-24/mo | total $+15/mo
+      2025-26: inside big moves 26 trades (win 42%) $+82/mo | false starts 55 (win 22%) $-0/mo | total $+82/mo
+   FIN:
+      2017-22: inside big moves 37 trades (win 81%) $+34/mo | false starts 65 (win 35%) $+3/mo | total $+37/mo
+      2023-24: inside big moves 12 trades (win 42%) $+4/mo | false starts 31 (win 32%) $+3/mo | total $+7/mo
+      2025-26: inside big moves 16 trades (win 62%) $+37/mo | false starts 36 (win 25%) $-10/mo | total $+27/mo

@@ -1,0 +1,156 @@
+1274933 trades over 3696 lead-lag rules (+ 65731 trades in the A = B control)
+
+== per rule: BUILD >= 60 trades, t >= 3, double spread > 0 -> CHECK > 0, t >= 1.5 -> EXAM > 0
+   BTCUSD    -> US30Cash   L5 H1 follow build   317 +0.077R t +3.7 (2x +0.070) | check   167 -0.013R t -0.5 | exam   154 -0.028R t -1.0  check FAIL
+   GBPUSD    -> JP225Cash  L1 H1 follow build   215 +0.078R t +3.2 (2x +0.071) | check   113 -0.006R t -0.2 | exam   113 -0.098R t -2.2  check FAIL
+   build survivors: 2; full passes: 0
+
+== families pooled over all pairs: BUILD t >= 3 -> CHECK t >= 2 -> EXAM > 0
+   L1 H1 fade   build 91504 -0.016R t -3.0 (2x -0.031) | check 57889 -0.015R t -1.9 | exam 55737 -0.006R t -0.8
+   L1 H1 follow build 91504 -0.015R t -2.5 (2x -0.030) | check 57889 -0.016R t -2.0 | exam 55737 -0.028R t -3.2
+   L1 H5 fade   build 61574 -0.025R t -2.2 (2x -0.040) | check 37737 -0.049R t -2.6 | exam 36659 -0.007R t -0.4
+   L1 H5 follow build 61332 -0.026R t -2.3 (2x -0.040) | check 37180 -0.004R t -0.2 | exam 36829 -0.041R t -2.6
+   L5 H1 fade   build 94082 -0.014R t -2.8 (2x -0.029) | check 57997 -0.024R t -2.7 | exam 51958 -0.008R t -0.8
+   L5 H1 follow build 94082 -0.017R t -3.2 (2x -0.033) | check 57997 -0.005R t -0.5 | exam 51958 -0.023R t -2.4
+   L5 H5 fade   build 42747 -0.019R t -1.4 (2x -0.034) | check 26619 -0.044R t -2.0 | exam 24376 -0.010R t -0.4
+   L5 H5 follow build 41759 -0.041R t -3.4 (2x -0.056) | check 25834 +0.011R t +0.4 | exam 23953 -0.037R t -2.3
+
+== families by group pair (A group -> B group)
+   CRY->CRY L1 H1 fade   build   196 -0.069R t -1.9 (2x -0.079) | check   291 -0.019R t -0.6 | exam   366 -0.048R t -1.7
+   CRY->CRY L1 H1 follow build   196 +0.018R t +0.5 (2x +0.007) | check   291 +0.003R t +0.1 | exam   366 +0.007R t +0.2
+   CRY->CRY L1 H5 fade   build   125 -0.134R t -1.3 (2x -0.141) | check   206 -0.045R t -0.6 | exam   258 -0.094R t -1.6
+   CRY->CRY L1 H5 follow build   116 +0.285R t +2.5 (2x +0.276) | check   208 +0.024R t +0.3 | exam   241 +0.136R t +1.6
+   CRY->CRY L5 H1 fade   build   236 -0.110R t -3.5 (2x -0.120) | check   365 -0.039R t -1.4 | exam   377 -0.085R t -3.1
+   CRY->CRY L5 H1 follow build   236 +0.074R t +1.9 (2x +0.063) | check   365 +0.025R t +0.8 | exam   377 +0.052R t +1.7
+   CRY->CRY L5 H5 fade   build   106 -0.347R t -3.7 (2x -0.353) | check   150 -0.160R t -2.3 | exam   172 -0.146R t -1.9
+   CRY->CRY L5 H5 follow build    89 +0.350R t +2.2 (2x +0.341) | check   127 +0.141R t +1.3 | exam   145 +0.144R t +1.3
+   CRY->FX  L1 H1 fade   build  2485 -0.029R t -5.1 (2x -0.049) | check  2009 -0.032R t -4.2 | exam  2495 -0.031R t -4.5
+   CRY->FX  L1 H1 follow build  2485 -0.010R t -1.5 (2x -0.033) | check  2009 -0.015R t -1.8 | exam  2495 -0.019R t -2.6
+   CRY->FX  L1 H5 fade   build  1389 -0.048R t -2.7 (2x -0.070) | check  1320 -0.074R t -3.8 | exam  1409 -0.033R t -1.4
+   CRY->FX  L1 H5 follow build  1388 -0.022R t -1.1 (2x -0.042) | check  1313 -0.011R t -0.5 | exam  1410 -0.039R t -2.0
+   CRY->FX  L5 H1 fade   build  3143 -0.027R t -5.1 (2x -0.046) | check  2457 -0.029R t -4.0 | exam  2135 -0.024R t -2.9
+   CRY->FX  L5 H1 follow build  3143 -0.012R t -1.8 (2x -0.036) | check  2457 -0.020R t -2.6 | exam  2135 -0.025R t -3.2
+   CRY->FX  L5 H5 fade   build  1093 -0.040R t -2.1 (2x -0.062) | check   942 -0.059R t -2.4 | exam   932 -0.030R t -1.0
+   CRY->FX  L5 H5 follow build  1071 -0.011R t -0.5 (2x -0.032) | check   928 -0.033R t -1.2 | exam   920 -0.043R t -1.9
+   CRY->IDX L1 H1 fade   build  3551 -0.046R t -3.0 (2x -0.059) | check  3139 -0.023R t -1.0 | exam  3897 +0.017R t +0.9
+   CRY->IDX L1 H1 follow build  3551 +0.013R t +0.8 (2x -0.001) | check  3139 -0.002R t -0.1 | exam  3897 -0.043R t -2.3
+   CRY->IDX L1 H5 fade   build  2028 -0.148R t -3.5 (2x -0.159) | check  2055 -0.125R t -2.4 | exam  2179 +0.030R t +0.7
+   CRY->IDX L1 H5 follow build  1991 +0.074R t +1.6 (2x +0.063) | check  2032 +0.046R t +0.9 | exam  2181 -0.090R t -1.8
+   CRY->IDX L5 H1 fade   build  4455 -0.049R t -3.5 (2x -0.062) | check  3829 -0.027R t -1.3 | exam  3334 +0.016R t +0.8
+   CRY->IDX L5 H1 follow build  4455 +0.020R t +1.3 (2x +0.006) | check  3829 -0.001R t -0.1 | exam  3334 -0.041R t -1.9
+   CRY->IDX L5 H5 fade   build  1567 -0.135R t -3.1 (2x -0.147) | check  1446 -0.082R t -1.5 | exam  1449 -0.020R t -0.4
+   CRY->IDX L5 H5 follow build  1526 +0.055R t +1.1 (2x +0.041) | check  1440 -0.002R t -0.0 | exam  1442 -0.058R t -1.1
+   CRY->MET L1 H1 fade   build   710 -0.020R t -1.1 (2x -0.038) | check   572 -0.048R t -2.0 | exam   710 -0.016R t -0.8
+   CRY->MET L1 H1 follow build   710 -0.012R t -0.7 (2x -0.030) | check   572 +0.010R t +0.4 | exam   710 -0.014R t -0.6
+   CRY->MET L1 H5 fade   build   389 -0.014R t -0.2 (2x -0.032) | check   379 -0.168R t -2.9 | exam   397 +0.023R t +0.4
+   CRY->MET L1 H5 follow build   387 -0.072R t -1.5 (2x -0.089) | check   377 +0.103R t +1.4 | exam   396 +0.023R t +0.4
+   CRY->MET L5 H1 fade   build   892 -0.011R t -0.7 (2x -0.029) | check   700 -0.036R t -1.5 | exam   608 -0.001R t -0.0
+   CRY->MET L5 H1 follow build   892 -0.024R t -1.5 (2x -0.042) | check   700 +0.000R t +0.0 | exam   608 -0.032R t -1.3
+   CRY->MET L5 H5 fade   build   302 +0.077R t +1.1 (2x +0.061) | check   271 -0.132R t -2.1 | exam   270 +0.020R t +0.3
+   CRY->MET L5 H5 follow build   309 -0.111R t -2.1 (2x -0.126) | check   264 +0.117R t +1.4 | exam   260 -0.037R t -0.5
+   FX->CRY  L1 H1 fade   build  1510 +0.004R t +0.4 (2x -0.005) | check  1700 -0.009R t -0.8 | exam  1490 -0.026R t -2.2
+   FX->CRY  L1 H1 follow build  1510 -0.027R t -2.6 (2x -0.036) | check  1700 -0.018R t -1.7 | exam  1490 -0.011R t -0.9
+   FX->CRY  L1 H5 fade   build  1121 +0.033R t +1.0 (2x +0.022) | check  1175 +0.069R t +1.6 | exam  1136 +0.028R t +0.7
+   FX->CRY  L1 H5 follow build  1123 +0.072R t +1.8 (2x +0.062) | check  1182 -0.032R t -0.9 | exam  1132 +0.010R t +0.3
+   FX->CRY  L5 H1 fade   build  1528 -0.015R t -1.3 (2x -0.025) | check  1662 -0.007R t -0.6 | exam  1418 -0.030R t -2.4
+   FX->CRY  L5 H1 follow build  1528 -0.016R t -1.5 (2x -0.026) | check  1662 -0.007R t -0.7 | exam  1418 -0.008R t -0.6
+   FX->CRY  L5 H5 fade   build   738 -0.006R t -0.2 (2x -0.014) | check   819 +0.026R t +0.6 | exam   772 -0.037R t -0.8
+   FX->CRY  L5 H5 follow build   736 +0.070R t +1.5 (2x +0.062) | check   814 +0.007R t +0.2 | exam   779 +0.012R t +0.3
+   FX->FX   L1 H1 fade   build  9426 -0.019R t -5.6 (2x -0.039) | check  5100 -0.024R t -5.1 | exam  4488 -0.013R t -2.7
+   FX->FX   L1 H1 follow build  9426 -0.021R t -7.1 (2x -0.041) | check  5100 -0.029R t -6.6 | exam  4488 -0.034R t -6.1
+   FX->FX   L1 H5 fade   build  6875 -0.027R t -3.0 (2x -0.047) | check  3452 -0.027R t -1.8 | exam  3136 -0.031R t -2.0
+   FX->FX   L1 H5 follow build  6871 -0.039R t -4.9 (2x -0.058) | check  3473 -0.024R t -1.6 | exam  3154 -0.039R t -2.8
+   FX->FX   L5 H1 fade   build  9750 -0.016R t -5.4 (2x -0.036) | check  5058 -0.032R t -6.4 | exam  4270 -0.020R t -3.7
+   FX->FX   L5 H1 follow build  9750 -0.024R t -9.0 (2x -0.044) | check  5058 -0.020R t -3.5 | exam  4270 -0.026R t -4.6
+   FX->FX   L5 H5 fade   build  4386 -0.027R t -2.6 (2x -0.047) | check  2375 -0.048R t -2.9 | exam  2001 -0.030R t -1.6
+   FX->FX   L5 H5 follow build  4376 -0.053R t -5.6 (2x -0.074) | check  2403 -0.021R t -1.1 | exam  2015 -0.037R t -1.9
+   FX->IDX  L1 H1 fade   build 14280 -0.022R t -3.0 (2x -0.033) | check  9318 -0.001R t -0.1 | exam  8121 +0.005R t +0.5
+   FX->IDX  L1 H1 follow build 14280 -0.001R t -0.2 (2x -0.013) | check  9318 -0.019R t -1.8 | exam  8121 -0.027R t -2.8
+   FX->IDX  L1 H5 fade   build 10641 -0.031R t -1.9 (2x -0.043) | check  6280 -0.017R t -0.6 | exam  5653 -0.052R t -2.5
+   FX->IDX  L1 H5 follow build 10655 -0.021R t -1.2 (2x -0.033) | check  6307 -0.022R t -0.7 | exam  5628 -0.028R t -1.3
+   FX->IDX  L5 H1 fade   build 14646 -0.016R t -2.2 (2x -0.028) | check  9066 -0.014R t -1.2 | exam  7663 -0.003R t -0.2
+   FX->IDX  L5 H1 follow build 14646 -0.009R t -1.3 (2x -0.021) | check  9066 -0.003R t -0.2 | exam  7663 -0.017R t -1.6
+   FX->IDX  L5 H5 fade   build  6881 -0.015R t -0.7 (2x -0.028) | check  4346 -0.022R t -0.7 | exam  3643 -0.020R t -0.6
+   FX->IDX  L5 H5 follow build  6736 -0.044R t -1.9 (2x -0.056) | check  4290 -0.023R t -0.6 | exam  3667 -0.039R t -1.3
+   FX->MET  L1 H1 fade   build  3142 -0.010R t -1.3 (2x -0.025) | check  1700 -0.001R t -0.1 | exam  1480 -0.007R t -0.6
+   FX->MET  L1 H1 follow build  3142 -0.019R t -2.3 (2x -0.035) | check  1700 -0.030R t -2.6 | exam  1480 -0.030R t -2.5
+   FX->MET  L1 H5 fade   build  2276 -0.003R t -0.2 (2x -0.019) | check  1148 +0.012R t +0.4 | exam  1039 -0.009R t -0.3
+   FX->MET  L1 H5 follow build  2274 -0.031R t -1.6 (2x -0.047) | check  1143 -0.028R t -0.8 | exam  1048 -0.028R t -1.0
+   FX->MET  L5 H1 fade   build  3224 -0.012R t -1.3 (2x -0.027) | check  1658 -0.009R t -0.8 | exam  1400 -0.010R t -0.7
+   FX->MET  L5 H1 follow build  3224 -0.020R t -2.3 (2x -0.036) | check  1658 -0.023R t -1.8 | exam  1400 -0.013R t -1.1
+   FX->MET  L5 H5 fade   build  1473 -0.013R t -0.5 (2x -0.028) | check   776 +0.019R t +0.5 | exam   677 -0.019R t -0.4
+   FX->MET  L5 H5 follow build  1475 -0.025R t -0.9 (2x -0.042) | check   796 -0.028R t -0.7 | exam   663 +0.006R t +0.1
+   IDX->CRY L1 H1 fade   build  2556 -0.037R t -2.0 (2x -0.046) | check  2766 -0.037R t -1.7 | exam  2606 -0.021R t -0.9
+   IDX->CRY L1 H1 follow build  2556 +0.013R t +0.7 (2x +0.003) | check  2766 +0.025R t +1.0 | exam  2606 -0.020R t -1.0
+   IDX->CRY L1 H5 fade   build  1667 -0.021R t -0.3 (2x -0.030) | check  1775 -0.042R t -0.8 | exam  1933 -0.025R t -0.6
+   IDX->CRY L1 H5 follow build  1650 +0.122R t +2.3 (2x +0.114) | check  1716 +0.070R t +1.1 | exam  1914 +0.018R t +0.4
+   IDX->CRY L5 H1 fade   build  2637 -0.033R t -1.8 (2x -0.042) | check  2618 -0.046R t -1.9 | exam  2382 -0.024R t -1.1
+   IDX->CRY L5 H1 follow build  2637 +0.005R t +0.3 (2x -0.004) | check  2618 +0.041R t +1.5 | exam  2382 -0.016R t -0.7
+   IDX->CRY L5 H5 fade   build  1268 -0.091R t -1.5 (2x -0.099) | check  1282 -0.090R t -1.5 | exam  1317 -0.047R t -0.8
+   IDX->CRY L5 H5 follow build  1205 +0.163R t +2.4 (2x +0.154) | check  1192 +0.153R t +1.8 | exam  1288 +0.035R t +0.5
+   IDX->FX  L1 H1 fade   build 18221 -0.010R t -1.9 (2x -0.031) | check  9667 -0.036R t -4.3 | exam  9119 -0.033R t -4.2
+   IDX->FX  L1 H1 follow build 18221 -0.029R t -5.7 (2x -0.049) | check  9667 -0.015R t -2.0 | exam  9119 -0.014R t -1.8
+   IDX->FX  L1 H5 fade   build 11384 -0.033R t -3.0 (2x -0.054) | check  5936 -0.078R t -4.2 | exam  5987 -0.009R t -0.4
+   IDX->FX  L1 H5 follow build 11343 -0.042R t -3.8 (2x -0.062) | check  5856 +0.001R t +0.0 | exam  5999 -0.038R t -2.4
+   IDX->FX  L5 H1 fade   build 17668 -0.014R t -2.6 (2x -0.035) | check  9163 -0.043R t -4.7 | exam  8327 -0.033R t -4.2
+   IDX->FX  L5 H1 follow build 17668 -0.025R t -4.9 (2x -0.046) | check  9163 -0.006R t -0.6 | exam  8327 -0.017R t -2.1
+   IDX->FX  L5 H5 fade   build  8239 -0.038R t -2.7 (2x -0.057) | check  4304 -0.070R t -2.6 | exam  3940 -0.019R t -0.7
+   IDX->FX  L5 H5 follow build  8177 -0.043R t -3.9 (2x -0.063) | check  4212 +0.000R t +0.0 | exam  3877 -0.013R t -0.6
+   IDX->IDX L1 H1 fade   build 22094 -0.014R t -1.0 (2x -0.026) | check 13768 +0.017R t +0.7 | exam 12946 +0.015R t +0.8
+   IDX->IDX L1 H1 follow build 22094 -0.009R t -0.6 (2x -0.021) | check 13768 -0.040R t -1.6 | exam 12946 -0.040R t -2.0
+   IDX->IDX L1 H5 fade   build 14604 -0.008R t -0.3 (2x -0.019) | check  8735 -0.051R t -1.1 | exam  8350 +0.037R t +0.9
+   IDX->IDX L1 H5 follow build 14483 -0.052R t -1.6 (2x -0.062) | check  8417 -0.028R t -0.5 | exam  8511 -0.089R t -2.3
+   IDX->IDX L5 H1 fade   build 22324 +0.005R t +0.3 (2x -0.007) | check 13041 -0.010R t -0.4 | exam 11804 +0.017R t +0.8
+   IDX->IDX L5 H1 follow build 22324 -0.030R t -1.8 (2x -0.042) | check 13041 -0.008R t -0.3 | exam 11804 -0.035R t -1.7
+   IDX->IDX L5 H5 fade   build 10648 +0.028R t +0.8 (2x +0.017) | check  6306 -0.024R t -0.4 | exam  5565 +0.021R t +0.5
+   IDX->IDX L5 H5 follow build 10026 -0.098R t -3.0 (2x -0.109) | check  5840 +0.028R t +0.4 | exam  5329 -0.077R t -1.9
+   IDX->MET L1 H1 fade   build  5208 -0.003R t -0.2 (2x -0.019) | check  2762 -0.067R t -2.7 | exam  2592 -0.039R t -1.9
+   IDX->MET L1 H1 follow build  5208 -0.026R t -1.9 (2x -0.042) | check  2762 +0.037R t +1.4 | exam  2592 +0.008R t +0.4
+   IDX->MET L1 H5 fade   build  3224 -0.030R t -0.9 (2x -0.046) | check  1701 -0.075R t -1.5 | exam  1666 +0.029R t +0.5
+   IDX->MET L1 H5 follow build  3256 -0.017R t -0.5 (2x -0.032) | check  1646 +0.066R t +1.1 | exam  1699 -0.014R t -0.3
+   IDX->MET L5 H1 fade   build  5048 -0.022R t -1.6 (2x -0.038) | check  2618 -0.044R t -1.6 | exam  2372 -0.019R t -0.9
+   IDX->MET L5 H1 follow build  5048 -0.008R t -0.6 (2x -0.024) | check  2618 +0.018R t +0.6 | exam  2372 -0.006R t -0.3
+   IDX->MET L5 H5 fade   build  2337 -0.043R t -1.2 (2x -0.059) | check  1227 -0.104R t -1.7 | exam  1122 +0.068R t +0.9
+   IDX->MET L5 H5 follow build  2326 -0.006R t -0.2 (2x -0.020) | check  1193 +0.084R t +1.1 | exam  1083 -0.058R t -1.1
+   MET->CRY L1 H1 fade   build   407 -0.026R t -1.1 (2x -0.036) | check   486 -0.029R t -1.0 | exam   518 +0.017R t +0.6
+   MET->CRY L1 H1 follow build   407 -0.009R t -0.3 (2x -0.018) | check   486 +0.004R t +0.1 | exam   518 -0.053R t -1.8
+   MET->CRY L1 H5 fade   build   296 +0.140R t +1.6 (2x +0.126) | check   358 +0.139R t +1.6 | exam   381 +0.062R t +0.9
+   MET->CRY L1 H5 follow build   294 -0.014R t -0.2 (2x -0.021) | check   346 -0.094R t -1.3 | exam   386 -0.029R t -0.4
+   MET->CRY L5 H1 fade   build   440 +0.023R t +0.8 (2x +0.012) | check   550 -0.002R t -0.1 | exam   562 -0.016R t -0.6
+   MET->CRY L5 H1 follow build   440 -0.049R t -1.6 (2x -0.060) | check   550 -0.004R t -0.1 | exam   562 -0.023R t -0.8
+   MET->CRY L5 H5 fade   build   202 +0.166R t +1.4 (2x +0.159) | check   234 +0.102R t +1.1 | exam   274 +0.009R t +0.1
+   MET->CRY L5 H5 follow build   214 +0.053R t +0.4 (2x +0.046) | check   222 -0.069R t -0.8 | exam   268 -0.028R t -0.4
+   MET->FX  L1 H1 fade   build  3213 -0.021R t -3.1 (2x -0.041) | check  1701 -0.038R t -4.8 | exam  1813 -0.024R t -3.0
+   MET->FX  L1 H1 follow build  3213 -0.019R t -2.7 (2x -0.038) | check  1701 -0.010R t -1.3 | exam  1813 -0.026R t -3.1
+   MET->FX  L1 H5 fade   build  2260 -0.010R t -0.6 (2x -0.029) | check  1200 -0.084R t -3.9 | exam  1170 -0.057R t -2.4
+   MET->FX  L1 H5 follow build  2242 -0.045R t -2.9 (2x -0.065) | check  1179 -0.004R t -0.1 | exam  1169 -0.028R t -1.2
+   MET->FX  L5 H1 fade   build  3367 -0.019R t -3.0 (2x -0.039) | check  1925 -0.027R t -3.1 | exam  1967 -0.025R t -3.0
+   MET->FX  L5 H1 follow build  3367 -0.019R t -3.1 (2x -0.039) | check  1925 -0.022R t -2.4 | exam  1967 -0.022R t -2.7
+   MET->FX  L5 H5 fade   build  1435 -0.013R t -0.6 (2x -0.030) | check   783 -0.030R t -0.9 | exam   835 -0.071R t -2.4
+   MET->FX  L5 H5 follow build  1433 -0.061R t -2.8 (2x -0.079) | check   790 -0.015R t -0.4 | exam   830 -0.015R t -0.5
+   MET->IDX L1 H1 fade   build  4046 +0.008R t +0.5 (2x -0.003) | check  2667 -0.025R t -0.9 | exam  2837 +0.022R t +1.1
+   MET->IDX L1 H1 follow build  4046 -0.027R t -1.4 (2x -0.038) | check  2667 +0.005R t +0.2 | exam  2837 -0.045R t -2.1
+   MET->IDX L1 H5 fade   build  2965 -0.013R t -0.3 (2x -0.023) | check  1846 -0.081R t -1.2 | exam  1799 -0.044R t -0.9
+   MET->IDX L1 H5 follow build  2934 -0.013R t -0.3 (2x -0.026) | check  1816 +0.040R t +0.6 | exam  1798 -0.006R t -0.1
+   MET->IDX L5 H1 fade   build  4243 -0.018R t -1.1 (2x -0.030) | check  3012 -0.019R t -0.7 | exam  3058 +0.005R t +0.2
+   MET->IDX L5 H1 follow build  4243 -0.005R t -0.3 (2x -0.017) | check  3012 -0.001R t -0.0 | exam  3058 -0.027R t -1.3
+   MET->IDX L5 H5 fade   build  1855 -0.033R t -0.7 (2x -0.045) | check  1241 -0.057R t -0.7 | exam  1281 +0.022R t +0.4
+   MET->IDX L5 H5 follow build  1863 -0.040R t -0.8 (2x -0.054) | check  1218 +0.023R t +0.3 | exam  1273 -0.076R t -1.5
+   MET->MET L1 H1 fade   build   459 +0.001R t +0.1 (2x -0.014) | check   243 -0.072R t -2.8 | exam   259 -0.003R t -0.1
+   MET->MET L1 H1 follow build   459 -0.028R t -1.3 (2x -0.043) | check   243 +0.034R t +1.3 | exam   259 -0.020R t -0.9
+   MET->MET L1 H5 fade   build   330 -0.058R t -1.3 (2x -0.071) | check   171 -0.060R t -0.9 | exam   166 -0.075R t -1.1
+   MET->MET L1 H5 follow build   325 +0.022R t +0.5 (2x +0.008) | check   169 +0.012R t +0.2 | exam   163 +0.146R t +2.4
+   MET->MET L5 H1 fade   build   481 -0.042R t -2.1 (2x -0.059) | check   275 -0.022R t -0.8 | exam   281 -0.033R t -1.0
+   MET->MET L5 H1 follow build   481 +0.018R t +0.8 (2x +0.002) | check   275 -0.014R t -0.5 | exam   281 +0.008R t +0.3
+   MET->MET L5 H5 fade   build   217 -0.174R t -3.2 (2x -0.190) | check   117 +0.027R t +0.4 | exam   126 -0.114R t -1.4
+   MET->MET L5 H5 follow build   197 +0.143R t +2.3 (2x +0.125) | check   105 -0.059R t -0.7 | exam   114 +0.131R t +1.7
+
+== control: a market's own move (A = B), pooled
+   L1 H1 fade   build  4989 -0.028R t -2.8 (2x -0.042) | check  2762 -0.021R t -1.3 | exam  2674 -0.007R t -0.5
+   L1 H1 follow build  4989 -0.003R t -0.3 (2x -0.017) | check  2762 -0.012R t -0.8 | exam  2674 -0.029R t -2.2
+   L1 H5 fade   build  3499 -0.052R t -2.5 (2x -0.065) | check  1882 -0.041R t -1.2 | exam  1827 -0.029R t -1.0
+   L1 H5 follow build  3425 +0.013R t +0.6 (2x -0.003) | check  1820 -0.009R t -0.2 | exam  1809 -0.025R t -0.9
+   L5 H1 fade   build  5205 -0.024R t -2.5 (2x -0.039) | check  2788 -0.024R t -1.5 | exam  2555 -0.020R t -1.3
+   L5 H1 follow build  5205 -0.008R t -0.8 (2x -0.023) | check  2788 -0.004R t -0.3 | exam  2555 -0.010R t -0.7
+   L5 H5 fade   build  2448 -0.061R t -2.4 (2x -0.075) | check  1341 -0.034R t -1.0 | exam  1231 -0.054R t -1.6
+   L5 H5 follow build  2204 +0.009R t +0.4 (2x -0.005) | check  1190 +0.017R t +0.3 | exam  1109 -0.005R t -0.2

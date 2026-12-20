@@ -1,0 +1,48 @@
+ROUND 7 (plan results/INTRADAY_R7_PLAN.md) - XM 1-minute bars, XM spread floor + swaps, R after costs; 1R = $33
+Run 2026-11-30 04:39, 25s
+
+A. BITCOIN CME-GAP FILL (gate: BTC 2018-22 n>=100, avg>=+0.05R, t>=3, 3/5 yrs up; 2023-24 avg>=+0.03R, t>=1.5; ETH 2021-26 avg>0)
+  g0.1_s1   BTC 2018-22 n 189 avg -0.495 t -6.03 yrs+ 0/5 fill 31% | 2023-24 n  81 avg -0.420 t -4.16 | ETH 2021-26 n 247 avg -0.218 | pass False
+  g0.1_s2   BTC 2018-22 n 189 avg -0.317 t -5.81 yrs+ 0/5 fill 43% | 2023-24 n  81 avg -0.244 t -2.99 | ETH 2021-26 n 247 avg -0.123 | pass False
+  g0.25_s1  BTC 2018-22 n 143 avg -0.322 t -4.12 yrs+ 0/5 fill 34% | 2023-24 n  53 avg -0.289 t -2.18 | ETH 2021-26 n 160 avg -0.164 | pass False
+  g0.25_s2  BTC 2018-22 n 143 avg -0.216 t -3.74 yrs+ 0/5 fill 47% | 2023-24 n  53 avg -0.180 t -1.80 | ETH 2021-26 n 160 avg -0.085 | pass False
+  g0.5_s1   BTC 2018-22 n  87 avg -0.181 t -1.81 yrs+ 1/5 fill 38% | 2023-24 n  20 avg -0.506 t -2.56 | ETH 2021-26 n 92 avg -0.160 | pass False
+  g0.5_s2   BTC 2018-22 n  87 avg -0.147 t -2.11 yrs+ 0/5 fill 47% | 2023-24 n  20 avg -0.456 t -3.01 | ETH 2021-26 n 92 avg -0.098 | pass False
+
+B. WEEKLY OPENING-RANGE BREAKOUT: 33 tests, BUILD gate 0, BUILD + CHECK 0
+       config market  b_n  b_avg    b_t  b_yrs  c_n  c_avg    c_t    G1    G2
+B1_stop_other EURUSD  310 -0.062 -0.922      2  102 -0.132 -1.039 False False
+B1_stop_other GBPUSD  310 -0.016 -0.231      2  103 -0.110 -0.914 False False
+B1_stop_other USDJPY  307 -0.014 -0.188      2  102  0.091  0.619 False False
+B1_stop_other USDCHF  307  0.042  0.559      5  103 -0.078 -0.632 False False
+B1_stop_other USDCAD  309 -0.137 -1.969      2  103 -0.136 -1.182 False False
+B1_stop_other AUDUSD  309 -0.081 -1.074      2  103 -0.100 -0.869 False False
+B1_stop_other NZDUSD  308 -0.109 -1.522      1  103 -0.091 -0.806 False False
+B1_stop_other   GOLD  303 -0.100 -1.205      1   99  0.194  1.433 False False
+B1_stop_other BTCUSD  284 -0.005 -0.064      2  101  0.198  1.276 False False
+B1_stop_other ETHUSD  279  0.046  0.569      4  100  0.163  1.193 False False
+B1_stop_other POOLED 3026 -0.045 -1.470      2 1019 -0.002 -0.033 False False
+  B2_stop_mid EURUSD  310 -0.019 -0.175      3  102 -0.038 -0.193 False False
+  B2_stop_mid GBPUSD  310 -0.004 -0.040      2  103 -0.214 -1.194 False False
+  B2_stop_mid USDJPY  307 -0.007 -0.060      2  102 -0.068 -0.368 False False
+  B2_stop_mid USDCHF  307 -0.096 -0.787      3  103 -0.168 -0.973 False False
+  B2_stop_mid USDCAD  309 -0.258 -2.478      0  103 -0.279 -1.671 False False
+  B2_stop_mid AUDUSD  308 -0.060 -0.515      2  103 -0.070 -0.384 False False
+  B2_stop_mid NZDUSD  308 -0.259 -2.559      1  103 -0.405 -2.437 False False
+  B2_stop_mid   GOLD  303  0.005  0.033      1   99  0.050  0.234 False False
+  B2_stop_mid BTCUSD  284 -0.140 -1.209      2  101  0.027  0.132 False False
+  B2_stop_mid ETHUSD  279 -0.117 -1.037      2  100 -0.073 -0.353 False False
+  B2_stop_mid POOLED 3025 -0.095 -2.072      1 1019 -0.125 -1.573 False False
+B3_mid_target EURUSD  310  0.040  0.511      3  102 -0.136 -1.052 False False
+B3_mid_target GBPUSD  310 -0.002 -0.031      2  103 -0.250 -2.041 False False
+B3_mid_target USDJPY  306  0.034  0.440      4  102 -0.150 -1.143 False False
+B3_mid_target USDCHF  307 -0.150 -1.578      1  103 -0.223 -1.762 False False
+B3_mid_target USDCAD  309 -0.159 -2.165      1  103 -0.242 -1.953 False False
+B3_mid_target AUDUSD  308 -0.134 -1.799      1  103 -0.126 -0.976 False False
+B3_mid_target NZDUSD  308 -0.219 -2.973      0  103 -0.248 -1.778 False False
+B3_mid_target   GOLD  303 -0.130 -1.733      1   99  0.124  0.884 False False
+B3_mid_target BTCUSD  284 -0.223 -3.122      1  101  0.049  0.375 False False
+B3_mid_target ETHUSD  279 -0.223 -3.054      2  100 -0.102 -0.827 False False
+B3_mid_target POOLED 3024 -0.115 -3.767      1 1019 -0.132 -2.395 False False
+
+C. breakout retest entry: dropped (US indices out of scope, user 2026-11-30)

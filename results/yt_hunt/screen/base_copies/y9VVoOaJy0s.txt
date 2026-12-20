@@ -1,0 +1,178 @@
+# 36 Years, 4 Assets: The Strategy That Beat Pure Momentum
+# channel: BestFolio (https://www.youtube.com/channel/UCsINWD-0UTj1nYmiQtGvdiw)
+# url: https://www.youtube.com/watch?v=y9VVoOaJy0s
+# uploaded: 20260506 | views: 77 | duration 10.5 min | model base.en beam 1
+
+[00:00] For the last 36 years, one tactical strategy has consistently outperformed pure momentum
+[00:05] approaches during the exact market conditions that break them.
+[00:10] Choppy sideways markets.
+[00:12] Correlated crashes.
+[00:15] The 2022 bond stock reversal.
+[00:17] While classic momentum strategies whip-sought and lost, this approach gained.
+[00:22] Its core idea is counterintuitive.
+[00:24] Instead of chasing the assets that went up most, its size is positioned based on how much they
+[00:28] fluctuate.
+[00:30] Less volatile assets get larger allocations.
+[00:34] More volatile assets get smaller ones.
+[00:37] The result is a portfolio that behaves like a shock absorber.
+[00:41] This is Kipness defensive adaptive KDA developed by Ilya Kipness starting in 2016.
+[00:48] Here is the problem every momentum based strategy shares.
+[00:51] Momentum works beautifully in trending markets.
+[00:54] Up trends stay up, down trends stay down.
+[00:57] You ride the trend and make money.
+[00:59] But markets are not always trending.
+[01:02] Sometimes they grind sideways for years.
+[01:04] Sometimes they reverse sharply, sometimes everything correlates to one.
+[01:08] That is the technical phrase for every asset falling together.
+[01:12] In these environments, pure momentum strategies whip-sought.
+[01:16] They buy at local highs and sell at local lows.
+[01:19] They chase signals that reverse.
+[01:21] Over 36 years, the best momentum strategies still win.
+[01:24] But they absorb years of painful whip-sought along the way.
+[01:27] Ilya Kipness, riding at Quantstrad Trade R starting in 2015, asked a different question.
+[01:33] What if you size positions based on real-life volatility rather than returns?
+[01:37] Not what went up, but how stable was its pass-up?
+[01:40] That question produced KDA.
+[01:42] KDA is a volatility weighted tactical strategy with an adaptive defensive overlay.
+[01:48] The design philosophy is fundamentally different from every strategy we cover on this channel.
+[01:53] Under ranking assets by momentum and picking winners, KDA allocates inverse proportional
+[01:58] to volatility.
+[01:59] Less volatile assets get bigger positions.
+[02:01] More volatile assets get smaller once.
+[02:03] This is called inverse volatility weighting, and it has a long academic history going back
+[02:07] to the risk parity literature of the 1990s.
+[02:10] Kipness then overlays a defensive rule.
+[02:13] If the overall market breath is weak, meaning too few offensive assets are trending up, KDA
+[02:18] scales down exposure proportionally.
+[02:21] The result is a portfolio that never swings hard in any direction.
+[02:26] Quiet during crises.
+[02:28] Modest in bull markets.
+[02:30] Consistent across regimes.
+[02:32] It was specifically designed to handle the environments where other tactical strategies
+[02:35] struggle.
+[02:36] Let me walk you through the actual mechanism.
+[02:43] KDA uses a basket of offensive assets, typically five or six.
+[02:48] Large cap US stocks, small cap US stocks, international developed markets, emerging
+[02:52] markets, real estate, commodities, every month for each asset you calculate three numbers.
+[02:58] The 12 month simple moving average momentum.
+[03:02] The realized volatility of daily returns over the last 60 days.
+[03:07] And the canary breath signal, meaning how many of the offensive assets have positive momentum.
+[03:13] Step 1.
+[03:15] For assets with positive momentum, calculate the inverse of their volatility.
+[03:19] That is one divided by volatility, normalize so the weights sum to one.
+[03:23] That is your offensive allocation.
+[03:27] Step 2.
+[03:28] Apply the defensive overlay.
+[03:30] If all six offensive assets are positive, keep 100% in the weighted defensive portfolio.
+[03:35] If only three are positive, put 50% in defensive bonds.
+[03:39] If zero are positive, 100% bonds.
+[03:42] The defensive allocation scales linearly with breath.
+[03:47] Step 3.
+[03:48] Rebalance once a month.
+[03:50] The whole system is rule based, with no manual parameter tuning.
+[03:53] KDA is one of the most computationally explicit tactical strategies, and that is by design.
+[03:59] Over 36 years from January 1990 through March 2026, KDA delivered a compound annual growth rate
+[04:06] of 9.5%.
+[04:09] The S&P 500 returned 10.6 over the same period.
+[04:13] So KDA slightly underperforms the S&P on raw return.
+[04:19] But the risk profile is dramatically different.
+[04:22] One drawdown of just minus 11.5% compared to the S&P's minus 55.
+[04:26] Volatility of 9.8%, a little more than half the S&P 17.
+[04:32] Sharp ratio of 0.95 versus 0.6 for the S&P.
+[04:38] Sortino ratio of 1.35, Calma ratio of 0.84.
+[04:43] These are risk adjusted numbers that rank among the best tactical strategies ever documented.
+[04:48] $100 invested in 1990 grew to about 2,800 by today.
+[04:52] The S&P reached about 3,600.
+[04:54] KDA gives up about $800 a final wealth compared to buy and hold, but with one fifth, the worst
+[05:00] case pain along the way.
+[05:03] Here is what 36 years of KDA looks like.
+[05:05] The cyan line is KDA.
+[05:07] The gray line is the S&P 500.
+[05:10] The pattern is distinctive.
+[05:12] For long stretches, KDA underperforms the S&P, particularly during strong bull markets.
+[05:17] You see this clearly in the late 90s tech boom, the 2003 to 2007 recovery and the 2010
+[05:23] to 2019 bull market.
+[05:26] In each of those periods, KDA trailed by as much as 20 percentage points in cumulative
+[05:30] terms.
+[05:31] But then the crashes come.
+[05:33] 2000, S&P down 49%.
+[05:36] KDA down 8, 2008, S&P down 55, KDA down 11.5, COVID-20, S&P down 34, KDA down 6.
+[05:47] 2022, S&P down 25, KDA down 7.
+[05:52] Each crisis is where KDA recovers the relative performance.
+[05:57] Because KDA never loses much, it does not need to recover much.
+[06:00] Over 36 years, the equity curves end up in similar places, but KDA got there without the
+[06:05] crashes that made most investors sell at the bottom.
+[06:08] Now let me give you the real picture.
+[06:10] KDA has three honest trade-offs.
+[06:12] First, sustained underperformance during bull markets.
+[06:15] KDA is structurally biased toward low volatility assets.
+[06:19] When high volatility assets like tech stocks rip, KDA is barely in them.
+[06:23] 2010 to 2019 was one of the longest bull markets in US history and KDA trailed the S&P by 9%
+[06:29] per year during that stretch, compounded over a decade that is more than twice the money
+[06:33] of the S&P.
+[06:35] Watching a quieter strategy underperform for 10 straight years requires patients most investors
+[06:39] do not have.
+[06:40] Second, the complexity penalty.
+[06:43] KDA uses volatility calculations, inverse weighting, breadth signals and defensive scaling.
+[06:49] The mechanics are explicit, but not simple.
+[06:52] You need to trust the mathematics rather than verify it visually.
+[06:57] Third, implementation friction.
+[07:00] Monthly volatility calculations require daily price data not just monthly closes.
+[07:05] You need more data pipeline than other tactile strategies.
+[07:08] Most retail tools do not calculate realized volatility on the fly, so you may need to script
+[07:12] your own implementation or rely on a platform that tracks it.
+[07:17] Let me walk through how KDA handled each major crisis.
+[07:21] 94 bond root.
+[07:23] Stocks flat, bonds down.
+[07:26] KDA's volatility weighting had allocated heavily to bonds, which hurt.
+[07:31] Lost about 4% for the year.
+[07:33] 97 Asia crisis.
+[07:36] Emerging markets crashed 40%.
+[07:38] KDA had reduced EM weight because of rising volatility.
+[07:41] Minor impact.
+[07:42] 2000.com crash.
+[07:44] S&P.
+[07:45] Down 49% across 3 years.
+[07:50] KDA's breadth signal went defensive in early 2001.
+[07:55] KDA finished the period down about 8%.
+[07:57] 2008 global financial crisis.
+[08:00] Bread signal triggered full defensive allocation by October 2007.
+[08:04] KDA lost 11.5% for the full GFC period against 55% for the S&P.
+[08:10] COVID-2020.
+[08:11] Sharp crash, sharper coverage.
+[08:13] KDA was partially defensive before the crash because emerging markets had been weakening.
+[08:18] Lost 6%.
+[08:20] 2022 bond stock correlation crisis.
+[08:23] KDA's bond allocation hurt, but the defensive overlay prevented severe losses.
+[08:28] Lost 7.
+[08:30] Six major stress tests.
+[08:32] KDA's largest drawdown was 11.5%.
+[08:36] KDA is built for a specific kind of investor.
+[08:39] First, people who specifically value risk adjusted performance over raw returns.
+[08:45] If your utility function weights drawdowns twice as heavily as gains, KDA dominates nearly
+[08:49] every other tactical strategy.
+[08:52] The Sotino ratio of 1.35 is among the best of any strategy, with a multi-decade track record.
+[08:57] Second, quantitative investors who trust mathematics over intuition.
+[09:03] KDA requires volatility calculations, inverse weighting, and breadth arithmetic.
+[09:08] If you prefer to understand the numbers deeply before deploying capital, KDA is rigorous enough
+[09:13] to reward that analysis.
+[09:15] Third, people with the psychological stamina to endure long stretches of underperformance.
+[09:20] KDA can trail by and hold for 5, 10, even 15 years during strong bull markets.
+[09:25] You have to hold the strategy through that discomfort to capture the crisis protection
+[09:29] benefit.
+[09:30] Fourth, investors managing larger portfolios where downside protection has outsized value.
+[09:35] The difference between a minus 11% drawdown and a minus 50% drawdown is hundreds of thousands
+[09:40] of dollars on a million dollar portfolio.
+[09:43] If you want to implement KDA, best folio tracks the live volatility weights and breadth signal
+[09:48] every month.
+[09:49] You see exactly which assets have positive momentum, their current 60-day volatilities, the inverse
+[09:54] weighted offensive allocation, and the defensive scaling factor.
+[09:59] Full back-death data goes back to 1990.
+[10:02] There are 80 other tactical strategies tracked at the same level of detail, including the
+[10:05] momentum-based strategies KDA was designed to complement.
+[10:10] Link in the description.
+[10:11] If you found this useful, subscribe.
+[10:13] I break down a different strategy every week with real data, honest trade-offs, and no hype.
+[10:19] Next week, a strategy that combines momentum signals with multiple timeframes for greater
+[10:23] stability during regime changes.
+[10:26] See you then.

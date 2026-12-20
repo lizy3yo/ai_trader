@@ -1,0 +1,92 @@
+{
+ "qsGods8F-9c_1993": {
+  "cagr": 5.21,
+  "dd": -34.3,
+  "sharpe": 0.59,
+  "b_cagr": 10.53,
+  "b_dd": -55.2,
+  "b_sharpe": 0.76,
+  "pass": false
+ },
+ "qsGods8F-9c_2007": {
+  "cagr": 7.05,
+  "dd": -33.7,
+  "sharpe": 0.72,
+  "b_cagr": 10.2,
+  "b_dd": -55.2,
+  "b_sharpe": 0.72,
+  "pass": false
+ },
+ "nOnMtJr87WY_fx_1.0_1": {
+  "trades": 241,
+  "avgR": -3.343,
+  "t": -3.7,
+  "win": 24.5,
+  "mkts": "0/7",
+  "best_session": "NY pm 12-17 (-0.705)",
+  "pass": false
+ },
+ "nOnMtJr87WY_all_1.0_1": {
+  "trades": 320,
+  "avgR": -2.774,
+  "t": -2.78,
+  "win": 25.3,
+  "mkts": "2/11",
+  "best_session": "NY pm 12-17 (+0.367)",
+  "pass": false
+ },
+ "nOnMtJr87WY_fx_1.0_0": {
+  "trades": 351,
+  "avgR": -2.812,
+  "t": -3.44,
+  "win": 29.1,
+  "mkts": "0/7",
+  "best_session": "NY pm 12-17 (+0.697)",
+  "pass": false
+ },
+ "nOnMtJr87WY_all_1.0_0": {
+  "trades": 514,
+  "avgR": -1.575,
+  "t": -1.88,
+  "win": 30.9,
+  "mkts": "4/11",
+  "best_session": "NY pm 12-17 (+0.737)",
+  "pass": false
+ },
+ "nOnMtJr87WY_fx_0.5_1": {
+  "trades": 416,
+  "avgR": -0.539,
+  "t": -1.08,
+  "win": 32.5,
+  "mkts": "2/7",
+  "best_session": "London 03-08 (+3.381)",
+  "pass": false
+ },
+ "nOnMtJr87WY_all_0.5_1": {
+  "trades": 583,
+  "avgR": -0.327,
+  "t": -0.65,
+  "win": 31.4,
+  "mkts": "5/11",
+  "best_session": "London 03-08 (+3.950)",
+  "pass": false
+ },
+ "nOnMtJr87WY_fx_0.5_0": {
+  "trades": 1020,
+  "avgR": -0.623,
+  "t": -2.07,
+  "win": 34.8,
+  "mkts": "1/7",
+  "best_session": "London 03-08 (+1.171)",
+  "pass": false
+ },
+ "nOnMtJr87WY_all_0.5_0": {
+  "trades": 1476,
+  "avgR": -0.444,
+  "t": -1.64,
+  "win": 34.6,
+  "mkts": "3/11",
+  "best_session": "London 03-08 (+1.594)",
+  "pass": false
+ }
+}

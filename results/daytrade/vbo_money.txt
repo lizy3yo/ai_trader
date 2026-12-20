@@ -1,0 +1,10 @@
+US100 volatility breakout k 0.5, 2R disaster stop only, 2021-01 -> 2026-11: 1118 trades (15.7 a month), avg +0.064 x risk, win 58%, median stop 247 points
+   start $500: fixed 2% of start -> average $10/month, median $10, worst month $-20, months up 65% | compounding 2% -> $500 became $592 (traded 13% of signals with the min lot)
+   start $1,000: fixed 2% of start -> average $20/month, median $21, worst month $-40, months up 65% | compounding 2% -> $1,000 became $3,164 (traded 96% of signals with the min lot)
+   start $2,500: fixed 2% of start -> average $51/month, median $52, worst month $-100, months up 65% | compounding 2% -> $2,500 became $8,100 (traded 100% of signals with the min lot)
+   start $5,000: fixed 2% of start -> average $101/month, median $105, worst month $-200, months up 65% | compounding 2% -> $5,000 became $17,664 (traded 100% of signals with the min lot)
+US100 volatility breakout k 0.5, stop at the open, 2021-01 -> 2026-11: 1118 trades (15.7 a month), avg +0.149 x risk, win 52%, median stop 110 points
+   start $500: fixed 2% of start -> average $23/month, median $18, worst month $-63, months up 69% | compounding 2% -> $500 became $7,277 (traded 99% of signals with the min lot)
+   start $1,000: fixed 2% of start -> average $47/month, median $36, worst month $-125, months up 69% | compounding 2% -> $1,000 became $16,548 (traded 100% of signals with the min lot)
+   start $2,500: fixed 2% of start -> average $117/month, median $89, worst month $-313, months up 69% | compounding 2% -> $2,500 became $46,456 (traded 100% of signals with the min lot)
+   start $5,000: fixed 2% of start -> average $234/month, median $179, worst month $-626, months up 69% | compounding 2% -> $5,000 became $98,916 (traded 100% of signals with the min lot)

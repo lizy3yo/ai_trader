@@ -1,0 +1,165 @@
+{
+ "gH4QPEGD_0g_SPY": {
+  "trades": 87,
+  "win": 75.9,
+  "avg_pct": 3.12,
+  "pf": 10.86,
+  "cagr": 8.14
+ },
+ "gH4QPEGD_0g_QQQ": {
+  "trades": 89,
+  "win": 82.0,
+  "avg_pct": 2.12,
+  "pf": 2.9,
+  "cagr": 5.58
+ },
+ "gH4QPEGD_0g": {
+  "trades": 1454,
+  "win": 66.1,
+  "avg_pct": 1.5,
+  "t": 4.68,
+  "mkts": "38/54",
+  "random_pct": 2.31
+ },
+ "fQoxfGzRsSA_13_1": {
+  "trades": 1148,
+  "avgR": 0.007,
+  "t": 0.95,
+  "win": 90.6,
+  "mkts": "6/10",
+  "best_session": "London 03-08 (+0.031)",
+  "pass": false
+ },
+ "fQoxfGzRsSA_9_10": {
+  "trades": 183,
+  "avgR": 0.114,
+  "t": 1.5,
+  "win": 59.0,
+  "mkts": "6/10",
+  "best_session": "NY pm 12-17 (+0.277)",
+  "pass": false
+ },
+ "a-D-qbFkOeQ_tom1": {
+  "cagr": 1.32,
+  "dd": -12.9,
+  "sharpe": 0.33,
+  "bh_cagr": 10.56,
+  "bh_dd": -55.2,
+  "bh_sharpe": 0.76,
+  "pass": false
+ },
+ "a-D-qbFkOeQ_tom8": {
+  "cagr": 5.95,
+  "dd": -22.1,
+  "sharpe": 0.64,
+  "bh_cagr": 10.56,
+  "bh_dd": -55.2,
+  "bh_sharpe": 0.76,
+  "pass": false
+ },
+ "a-D-qbFkOeQ_fabian": {
+  "cagr": 4.75,
+  "dd": -22.0,
+  "sharpe": 0.52,
+  "bh_cagr": 8.4,
+  "bh_dd": -54.6,
+  "bh_sharpe": 0.57,
+  "pass": false
+ },
+ "a-D-qbFkOeQ_faber": {
+  "cagr": 9.14,
+  "dd": -19.8,
+  "sharpe": 0.83,
+  "bh_cagr": 10.84,
+  "bh_dd": -50.8,
+  "bh_sharpe": 0.76,
+  "pass": false
+ },
+ "FYCmh00SHGA_60/40": {
+  "cagr": 7.92,
+  "dd": -29.8,
+  "sharpe": 0.86,
+  "bh_cagr": 10.2,
+  "bh_dd": -55.2,
+  "bh_sharpe": 0.72,
+  "pass": false
+ },
+ "FYCmh00SHGA_75/25 (Bogle age 25)": {
+  "cagr": 8.84,
+  "dd": -40.1,
+  "sharpe": 0.79,
+  "bh_cagr": 10.2,
+  "bh_dd": -55.2,
+  "bh_sharpe": 0.72,
+  "pass": false
+ },
+ "FYCmh00SHGA_Buffett 90/10": {
+  "cagr": 9.54,
+  "dd": -50.1,
+  "sharpe": 0.74,
+  "bh_cagr": 10.2,
+  "bh_dd": -55.2,
+  "bh_sharpe": 0.72,
+  "pass": true
+ },
+ "FYCmh00SHGA_All-Weather": {
+  "cagr": 6.42,
+  "dd": -23.8,
+  "sharpe": 0.79,
+  "bh_cagr": 10.2,
+  "bh_dd": -55.2,
+  "bh_sharpe": 0.72,
+  "pass": false
+ },
+ "FYCmh00SHGA_Permanent": {
+  "cagr": 6.6,
+  "dd": -17.5,
+  "sharpe": 0.9,
+  "bh_cagr": 10.2,
+  "bh_dd": -55.2,
+  "bh_sharpe": 0.72,
+  "pass": false
+ },
+ "FYCmh00SHGA_Golden Butterfly": {
+  "cagr": 7.1,
+  "dd": -20.7,
+  "sharpe": 0.86,
+  "bh_cagr": 10.2,
+  "bh_dd": -55.2,
+  "bh_sharpe": 0.72,
+  "pass": false
+ },
+ "wSF9XsznGak": {
+  "trades": 5587,
+  "avgR": -0.51,
+  "t": -47.23,
+  "win": 24.1,
+  "mkts": "0/11",
+  "best_session": "Overlap 08-12 (-0.466)",
+  "pass": false
+ },
+ "wSF9XsznGak_nasdaq": {
+  "trades": 483,
+  "avgR": -0.32,
+  "t": -7.75,
+  "win": 33.7
+ },
+ "F8iJURzgOKg_1": {
+  "trades": 19350,
+  "avgR": -0.093,
+  "t": -14.95,
+  "win": 45.0,
+  "mkts": "1/8",
+  "best_session": "Asia 19-03 (-0.093)",
+  "pass": false
+ },
+ "F8iJURzgOKg_3": {
+  "trades": 19350,
+  "avgR": -0.087,
+  "t": -10.98,
+  "win": 39.1,
+  "mkts": "2/8",
+  "best_session": "Asia 19-03 (-0.087)",
+  "pass": false
+ }
+}

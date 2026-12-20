@@ -1,0 +1,122 @@
+# One Filter, Profit/Drawdown 3.86 → 6.68: ZigZag Trend Following System, 12-Year Backtest on 18 Pairs
+# channel: Vasyl Lavrinenko | Trading Systems & Data Lab (https://www.youtube.com/channel/UCLSnUNhErvcxUfl3zEnvlfg)
+# url: https://www.youtube.com/watch?v=nOnMtJr87WY
+# uploaded: 20261110 | views: 41 | duration 9.4 min | model base.en beam 1
+
+[00:01] My live trend says to make $97,139 in a 12 year test on 18 Forex pairs.
+[00:11] Then I added one simple filter.
+[00:13] It skips about a third of the trades.
+[00:16] And the same system made $111,088, while the largest drawdown fell from $25,000 to $16,600.
+[00:25] Profits drawdown went from 3.86 to 6.68.
+[00:31] Here is the filter and how I tested it from 2015 to 2020 and from 2021 to 2026.
+[00:39] The system and its signal, how I tested the filter.
+[00:43] Both paths of history.
+[00:45] The recent years, the report by pair and why 72 hours.
+[00:50] This is the same system as in my earlier video about trend following on the zigzag.
+[00:56] The link is in the description.
+[00:59] There I showed how it was built and why I choose settings on one part of history and
+[01:04] check them on another.
+[01:06] Since then I've run it on 12 years of my broker's tick data.
+[01:10] From January 2015 to October 2026.
+[01:15] On the 18 currency pairs, it trades now.
+[01:18] First, the physics of the signal.
+[01:21] The zigzag peak is confirmed only after a large part of the move is already gone, so
+[01:27] entering at a peak loses.
+[01:29] Instead, the system draws a channel through the last 8 peaks and the last 8 troughs.
+[01:36] When that channel turns inside out, the trend has changed and the system enters in the new
+[01:42] direction.
+[01:43] It holds the position until the opposite signal.
+[01:46] A typical trade lasts about 2 and a half days.
+[01:50] What carries the edge?
+[01:51] I took the engine apart.
+[01:54] When I traded only the slope of the same channel, the result went to zero.
+[01:59] When I replaced the real peaks with random points, it lost heavily.
+[02:04] So the profit comes from one event.
+[02:06] The channel turning inside out on real highs and lows.
+[02:11] That is the part I never change.
+[02:14] The method is the same as before.
+[02:16] Every trade is simulated on real ticks, with the spread and the commission and lock sizes
+[02:23] as on my account.
+[02:25] The settings of each pair were chosen on 2025 and 2026 and nothing was retuned for this test.
+[02:33] So the 10 years before that never took part in choosing anything.
+[02:38] And before running the test, I wrote down the rules a result must pass.
+[02:43] The system as it was 26,700 trades, plus $97,139.9 of 12 years in profit.
+[02:53] But the largest drawdown was $25,192.
+[02:58] And in the second half of history, profit to drawdown was only $1.94.
+[03:04] That is what I wanted to fix.
+[03:06] Now the filter.
+[03:08] Sometimes the signal comes late.
+[03:10] Over the last three days, the price has already run far in the direction of the trade and the
+[03:15] entry simply chases it.
+[03:18] So before each entry, the system measures the move of the last 72 hours in the direction
+[03:25] of the trade in the units of its own zigzag step.
+[03:29] If the price has already moved, more than half a step that way, the trade is skipped.
+[03:36] About two thirds of the trades pass.
+[03:39] Why does it help?
+[03:40] Look at the trades it skips.
+[03:43] The trades it keeps earned $6.51 each against 3.64 for all trades.
+[03:56] The filter does not change the signal.
+[03:59] It removes entries that come after the move.
+[04:02] 12 years with the filter, 17,000 trades, $111,88 and the largest drawdown of 16,622.
+[04:12] More profit with a third fewer trades and a third less drawdown.
+[04:16] Profit to drawdown 6.68 against 3.86.
+[04:21] Now each half in detail, 2015 to 2020.
+[04:25] Without the filter, $48,349 drawdown 18,597.
+[04:33] With the filter, $46,292 drawdown 15,036.
+[04:39] Just the same profit from 9,000 trades instead of 14,000.
+[04:43] The average trade grew from 343 to 516, 2021 to 2026, where the system was weaker.
+[04:51] Without the filter, $48,790 drawdown 25,192.
+[04:58] With the filter, $64,796, drawdown 16,622.
+[05:04] Start up a third, drawdown down a third and profit to drawdown doubled from 1.94 to 3.9.
+[05:12] The worst month fell from minus 8,145 to minus 4,775.
+[05:19] Subscribe so you don't miss the next data analysis videos.
+[05:24] Year by year the filter works where it is needed.
+[05:26] 2019 turned from a loss into a profit.
+[05:30] The loss of 2022 was cut almost in half.
+[05:34] And 2021 went from 1,000 to 9,600.
+[05:39] In strong trend years, by 2017, it gives up part of the profit.
+[05:44] That is the price of skipping late entries.
+[05:48] Now the recent years 2025 and 2026 up to October 20.
+[05:54] The filter keeps almost the same profit, $32,038 against $32,649, just 2% less from 2,100
+[06:04] trades instead of 3,300.
+[06:07] But the largest drawdown falls by 40% from 4,536 to $2,000 to $2,735.
+[06:15] Profit to drawdown rises from 7.2 to 11.72.
+[06:20] This year alone, the drawdown was cut by more than half.
+[06:24] And in August, the worst month, the loss shrank from 3,726 to $1,538, the report by pair.
+[06:35] 14 of 18 pairs improved profit to drawdown.
+[06:39] The biggest winners AUDCA from 1,900 to 7,150 dollars.
+[06:45] USD JPY from 1,000 to almost 5,000.
+[06:48] EUR ZGBP from 16,800 to 20,900.
+[06:53] In NZ DUSD from a ratio of 2.9 to 7.8.
+[06:57] And the pair is where it hurt.
+[07:00] EUR USD stayed strong, but fell from 18,000 to 11,700.
+[07:05] GBP USD went from plus 4,000 to minus 1,300.
+[07:10] And GBP CA GAD slipped below zero.
+[07:14] I keep the filter on our pairs anyway, choosing pairs by these numbers would be fitting to the past.
+[07:19] Was it visible in the data?
+[07:21] Yes, without knowing the future.
+[07:24] Choose the filter on 2015 to 2020 only.
+[07:28] And on the next 6 years, it still raises profit to drawdown from 1.94 to 2.66.
+[07:35] Out of 70 versions of the filter, 62 beat the system without it.
+[07:40] And when I skipped the same share of trades at random 1,000 times, the median was 3.38.
+[07:50] And only 1 in 1,000 reached 6.68.
+[07:55] Why 72 hours?
+[07:56] Because it sits on a wide plateau, not on a lucky point.
+[08:01] Every window from 12 to 72 hours, with every threshold I tried, 42 versions in all.
+[08:07] Beat the system without a filter.
+[08:10] From 4.5 to 6.7 against 3.86.
+[08:14] With the 72 hour window, all seven thresholds land between 5.8 and 6.7.
+[08:22] So the exact setting hardly matters.
+[08:24] What matters is the idea, do not chase a move that has already happened.
+[08:29] Since November 10, 2026, this filter runs in my advisors on all 18 pairs.
+[08:36] Three habits.
+[08:37] One, before adding a filter, look at what it removes here, 9,000 trades that lost money together.
+[08:44] Two, check both halves of history, not only the total.
+[08:49] Three, compare with skipping trades at random.
+[08:52] A filter is real only for beats luck.
+[08:55] In my courses, you learn to run these checks on your own system in Python.
+[09:00] If this was useful, subscribe to the channel, like the video and turn on notifications
+[09:06] so you don't miss the next test.
+[09:09] And tell me in the comments which idea should I test next.
+[09:14] My Telegram channel, DataLab, is in the description.
+[09:18] Subscribers there get my courses with full code and data for free.

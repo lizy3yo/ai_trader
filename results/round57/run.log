@@ -1,0 +1,36 @@
+ETHUSD [today] 8s: 30 630, 60 323
+BTCUSD [today] 8s: 30 618, 60 308
+GOLD [today] 8s: 30 582, 60 320
+[today] done in 9s
+GOLD [today_x1.5] 7s: 30 575, 60 317
+ETHUSD [today_x1.5] 7s: 30 626, 60 323
+BTCUSD [today_x1.5] 7s: 30 618, 60 308
+[today_x1.5] done in 8s
+GOLD [net] 7s: 30 573, 60 317
+ETHUSD [net] 7s: 30 590, 60 316
+BTCUSD [net] 7s: 30 575, 60 300
+[net] done in 8s
+Round 57: the second leg on 30-minute / 1-hour bars for gold longs and crypto shorts (plan: results/ROUND57_PLAN.md). Today's XM costs; 1R = the leg's 3-ATR stop; $ = R x $33.
+
+   GOLD LONG 30-minute: fail; markets up 1/1; random copies -0.024R (beat 94%); x1.5 +0.071 / -0.034; old spreads 2017-22 +0.048
+        BUILD: 326 trades, win 40%, avg +0.073R, $+11/month, t 1.06, years up 3/6, worst drop $-761
+        CHECK: 124 trades, win 33%, avg -0.013R, $-2/month, t -0.11, years up 1/2, worst drop $-412
+        EXAM: 108 trades, win 51%, avg +0.378R, $+59/month, t 2.63, years up 2/2, worst drop $-203
+   GOLD LONG 60-minute: fail; markets up 1/1; random copies +0.024R (beat 84%); x1.5 +0.096 / +0.278; old spreads 2017-22 +0.085
+        BUILD: 179 trades, win 35%, avg +0.095R, $+8/month, t 0.82, years up 3/6, worst drop $-496
+        CHECK: 64 trades, win 39%, avg +0.280R, $+25/month, t 1.62, years up 2/2, worst drop $-124
+        EXAM: 61 trades, win 62%, avg +0.266R, $+23/month, t 2.74, years up 2/2, worst drop $-80
+   CRYPTO SHORT 30-minute: fail; markets up 1/2; random copies -0.041R (beat 98%); x1.5 +0.024 / -0.159; old spreads 2017-22 -0.176
+        BUILD: 660 trades, win 35%, avg +0.052R, $+16/month, t 0.79, years up 3/6, worst drop $-1,065
+        CHECK: 279 trades, win 28%, avg -0.131R, $-50/month, t -1.53, years up 0/2, worst drop $-1,379
+        EXAM: 306 trades, win 31%, avg -0.002R, $-1/month, t -0.02, years up 1/2, worst drop $-1,162
+          BTCUSD: BUILD 315 tr +0.117R $+17/mo | CHECK 141 tr -0.163R $-32/mo | EXAM 162 tr -0.003R $-1/mo
+          ETHUSD: BUILD 345 tr -0.007R $-1/mo | CHECK 138 tr -0.098R $-19/mo | EXAM 144 tr -0.000R $-0/mo
+   CRYPTO SHORT 60-minute: fail; markets up 1/2; random copies -0.015R (beat 92%); x1.5 +0.033 / +0.095; old spreads 2017-22 -0.168
+        BUILD: 345 trades, win 37%, avg +0.061R, $+10/month, t 0.69, years up 3/6, worst drop $-724
+        CHECK: 125 trades, win 32%, avg +0.140R, $+24/month, t 0.76, years up 2/2, worst drop $-494
+        EXAM: 158 trades, win 30%, avg +0.046R, $+10/month, t 0.31, years up 2/2, worst drop $-640
+          BTCUSD: BUILD 160 tr +0.135R $+10/mo | CHECK 64 tr +0.044R $+4/mo | EXAM 84 tr -0.057R $-7/mo
+          ETHUSD: BUILD 185 tr -0.004R $-0/mo | CHECK 61 tr +0.242R $+20/mo | EXAM 74 tr +0.162R $+17/mo
+
+Summary: 0 of 4 pass.

@@ -1,0 +1,69 @@
+# ============================================================
+# ANALYST bot 1 of 2: Bitcoin, re-checks the market at every 4-hour close (H4)
+# Asks 10 trend questions. Buys when all 10 say up, sells once no more than half do. Longs only.
+# DEMO ONLY. Risks 2% of the WHOLE account balance per trade. Loses about 2 of 3 trades.
+# Same Bitcoin / Ethereum trends as the Keltner, risk-taker and bold bots: run one of them, not several.
+# Plan + results: results/ROUND112_PLAN.md. Start both with run_analyst.bat.
+# ============================================================
+
+mt5:
+  login: 0
+  password: ""
+  server: ""
+  terminal_path: ""
+
+symbol: "BTCUSD"
+magic: 620121            # unique - never share a magic between configs
+
+capital:
+  allocated: 1650.0
+  hard_max: 1650.0
+  compound: account     # size off the WHOLE account balance: all bots compound together (2026-12-06)
+
+risk:
+  base_risk_pct: 2.0      # the standard 2% level
+  max_risk_pct: 2.0
+  step_up_pct: 0.0
+  step_up_after_wins: 3
+  drop_to_base_on_loss: true
+  daily_loss_limit: 165.0      # 10% of $1,650, this bot only
+  close_positions_on_limit: true
+  max_open_positions: 1
+  max_spread_points: 8000
+  min_equity_stop: 100.0
+
+strategy:
+  name: "lt_analyst"
+  params:
+    enter: 1.0            # all 10 votes up
+    leave: 0.0            # out when no more than half still say up
+  timeframe: "H4"
+  ema_trend: 200          # unused (trend: 0)
+  atr_period: 14
+  atr_sl_mult: 3.0        # backup stop on the broker's server
+  atr_tp_mult: 50.0       # effectively no target: the votes decide the exit
+  cooldown_bars: 0
+
+session:
+  trade_start: "00:00"
+  trade_end: "23:59"
+  friday_close: "23:59"
+  weekends: true          # crypto trades 7 days a week
+  poll_seconds: 10
+
+tracking:
+  db_path: "data/trades_analyst_btc.db"
+  csv_path: "data/trades_analyst_btc.csv"
+
+backtest:
+  data_csv: "data/btcusd_h4.csv"
+  bars: 20000
+  spread_points: 4000
+  use_bar_spread: true
+  spread_ref_price: 75930.0
+  commission_per_lot: 0.0
+  swap_long_points: -3220.34
+  swap_short_points: -2146.89
+  swap_triple_weekday: -1
+  swap_ref_price: 75930.0
+  swap_every_day: true

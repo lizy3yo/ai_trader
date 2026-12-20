@@ -1,0 +1,2 @@
+CHECK: model trades 216 (longs 166, shorts 50); avg long +0.180R, avg short +0.210R, all +0.187R ($+55/mo) | buy at every 3rd hour +0.134R, sell -0.192R | always long one at a time: 207 trades +0.074R ($+21/mo)
+EXAM: model trades 229 (longs 191, shorts 38); avg long +0.101R, avg short -0.049R, all +0.076R ($+25/mo) | buy at every 3rd hour +0.082R, sell -0.122R | always long one at a time: 236 trades +0.091R ($+31/mo)

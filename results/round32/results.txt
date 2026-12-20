@@ -1,0 +1,42 @@
+Round 32: the storm score chooses when trend systems enter (plan: results/ROUND32_PLAN.md). Today's XM costs; $ = R x $33.
+
+A. Average R per trade by the storm score at entry (thirds: calm / middle / storm; cut-offs from earlier years)
+   KELTNER-4H   BUILD (in-sample scores): all 2254 trades +0.043R | calm  598 trades -0.016R | middle  635 trades +0.010R | storm 1021 trades +0.099R | no score: 27
+   KELTNER-4H   CHECK (unseen          ): all  831 trades -0.015R | calm  199 trades -0.098R | middle  258 trades -0.038R | storm  374 trades +0.044R | no score: 0
+   KELTNER-4H   EXAM  (unseen          ): all  752 trades +0.018R | calm  174 trades -0.157R | middle  174 trades +0.072R | storm  404 trades +0.071R | no score: 0
+   DONCHIAN-1H  BUILD (in-sample scores): all 2509 trades -0.011R | calm  244 trades -0.185R | middle  628 trades -0.066R | storm 1637 trades +0.036R | no score: 40
+   DONCHIAN-1H  CHECK (unseen          ): all  936 trades -0.062R | calm  101 trades -0.040R | middle  250 trades -0.154R | storm  585 trades -0.027R | no score: 0
+   DONCHIAN-1H  EXAM  (unseen          ): all  845 trades +0.002R | calm   98 trades -0.189R | middle  202 trades -0.017R | storm  545 trades +0.044R | no score: 0
+   LIVE BOTS    BUILD (in-sample scores): all  294 trades +0.455R | calm   24 trades +0.089R | middle   84 trades +0.250R | storm  186 trades +0.594R | no score: 25
+   LIVE BOTS    CHECK (unseen          ): all  141 trades +0.525R | calm    7 trades +0.301R | middle   21 trades -0.198R | storm  113 trades +0.673R | no score: 0
+   LIVE BOTS    EXAM  (unseen          ): all  133 trades +0.236R | calm    3 trades +0.256R | middle   24 trades -0.093R | storm  106 trades +0.310R | no score: 0
+
+B. The 6 candidates (gate in BOTH 2023-24 and 2025-26)
+   KELTNER-4H   STORM-ONLY: fail
+      CHECK: kept 357 of 831 avg +0.038R vs removed -0.056R, random -0.014R (beat 85%); $/month all -18 -> kept +19 (at equal drop +41); drop -2,335 -> -1,067; x1.5 ok True -> no
+      EXAM: kept 379 of 752 avg +0.077R vs removed -0.041R, random +0.020R (beat 88%); $/month all +20 -> kept +42 (at equal drop +71); drop -1,266 -> -742; x1.5 ok True -> no
+   KELTNER-4H   NOT-CALM  : fail
+      CHECK: kept 654 of 831 avg -0.002R vs removed -0.065R, random -0.016R (beat 74%); $/month all -18 -> kept -2 (at equal drop -3); drop -2,335 -> -1,678; x1.5 ok True -> no
+      EXAM: kept 591 of 752 avg +0.061R vs removed -0.138R, random +0.019R (beat 96%); $/month all +20 -> kept +52 (at equal drop +69); drop -1,266 -> -948; x1.5 ok True -> ok
+   DONCHIAN-1H  STORM-ONLY: fail
+      CHECK: kept 559 of 936 avg -0.034R vs removed -0.105R, random -0.062R (beat 82%); $/month all -80 -> kept -26 (at equal drop -60); drop -2,613 -> -1,125; x1.5 ok True -> no
+      EXAM: kept 523 of 845 avg +0.038R vs removed -0.055R, random +0.002R (beat 84%); $/month all +3 -> kept +28 (at equal drop +43); drop -1,504 -> -986; x1.5 ok True -> no
+   DONCHIAN-1H  NOT-CALM  : fail
+      CHECK: kept 857 of 936 avg -0.058R vs removed -0.106R, random -0.062R (beat 63%); $/month all -80 -> kept -69 (at equal drop -80); drop -2,613 -> -2,240; x1.5 ok True -> no
+      EXAM: kept 762 of 845 avg +0.017R vs removed -0.136R, random +0.003R (beat 85%); $/month all +3 -> kept +19 (at equal drop +22); drop -1,504 -> -1,303; x1.5 ok True -> no
+   LIVE BOTS    STORM-ONLY: fail
+      CHECK: kept 108 of 141 avg +0.725R vs removed -0.129R, random +0.524R (beat 99%); $/month all +102 -> kept +108 (at equal drop +113); drop -350 -> -334; x1.5 ok True -> ok
+      EXAM: kept 96 of 133 avg +0.295R vs removed +0.085R, random +0.238R (beat 69%); $/month all +45 -> kept +41 (at equal drop +64); drop -547 -> -347; x1.5 ok True -> no
+   LIVE BOTS    NOT-CALM  : fail
+      CHECK: kept 134 of 141 avg +0.537R vs removed +0.301R, random +0.526R (beat 54%); $/month all +102 -> kept +99 (at equal drop +74); drop -350 -> -468; x1.5 ok True -> no
+      EXAM: kept 131 of 133 avg +0.246R vs removed -0.433R, random +0.236R (beat 61%); $/month all +45 -> kept +46 (at equal drop +47); drop -547 -> -541; x1.5 ok True -> no
+
+C. Each live bot before / after (unseen years, $ at $33 a trade)
+   GOLD    CHECK: all 39 trades +0.434R $+23/mo drop $-104 | STORM-ONLY 36 trades +0.498R $+25/mo drop $-104 | NOT-CALM 39 trades +0.434R $+23/mo drop $-104 (no score 0)
+   GOLD    EXAM: all 45 trades +0.429R $+28/mo drop $-114 | STORM-ONLY 31 trades +0.425R $+19/mo drop $-104 | NOT-CALM 45 trades +0.429R $+28/mo drop $-114 (no score 0)
+   BTCUSD  CHECK: all 53 trades +0.715R $+52/mo drop $-178 | STORM-ONLY 36 trades +1.085R $+54/mo drop $-178 | NOT-CALM 49 trades +0.729R $+49/mo drop $-227 (no score 0)
+   BTCUSD  EXAM: all 48 trades +0.032R $+2/mo drop $-214 | STORM-ONLY 33 trades -0.005R $-0/mo drop $-258 | NOT-CALM 48 trades +0.032R $+2/mo drop $-214 (no score 0)
+   ETHUSD  CHECK: all 49 trades +0.391R $+26/mo drop $-229 | STORM-ONLY 36 trades +0.592R $+29/mo drop $-193 | NOT-CALM 46 trades +0.419R $+26/mo drop $-250 (no score 0)
+   ETHUSD  EXAM: all 40 trades +0.265R $+15/mo drop $-337 | STORM-ONLY 32 trades +0.478R $+22/mo drop $-255 | NOT-CALM 38 trades +0.302R $+16/mo drop $-331 (no score 0)
+
+Summary: 0 of 6 pass.

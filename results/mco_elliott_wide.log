@@ -1,0 +1,358 @@
+done GOLD
+done GBPUSD
+done USDJPY
+done EURUSD
+done BTCUSD
+done ETHUSD
+done US500Cash
+done US100Cash
+done USDCHF
+done AUDUSD
+done USDCAD
+done NZDUSD
+done FRA40Cash
+done EU50Cash
+done US30Cash
+done US2000Cash
+done UK100Cash
+done GER40Cash
+done CA60Cash
+done HK50Cash
+done JP225Cash
+done AUS200Cash
+== 15min k2.5/0.5 both
+   BTCUSD     n   21 ( 1.1/mo) win  38% avg +0.083R t  +0.3 | build -0.549 check +0.072 exam +0.567
+   ETHUSD     n 19
+   GOLD       n   20 ( 1.1/mo) win  40% avg -0.042R t  -0.1 | build -0.180 check +1.126 exam -0.998
+   EURUSD     n 15
+   GBPUSD     n 15
+   USDJPY     n 18
+   USDCHF     n 12
+   USDCAD     n 13
+   AUDUSD     n   20 ( 1.1/mo) win  45% avg -0.084R t  -0.3 | build -0.152 check +0.061 exam +0.076
+   NZDUSD     n 10
+   US500Cash  n 13
+   US100Cash  n 15
+   US30Cash   n 10
+   US2000Cash n 15
+   GER40Cash  n 17
+   UK100Cash  n 12
+   FRA40Cash  n 12
+   EU50Cash   n 8
+   JP225Cash  n 12
+   HK50Cash   n 18
+   AUS200Cash n 17
+   CA60Cash   n 2
+   ALL        n  314 ( 3.0/mo) win  34% avg -0.119R t  -1.6 | build -0.123 check -0.140 exam -0.092
+   double spread: n  271 ( 2.7/mo) win  33% avg -0.165R t  -2.0 | build -0.140 check -0.210 exam -0.181
+   zero costs:    n  380 ( 3.5/mo) win  40% avg +0.043R t  +0.6 | build +0.067 check -0.040 exam +0.061
+   random entries, same geometry (20 seeds): n 6246 (52.5/mo) win  34% avg -0.149R t  -8.7 | build -0.161 check -0.123 exam -0.148
+   VERDICT 15min k2.5/0.5 both: FAIL (beats random every period: False)
+== 15min k2.5/0.75 both
+   BTCUSD     n   24 ( 1.0/mo) win  38% avg -0.002R t  -0.0 | build -1.012 check +0.494 exam +0.234
+   ETHUSD     n   25 ( 1.1/mo) win  24% avg -0.353R t  -1.5 | build -0.342 check -0.626 exam -0.259
+   GOLD       n   22 ( 1.0/mo) win  45% avg +0.166R t  +0.5 | build -0.256 check +1.026 exam +0.269
+   EURUSD     n 11
+   GBPUSD     n 17
+   USDJPY     n   21 ( 1.1/mo) win  33% avg -0.078R t  -0.3 | build -0.030 check -0.627 exam +0.127
+   USDCHF     n 11
+   USDCAD     n 9
+   AUDUSD     n   20 ( 1.2/mo) win  30% avg -0.381R t  -1.5 | build -0.290 check +0.061 exam -0.652
+   NZDUSD     n 14
+   US500Cash  n 9
+   US100Cash  n 18
+   US30Cash   n 8
+   US2000Cash n 18
+   GER40Cash  n 17
+   UK100Cash  n 18
+   FRA40Cash  n 11
+   EU50Cash   n 8
+   JP225Cash  n 12
+   HK50Cash   n 11
+   AUS200Cash n 12
+   CA60Cash   n 4
+   ALL        n  320 ( 3.0/mo) win  36% avg -0.083R t  -1.1 | build -0.112 check +0.039 exam -0.116
+   double spread: n  276 ( 2.7/mo) win  34% avg -0.142R t  -1.7 | build -0.161 check -0.053 exam -0.168
+   zero costs:    n  393 ( 3.6/mo) win  41% avg +0.076R t  +1.0 | build +0.074 check +0.190 exam -0.015
+   random entries, same geometry (20 seeds): n 6371 (53.5/mo) win  35% avg -0.117R t  -6.9 | build -0.143 check -0.053 exam -0.109
+   VERDICT 15min k2.5/0.75 both: FAIL (beats random every period: False)
+== 15min k2.5/1.0 both
+   BTCUSD     n 19
+   ETHUSD     n 17
+   GOLD       n   20 ( 1.0/mo) win  45% avg +0.216R t  +0.7 | build +0.370 check -1.000 exam +0.259
+   EURUSD     n 13
+   GBPUSD     n 16
+   USDJPY     n   22 ( 1.2/mo) win  45% avg +0.251R t  +0.8 | build +0.187 check +1.835 exam -0.287
+   USDCHF     n 10
+   USDCAD     n 10
+   AUDUSD     n 7
+   NZDUSD     n 11
+   US500Cash  n 15
+   US100Cash  n 17
+   US30Cash   n 8
+   US2000Cash n 7
+   GER40Cash  n 12
+   UK100Cash  n 13
+   FRA40Cash  n 10
+   EU50Cash   n 13
+   JP225Cash  n 10
+   HK50Cash   n 9
+   AUS200Cash n 12
+   CA60Cash   n 3
+   ALL        n  274 ( 2.5/mo) win  35% avg -0.043R t  -0.5 | build -0.006 check -0.110 exam -0.074
+   double spread: n  232 ( 2.3/mo) win  33% avg -0.093R t  -1.0 | build +0.008 check -0.211 exam -0.237
+   zero costs:    n  332 ( 3.0/mo) win  43% avg +0.089R t  +1.1 | build +0.127 check +0.158 exam -0.086
+   random entries, same geometry (20 seeds): n 5455 (45.8/mo) win  36% avg -0.123R t  -7.0 | build -0.114 check -0.129 exam -0.142
+   VERDICT 15min k2.5/1.0 both: FAIL (beats random every period: True)
+== 15min k3.0/0.5 both
+   BTCUSD     n 14
+   ETHUSD     n 13
+   GOLD       n 13
+   EURUSD     n 10
+   GBPUSD     n 10
+   USDJPY     n 12
+   USDCHF     n 9
+   USDCAD     n 9
+   AUDUSD     n 14
+   NZDUSD     n 7
+   US500Cash  n 11
+   US100Cash  n 11
+   US30Cash   n 7
+   US2000Cash n 9
+   GER40Cash  n 14
+   UK100Cash  n 11
+   FRA40Cash  n 9
+   EU50Cash   n 7
+   JP225Cash  n 9
+   HK50Cash   n 7
+   AUS200Cash n 15
+   CA60Cash   n 1
+   ALL        n  222 ( 2.3/mo) win  31% avg -0.210R t  -2.3 | build -0.180 check -0.351 exam -0.145
+   double spread: n  195 ( 2.2/mo) win  28% avg -0.330R t  -3.5 | build -0.276 check -0.513 exam -0.283
+   zero costs:    n  260 ( 2.6/mo) win  36% avg -0.057R t  -0.6 | build +0.027 check -0.247 exam -0.082
+   random entries, same geometry (20 seeds): n 4425 (37.2/mo) win  34% avg -0.150R t  -7.3 | build -0.183 check -0.078 exam -0.139
+   VERDICT 15min k3.0/0.5 both: FAIL (beats random every period: False)
+== 15min k3.0/0.75 both
+   BTCUSD     n 17
+   ETHUSD     n   20 ( 1.1/mo) win  25% avg -0.248R t  -0.9 | build -0.239 check -1.015 exam +0.037
+   GOLD       n 17
+   EURUSD     n 8
+   GBPUSD     n 13
+   USDJPY     n 15
+   USDCHF     n 9
+   USDCAD     n 6
+   AUDUSD     n 17
+   NZDUSD     n 11
+   US500Cash  n 9
+   US100Cash  n 14
+   US30Cash   n 7
+   US2000Cash n 13
+   GER40Cash  n 15
+   UK100Cash  n 15
+   FRA40Cash  n 10
+   EU50Cash   n 7
+   JP225Cash  n 9
+   HK50Cash   n 6
+   AUS200Cash n 13
+   CA60Cash   n 2
+   ALL        n  253 ( 2.5/mo) win  33% avg -0.148R t  -1.7 | build -0.131 check -0.036 exam -0.288
+   double spread: n  219 ( 2.3/mo) win  31% avg -0.239R t  -2.6 | build -0.242 check -0.135 exam -0.316
+   zero costs:    n  299 ( 2.8/mo) win  38% avg +0.023R t  +0.3 | build +0.098 check +0.060 exam -0.210
+   random entries, same geometry (20 seeds): n 5038 (42.3/mo) win  34% avg -0.153R t  -8.0 | build -0.195 check -0.059 exam -0.127
+   VERDICT 15min k3.0/0.75 both: FAIL (beats random every period: False)
+== 15min k3.0/1.0 both
+   BTCUSD     n 14
+   ETHUSD     n 14
+   GOLD       n 15
+   EURUSD     n 10
+   GBPUSD     n 11
+   USDJPY     n 19
+   USDCHF     n 8
+   USDCAD     n 10
+   AUDUSD     n 9
+   NZDUSD     n 12
+   US500Cash  n 14
+   US100Cash  n 14
+   US30Cash   n 8
+   US2000Cash n 4
+   GER40Cash  n 12
+   UK100Cash  n 11
+   FRA40Cash  n 11
+   EU50Cash   n 11
+   JP225Cash  n 9
+   HK50Cash   n 4
+   AUS200Cash n 14
+   CA60Cash   n 4
+   ALL        n  238 ( 2.3/mo) win  32% avg -0.150R t  -1.7 | build -0.064 check -0.233 exam -0.286
+   double spread: n  203 ( 2.1/mo) win  29% avg -0.202R t  -2.2 | build -0.078 check -0.367 exam -0.345
+   zero costs:    n  279 ( 2.7/mo) win  41% avg +0.015R t  +0.2 | build +0.100 check +0.074 exam -0.257
+   random entries, same geometry (20 seeds): n 4742 (39.8/mo) win  36% avg -0.103R t  -5.4 | build -0.126 check -0.058 exam -0.087
+   VERDICT 15min k3.0/1.0 both: FAIL (beats random every period: False)
+== 1h k2.5/0.5 both
+   BTCUSD     n 7
+   ETHUSD     n 4
+   GOLD       n 3
+   EURUSD     n 6
+   GBPUSD     n 1
+   USDJPY     n 6
+   USDCHF     n 6
+   USDCAD     n 6
+   AUDUSD     n 3
+   NZDUSD     n 3
+   US500Cash  n 2
+   US100Cash  n 4
+   US30Cash   n 2
+   US2000Cash n 1
+   GER40Cash  n 4
+   UK100Cash  n 2
+   FRA40Cash  n 0
+   EU50Cash   n 3
+   JP225Cash  n 3
+   HK50Cash   n 0
+   AUS200Cash n 1
+   CA60Cash   n 2
+   ALL        n   69 ( 1.4/mo) win  39% avg -0.025R t  -0.2 | build +0.032 check -0.563 exam +0.255
+   double spread: n   62 ( 1.3/mo) win  34% avg -0.141R t  -0.8 | build -0.117 check -0.733 exam +0.234
+   zero costs:    n   77 ( 1.4/mo) win  42% avg +0.052R t  +0.3 | build +0.171 check -0.548 exam +0.301
+   random entries, same geometry (20 seeds): n 1374 (11.7/mo) win  37% avg -0.051R t  -1.4 | build -0.101 check -0.010 exam +0.032
+   VERDICT 1h k2.5/0.5 both: FAIL (beats random every period: False)
+== 1h k2.5/0.75 both
+   BTCUSD     n 5
+   ETHUSD     n 4
+   GOLD       n 3
+   EURUSD     n 5
+   GBPUSD     n 3
+   USDJPY     n 5
+   USDCHF     n 2
+   USDCAD     n 5
+   AUDUSD     n 4
+   NZDUSD     n 2
+   US500Cash  n 1
+   US100Cash  n 6
+   US30Cash   n 2
+   US2000Cash n 1
+   GER40Cash  n 4
+   UK100Cash  n 4
+   FRA40Cash  n 1
+   EU50Cash   n 2
+   JP225Cash  n 2
+   HK50Cash   n 3
+   AUS200Cash n 2
+   CA60Cash   n 2
+   ALL        n   68 ( 1.4/mo) win  46% avg +0.112R t  +0.7 | build +0.230 check -0.912 exam +0.399
+   double spread: n   64 ( 1.3/mo) win  41% avg +0.002R t  +0.0 | build +0.061 check -0.906 exam +0.409
+   zero costs:    n   78 ( 1.4/mo) win  46% avg +0.157R t  +1.0 | build +0.243 check -0.653 exam +0.490
+   random entries, same geometry (20 seeds): n 1357 (12.1/mo) win  36% avg -0.091R t  -2.7 | build -0.107 check -0.145 exam -0.034
+   VERDICT 1h k2.5/0.75 both: FAIL (beats random every period: False)
+== 1h k2.5/1.0 both
+   BTCUSD     n 4
+   ETHUSD     n 3
+   GOLD       n 6
+   EURUSD     n 7
+   GBPUSD     n 4
+   USDJPY     n 1
+   USDCHF     n 1
+   USDCAD     n 5
+   AUDUSD     n 3
+   NZDUSD     n 2
+   US500Cash  n 1
+   US100Cash  n 2
+   US30Cash   n 3
+   US2000Cash n 1
+   GER40Cash  n 3
+   UK100Cash  n 4
+   FRA40Cash  n 2
+   EU50Cash   n 4
+   JP225Cash  n 4
+   HK50Cash   n 5
+   AUS200Cash n 4
+   CA60Cash   n 1
+   ALL        n   70 ( 1.4/mo) win  44% avg +0.113R t  +0.7 | build +0.170 check -0.433 exam +0.309
+   double spread: n   61 ( 1.3/mo) win  43% avg +0.055R t  +0.3 | build +0.103 check -0.448 exam +0.328
+   zero costs:    n   79 ( 1.4/mo) win  48% avg +0.232R t  +1.5 | build +0.220 check -0.133 exam +0.479
+   random entries, same geometry (20 seeds): n 1392 (12.0/mo) win  34% avg -0.119R t  -3.4 | build -0.040 check -0.243 exam -0.213
+   VERDICT 1h k2.5/1.0 both: FAIL (beats random every period: False)
+== 1h k3.0/0.5 both
+   BTCUSD     n 6
+   ETHUSD     n 2
+   GOLD       n 2
+   EURUSD     n 6
+   GBPUSD     n 0
+   USDJPY     n 5
+   USDCHF     n 4
+   USDCAD     n 6
+   AUDUSD     n 1
+   NZDUSD     n 3
+   US500Cash  n 1
+   US100Cash  n 1
+   US30Cash   n 2
+   US2000Cash n 1
+   GER40Cash  n 4
+   UK100Cash  n 1
+   FRA40Cash  n 0
+   EU50Cash   n 3
+   JP225Cash  n 2
+   HK50Cash   n 0
+   AUS200Cash n 0
+   CA60Cash   n 2
+   ALL        n   52 ( 1.2/mo) win  48% avg +0.226R t  +1.1 | build +0.380 check -0.726 exam +0.503
+   double spread: n   44 ( 1.2/mo) win  45% avg +0.168R t  +0.8 | build +0.260 check -1.014 exam +0.516
+   zero costs:    n   60 ( 1.3/mo) win  47% avg +0.178R t  +0.9 | build +0.363 check -0.798 exam +0.530
+   random entries, same geometry (20 seeds): n 1037 ( 9.0/mo) win  38% avg -0.019R t  -0.5 | build -0.027 check +0.094 exam -0.070
+   VERDICT 1h k3.0/0.5 both: FAIL (beats random every period: False)
+== 1h k3.0/0.75 both
+   BTCUSD     n 5
+   ETHUSD     n 3
+   GOLD       n 2
+   EURUSD     n 5
+   GBPUSD     n 2
+   USDJPY     n 5
+   USDCHF     n 1
+   USDCAD     n 5
+   AUDUSD     n 2
+   NZDUSD     n 2
+   US500Cash  n 0
+   US100Cash  n 4
+   US30Cash   n 2
+   US2000Cash n 1
+   GER40Cash  n 3
+   UK100Cash  n 3
+   FRA40Cash  n 1
+   EU50Cash   n 2
+   JP225Cash  n 2
+   HK50Cash   n 2
+   AUS200Cash n 1
+   CA60Cash   n 2
+   ALL        n   55 ( 1.3/mo) win  53% avg +0.316R t  +1.7 | build +0.316 check -0.191 exam +0.542
+   double spread: n   50 ( 1.3/mo) win  48% avg +0.203R t  +1.0 | build +0.164 check -0.462 exam +0.587
+   zero costs:    n   65 ( 1.3/mo) win  51% avg +0.300R t  +1.7 | build +0.280 check -0.170 exam +0.627
+   random entries, same geometry (20 seeds): n 1097 (10.0/mo) win  36% avg -0.085R t  -2.1 | build -0.153 check -0.009 exam -0.009
+   VERDICT 1h k3.0/0.75 both: FAIL (beats random every period: False)
+== 1h k3.0/1.0 both
+   BTCUSD     n 3
+   ETHUSD     n 1
+   GOLD       n 4
+   EURUSD     n 8
+   GBPUSD     n 3
+   USDJPY     n 1
+   USDCHF     n 1
+   USDCAD     n 4
+   AUDUSD     n 2
+   NZDUSD     n 2
+   US500Cash  n 2
+   US100Cash  n 2
+   US30Cash   n 3
+   US2000Cash n 0
+   GER40Cash  n 2
+   UK100Cash  n 2
+   FRA40Cash  n 2
+   EU50Cash   n 3
+   JP225Cash  n 4
+   HK50Cash   n 5
+   AUS200Cash n 1
+   CA60Cash   n 1
+   ALL        n   56 ( 1.4/mo) win  45% avg +0.148R t  +0.8 | build +0.164 check -0.094 exam +0.270
+   double spread: n   50 ( 1.3/mo) win  44% avg +0.114R t  +0.6 | build +0.123 check -0.019 exam +0.184
+   zero costs:    n   64 ( 1.4/mo) win  48% avg +0.277R t  +1.6 | build +0.246 check +0.104 exam +0.456
+   random entries, same geometry (20 seeds): n 1111 ( 9.5/mo) win  35% avg -0.095R t  -2.4 | build -0.099 check +0.062 exam -0.183
+   VERDICT 1h k3.0/1.0 both: FAIL (beats random every period: False)

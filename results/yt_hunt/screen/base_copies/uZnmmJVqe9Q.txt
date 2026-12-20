@@ -1,0 +1,215 @@
+# A Professor Discovered A $146,180 Oil Trading Strategy (I Tested It)
+# channel: SoloQuantTrader (https://www.youtube.com/channel/UCqCnYn-SewJB2VlE6pA9sow)
+# url: https://www.youtube.com/watch?v=uZnmmJVqe9Q
+# uploaded: 20261119 | views: 118 | duration 16.2 min | model base.en beam 1
+
+[00:00] Buying crude oil on Thursday, selling it on Friday, then shorting it over the weekend made
+[00:05] $146,180 on one futures contract since 2001 after costs.
+[00:12] And in the crash years of 2008 and 2020, the weekend short had its two best years.
+[00:18] In this video, I'll show you a weekend pattern most traders never look for, the exact times
+[00:22] to get in and out, real weeks from both crashes and how each half of the trade did on its own.
+[00:28] By the end, you'll know whether this short is worth having ready while the market falls
+[00:32] and how to check an idea like this yourself.
+[00:35] And you'll see which half of the trade has been doing all the work since 2019 because it
+[00:39] isn't the one you'd expect.
+[00:46] The idea comes from a working paper called Risky Short Positions and Investor Sentiment,
+[00:51] by Vijay Singhal, a finance professor at Virginia Tech, and Jitendra Tyle.
+[00:56] They looked at 26 futures markets from 1990 to 2018 and asked a simple question about the
+[01:01] weekend.
+[01:03] Do prices tend to rise on Fridays and then fall on Mondays?
+[01:06] In most markets, the answer was no, but in energy futures, the pattern was clear.
+[01:12] For WTI crude, the paper found that Fridays move beat the next Mondays by 0.226% a week
+[01:18] on average.
+[01:20] That matters for anyone who wants to make money in a falling market because Mondays drop
+[01:24] as a chance to go short, which means selling first and buying back later at a lower price.
+[01:29] The professor's explanation is that holding a short over the weekend feels risky, so traders
+[01:34] want to be paid for it and moods tend to be better on Fridays than on Mondays.
+[01:39] They also built a filter they called the Ratio, which looks at the last 52 Mondays and asks
+[01:43] whether the up moves were bigger than the down moves.
+[01:47] It squares each Mondays move, so big moves count much more than small ones, then adds
+[01:51] up the up Mondays and divides by the down Mondays.
+[01:54] A ratio above one means the big Monday moves have recently been up, and the professors found
+[01:59] that's when the weekend pattern was strongest.
+[02:02] When the ratio was above one, the Friday-Munday gap on crude grew to 0.477% a week, and when
+[02:09] it wasn't, the gap disappeared.
+[02:11] A paper like this shows an average though, and an average doesn't tell you whether you
+[02:15] could have traded it after costs, so we tested the rule ourselves.
+[02:20] We don't have data for Brent or Gasoline, the paper's two strongest markets, so our test
+[02:24] uses WTI crude oil futures, the main American crude contract.
+[02:29] The paper also used the official settlement price at 2.30 in the afternoon, New York time,
+[02:34] while our daily bars close later in the evening, so each Friday and Monday move is a little
+[02:38] different from the papers.
+[02:42] The trade has two halves, and both use the daily closing price, which in our data is the
+[02:46] close of the electronic session at around 5 o'clock in the evening, New York time.
+[02:51] The first half is a buy, you buy one crude oil contract at Thursday's close, and you sell
+[02:56] it at Friday's close.
+[02:58] The second half is a short, at that same Friday close, you sell one contract short, and
+[03:02] you buy it back at Monday's close.
+[03:05] From Monday's close to Thursday's close, you hold nothing.
+[03:09] When a holiday takes away the Friday, the last trading day of the week takes its place,
+[03:13] and the short is covered on the next trading day after it.
+[03:17] If the term is new to you, a crude oil futures contract is an agreement for 1000 barrels of
+[03:22] oil, so every dollar the price moves is $1000 to you up or down.
+[03:27] In this back test, each trade is charged an estimated $25 for commission and slippage,
+[03:32] so a full week of both halves costs $50.
+[03:36] We ran it on crude oil futures from May 2001, where our data starts to October 2026.
+[03:43] Then we ran a luck test.
+[03:44] We placed the same number of trades on random days 50,000 times to see how often chance
+[03:49] a loan did as well as the rule.
+[03:52] Before we put the two halves together, here's how each one did on its own.
+[03:59] On its own, buying at Thursday's close and selling at Friday's close made $92,565 over
+[04:06] 1,327 weeks after costs.
+[04:10] Its profit factor was $1.14, which means it made $1.14 for every dollar it lost.
+[04:17] It beat 97.8% of the random runs in the luck test.
+[04:21] It won 54.1% of its weeks, so a little more than half.
+[04:26] The average winning week made $1,034, and the average losing week lost $1,067, so it made
+[04:33] its money by winning slightly more often, not by winning bigger.
+[04:38] Its deepest drawdown, the biggest drop from a peak in its profits to the low that followed
+[04:42] was $51,795.
+[04:46] Now the part that matters most for a research paper, did it keep working after the papers
+[04:50] data ended in 2018?
+[04:53] In the papers years from 2001 to 2018, the Friday buy made $36,420, and from 2019 to October
+[05:01] 2026, it made $56,145, so it was profitable in both.
+[05:07] Here's its best week of 2008, you'd have bought at Thursday's close on June 5th.
+[05:12] On Friday June 6th, crude jumped, and selling at that close made $10,725 on one contract.
+[05:20] And here's its worst week, in Thanksgiving week of 2021, the buy came at Wednesday's
+[05:24] close and crude fell hard on the Friday after the holiday.
+[05:28] That one trade lost $10,265, and it's the biggest single loss in the whole test.
+[05:37] Now the half that profits when prices fall, shorting at Friday's close and buying back
+[05:41] at Monday's close made $53,615 over 1,327 weekends after costs.
+[05:49] Its profit factor was $1.08, and it beat 94.5% of the random runs.
+[05:55] Its deepest drawdown was $46,605.
+[05:59] The short won only 50.3% of its weekends, which is about a coin flip.
+[06:05] It made its money because the average winning weekend, $1,133, was bigger than the average
+[06:11] losing weekend, $1,067.
+[06:15] Here's what the short looked like in a crash.
+[06:17] On Friday, September 26th, 2008, you'd have shorted at the close.
+[06:22] That Monday, crude fell sharply as the stock market crashed and buying back at the close
+[06:26] made $10,495.
+[06:30] And in 2020, you'd have shorted at the close on Friday, March 6th.
+[06:35] Over that weekend, crude oil collapsed and the short made $10,125 by Monday's close.
+[06:43] Those weekends helped make 2020 and 2008 the short's two best years, at $22,040 and $21,600.
+[06:52] But holding a short over a weekend carries a risk you can't control.
+[06:56] In September 2019, oil plants in Saudi Arabia were attacked on the Saturday, crude jumped,
+[07:01] and that short lost $8,075.
+[07:05] A stop can't protect you from that kind of weekend because the market is closed and the
+[07:09] price can open far past your stop on Monday.
+[07:12] Now the same question as before.
+[07:14] Did the short keep working after the paper?
+[07:17] In the paper's years, the Monday short made $54,520.
+[07:21] But from 2019 to October 2026, it lost $905.
+[07:27] So the short still had its big crash weekends after 2019, but the quiet years in between
+[07:32] gave all of it back.
+[07:36] Put the two halves together and that's the paper's full rule, $146,180 over 2,654 trades
+[07:44] after costs.
+[07:45] It beat 99.5% of the 50,000 random runs, which is stronger than either half on its own.
+[07:53] There's a whole week of the full rule from July 2022 when the Monday was the July 4th
+[07:58] holiday.
+[07:59] You'd have bought at Thursday's close and sold at Friday's close for $2,645.
+[08:06] Then you'd have shorted at that Friday's close and because of the holiday, you'd have
+[08:09] bought back at Tuesday's close for another $8,905.
+[08:15] But the two halves don't always agree.
+[08:17] In March 2022, the Friday buy made $7,985 and then crude kept climbing over the weekend,
+[08:24] so the short lost $3,745.
+[08:28] On average, the full rule made about $160 a week before costs, so the $50 of costs each
+[08:34] week took close to a third of it, and that's why costs matter so much on a short trade like
+[08:39] this.
+[08:40] It made $90,940 in the paper's years and $55,240 after them.
+[08:48] For comparison, just holding one crude oil contract over those same years made $35,285
+[08:55] with a deepest drop of $208,880.
+[08:59] The full rule's deepest drawdown was $83,255, which is deeper than either half on its own.
+[09:06] What happened because both halves had their bad stretches at the same time, like 2010,
+[09:11] when the full rule lost $31,430.
+[09:15] The profits are lumpy too, it's three best years 2022, 2007, and 2008 made 64% of the
+[09:22] total and eight of the 26 years lost money.
+[09:26] In 2022, the best year almost all of it came from the Friday buy, which made $32,090 that
+[09:32] year.
+[09:34] And the last big losing year was 2024, when the full rule lost $13,435, mostly on the
+[09:40] Friday buy.
+[09:42] And the most recent stretch has been rough.
+[09:44] The rule is down $33,585 from its peak on April 2, 2026.
+[09:53] Since this is a video about profiting when markets fall, here's the test that matters most.
+[09:57] What did each half do in the years crude oil fell?
+[10:01] Out of the 26 years in the test, crude fell in 12 and rose in 14, if you'd held one contract
+[10:06] from the first close of the year to the last.
+[10:09] In the 12 years crude fell, the Monday short made $51,830, while the Friday buy lost $915.
+[10:18] In the 14 years crude rose, it flipped.
+[10:20] The Friday buy made $93,480, and the short made only $1,785.
+[10:28] The four years crude fell the most were 2008, 2014, 2015, and 2020, and the short made money
+[10:34] in every one of them, $71,520 in total.
+[10:39] In those same four years, the Friday buy lost $19,130.
+[10:45] So the two halves work like a seesaw.
+[10:46] The short is the half that earned its money when oil fell, and the buy earned its money
+[10:50] when oil rose.
+[10:52] The catch is that nobody knows in advance which kind of year is coming, and that's a big
+[10:56] reason the paper trades both halves together.
+[11:01] So can you trade just one side of this?
+[11:04] Over the whole test, both halves made money, and both passed the luck test on their own.
+[11:09] In the paper zone years, both halves made money too, and the short was the bigger earner.
+[11:15] After the paper, only the Friday buy kept paying which means the half doing all the work since
+[11:18] 2019 has been the buy, not the short.
+[11:22] On its own, the Friday buy also had a higher profit factor than the full rule, and a smaller
+[11:26] drawdown.
+[11:27] The short on its own is the trade for someone who only wants to be short, and its best years
+[11:32] came in crashes, but it's been flat overall since 2019.
+[11:36] We also checked whether keeping only one half beat dropping the same number of trades at random,
+[11:41] and neither half did clearly.
+[11:43] So the data shows how each half did, but it can't prove that one half is better than the
+[11:47] other.
+[11:48] What the data does show is when each half earned its money, the short in the years oil fell, and
+[11:53] the buy in the years it rose.
+[11:55] So if you only want to be short, you're leaning on oil falling, because in the 14 years it
+[12:00] rose, the short alone made only $1,785 while the buy carried the full rule.
+[12:09] Before you try this anywhere else, you should know that it only worked on crude oil.
+[12:13] We ran the same rule on 16 of the paper's markets, and heating oil only broke even at
+[12:17] $3,081 over 25 years, while natural gas lost $91,560.
+[12:25] And on the stock market, it lost badly, with $290,240 lost on NASDAQ futures and $139,425
+[12:35] on S&P futures.
+[12:37] That's the biggest weak spot of this rule.
+[12:39] It's an oil pattern, not a trade for any market that's falling.
+[12:43] The backtest also doesn't charge for rolling from one contract to the next each month, and
+[12:48] it doesn't include the margin you'd need to hold a contract.
+[12:52] Now our crude data starts in 2001, so the paper's first 11 years couldn't be retested.
+[12:58] The other weak spot is that the short has gone quiet since 2019, and the first two ideas coming
+[13:03] up go after exactly that.
+[13:07] The first idea uses the paper's own ratio filter, but only on the short.
+[13:11] You buy every Friday, and you only take the Monday short when the last 52 Mondays had
+[13:15] bigger up moves than down moves.
+[13:18] That version made $144,250 close to the full rule, with a smaller drawdown of $74,100, and
+[13:26] most of it came after the paper.
+[13:29] The trade-off is that it made only $37,560 in the paper's years, and it didn't clearly
+[13:35] beat skipping trades at random, so it may only look better because it trades less.
+[13:40] The second idea moves the short to heating oil, another energy future with the paper's
+[13:44] ratio filter on, and only takes the short side.
+[13:48] Over 419 weekends, it made $101,448, and its deepest drawdown was $35,618, about half of
+[13:58] shorting heating oil every Monday.
+[14:01] The trade-off is that almost all of that came after 2019, at $97,525, while it made only $3,923
+[14:11] in the paper's own years, so it hasn't proven itself over a long stretch yet.
+[14:16] The third idea uses the VIX, which is an index of how much fear-option traders are pricing
+[14:21] into the S&P 500.
+[14:24] This version only trades the week when the VIX fell by more than 3% into Thursday's
+[14:28] close.
+[14:29] It made $82,920 over 804 trades, and its deepest drawdown shrank to $28,230, about a third
+[14:39] of the full rules.
+[14:41] The trade-off is that it made only $10,650 since 2019, so it cut the drawdown but gave
+[14:46] up most of the recent profit.
+[14:49] We also tried stops on each half, at half, one and two times the 14-day average true range
+[14:54] from the entry, and every one of them lowered the full rules total profit.
+[15:00] And if one crude contract is too big for your account, there's a micro-crude contract at
+[15:03] a tenth of the size, and the same rule made $11,965 on it.
+[15:09] The micro only started trading in 2021, so its own record is shorter, and from 2022 it
+[15:14] made $4,913.
+[15:20] So is this weekend pattern in crude oil real?
+[15:23] On crude, yes.
+[15:24] The full rule beat 99.5% of random runs, and it made money both in the papers years and after
+[15:30] them.
+[15:31] But it's a thin edge, and since 2019, it has lived on the Friday buy, while the Monday short
+[15:36] has been flat outside the Crash Weekends.
+[15:39] The short still did its job in the years' oil fell, which is exactly when you'd want
+[15:43] a short ready.
+[15:45] If you want to check an idea like this yourself, charge it real costs, run a luck test against
+[15:49] random trades, and look at the years after the paper was written.
+[15:54] And if you want a short ready for a falling market, the ratio filter and the heating oil
+[15:58] short are worth exploring as long as you test them first.
+[16:02] For more research papers and strategies tested the same way, open the strategy playlist on this
+[16:06] channel, and subscribe so the next paper we put to the test shows up for you.

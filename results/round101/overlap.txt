@@ -1,0 +1,30 @@
+Round 101 follow-up: crypto structure finalists vs the live crypto Keltner rule ($33 a trade at the stop)
+KELTNER alone  B $ +14.0/wk drop $  -208 | C $ +17.8/wk drop $  -335 | E $  +4.4/wk drop $  -487
+
+== 1h S1 C5 2R
+   monthly corr with Keltner B / C / E +0.10 / +0.43 / +0.11; long trades alongside a Keltner trade 53%; shorts 45% of trades
+   BUILD alone $  +8.8/wk drop $  -914 | not-overlapping  336 trades +0.083R ($+2.73) | together $ +22.8/wk drop $  -991 -> at Keltner's drop $  +4.8/wk vs $ +14.0 less
+   CHECK alone $  +1.4/wk drop $  -395 | not-overlapping  133 trades -0.112R ($-3.71) | together $ +19.3/wk drop $  -574 -> at Keltner's drop $ +11.3/wk vs $ +17.8 less
+   EXAM  alone $  +5.4/wk drop $  -764 | not-overlapping  181 trades -0.085R ($-2.80) | together $  +9.8/wk drop $  -906 -> at Keltner's drop $  +5.3/wk vs $  +4.4 MORE
+   -> does NOT add money in all 3 periods
+
+== 4h S1 C1 RIDE
+   monthly corr with Keltner B / C / E +0.28 / +0.61 / +0.78; long trades alongside a Keltner trade 87%; shorts 46% of trades
+   BUILD alone $  +6.9/wk drop $  -282 | not-overlapping  120 trades +0.122R ($+4.03) | together $ +20.9/wk drop $  -351 -> at Keltner's drop $ +12.4/wk vs $ +14.0 less
+   CHECK alone $ +10.7/wk drop $  -224 | not-overlapping   46 trades +0.012R ($+0.39) | together $ +28.6/wk drop $  -319 -> at Keltner's drop $ +30.0/wk vs $ +17.8 MORE
+   EXAM  alone $  +7.1/wk drop $  -309 | not-overlapping   63 trades -0.019R ($-0.63) | together $ +11.5/wk drop $  -625 -> at Keltner's drop $  +9.0/wk vs $  +4.4 MORE
+   -> does NOT add money in all 3 periods
+
+== 4h S2 C1 3R
+   monthly corr with Keltner B / C / E +0.33 / +0.43 / +0.28; long trades alongside a Keltner trade 74%; shorts 47% of trades
+   BUILD alone $ +15.9/wk drop $  -433 | not-overlapping  227 trades +0.196R ($+6.46) | together $ +29.9/wk drop $  -477 -> at Keltner's drop $ +13.0/wk vs $ +14.0 less
+   CHECK alone $  +4.8/wk drop $  -726 | not-overlapping   86 trades -0.254R ($-8.38) | together $ +22.6/wk drop $  -642 -> at Keltner's drop $ +11.8/wk vs $ +17.8 less
+   EXAM  alone $ +12.3/wk drop $  -488 | not-overlapping  114 trades +0.093R ($+3.06) | together $ +16.7/wk drop $  -765 -> at Keltner's drop $ +10.6/wk vs $  +4.4 MORE
+   -> does NOT add money in all 3 periods
+
+== 4h S2 C1 RIDE
+   monthly corr with Keltner B / C / E +0.23 / +0.68 / +0.46; long trades alongside a Keltner trade 65%; shorts 49% of trades
+   BUILD alone $ +24.9/wk drop $  -673 | not-overlapping  286 trades +0.120R ($+3.95) | together $ +38.9/wk drop $  -670 -> at Keltner's drop $ +12.1/wk vs $ +14.0 less
+   CHECK alone $ +10.6/wk drop $  -906 | not-overlapping  132 trades -0.336R ($-11.10) | together $ +28.4/wk drop $  -993 -> at Keltner's drop $  +9.6/wk vs $ +17.8 less
+   EXAM  alone $ +12.3/wk drop $  -437 | not-overlapping  156 trades -0.046R ($-1.52) | together $ +16.7/wk drop $  -621 -> at Keltner's drop $ +13.1/wk vs $  +4.4 MORE
+   -> does NOT add money in all 3 periods

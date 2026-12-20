@@ -1,0 +1,37 @@
+ETHUSD [today] 8s: SECOND-1H 337, SECOND-30M 569, THIRD-2H 121, THIRD-4H 62
+BTCUSD [today] 8s: SECOND-1H 339, SECOND-30M 620, THIRD-2H 113, THIRD-4H 68
+[today] done in 8s
+ETHUSD [today_x1.5] 8s: SECOND-1H 321, SECOND-30M 543, THIRD-2H 116, THIRD-4H 59
+BTCUSD [today_x1.5] 8s: SECOND-1H 331, SECOND-30M 606, THIRD-2H 112, THIRD-4H 68
+[today_x1.5] done in 8s
+ETHUSD [net] 7s: SECOND-1H 313, SECOND-30M 494, THIRD-2H 118, THIRD-4H 61
+BTCUSD [net] 7s: SECOND-1H 307, SECOND-30M 524, THIRD-2H 109, THIRD-4H 67
+[net] done in 8s
+Round 53: crypto second leg on 1h / 30m bars and a third leg at +4 ATR (plan: results/ROUND53_PLAN.md). Today's XM costs; 1R = the leg's 3-ATR stop; $ = R x $33.
+
+   SECOND-1H: PASS; coins up 2/2; random copies +0.065R (beat 100%); x1.5 +0.473 / +0.184; old spreads 2017-22 +0.257
+        BUILD: 387 trades, win 41%, avg +0.481R, $+85/month, t 4.18, years up 5/6, worst drop $-447
+        CHECK: 156 trades, win 37%, avg +0.208R, $+45/month, t 1.51, years up 2/2, worst drop $-337
+        EXAM: 131 trades, win 34%, avg +0.213R, $+40/month, t 0.78, years up 2/2, worst drop $-540
+          BTCUSD: BUILD 187 tr +0.619R $+53/mo | CHECK 82 tr +0.447R $+50/mo | EXAM 68 tr +0.053R $+5/mo
+          ETHUSD: BUILD 200 tr +0.351R $+32/mo | CHECK 74 tr -0.056R $-6/mo | EXAM 63 tr +0.386R $+35/mo
+   SECOND-30M: PASS; coins up 2/2; random copies -0.012R (beat 100%); x1.5 +0.334 / +0.091; old spreads 2017-22 +0.140
+        BUILD: 661 trades, win 41%, avg +0.357R, $+108/month, t 3.83, years up 5/6, worst drop $-393
+        CHECK: 286 trades, win 38%, avg +0.134R, $+53/month, t 1.60, years up 2/2, worst drop $-533
+        EXAM: 240 trades, win 34%, avg +0.178R, $+61/month, t 1.04, years up 2/2, worst drop $-871
+          BTCUSD: BUILD 336 tr +0.368R $+57/mo | CHECK 154 tr +0.267R $+57/mo | EXAM 128 tr +0.151R $+28/mo
+          ETHUSD: BUILD 325 tr +0.346R $+51/mo | CHECK 132 tr -0.022R $-4/mo | EXAM 112 tr +0.207R $+33/mo
+   THIRD-2H: PASS; coins up 2/2; random copies +0.239R (beat 100%); x1.5 +0.772 / +0.654; old spreads 2017-22 +0.560
+        BUILD: 148 trades, win 49%, avg +0.770R, $+52/month, t 3.48, years up 5/6, worst drop $-181
+        CHECK: 52 trades, win 46%, avg +0.732R, $+52/month, t 1.54, years up 2/2, worst drop $-223
+        EXAM: 32 trades, win 44%, avg +0.569R, $+26/month, t 1.22, years up 2/2, worst drop $-213
+          BTCUSD: BUILD 71 tr +0.673R $+22/mo | CHECK 26 tr +1.327R $+47/mo | EXAM 15 tr +0.541R $+12/mo
+          ETHUSD: BUILD 77 tr +0.860R $+30/mo | CHECK 26 tr +0.136R $+5/mo | EXAM 17 tr +0.595R $+15/mo
+   THIRD-4H: PASS; coins up 2/2; random copies +0.375R (beat 100%); x1.5 +1.237 / +1.182; old spreads 2017-22 +0.974
+        BUILD: 82 trades, win 52%, avg +1.235R, $+46/month, t 3.09, years up 5/6, worst drop $-149
+        CHECK: 29 trades, win 48%, avg +1.239R, $+49/month, t 1.73, years up 2/2, worst drop $-98
+        EXAM: 18 trades, win 44%, avg +0.765R, $+20/month, t 1.24, years up 2/2, worst drop $-120
+          BTCUSD: BUILD 42 tr +0.908R $+17/mo | CHECK 15 tr +1.620R $+33/mo | EXAM 10 tr +0.335R $+5/mo
+          ETHUSD: BUILD 40 tr +1.579R $+29/mo | CHECK 14 tr +0.831R $+16/mo | EXAM 8 tr +1.302R $+15/mo
+
+Summary: 4 of 4 pass.

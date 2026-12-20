@@ -1,0 +1,9 @@
+HUNT BATCH 24 - results (plan: results/yt_hunt/batch24_PLAN.md)
+
+== 1 Bitcoin halving cycle: hold from 6 months before each halving to 18 months after
+   from 2013: cycle rule 63.8%/yr, worst drop -56%, Sharpe 1.17, invested 42% | hold 86.8%/yr, -92%, Sharpe 0.77
+   from 2016: cycle rule 87.9%/yr, worst drop -56%, Sharpe 1.37, invested 52% | hold 60.9%/yr, -83%, Sharpe 1.00
+   cycle 2016: held +3250%; the next 18 months out of the market: -16%
+   cycle 2020: held +640%; the next 18 months out of the market: -57%
+   cycle 2024: held +273%; the next 18 months out of the market: -30%
+   only 3 cycles -> no statistical test possible; verdict on the investing bar and the out-of-market periods

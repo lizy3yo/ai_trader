@@ -1,0 +1,57 @@
+{
+ "CdkCkHJ_Qfo_m15": {
+  "trades": 847,
+  "avgR": -0.575,
+  "t": -14.9,
+  "win": 12.9,
+  "mkts": "0/1",
+  "best_session": "Rollover 17-19 (-0.372)",
+  "pass": false
+ },
+ "CdkCkHJ_Qfo_h1": {
+  "trades": 4909,
+  "avgR": -0.896,
+  "t": -97.82,
+  "win": 2.9,
+  "mkts": "0/1",
+  "best_session": "Rollover 17-19 (-0.698)",
+  "pass": false
+ },
+ "CdkCkHJ_Qfo_11": {
+  "trades": 38198,
+  "avgR": -0.859,
+  "t": -204.63,
+  "win": 4.3,
+  "mkts": "0/11",
+  "best_session": "Rollover 17-19 (-0.800)",
+  "pass": false
+ },
+ "ngV0dGe3eqM_SPY_None": {
+  "trades": 604,
+  "avg_pct": 0.24,
+  "t": 3.88,
+  "cagr": 4.16,
+  "in_market": 22.2
+ },
+ "ngV0dGe3eqM_SPY_5": {
+  "trades": 519,
+  "avg_pct": 0.144,
+  "t": 1.51,
+  "cagr": 1.87,
+  "in_market": 30.5
+ },
+ "ngV0dGe3eqM_QQQ_None": {
+  "trades": 450,
+  "avg_pct": 0.172,
+  "t": 1.32,
+  "cagr": 2.17,
+  "in_market": 21.4
+ },
+ "ngV0dGe3eqM_QQQ_5": {
+  "trades": 407,
+  "avg_pct": 0.159,
+  "t": 1.01,
+  "cagr": 1.6,
+  "in_market": 29.2
+ }
+}

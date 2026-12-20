@@ -1,0 +1,16 @@
+HUNT BATCH 19 - results (plan: results/yt_hunt/batch19_PLAN.md)
+
+== 1 Gold NY-open fade: up over 3 hours but below the EMA, first red bar after 09:30 -> short, 3 ATR stop and target
+   GOLD M5 2025-26 (video's rule): 26 trades, win 50%, avg +0.042R, t +0.2, markets + 1/1, halves -0.101/+0.184, coin -0.052 | best session Overlap 08-12 (+0.042) -> fail
+   GOLD M15 2022-26 (EMA50 = same span): 50 trades, win 52%, avg +0.093R, t +0.8, markets + 1/1, halves +0.137/+0.050, coin -0.053 | best session Overlap 08-12 (+0.093) -> fail
+
+== 2 SMA60 slope turns up + close above it, 2.3% stop, 1.15% target, exit after a close above the prior high (SoloQuantTrader)
+   yen (short USDJPY) D1 (video's market): 104 trades, win 62%, avg -0.076R, t -1.5, markets + 0/1, halves -0.098/-0.055, coin -0.033 -> fail
+   11 markets D1, long on each market's own price: 918 trades, win 68%, avg +0.013R, t +0.8, markets + 8/11, halves -0.011/+0.038, coin -0.021 -> fail
+
+== 3 Trendline break through the last two swing points, trailing opposite line (Algovibes / Tori Trades)
+   11 markets H4 3-bar swings: 45084 trades, win 34%, avg -0.073R, t -12.2, markets + 0/11, halves -0.076/-0.069, coin -0.081 | best session Overlap 08-12 (-0.040) -> fail
+      by market: AUDUSD -0.11 (5287), BTCUSD -0.02 (2360), EURUSD -0.05 (5030), GBPUSD -0.05 (5055), GOLD -0.00 (2897), NZDUSD -0.18 (4937), US100Cash -0.02 (1972), US500Cash -0.04 (2033), USDCAD -0.10 (5063), USDCHF -0.10 (5130), USDJPY -0.03 (5320)
+   11 markets H4 5-bar swings: 30084 trades, win 34%, avg -0.071R, t -10.5, markets + 1/11, halves -0.075/-0.067, coin -0.074 | best session London 03-08 (-0.048) -> fail
+   11 markets H1 3-bar swings: 121076 trades, win 29%, avg -0.162R, t -48.9, markets + 0/11, halves -0.164/-0.160, coin -0.157 | best session Overlap 08-12 (-0.110) -> fail
+   11 markets H1 5-bar swings: 77286 trades, win 31%, avg -0.123R, t -27.6, markets + 0/11, halves -0.125/-0.121, coin -0.128 | best session Overlap 08-12 (-0.075) -> fail

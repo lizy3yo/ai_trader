@@ -1,0 +1,44 @@
+setup x add-on combinations 952,320 | G1 724 | G1+G2 241
+add-on target 1.0 / max loss 1.0: median change per trade +0.0000R, per day +0.0000R | losing->winning 541 of 28644 | G1 11
+add-on target 1.0 / max loss 2.0: median change per trade +0.0000R, per day +0.0000R | losing->winning 173 of 28676 | G1 7
+add-on target 1.0 / max loss 3.0: median change per trade +0.0000R, per day +0.0000R | losing->winning 128 of 28681 | G1 8
+add-on target 1.0 / max loss inf: median change per trade +0.0000R, per day +0.0000R | losing->winning 110 of 28683 | G1 7
+add-on target 2.0 / max loss 1.0: median change per trade +0.0000R, per day +0.0000R | losing->winning 936 of 28660 | G1 40
+add-on target 2.0 / max loss 2.0: median change per trade +0.0000R, per day +0.0000R | losing->winning 190 of 28686 | G1 11
+add-on target 2.0 / max loss 3.0: median change per trade +0.0000R, per day +0.0000R | losing->winning 66 of 28689 | G1 10
+add-on target 2.0 / max loss inf: median change per trade +0.0000R, per day +0.0000R | losing->winning 38 of 28692 | G1 10
+add-on target 3.0 / max loss 1.0: median change per trade +0.0000R, per day +0.0000R | losing->winning 1129 of 28663 | G1 141
+add-on target 3.0 / max loss 2.0: median change per trade +0.0000R, per day +0.0000R | losing->winning 368 of 28689 | G1 19
+add-on target 3.0 / max loss 3.0: median change per trade +0.0000R, per day +0.0000R | losing->winning 91 of 28693 | G1 15
+add-on target 3.0 / max loss inf: median change per trade +0.0000R, per day +0.0000R | losing->winning 31 of 28695 | G1 15
+add-on target inf / max loss 1.0: median change per trade +0.0000R, per day +0.0000R | losing->winning 1245 of 28663 | G1 336
+add-on target inf / max loss 2.0: median change per trade +0.0000R, per day +0.0000R | losing->winning 635 of 28689 | G1 50
+add-on target inf / max loss 3.0: median change per trade +0.0000R, per day +0.0000R | losing->winning 245 of 28693 | G1 26
+add-on target inf / max loss inf: median change per trade +0.0000R, per day +0.0000R | losing->winning 0 of 28695 | G1 18
+G1 by CHECK t (top 25):
+       market                                                         key    T    L  build_n  build_avg  build_td  build_yrs_pos  check_n  check_avg  check_td
+911489    ALL     ('orb_break', 'ny 60m', '(2.5, 1.0)', 5, 'g10', 'long')  inf  1.0     1513      0.115     4.365            6.0      608      0.247     5.187
+911501    ALL     ('orb_break', 'ny 60m', '(2.5, 1.0)', 5, 'g10', 'long')  3.0  1.0     1485      0.101     3.995            6.0      582      0.224     4.932
+911633    ALL     ('orb_break', 'ny 60m', '(2.5, 1.5)', 5, 'g10', 'long')  inf  1.0     1493      0.124     3.985            6.0      601      0.264     4.581
+911777    ALL     ('orb_break', 'ny 60m', '(2.5, 2.0)', 5, 'g10', 'long')  inf  1.0     1484      0.132     3.989            6.0      601      0.280     4.504
+938993    ALL  ('hour_hold', '11h long', '(1.5, None)', 5, 'g10', 'both')  inf  1.0     3390      0.068     4.876            5.0     1593      0.089     4.374
+911497    ALL     ('orb_break', 'ny 60m', '(2.5, 1.0)', 5, 'g10', 'long')  2.0  1.0     1412      0.081     3.293            6.0      528      0.191     4.363
+898529    ALL    ('orb_break', 'ny 30m', '(2.5, 1.0)', 15, 'g10', 'long')  inf  1.0     2006      0.078     3.672            5.0      866      0.164     4.316
+939005    ALL  ('hour_hold', '11h long', '(1.5, None)', 5, 'g10', 'both')  3.0  1.0     3362      0.060     4.617            5.0     1580      0.081     4.176
+898673    ALL    ('orb_break', 'ny 30m', '(2.5, 1.5)', 15, 'g10', 'long')  inf  1.0     1989      0.085     3.659            6.0      855      0.186     4.133
+898817    ALL    ('orb_break', 'ny 30m', '(2.5, 2.0)', 15, 'g10', 'long')  inf  1.0     1976      0.088     3.627            5.0      854      0.198     4.129
+912209    ALL     ('orb_break', 'ny 60m', '(4.0, 2.0)', 5, 'g10', 'long')  inf  1.0     1582      0.078     3.541            6.0      660      0.175     4.088
+897377    ALL    ('orb_break', 'ny 15m', '(2.5, 1.5)', 15, 'g10', 'long')  inf  1.0     1859      0.090     3.458            5.0      821      0.194     4.069
+897089    ALL    ('orb_break', 'ny 15m', '(1.5, 2.0)', 15, 'g10', 'long')  inf  1.0     1686      0.140     3.639            5.0      739      0.266     4.058
+898541    ALL    ('orb_break', 'ny 30m', '(2.5, 1.0)', 15, 'g10', 'long')  3.0  1.0     1963      0.074     3.513            5.0      833      0.149     4.031
+897521    ALL    ('orb_break', 'ny 15m', '(2.5, 2.0)', 15, 'g10', 'long')  inf  1.0     1849      0.092     3.391            5.0      818      0.208     4.018
+912065    ALL     ('orb_break', 'ny 60m', '(4.0, 1.5)', 5, 'g10', 'long')  inf  1.0     1585      0.074     3.439            6.0      660      0.163     4.010
+896945    ALL    ('orb_break', 'ny 15m', '(1.5, 1.5)', 15, 'g10', 'long')  inf  1.0     1703      0.107     3.117            5.0      751      0.225     3.999
+911789    ALL     ('orb_break', 'ny 60m', '(2.5, 2.0)', 5, 'g10', 'long')  3.0  1.0     1431      0.101     3.325            6.0      564      0.214     3.993
+911921    ALL     ('orb_break', 'ny 60m', '(4.0, 1.0)', 5, 'g10', 'long')  inf  1.0     1590      0.077     3.767            6.0      659      0.149     3.992
+911645    ALL     ('orb_break', 'ny 60m', '(2.5, 1.5)', 5, 'g10', 'long')  3.0  1.0     1439      0.098     3.383            6.0      555      0.200     3.935
+911933    ALL     ('orb_break', 'ny 60m', '(4.0, 1.0)', 5, 'g10', 'long')  3.0  1.0     1581      0.073     3.643            6.0      648      0.140     3.875
+897233    ALL    ('orb_break', 'ny 15m', '(2.5, 1.0)', 15, 'g10', 'long')  inf  1.0     1875      0.076     3.284            5.0      829      0.153     3.858
+909329    ALL     ('orb_break', 'ny 15m', '(4.0, 1.0)', 5, 'g10', 'long')  inf  1.0     1530      0.096     3.944            5.0      573      0.166     3.854
+899729    ALL    ('orb_break', 'ny 60m', '(1.5, 2.0)', 15, 'g05', 'long')  inf  1.0     1150      0.157     4.049            6.0      355      0.312     3.851
+912221    ALL     ('orb_break', 'ny 60m', '(4.0, 2.0)', 5, 'g10', 'long')  3.0  1.0     1567      0.072     3.358            6.0      642      0.147     3.829

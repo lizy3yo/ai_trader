@@ -1,0 +1,113 @@
+# We Backtested Minervini's Exact System, Fairly
+# channel: The Backtested Trader (https://www.youtube.com/channel/UCcMdTGXE1ZBAjAnbT-nZfHw)
+# url: https://www.youtube.com/watch?v=WJS0YjrdJac
+# uploaded: 20261123 | views: 10 | duration 12.8 min | model base.en beam 1
+
+[00:00] Mark Minervini won the United States Investing Championship in 2021 with an annual return of
+[00:06] 334.8%. He had already won it once before, in 1997. And unlike most champions, he published his entire
+[00:16] method. The screen he runs, the pattern he buys, the risk rules he follows, all of it in a book
+[00:23] anyone can buy, trade like a stock market wizard. A fully published system from a two-time champion
+[00:30] is the fairest test this channel can run. So we ran it. His screen, his pattern, on daily charts,
+[00:37] the time frame he trades. And our first, most faithful attempt found zero trades in nearly six
+[00:44] years. That failure was ours, and it is where this story starts. The method, in his own published
+[00:51] turns. Before Minervini buys anything, a stock must pass his trend template, eight checks that
+[00:58] define a healthy uptrend, price above its 150-day and 200-day averages, the 150 above the 200,
+[01:08] the 200-day line itself rising, the 50-day average above both long averages, with price above the 50,
+[01:17] price at least 30% off its 52-week low and within 25% of its 52-week high,
+[01:24] and relative strength in the top tier of the market, his version being an IBD rating of 70 or better.
+[01:32] Pass all eight, and then he waits for his entry pattern, the volatility contraction pattern.
+[01:38] After a strong advance, the stock goes quiet in a base, where each pullback is smaller than the last,
+[01:45] swings tightening like a spring being compressed, until it breaks out through the top of the base
+[01:51] on expanding volume. His risk discipline is just as explicit. The stop goes under the pattern,
+[01:58] and he will not let a stop sit far from the entry. We operationalize that discipline as a hard cap
+[02:04] of 8%, the number R's, the rule, his. And we will come back to how often that cap, not the pattern,
+[02:12] was the real stop. Our test, and its terms. The specification was written down before any code
+[02:19] ran, and it was not tuned afterward. Daily bars, a 502 stock universe, trading costs charged on every
+[02:28] trade, and every result in R. The amount risked on a trade, so minus 1 R is a full loss of what
+[02:35] you put at risk, and the score does not depend on account size. 2. Honesty labels before any numbers.
+[02:43] First, minervini's cell rules are discretionary in his books, so the exits in this test, a 2R target,
+[02:50] a 3R target, and a moving average trail are hours, labeled hours. Second, his relative strength rating
+[02:58] is a proprietary IBD number, so we proxied it with the stock's own 12-month return against the index.
+[03:05] Ranked across the market, top 30% passes. Everything else is his published method,
+[03:11] operationalized as faithfully as code allows. Now the zero. To find his contraction patterns,
+[03:18] code needs a definition of a swing, and the specification's primary detector counted a swing
+[03:24] at 3%, a pivot high or low registers when price retraces 3% from it. That detector ran across
+[03:33] 502 stocks for nearly 6 years. The trend template passed on 119,941 stock days. It locked 19 bases.
+[03:45] It entered zero trades. Not a losing strategy. No strategy at all. The diagnosis matters more
+[03:52] than the zero. At a 3% swing scale, a so-called contraction can complete in under two weeks,
+[04:00] so 833 of 877 candidate shapes died on the rule that a real base must last at least 15 trading days.
+[04:09] The detector was reading intraday scale wiggles and calling them patterns.
+[04:14] Minervini counts pullbacks you can see on a chart across weeks. Our ruler was too fine.
+[04:21] A test that finds nothing has found a bug, not a verdict, and the bug was in our measuring tool,
+[04:27] never in his method. So the specification was amended, in writing, before a single expectancy
+[04:34] number existed anywhere. Same rules, same exits, same everything, with the swing scale widened to 5%,
+[04:42] the granularity at which his pullbacks actually live. This time, the detector found the shapes
+[04:48] you would draw by hand. One example, hand verified against the raw bars. General Motors, January 2021,
+[04:57] contractions of 14.24% then 6.64%, a 27-day base, breakout, and the 2R target in four days.
+[05:08] Another, Airbnb in early 2024. Its pivot matched the base's highest high to the cent, and breakout
+[05:16] volume ran 2.37 times its average. 20 trades in all, 70% won. The average trade made plus 0.74
+[05:27] R. The typical trade plus 1.33 R. Reprice every trade hostel, double the slippage,
+[05:34] and fill stops at the next open, and it's still made plus 0.64 R.
+[05:40] And in 2022, the bear year, the template produced zero entries. The screen simply shut the strategy
+[05:48] off, which is the screen doing its published job. That is the first full payoff of this video.
+[05:54] So here's the one ask. This channel takes famous, published systems and runs them through exactly
+[06:01] this ringer, a written spec, a fair test on their home ground, and then an audit of our own test
+[06:08] before we believe it. If that is the kind of grading you want applied to the next champion system,
+[06:13] subscribe. It is the signal that tells us to keep spending the compute. 20 trades is a small sample,
+[06:20] and we said so in the lab before we said it here. So the test was extended backward,
+[06:26] longer price history, signals opening in 2017 instead of 2021. 31 trades now. The win rate,
+[06:35] 71%. The average plus 0.74 R, the same number to two decimals. Two windows, two samples,
+[06:45] one answer. It looked confirmed. And then we attacked our own test, because there was a known
+[06:51] rot in its foundation, the universe. Those 502 stocks were the index members as of the day we
+[06:59] fetched them in 2026. A back test that shops from today's membership list is quietly shopping with
+[07:06] tomorrow's newspaper. It can only buy companies that survived and prospered, and it can buy them
+[07:12] years before the index itself admitted them. So the universe was rebuilt the hard way point in time.
+[07:19] A dated membership table for the index, reconstructed from the public changes record,
+[07:24] says who was actually a member on each day from 2016 forward. 745 different stocks across the
+[07:32] decade. A stock became buyable by our test only on days it truly belonged. We recovered price history
+[07:39] for 90.3% of that membership. The missing 10th is companies the data source has purged,
+[07:46] acquired and failed names like Silicon Valley Bank among them. Alongside live companies,
+[07:51] it simply would not serve us. The purged slice is the part that matters, because names like those
+[07:57] spent time as exactly the strong, near high stocks this strategy buys. So their absence likely still
+[08:04] flatters whatever number comes out. A point we will score honestly in a moment. Same frozen spec,
+[08:11] same detector, same exits, only the universe changed. 29 trades, 62% one. And the average trade made plus
+[08:21] 0.48 are. A third of the measured edge was universe fiction. And we can name it trade by trade,
+[08:29] because every difference between the two runs is accounted for. Six trades in the old test were
+[08:35] in stocks that were not index members on the day the back test bought them. Viva in 2017. Not a
+[08:41] member until 2026. MSCI in 2017, months before its membership began. KKR in 2018, years before its
+[08:52] membership began. And that one lost, the only loser of the six. Terradine in 2019, while it was out of
+[08:59] the index. Six in 2023, nearly three years before its membership begins. Mercado Libre in 2024,
+[09:08] never a member at all. Five of those six trades were winners, and four of them hit the full target.
+[09:14] The old universe had let the test buy future members during their run ups, which in real time
+[09:19] would have required knowing the future membership list. That is the survivorship inflation, itemized,
+[09:26] and it was hours in our data, not in his system. Honesty runs both directions though.
+[09:32] The rebuilt universe also admitted four trades the old one never saw. A winner in Perkin Elmer,
+[09:38] and three losers. Visa, market access, and Sherwin Williams, that the smaller survivor-flavored pool
+[09:45] had kept out. And the 24 trades both runs share agree to four decimal places. Same pipeline.
+[09:53] The only thing that changed was who was allowed in the room. What survives the correction is real,
+[09:59] and what it is not matters just as much. All three exit rules stayed positive, plus 0.48 to plus 0.65
+[10:09] and the hostile re-pricing stayed positive at plus 0.40. And the cap we promised to revisit.
+[10:16] On about seven of every ten entries, in both universes, the operative stop was that 8% cap,
+[10:24] not the pattern's own low, which means much of what this test grades is his risk discipline doing
+[10:30] its work. But strip out 2024, the best year, and the primary read is plus 0.29r. Give or
+[10:38] take 0.29, positive, and within one standard error of zero. The missing tenth of membership history,
+[10:46] heavy with failed and acquired names, means the true figure is at or somewhat below 0.48,
+[10:54] not above it. And the frequency is what it is. About three trades a year on this universe.
+[11:00] At a $50,000 account risking 2% of trade, the corrected test totals about $14,000 across nine years.
+[11:09] A supplement, not an income. So the verdict. A moderate R&D lead, not a proven edge.
+[11:17] 29 trades cannot prove an edge, and this video will not pretend otherwise.
+[11:22] What the test does establish is narrower and we think more valuable. The method is coherent.
+[11:29] It shuts itself off in a bear market. It stops our honest. And roughly two thirds of
+[11:35] its measured performance survives the harshest audit we know how to run. One disclosure, briefly,
+[11:41] because this channel grades its own work too. We also looked at his indicators, the template
+[11:47] and the pattern flags, and back tested whether they had any impact on our own strategy.
+[11:53] We dropped it quickly. Our strategy is built for different market conditions.
+[11:57] R's hunts oversold bounces. His hunts strength breaking out of a quiet base.
+[12:03] Different animals, different weather. It said nothing about his method, so it gets one paragraph
+[12:09] here and no numbers. The lesson we would hand to anyone back testing a champion system.
+[12:15] The strategy is only half of what you are testing. The other half is the universe you feed it.
+[12:21] And a universe built from today's winners will flatter any method that buys strength.
+[12:26] By about a third, if this test is any guide.
+[12:30] Minervini's system took the audit better than most. It kept two thirds of its edge and all of its
+[12:36] discipline. Which published system should get the same treatment next? The written spec, the fair test,
+[12:42] and then the audit of the test itself? Name it in the comments. The top request goes into the lab.

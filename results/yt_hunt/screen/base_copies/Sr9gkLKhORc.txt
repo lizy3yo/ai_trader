@@ -1,0 +1,93 @@
+# ATR Indicator Strategy for EUR/USD: 10-Year Backtest Results
+# channel: ForexDominant (https://www.youtube.com/channel/UCuZqPn1TE3QOMrkTtrSykgw)
+# url: https://www.youtube.com/watch?v=Sr9gkLKhORc
+# uploaded: 20261021 | views: 18 | duration 9.1 min | model base.en beam 1
+
+[00:00] Have you ever entered a breakout trade only to watch the market turn around and hit your stop loss?
+[00:06] Price breaks a level. You enter the trade and then the market moves against you.
+[00:12] Frustrating, isn't it? But what if a trading strategy approached these price levels differently?
+[00:18] Today we're breaking down a euro-dollar trading strategy that uses the 15-minute chart,
+[00:23] a 14-cando price range and the average true range indicator.
+[00:27] And we're not just going to talk about the entry rules. We're also going to examine the back
+[00:32] test results, including the win rate, profit factor and maximum drawdown. Because a strategy
+[00:38] can look amazing on a chart and still perform poorly when you test it over thousands of trades.
+[00:44] So, does this strategy hold up on the testing? And what do its results really tell us?
+[00:49] Let's find out. First, let's understand how this strategy works.
+[00:54] The strategy trades euro-dollar on the 15-minute chart. It looks at the highest high and lowest low
+[01:00] of the previous 14 candles. These levels help define the price range the strategy uses to identify
+[01:06] potential trading opportunities. Now, here's where the entry rules come in. For a buy signal,
+[01:12] the current candle must open below the lowest low of the previous 14 candles,
+[01:17] while the previous candle must have opened above that same level. For a sell signal,
+[01:22] the opposite condition applies. The current candle must open above the highest high of the previous
+[01:28] 14 candles, while the previous candle must have opened below that same level. So, rather than simply
+[01:34] buying whenever price moves up or selling whenever price moves down, the strategy looks for a specific
+[01:40] relationship between consecutive candle openings and the 14 candle range. That's the key entry condition.
+[01:47] But entries are only one part of a trading strategy. What happens after the trade opens is just as
+[01:53] important. This strategy also uses the average true range indicator, commonly called ATR. ATR
+[02:00] measures market volatility. In simple terms, it helps us understand how much price has been moving.
+[02:06] This strategy uses an ATR period of 60. When a trade moves in the favorable direction by three
+[02:12] times the ATR value, the stop loss moves to the break-even level. That means the stop loss moves back to
+[02:19] the trade's entry price, helping protect against turning that trade into a loss from that point
+[02:24] onward, before costs such as spreads and commissions. For example, imagine entering a buy trade and
+[02:30] seeing price move in your favor. Once the required three times ATR movement is reached, the stop
+[02:36] loss moves to the entry price. If price then reverses and hits that stop, the trade closes around
+[02:42] break-even before trading costs. This is important because the strategy doesn't rely only on finding
+[02:48] entries. It also has a rule for managing trades as price moves. Now, let's look at the stop loss
+[02:54] and take profit. The strategy uses a 6.6% stop loss and a 4.7% take profit. Let's use a buy
+[03:02] trade on euro dollar at 1.10000 as an example. If these settings translate to a stop loss of 79.2
+[03:11] pips and a take profit of 56.4 pips, our stop loss would be at 1.09208, while our take profit
+[03:19] target would be at 1.10564. So, if price moves against us, the stop loss closes the trade. If
+[03:27] price moves in our favor, the take profit closes it at the target. There's also a time-based exit rule.
+[03:33] According to the strategy rules, all open trades are closed at 2332 broker time on regular trading days
+[03:41] or 2040 broker time on Fridays. This is important because your broker's server time may be different
+[03:47] from your local time. So, before using this strategy, make sure you know your broker's server time.
+[03:53] Closing a trade earlier or later can change the final result. A trade that stays open for a few
+[03:58] extra hours could end up with a different profit or loss. Now, we've covered the entry conditions,
+[04:04] the ATR-based break-even rule, the stop loss, the take profit and the time-based exit.
+[04:10] But here's the question that really matters. How did this strategy perform when it was tested
+[04:15] over a long period? Now, let's look at the backtest results. I tested this $0 strategy over a 10-year
+[04:22] period from May 2015 to May 2025. That's 10 years of historical testing, giving us a much broader
+[04:30] picture than looking at just a few winning trades on a chart. The first result is the total profit.
+[04:35] The backtest report shows a total profit of $11,950.77. That's the result recorded in this particular test.
+[04:45] It doesn't mean every trader would earn the same amount because results depend on factors
+[04:50] such as starting balance, position size, trading costs and execution. Next, let's look at the number
+[04:56] of trades. The strategy took 750 trades during the testing period. That gives us a much larger
+[05:02] sample to examine than a strategy tested on only 20 or 30 trades. But trade count alone
+[05:09] doesn't tell us whether a strategy is good. We also need to look at how those trades performed.
+[05:14] The next statistic is the win rate. The reported win rate is 55.03%. In simple terms,
+[05:21] a little over 55% of the trades in this test were winners. That also means the strategy had
+[05:28] losing trades. And that's something every trader needs to understand. A strategy doesn't have to
+[05:33] win every trade to produce a positive backtest. But its winning and losing trades must work together
+[05:39] in a way that supports the overall result. Now, let's examine the profit factor. The profit factor
+[05:46] is $1.59. What does that mean? It means that, in the backtest, the strategy generated about $1.59
+[05:54] in gross profit for every $1 in gross losses. A profit factor above $1 indicates that gross profits
+[06:01] exceeded gross losses during the test. But don't look at this number in isolation. Trading costs,
+[06:06] the quality of the historical data and how closely live execution matches the test can all affect
+[06:13] real-world performance. Next is the maximum drawdown. The report shows a maximum drawdown of 16.55%.
+[06:21] This is one of the most important numbers in the entire report. Drawdown tells us how far the
+[06:26] strategy's account value fell from a previous peak during the test. A maximum drawdown of 16.55%
+[06:34] means the tested account experienced a peak-to-trough decline of that magnitude under the conditions
+[06:39] used in the backtest. And here's why you should pay attention to it. A strategy can finish with a
+[06:44] profit and still experience a difficult period along the way. You need to ask yourself whether
+[06:49] you could tolerate that kind of decline, both financially and emotionally. Your actual drawdown
+[06:55] can differ depending on position sizing, leverage, execution and other trading conditions.
+[07:01] There's one more statistic worth examining, the sharp ratio. The report gives a sharp ratio of 0.63.
+[07:08] This statistic measures returns in relation to the variability of those returns,
+[07:13] with a higher value generally indicating better risk adjusted performance under the same calculation
+[07:18] method. A value of 0.63 is useful information, but it shouldn't be treated as proof that a strategy
+[07:25] is safe or that future returns will be consistent. It's another piece of the puzzle, not the whole
+[07:31] picture. So, let's put the main results together. 10 years of testing, from May 2015 to May 2025.
+[07:40] A total profit of $11,950.77. 750 trades. A win rate of 55.03%. A profit factor of 1.59.
+[07:53] A maximum drawdown of 16.55%. And a sharp ratio of 0.63. These are the results recorded in the backtest.
+[08:03] They give us evidence to evaluate, but they do not guarantee that the strategy will perform
+[08:08] the same way in live trading. Before risking real money, test the strategy under your own
+[08:13] broker's conditions. Check the entry rules, the exit times, the spread and the drawdown.
+[08:19] And make sure you understand how the strategy behaves in different market conditions.
+[08:24] Because the goal isn't just to find a strategy that looks good on paper, it's to understand how it
+[08:29] works and whether its risks make sense for you. If you want to examine this strategy more closely,
+[08:35] visit the Forex Dominate website, where you can review the strategy details and test it yourself.
+[08:40] Don't just take my word for it. Look at the rules, examine the results and see how it performs
+[08:46] under the conditions you intend to use. Go test it yourself. And in the next video,
+[08:51] we'll take a closer look at why indicators like Stochastic can give false signals,
+[08:56] and how traders can avoid relying on an indicator reading without considering what's happening in
+[09:01] the market.

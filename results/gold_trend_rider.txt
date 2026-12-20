@@ -1,0 +1,32 @@
+BUILD k 0.5 now trail 3.0 long: n 504 avg -0.074R t -0.8 win 22% yrs 2/6 months up 32%
+BUILD k 0.5 now trail 3.0 both: n 965 avg -0.145R t -2.2 win 21% yrs 1/6 months up 36%
+BUILD k 0.5 now trail 5.0 long: n 366 avg +0.011R t +0.1 win 18% yrs 3/6 months up 33%
+BUILD k 0.5 now trail 5.0 both: n 728 avg -0.151R t -1.6 win 15% yrs 1/6 months up 38%
+BUILD k 0.5 turn trail 3.0 long: n 283 avg +0.019R t +0.2 win 31% yrs 2/6 months up 31%
+BUILD k 0.5 turn trail 3.0 both: n 518 avg -0.067R t -1.0 win 29% yrs 2/6 months up 32%
+BUILD k 0.5 turn trail 5.0 long: n 204 avg +0.077R t +0.4 win 26% yrs 3/6 months up 31%
+BUILD k 0.5 turn trail 5.0 both: n 386 avg -0.075R t -0.7 win 23% yrs 2/6 months up 32%
+BUILD k 1.0 now trail 3.0 long: n 369 avg -0.125R t -1.0 win 21% yrs 1/6 months up 29%
+BUILD k 1.0 now trail 3.0 both: n 720 avg -0.204R t -2.5 win 19% yrs 1/6 months up 32%
+BUILD k 1.0 now trail 5.0 long: n 296 avg -0.136R t -0.9 win 17% yrs 1/6 months up 27%
+BUILD k 1.0 now trail 5.0 both: n 592 avg -0.237R t -2.3 win 14% yrs 1/6 months up 29%
+BUILD k 1.0 turn trail 3.0 long: n 206 avg -0.030R t -0.3 win 31% yrs 2/6 months up 36%
+BUILD k 1.0 turn trail 3.0 both: n 377 avg -0.103R t -1.4 win 28% yrs 1/6 months up 36%
+BUILD k 1.0 turn trail 5.0 long: n 159 avg +0.010R t +0.0 win 25% yrs 1/6 months up 26%
+BUILD k 1.0 turn trail 5.0 both: n 302 avg -0.131R t -1.0 win 22% yrs 1/6 months up 29%
+BUILD k 1.5 now trail 3.0 long: n 248 avg -0.121R t -1.0 win 25% yrs 2/6 months up 33%
+BUILD k 1.5 now trail 3.0 both: n 476 avg -0.149R t -1.6 win 20% yrs 2/6 months up 32%
+BUILD k 1.5 now trail 5.0 long: n 208 avg -0.021R t -0.1 win 17% yrs 2/6 months up 24%
+BUILD k 1.5 now trail 5.0 both: n 410 avg -0.171R t -1.3 win 14% yrs 1/6 months up 26%
+BUILD k 1.5 turn trail 3.0 long: n 136 avg -0.071R t -0.6 win 31% yrs 3/6 months up 30%
+BUILD k 1.5 turn trail 3.0 both: n 251 avg -0.135R t -1.6 win 28% yrs 1/6 months up 30%
+BUILD k 1.5 turn trail 5.0 long: n 117 avg -0.091R t -0.5 win 22% yrs 2/6 months up 26%
+BUILD k 1.5 turn trail 5.0 both: n 218 avg -0.180R t -1.4 win 20% yrs 2/6 months up 24%
+CHOSEN k 0.5 turn trail 5.0 long
+G1 BUILD n 204 avg +0.077R t +0.4 win 26% yrs 3/6 months up 31% -> FAIL
+G2 CHECK n 78 avg +0.204R t +0.7 win 24% yrs 2/2 months up 47% -> FAIL
+EXAM 2025-26 n 63 avg +0.659R t +1.9 win 35% yrs 2/2 months up 59% | double spread exam +0.634, all +0.168
+random entries in the same regime, same exits (20 seeds): build +0.039 check +0.208 exam +0.516
+G3 -> FAIL (beats random in every period: False)
+trades/month 3.8, avg hold 45 hours, swap nights 3.0; $500 at $10 a trade 2017-26: average $+8.0/month, worst $-60, best $+232
+by year: 2017:-0.205(41) 2018:-0.305(29) 2019:+0.855(35) 2020:+0.023(33) 2021:-0.255(34) 2022:+0.340(32) 2023:+0.406(38) 2024:+0.011(40) 2025:+0.704(45) 2026:+0.548(18)

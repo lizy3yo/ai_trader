@@ -1,0 +1,6 @@
+HUNT BATCH 26 - results (plan: results/yt_hunt/batch26_PLAN.md)
+
+== 1 Moon phases: hold SPY from full moon to new moon
+   rule 6.2%/yr, worst drop -31%, Sharpe 0.62, invested 50% | hold 10.6%/yr, -55%, Sharpe 0.76
+   per day: full->new +0.061% (4242 days) vs new->full +0.032% (4273 days), difference t +1.1
+   the full->new edge beats 87% of 300 randomly shifted half-month calendars

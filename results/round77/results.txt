@@ -1,0 +1,93 @@
+Round 77 (today): MAX TEST on gold - buy the pullback to catch the big move (plan: results/ROUND77_PLAN.md). 46,080 versions; 1R = entry - stop; $ = R x $33. Grid time 611s.
+
+A. Versions with a positive average, per bar size (2017-22 / 2023-24 / 2025-26), and how many have t >= 2 in 2017-22:
+      1m:    21 /    56 /   239 of 5760; t >= 2 in 2017-22: 0
+      3m:   204 /   617 /   870 of 5760; t >= 2 in 2017-22: 0
+      5m:   551 /  1447 /  1302 of 5760; t >= 2 in 2017-22: 10
+     15m:  2165 /  1416 /  3242 of 5760; t >= 2 in 2017-22: 101
+     30m:  2405 /  2089 /  3733 of 5760; t >= 2 in 2017-22: 95
+     60m:  2149 /  2461 /  3616 of 5760; t >= 2 in 2017-22: 12
+    120m:  2625 /  2442 /  3281 of 5760; t >= 2 in 2017-22: 4
+    240m:  3034 /  2771 /  3115 of 5760; t >= 2 in 2017-22: 8
+   all : 13154 / 13299 / 19398 of 46080
+   LONG :  7826 /  8971 /  9686 of 23040
+   SHORT:  5328 /  4328 /  9712 of 23040
+   Top 15 by 2017-22 t (>= 100 trades; 2017-22 numbers only):
+      30m wave 3 ATR pullback 24-50% turn 2 LONG RIBBON ACTIVE exit=MM              :   102 trades, avg +0.708R, $+33/month, t 4.04, years up 6/6
+      30m wave 4 ATR pullback 24-50% turn 2 LONG RIBBON ACTIVE exit=MM              :   101 trades, avg +0.623R, $+29/month, t 3.31, years up 6/6
+      15m wave 4 ATR pullback 24-50% turn 5 LONG HTF ACTIVE exit=MM                 :   103 trades, avg +0.581R, $+27/month, t 3.09, years up 6/6
+      30m wave 3 ATR pullback 24-50% turn 2 LONG HTF ACTIVE exit=MM                 :   102 trades, avg +0.531R, $+25/month, t 3.04, years up 5/6
+      30m wave 4 ATR pullback 24-79% turn 1 LONG RIBBON ACTIVE exit=SWING           :   228 trades, avg +0.607R, $+63/month, t 3.03, years up 5/6
+      30m wave 4 ATR pullback 24-79% turn 1 LONG RIBBON ACTIVE exit=MM              :   257 trades, avg +0.324R, $+38/month, t 3.02, years up 6/6
+      30m wave 4 ATR pullback 24-50% turn 2 LONG RIBBON ACTIVE exit=R2              :   101 trades, avg +0.431R, $+20/month, t 3.00, years up 5/6
+      30m wave 3 ATR pullback 24-50% turn 2 LONG RIBBON ACTIVE exit=R2              :   102 trades, avg +0.439R, $+21/month, t 2.97, years up 5/6
+      30m wave 3 ATR pullback 24-79% turn 2 LONG RIBBON ACTIVE exit=MM              :   190 trades, avg +0.347R, $+30/month, t 2.97, years up 6/6
+      30m wave 2 ATR pullback 24-79% turn 2 LONG RIBBON ACTIVE exit=MM              :   199 trades, avg +0.319R, $+29/month, t 2.96, years up 5/6
+      30m wave 4 ATR pullback 24-50% turn 2 LONG RIBBON ACTIVE exit=T21             :   101 trades, avg +0.802R, $+37/month, t 2.96, years up 5/6
+      15m wave 6 ATR pullback 24-79% turn 5 LONG HTF ACTIVE exit=T55                :   188 trades, avg +0.467R, $+40/month, t 2.87, years up 6/6
+      30m wave 4 ATR pullback 24-79% turn 2 LONG RIBBON ACTIVE exit=T21             :   162 trades, avg +0.535R, $+40/month, t 2.85, years up 4/6
+      15m wave 4 ATR pullback 24-50% turn 5 LONG HTF ACTIVE exit=R2                 :   104 trades, avg +0.417R, $+20/month, t 2.84, years up 6/6
+      5m wave 4 ATR pullback 38-62% turn 2 SHORT HTF ACTIVE exit=R2                 :   522 trades, avg +0.179R, $+43/month, t 2.84, years up 6/6
+   Qualify (>= 100 trades, >= +0.10R, t >= 4.0, >= 4 of 6 years up): 1
+
+B. Finalists (1), one try on 2023-24 and 2025-26:
+   30m wave 3 ATR pullback 24-50% turn 2 LONG RIBBON ACTIVE exit=MM: pass 1; random copies -0.078R (beat 100%); x1.5 +0.672 / +0.070; median hold 4.0 h; catches 15% of big moves
+        BUILD: 102 trades, win 52%, avg +0.708R, $+33/month, t 4.04, years up 6/6, worst drop $-184
+        CHECK: 43 trades, win 35%, avg +0.085R, $+5/month, t 0.36, years up 1/2, worst drop $-363
+        EXAM: 52 trades, win 37%, avg +0.326R, $+24/month, t 1.42, years up 2/2, worst drop $-223
+
+C. Catching the big moves (2017-22; big move = hindsight zigzag leg >= 10 ATR with no 3-ATR pullback against it):
+   1m: big moves up 5980, down 6175; versions' catch share: median 5%, best 49%
+      catch >= 30%:   56 versions; best 2017-22 $-2057/month (1m wave 4 ATR pullback 24-79% turn 1 LONG RIBBON ALL exit=R2, catches 33%, 17734 trades, avg -0.253R; then $-1895 / $-1173 a month)
+      catch >= 50%: none
+      catch >= 70%: none
+      catch >= 90%: none
+   3m: big moves up 1840, down 1887; versions' catch share: median 6%, best 56%
+      catch >= 30%:  103 versions; best 2017-22 $-352/month (3m wave 4 ATR pullback 24-50% turn 1 LONG RIBBON ALL exit=R2, catches 31%, 4554 trades, avg -0.169R; then $-258 / $-211 a month)
+      catch >= 50%:    5 versions; best 2017-22 $-1117/month (3m wave 4 ATR pullback 24-79% turn 1 SHORT NONE ALL exit=R2, catches 50%, 11886 trades, avg -0.205R; then $-1126 / $-473 a month)
+      catch >= 70%: none
+      catch >= 90%: none
+   5m: big moves up 1098, down 1120; versions' catch share: median 6%, best 57%
+      catch >= 30%:  121 versions; best 2017-22 $-66/month (5m wave 2 ATR pullback 24-79% turn 5 SHORT NONE ALL exit=R2, catches 31%, 3896 trades, avg -0.037R; then $-358 / $-59 a month)
+      catch >= 50%:    6 versions; best 2017-22 $-498/month (5m wave 4 ATR pullback 24-79% turn 1 SHORT NONE ALL exit=R2, catches 51%, 7035 trades, avg -0.155R; then $-491 / $-236 a month)
+      catch >= 70%: none
+      catch >= 90%: none
+   15m: big moves up 390, down 386; versions' catch share: median 7%, best 61%
+      catch >= 30%:  157 versions; best 2017-22 $+18/month (15m wave 2 ATR pullback 24-50% turn 1 SHORT RIBBON ALL exit=R2, catches 33%, 847 trades, avg +0.047R; then $-87 / $-3 a month)
+      catch >= 50%:    6 versions; best 2017-22 $-57/month (15m wave 2 ATR pullback 24-79% turn 1 SHORT NONE ALL exit=R2, catches 57%, 3188 trades, avg -0.039R; then $-249 / $-19 a month)
+      catch >= 70%: none
+      catch >= 90%: none
+   30m: big moves up 188, down 184; versions' catch share: median 7%, best 60%
+      catch >= 30%:  230 versions; best 2017-22 $+56/month (30m wave 3 ATR pullback 24-79% turn 1 SHORT NONE ALL exit=SWING, catches 42%, 1179 trades, avg +0.104R; then $-131 / $-1 a month)
+      catch >= 50%:   10 versions; best 2017-22 $-3/month (30m wave 2 ATR pullback 24-79% turn 1 SHORT NONE ALL exit=R2, catches 59%, 1674 trades, avg -0.004R; then $-127 / $+3 a month)
+      catch >= 70%: none
+      catch >= 90%: none
+   60m: big moves up 108, down 84; versions' catch share: median 8%, best 70%
+      catch >= 30%:  436 versions; best 2017-22 $+50/month (60m wave 3 ATR pullback 24-79% turn 1 LONG RIBBON ALL exit=SWING, catches 36%, 296 trades, avg +0.371R; then $+5 / $+71 a month)
+      catch >= 50%:   40 versions; best 2017-22 $+36/month (60m wave 3 ATR pullback 24-79% turn 1 LONG NONE ALL exit=SWING, catches 53%, 612 trades, avg +0.128R; then $-44 / $+101 a month)
+      catch >= 70%:    1 versions; best 2017-22 $-2/month (60m wave 3 ATR pullback 24-79% turn 1 SHORT NONE ALL exit=R2, catches 70%, 716 trades, avg -0.005R; then $-26 / $+34 a month)
+      catch >= 90%: none
+   120m: big moves up 48, down 43; versions' catch share: median 12%, best 84%
+      catch >= 30%:  776 versions; best 2017-22 $+50/month (120m wave 2 ATR pullback 24-79% turn 1 LONG RIBBON ALL exit=SWING, catches 46%, 195 trades, avg +0.554R; then $+24 / $+76 a month)
+      catch >= 50%:  113 versions; best 2017-22 $+37/month (120m wave 2 ATR pullback 24-79% turn 1 LONG NONE ALL exit=SWING, catches 54%, 409 trades, avg +0.196R; then $+40 / $+88 a month)
+      catch >= 70%:    6 versions; best 2017-22 $+3/month (120m wave 2 ATR pullback 24-79% turn 1 LONG NONE ALL exit=R2, catches 73%, 509 trades, avg +0.014R; then $+16 / $+17 a month)
+      catch >= 90%: none
+   240m: big moves up 25, down 27; versions' catch share: median 16%, best 85%
+      catch >= 30%: 1160 versions; best 2017-22 $+22/month (240m wave 3 ATR pullback 24-79% turn 1 LONG NONE ALL exit=T21, catches 56%, 220 trades, avg +0.222R; then $+43 / $+43 a month)
+      catch >= 50%:  203 versions; best 2017-22 $+22/month (240m wave 3 ATR pullback 24-79% turn 1 LONG NONE ALL exit=T21, catches 56%, 220 trades, avg +0.222R; then $+43 / $+43 a month)
+      catch >= 70%:   17 versions; best 2017-22 $+5/month (240m wave 2 ATR pullback 24-79% turn 1 LONG NONE ALL exit=R2, catches 80%, 279 trades, avg +0.040R; then $+16 / $+13 a month)
+      catch >= 90%: none
+   All bar sizes: 383 versions catch >= 50% of big moves; of these 172 make money in 2017-22, 88 in all three periods.
+
+D. Walk-forward tailoring: each year take the best version by t over the 3 years before (>= 60 trades, average > 0):
+   2020: picked 15m wave 4 ATR pullback 24-79% turn 5 LONG HTF ACTIVE exit=T55 (t 2.61) -> 2020 $+58/month; best-10 average $+44/month
+   2021: picked 30m wave 3 ATR pullback 24-50% turn 2 LONG NONE ACTIVE exit=MM (t 3.16) -> 2021 $+25/month; best-10 average $-3/month
+   2022: picked 30m wave 3 ATR pullback 24-50% turn 2 LONG RIBBON ACTIVE exit=MM (t 3.38) -> 2022 $+14/month; best-10 average $-7/month
+   2023: picked 30m wave 4 ATR pullback 24-79% turn 1 LONG RIBBON ACTIVE exit=MM (t 2.97) -> 2023 $+34/month; best-10 average $-1/month
+   2024: picked 30m wave 2 ATR pullback 38-62% turn 1 SHORT HTF ALL exit=MM (t 3.37) -> 2024 $-34/month; best-10 average $-43/month
+   2025: picked 120m wave 2 ATR pullback 24-79% turn 2 LONG HTF ALL exit=T21 (t 2.80) -> 2025 $+35/month; best-10 average $+58/month
+   2026: picked 30m wave 2 ATR pullback 24-79% turn 5 LONG HTF ALL exit=SWING (t 3.87) -> 2026 $+25/month; best-10 average $+8/month
+   TOP1: 2020-26 $+22/month, t 1.71; 2025-26 $+31/month -> tailoring does not work
+   TOP10: 2020-26 $+8/month, t 0.86; 2025-26 $+34/month -> tailoring does not work
+
+Summary: 1 qualify, 1 finalists, 0 pass. Total time 612s.

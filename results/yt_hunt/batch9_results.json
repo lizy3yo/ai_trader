@@ -1,0 +1,119 @@
+{
+ "BlfuQ1GmtWw_eg_m1": {
+  "trades": 1858,
+  "avgR": -0.773,
+  "t": -39.32,
+  "win": 7.9,
+  "mkts": "0/2",
+  "best_session": "Overlap 08-12 (-0.590)",
+  "pass": false
+ },
+ "BlfuQ1GmtWw_m1": {
+  "trades": 9356,
+  "avgR": -0.64,
+  "t": -62.76,
+  "win": 12.1,
+  "mkts": "0/11",
+  "best_session": "Overlap 08-12 (-0.520)",
+  "pass": false
+ },
+ "BlfuQ1GmtWw_eg_m5": {
+  "trades": 1870,
+  "avgR": -0.402,
+  "t": -14.32,
+  "win": 20.3,
+  "mkts": "0/2",
+  "best_session": "London 03-08 (-0.247)",
+  "pass": false
+ },
+ "BlfuQ1GmtWw_m5": {
+  "trades": 10529,
+  "avgR": -0.319,
+  "t": -25.48,
+  "win": 23.3,
+  "mkts": "0/11",
+  "best_session": "Overlap 08-12 (-0.187)",
+  "pass": false
+ },
+ "rq1wFHNfCZs_btc_opp": {
+  "trades": 136,
+  "avgR": 1.278,
+  "t": 1.99,
+  "win": 24.3,
+  "mkts": "1/1",
+  "best_session": "Asia 19-03 (+1.811)",
+  "pass": false
+ },
+ "rq1wFHNfCZs_opp": {
+  "trades": 1570,
+  "avgR": 0.105,
+  "t": 0.93,
+  "win": 15.2,
+  "mkts": "5/11",
+  "best_session": "Overlap 08-12 (+0.262)",
+  "pass": false
+ },
+ "rq1wFHNfCZs_btc_sma": {
+  "trades": 208,
+  "avgR": 0.499,
+  "t": 2.04,
+  "win": 30.3,
+  "mkts": "1/1",
+  "best_session": "Asia 19-03 (+0.688)",
+  "pass": false
+ },
+ "rq1wFHNfCZs_sma": {
+  "trades": 2123,
+  "avgR": 0.02,
+  "t": 0.37,
+  "win": 24.3,
+  "mkts": "6/11",
+  "best_session": "Rollover 17-19 (+0.165)",
+  "pass": false
+ },
+ "-f4D_rf64xM_eur": {
+  "trades": 1272,
+  "avgR": -0.122,
+  "t": -3.17,
+  "win": 29.7,
+  "mkts": "0/1",
+  "best_session": "Asia 19-03 (-0.077)",
+  "pass": false
+ },
+ "-f4D_rf64xM_eur_3y": {
+  "trades": 234,
+  "avgR": -0.121,
+  "t": -1.34,
+  "win": 29.9,
+  "mkts": "0/1",
+  "best_session": "Overlap 08-12 (+0.182)",
+  "pass": false
+ },
+ "-f4D_rf64xM": {
+  "trades": 12286,
+  "avgR": -0.138,
+  "t": -11.21,
+  "win": 29.4,
+  "mkts": "1/11",
+  "best_session": "Overlap 08-12 (-0.100)",
+  "pass": false
+ },
+ "B60b_zN-3nE_gold": {
+  "trades": 804,
+  "avgR": -0.438,
+  "t": -7.76,
+  "win": 11.3,
+  "mkts": "0/1",
+  "best_session": "Rollover 17-19 (+0.032)",
+  "pass": false
+ },
+ "B60b_zN-3nE": {
+  "trades": 13204,
+  "avgR": -0.623,
+  "t": -54.65,
+  "win": 7.7,
+  "mkts": "0/11",
+  "best_session": "Asia 19-03 (-0.407)",
+  "pass": false
+ }
+}

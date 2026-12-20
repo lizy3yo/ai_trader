@@ -1,0 +1,97 @@
+# Gann Theory Trading Strategy for Beginners: Square of 9, Swings & Time + Backtested on 10 Pairs
+# channel: Equity Global (https://www.youtube.com/channel/UCTjkKXSStHPPA64qCCSPTOg)
+# url: https://www.youtube.com/watch?v=16kGbl7p2JY
+# uploaded: 20261110 | views: 917 | duration 17.6 min | model base.en beam 1
+
+[00:00] Gold square of 9 by setup on the daily chart, 167.6% of 37 trades had 2R.
+[00:07] GAN theory for 4X from basic to advanced with every tool back tested on 10 pairs and 4 timeframes.
+[00:14] Here's the problem. GAN looks like magic.
+[00:18] Spirals, angles, secret numbers, most traders copy a level and enter at the first touch with no rule for the stop or the exit.
+[00:27] I'm Gopi. I train 4X traders at equity fin academy and I back tested every GAN tool on real data.
+[00:35] And the data was honest. Most GAN tools were close to breakeven.
+[00:40] The square of 9 major levels made minus 0.01R per trade over 9,360 trades.
+[00:48] But a few specific setups held up very well.
+[00:52] So here's the plan. First on the whiteboard who GAN was the square of 9 and its major levels.
+[00:59] Second the squares of 3,7 and 12. Third GAN swing analysis retracement and extensions and the GAN time calculator.
+[01:09] Then real charts for every tool including a failed trade and finally the back test with only the setups that made money.
+[01:18] Later in this video I'll show you the exact pair time frame and dates for each winning setup and a $1000 simulation at 1% risk.
+[01:26] But first trading carries real risk and you can lose money. Everything here is a back test on past data not a promise of future results.
+[01:36] Who was W.D. GAN? A trader from the early 1900s who believed price and time move in geometric proportion.
+[01:45] All his tools answer two questions. Where can price turn? That's price like the square of 9 and his retracement and when can it turn?
+[01:55] That's time like his time counts. When price and time line up together GAN called it a square and that's where he expected the strongest turns.
+[02:05] Start with the square of 9. Write the number 1 in the center. Then spiral outwards clockwise.
+[02:13] 2 to 9 completes the first ring. 10 to 25 completes the second ring. Now look at this diagonal 9, 25, 49, 81. They are the odd squares.
+[02:25] So every full turn around the square is a step in the square root of price. That's the secret.
+[02:32] The square of 9 is square root maths drawn as a spiral. Here's the formula.
+[02:38] Take the square root of a price. 1 full turn 360 degrees adds 2 to the square root. 180 degrees adds 1. 90 degrees adds 0.5. 45 degrees adds 0.25.
+[02:54] Then square the result. Example a swing low at 4000 on gold. The square root is 63.25. Add 0.25 and square it.
+[03:07] You get about 4000 and 32. That's the 45 degree level. 90 degrees gives about 4064. 180 degrees gives about 4128.
+[03:21] For 4x drop the decimal first. Euro dollar at 1.1600 becomes 11600. For in pairs multiply by 100. Then do the same maths.
+[03:34] On Euro dollar 145 degrees step is about 54 pips. In my back test from every confirmed swing high, I drew the 45, 90, 135 and 180 degree levels below it as support.
+[03:49] From every swing low, the same levels above it as resistance. Now the square of 9 major levels. These don't depend on any swing.
+[04:00] There are the numbers on the cardinal cross and the diagonal cross of the square. Every 90 degrees from 0. In plain maths, whole and quarter square roots. 63 squared is 3969. 64 squared is 4096.
+[04:18] In between 6, 4000, 4000 and 32 and 4,064. These are fixed levels like round numbers and traders watch them for a bounce.
+[04:28] Next, the squares of 3, 7 and 12. GAN also used smaller squares 3, 7 and 12. Think of a grid with 3, 7 or 12 columns. On a price chart, a common way to use them is to square the range.
+[04:45] Take a swing and divide it into 3, 7 or 12 equal parts. The square of 3 gives the 1,3rd and 2-thirds lines. The square of 7 gives 3, 7s and 4, 7s. Around 43 and 57%. The square of 12 gives 5, 6 and 7, 12s. A tight band around the middle of the swing. A pullback that holds one of these lines then closes back with the move is the setup.
+[05:11] GAN swing analysis turns noisy candles into a clean swing chart. I use his 2 bar rule. In an upswing, the line follows each new high. When price makes 2 lower lows in a row, the swing turns down and the last high becomes a swing top.
+[05:28] In a downswing, 2 higher highs in a row turn it up and the last low becomes a swing bottom. The trade by when price closes above the last swing top with the stop below the last swing bottom.
+[05:40] The cell is the mirror image. GAN retracement divides the move into 8s. 12 and a half, 25, 37 and a half, 50, 60 and a half, 75 and 87 and a half percent. Plus the 3rds, 33 and 67. GAN said 50% is the most important level. The zone from 37 and a half to 60 to a half is where strong trends often pause.
+[06:06] Extensions project beyond the swing, 125, 150 and 200%. I tested a 50% entry aiming for the 125% extension.
+[06:17] Now time, the GAN time calculator counts forward from a major top or bottom. On daily charts, traders mark 30, 45, 60, 90, 120, 1 and 44, 180 and 360 calendar days.
+[06:33] On any chart, you can count bars. I use the square of 9 numbers, 9, 18, 27, 36 and 45 bars after the last swing. On those bars, I look for a reversal candle.
+[06:47] A count alone is not a signal. Time tells you when to watch. Price tells you if it's real. So here are the exact rules I back tested, all in the same way.
+[07:00] The signal is on the candle close and the entry is at the next open. Level setups need a touch of the level and a candle that closes back beyond it.
+[07:10] Stops go beyond the swing or the level with a small ATR buffer. Targets are 2R except the extension setup. Any trade still open after 30 candles is closed.
+[07:22] And I tested every setup with and without the 200 EMA trend filter. Now let's look at real charts.
+[07:29] First, the square of 9 on a real chart. Gold daily chart. On the 13th of November 2025, gold made a swing high at 4,250.
+[07:42] Take the square root, subtract 1 for 180 degrees and square it again. That gives about 4,121. On the 26th of November, price dipped into that level and the bullish candle close back above it with price above the 200 EMA.
+[07:59] The buy entered at the next open about 4,199 with the stop below the candle. The 2R target was hit on the 18th of December.
+[08:10] Now a major level, dollar cad 4 hour chart, the 7th of October 2026. The level 1.4221 comes from 119.25 squared. It's a fixed square of 9 level.
+[08:24] Price dipped to it and a bullish candle close back above it in an uptrend above the EMA. The entry was 1.428 with the stop just below the level.
+[08:36] The 2R target was hit the same day. The square of 3 on pound yen, 4 hour chart. From the 12th to the 18th of August 2026, price rallied from 214.50 to 216.22.
+[08:51] Divide that swing into thirds. The pullback went two thirds of the way back to about 215.07 and held. On the 19th of August, a bullish candle close back above that line.
+[09:04] The entry was 215.23 with the stop below the swing low. The 2R target was hit the next afternoon. The square of 12 on euro dollar, 15 minute chart, the 6th of November 2026.
+[09:19] Price was below the 200 EMA. That morning it dropped from 1.1194 to 1.1173. The pullback reached the 5-twelfth line at 1.1182 and a bearish candle close back below it.
+[09:33] The cell entered at 1.1176 with the stop above the swing high. The 2R target was hit by 215 that afternoon, UPC.
+[09:43] GAN swing analysis on dollar CAD, 4 hour chart. On the 4th of November 2026, the 2-bar swing chart marked a swing bottom at 1.3926 and a swing top at 1.3981.
+[09:58] On the 5th of November, price closed above that swing top. The buy entered at 1.3994 with the stop below the swing bottom. The 2R target was hit on the 6th of November.
+[10:11] GAN retracement with an extension target, dollar CAD, 1 hour chart. On the 17th and 18th of September 2026, price rallied from 1.3969 to 1.404.
+[10:26] 50% of that swing is 1.3992. On the 20th, price pulled back to 50% and a bullish candle closed above it. Above the EMA. The entry was 1.3994 with the stop below the swing low.
+[10:41] And the target at the 125% extension, 1.4026. It was hit on the 21st of September. The GAN time count on Euro N 15 minute chart. The 6th of November 2026.
+[10:56] A swing low formed at 513 in the evening, UTC and price rallied. 9 bars later, exactly on the count, a bearish candle closed below the previous candle slope. That's the time signal.
+[11:10] The cell entered at 176.55 with the stop above the rally high. The 2R target was hit within 2 hours. But here's what failure looks like. Gold, daily chart, the 4th of March 2026.
+[11:27] The 90 degree level below the swing high of 5144.5 was about 5,073. A bullish candle closed back above it and the buy entered at the next open about 5,156.
+[11:42] That's $83 above the level so the stop was wide. Then price fell straight back through the level and the stop was hit on the 9th of March for minus 1R.
+[11:53] A level can fail and an entry far from the level means more risk. 5 common mistakes with GAN. 1. Using the wrong price scale on 4X so the levels mean nothing.
+[12:05] 2. Entering at the first touch with no confirmation candle. 3. Drawing levels from tiny swings instead of clear pivots. 4. Treating a time count as a signal on its own.
+[12:17] 5. Trading every tool on every pair. The data shows most combinations are close to break even. And when should you not trade it? Right before high impact news like great decisions, NFP or CPI.
+[12:32] When price is flat and slicing through every level and when the higher time frame trend is against you. In those conditions skip the setup.
+[12:42] Now let's see what the data says. Here's how I tested it. 10 pairs including gold from Yahoo Finance. 15 minute data from 20th August to 9th November 2026.
+[12:57] 1 hour and 4 hour data for 1 year from 10th November 2025. And daily data from August 2022. 9 GAN set ups, buys and sells with and without the EMA filter.
+[13:10] No spread out commission and I only counted result with at least 30 trades. First the honest big picture of 829 combinations with at least 30 trades.
+[13:23] That's about half which is close to what luck alone would give. The best broad result was the GAN time count on the 15 minute chart 891 trades plus 0.08 r per trade.
+[13:36] So the edge is not in GAN everywhere. It's in specific setups. The standout is the daily chart. Gold square of 9 rotation buys with the EMA filter from December 2022 to August 2026.
+[13:52] 37 trades, 67.6% 1 plus 0.998 r per trade and a profit factor of 4.08. Gold square of 9 major level buys with the filter 99 trades, 46.5% 1 profit factor 1.71.
+[14:10] Remember gold rallied hard in this period. So these are buys in a strong bull trend.
+[14:18] On the 4 hour chart from November 2025 to November 2026, Poundian square of 3 buys, 34 trades, 73.5% 1 profit factor 4.27.
+[14:30] Poundian GAN retracement buys 31 trades, 71% 1 profit factor 3.36. And Dollar CAD square of 9 major level buys with the filter 41 trades, 53.7% 1 profit factor 2.09.
+[14:46] On the 1 hour chart, Dollar CAD square of 9 rotation sells 72 trades, 47.2% 1 profit factor 1.75.
+[14:56] Dollar CAD square of 3 buys with the filter 72 trades, 61.1% 1 profit factor 2.24. And Dollar CAD GAN extension buys with the filter 77 trades, 66.2% 1 profit factor 2.02.
+[15:15] On the 15 minute chart from the 20th of August to the 9th of November, Euro dollar square of 12 sales with the filter 71 trades, 62% 1 profit factor 2.82.
+[15:28] Euro N GAN time count sells 56 trades, 55.4% 1 profit factor 2.17. And Dollar N square of 9 rotation buys 41 trades, 56.1% 1 profit factor 2.18.
+[15:43] Remember, that's under 3 months of data. So what would that mean for an account? I simulated $1,000 risking 1% of the balance per trade with compounding.
+[15:57] Core daily square of 9 buys, $1,000 became $1,439. That's plus 43.9% over about 3.5 years with the worst drawdown of 3%.
+[16:10] Pound the N 4 hour square of 3, $1,218. Euro dollar, 15 minute square of 12, $1,347. Dollar CAD 1 hour square of 9 sales, $1,316.
+[16:26] There's no spread or commission here, so real results would be lower.
+[16:30] Here are the equity curves. Gold daily climbs in steps with only short dips.
+[16:36] The shorter time frame curves rise faster, but have far less history behind them.
+[16:41] A curve from 3 months of data is a hypothesis, not proof.
+[16:46] Forward tested before you risk real money. Let's recap.
+[16:50] 1. The square of 9 is square root maths plus or minus 0.25 for every 45 degrees.
+[16:58] 2. The major levels are whole and quarter square roots, like round numbers.
+[17:04] 3. The squares of 3, 7 and 12 split a swing into equal parts.
+[17:09] 4. GAN swings use the 2 bar rule. 5. 50% is GAN's key retracement.
+[17:16] 6. Time counts tell you when to watch, not what to do.
+[17:20] And 7. Only specific pair and time frame setups held up.
+[17:24] Next in this series, Elliot wave theory from basic to advanced back tested the same way.
+[17:31] So the video on your screen right now, go watch that one next.

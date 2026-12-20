@@ -1,0 +1,140 @@
+Round 79: why gold's big moves don't pay (plan: results/ROUND79_PLAN.md). XM costs mode = today; $ = R x $33.
+Fixed setup: wave 3 ATR, pullback 23.6-50%, 2-bar turn, stop 0.25 ATR beyond the pullback low. Big move = leg >= 10 ATR.
+
+Detector check: 33429 1-minute long signals identical to round 77's.
+A. How big is a 'huge' move, in dollars (per ounce = per 0.01 lot):
+     1m 2017-22:  38.8 big moves a week, median size $  4.04 an ounce | bar ATR $ 0.34 | V1 stop $ 0.86, spread $0.16 = 19% of the stop paid at entry
+     1m 2023-24:  36.2 big moves a week, median size $  6.55 an ounce | bar ATR $ 0.50 | V1 stop $ 1.29, spread $0.24 = 18% of the stop paid at entry
+     1m 2025-26:  37.6 big moves a week, median size $ 19.80 an ounce | bar ATR $ 1.56 | V1 stop $ 3.24, spread $0.46 = 14% of the stop paid at entry
+     5m 2017-22:   7.1 big moves a week, median size $ 10.77 an ounce | bar ATR $ 0.84 | V5 stop $ 1.84, spread $0.16 = 9% of the stop paid at entry
+     5m 2023-24:   7.5 big moves a week, median size $ 16.89 an ounce | bar ATR $ 1.24 | V5 stop $ 2.85, spread $0.24 = 8% of the stop paid at entry
+     5m 2025-26:   7.2 big moves a week, median size $ 49.84 an ounce | bar ATR $ 3.84 | V5 stop $ 7.34, spread $0.46 = 6% of the stop paid at entry
+    30m 2017-22:   1.2 big moves a week, median size $ 29.35 an ounce | bar ATR $ 2.28 | V30 stop $ 3.64, spread $0.15 = 4% of the stop paid at entry
+    30m 2023-24:   1.2 big moves a week, median size $ 45.15 an ounce | bar ATR $ 3.36 | V30 stop $ 6.02, spread $0.24 = 4% of the stop paid at entry
+    30m 2025-26:   1.3 big moves a week, median size $139.32 an ounce | bar ATR $10.35 | V30 stop $18.68, spread $0.48 = 2% of the stop paid at entry
+
+B. Where the money goes - trades inside big moves (same direction) vs false starts, $ a month at $33 risk:
+   V1:
+      2017-22: inside big moves 1976 trades (win 48%) $+1008/mo | false starts 5869 (win 11%) $-1765/mo | total $-757/mo
+      2023-24: inside big moves 630 trades (win 48%) $+988/mo | false starts 1944 (win 14%) $-1425/mo | total $-437/mo
+      2025-26: inside big moves 586 trades (win 52%) $+1038/mo | false starts 1865 (win 12%) $-1641/mo | total $-604/mo
+   V5:
+      2017-22: inside big moves 530 trades (win 44%) $+245/mo | false starts 1115 (win 13%) $-275/mo | total $-30/mo
+      2023-24: inside big moves 177 trades (win 42%) $+256/mo | false starts 385 (win 14%) $-302/mo | total $-45/mo
+      2025-26: inside big moves 132 trades (win 55%) $+309/mo | false starts 376 (win 11%) $-353/mo | total $-44/mo
+   V30:
+      2017-22: inside big moves 61 trades (win 59%) $+91/mo | false starts 123 (win 17%) $-17/mo | total $+74/mo
+      2023-24: inside big moves 19 trades (win 42%) $+21/mo | false starts 45 (win 24%) $-24/mo | total $-3/mo
+      2025-26: inside big moves 26 trades (win 42%) $+80/mo | false starts 55 (win 22%) $-1/mo | total $+80/mo
+   FIN:
+      2017-22: inside big moves 37 trades (win 81%) $+31/mo | false starts 65 (win 35%) $+2/mo | total $+33/mo
+      2023-24: inside big moves 12 trades (win 42%) $+3/mo | false starts 31 (win 32%) $+2/mo | total $+5/mo
+      2025-26: inside big moves 16 trades (win 62%) $+35/mo | false starts 36 (win 25%) $-11/mo | total $+24/mo
+
+C. How much of a caught big move ends up in the pocket:
+   V1:
+      2017-22: traded in 1891 of 12155 big moves; typical move $6.03: 57% gone before the first entry, -3% kept (mean +12%), 35% after the last exit, spread 2.8%; 1 trades per move; kept > 0 in 49%
+      2023-24: traded in 605 of 3776 big moves; typical move $9.45: 56% gone before the first entry, -3% kept (mean +13%), 33% after the last exit, spread 2.5%; 1 trades per move; kept > 0 in 49%
+      2025-26: traded in 570 of 3756 big moves; typical move $24.24: 56% gone before the first entry, +5% kept (mean +14%), 34% after the last exit, spread 1.8%; 1 trades per move; kept > 0 in 53%
+   V5:
+      2017-22: traded in 517 of 2218 big moves; typical move $12.30: 61% gone before the first entry, -9% kept (mean +10%), 35% after the last exit, spread 1.3%; 1 trades per move; kept > 0 in 45%
+      2023-24: traded in 174 of 779 big moves; typical move $18.85: 64% gone before the first entry, -9% kept (mean +10%), 35% after the last exit, spread 1.2%; 1 trades per move; kept > 0 in 43%
+      2025-26: traded in 131 of 720 big moves; typical move $55.93: 64% gone before the first entry, +9% kept (mean +17%), 30% after the last exit, spread 0.8%; 1 trades per move; kept > 0 in 55%
+   V30:
+      2017-22: traded in 61 of 372 big moves; typical move $29.34: 54% gone before the first entry, +18% kept (mean +28%), 28% after the last exit, spread 0.5%; 1 trades per move; kept > 0 in 59%
+      2023-24: traded in 19 of 124 big moves; typical move $59.06: 61% gone before the first entry, -6% kept (mean +8%), 39% after the last exit, spread 0.4%; 1 trades per move; kept > 0 in 42%
+      2025-26: traded in 26 of 125 big moves; typical move $151.04: 65% gone before the first entry, -7% kept (mean +17%), 33% after the last exit, spread 0.3%; 1 trades per move; kept > 0 in 42%
+   FIN:
+      2017-22: traded in 37 of 372 big moves; typical move $37.37: 52% gone before the first entry, +19% kept (mean +18%), 26% after the last exit, spread 0.5%; 1 trades per move; kept > 0 in 81%
+      2023-24: traded in 12 of 124 big moves; typical move $56.86: 58% gone before the first entry, -6% kept (mean -0%), 41% after the last exit, spread 0.4%; 1 trades per move; kept > 0 in 42%
+      2025-26: traded in 15 of 125 big moves; typical move $173.20: 62% gone before the first entry, +22% kept (mean +19%), 19% after the last exit, spread 0.3%; 1 trades per move; kept > 0 in 60%
+
+D. Shakeouts - is the stop too tight?
+   V1: 10023 trades lost a full stop; 57% of them then went on to the 2R level within 240 bars (the shakeout share)
+   V5: 2023 trades lost a full stop; 55% of them then went on to the 2R level within 240 bars (the shakeout share)
+   V30: 220 trades lost a full stop; 66% of them then went on to the 2R level within 240 bars (the shakeout share)
+   FIN: 110 trades lost a full stop; 71% of them then went on to the 2R level within 240 bars (the shakeout share)
+   V1 signals (2R target):
+      stop 0.25 ATR beyond the pullback low: 2017-22 -0.226R $-917/mo | 2023-24 -0.158R $-637/mo | 2025-26 -0.187R $-746/mo
+      stop 0.5 ATR beyond the pullback low: 2017-22 -0.198R $-785/mo | 2023-24 -0.149R $-586/mo | 2025-26 -0.152R $-592/mo
+      stop 1 ATR beyond the pullback low: 2017-22 -0.157R $-589/mo | 2023-24 -0.116R $-428/mo | 2025-26 -0.113R $-415/mo
+      stop 2 ATR beyond the pullback low: 2017-22 -0.097R $-323/mo | 2023-24 -0.090R $-294/mo | 2025-26 -0.125R $-409/mo
+   V5 signals (2R target):
+      stop 0.25 ATR beyond the pullback low: 2017-22 -0.091R $-75/mo | 2023-24 -0.044R $-36/mo | 2025-26 -0.056R $-44/mo
+      stop 0.5 ATR beyond the pullback low: 2017-22 -0.075R $-62/mo | 2023-24 -0.074R $-61/mo | 2025-26 -0.132R $-104/mo
+      stop 1 ATR beyond the pullback low: 2017-22 -0.060R $-48/mo | 2023-24 -0.076R $-60/mo | 2025-26 -0.107R $-81/mo
+      stop 2 ATR beyond the pullback low: 2017-22 -0.032R $-24/mo | 2023-24 +0.010R $+8/mo | 2025-26 -0.051R $-36/mo
+   V30 signals (2R target):
+      stop 0.25 ATR beyond the pullback low: 2017-22 +0.204R $+18/mo | 2023-24 -0.000R $-0/mo | 2025-26 +0.237R $+30/mo
+      stop 0.5 ATR beyond the pullback low: 2017-22 +0.259R $+23/mo | 2023-24 +0.135R $+12/mo | 2025-26 +0.270R $+34/mo
+      stop 1 ATR beyond the pullback low: 2017-22 +0.224R $+19/mo | 2023-24 +0.114R $+10/mo | 2025-26 +0.151R $+18/mo
+      stop 2 ATR beyond the pullback low: 2017-22 +0.224R $+18/mo | 2023-24 +0.148R $+13/mo | 2025-26 +0.334R $+39/mo
+
+E. Good years vs bad years ($ a year; gold's trendiness):
+   year:    2017    2018    2019    2020    2021    2022    2023    2024    2025    2026
+   in big move:     32%     21%     27%     22%     25%     23%     25%     25%     27%     25%
+   move/path:        9%      2%     12%     10%      4%      1%      7%     12%     21%      4%
+   V1            -12427   -5171   -6497  -11749  -10443   -8238   -4968   -5522   -6721   -7162
+   V5              +798   +1442   -2625    -646    +828   -1964    +805   -1888   -1619    +603
+   V30            +1402    +594    +569   +2018    +732     +29    +222    -296    +233   +1598
+   FIN             +275    +341     +78   +1222    +301    +165    +286    -165    +345    +215
+   Split by the daily trend (yesterday's close vs its 50-day average, in the trade's direction), $ a month:
+      V1           2017-22 with $-387 / against $-370 | 2023-24 with $-329 / against $-108 | 2025-26 with $-152 / against $-451
+      V5           2017-22 with $-17 / against $-13 | 2023-24 with $+13 / against $-58 | 2025-26 with $+38 / against $-82
+      V30          2017-22 with $+61 / against $+13 | 2023-24 with $+5 / against $-8 | 2025-26 with $+48 / against $+31
+      FIN          2017-22 with $+21 / against $+12 | 2023-24 with $-2 / against $+7 | 2025-26 with $+19 / against $+6
+
+F. Can anything at the moment of entry tell a big move from a false start? (any hour, no ribbon filter; SWING exit)
+   1m: 60345 signals; all-signal average R 2017-22 -0.324R (reach +3R 18%) | 2023-24 -0.277R (reach +3R 19%) | 2025-26 -0.138R (reach +3R 22%)
+      hour       best 2017-22 group         09-11h: 5341 sig -0.171R +3R 21% | 1696 sig -0.081R +3R 23% | 1640 sig -0.136R +3R 25%
+      atr_ratio  best 2017-22 group          >1.40: 7366 sig -0.179R +3R 22% | 2316 sig -0.021R +3R 24% | 2228 sig -0.066R +3R 25%
+      wave_atr   best 2017-22 group      5.36-6.49: 7365 sig -0.293R +3R 18% | 2397 sig -0.192R +3R 20% | 2308 sig -0.162R +3R 21%
+      wave_bars  best 2017-22 group    15.00-21.00: 7153 sig -0.281R +3R 19% | 2344 sig -0.257R +3R 19% | 2288 sig -0.100R +3R 22%
+      depth      best 2017-22 group      0.37-0.42: 7363 sig -0.309R +3R 18% | 2477 sig -0.212R +3R 20% | 2374 sig -0.195R +3R 22%
+      pb_bars    best 2017-22 group          >9.00: 8846 sig -0.295R +3R 19% | 2549 sig -0.250R +3R 19% | 2648 sig -0.106R +3R 23%
+      rib_spread best 2017-22 group      1.02-1.78: 7365 sig -0.291R +3R 18% | 2569 sig -0.307R +3R 18% | 2364 sig -0.179R +3R 20%
+      htf4       best 2017-22 group     4h fan yes: 16492 sig -0.276R +3R 19% | 5375 sig -0.258R +3R 19% | 5335 sig -0.092R +3R 23%
+      d50        best 2017-22 group          >2.20: 7369 sig -0.250R +3R 19% | 2686 sig -0.139R +3R 21% | 3230 sig -0.071R +3R 23%
+      ret20      best 2017-22 group          >2.61: 7377 sig -0.244R +3R 19% | 2418 sig -0.173R +3R 21% | 2801 sig -0.076R +3R 24%
+      today      best 2017-22 group          >0.31: 7366 sig -0.231R +3R 20% | 2419 sig -0.209R +3R 20% | 2974 sig -0.118R +3R 23%
+      vol_ratio  best 2017-22 group          >1.52: 7366 sig -0.143R +3R 22% | 2258 sig -0.076R +3R 24% | 1751 sig -0.095R +3R 25%
+   1m model (trained 2017-22): 2017-22 AUC 0.635, top 20% 7366 sig +0.068R (period's own top 20% +0.068R), one-at-a-time $+196/mo | 2023-24 AUC 0.565, top 20% 2473 sig -0.125R (period's own top 20% -0.125R), one-at-a-time $-311/mo | 2025-26 AUC 0.528, top 20% 2625 sig -0.016R (period's own top 20% -0.020R), one-at-a-time $-33/mo
+   5m: 12119 signals; all-signal average R 2017-22 -0.097R (reach +3R 22%) | 2023-24 -0.058R (reach +3R 23%) | 2025-26 +0.007R (reach +3R 23%)
+      hour       best 2017-22 group         03-05h: 1012 sig +0.026R +3R 24% | 343 sig -0.039R +3R 21% | 326 sig +0.048R +3R 25%
+      atr_ratio  best 2017-22 group      0.66-0.84: 1464 sig -0.086R +3R 22% | 519 sig -0.058R +3R 23% | 482 sig -0.153R +3R 18%
+      wave_atr   best 2017-22 group      5.15-6.21: 1464 sig -0.021R +3R 21% | 538 sig -0.043R +3R 24% | 434 sig +0.212R +3R 24%
+      wave_bars  best 2017-22 group    11.00-15.00: 1505 sig -0.031R +3R 22% | 488 sig -0.229R +3R 22% | 447 sig +0.041R +3R 23%
+      depth      best 2017-22 group      0.32-0.37: 1464 sig -0.047R +3R 24% | 492 sig -0.229R +3R 21% | 483 sig -0.076R +3R 21%
+      pb_bars    best 2017-22 group          <4.00: 932 sig +0.071R +3R 22% | 320 sig -0.016R +3R 27% | 302 sig +0.346R +3R 26%
+      rib_spread best 2017-22 group      1.76-2.56: 1464 sig +0.011R +3R 22% | 519 sig +0.035R +3R 24% | 457 sig +0.084R +3R 22%
+      htf4       best 2017-22 group     4h fan yes: 3376 sig -0.039R +3R 22% | 1113 sig +0.071R +3R 24% | 1126 sig +0.201R +3R 25%
+      d50        best 2017-22 group          >2.22: 1466 sig +0.020R +3R 23% | 579 sig -0.140R +3R 24% | 687 sig +0.284R +3R 28%
+      ret20      best 2017-22 group          >2.62: 1470 sig +0.077R +3R 23% | 497 sig -0.154R +3R 23% | 585 sig +0.324R +3R 29%
+      today      best 2017-22 group      0.19-0.40: 1464 sig +0.029R +3R 22% | 497 sig +0.100R +3R 23% | 460 sig +0.032R +3R 22%
+      vol_ratio  best 2017-22 group      0.80-1.06: 1464 sig -0.036R +3R 22% | 532 sig -0.209R +3R 20% | 617 sig -0.051R +3R 22%
+   5m model (trained 2017-22): 2017-22 AUC 0.821, top 20% 1465 sig +1.227R (period's own top 20% +1.227R), one-at-a-time $+633/mo | 2023-24 AUC 0.499, top 20% 447 sig +0.005R (period's own top 20% +0.006R), one-at-a-time $-0/mo | 2025-26 AUC 0.514, top 20% 449 sig +0.250R (period's own top 20% +0.232R), one-at-a-time $+130/mo
+   30m: 2229 signals; all-signal average R 2017-22 +0.104R (reach +3R 24%) | 2023-24 -0.204R (reach +3R 23%) | 2025-26 +0.234R (reach +3R 31%)
+      hour       best 2017-22 group         18-23h: 451 sig +0.221R +3R 24% | 154 sig -0.222R +3R 27% | 86 sig -0.346R +3R 26%
+      atr_ratio  best 2017-22 group          <0.76: 269 sig +0.345R +3R 19% | 104 sig -0.129R +3R 25% | 71 sig +0.295R +3R 28%
+      wave_atr   best 2017-22 group          <3.94: 269 sig +0.340R +3R 23% | 86 sig -0.253R +3R 22% | 73 sig +1.024R +3R 34%
+      wave_bars  best 2017-22 group     9.00-13.00: 234 sig +0.624R +3R 26% | 83 sig -0.226R +3R 22% | 77 sig -0.111R +3R 34%
+      depth      best 2017-22 group          >0.45: 269 sig +0.187R +3R 25% | 90 sig -0.096R +3R 24% | 98 sig +1.324R +3R 37%
+      pb_bars    best 2017-22 group          <4.00: 150 sig +0.740R +3R 23% | 50 sig -0.228R +3R 18% | 56 sig +0.166R +3R 21%
+      rib_spread best 2017-22 group          >2.63: 269 sig +0.320R +3R 28% | 86 sig +0.114R +3R 30% | 98 sig +0.071R +3R 39%
+      htf4       best 2017-22 group     4h fan yes: 717 sig +0.200R +3R 27% | 248 sig -0.054R +3R 27% | 237 sig +0.450R +3R 35%
+      d50        best 2017-22 group         <-1.85: 269 sig +0.316R +3R 26% | 91 sig -0.059R +3R 27% | 100 sig +0.050R +3R 24%
+      ret20      best 2017-22 group         <-2.30: 269 sig +0.398R +3R 26% | 88 sig -0.097R +3R 26% | 81 sig -0.222R +3R 22%
+      today      best 2017-22 group      0.01-0.09: 269 sig +0.254R +3R 23% | 91 sig -0.164R +3R 24% | 49 sig -0.293R +3R 29%
+      vol_ratio  best 2017-22 group          <0.50: 269 sig +0.255R +3R 22% | 93 sig -0.219R +3R 22% | 16 sig +0.020R +3R 31%
+   30m model (trained 2017-22): 2017-22 AUC 0.791, top 20% 269 sig +1.309R (period's own top 20% +1.309R), one-at-a-time $+125/mo | 2023-24 AUC 0.536, top 20% 79 sig +0.133R (period's own top 20% +0.101R), one-at-a-time $+23/mo | 2025-26 AUC 0.541, top 20% 102 sig +0.552R (period's own top 20% +0.663R), one-at-a-time $+64/mo  <- TELLS APART
+   Measures that tell them apart (clue only): none; models: 30m model
+
+G. One real move, trade by trade:
+   The move: 2026-11-23T08:54 -> 2026-11-23T09:30 New York, $3611.18 -> $3689.47 = $78.29 an ounce ($78 on 0.01 lot = 1 ounce; at $33 risk per trade see below)
+   V1 (ribbon, London-NY): 2 trades in the window
+      07:23 SELL at 3613.42, stop 3615.64 ($2.22 away) -> out 07:29 at ~3615.64: -1.00R = $-33
+      09:09 BUY  at 3665.39, stop 3651.00 ($14.39 away) -> out 12:45 at ~3651.00: -1.00R = $-33
+   Same pullback rule at any hour with no ribbon filter: 4 signals in the window (each judged alone): 0 won, 4 lost, sum -4.00R = $-132
+   picture: results/round79/case_study.png
+
+Run time 38s

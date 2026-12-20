@@ -1,0 +1,28 @@
+Round 47: the gold bot's rule on other bar sizes and windows (plan: results/ROUND47_PLAN.md). Today's XM costs; 1R = the 3-ATR stop; $ = R x $33.
+
+   1h-360 (live) : reference; random copies +0.069R (beat 83%); x1.5 +0.182 / +0.303; old spreads 2017-22 +0.166
+        BUILD: 141 trades, win 46%, avg +0.173R, $+11/month, t 1.45, years up 3/6, worst drop $-323
+        CHECK: 57 trades, win 51%, avg +0.303R, $+24/month, t 1.81, years up 2/2, worst drop $-203
+        EXAM: 70 trades, win 51%, avg +0.330R, $+33/month, t 1.94, years up 2/2, worst drop $-134
+   30m-720       : fail; random copies +0.039R (beat 82%); x1.5 +0.085 / +0.093; old spreads 2017-22 +0.032
+        BUILD: 190 trades, win 43%, avg +0.118R, $+10/month, t 1.15, years up 3/6, worst drop $-528; corr with live +0.81
+        CHECK: 73 trades, win 42%, avg +0.093R, $+9/month, t 0.59, years up 1/2, worst drop $-261; corr with live +0.46
+        EXAM: 90 trades, win 59%, avg +0.543R, $+70/month, t 2.49, years up 2/2, worst drop $-148; corr with live +0.84
+   2h-180        : fail; random copies +0.194R (beat 26%); x1.5 +0.109 / +0.288; old spreads 2017-22 +0.109
+        BUILD: 114 trades, win 45%, avg +0.122R, $+6/month, t 0.93, years up 3/6, worst drop $-309; corr with live +0.74
+        CHECK: 45 trades, win 51%, avg +0.288R, $+18/month, t 1.36, years up 2/2, worst drop $-201; corr with live +0.84
+        EXAM: 49 trades, win 57%, avg +0.472R, $+33/month, t 2.44, years up 2/2, worst drop $-139; corr with live +0.83
+   4h-90         : fail; random copies +0.249R (beat 6%); x1.5 +0.073 / +0.288; old spreads 2017-22 +0.075
+        BUILD: 88 trades, win 43%, avg +0.061R, $+2/month, t 0.51, years up 3/6, worst drop $-259; corr with live +0.67
+        CHECK: 35 trades, win 51%, avg +0.288R, $+14/month, t 1.54, years up 2/2, worst drop $-125; corr with live +0.72
+        EXAM: 36 trades, win 58%, avg +0.501R, $+26/month, t 1.85, years up 2/2, worst drop $-139; corr with live +0.83
+   1h-180        : fail; random copies +0.082R (beat 50%); x1.5 +0.077 / +0.264; old spreads 2017-22 +0.054
+        BUILD: 201 trades, win 42%, avg +0.072R, $+7/month, t 0.70, years up 3/6, worst drop $-656; corr with live +0.87
+        CHECK: 83 trades, win 49%, avg +0.265R, $+30/month, t 2.13, years up 2/2, worst drop $-217; corr with live +0.60
+        EXAM: 90 trades, win 43%, avg +0.116R, $+15/month, t 0.82, years up 2/2, worst drop $-350; corr with live +0.86
+   1h-720        : fail; random copies +0.064R (beat 88%); x1.5 +0.197 / +0.278; old spreads 2017-22 +0.198
+        BUILD: 108 trades, win 46%, avg +0.186R, $+9/month, t 1.41, years up 3/6, worst drop $-296; corr with live +0.79
+        CHECK: 44 trades, win 50%, avg +0.278R, $+17/month, t 1.47, years up 1/2, worst drop $-251; corr with live +0.84
+        EXAM: 56 trades, win 55%, avg +0.442R, $+35/month, t 2.50, years up 2/2, worst drop $-71; corr with live +0.94
+
+Summary: 0 of 5 pass.

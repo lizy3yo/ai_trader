@@ -1,0 +1,106 @@
+Round 102: structure + Fibonacci + S/R + candles - today's XM costs, $ = R x $33 a trade (x 0.30 for $500 x 2%)
+B = 2017-22, C = 2023-24, E = 2025-26. Each table pools everything else (all bar sizes / other factors).
+
+=================== by Fibonacci zone
+  FX     Z1  38.2-50%                     B -0.145 ($-4.79)  C -0.147 ($-4.85)  E -0.161 ($-5.32)  win 45%
+  FX     Z2  50-61.8%                     B -0.169 ($-5.59)  C -0.183 ($-6.03)  E -0.175 ($-5.77)  win 41%
+  FX     Z3  61.8-78.6%                   B -0.184 ($-6.07)  C -0.203 ($-6.69)  E -0.193 ($-6.38)  win 36%
+
+  GOLD   Z1  38.2-50%                     B -0.023 ($-0.78)  C -0.024 ($-0.81)  E +0.012 ($+0.39)  win 51%
+  GOLD   Z2  50-61.8%                     B -0.041 ($-1.37)  C -0.035 ($-1.17)  E -0.029 ($-0.97)  win 46%
+  GOLD   Z3  61.8-78.6%                   B -0.072 ($-2.39)  C -0.040 ($-1.32)  E -0.032 ($-1.06)  win 40%
+
+  CRYPTO Z1  38.2-50%                     B -0.069 ($-2.26)  C -0.127 ($-4.19)  E -0.124 ($-4.09)  win 46%
+  CRYPTO Z2  50-61.8%                     B -0.098 ($-3.25)  C -0.164 ($-5.42)  E -0.139 ($-4.58)  win 41%
+  CRYPTO Z3  61.8-78.6%                   B -0.113 ($-3.72)  C -0.222 ($-7.31)  E -0.153 ($-5.06)  win 37%
+
+=================== by candle trigger
+  FX     K0  zone touch, no candle        B -0.168 ($-5.55)  C -0.184 ($-6.06)  E -0.179 ($-5.90)  win 39%
+  FX     K1  engulfing                    B -0.160 ($-5.28)  C -0.178 ($-5.89)  E -0.176 ($-5.81)  win 43%
+  FX     K2  hammer / pin bar             B -0.176 ($-5.81)  C -0.175 ($-5.77)  E -0.178 ($-5.88)  win 40%
+  FX     K3  close above prev high        B -0.150 ($-4.95)  C -0.155 ($-5.12)  E -0.164 ($-5.42)  win 44%
+
+  GOLD   K0  zone touch, no candle        B -0.056 ($-1.85)  C -0.039 ($-1.27)  E -0.007 ($-0.22)  win 44%
+  GOLD   K1  engulfing                    B -0.042 ($-1.40)  C +0.020 ($+0.65)  E -0.005 ($-0.18)  win 49%
+  GOLD   K2  hammer / pin bar             B -0.038 ($-1.27)  C -0.040 ($-1.30)  E -0.067 ($-2.21)  win 45%
+  GOLD   K3  close above prev high        B -0.021 ($-0.70)  C -0.043 ($-1.43)  E -0.002 ($-0.07)  win 50%
+
+  CRYPTO K0  zone touch, no candle        B -0.097 ($-3.21)  C -0.179 ($-5.90)  E -0.138 ($-4.55)  win 40%
+  CRYPTO K1  engulfing                    B -0.089 ($-2.93)  C -0.134 ($-4.42)  E -0.137 ($-4.54)  win 44%
+  CRYPTO K2  hammer / pin bar             B -0.093 ($-3.07)  C -0.207 ($-6.84)  E -0.144 ($-4.76)  win 40%
+  CRYPTO K3  close above prev high        B -0.081 ($-2.66)  C -0.134 ($-4.43)  E -0.131 ($-4.34)  win 45%
+
+=================== by confluence
+  FX     F0  none                         B -0.169 ($-5.58)  C -0.179 ($-5.89)  E -0.178 ($-5.89)  win 41%
+  FX     F1  support/resistance           B -0.167 ($-5.50)  C -0.170 ($-5.61)  E -0.180 ($-5.94)  win 41%
+  FX     F2  EMA200 side                  B -0.168 ($-5.55)  C -0.182 ($-6.01)  E -0.183 ($-6.03)  win 41%
+  FX     F3  higher-timeframe structure   B -0.174 ($-5.73)  C -0.200 ($-6.60)  E -0.185 ($-6.09)  win 40%
+  FX     F4  London+NY hours              B -0.141 ($-4.67)  C -0.149 ($-4.91)  E -0.140 ($-4.62)  win 42%
+  FX     F5  S/R + EMA200 + HTF           B -0.172 ($-5.69)  C -0.196 ($-6.48)  E -0.197 ($-6.52)  win 40%
+
+  GOLD   F0  none                         B -0.051 ($-1.68)  C -0.034 ($-1.13)  E -0.029 ($-0.97)  win 45%
+  GOLD   F1  support/resistance           B -0.053 ($-1.74)  C -0.041 ($-1.36)  E -0.036 ($-1.18)  win 45%
+  GOLD   F2  EMA200 side                  B -0.045 ($-1.49)  C -0.038 ($-1.26)  E -0.001 ($-0.02)  win 46%
+  GOLD   F3  higher-timeframe structure   B -0.030 ($-1.00)  C -0.017 ($-0.57)  E +0.031 ($+1.04)  win 47%
+  GOLD   F4  London+NY hours              B -0.047 ($-1.54)  C -0.017 ($-0.55)  E -0.046 ($-1.51)  win 45%
+  GOLD   F5  S/R + EMA200 + HTF           B -0.003 ($-0.10)  C -0.047 ($-1.56)  E +0.053 ($+1.75)  win 47%
+
+  CRYPTO F0  none                         B -0.106 ($-3.48)  C -0.172 ($-5.68)  E -0.145 ($-4.79)  win 41%
+  CRYPTO F1  support/resistance           B -0.110 ($-3.63)  C -0.182 ($-6.02)  E -0.134 ($-4.42)  win 41%
+  CRYPTO F2  EMA200 side                  B -0.062 ($-2.04)  C -0.146 ($-4.83)  E -0.138 ($-4.56)  win 43%
+  CRYPTO F3  higher-timeframe structure   B -0.079 ($-2.62)  C -0.183 ($-6.03)  E -0.125 ($-4.13)  win 42%
+  CRYPTO F4  London+NY hours              B -0.087 ($-2.87)  C -0.145 ($-4.79)  E -0.135 ($-4.47)  win 42%
+  CRYPTO F5  S/R + EMA200 + HTF           B -0.099 ($-3.26)  C -0.208 ($-6.85)  E -0.133 ($-4.40)  win 41%
+
+=================== by exit
+  FX     X1  back to the leg high         B -0.163 ($-5.36)  C -0.174 ($-5.73)  E -0.170 ($-5.60)  win 57%
+  FX     X2  2R                           B -0.168 ($-5.56)  C -0.180 ($-5.94)  E -0.183 ($-6.03)  win 30%
+  FX     X3  127.2% extension             B -0.165 ($-5.43)  C -0.177 ($-5.85)  E -0.173 ($-5.69)  win 47%
+  FX     X4  ride until structure breaks  B -0.165 ($-5.46)  C -0.174 ($-5.75)  E -0.178 ($-5.89)  win 28%
+
+  GOLD   X1  back to the leg high         B -0.068 ($-2.24)  C -0.058 ($-1.92)  E -0.040 ($-1.33)  win 61%
+  GOLD   X2  2R                           B -0.046 ($-1.51)  C -0.032 ($-1.07)  E +0.006 ($+0.19)  win 34%
+  GOLD   X3  127.2% extension             B -0.051 ($-1.68)  C -0.032 ($-1.04)  E -0.055 ($-1.83)  win 50%
+  GOLD   X4  ride until structure breaks  B -0.013 ($-0.43)  C -0.007 ($-0.24)  E +0.032 ($+1.07)  win 35%
+
+  CRYPTO X1  back to the leg high         B -0.116 ($-3.84)  C -0.179 ($-5.91)  E -0.141 ($-4.67)  win 57%
+  CRYPTO X2  2R                           B -0.066 ($-2.18)  C -0.180 ($-5.94)  E -0.135 ($-4.46)  win 32%
+  CRYPTO X3  127.2% extension             B -0.092 ($-3.02)  C -0.175 ($-5.79)  E -0.152 ($-5.01)  win 47%
+  CRYPTO X4  ride until structure breaks  B -0.090 ($-2.98)  C -0.140 ($-4.63)  E -0.121 ($-3.99)  win 28%
+
+=================== by bar size
+  FX     15m 15m                          B -0.187 ($-6.17)  C -0.206 ($-6.81)  E -0.205 ($-6.78)  win 40%
+  FX     1h  1h                           B -0.114 ($-3.77)  C -0.113 ($-3.74)  E -0.085 ($-2.80)  win 43%
+  FX     4h  4h                           B -0.077 ($-2.54)  C -0.040 ($-1.32)  E -0.174 ($-5.75)  win 44%
+
+  GOLD   15m 15m                          B -0.047 ($-1.56)  C -0.057 ($-1.90)  E -0.043 ($-1.43)  win 45%
+  GOLD   1h  1h                           B -0.029 ($-0.95)  C +0.049 ($+1.62)  E +0.037 ($+1.23)  win 47%
+  GOLD   4h  4h                           B -0.073 ($-2.41)  C +0.009 ($+0.31)  E +0.168 ($+5.56)  win 47%
+
+  CRYPTO 15m 15m                          B -0.119 ($-3.91)  C -0.181 ($-5.99)  E -0.169 ($-5.58)  win 41%
+  CRYPTO 1h  1h                           B -0.016 ($-0.54)  C -0.162 ($-5.34)  E -0.065 ($-2.15)  win 43%
+  CRYPTO 4h  4h                           B +0.017 ($+0.56)  C -0.019 ($-0.62)  E +0.013 ($+0.44)  win 46%
+
+=================== FX: positive in all three periods 0 of 864; gate passes 0
+
+=================== GOLD: positive in all three periods 79 of 864; gate passes 1
+15m Z1 K1 F3 X2    | B    41/yr win  45% +0.214R t +2.4 $ +7.06/tr $  +5.5/wk | C    36/yr win  38% +0.113R t +0.7 $ +3.73/tr $  +2.6/wk | E    39/yr win  39% +0.037R t +0.2 $ +1.22/tr $  +0.9/wk | 1.5x +0.199 +0.087 +0.035
+
+=================== CRYPTO: positive in all three periods 43 of 864; gate passes 1
+4h Z1 K3 F2 X2     | B    19/yr win  50% +0.360R t +2.8 $+11.88/tr $  +4.2/wk | C    27/yr win  42% +0.207R t +1.1 $ +6.82/tr $  +3.6/wk | E    21/yr win  40% +0.162R t +0.7 $ +5.33/tr $  +2.1/wk | 1.5x +0.357 +0.150 +0.085
+
+=================== per market, all tries pooled
+  GOLD    B -0.045R ($-1.49)  C -0.033R ($-1.09)  E -0.016R ($-0.53)
+  BTCUSD  B -0.061R ($-2.01)  C -0.129R ($-4.27)  E -0.113R ($-3.73)
+  ETHUSD  B -0.127R ($-4.18)  C -0.223R ($-7.36)  E -0.168R ($-5.55)
+  EURUSD  B -0.139R ($-4.60)  C -0.144R ($-4.74)  E -0.137R ($-4.51)
+  GBPUSD  B -0.125R ($-4.14)  C -0.156R ($-5.15)  E -0.152R ($-5.01)
+  USDJPY  B -0.128R ($-4.21)  C -0.082R ($-2.70)  E -0.130R ($-4.29)
+  USDCHF  B -0.193R ($-6.38)  C -0.200R ($-6.60)  E -0.220R ($-7.28)
+  USDCAD  B -0.184R ($-6.08)  C -0.186R ($-6.15)  E -0.142R ($-4.69)
+  AUDUSD  B -0.192R ($-6.33)  C -0.231R ($-7.61)  E -0.222R ($-7.34)
+  NZDUSD  B -0.210R ($-6.93)  C -0.258R ($-8.50)  E -0.246R ($-8.11)
+
+=================== random control for the 2 gate passes
+  GOLD 15m Z1 K1 F3 X2: beats random 100% (B) / 72% (C+E) -> fail
+  CRYPTO 4h Z1 K3 F2 X2: beats random 92% (B) / 84% (C+E) -> fail

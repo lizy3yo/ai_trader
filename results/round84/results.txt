@@ -1,0 +1,52 @@
+Round 84: fix the losing stretches (plan: results/ROUND84_PLAN.md). All passed streams at $33 a trade; days lost = worst drop / $ a day.
+
+A. Diagnosis (all streams at $33 a trade, 2017-2026):
+   1. 2026-04-21 -> bottom 2026-07-31 (101 days) -> back 2026-08-24: $-1,077; streams: Crypto leg BTC $-317, US100 breakout $-280, Crypto leg ETH $-249, US500 breakout $-126, ETH Keltner $-80, BTC Keltner $-64, Gold 30-min model $-12, Gold trend $+0, Japan 225 pullback $+14, S&P 500 dip-buyer $+36
+   2. 2018-05-04 -> bottom 2018-06-20 (47 days) -> back 2018-07-27: $-974; streams: US500 breakout $-406, US100 breakout $-239, Gold 30-min model $-161, Crypto leg ETH $-83, Crypto leg BTC $-45, ETH Keltner $-29, BTC Keltner $-21, Gold trend $+0, Japan 225 pullback $+0, S&P 500 dip-buyer $+9
+   3. 2018-08-03 -> bottom 2018-11-09 (98 days) -> back 2019-01-30: $-973; streams: BTC Keltner $-201, US100 breakout $-199, Crypto leg BTC $-194, Gold 30-min model $-180, US500 breakout $-164, S&P 500 dip-buyer $-60, ETH Keltner $-38, Japan 225 pullback $+12, Gold trend $+22, Crypto leg ETH $+28
+   4. 2025-10-27 -> bottom 2026-01-23 (88 days) -> back 2026-02-16: $-795; streams: US500 breakout $-250, Crypto leg ETH $-158, ETH Keltner $-156, Gold 30-min model $-139, US100 breakout $-126, BTC Keltner $-55, Crypto leg BTC $-54, S&P 500 dip-buyer $+4, Japan 225 pullback $+15, Gold trend $+126
+   5. 2017-07-04 -> bottom 2017-08-04 (31 days) -> back 2017-08-14: $-705; streams: US500 breakout $-243, US100 breakout $-183, Gold 30-min model $-165, Crypto leg ETH $-85, ETH Keltner $-33, BTC Keltner $-27, Japan 225 pullback $+0, Crypto leg BTC $+1, S&P 500 dip-buyer $+8, Gold trend $+22
+   Average monthly correlation between streams: all months +0.07; worst 20% of months -0.06; in the worst 20% of months 6.0 of 10 streams lose on average
+   2017-22 $ a day by market trendiness (choppy -> trending): +10.7 | +7.8 | +11.0 | +17.4 | +23.6
+   2023-24 $ a day by market trendiness (choppy -> trending): +1.0 | +11.2 | +13.6 | +12.1 | +36.9
+   2025-26 $ a day by market trendiness (choppy -> trending): +2.1 | +10.1 | +16.2 | +5.2 | +39.5
+   Each stream's 2017-22 $ a day when its own market is choppy (20-day efficiency below its median) vs trending:
+      BTC Keltner          choppy 58 tr +0.930R | trending 48 tr +0.287R
+      Crypto leg BTC       choppy 172 tr +0.220R | trending 164 tr +0.523R
+      Crypto leg ETH       choppy 158 tr +0.368R | trending 167 tr +0.324R
+      ETH Keltner          choppy 60 tr +0.988R | trending 52 tr +0.873R
+      Gold 30-min model    choppy 103 tr +0.130R | trending 125 tr +0.013R
+      Gold trend           choppy 41 tr +0.301R | trending 60 tr +0.289R
+      Japan 225 pullback   choppy 7 tr -0.011R | trending 10 tr +0.253R
+      S&P 500 dip-buyer    choppy 60 tr +0.002R | trending 41 tr +0.083R
+      US100 breakout       choppy 574 tr +0.140R | trending 568 tr +0.079R
+      US500 breakout       choppy 573 tr +0.112R | trending 564 tr +0.029R
+
+B. No fix: 2017-22 $+14.11 a day, worst month $-482, worst drop $-974, days lost 69 || 2023-24 $+13.90 a day, worst month $-399, worst drop $-556, days lost 40 || 2025-26 $+13.40 a day, worst month $-762, worst drop $-1,077, days lost 80
+   1. TREND GATE (2017-22 choice):
+      10-day, at or above the 20th percentile: $+11.79 a day, worst month $-522, worst drop $-831, days lost 70
+      10-day, at or above the 40th percentile: $+8.53 a day, worst month $-436, worst drop $-786, days lost 92
+      10-day, at or above the 60th percentile: $+5.35 a day, worst month $-378, worst drop $-901, days lost 168
+      20-day, at or above the 20th percentile: $+11.53 a day, worst month $-434, worst drop $-920, days lost 80
+      20-day, at or above the 40th percentile: $+9.11 a day, worst month $-401, worst drop $-838, days lost 92
+      20-day, at or above the 60th percentile: $+4.76 a day, worst month $-393, worst drop $-901, days lost 189
+      40-day, at or above the 20th percentile: $+11.69 a day, worst month $-434, worst drop $-801, days lost 69
+      40-day, at or above the 40th percentile: $+9.23 a day, worst month $-364, worst drop $-907, days lost 98
+      40-day, at or above the 60th percentile: $+8.03 a day, worst month $-239, worst drop $-595, days lost 74
+      stream BTC Keltner          2017-22: 107 tr, +0.715R, t 2.85 -> keep
+      stream Crypto leg BTC       2017-22: 336 tr, +0.368R, t 3.25 -> keep
+      stream Crypto leg ETH       2017-22: 325 tr, +0.346R, t 3.32 -> keep
+      stream ETH Keltner          2017-22: 113 tr, +0.951R, t 2.89 -> keep
+      stream Gold 30-min model    2017-22: 227 tr, +0.033R, t 0.20 -> DROP
+      stream Gold trend           2017-22: 101 tr, +0.294R, t 1.89 -> keep
+      stream Japan 225 pullback   2017-22: 18 tr, +0.156R, t 1.80 -> keep
+      stream S&P 500 dip-buyer    2017-22: 102 tr, +0.035R, t 0.80 -> DROP
+      stream US100 breakout       2017-22: 1142 tr, +0.110R, t 3.28 -> keep
+      stream US500 breakout       2017-22: 1137 tr, +0.071R, t 2.17 -> keep
+   1. trend gate 40-day >= 20th pct: 2017-22 $+11.69 a day, worst month $-434, worst drop $-801, days lost 69 || 2023-24 $+12.28 a day, worst month $-287, worst drop $-570, days lost 46 || 2025-26 $+8.93 a day, worst month $-420, worst drop $-777, days lost 87 -> does not work
+   2. dead weight out: 2017-22 $+13.88 a day, worst month $-454, worst drop $-844, days lost 61 || 2023-24 $+12.09 a day, worst month $-351, worst drop $-559, days lost 46 || 2025-26 $+10.00 a day, worst month $-762, worst drop $-1,162, days lost 116 -> does not work
+   3. both: 2017-22 $+11.07 a day, worst month $-446, worst drop $-682, days lost 62 || 2023-24 $+9.83 a day, worst month $-272, worst drop $-505, days lost 51 || 2025-26 $+5.51 a day, worst month $-413, worst drop $-754, days lost 137 -> does not work
+
+C. Back to $1,000: the size at which the 2017-22 worst drop is $300, and what it makes:
+   no fix: $10.17 a trade -> 2017-22 $+4.35 a day (worst month $-149, drop $-300) | 2023-24 $+4.28 a day (worst month $-123, drop $-171) | 2025-26 $+4.13 a day (worst month $-235, drop $-332)
+      for $30 a day in 2023-26 it needs $72 a trade -> 2023-26 worst drop $-2,366

@@ -1,0 +1,7 @@
+A. Replay - the same fixed rule on the user's chart, GOLD 1-minute, server time, the bars' own spreads
+   median spread $0.49 an ounce; median stop $3.53; spread = 14% of the stop (paid on every trade before it can win)
+   X1 1R: two weeks 23 Nov - 4 Dec: 381 trades (38 a day), 168 won / 213 lost, $-1,409 in total ($-3.70 a trade) | 4 Dec alone: 34 trades, $+66
+   X2 2R: two weeks 23 Nov - 4 Dec: 290 trades (29 a day), 89 won / 201 lost, $-664 in total ($-2.29 a trade) | 4 Dec alone: 25 trades, $+264
+   X3 ride: two weeks 23 Nov - 4 Dec: 373 trades (37 a day), 85 won / 288 lost, $-2,119 in total ($-5.68 a trade) | 4 Dec alone: 32 trades, $-91
+   Screenshot window 4 Dec 03:35-04:25 (exit X2 2R):
+     04:01 SELL -> +2.00R = $+66.00 (out 04:30)

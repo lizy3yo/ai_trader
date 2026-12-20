@@ -1,0 +1,32 @@
+{
+ "yVxQW16BotI_SPY_A": {
+  "trades": 18,
+  "avg_pct": 20.343,
+  "t": 2.48,
+  "beat": 18.3,
+  "pass": false
+ },
+ "yVxQW16BotI_SPY_B": {
+  "trades": 254,
+  "avg_pct": 0.141,
+  "t": 0.83,
+  "beat": 19.7,
+  "pass": false
+ },
+ "yVxQW16BotI_SPY_C": {
+  "trades": 183,
+  "avg_pct": 0.11,
+  "t": 0.36,
+  "beat": 18.7,
+  "pass": false
+ },
+ "yVxQW16BotI_11": {
+  "trades": 1363,
+  "avgR": -0.004,
+  "t": -0.12,
+  "win": 41.8,
+  "mkts": "7/11",
+  "best_session": "",
+  "pass": false
+ }
+}

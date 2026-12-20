@@ -24,8 +24,9 @@ symbol: "US500Cash"     # XM's S&P 500 cash index CFD (1 lot = 1 x index, min 0.
 magic: 620055           # unique — never share a magic between configs
 
 capital:
-  allocated: 500.0
-  hard_max: 500.0
+  allocated: 1650.0
+  hard_max: 1650.0
+  compound: account     # size off the WHOLE account balance: all bots compound together (2026-12-06)
 
 risk:
   base_risk_pct: 2.0      # 2% per trade (2026-11-18: Monte Carlo, 5-10% = 22-96% chance of a 50% drawdown)

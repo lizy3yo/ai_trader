@@ -1,0 +1,52 @@
+{
+ "month_t": 1.75,
+ "years_beat": "21/31",
+ "var_contraction 0.4": {
+  "trades": 10392,
+  "avgR": 0.119,
+  "t": 8.64,
+  "coin": 0.066,
+  "win": 33.9,
+  "pass": true
+ },
+ "var_contraction 0.6": {
+  "trades": 17433,
+  "avgR": 0.122,
+  "t": 11.94,
+  "coin": 0.067,
+  "win": 33.7,
+  "pass": true
+ },
+ "var_2R target": {
+  "trades": 15786,
+  "avgR": 0.092,
+  "t": 9.73,
+  "coin": 0.051,
+  "win": 35.6,
+  "pass": true
+ },
+ "var_no momentum-rank filter": {
+  "trades": 21993,
+  "avgR": 0.119,
+  "t": 13.17,
+  "coin": 0.057,
+  "win": 33.3,
+  "pass": true
+ },
+ "portfolio": {
+  "cagr": 4.5,
+  "dd": -46.0,
+  "sharpe": 0.35,
+  "ew": [
+   18.12,
+   -51.58,
+   1.12
+  ],
+  "spy": [
+   10.1,
+   -55.19,
+   0.71
+  ],
+  "pass": false
+ }
+}

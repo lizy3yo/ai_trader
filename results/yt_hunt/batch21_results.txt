@@ -1,0 +1,15 @@
+HUNT BATCH 21 - results (plan: results/yt_hunt/batch21_PLAN.md)
+
+== 1 Open beyond the 14-bar extreme -> fade it, 79/56 pip stop/target, break-even after 3 ATR(60) (ForexDominant)
+   EURUSD M15 2022-26 (video): 188 trades, win 24%, avg -0.053R, t -2.2, markets + 0/1, halves -0.052/-0.054, coin -0.032 | best session NY pm 12-17 (-0.006) -> fail
+   EURUSD H1 2010-26: 130 trades, win 42%, avg -0.056R, t -1.4, markets + 0/1, halves -0.109/-0.004, coin -0.030 | best session Asia 19-03 (+0.121) -> fail
+   11 markets M15 (stop/target as % of price): 3192 trades, win 36%, avg -0.054R, t -5.8, markets + 1/11, halves -0.049/-0.059, coin -0.046 | best session NY pm 12-17 (-0.024) -> fail
+
+== 2 Minervini trend template + contraction breakout, S&P 500 stocks daily (The Backtested Trader)
+   1996-2026: 14564 trades, win 34%, avg +0.127R (+0.87% per trade), t +11.2, halves +0.164/+0.090, random entries same exits +0.066R, held 25 days -> PASS
+   2016-2026: 5931 trades, win 33%, avg +0.098R (+0.72% per trade), t +5.6, halves +0.142/+0.055, random entries same exits +0.052R, held 24 days -> PASS
+
+== 3 Oil weekday rule: long Thursday-Friday, short Friday-Monday (screened video uZnmmJVqe9Q)  [re-run after a date-label fix]
+   OIL D1 long Thu-Fri: 822 trades, avg +0.027%, t +0.4, win 50%, 2010-18 -0.015% / 2019-26 +0.073%, beats 47% of random days
+   OIL D1 short Fri-Mon: 688 trades, avg +0.064%, t +0.6, win 48%, 2010-18 +0.174% / 2019-26 -0.018%, beats 87% of random days
+   OIL D1 both legs: 1510 trades, avg +0.044%, t +0.7, win 49%, 2010-18 +0.062% / 2019-26 +0.028%

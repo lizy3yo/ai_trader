@@ -1,0 +1,27 @@
+Recent GOLD 1-hour fib signals (New York time; XM server = NY + 7 h). Entry = next bar's open.
+
+  2026-11-18 23:00 SELL 38.2-50%   zone touch, no candle  close 3724.28 stop 3760.44 leg-high target 3693.26 ext 3675.53 S/R False
+  2026-11-18 23:00 SELL 50-61.8%   zone touch, no candle  close 3724.28 stop 3760.44 leg-high target 3693.26 ext 3675.53 S/R False
+  2026-11-19 00:00 SELL 61.8-78.6% zone touch, no candle  close 3740.32 stop 3760.44 leg-high target 3693.26 ext 3675.53 S/R True
+  2026-11-19 04:00 SELL 61.8-78.6% close above prev high  close 3725.93 stop 3760.31 leg-high target 3693.26 ext 3675.53 S/R True
+  2026-11-19 06:00 SELL 61.8-78.6% engulfing              close 3718.72 stop 3760.30 leg-high target 3693.26 ext 3675.53 S/R True
+  2026-11-20 11:00 SELL 38.2-50%   zone touch, no candle  close 3546.23 stop 3597.53 leg-high target 3526.54 ext 3508.00 S/R False
+  2026-11-20 14:00 SELL 38.2-50%   zone touch, no candle  close 3523.65 stop 3588.33 leg-high target 3502.63 ext 3480.06 S/R False
+  2026-11-23 11:00 BUY  38.2-50%   zone touch, no candle  close 3672.12 stop 3609.14 leg-high target 3689.47 ext 3710.76 S/R False
+  2026-11-23 11:00 BUY  38.2-50%   hammer / pin bar       close 3672.12 stop 3609.14 leg-high target 3689.47 ext 3710.76 S/R False
+  2026-11-23 12:00 BUY  50-61.8%   zone touch, no candle  close 3653.08 stop 3609.10 leg-high target 3689.47 ext 3710.76 S/R False
+  2026-11-23 14:00 BUY  61.8-78.6% zone touch, no candle  close 3642.92 stop 3609.08 leg-high target 3689.47 ext 3710.76 S/R True
+  2026-11-23 16:00 BUY  61.8-78.6% hammer / pin bar       close 3635.05 stop 3609.15 leg-high target 3689.47 ext 3710.76 S/R True
+  2026-11-23 19:00 BUY  61.8-78.6% engulfing              close 3669.18 stop 3608.93 leg-high target 3689.47 ext 3710.76 S/R False
+  2026-11-23 19:00 BUY  61.8-78.6% close above prev high  close 3669.18 stop 3608.93 leg-high target 3689.47 ext 3710.76 S/R False
+  2026-11-23 21:00 BUY  61.8-78.6% zone touch, no candle  close 3640.28 stop 3617.01 leg-high target 3678.05 ext 3693.98 S/R True
+  2026-11-24 06:00 SELL 38.2-50%   zone touch, no candle  close 3635.39 stop 3679.84 leg-high target 3607.35 ext 3588.12 S/R True
+  2026-11-24 07:00 SELL 50-61.8%   zone touch, no candle  close 3641.88 stop 3679.96 leg-high target 3607.35 ext 3588.12 S/R False
+  2026-11-24 08:00 SELL 38.2-50%   close above prev high  close 3614.78 stop 3680.00 leg-high target 3607.35 ext 3588.12 S/R False
+  2026-11-24 08:00 SELL 50-61.8%   close above prev high  close 3614.78 stop 3680.00 leg-high target 3607.35 ext 3588.12 S/R False
+  2026-11-25 03:00 SELL 38.2-50%   zone touch, no candle  close 3533.70 stop 3576.76 leg-high target 3512.35 ext 3495.32 S/R False
+  2026-11-25 07:00 SELL 38.2-50%   zone touch, no candle  close 3521.30 stop 3577.24 leg-high target 3485.02 ext 3460.56 S/R True
+  2026-11-25 12:00 SELL 50-61.8%   zone touch, no candle  close 3514.49 stop 3578.08 leg-high target 3426.31 ext 3385.88 S/R True
+  2026-11-25 12:00 SELL 61.8-78.6% zone touch, no candle  close 3514.49 stop 3578.08 leg-high target 3426.31 ext 3385.88 S/R True
+  2026-11-26 03:00 BUY  61.8-78.6% zone touch, no candle  close 3572.01 stop 3548.56 leg-high target 3606.83 ext 3621.98 S/R False
+  2026-11-26 03:00 BUY  61.8-78.6% engulfing              close 3572.01 stop 3548.56 leg-high target 3606.83 ext 3621.98 S/R False

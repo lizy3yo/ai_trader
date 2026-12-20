@@ -1,0 +1,222 @@
+===== round21 [net]
+ROUND 21 - crypto pyramiding follow-up exam, gold pyramiding (plan: results/ROUND21_PLAN.md)
+$ = R x $33 per unit.
+
+A. EXAM-ONLY FOLLOW-UP: CRYPTO KELTNER PYRAMIDING, 2025-01 to 2026-11 (BTC + ETH)
+  base: $  17.2/mo Sharpe 0.32 worst drop $  -542
+  P1 one add-on at +2 ATR: $  38.7/mo Sharpe 0.47 drop $  -810 | at the base's drop $  25.9/mo (a ok) | add-ons n 30 avg +0.50R (b ok) | Sharpe vs base +0.15 (c ok) -> PASS (follow-up exam)
+  P2 add-ons at +2 and +4 ATR: $  55.6/mo Sharpe 0.55 drop $  -910 | at the base's drop $  33.2/mo (a ok) | add-ons n 48 avg +0.56R (b ok) | Sharpe vs base +0.23 (c ok) -> PASS (follow-up exam)
+
+B. PYRAMIDING ON THE GOLD TREND BOT (G1: one add-on at +2 ATR, same target)
+    BUILD: B0 $  10.5/mo Sharpe 0.56 drop $  -295 | G1 $  14.0/mo Sharpe 0.59 drop $  -507 (at B0's drop $   8.2/mo); add-ons n 67 avg +0.11R -> not better
+    CHECK: B0 $  26.2/mo Sharpe 1.41 drop $  -116 | G1 $  35.3/mo Sharpe 1.35 drop $  -149 (at B0's drop $  27.5/mo); add-ons n 30 avg +0.22R -> not better
+    EXAM : not shown (failed BUILD or CHECK)
+
+PASSES: 2 -> P1 one add-on at +2 ATR (follow-up exam), P2 add-ons at +2 and +4 ATR (follow-up exam)
+===== round22 [net]
+ROUND 22 - long trend breakouts mirrored to the short side (plan: results/ROUND22_PLAN.md)
+$ = R x $33 per trade. XM spread floor, shorts sell the bid / buy the ask, XM short swaps.
+
+A. CRYPTO KELTNER BREAKDOWN (BTCUSD + ETHUSD 4h)
+  A1 no filter
+    BUILD: 199 trades avg +0.08R ($+2.6) monthly t +0.50 | BTCUSD +0.06R ETHUSD +0.10R | longs $  82.9/mo drop $ -278 Sharpe 1.35 -> with shorts at equal drop $  71.8/mo (raw $  90.1, drop $ -348, Sharpe 1.40) -> x
+           $ by year: 2017 -374, 2018 +1152, 2019 -191, 2020 -296, 2021 +40, 2022 +190
+    CHECK:  86 trades avg -0.07R ($-2.2) monthly t -0.51 | BTCUSD -0.19R ETHUSD +0.07R | longs $  75.1/mo drop $ -338 Sharpe 1.31 -> with shorts at equal drop $  47.9/mo (raw $  67.4, drop $ -475, Sharpe 1.19) -> x
+           $ by year: 2023 -269, 2024 +83
+    EXAM : not shown (failed BUILD / CHECK)
+    -> fail
+  A2 daily close < 200-day average
+    BUILD:  91 trades avg +0.35R ($+11.6) monthly t +1.10 | BTCUSD +0.29R ETHUSD +0.42R | longs $  82.9/mo drop $ -278 Sharpe 1.35 -> with shorts at equal drop $  77.7/mo (raw $  97.5, drop $ -348, Sharpe 1.49) -> x
+           $ by year: 2018 +960, 2019 -121, 2020 +94, 2021 -37, 2022 +161
+    CHECK:  28 trades avg -0.26R ($-8.5) monthly t -1.46 | BTCUSD -0.47R ETHUSD -0.07R | longs $  75.1/mo drop $ -338 Sharpe 1.31 -> with shorts at equal drop $  46.0/mo (raw $  65.2, drop $ -479, Sharpe 1.12) -> x
+           $ by year: 2023 -167, 2024 -70
+    EXAM : not shown (failed BUILD / CHECK)
+    -> fail
+  A3 4h close < EMA200
+    BUILD: 148 trades avg +0.23R ($+7.7) monthly t +1.16 | BTCUSD +0.17R ETHUSD +0.30R | longs $  82.9/mo drop $ -278 Sharpe 1.35 -> with shorts at equal drop $  78.6/mo (raw $  98.6, drop $ -348, Sharpe 1.50) -> x
+           $ by year: 2017 -101, 2018 +1117, 2019 -83, 2020 +78, 2021 -66, 2022 +189
+    CHECK:  68 trades avg -0.07R ($-2.3) monthly t -0.44 | BTCUSD -0.12R ETHUSD -0.03R | longs $  75.1/mo drop $ -338 Sharpe 1.31 -> with shorts at equal drop $  41.9/mo (raw $  68.7, drop $ -553, Sharpe 1.16) -> x
+           $ by year: 2023 -229, 2024 +76
+    EXAM : not shown (failed BUILD / CHECK)
+    -> fail
+
+B. GOLD 360-BAR BREAKDOWN (GOLD 1h)
+  B1 no filter
+    BUILD:  83 trades avg +0.11R ($+3.6) monthly t +0.91 | GOLD +0.11R | longs $  10.5/mo drop $ -295 Sharpe 0.56 -> with shorts at equal drop $  13.9/mo (raw $  14.6, drop $ -312, Sharpe 0.66) -> x
+           $ by year: 2017 +223, 2018 +142, 2019 +93, 2020 -118, 2021 -16, 2022 -27
+    CHECK:  25 trades avg -0.13R ($-4.4) monthly t -0.45 | GOLD -0.13R | longs $  26.2/mo drop $ -116 Sharpe 1.41 -> with shorts at equal drop $   8.5/mo (raw $  21.7, drop $ -296, Sharpe 0.90) -> x
+           $ by year: 2023 +8, 2024 -117
+    EXAM : not shown (failed BUILD / CHECK)
+    -> fail
+  B2 daily close < 200-day average
+    BUILD:  48 trades avg +0.07R ($+2.2) monthly t +0.44 | GOLD +0.07R | longs $  10.5/mo drop $ -295 Sharpe 0.56 -> with shorts at equal drop $   9.1/mo (raw $  12.0, drop $ -389, Sharpe 0.58) -> x
+           $ by year: 2017 -19, 2018 +250, 2020 +23, 2021 -39, 2022 -106
+    CHECK:   7 trades avg +0.53R ($+17.6) monthly t +1.03 | GOLD +0.53R | longs $  26.2/mo drop $ -116 Sharpe 1.41 -> with shorts at equal drop $  28.1/mo (raw $  31.3, drop $ -129, Sharpe 1.58) -> ok
+           $ by year: 2023 +123
+    EXAM : not shown (failed BUILD / CHECK)
+    -> fail
+
+PASSES: 0 -> none
+===== round24 [net]
+ROUND 24 - US-dollar basket trend and gold/silver ratio trend (plan: results/ROUND24_PLAN.md)
+$ = R x $33. XM fills per leg (ask / bid, spread floor) and XM swaps per leg.
+
+A. US-DOLLAR BASKET (7 majors): 2815 sessions 2016-01-04 .. 2026-11-06
+  A1 Keltner 24 / 2
+    BUILD:  83 trades avg -0.21R monthly t -1.32 $  -7.9/mo Sharpe -0.54 drop $ -855 | long -0.03R short -0.40R -> x
+           $ by year: 2017 -48, 2018 -205, 2019 -362, 2020 +36, 2021 -20, 2022 +33
+    CHECK:  24 trades avg +0.10R monthly t +0.34 $  +3.2/mo Sharpe 0.24 drop $ -175 | long +0.31R short -0.09R -> ok
+           $ by year: 2023 +8, 2024 +68
+    EXAM : not shown (failed BUILD / CHECK)
+    -> fail
+  A2 Keltner 50 / 2.5
+    BUILD:  54 trades avg -0.23R monthly t -1.11 $  -5.7/mo Sharpe -0.45 drop $ -731 | long -0.09R short -0.41R -> x
+           $ by year: 2017 -65, 2018 +55, 2019 -335, 2020 -55, 2021 -56, 2022 +46
+    CHECK:  15 trades avg -0.34R monthly t -0.98 $  -7.0/mo Sharpe -0.69 drop $ -251 | long -0.14R short -0.44R -> x
+           $ by year: 2023 -103, 2024 -65
+    EXAM : not shown (failed BUILD / CHECK)
+    -> fail
+
+B. GOLD / SILVER RATIO: 2800 sessions 2016-01-04 .. 2026-11-06
+  B1 Keltner 24 / 2
+    BUILD:  69 trades avg -0.13R monthly t -0.56 $  -4.1/mo Sharpe -0.23 drop $ -693 | long +0.11R short -0.40R -> x
+           $ by year: 2017 -233, 2018 -257, 2019 -169, 2020 +520, 2021 +24, 2022 -182
+    CHECK:  29 trades avg -0.43R monthly t -2.44 $ -17.2/mo Sharpe -1.73 drop $ -506 | long -0.41R short -0.46R -> x
+           $ by year: 2023 -209, 2024 -205
+    EXAM : not shown (failed BUILD / CHECK)
+    -> fail
+  B2 Keltner 50 / 2.5
+    BUILD:  43 trades avg -0.22R monthly t -0.66 $  -4.4/mo Sharpe -0.27 drop $ -440 | long +0.15R short -0.65R -> x
+           $ by year: 2017 -167, 2018 -81, 2019 -110, 2020 +358, 2021 -13, 2022 -303
+    CHECK:  23 trades avg -0.82R monthly t -3.18 $ -25.8/mo Sharpe -2.25 drop $ -682 | long -0.82R short -0.81R -> x
+           $ by year: 2023 -410, 2024 -210
+    EXAM : not shown (failed BUILD / CHECK)
+    -> fail
+
+PASSES: 0 -> none
+===== round25 [net]
+ROUND 25 - crypto volume ignition (plan: results/ROUND25_PLAN.md)
+$ = R x $33. XM costs + swaps.
+
+  A1 volume > 2x, strong close, wide bar
+    BUILD:  57 trades avg +0.68R monthly t +1.88 alone $  17.7/mo drop $ -233 Sharpe 0.77 [BTCUSD +0.73R ETHUSD +0.63R] | random avg +0.33R, beats 88%
+           with Keltner bots: $  89.6/mo at their drop vs $  82.9 alone (raw $ 100.5, drop $ -311); monthly corr with Keltner +0.51 -> x
+    CHECK:  27 trades avg +0.54R monthly t +1.22 alone $  20.1/mo drop $ -205 Sharpe 0.86 [BTCUSD +0.58R ETHUSD +0.50R]
+           with Keltner bots: $  61.4/mo at their drop vs $  75.1 alone (raw $  95.2, drop $ -524); monthly corr with Keltner +0.26 -> x
+    EXAM : not shown (failed BUILD / CHECK)
+    -> fail
+  A2 volume > 3x, up bar
+    BUILD:  22 trades avg +0.35R monthly t +0.71 alone $   3.6/mo drop $ -153 Sharpe 0.29 [BTCUSD +0.68R ETHUSD +0.08R] | random avg +0.35R, beats 55%
+           with Keltner bots: $  82.6/mo at their drop vs $  82.9 alone (raw $  86.4, drop $ -290); monthly corr with Keltner +0.15 -> x
+    CHECK:   8 trades avg +1.51R monthly t +1.18 alone $  16.6/mo drop $  -67 Sharpe 0.84 [BTCUSD +1.58R ETHUSD +1.29R]
+           with Keltner bots: $  76.4/mo at their drop vs $  75.1 alone (raw $  91.7, drop $ -405); monthly corr with Keltner +0.17 -> ok
+    EXAM : not shown (failed BUILD / CHECK)
+    -> fail
+
+PASSES: 0 -> none
+===== round23 [net]
+ROUND 23 - volatility-expansion long, Friday squaring fade, London lunch reversal (plan: results/ROUND23_PLAN.md)
+$ = R x $33. XM spread floor and swaps.
+
+A. VOLATILITY-EXPANSION LONG
+  A1 gold, hold 5 days
+    BUILD:  47 trades avg +0.05R monthly t +0.73 $  +1.1/mo drop $  -96 [GOLD +0.05R] | random entries avg +0.01R, rule beats 72% -> x
+    CHECK:  12 trades avg +0.08R monthly t +0.41 $  +1.4/mo drop $  -64 [GOLD +0.08R] -> ok
+    EXAM : not shown (failed BUILD / CHECK)
+    -> fail
+  A2 gold, exit when rv5 < rv60 (max 20 days)
+    BUILD:  44 trades avg +0.06R monthly t +0.87 $  +1.1/mo drop $ -110 [GOLD +0.06R] | random entries avg -0.01R, rule beats 94% -> x
+    CHECK:   9 trades avg +0.14R monthly t +0.50 $  +1.8/mo drop $  -61 [GOLD +0.14R] -> ok
+    EXAM : not shown (failed BUILD / CHECK)
+    -> fail
+  A3 BTC + ETH, hold 5 days
+    BUILD:  98 trades avg +0.16R monthly t +1.99 $  +7.2/mo drop $ -120 [BTCUSD +0.10R ETHUSD +0.21R] | random entries avg +0.05R, rule beats 94% -> x
+    CHECK:  48 trades avg +0.11R monthly t +0.93 $  +7.3/mo drop $ -136 [BTCUSD +0.20R ETHUSD +0.01R] -> ok
+    EXAM : not shown (failed BUILD / CHECK)
+    -> fail
+
+B. FRIDAY WEEKEND-SQUARING FADE (Fri 12:00-16:50 NY)
+  B1 k=1.0
+    BUILD pooled n  740 avg -0.237R day-t -3.68 yrs up 0/6 months up 35% = $ -7.82/trade $ -80.4/mo -> fail
+           GOLD   n   86 avg -0.022R day-t -0.17 yrs up 3/6 months up 51% = $ -0.73/trade $  -0.9/mo
+           EURUSD n   91 avg -0.152R day-t -1.40 yrs up 2/6 months up 49% = $ -5.03/trade $  -6.4/mo
+           GBPUSD n   91 avg -0.178R day-t -1.37 yrs up 2/6 months up 46% = $ -5.86/trade $  -7.4/mo
+           USDJPY n   93 avg +0.004R day-t +0.03 yrs up 5/6 months up 51% = $ +0.14/trade $  +0.2/mo
+           USDCHF n   91 avg -0.539R day-t -5.41 yrs up 0/6 months up 26% = $-17.79/trade $ -22.5/mo
+           USDCAD n   89 avg -0.076R day-t -0.40 yrs up 2/6 months up 37% = $ -2.52/trade $  -3.1/mo
+           AUDUSD n  101 avg -0.467R day-t -4.60 yrs up 0/6 months up 26% = $-15.41/trade $ -21.6/mo
+           NZDUSD n   98 avg -0.417R day-t -4.18 yrs up 1/6 months up 33% = $-13.75/trade $ -18.7/mo
+    CHECK pooled n  211 avg -0.406R day-t -3.65 yrs up 0/2 months up 13% = $-13.40/trade $-117.8/mo -> fail
+           GOLD   n   31 avg -0.036R day-t -0.11 yrs up 1/2 months up 33% = $ -1.18/trade $  -1.5/mo
+           EURUSD n   19 avg -0.456R day-t -1.75 yrs up 0/2 months up 31% = $-15.04/trade $ -11.9/mo
+           GBPUSD n   21 avg -0.353R day-t -1.61 yrs up 0/2 months up 23% = $-11.66/trade $ -10.2/mo
+           USDJPY n   31 avg -0.349R day-t -2.03 yrs up 1/2 months up 32% = $-11.52/trade $ -14.9/mo
+           USDCHF n   23 avg -0.747R day-t -3.25 yrs up 0/2 months up 33% = $-24.64/trade $ -23.6/mo
+           USDCAD n   27 avg -0.401R day-t -2.81 yrs up 0/2 months up 27% = $-13.23/trade $ -14.9/mo
+           AUDUSD n   35 avg -0.553R day-t -3.63 yrs up 0/2 months up 17% = $-18.24/trade $ -26.6/mo
+           NZDUSD n   24 avg -0.431R day-t -2.50 yrs up 0/2 months up 12% = $-14.23/trade $ -14.2/mo
+    EXAM : not shown (failed BUILD or CHECK)
+  B2 k=0 (every Friday)
+    BUILD pooled n 2432 avg -0.229R day-t -7.37 yrs up 0/6 months up 19% = $ -7.57/trade $-255.7/mo -> fail
+           GOLD   n  291 avg -0.160R day-t -2.73 yrs up 1/6 months up 39% = $ -5.29/trade $ -21.4/mo
+           EURUSD n  306 avg -0.151R day-t -2.71 yrs up 1/6 months up 38% = $ -4.98/trade $ -21.2/mo
+           GBPUSD n  306 avg -0.146R day-t -2.55 yrs up 1/6 months up 46% = $ -4.82/trade $ -20.5/mo
+           USDJPY n  306 avg -0.064R day-t -0.98 yrs up 2/6 months up 46% = $ -2.10/trade $  -8.9/mo
+           USDCHF n  306 avg -0.371R day-t -6.46 yrs up 0/6 months up 18% = $-12.24/trade $ -52.0/mo
+           USDCAD n  306 avg -0.166R day-t -2.33 yrs up 1/6 months up 36% = $ -5.48/trade $ -23.3/mo
+           AUDUSD n  306 avg -0.294R day-t -5.26 yrs up 0/6 months up 35% = $ -9.71/trade $ -41.3/mo
+           NZDUSD n  305 avg -0.480R day-t -8.44 yrs up 0/6 months up 18% = $-15.85/trade $ -67.2/mo
+    CHECK pooled n  810 avg -0.228R day-t -4.76 yrs up 0/2 months up 17% = $ -7.52/trade $-253.7/mo -> fail
+           GOLD   n   97 avg +0.010R day-t +0.09 yrs up 1/2 months up 50% = $ +0.35/trade $  +1.4/mo
+           EURUSD n  102 avg -0.180R day-t -2.28 yrs up 0/2 months up 33% = $ -5.94/trade $ -25.3/mo
+           GBPUSD n  102 avg -0.132R day-t -1.52 yrs up 0/2 months up 42% = $ -4.36/trade $ -18.5/mo
+           USDJPY n  102 avg -0.174R day-t -2.03 yrs up 0/2 months up 29% = $ -5.74/trade $ -24.4/mo
+           USDCHF n  102 avg -0.215R day-t -2.40 yrs up 0/2 months up 29% = $ -7.11/trade $ -30.2/mo
+           USDCAD n  102 avg -0.268R day-t -3.41 yrs up 0/2 months up 21% = $ -8.85/trade $ -37.6/mo
+           AUDUSD n  102 avg -0.420R day-t -5.14 yrs up 0/2 months up 12% = $-13.88/trade $ -59.0/mo
+           NZDUSD n  101 avg -0.433R day-t -5.14 yrs up 0/2 months up 12% = $-14.29/trade $ -60.1/mo
+    EXAM : not shown (failed BUILD or CHECK)
+
+C. LONDON LUNCH REVERSAL (12:00-13:25 London)
+  C1 k=1.0
+    BUILD pooled n 3565 avg -0.251R day-t -9.35 yrs up 0/6 months up 7% = $ -8.27/trade $-409.4/mo -> fail
+           GOLD   n  440 avg -0.205R day-t -3.99 yrs up 0/6 months up 34% = $ -6.76/trade $ -41.3/mo
+           EURUSD n  449 avg -0.176R day-t -3.60 yrs up 0/6 months up 35% = $ -5.82/trade $ -36.3/mo
+           GBPUSD n  464 avg -0.165R day-t -3.41 yrs up 0/6 months up 35% = $ -5.45/trade $ -35.1/mo
+           USDJPY n  407 avg -0.174R day-t -3.19 yrs up 0/6 months up 36% = $ -5.76/trade $ -32.5/mo
+           USDCHF n  457 avg -0.295R day-t -5.83 yrs up 0/6 months up 23% = $ -9.73/trade $ -61.8/mo
+           USDCAD n  419 avg -0.221R day-t -4.06 yrs up 1/6 months up 25% = $ -7.28/trade $ -42.4/mo
+           AUDUSD n  461 avg -0.290R day-t -5.41 yrs up 0/6 months up 31% = $ -9.57/trade $ -61.3/mo
+           NZDUSD n  468 avg -0.460R day-t -9.21 yrs up 0/6 months up 12% = $-15.19/trade $ -98.8/mo
+    CHECK pooled n 1078 avg -0.203R day-t -4.62 yrs up 0/2 months up 25% = $ -6.70/trade $-300.8/mo -> fail
+           GOLD   n  136 avg -0.151R day-t -1.54 yrs up 0/2 months up 42% = $ -4.97/trade $ -28.2/mo
+           EURUSD n  140 avg -0.226R day-t -2.38 yrs up 0/2 months up 38% = $ -7.46/trade $ -43.5/mo
+           GBPUSD n  145 avg -0.181R day-t -1.93 yrs up 0/2 months up 42% = $ -5.98/trade $ -36.1/mo
+           USDJPY n  114 avg -0.017R day-t -0.15 yrs up 1/2 months up 42% = $ -0.56/trade $  -2.7/mo
+           USDCHF n  122 avg -0.262R day-t -2.87 yrs up 0/2 months up 33% = $ -8.65/trade $ -44.0/mo
+           USDCAD n  130 avg -0.260R day-t -2.98 yrs up 0/2 months up 38% = $ -8.58/trade $ -46.5/mo
+           AUDUSD n  151 avg -0.173R day-t -2.08 yrs up 0/2 months up 42% = $ -5.69/trade $ -35.8/mo
+           NZDUSD n  140 avg -0.333R day-t -4.14 yrs up 0/2 months up 17% = $-10.98/trade $ -64.1/mo
+    EXAM : not shown (failed BUILD or CHECK)
+  C2 k=0 (every day)
+    BUILD pooled n 12399 avg -0.208R day-t -15.80 yrs up 0/6 months up 4% = $ -6.86/trade $-1182.0/mo -> fail
+           GOLD   n 1545 avg -0.159R day-t -6.27 yrs up 1/6 months up 17% = $ -5.25/trade $-112.7/mo
+           EURUSD n 1551 avg -0.153R day-t -6.01 yrs up 0/6 months up 21% = $ -5.06/trade $-109.1/mo
+           GBPUSD n 1556 avg -0.081R day-t -3.14 yrs up 1/6 months up 35% = $ -2.66/trade $ -57.5/mo
+           USDJPY n 1546 avg -0.146R day-t -5.80 yrs up 0/6 months up 22% = $ -4.82/trade $-103.4/mo
+           USDCHF n 1552 avg -0.237R day-t -9.54 yrs up 0/6 months up 12% = $ -7.83/trade $-168.8/mo
+           USDCAD n 1550 avg -0.190R day-t -7.39 yrs up 0/6 months up 19% = $ -6.27/trade $-134.9/mo
+           AUDUSD n 1547 avg -0.283R day-t -10.96 yrs up 0/6 months up 8% = $ -9.33/trade $-200.5/mo
+           NZDUSD n 1552 avg -0.415R day-t -16.37 yrs up 0/6 months up 3% = $-13.69/trade $-295.1/mo
+    CHECK pooled n 4145 avg -0.189R day-t -8.42 yrs up 0/2 months up 8% = $ -6.24/trade $-1078.3/mo -> fail
+           GOLD   n  516 avg -0.078R day-t -1.74 yrs up 0/2 months up 46% = $ -2.56/trade $ -55.0/mo
+           EURUSD n  518 avg -0.161R day-t -3.78 yrs up 0/2 months up 17% = $ -5.32/trade $-114.8/mo
+           GBPUSD n  518 avg -0.087R day-t -2.01 yrs up 0/2 months up 29% = $ -2.86/trade $ -61.7/mo
+           USDJPY n  519 avg -0.135R day-t -3.18 yrs up 0/2 months up 21% = $ -4.45/trade $ -96.3/mo
+           USDCHF n  519 avg -0.203R day-t -4.97 yrs up 0/2 months up 21% = $ -6.69/trade $-144.6/mo
+           USDCAD n  518 avg -0.221R day-t -5.05 yrs up 0/2 months up 25% = $ -7.29/trade $-157.4/mo
+           AUDUSD n  518 avg -0.291R day-t -6.95 yrs up 0/2 months up 4% = $ -9.62/trade $-207.6/mo
+           NZDUSD n  519 avg -0.338R day-t -7.79 yrs up 0/2 months up 4% = $-11.14/trade $-240.9/mo
+    EXAM : not shown (failed BUILD or CHECK)
+
+PASSES: 0 -> none

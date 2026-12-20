@@ -1,0 +1,161 @@
+# Can Female Traders Be Trusted? I Tested Her Strategy.
+# channel: Algovibes (https://www.youtube.com/channel/UC87aeHqMrlR6ED0w2SVi5nw)
+# url: https://www.youtube.com/watch?v=i_mNexA_9TU
+# uploaded: 20261121 | views: 37153 | duration 9.7 min | model base.en beam 1
+
+[00:00] I will have a fat ass.
+[00:01] Alright, that one we don't have yet.
+[00:04] This is ToriTrades.
+[00:06] Her trendline video has two million views,
+[00:09] and she sells the strategy as a career.
+[00:12] And in a video with 50,000 views, she says this.
+[00:16] If you did take every trendline break,
+[00:18] you just probably wouldn't be super profitable.
+[00:20] You'd probably be close to break even.
+[00:22] A trading guru admitting her own strategy doesn't work.
+[00:27] I've waited years for this.
+[00:29] So I had to check if she was lying about being honest.
+[00:33] She was.
+[00:34] I coded it and it made $348,000.
+[00:38] A guru underselling her own strategy.
+[00:41] That never happens.
+[00:43] Until you look at where the money came from.
+[00:46] But first, why I'm doing this at all.
+[00:49] What if the mentor is a she?
+[00:52] Are they to be trusted to have profitable strategies?
+[00:55] I get where it's coming from.
+[00:57] Men have always been sure they're the better traders.
+[01:00] Men are sure about a lot of things.
+[01:02] One in eight men think they could win a point of Serena Williams.
+[01:06] Serena fucking Williams.
+[01:09] Almost one in four think they could land a fucking passenger plane
+[01:13] with a bit of help from the tower.
+[01:15] And seven percent think they could beat a grizzly bear with their bare hands.
+[01:19] I'm pretty sure that seven percent trades crypto on 100x leverage.
+[01:24] Someone actually checked the trading part.
+[01:27] Two finance professors went through 35,000 brokerage accounts.
+[01:32] Men traded 45% more than women and made less money doing it.
+[01:37] The paper is literally called Boys Will Be Boys.
+[01:40] So yes, the data says men are better at something.
+[01:44] It's paying commissions.
+[01:46] And when the account is finally gone, he doesn't quit, obviously.
+[01:50] He sells a course with a lion on the thumbnail.
+[01:54] Probably because the bear won.
+[01:56] So my hypothesis was simple.
+[01:59] She can't possibly be worse than that.
+[02:01] Well, hold that thought.
+[02:04] Her real name is Victoria Duke.
+[02:07] She learned the strategy from her uncle, who taught her for free,
+[02:10] and then put it in a course for $2,000.
+[02:13] Now she has one too.
+[02:15] Other families pass down jewelry.
+[02:17] Baaah!
+[02:18] The rules fit in one breath.
+[02:21] Draw a line through the swing points.
+[02:23] A candle closes through it, you're in.
+[02:25] The line on the other side is your stop, and you drag it along as price moves.
+[02:30] No indicators, no target.
+[02:33] I coded exactly that on 10 futures markets.
+[02:37] From the NASDAQ to gold, oil, bonds, and currencies.
+[02:41] 2020 to 2026, with costs.
+[02:45] On the one hour chart, the one she traded for years, she's right.
+[02:49] Random entries do just as well, about one time in six.
+[02:53] A trading guru telling the truth.
+[02:56] First time for everything.
+[02:58] On the four hour chart, the one she uses today, $348,000,
+[03:04] and only 2% of random entries kept up.
+[03:08] For about 10 minutes, I was drafting an apology to every woman a man has ever explained trading to.
+[03:15] That's a long letter.
+[03:18] Then I split it by market.
+[03:20] The NASDAQ made $224,000 of it.
+[03:24] The S&P 500, which moves almost exactly like the NASDAQ, lost $28,000.
+[03:30] Take the NASDAQ out, and 15% of random entries match her.
+[03:35] Change the swing points from three candles to five, 30%.
+[03:40] So the edge is mostly one market that nearly tripled while she was longed.
+[03:45] Which takes about as much skill as a man taking credit for the sunrise because he set an alarm.
+[03:51] And just holding the same 10 markets made $1.24 million.
+[03:56] Even scaled down to her risk, $513,000, with a better risk adjusted return in every year but one.
+[04:04] Remember that year, it's the most useful thing in this video.
+[04:08] Now, she'd say I tested the wrong thing.
+[04:11] The real money is in her A plus setups.
+[04:14] And her proof is 2024.
+[04:16] 17 trades, 76% winners, plus 180%.
+[04:22] I drew random 17 trade years from my rebuild 10,000 times.
+[04:28] A 76% win rate came up three times.
+[04:32] So either her filter is the strongest edge I'd ever seen, or it isn't coming from rules.
+[04:39] Here's how she counts touchpoint.
+[04:41] Now this part is fairly subjective when it comes to how many touchpoints.
+[04:44] If we want to be incredibly particular and count every single candle touchpoint,
+[04:49] then we got quite a few over here. We've got one, two, three, four, five, six touchpoints on this.
+[04:54] But I consider this a two touchpoint trendline break.
+[04:58] Six touches are two touches when it feels right.
+[05:02] Horoscopes have stricter rules.
+[05:06] Most of those showcase trades are platinum, and I wanted to test platinum too.
+[05:11] But this month, I've already spent hundreds of dollars on data just to prove Guru's wrong.
+[05:16] And for once, I'd like to end a month in profit.
+[05:20] So if you like this kind of work, support it and join my community.
+[05:24] It keeps the data budget alive.
+[05:27] Back to her.
+[05:28] Her students learn never to risk more than one to two percent of the account on one trade.
+[05:34] Here she is, breaking down one of her own.
+[05:37] My beginning balance when I got into this trade was 123,000.
+[05:40] So Alexa, what percentage is 15,000 of 123?
+[05:45] Dude, I've been heavy on the risk.
+[05:49] Twelve percent. Six times her own rule, calculated live by a smart speaker.
+[05:55] And honestly, still more humility than most men I've tested.
+[05:59] They'd rather blow up the account than ask anyone for help with the math.
+[06:03] Least of all, a woman who lives in a speaker.
+[06:06] And that was one of the careful ones.
+[06:09] July 2025, platinum, 40 contracts, double her usual size.
+[06:16] Her exit signal comes and she doesn't take it.
+[06:20] And I didn't, didn't exit.
+[06:22] Removed the stop and was married to this position.
+[06:25] Price went against me, $250,000 worth of drawdown.
+[06:30] Platinum came back. She closed at plus 90,000.
+[06:34] And that trade is part of the 114% she shows for 2025.
+[06:39] To her credit, she made a whole video about it and called it a bad trade.
+[06:44] Then she added this.
+[06:46] This is a bad trade. It in no way means that I am a bad trade.
+[06:51] I've heard that sentence from at least a dozen men.
+[06:54] A man will lose his savings, his marriage and the dog before he admits the stop-loss was a good idea.
+[07:01] Ladies and gentlemen, equality.
+[07:04] So what do her students pay for?
+[07:07] Her website doesn't show a price, just a button that says book a call.
+[07:12] And then there's this clip from a video about what gurus don't talk about.
+[07:16] It's not something you can teach.
+[07:18] You can't, you know, have somebody sign up for a course and teach them into which.
+[07:22] Follow the chain. Every break is break even by her own words.
+[07:27] The filter that makes the money is subjective.
+[07:30] Subjective means intuition. And intuition by her own words can't be taught in a course.
+[07:37] She's also very open about her ambitions.
+[07:40] Her 2025 goals were up to a million in trading profit, a supercar and four investment properties.
+[07:47] Her year end review?
+[07:49] I made six figures. Way to go. Amazing. Not a million.
+[07:53] I said that I would buy four investment properties this year.
+[07:57] I didn't. I said that I would buy a Porsche GT3 RS. I didn't do that either.
+[08:02] Zero for three. About what the back test predicted.
+[08:07] Then she reads her manifestation list.
+[08:10] I will earn a passive income of $5,000 a month.
+[08:14] I do. Much more than that now. I will have a fat ass.
+[08:17] Alright, that one we don't have yet.
+[08:20] Tori, I watched 99 of your videos for this. On that one, I have to respectfully disagree.
+[08:27] Now, that one year. 2022.
+[08:31] Stocks and bonds crashed and buy and hold on these 10 markets lost $251,000.
+[08:38] Her rule made $103,000.
+[08:41] When a market falls, the line flips.
+[08:44] The long gets stopped out and the rule goes short.
+[08:47] You pay for that in every bull market.
+[08:50] But as crash insurance, the trend line idea genuinely works.
+[08:54] And now you have it. For free. Without a call.
+[08:57] So, can women be trusted with trading strategies?
+[09:01] After six years, 10 markets and 99 videos.
+[09:05] Exactly as much as men. She sizes up like a man.
+[09:10] She removes her stop like a man.
+[09:12] She calls it a bad trade. Not a bad trader. Like a man.
+[09:16] The glass ceiling in trading education is finally gone.
+[09:20] Unfortunately, the floor went with it.
+[09:24] Want the code behind all of this? Join my community.
+[09:28] You get the code and infrastructure for this analysis and hundreds of others.
+[09:33] Plus 50 plus hours of educational video material.
+[09:37] Including this exact test. Links in the description.
+[09:41] Thank you.

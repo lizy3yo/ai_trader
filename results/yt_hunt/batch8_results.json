@@ -1,0 +1,110 @@
+{
+ "f5ZW47Wlaek_m15_1.5": {
+  "trades": 15755,
+  "avgR": -0.208,
+  "t": -22.17,
+  "win": 32.4,
+  "mkts": "0/11",
+  "best_session": "Overlap 08-12 (-0.144)",
+  "pass": false
+ },
+ "f5ZW47Wlaek_m15_1.0": {
+  "trades": 21302,
+  "avgR": -0.206,
+  "t": -30.36,
+  "win": 40.4,
+  "mkts": "0/11",
+  "best_session": "Overlap 08-12 (-0.140)",
+  "pass": false
+ },
+ "f5ZW47Wlaek_m15_2.0": {
+  "trades": 12365,
+  "avgR": -0.204,
+  "t": -16.94,
+  "win": 27.3,
+  "mkts": "0/11",
+  "best_session": "Overlap 08-12 (-0.150)",
+  "pass": false
+ },
+ "f5ZW47Wlaek_h1_1.5": {
+  "trades": 16129,
+  "avgR": -0.11,
+  "t": -11.56,
+  "win": 36.5,
+  "mkts": "0/11",
+  "best_session": "NY pm 12-17 (-0.055)",
+  "pass": false
+ },
+ "f5ZW47Wlaek_h1_1.0": {
+  "trades": 21811,
+  "avgR": -0.107,
+  "t": -15.88,
+  "win": 45.4,
+  "mkts": "0/11",
+  "best_session": "NY pm 12-17 (-0.054)",
+  "pass": false
+ },
+ "f5ZW47Wlaek_h1_2.0": {
+  "trades": 12383,
+  "avgR": -0.104,
+  "t": -8.35,
+  "win": 30.8,
+  "mkts": "1/11",
+  "best_session": "NY pm 12-17 (-0.085)",
+  "pass": false
+ },
+ "shd6ppFh-fI_US500Cash_short": {
+  "trades": 1750,
+  "avgR": -0.287,
+  "t": -8.17,
+  "win": 19.8,
+  "mkts": "0/1",
+  "best_session": "Overlap 08-12 (-0.272)",
+  "pass": false
+ },
+ "shd6ppFh-fI_US500Cash_long": {
+  "trades": 2213,
+  "avgR": -0.202,
+  "t": -6.74,
+  "win": 26.3,
+  "mkts": "0/1",
+  "best_session": "Overlap 08-12 (-0.165)",
+  "pass": false
+ },
+ "shd6ppFh-fI_US100Cash_short": {
+  "trades": 1775,
+  "avgR": -0.215,
+  "t": -5.91,
+  "win": 21.4,
+  "mkts": "0/1",
+  "best_session": "Overlap 08-12 (-0.214)",
+  "pass": false
+ },
+ "shd6ppFh-fI_US100Cash_long": {
+  "trades": 2184,
+  "avgR": -0.177,
+  "t": -5.9,
+  "win": 28.2,
+  "mkts": "0/1",
+  "best_session": "Overlap 08-12 (-0.171)",
+  "pass": false
+ },
+ "shd6ppFh-fI_short": {
+  "trades": 14816,
+  "avgR": -0.39,
+  "t": -37.26,
+  "win": 19.6,
+  "mkts": "0/11",
+  "best_session": "Overlap 08-12 (-0.372)",
+  "pass": false
+ },
+ "shd6ppFh-fI_long": {
+  "trades": 23613,
+  "avgR": -0.328,
+  "t": -42.84,
+  "win": 25.4,
+  "mkts": "0/11",
+  "best_session": "Overlap 08-12 (-0.279)",
+  "pass": false
+ }
+}

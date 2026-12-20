@@ -1,0 +1,4 @@
+C:\00-SideProject\AI_Trading\tools\yt_batch1_test.py:80: FutureWarning: The default fill_method='pad' in Series.pct_change is deprecated and will be removed in a future version. Either fill in any non-leading NA values prior to calling pct_change or specify 'fill_method=None' to not fill NA values.
+  r = eq.resample("ME").last().pct_change().dropna()
+C:\00-SideProject\AI_Trading\tools\yt_batch1_test.py:80: FutureWarning: The default fill_method='pad' in Series.pct_change is deprecated and will be removed in a future version. Either fill in any non-leading NA values prior to calling pct_change or specify 'fill_method=None' to not fill NA values.
+  r = eq.resample("ME").last().pct_change().dropna()

@@ -1,0 +1,69 @@
+# Japanese Yen Futures Trend-Turn Trading Strategy: Backtested 2008 to 2026
+# channel: SoloQuantTrader (https://www.youtube.com/channel/UCqCnYn-SewJB2VlE6pA9sow)
+# url: https://www.youtube.com/watch?v=laNeMMUs5Uo
+# uploaded: 20261022 | views: 32 | duration 5.7 min | model base.en beam 1
+
+[00:00] This Japanese yen trend turn strategy made $9,102 and 18% return on a $50,000 account.
+[00:07] It was tested on E-mini Japanese yen futures from 2008 to August 2026 and it took 56 real trades.
+[00:15] You'll get its two entry rules and its three exit rules and then watch them handle one real yen trade from start to finish.
+[00:21] And keep watching because the bonus at the end puts this strategy to work for you much more quickly.
+[00:31] First, what this strategy waits for on the yen.
+[00:34] The idea is to buy the Japanese yen when its longer-term average price stops falling and starts to rise,
+[00:40] as long as the price is already above that average.
+[00:43] One reason it may work is that a slow average only turns up after the price has been recovering for a while,
+[00:48] so the strategy is betting that the recovery has at least one more strong day left in it.
+[00:53] It takes that strong day and gets out, so about five of every six trades were over within a week.
+[01:01] Here's exactly what has to happen before you buy and how each trade ends.
+[01:05] There are two entry rules and you check them after each daily bar closes at 5 o'clock in the afternoon, New York time.
+[01:11] Rule 1, the slope of the 60-day simple moving average turns positive.
+[01:15] Rule 2, the closes above that same 60-day average.
+[01:18] On Wednesday, September 25, 2013, both rules were true.
+[01:22] If the slope of an average is new to you, it simply tells you which way the line is heading.
+[01:27] The 60-day simple moving average adds up the last 60-daily closes and divides by 60.
+[01:31] Its slope here is today's average minus the average from two daily bars ago divided by two.
+[01:36] Below zero, the line is falling and the first day it climbs above zero, the slope has turned positive.
+[01:41] In plain terms, that happens when the two newest closes add up to more than the two old closes that just dropped out of the average.
+[01:48] In November 2012, the slope turned positive on Friday the 9th as well.
+[01:52] But the yen closed below its 60-day average that day,
+[01:55] so the strategy stayed out and over the next 10 daily bars, the yen fell hard.
+[02:01] Staying out there spared you a real loss.
+[02:03] Had you bought it Mondays open, the stop would have been hit one week later, and the trade would have lost $2,060.
+[02:09] With both entry rules true, you buy one E-mini yen contract with a market order at the next open,
+[02:14] and three exit rules take over from there.
+[02:16] Exit 1 is a stop $2,000 below your fill.
+[02:19] Exit 2 is a target $1,000 above it.
+[02:22] Each tick of the E-mini yen is worth $6.25, so the stop sits 320 ticks under your price and the target 160 ticks over it.
+[02:31] Exit 3 is the one that ends most trades.
+[02:33] Once a daily bar closes above the high of the bar before it, you sell it the next open.
+[02:37] On this trade, the first four closes stayed under the high before them, so you held.
+[02:41] Then on Wednesday, October 2, the closed cleared Tuesday's high and you sold it Thursday's open.
+[02:46] In all 56 trades, the stop was never hit, because the target or this third exit always came first.
+[02:52] Keeping the stop that far away is a choice.
+[02:54] You could move it closer for a better risk to reward ratio, since right now, each trade risk $2,000 to make $1,000 at the target.
+[03:01] Here, we keep it as a stop that's there just in case, but it shows this strategy has room to improve.
+[03:08] Next, a real yen trade from July 2024, from the turn of the average all the way to the target.
+[03:15] On Thursday, July 25, 2024, the slope of the 60-day average turned positive and the yen closed above that average, so both entry rules were true.
+[03:24] You buy it Friday's open with the stop and the target in place.
+[03:27] None of the next three closes cleared the high before it, so you held.
+[03:31] And on Wednesday, July 31, the yen reached the target.
+[03:34] That trade made $940, the $1,000 target less the commission and slippage, this back test estimates for every trade.
+[03:44] Now, for every trade the strategy took all 56 of them.
+[03:47] Together, the 56 trades made $9,102 on a $50,000 account.
+[03:53] About 70% of them were winners.
+[03:55] The average winner made $394 and the average loser lost $367, so with the two about the same size, the edge comes from how often it wins.
+[04:05] And 13 of the 19 calendar years finished in profit.
+[04:14] Before the bonus, one pro tip, because this strategy doesn't have to stay at one contract.
+[04:19] Every result so far is for a single contract.
+[04:21] And the accounts deepest fall from its high was only 4.5%.
+[04:26] That fall is the drawdown, and it's what limits your size, since every extra contract repeats the same fall in dollars.
+[04:32] Two contracts would have fallen about 9%, three about 13%, and four about 17%, while a fifth would have broken through a 20% limit.
+[04:41] That 20% is just the limit this video picked, a fall most traders would put up with, and where you set yours is your decision.
+[04:48] So a bigger account may be able to carry more contracts while the drawdown stays under your limit.
+[04:53] With four contracts on the same $50,000, these trades would have made $36,410, a 73% return instead of 18%.
+[05:02] Keep one stop for all four, 320 ticks below your fill, and if it's hit, you lose $8,000.
+[05:09] That leaves the bonus, the way to put this strategy to work for you much more quickly.
+[05:15] Take a screenshot of the rules card, paste it into ChatGPT, Claude, or Gemini, and ask for these rules as a strategy you can run.
+[05:22] You can ask for PineScript on Trading View, Easy Language on Trade Station, or Python.
+[05:27] That code wasn't tested in this video, so try it on your own charts before any real money goes behind it.
+[05:33] You've now seen every rule and every trade of this yen strategy, and the playlist on screen has more back-tested strategies like it.
+[05:40] Subscribe so you're there for the next one.

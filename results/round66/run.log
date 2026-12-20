@@ -1,0 +1,26 @@
+ETHUSD [today] 8s: TIGHT-30M-5R 569, TIGHT-30M-RUN 569, TIGHT-2H-5R 165, TIGHT-2H-RUN 165
+BTCUSD [today] 8s: TIGHT-30M-5R 620, TIGHT-30M-RUN 620, TIGHT-2H-5R 188, TIGHT-2H-RUN 188
+ETHUSD [today_x1.5] 7s: TIGHT-30M-5R 543, TIGHT-30M-RUN 543, TIGHT-2H-5R 163, TIGHT-2H-RUN 163
+BTCUSD [today_x1.5] 7s: TIGHT-30M-5R 606, TIGHT-30M-RUN 606, TIGHT-2H-5R 182, TIGHT-2H-RUN 182
+ETHUSD [net] 7s: TIGHT-30M-5R 494, TIGHT-30M-RUN 494, TIGHT-2H-5R 161, TIGHT-2H-RUN 161
+BTCUSD [net] 7s: TIGHT-30M-5R 524, TIGHT-30M-RUN 524, TIGHT-2H-5R 172, TIGHT-2H-RUN 172
+Round 66: crypto second leg with a tight 0.75-ATR stop (plan: results/ROUND66_PLAN.md). Today's XM costs; 1R = the tight stop; $ = R x $33.
+
+   TIGHT-30M-5R: fail; coins up 1/2; random copies -0.196R (beat 100%); x1.5 -0.107 / -0.392; old spreads 2017-22 -0.698; BTC 0.01 lot risks ~$2.64 (max $7.55); ETH 0.01 lot risks ~$0.12 (max $0.38)
+        BUILD: 661 trades, win 18%, avg -0.016R, $-5/month, t -0.18, years up 4/6, worst drop $-1,538
+        CHECK: 286 trades, win 15%, avg -0.138R, $-54/month, t -0.89, years up 1/2, worst drop $-2,500
+        EXAM: 240 trades, win 14%, avg -0.213R, $-74/month, t -1.38, years up 0/2, worst drop $-2,821
+   TIGHT-30M-RUN: fail; coins up 1/2; random copies -0.085R (beat 100%); x1.5 +0.168 / +0.017; old spreads 2017-22 -0.483; BTC 0.01 lot risks ~$2.64 (max $7.55); ETH 0.01 lot risks ~$0.12 (max $0.38)
+        BUILD: 661 trades, win 16%, avg +0.355R, $+108/month, t 1.56, years up 3/6, worst drop $-2,391
+        CHECK: 286 trades, win 13%, avg +0.186R, $+73/month, t 0.65, years up 2/2, worst drop $-1,441
+        EXAM: 240 trades, win 13%, avg +0.270R, $+93/month, t 0.65, years up 1/2, worst drop $-2,370
+   TIGHT-2H-5R: fail; coins up 1/2; random copies +0.007R (beat 95%); x1.5 +0.119 / +0.126; old spreads 2017-22 -0.475; BTC 0.01 lot risks ~$5.22 (max $11.11); ETH 0.01 lot risks ~$0.22 (max $0.63)
+        BUILD: 205 trades, win 22%, avg +0.257R, $+24/month, t 1.22, years up 4/6, worst drop $-785
+        CHECK: 83 trades, win 18%, avg +0.065R, $+7/month, t 0.25, years up 1/2, worst drop $-546
+        EXAM: 63 trades, win 19%, avg -0.149R, $-13/month, t -0.61, years up 1/2, worst drop $-793
+   TIGHT-2H-RUN: pass 1; coins up 2/2; random copies +0.306R (beat 100%); x1.5 +0.925 / +0.651; old spreads 2017-22 +0.200; BTC 0.01 lot risks ~$5.22 (max $11.11); ETH 0.01 lot risks ~$0.22 (max $0.63)
+        BUILD: 205 trades, win 21%, avg +1.371R, $+129/month, t 2.54, years up 4/6, worst drop $-598
+        CHECK: 83 trades, win 16%, avg +0.585R, $+67/month, t 0.95, years up 2/2, worst drop $-618
+        EXAM: 63 trades, win 19%, avg +0.308R, $+28/month, t 0.48, years up 1/2, worst drop $-1,087
+
+Summary: 0 of 4 pass.

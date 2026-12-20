@@ -1,0 +1,86 @@
+# ============================================================
+# Gold playbook (GOLD, 30-minute chart) - DEMO FORWARD TEST. Round 90, built 2026-12-04.
+# Plan + results: results/ROUND90_PLAN.md, results/round90/results.txt
+#
+# The rules (bot/strategies/gold_playbook.py):
+#   1. Trade with the 4-hour trend: buy only when the last finished 4-hour bar has
+#      EMA 8 > 13 > 21; sell only when 8 < 13 < 21.
+#   2. Wait for a push of 3 x ATR, a 23.6-50% pullback, then a close above the highs of
+#      the 2 bars before it (the turn). No setups 16:00-18:59 New York.
+#   3. Enter at the next bar's open. Stop 0.25 ATR beyond the pullback low.
+#   4. No fixed target: every new pullback-and-turn raises the stop under that pullback
+#      (the staircase). Out after 5 days at the latest.
+#
+# Backtest (XM costs + swaps, $20 a trade = 2% of $1,000): 2017-22 ~$1.40 a trading day,
+# 2023-24 ~$1.10, 2025-26 ~$3.90. Win rate only 23-31%: many small losses, a few big
+# winners (best 3 trades = half the 2023-26 profit). Longest losing run 21 trades.
+# Worst drop at $20 a trade: 2017-22 -$945, 2023-24 -$441, 2025-26 -$365.
+# Beat random entries 100% (2017-22 and 2023-26); held with 1.5 x spread.
+# Purpose: forward-test on the XM DEMO before any real money.
+# ============================================================
+
+mt5:
+  login: 0            # 0 = use the account already logged into the terminal
+  password: ""
+  server: ""
+  terminal_path: ""
+
+symbol: "GOLD"
+magic: 620090            # unique - never share a magic between configs
+
+capital:
+  allocated: 1000.0      # the $1,000 this bot manages (sizes trades off this, not the whole account)
+  hard_max: 1000.0
+
+risk:
+  base_risk_pct: 2.0      # 2% = $20 a trade on $1,000. At 1%, 0.01 lot is too big for about half the trades.
+  max_risk_pct: 2.0
+  step_up_pct: 0.0
+  step_up_after_wins: 3
+  drop_to_base_on_loss: true
+  daily_loss_limit: 100.0      # stop for the day after -$100 (10% of $1,000, 5 trades' worth); raise it if the account grows a lot
+  close_positions_on_limit: true
+  max_open_positions: 1
+  max_spread_points: 90
+  min_equity_stop: 100.0
+
+strategy:
+  name: "gold_playbook"
+  params:
+    push_atr: 3.0
+    pb_min: 0.236
+    pb_max: 0.5
+    turn: 2
+    stop_atr: 0.25
+    min_stop_atr: 0.5
+    htf_min: 240          # 4-hour trend
+    side: "both"
+    server_tz: "Europe/Athens"   # XM server clock (used to find New York hours)
+  timeframe: "M30"
+  atr_period: 14
+  atr_sl_mult: 3.0        # unused: the stop comes from the pullback low
+  atr_tp_mult: 100.0      # unused: no fixed target (the strategy sets it very far away)
+  cooldown_bars: 0
+  max_hold_bars: 240      # 5 days of 30-minute bars
+
+session:
+  trade_start: "00:00"    # the rules themselves skip 16:00-18:59 New York
+  trade_end: "23:59"
+  friday_close: "23:59"
+  poll_seconds: 10
+
+tracking:
+  db_path: "data/trades_gold_playbook.db"
+  csv_path: "data/trades_gold_playbook.csv"
+
+backtest:
+  data_csv: "data/gold_m30.csv"
+  bars: 20000
+  spread_points: 55
+  use_bar_spread: true
+  spread_ref_price: 4070.0
+  commission_per_lot: 0.0
+  swap_long_points: -78.59
+  swap_short_points: 16.81
+  swap_triple_weekday: 2
+  swap_ref_price: 4070.0

@@ -1,0 +1,83 @@
+{
+ "main_ew": {
+  "cagr": 23.97,
+  "dd": -39.4,
+  "sharpe": 1.01,
+  "bh_cagr": 18.85,
+  "bh_dd": -51.6,
+  "bh_sharpe": 1.17,
+  "pass": false
+ },
+ "main_spy": {
+  "cagr": 23.97,
+  "dd": -39.4,
+  "sharpe": 1.01,
+  "bh_cagr": 10.91,
+  "bh_dd": -55.2,
+  "bh_sharpe": 0.76,
+  "pass": true
+ },
+ "half_1995-2010": {
+  "cagr": 23.98,
+  "dd": -39.4,
+  "sharpe": 0.94,
+  "bh_cagr": 20.38,
+  "bh_dd": -51.6,
+  "bh_sharpe": 1.18,
+  "pass": false
+ },
+ "half_2011-2026": {
+  "cagr": 23.86,
+  "dd": -33.1,
+  "sharpe": 1.11,
+  "bh_cagr": 17.26,
+  "bh_dd": -37.8,
+  "bh_sharpe": 1.14,
+  "pass": false
+ },
+ "cost2": {
+  "cagr": 23.81,
+  "dd": -39.4,
+  "sharpe": 1.01,
+  "bh_cagr": 18.83,
+  "bh_dd": -51.6,
+  "bh_sharpe": 1.16,
+  "pass": false
+ },
+ "s5": {
+  "cagr": 19.03,
+  "dd": -37.0,
+  "sharpe": 0.86,
+  "bh_cagr": 18.85,
+  "bh_dd": -51.6,
+  "bh_sharpe": 1.17,
+  "pass": false
+ },
+ "s20": {
+  "cagr": 18.24,
+  "dd": -37.5,
+  "sharpe": 0.93,
+  "bh_cagr": 18.85,
+  "bh_dd": -51.6,
+  "bh_sharpe": 1.17,
+  "pass": false
+ },
+ "noreg": {
+  "cagr": 24.27,
+  "dd": -48.3,
+  "sharpe": 0.96,
+  "bh_cagr": 18.85,
+  "bh_dd": -51.6,
+  "bh_sharpe": 1.17,
+  "pass": false
+ },
+ "y2000": {
+  "cagr": 22.69,
+  "dd": -48.0,
+  "sharpe": 0.89,
+  "bh_cagr": 16.68,
+  "bh_dd": -51.6,
+  "bh_sharpe": 1.05,
+  "pass": false
+ }
+}

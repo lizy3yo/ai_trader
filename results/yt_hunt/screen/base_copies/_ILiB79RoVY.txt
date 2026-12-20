@@ -1,0 +1,41 @@
+# Gold Concord MT5 EA: +151% in a 1-Year Backtest With 9% Drawdown
+# channel: OptimizedForexEA (https://www.youtube.com/channel/UC1oNzQmvAW8FArwPy--2vNA)
+# url: https://www.youtube.com/watch?v=_ILiB79RoVY
+# uploaded: 20261125 | views: 11 | duration 3.9 min | model base.en beam 1
+
+[00:00] I gave Gold Concord a full year of gold data in the MetaTrader Tester and let it run without touching anything.
+[00:06] It closed 168 trades, let's look at how it trades.
+[00:10] The settings I used and where the year ended up.
+[00:12] Here's the idea.
+[00:15] Gold Concord only trades gold when gold moves in other currencies before it moves in dollars.
+[00:20] It watches gold priced in yen, euro, pound, frank and Australian dollars.
+[00:24] If several of those break a multi-day high or low together, it takes the trade.
+[00:29] There's also another trigger.
+[00:30] Gold and yen breaking out in the same direction last week closed.
+[00:34] Each position gets a hard ATR stop and a trailing exit.
+[00:37] No grid, no martingale.
+[00:39] What you're watching is the strategy tester in visual mode on the H1 gold chart.
+[00:44] Tick by tick.
+[00:45] Every fill here is simulated by the tester, not taken from a live account.
+[00:49] Let's stay quiet for a bit and just watch it work.
+[00:52] Like with you.
+[02:09] It went long and short and you could see the trailing exit locking in moves.
+[02:13] Let's open the settings.
+[02:15] These are the exact inputs from my test.
+[02:17] They come packed as a set file with the EA, so you load them straight into the tester without retyping anything.
+[02:24] You also get three set files for different risk levels and we back tested every one of them.
+[02:29] Low risk about 61.5% return in this test, maximum drawdown 4.8% on a $10,000 account with leverage 1 to 30 or higher,
+[02:39] medium risk about 151.1% return in this test, maximum drawdown 9.3% on a $10,000 account with leverage 1 to 30 or higher,
+[02:51] high risk about 314.7% return in this test, maximum drawdown 17% on a $10,000 account with leverage 1 to 50 or higher.
+[03:01] Higher return always means deeper drawdown, so pick the one that fits your account.
+[03:06] Now the number.
+[03:07] The back test covers November 6, 2025 to November 6, 2026 starting with $10,000 at 1 to 500 leverage.
+[03:16] It took 168 trades and won 39% of them.
+[03:20] Profit factor came in at 2.8 and net profit landed at $15,000.
+[03:25] The win rate looks low, but the ATR stop kept the loser small.
+[03:29] Remember, this is a simulation, not a live record.
+[03:32] Please don't jump straight to a live account. Put it on a demo with your own broker.
+[03:37] Start with a low risk set file and watch how it behaves for a while.
+[03:40] The EA and set files are linked in the description.
+[03:43] If you want more robot tests like this, subscribe.
+[03:46] And tell me in the comments, would you trust a breakout robot that loses more trades than it wins?

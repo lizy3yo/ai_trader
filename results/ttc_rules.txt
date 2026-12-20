@@ -1,0 +1,204 @@
+== R1 pullback+candle 15min
+   EURUSD     n  6358 ( 53.4/mo) win  33% avg -0.211R t -14.2 | build -0.181 check -0.227 exam -0.286
+   GBPUSD     n  6315 ( 53.1/mo) win  34% avg -0.203R t -13.6 | build -0.170 check -0.263 exam -0.246
+   USDJPY     n  6329 ( 53.2/mo) win  36% avg -0.167R t -11.1 | build -0.190 check -0.114 exam -0.143
+   USDCHF     n  6122 ( 51.4/mo) win  29% avg -0.319R t -20.9 | build -0.294 check -0.323 exam -0.391
+   USDCAD     n  6099 ( 51.3/mo) win  33% avg -0.221R t -14.4 | build -0.202 check -0.260 exam -0.238
+   AUDUSD     n  6585 ( 55.3/mo) win  31% avg -0.269R t -18.2 | build -0.226 check -0.321 exam -0.352
+   NZDUSD     n  6449 ( 54.2/mo) win  27% avg -0.360R t -24.3 | build -0.335 check -0.429 exam -0.369
+   GOLD       n  5834 ( 49.0/mo) win  38% avg -0.107R t  -7.0 | build -0.134 check -0.116 exam -0.014
+   BTCUSD     n  8184 ( 71.8/mo) win  24% avg -0.436R t -24.2 | build -0.590 check -0.304 exam -0.146
+   US500Cash  n  5448 ( 45.8/mo) win  37% avg -0.121R t  -7.6 | build -0.165 check -0.067 exam -0.039
+   US100Cash  n  5446 ( 45.8/mo) win  37% avg -0.113R t  -6.9 | build -0.165 check -0.059 exam -0.005
+   ALL        n 69169 (581.3/mo) win  32% avg -0.239R t -39.1 | build -0.251 check -0.233 exam -0.208
+   double spread: n 73289 (615.9/mo) win  25% avg -0.415R t -62.7 | build -0.420 check -0.421 exam -0.392
+   zero costs:    n 68489 (575.5/mo) win  41% avg -0.016R t  -2.8 | build -0.017 check -0.026 exam -0.006
+   random entries, same geometry (20 seeds): n 886186 (7446.9/mo) win  33% avg -0.222R t -87.1 | build -0.232 check -0.211 exam -0.204
+   VERDICT R1 pullback+candle 15min: FAIL (beats random every period: False)
+== R1 pullback+candle 1h
+   EURUSD     n  1598 ( 13.4/mo) win  38% avg -0.095R t  -3.2 | build -0.108 check -0.059 exam -0.093
+   GBPUSD     n  1636 ( 13.7/mo) win  38% avg -0.089R t  -3.0 | build -0.059 check -0.136 exam -0.129
+   USDJPY     n  1615 ( 13.6/mo) win  37% avg -0.133R t  -4.5 | build -0.103 check -0.142 exam -0.218
+   USDCHF     n  1586 ( 13.3/mo) win  36% avg -0.148R t  -5.0 | build -0.091 check -0.209 exam -0.260
+   USDCAD     n  1581 ( 13.3/mo) win  37% avg -0.115R t  -3.9 | build -0.156 check -0.055 exam -0.056
+   AUDUSD     n  1635 ( 13.7/mo) win  37% avg -0.134R t  -4.6 | build -0.111 check -0.211 exam -0.119
+   NZDUSD     n  1620 ( 13.6/mo) win  35% avg -0.174R t  -6.0 | build -0.146 check -0.269 exam -0.167
+   GOLD       n  1555 ( 13.1/mo) win  39% avg -0.070R t  -2.3 | build -0.098 check -0.015 exam -0.040
+   BTCUSD     n  1872 ( 16.4/mo) win  29% avg -0.318R t -10.7 | build -0.466 check -0.173 exam -0.095
+   US500Cash  n  1440 ( 12.1/mo) win  40% avg -0.071R t  -2.3 | build -0.118 check -0.051 exam +0.046
+   US100Cash  n  1452 ( 12.2/mo) win  42% avg -0.018R t  -0.6 | build -0.043 check +0.069 exam -0.023
+   ALL        n 17590 (147.8/mo) win  37% avg -0.129R t -12.0 | build -0.139 check -0.118 exam -0.107
+   double spread: n 17898 (150.4/mo) win  33% avg -0.218R t -20.6 | build -0.224 check -0.222 exam -0.198
+   zero costs:    n 17623 (148.1/mo) win  41% avg -0.012R t  -1.1 | build -0.010 check -0.028 exam +0.000
+   random entries, same geometry (20 seeds): n 236698 (1989.1/mo) win  38% avg -0.112R t -36.9 | build -0.124 check -0.093 exam -0.094
+   VERDICT R1 pullback+candle 1h: FAIL (beats random every period: False)
+== R1 pullback+candle 4h
+   EURUSD     n   426 (  3.6/mo) win  38% avg -0.090R t  -1.6 | build -0.133 check +0.065 exam -0.134
+   GBPUSD     n   419 (  3.6/mo) win  39% avg -0.081R t  -1.4 | build -0.042 check -0.001 exam -0.267
+   USDJPY     n   406 (  3.4/mo) win  42% avg -0.063R t  -1.1 | build -0.100 check +0.155 exam -0.173
+   USDCHF     n   450 (  3.8/mo) win  39% avg -0.082R t  -1.5 | build -0.055 check +0.052 exam -0.279
+   USDCAD     n   401 (  3.5/mo) win  39% avg -0.083R t  -1.4 | build -0.094 check -0.158 exam +0.035
+   AUDUSD     n   402 (  3.4/mo) win  38% avg -0.108R t  -1.8 | build -0.059 check -0.060 exam -0.304
+   NZDUSD     n   409 (  3.5/mo) win  37% avg -0.113R t  -2.0 | build -0.108 check -0.077 exam -0.176
+   GOLD       n   399 (  3.4/mo) win  42% avg -0.021R t  -0.3 | build -0.066 check +0.108 exam -0.024
+   BTCUSD     n   463 (  4.1/mo) win  39% avg -0.092R t  -1.6 | build -0.177 check +0.026 exam -0.036
+   US500Cash  n   364 (  3.1/mo) win  43% avg -0.025R t  -0.4 | build +0.011 check +0.044 exam -0.181
+   US100Cash  n   384 (  3.3/mo) win  41% avg -0.048R t  -0.8 | build -0.142 check +0.020 exam +0.163
+   ALL        n  4523 ( 38.0/mo) win  40% avg -0.074R t  -3.7 | build -0.089 check +0.016 exam -0.128
+   double spread: n  4501 ( 37.8/mo) win  38% avg -0.117R t  -5.9 | build -0.141 check -0.017 exam -0.154
+   zero costs:    n  4557 ( 38.3/mo) win  42% avg -0.000R t  -0.0 | build -0.006 check +0.074 exam -0.062
+   random entries, same geometry (20 seeds): n 63881 (536.8/mo) win  40% avg -0.058R t -11.1 | build -0.071 check -0.034 exam -0.047
+   VERDICT R1 pullback+candle 4h: FAIL (beats random every period: False)
+== R2 break+retest 15min
+   EURUSD     n  3809 ( 32.0/mo) win  34% avg -0.196R t -10.3 | build -0.185 check -0.203 exam -0.220
+   GBPUSD     n  3845 ( 32.3/mo) win  34% avg -0.193R t -10.2 | build -0.159 check -0.214 exam -0.273
+   USDJPY     n  3772 ( 31.7/mo) win  35% avg -0.163R t  -8.3 | build -0.169 check -0.106 exam -0.204
+   USDCHF     n  3854 ( 32.4/mo) win  29% avg -0.335R t -18.3 | build -0.343 check -0.280 exam -0.369
+   USDCAD     n  3882 ( 32.6/mo) win  31% avg -0.274R t -14.9 | build -0.239 check -0.284 exam -0.376
+   AUDUSD     n  3999 ( 33.6/mo) win  31% avg -0.268R t -14.7 | build -0.209 check -0.284 exam -0.430
+   NZDUSD     n  3960 ( 33.3/mo) win  27% avg -0.360R t -20.3 | build -0.323 check -0.412 exam -0.421
+   GOLD       n  3731 ( 31.4/mo) win  38% avg -0.094R t  -4.9 | build -0.109 check -0.115 exam -0.029
+   BTCUSD     n  4168 ( 36.6/mo) win  27% avg -0.373R t -20.2 | build -0.517 check -0.302 exam -0.157
+   US500Cash  n  3345 ( 28.1/mo) win  38% avg -0.105R t  -5.1 | build -0.126 check -0.128 exam -0.025
+   US100Cash  n  3693 ( 31.0/mo) win  38% avg -0.098R t  -5.0 | build -0.132 check -0.036 exam -0.061
+   ALL        n 42058 (353.4/mo) win  33% avg -0.228R t -33.9 | build -0.228 check -0.220 exam -0.233
+   double spread: n 41618 (349.7/mo) win  27% avg -0.366R t -53.3 | build -0.366 check -0.365 exam -0.364
+   zero costs:    n 42698 (358.8/mo) win  40% avg -0.037R t  -5.5 | build -0.040 check -0.030 exam -0.033
+   random entries, same geometry (20 seeds): n 642391 (5398.2/mo) win  33% avg -0.219R t -83.5 | build -0.224 check -0.216 exam -0.208
+   VERDICT R2 break+retest 15min: FAIL (beats random every period: False)
+== R2 break+retest 1h
+   EURUSD     n   954 (  8.0/mo) win  36% avg -0.154R t  -4.1 | build -0.147 check -0.095 exam -0.226
+   GBPUSD     n   987 (  8.3/mo) win  39% avg -0.074R t  -2.0 | build -0.054 check -0.089 exam -0.115
+   USDJPY     n  1009 (  8.5/mo) win  40% avg -0.064R t  -1.7 | build -0.045 check -0.026 exam -0.166
+   USDCHF     n  1003 (  8.4/mo) win  35% avg -0.171R t  -4.6 | build -0.159 check -0.211 exam -0.172
+   USDCAD     n  1058 (  8.9/mo) win  34% avg -0.184R t  -5.2 | build -0.210 check -0.172 exam -0.106
+   AUDUSD     n  1063 (  8.9/mo) win  37% avg -0.119R t  -3.3 | build -0.068 check -0.150 exam -0.252
+   NZDUSD     n  1031 (  8.7/mo) win  34% avg -0.206R t  -5.7 | build -0.195 check -0.229 exam -0.218
+   GOLD       n   925 (  7.8/mo) win  39% avg -0.079R t  -2.1 | build -0.102 check +0.015 exam -0.106
+   BTCUSD     n  1055 (  9.3/mo) win  34% avg -0.190R t  -5.3 | build -0.256 check -0.221 exam -0.044
+   US500Cash  n   857 (  7.2/mo) win  40% avg -0.062R t  -1.5 | build -0.093 check +0.008 exam -0.039
+   US100Cash  n   955 (  8.0/mo) win  40% avg -0.046R t  -1.2 | build -0.118 check +0.091 exam +0.050
+   ALL        n 10897 ( 91.6/mo) win  37% avg -0.125R t  -9.8 | build -0.131 check -0.105 exam -0.125
+   double spread: n 10817 ( 90.9/mo) win  34% avg -0.208R t -16.5 | build -0.211 check -0.193 exam -0.215
+   zero costs:    n 10987 ( 92.3/mo) win  41% avg -0.016R t  -1.2 | build -0.026 check +0.026 exam -0.028
+   random entries, same geometry (20 seeds): n 172446 (1449.1/mo) win  37% avg -0.118R t -35.5 | build -0.125 check -0.103 exam -0.110
+   VERDICT R2 break+retest 1h: FAIL (beats random every period: False)
+== R2 break+retest 4h
+   EURUSD     n   266 (  2.4/mo) win  39% avg -0.069R t  -0.9 | build -0.031 check -0.010 exam -0.316
+   GBPUSD     n   315 (  2.8/mo) win  38% avg -0.092R t  -1.4 | build -0.059 check -0.189 exam -0.081
+   USDJPY     n   262 (  2.4/mo) win  39% avg -0.110R t  -1.5 | build -0.075 check -0.065 exam -0.253
+   USDCHF     n   256 (  2.3/mo) win  39% avg -0.082R t  -1.1 | build -0.068 check -0.090 exam -0.112
+   USDCAD     n   269 (  2.4/mo) win  35% avg -0.172R t  -2.5 | build -0.147 check -0.134 exam -0.273
+   AUDUSD     n   282 (  2.5/mo) win  33% avg -0.231R t  -3.5 | build -0.229 check -0.164 exam -0.310
+   NZDUSD     n   305 (  2.7/mo) win  37% avg -0.131R t  -2.0 | build -0.139 check -0.084 exam -0.156
+   GOLD       n   271 (  2.5/mo) win  45% avg +0.047R t  +0.6 | build -0.006 check +0.179 exam +0.043
+   BTCUSD     n   254 (  2.5/mo) win  40% avg -0.056R t  -0.7 | build -0.070 check -0.230 exam +0.148
+   US500Cash  n   273 (  2.5/mo) win  42% avg -0.014R t  -0.2 | build -0.094 check +0.197 exam +0.033
+   US100Cash  n   305 (  2.7/mo) win  43% avg -0.001R t  -0.0 | build -0.002 check +0.017 exam -0.012
+   ALL        n  3058 ( 25.7/mo) win  39% avg -0.083R t  -3.6 | build -0.085 check -0.055 exam -0.109
+   double spread: n  3041 ( 25.6/mo) win  38% avg -0.119R t  -5.2 | build -0.123 check -0.076 exam -0.155
+   zero costs:    n  3061 ( 25.7/mo) win  41% avg -0.012R t  -0.5 | build -0.013 check +0.021 exam -0.046
+   random entries, same geometry (20 seeds): n 49513 (416.1/mo) win  40% avg -0.072R t -12.5 | build -0.072 check -0.052 exam -0.094
+   VERDICT R2 break+retest 4h: FAIL (beats random every period: False)
+== R3 false-break fade 15min
+   EURUSD     n 11085 ( 93.2/mo) win  40% avg -0.197R t -20.4 | build -0.167 check -0.230 exam -0.257
+   GBPUSD     n 10976 ( 92.2/mo) win  41% avg -0.191R t -19.8 | build -0.177 check -0.219 exam -0.202
+   USDJPY     n 11454 ( 96.3/mo) win  41% avg -0.188R t -20.4 | build -0.199 check -0.173 exam -0.169
+   USDCHF     n 10633 ( 89.4/mo) win  35% avg -0.306R t -31.2 | build -0.281 check -0.337 exam -0.354
+   USDCAD     n 11294 ( 94.9/mo) win  38% avg -0.240R t -25.5 | build -0.197 check -0.290 exam -0.332
+   AUDUSD     n 11714 ( 98.4/mo) win  37% avg -0.259R t -27.2 | build -0.224 check -0.297 exam -0.335
+   NZDUSD     n 11457 ( 96.3/mo) win  32% avg -0.365R t -38.1 | build -0.328 check -0.411 exam -0.441
+   GOLD       n 11156 ( 93.7/mo) win  43% avg -0.138R t -14.5 | build -0.183 check -0.096 exam -0.054
+   BTCUSD     n 11761 (103.2/mo) win  33% avg -0.345R t -33.6 | build -0.465 check -0.302 exam -0.162
+   US500Cash  n  9929 ( 83.4/mo) win  43% avg -0.139R t -13.8 | build -0.169 check -0.100 exam -0.096
+   US100Cash  n 10817 ( 90.9/mo) win  42% avg -0.159R t -16.3 | build -0.194 check -0.118 exam -0.096
+   ALL        n 122276 (1027.5/mo) win  39% avg -0.232R t -62.8 | build -0.233 check -0.237 exam -0.223
+   double spread: n 116739 (981.0/mo) win  30% avg -0.400R t -90.5 | build -0.401 check -0.409 exam -0.386
+   zero costs:    n 132757 (1115.6/mo) win  50% avg +0.010R t  +3.1 | build +0.012 check +0.002 exam +0.011
+   random entries, same geometry (20 seeds): n 1684211 (14153.0/mo) win  37% avg -0.261R t -108.6 | build -0.267 check -0.262 exam -0.241
+   VERDICT R3 false-break fade 15min: FAIL (beats random every period: True)
+== R3 false-break fade 1h
+   EURUSD     n  2849 ( 23.9/mo) win  47% avg -0.063R t  -3.3 | build -0.042 check -0.055 exam -0.135
+   GBPUSD     n  2712 ( 22.8/mo) win  44% avg -0.114R t  -6.1 | build -0.120 check -0.115 exam -0.096
+   USDJPY     n  3163 ( 26.6/mo) win  45% avg -0.112R t  -6.2 | build -0.137 check -0.074 exam -0.069
+   USDCHF     n  2701 ( 22.7/mo) win  43% avg -0.138R t  -7.1 | build -0.156 check -0.108 exam -0.112
+   USDCAD     n  2948 ( 24.8/mo) win  43% avg -0.137R t  -7.5 | build -0.132 check -0.094 exam -0.200
+   AUDUSD     n  3261 ( 27.4/mo) win  45% avg -0.106R t  -6.1 | build -0.073 check -0.147 exam -0.170
+   NZDUSD     n  3180 ( 26.7/mo) win  40% avg -0.201R t -11.7 | build -0.188 check -0.183 exam -0.265
+   GOLD       n  2844 ( 23.9/mo) win  45% avg -0.112R t  -5.9 | build -0.125 check -0.059 exam -0.125
+   BTCUSD     n  3111 ( 27.3/mo) win  40% avg -0.215R t -11.0 | build -0.295 check -0.160 exam -0.100
+   US500Cash  n  2431 ( 20.4/mo) win  46% avg -0.094R t  -4.7 | build -0.092 check -0.120 exam -0.073
+   US100Cash  n  2420 ( 20.3/mo) win  45% avg -0.110R t  -5.4 | build -0.105 check -0.128 exam -0.107
+   ALL        n 31620 (265.7/mo) win  44% avg -0.129R t -20.0 | build -0.133 check -0.115 exam -0.133
+   double spread: n 30867 (259.4/mo) win  39% avg -0.228R t -34.4 | build -0.229 check -0.224 exam -0.229
+   zero costs:    n 32823 (275.8/mo) win  50% avg +0.001R t  +0.1 | build +0.001 check +0.009 exam -0.011
+   random entries, same geometry (20 seeds): n 459741 (3863.4/mo) win  43% avg -0.147R t -68.5 | build -0.152 check -0.143 exam -0.134
+   VERDICT R3 false-break fade 1h: FAIL (beats random every period: True)
+== R3 false-break fade 4h
+   EURUSD     n   885 (  7.4/mo) win  49% avg -0.023R t  -0.7 | build +0.049 check -0.233 exam -0.077
+   GBPUSD     n   888 (  7.5/mo) win  44% avg -0.137R t  -4.1 | build -0.166 check -0.124 exam -0.052
+   USDJPY     n   812 (  6.8/mo) win  45% avg -0.138R t  -3.9 | build -0.176 check -0.043 exam -0.098
+   USDCHF     n   824 (  6.9/mo) win  44% avg -0.135R t  -3.9 | build -0.108 check -0.125 exam -0.235
+   USDCAD     n   782 (  6.6/mo) win  47% avg -0.076R t  -2.1 | build -0.052 check +0.018 exam -0.251
+   AUDUSD     n   864 (  7.3/mo) win  49% avg -0.026R t  -0.8 | build -0.046 check +0.034 exam -0.014
+   NZDUSD     n   842 (  7.1/mo) win  46% avg -0.088R t  -2.6 | build -0.038 check -0.158 exam -0.181
+   GOLD       n   840 (  7.1/mo) win  49% avg -0.035R t  -1.0 | build -0.041 check +0.056 exam -0.107
+   BTCUSD     n   822 (  7.2/mo) win  41% avg -0.216R t  -5.9 | build -0.293 check -0.116 exam -0.151
+   US500Cash  n   736 (  6.2/mo) win  49% avg -0.035R t  -0.9 | build -0.057 check +0.049 exam -0.055
+   US100Cash  n   827 (  6.9/mo) win  47% avg -0.068R t  -1.9 | build -0.086 check -0.017 exam -0.064
+   ALL        n  9122 ( 76.7/mo) win  46% avg -0.089R t  -7.5 | build -0.089 check -0.061 exam -0.116
+   double spread: n  9021 ( 75.8/mo) win  43% avg -0.148R t -12.4 | build -0.142 check -0.141 exam -0.172
+   zero costs:    n  9268 ( 77.9/mo) win  49% avg -0.019R t  -1.6 | build -0.021 check +0.011 exam -0.043
+   random entries, same geometry (20 seeds): n 136064 (1143.4/mo) win  47% avg -0.083R t -28.5 | build -0.085 check -0.077 exam -0.080
+   VERDICT R3 false-break fade 4h: FAIL (beats random every period: False)
+== R4 harmonic 15min
+   EURUSD     n   552 (  4.7/mo) win  38% avg -0.126R t  -2.7 | build -0.143 check -0.052 exam -0.146
+   GBPUSD     n   560 (  4.7/mo) win  32% avg -0.250R t  -5.5 | build -0.278 check -0.105 exam -0.307
+   USDJPY     n   640 (  5.5/mo) win  35% avg -0.202R t  -4.6 | build -0.179 check -0.461 exam -0.022
+   USDCHF     n   581 (  4.9/mo) win  28% avg -0.344R t  -7.8 | build -0.319 check -0.320 exam -0.445
+   USDCAD     n   586 (  5.0/mo) win  33% avg -0.229R t  -5.0 | build -0.120 check -0.365 exam -0.431
+   AUDUSD     n   566 (  4.8/mo) win  34% avg -0.215R t  -4.6 | build -0.187 check -0.185 exam -0.368
+   NZDUSD     n   573 (  4.9/mo) win  24% avg -0.444R t -10.6 | build -0.389 check -0.396 exam -0.688
+   GOLD       n   600 (  5.0/mo) win  39% avg -0.106R t  -2.3 | build -0.103 check -0.183 exam -0.037
+   BTCUSD     n   856 (  7.5/mo) win  27% avg -0.379R t -10.0 | build -0.570 check -0.289 exam -0.079
+   US500Cash  n   535 (  4.5/mo) win  43% avg +0.004R t  +0.1 | build -0.027 check +0.177 exam -0.071
+   US100Cash  n   550 (  4.7/mo) win  37% avg -0.122R t  -2.5 | build -0.183 check +0.090 exam -0.163
+   ALL        n  6599 ( 55.5/mo) win  33% avg -0.228R t -16.0 | build -0.235 check -0.202 exam -0.231
+   double spread: n  6562 ( 55.1/mo) win  27% avg -0.432R t -33.7 | build -0.436 check -0.417 exam -0.438
+   zero costs:    n  6499 ( 54.6/mo) win  42% avg +0.113R t  +6.2 | build +0.132 check +0.101 exam +0.067
+   random entries, same geometry (20 seeds): n 128816 (1082.5/mo) win  30% avg -0.322R t -71.9 | build -0.327 check -0.320 exam -0.306
+   VERDICT R4 harmonic 15min: FAIL (beats random every period: True)
+== R4 harmonic 1h
+   EURUSD     n   170 (  1.8/mo) win  40% avg -0.078R t  -0.9 | build -0.156 check -0.233 exam +0.215
+   GBPUSD     n   166 (  1.8/mo) win  34% avg -0.189R t  -2.1 | build -0.225 check -0.110 exam -0.176
+   USDJPY     n   171 (  1.9/mo) win  40% avg -0.084R t  -0.9 | build +0.004 check -0.048 exam -0.355
+   USDCHF     n   149 (  1.7/mo) win  31% avg -0.296R t  -3.3 | build -0.286 check -0.042 exam -0.456
+   USDCAD     n   145 (  1.7/mo) win  41% avg -0.051R t  -0.5 | build +0.016 check -0.017 exam -0.247
+   AUDUSD     n   142 (  1.7/mo) win  39% avg -0.013R t  -0.1 | build -0.111 check -0.124 exam +0.369
+   NZDUSD     n   138 (  1.7/mo) win  35% avg -0.201R t  -2.1 | build -0.069 check -0.570 exam -0.140
+   GOLD       n   141 (  1.7/mo) win  43% avg +0.000R t  +0.0 | build +0.044 check -0.144 exam -0.016
+   BTCUSD     n   203 (  2.2/mo) win  33% avg -0.257R t  -3.3 | build -0.467 check -0.150 exam +0.113
+   US500Cash  n   168 (  1.8/mo) win  52% avg +0.205R t  +2.3 | build +0.193 check +0.225 exam +0.217
+   US100Cash  n   140 (  1.7/mo) win  41% avg -0.066R t  -0.7 | build -0.105 check -0.012 exam +0.009
+   ALL        n  1733 ( 14.6/mo) win  39% avg -0.096R t  -3.3 | build -0.111 check -0.113 exam -0.042
+   double spread: n  1726 ( 14.5/mo) win  36% avg -0.215R t  -7.7 | build -0.228 check -0.216 exam -0.178
+   zero costs:    n  1720 ( 14.5/mo) win  44% avg +0.086R t  +2.5 | build +0.084 check +0.036 exam +0.145
+   random entries, same geometry (20 seeds): n 33887 (284.8/mo) win  36% avg -0.175R t -25.2 | build -0.190 check -0.165 exam -0.147
+   VERDICT R4 harmonic 1h: FAIL (beats random every period: True)
+== R4 harmonic 4h
+   EURUSD     n    38 (  1.1/mo) win  45% avg +0.027R t  +0.1 | build -0.196 check +0.520 exam +0.142
+   GBPUSD     n    52 (  1.2/mo) win  42% avg -0.045R t  -0.3 | build +0.068 check -0.545 exam -0.242
+   USDJPY     n    46 (  1.2/mo) win  26% avg -0.443R t  -3.0 | build -0.349 check -0.682 exam -0.355
+   USDCHF     n    35 (  1.2/mo) win  49% avg +0.088R t  +0.5 | build -0.163 check +0.600 exam -0.035
+   USDCAD     n    37 (  1.1/mo) win  51% avg +0.201R t  +1.0 | build -0.061 check +0.627 exam +0.357
+   AUDUSD     n    38 (  1.1/mo) win  53% avg +0.229R t  +1.2 | build +0.487 check +0.833 exam -0.770
+   NZDUSD     n    30 (  1.1/mo) win  40% avg -0.094R t  -0.4 | build -0.128 check -0.242 exam +1.238
+   GOLD       n    39 (  1.1/mo) win  36% avg -0.159R t  -0.9 | build -0.049 check -0.548 exam +0.028
+   BTCUSD     n    36 (  1.1/mo) win  39% avg -0.155R t  -0.8 | build -0.454 check +0.121 exam +0.263
+   US500Cash  n    37 (  1.1/mo) win  57% avg +0.379R t  +1.8 | build +0.485 check +0.358 exam +0.155
+   US100Cash  n    38 (  1.2/mo) win  45% avg +0.147R t  +0.7 | build +0.148 check +0.635 exam -0.344
+   ALL        n   426 (  3.7/mo) win  43% avg +0.006R t  +0.1 | build -0.026 check +0.148 exam -0.059
+   double spread: n   426 (  3.7/mo) win  42% avg -0.057R t  -1.0 | build -0.072 check +0.090 exam -0.178
+   zero costs:    n   424 (  3.7/mo) win  46% avg +0.108R t  +1.8 | build +0.088 check +0.257 exam -0.001
+   random entries, same geometry (20 seeds): n  8403 ( 70.6/mo) win  39% avg -0.088R t  -6.5 | build -0.097 check -0.108 exam -0.036
+   VERDICT R4 harmonic 4h: FAIL (beats random every period: False)

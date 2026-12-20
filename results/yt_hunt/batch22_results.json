@@ -1,0 +1,47 @@
+{
+ "_ILiB79RoVY_5": {
+  "trades": 861,
+  "avgR": 0.027,
+  "t": 0.77,
+  "win": 35.1,
+  "mkts": "1/1",
+  "best_session": "NY pm 12-17 (+0.127)",
+  "pass": false
+ },
+ "_ILiB79RoVY_5_usd": {
+  "trades": 1417,
+  "avgR": 0.081,
+  "t": 2.86,
+  "win": 39.1,
+  "mkts": "1/1",
+  "best_session": "NY pm 12-17 (+0.194)",
+  "pass": false
+ },
+ "_ILiB79RoVY_10": {
+  "trades": 566,
+  "avgR": 0.061,
+  "t": 1.29,
+  "win": 35.2,
+  "mkts": "1/1",
+  "best_session": "NY pm 12-17 (+0.193)",
+  "pass": false
+ },
+ "_ILiB79RoVY_10_usd": {
+  "trades": 998,
+  "avgR": 0.117,
+  "t": 3.23,
+  "win": 39.8,
+  "mkts": "1/1",
+  "best_session": "Rollover 17-19 (+0.191)",
+  "pass": true
+ },
+ "qDtlJZE3Bvo": {
+  "trades": 747,
+  "avgR": -0.079,
+  "t": -2.96,
+  "win": 61.2,
+  "mkts": "0/2",
+  "best_session": "Overlap 08-12 (-0.079)",
+  "pass": false
+ }
+}

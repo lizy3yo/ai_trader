@@ -1,0 +1,91 @@
+{
+ "y9VVoOaJy0s": {
+  "cagr": 6.55,
+  "dd": -19.5,
+  "sharpe": 0.73,
+  "b": [
+   11.22,
+   -50.7,
+   0.76
+  ],
+  "pass": false
+ },
+ "y9VVoOaJy0s_6040": {
+  "cagr": 6.55,
+  "dd": -19.5,
+  "sharpe": 0.73,
+  "b": [
+   8.43,
+   -29.78,
+   0.89
+  ],
+  "pass": false
+ },
+ "y9VVoOaJy0s_10-month average": {
+  "cagr": 6.23,
+  "dd": -19.7,
+  "sharpe": 0.68,
+  "b": [
+   11.49,
+   -51.48,
+   0.78
+  ],
+  "pass": false
+ },
+ "y9VVoOaJy0s_20-day volatility": {
+  "cagr": 6.33,
+  "dd": -18.5,
+  "sharpe": 0.71,
+  "b": [
+   11.22,
+   -50.7,
+   0.76
+  ],
+  "pass": false
+ },
+ "y9VVoOaJy0s_120-day volatility": {
+  "cagr": 6.52,
+  "dd": -19.7,
+  "sharpe": 0.73,
+  "b": [
+   11.22,
+   -50.7,
+   0.76
+  ],
+  "pass": false
+ },
+ "y9VVoOaJy0s_TLT instead of IEF": {
+  "cagr": 6.98,
+  "dd": -32.7,
+  "sharpe": 0.63,
+  "b": [
+   11.22,
+   -50.7,
+   0.76
+  ],
+  "pass": false
+ },
+ "y9VVoOaJy0s_half_2007": {
+  "cagr": 5.61,
+  "dd": -19.5,
+  "sharpe": 0.62,
+  "b": [
+   7.87,
+   -50.7,
+   0.56
+  ],
+  "pass": false
+ },
+ "y9VVoOaJy0s_half_2017": {
+  "cagr": 7.33,
+  "dd": -19.2,
+  "sharpe": 0.81,
+  "b": [
+   14.15,
+   -33.72,
+   0.93
+  ],
+  "pass": false
+ },
+ "corr_rp": 0.52
+}

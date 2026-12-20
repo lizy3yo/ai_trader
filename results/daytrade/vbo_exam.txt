@@ -1,0 +1,6 @@
+US100 k0.5: build n 1146 avg +0.088R t +2.6 months+ 64% 1.00/day | check n 371 avg +0.090R t +1.6 months+ 62% 1.00/day | exam n 363 avg +0.144R t +2.4 months+ 61% 1.00/day -> exam PASSES (watch item)
+US100 k0.5 stop@open: build n 1146 avg +0.079R t +2.6 months+ 61% 1.00/day | check n 371 avg +0.106R t +2.1 months+ 58% 1.00/day | exam n 363 avg +0.118R t +2.2 months+ 61% 1.00/day -> exam PASSES (watch item)
+US100 k0.75: build n 761 avg +0.085R t +2.1 months+ 64% 1.00/day | check n 249 avg +0.117R t +1.7 months+ 62% 1.00/day | exam n 246 avg +0.091R t +1.3 months+ 52% 1.00/day -> exam fails
+US100 k0.75 stop@open: build n 761 avg +0.090R t +2.4 months+ 62% 1.00/day | check n 249 avg +0.142R t +2.3 months+ 71% 1.00/day | exam n 246 avg +0.085R t +1.3 months+ 52% 1.00/day -> exam fails
+POOL 4 indices k0.5 stop@open: build n 4550 avg +0.064R t +3.0 months+ 67% 3.11/day | check n 1519 avg +0.027R t +0.8 months+ 50% 3.04/day | exam n 1479 avg +0.074R t +2.0 months+ 70% 3.17/day -> exam PASSES (watch item)
+   exam per index: exam_US100Cash +0.118R, exam_US500Cash +0.116R, exam_US30Cash +0.001R, exam_GER40Cash +0.064R

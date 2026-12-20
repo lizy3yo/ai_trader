@@ -1,0 +1,18 @@
+GOLD 5m: 252 keys, 1,164,945 trades
+GOLD 15m: 252 keys, 749,331 trades
+BTCUSD 5m: 252 keys, 1,453,529 trades
+BTCUSD 15m: 252 keys, 875,914 trades
+C:\00-SideProject\AI_Trading\tools\scalp_search.py:218: RuntimeWarning: invalid value encountered in divide
+  z = (c5 - ma) / sd
+C:\00-SideProject\AI_Trading\tools\scalp_search3.py:47: RuntimeWarning: divide by zero encountered in divide
+  ratio = M["sp_bar"][idx] / M["atr5"][idx]
+ETHUSD 5m: 252 keys, 1,466,747 trades
+ETHUSD 15m: 252 keys, 891,224 trades
+US500Cash 5m: 252 keys, 1,155,825 trades
+US500Cash 15m: 252 keys, 753,897 trades
+US100Cash 5m: 252 keys, 1,169,398 trades
+US100Cash 15m: 252 keys, 756,643 trades
+US30Cash 5m: 252 keys, 1,170,108 trades
+US30Cash 15m: 252 keys, 755,962 trades
+GER40Cash 5m: 252 keys, 1,143,094 trades
+GER40Cash 15m: 252 keys, 738,699 trades

@@ -1,0 +1,26 @@
+ROUND 10 - risk overlays on gold trend + BTC / ETH Keltner (3-bot portfolio, $33 base risk)
+Run 2026-11-30 04:49
+
+BASE     2017-22: $  96.5/month  Sharpe 1.52  worst drop $  -393
+BASE     2023-24: $ 101.8/month  Sharpe 1.66  worst drop $  -347
+BASE     2025-26: $  45.1/month  Sharpe 0.74  worst drop $  -547
+
+O1_vol_target     2017-22: $ 125.4/month  Sharpe 1.38  worst drop $  -464  at the base's drop $ 106.2/month -> not better
+O1_vol_target     2023-24: $ 147.1/month  Sharpe 1.45  worst drop $  -483  at the base's drop $ 105.5/month -> not better
+O1_vol_target     2025-26: not shown (failed earlier periods)
+O1_vol_target     verdict: FAIL  (avg size 1.10x)
+
+O2_equity_curve   2017-22: $  89.2/month  Sharpe 1.43  worst drop $  -364  at the base's drop $  96.4/month -> not better
+O2_equity_curve   2023-24: $  53.3/month  Sharpe 1.24  worst drop $  -419  at the base's drop $  44.1/month -> not better
+O2_equity_curve   2025-26: not shown (failed earlier periods)
+O2_equity_curve   verdict: FAIL  (avg size 0.81x)
+
+O3_inverse_vol    2017-22: $  88.7/month  Sharpe 1.42  worst drop $  -489  at the base's drop $  71.2/month -> not better
+O3_inverse_vol    2023-24: $ 106.2/month  Sharpe 1.66  worst drop $  -301  at the base's drop $ 122.4/month -> not better
+O3_inverse_vol    2025-26: not shown (failed earlier periods)
+O3_inverse_vol    verdict: FAIL  (avg size 0.98x)
+
+O4_drawdown_brake 2017-22: $  92.6/month  Sharpe 1.49  worst drop $  -296  at the base's drop $ 122.9/month -> not better
+O4_drawdown_brake 2023-24: $  75.9/month  Sharpe 1.73  worst drop $  -283  at the base's drop $  92.8/month -> not better
+O4_drawdown_brake 2025-26: not shown (failed earlier periods)
+O4_drawdown_brake verdict: FAIL  (avg size 0.86x)

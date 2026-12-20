@@ -1,0 +1,4 @@
+C:\00-SideProject\AI_Trading\tools\yt_batch7_test.py:131: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
+  regime = (uc > uc.rolling(300).mean()).reindex(idx).ffill().fillna(False)
+C:\00-SideProject\AI_Trading\tools\yt_batch7_test.py:168: FutureWarning: The default fill_method='pad' in DataFrame.pct_change is deprecated and will be removed in a future version. Either fill in any non-leading NA values prior to calling pct_change or specify 'fill_method=None' to not fill NA values.
+  R = C.pct_change().fillna(0.0)

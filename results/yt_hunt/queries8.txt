@@ -1,0 +1,94 @@
+# Search round 8 (2026-11-27): single instruments not yet searched, more indicators, small-account / prop phrasing,
+# portfolio add-ons, crypto DCA timing, academic anomalies.
+copper trading strategy backtest
+platinum trading strategy
+cocoa trading strategy
+coffee futures trading strategy
+wheat futures strategy backtest
+uranium stocks strategy
+EURJPY strategy backtest
+AUDJPY trading strategy backtest
+EURGBP trading strategy backtest
+NZDJPY strategy
+USDCAD oil correlation strategy
+AUDUSD gold correlation strategy
+Swiss franc safe haven strategy
+Hang Seng trading strategy backtest
+Russell 2000 trading strategy backtest
+ethereum trading strategy backtest
+solana trading strategy backtest
+XRP trading strategy backtest
+position trading strategy backtest
+set and forget strategy backtest
+best strategy for small account backtest
+100 dollar account strategy tested
+prop firm passing strategy backtest
+funded account strategy tested
+low drawdown trading strategy backtest
+high win rate strategy backtest 2026
+most profitable trading strategy 2026 backtest
+simple trading strategy backtest 2026
+swing trading strategy for beginners backtest
+weekly trading strategy forex results
+monthly trading strategy results
+rate of change indicator strategy
+percentage price oscillator strategy
+balance of power indicator strategy
+Elder ray bull bear power strategy
+true strength index strategy backtest
+R squared indicator strategy
+TEMA strategy backtest
+coral trend indicator strategy
+historical volatility breakout strategy
+volatility ratio strategy
+ATR bands strategy backtest
+pivot reversal strategy backtest
+ergodic oscillator strategy
+international diversification backtest
+emerging markets timing strategy
+REIT allocation backtest
+commodities in portfolio backtest
+managed futures ETF portfolio backtest
+DBMF KMLM portfolio
+tail risk hedge portfolio backtest
+cash buffer investing strategy
+bitcoin DCA best day of week
+bitcoin weekly vs monthly DCA
+bitcoin 50 200 moving average strategy
+crypto RSI daily strategy backtest
+time series momentum crypto backtest
+volatility managed portfolio backtest
+betting against beta strategy
+short term reversal strategy stocks
+weekly reversal strategy backtest
+industry momentum strategy backtest
+skewness trading strategy
+idiosyncratic volatility strategy
+dividend ETF vs S&P 500 backtest
+equal weight sector ETF rotation backtest
+S&P 500 above 200 day moving average percentage strategy
+NYSE TICK strategy
+TRIN arms index strategy
+VIX term structure contango strategy
+VVIX strategy
+SKEW index strategy
+high low index strategy
+bullish percent index strategy
+put write index strategy
+dollar smile strategy
+real yields gold strategy
+inflation breakeven strategy
+oil price stock market timing
+gold to S&P ratio strategy
+silver to gold ratio switch strategy
+bitcoin to gold ratio strategy
+ETH to BTC rotation strategy
+crypto weekend gap strategy
+futures overnight session strategy
+globex high low strategy
+initial balance breakout strategy
+first hour high low strategy backtest
+midday reversal strategy
+closing range strategy backtest
+NR4 strategy backtest
+two day pullback strategy

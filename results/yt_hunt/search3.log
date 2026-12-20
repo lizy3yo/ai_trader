@@ -1,0 +1,31 @@
+  seasonality trading strategy backtest: registry 11292
+  turn of the month strategy backtest: registry 11304
+  overnight edge strategy backtest: registry 11310
+  gap fill strategy backtest: registry 11333
+  pairs trading strategy backtest: registry 11359
+  VIX trading strategy backtest: registry 11384
+  volatility targeting backtest: registry 11407
+  carry trade strategy backtest: registry 11429
+  dual momentum backtest: registry 11429
+  risk parity portfolio backtest: registry 11451
+  trend following managed futures backtest: registry 11463
+  time series momentum backtest: registry 11467
+  end of month strategy backtest: registry 11478
+  day of week effect backtest: registry 11498
+  NR7 narrow range strategy backtest: registry 11525
+  TTM squeeze backtest: registry 11550
+  mean reversion strategy backtest results: registry 11551
+  leveraged ETF strategy backtest: registry 11551
+  golden butterfly portfolio backtest: registry 11553
+  permanent portfolio backtest: registry 11561
+  buy the dip strategy backtest: registry 11564
+  FOMC day strategy backtest: registry 11566
+  options expiration week strategy backtest: registry 11591
+  pre holiday effect backtest: registry 11608
+  low volatility anomaly backtest: registry 11635
+  crypto weekend effect backtest: registry 11663
+  bitcoin halving strategy backtest: registry 11690
+  gold silver ratio strategy backtest: registry 11712
+  yield curve strategy backtest: registry 11737
+  moving average crossover monthly backtest: registry 11750
+search done: 458 new videos, registry 11750

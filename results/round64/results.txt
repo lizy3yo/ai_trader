@@ -1,0 +1,13 @@
+Round 64: crypto second leg spread over 4 bar sizes (plan: results/ROUND64_PLAN.md). Today's XM costs; single versions at $33 a trade, ENSEMBLE at $8.25 a trade in each of the 4.
+
+[today]
+   BUILD: ENSEMBLE $+82/mo drop $-141 monthly Sharpe 0.54 | 30m $+108/mo drop $-393 Sharpe 0.46 (ENSEMBLE at that drop $+229) | 1h $+85/mo drop $-445 Sharpe 0.49 (ENSEMBLE at that drop $+260) | 2h $+71/mo drop $-183 Sharpe 0.39 (ENSEMBLE at that drop $+107) | 4h $+64/mo drop $-123 Sharpe 0.37 (ENSEMBLE at that drop $+72) -> ok
+   CHECK: ENSEMBLE $+55/mo drop $-293 monthly Sharpe 0.39 | 30m $+53/mo drop $-533 Sharpe 0.32 (ENSEMBLE at that drop $+99) | 1h $+45/mo drop $-337 Sharpe 0.31 (ENSEMBLE at that drop $+63) | 2h $+63/mo drop $-252 Sharpe 0.34 (ENSEMBLE at that drop $+47) | 4h $+58/mo drop $-134 Sharpe 0.40 (ENSEMBLE at that drop $+25) -> no
+   EXAM: ENSEMBLE $+36/mo drop $-469 monthly Sharpe 0.20 | 30m $+61/mo drop $-871 Sharpe 0.22 (ENSEMBLE at that drop $+67) | 1h $+40/mo drop $-540 Sharpe 0.16 (ENSEMBLE at that drop $+41) | 2h $+29/mo drop $-416 Sharpe 0.18 (ENSEMBLE at that drop $+32) | 4h $+14/mo drop $-264 Sharpe 0.16 (ENSEMBLE at that drop $+20) -> no
+
+[today_x1.5]
+   BUILD: ENSEMBLE $+78/mo drop $-192 monthly Sharpe 0.51 | 30m $+98/mo drop $-364 Sharpe 0.42 (ENSEMBLE at that drop $+148) | 1h $+82/mo drop $-516 Sharpe 0.46 (ENSEMBLE at that drop $+209) | 2h $+69/mo drop $-186 Sharpe 0.39 (ENSEMBLE at that drop $+75) | 4h $+63/mo drop $-125 Sharpe 0.37 (ENSEMBLE at that drop $+51) -> ok
+   CHECK: ENSEMBLE $+48/mo drop $-283 monthly Sharpe 0.35 | 30m $+35/mo drop $-558 Sharpe 0.21 (ENSEMBLE at that drop $+95) | 1h $+37/mo drop $-292 Sharpe 0.27 (ENSEMBLE at that drop $+50) | 2h $+63/mo drop $-240 Sharpe 0.34 (ENSEMBLE at that drop $+41) | 4h $+58/mo drop $-134 Sharpe 0.40 (ENSEMBLE at that drop $+23) -> no
+   EXAM: ENSEMBLE $+34/mo drop $-440 monthly Sharpe 0.19 | 30m $+56/mo drop $-710 Sharpe 0.19 (ENSEMBLE at that drop $+55) | 1h $+41/mo drop $-559 Sharpe 0.17 (ENSEMBLE at that drop $+44) | 2h $+27/mo drop $-472 Sharpe 0.17 (ENSEMBLE at that drop $+37) | 4h $+14/mo drop $-234 Sharpe 0.16 (ENSEMBLE at that drop $+18) -> no
+
+Gate (2023-24 and 2025-26, today + 1.5x spread): fail

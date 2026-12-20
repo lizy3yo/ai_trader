@@ -1,0 +1,227 @@
+# My 90% Win Rate Scalping Strategy (Backtested Results)
+# channel: Chad Trades (https://www.youtube.com/channel/UCbt25w_cMLEoDSn2qEhqO6w)
+# url: https://www.youtube.com/watch?v=VNQbHIa5KE8
+# uploaded: 20250702 | views: 15062 | duration 17.1 min | model small.en
+
+[00:00] Hey guys, Chad Trades here. In this video, I want to show you my 90% win rate scalping
+[00:03] strategy with real backtest results. A lot of these trades I took myself over the past
+[00:08] few months or so. Now before we get into this, I want to let you know that this does not
+[00:12] set up every single day, which is why it has such a high win rate, but you will see the
+[00:17] setup a few times a week, right? Maybe two times a week, maybe once per week. So I
+[00:22] personally like to have a few different setups. I do trades, but when I see this
+[00:26] particular setup that I'm going to be showing you in this video, I always take
+[00:30] it with a lot of confidence going into the trade because of how well this
+[00:35] specific strategy works. Let's dive straight into it. Alright, so I call this
+[00:38] setup the opening range failed breakout. Okay, so what it does is it trades the
+[00:43] 15 minute opening range, but it's not the normal opening range that you probably
+[00:47] hear about where you're trading the breakout. This is trading the failed
+[00:50] breakout. Okay, so you're basically doing the opposite of what most people are
+[00:54] doing. You hear it all the time, the orb, right? That stands for opening range
+[00:58] breakout. What we're doing is we're doing the opposite. We're trading the
+[01:02] failed breakout. Okay, so we're looking for the breakout to fail and then trading
+[01:06] it back down to the other side of the opening range. Okay, so the first thing
+[01:10] you need to do is you need to mark out the 15 minute opening range. So that's
+[01:13] looking at the first 15 minutes of the New York session, looking at the high
+[01:17] and the low of those first 15 minutes and marking those areas with horizontal
+[01:23] lines. The next thing you're doing is you're gonna wait for one side to act
+[01:26] like it's going to fake out or actually this should say breakout. Okay, so you're
+[01:32] looking for one side to act like it's gonna break out, but then you're gonna
+[01:36] wait for it to flip directions, then you're gonna wait for confirmation,
+[01:40] then you're gonna enter the trade and trade it to the other side of the
+[01:44] opening range. Okay, so this is the criteria that I personally follow for
+[01:47] this. Alright, so let's break down how this actually work and show you some
+[01:51] examples just day by day. I'm not gonna cherry pick days or anything like that.
+[01:55] What I'm gonna do is I'm gonna go over to NQ. This is what I like to trade.
+[01:58] Obviously you can trade this on ES as well. If you look at these green and
+[02:03] red lines, this is the first 15 minutes of price action. There's lots of
+[02:06] indicators I can do this for you. I do have my own indicator that plots this
+[02:10] out for me so you can see pretty much every day it'll mark the high and low
+[02:15] of the first 15 minutes of the New York Open. Okay, so we're just gonna go
+[02:20] day by day and we're gonna see some examples here. So first thing we're doing
+[02:23] is we're looking at the highs and lows of the first 15 minutes. So you can see
+[02:26] this is the low at 733 my time and the high was right here at 742 and then
+[02:33] 745 was right here. So the first 15 minutes again just marking the lows and
+[02:37] the highs. That is the first step to the setup. Now I do want to add in on
+[02:43] here that you should only trade this specific setup with the 15 minute trend.
+[02:48] Okay, so what I like to do is pull up another chart for example and all you're
+[02:55] gonna do is pull up a 15 minute time frame. What I like to do is pull up
+[03:00] these EMA bundles. So if you just type in EMA on a 15 minute time frame, add
+[03:06] this one. It's a 20, 50, 100, and 200. So basically these EMAs on the 15 minute
+[03:12] time frame will show you kind of the flow of the market. You can kind of
+[03:16] think of it as like a river. So obviously trading with the flow of the
+[03:19] river, the flow of the market is going to just be a lot more high probability. So
+[03:23] you can see before the market opens we can see that all these EMAs are pointing
+[03:28] up. The market is flowing up. Okay, so in this case I would only want to look
+[03:33] for failed breakouts to the downside and I could trade it long once it
+[03:38] flips directions. Okay, so for example if we go into today we can't count this
+[03:44] as the attempted breakout because we're still within the first 15 minutes. Okay, so
+[03:49] we have to wait till 7 45 or 9 45 Eastern time which is right here. As you
+[03:54] can see we acted like we're gonna break out long but then we didn't and we went
+[03:58] down. But again I do not want to trade short because the flow of the market is
+[04:02] pointing up. So in this case scenario but this would be an example. Like we
+[04:05] look like we're breaking out on the high side. We wait for confirmation and
+[04:10] we trade it back down to the other side. Okay, so that's kind of how this would
+[04:14] look like. So now a few minutes later like 15 minutes later we almost acted
+[04:20] like we're faking out to the downside and then we ended up you know pushing
+[04:24] back up. Now me personally I do have a rule where I have to see it at least you
+[04:30] know come very close to the line and it can even come out you know a little
+[04:35] bit below the line too. So sometimes it'll look like this and then it'll
+[04:39] flip right and then I would get long somewhere right here and I put my stop
+[04:43] below the lows and trade it to this next side of the orb. So today I personally
+[04:49] did not trade this because we didn't get close enough to that bottom line. But
+[04:55] for example if you look at ES right let me just go to ES S&P 500 okay and we
+[05:01] can see that it did this on ES pretty much perfectly. Okay we have the high
+[05:07] and the low of the first 15 minutes and we acted like we're breaking down. Now
+[05:13] the next step is once we act like we're breaking down we flip directions and just
+[05:18] so you guys know I'm on Hykenosha candles that's why I like to use
+[05:20] especially on one minute time frames. Once we act like we're gonna break out
+[05:24] in this case to the downside we're waiting for it to flip directions and
+[05:28] then I want to wait for confirmation. So what I personally like to use for
+[05:32] confirmation is I add this indicator called Williams vix fix so if you just
+[05:38] type in William vix fix bottoms and tops add that in I use default settings you
+[05:43] can see I'll show up right here. What we're waiting for if I zoom in here
+[05:48] these green bars here basically represent momentum and volatility. Okay now once
+[05:54] volatility dies down you'll see the bars go from green to gray right now
+[06:00] when we get a gray bar it'll print a pink candle on your chart. Now what I'm
+[06:06] waiting for is I'm waiting for price action to close above this pink candle to
+[06:11] me that's confirmation. Okay that's confirmation to enter the trade once we
+[06:16] close above that pink candle. You can see we never close above it on this
+[06:21] candle here so there's no confirmation yet. Okay so as you can see what happened
+[06:27] we come back down again we get another green bar another volatility spike these
+[06:32] people get stop hunted right from this move and then what happens volatility
+[06:37] immediately drops which signifies that sellers are getting exhausted and they're
+[06:43] running out of momentum. Okay because you can see the momentum is literally
+[06:48] dying on these gray bars. This gray bar printed a green candle now we're
+[06:53] waiting for price action to close above this pink candle which it looks like it
+[06:58] did around right in this area. Right and this is confirmation this is where we'd
+[07:03] want to go long. Okay again I'm not going short even though this trade
+[07:07] would have worked because the momentum of the market is flowing up. Okay so I
+[07:11] only like to trade this with the 15-minute trend. Okay so in this case
+[07:15] scenario this is what this trade would look like. Once we get the
+[07:18] confirmation we can go long looks like it was probably around right here where
+[07:23] we closed above that pink candle or maybe even right here put our stop on
+[07:28] that low and then we trade it up to the other side of the orb. This wasn't the
+[07:34] best risk reward but still gave us a positive 1.2 risk reward on this trade.
+[07:39] Okay you can see the market started flowing up the rest of the day. Now I
+[07:43] typically will just trade it to the other side I don't hold it later on
+[07:47] because I have other setups where I can trade you know pullbacks once we're
+[07:52] above the orb. So I do have multiple setups I trade with the opening range
+[07:55] the field breakout I trade it from one side to another. Okay that's kind of how
+[08:00] I do this. Right so that was today on ES. Now let's go back to NQ and again
+[08:05] NQ just didn't get close enough so that's why I didn't take it on NQ. Now
+[08:10] if we go back here to yesterday again we're not going to cherry pick days
+[08:14] I'm just going day by day. As you can see what happens here we have the 15-minute
+[08:20] opening range. We can see the trend isn't super clear but as long as we hold
+[08:24] above like this 850 area then longs do look more favorable. So you can see this
+[08:30] 850 area is right here. I personally like you know when the EMAs are kind
+[08:35] of in this area because this is where I want price action to come to so I can
+[08:41] trade it long. So in this case I'd probably ignore this day. I would take one
+[08:45] of my other setups where we can trade pullbacks once we get above the orb for
+[08:49] example or retest of the orb which we never got this day but that would be an
+[08:54] example. So again these do not set up every day. Okay that's the only downside
+[09:00] of the setup but when it does set up I can trade it with full confidence knowing
+[09:04] it has really good results. Right this day as you can see the high and low
+[09:08] we're here and if we go back to the previous day we'd be more interested in
+[09:13] longs this day. In this case only a short setup popped up as you can see we
+[09:18] never got confirmation to go long so we skipped that day no trades that day. This
+[09:24] is a whole day so I don't trade holidays this is Juneteenth last week and we go
+[09:29] back to the next day as you can see there's no trades once again. Right as
+[09:34] you can see we never came down to that bottom range so keep going to this day
+[09:41] right this is last Tuesday June 17th let's go look at it on a 15 minute time
+[09:47] frame. As you can see the overall direction is up as long as we're holding
+[09:52] above this last yellow line which is a 200 moving average. I want to focus on
+[09:57] longs right the market is flowing to the upside until we break this yellow
+[10:03] line. Okay so now that we know we want to focus on longs we want to wait for the
+[10:08] sell side right the bottom of the orb to act like it's gonna break out and
+[10:12] flip direction and wait for that confirmation. Okay that's really the
+[10:16] only step so in this case again we know we're looking for longs right let's
+[10:21] delete this and now we're just waiting on this setup. What happens here we got
+[10:27] the high and we got the low as you can see we come down to the bottom of
+[10:32] the range we act like we're gonna break out momentum volatility is picking up
+[10:37] what happens sellers get exhausted they start to quit momentum volatility dies
+[10:43] down we get this pink candle now we're waiting for price action to close right
+[10:48] above this pink candle right here okay you can see it did that right on this
+[10:54] candle and now we're trading it to the other side so our trade will look
+[10:58] something like this we get in at the top of this candle put our stop right on the
+[11:03] lows and we trade it to the other side this gave us a direct one-to-one risk
+[11:09] reward okay so kind of just depends how volatile we are sometimes we'll be able
+[11:15] to enter you know more towards the bottom of the orb where my red circle
+[11:20] is and we'll get like a three risk reward or two risk reward in this case
+[11:25] we close near the midline so we only got that one-to-one which is still fine
+[11:29] let's go back to another day we'll give you a few more examples just so you can
+[11:33] really see how this works okay as you can see this day there was no trade
+[11:38] examples to focus on long and we never faked out the downside all right so
+[11:44] we'll go back to the next day again this only sets up one to two times per
+[11:48] week here should be a good example Friday pretty sure I took this trade
+[11:53] okay so let's see it looks like the trend is flowing up right market
+[11:57] structures up in the pre-market we want to focus on longs today we acted like we
+[12:03] were going to break down right break out to the downside and what happens here
+[12:08] is we start getting our setup okay so you can see we want to wait till we get
+[12:12] to the red line we got to the red line around right here and momentum started
+[12:18] dying down it just barely died down you can see from this gray candle if I
+[12:21] make this a little bit bigger right we got our pink candle right here now again
+[12:25] we're waiting for price to close above this pink candle this candle never
+[12:32] closed above it okay you can see we want to close above the top of the candle
+[12:37] not the body the top of the candle this candle never closed above it now
+[12:41] we continue waiting we want to wait for proper confirmation as you can see we
+[12:45] get another pink candle here never closed above it we come down again we
+[12:50] stop hunt these people what happens more volatility comes in it starts to die
+[12:54] down sellers get exhausted which means the market will naturally flow back up
+[13:00] and as you can see well this is technically a pink candle you just can't
+[13:05] see it because the body's so small but you mainly just want to look from where
+[13:09] the bars turn from green to gray which it did right here we're waiting for
+[13:13] price to close above okay this is a proper close above right here and now
+[13:18] we can simply on this trade we're gonna have a way better risk reward like I was
+[13:23] kind of saying before it just depends where we enter right if we enter right
+[13:27] here the top of the scandal we put our stop on the lows right and we can take
+[13:33] it all the way to the top of the opening range look at this is a three RR
+[13:39] okay super clean nice trade here so that means your winner is gonna be three
+[13:45] times bigger than your loser here and guys one last thing I want to share with
+[13:49] you is like I said before I have an indicator that automatically prints out
+[13:54] the high and low of the first 15 minutes of price action now not only
+[13:58] does it do that but I was able to code it so also reads all these
+[14:02] confirmations all these rules automatically for you and it'll print a
+[14:07] buy or sell signal so for example if we go back to that trade that just
+[14:10] showed you this three R risk reward trade right you can manually look at it
+[14:16] and manually look at all the rules or like I said I basically just put all this
+[14:20] into an indicator so it makes it a lot easier so as you can see if I just pull
+[14:24] up my indicator it's called the failed breakout you can see it's created by me
+[14:28] right I'm gonna add this to my chart and check this out right we get a
+[14:33] beautiful buy signal exactly where we would have entered if we did this
+[14:37] manually right it prints out a beautiful buy signal and it tells you where to get
+[14:41] long and like I said it basically just does all this for you so if you guys want
+[14:46] to get access to this indicator all you have to do is go over to my website
+[14:49] otsignals.com like I said you'll be able to just add this indicator to your
+[14:53] chart and you'll be able to have it right here we call it the OTS failed
+[14:56] breakout and if you join OTS you'll also get two other indicators included
+[15:00] with the failed breakout as well that trade the opening range retest and the
+[15:05] pullbacks above the opening range so we have three indicators total that you can
+[15:10] get access to the failed breakout is one of them it's my favorite indicator
+[15:14] that I've ever created like I said the results are very good it tells you
+[15:17] exactly where to get into your trade then obviously you can set your target
+[15:22] and your stop-loss just manually based on where the last low was and where
+[15:27] that opening range highest shout out to Chad to say thank you for coming up
+[15:31] with the OTS signals indicator it's been great I've used it all week took
+[15:36] four trades won all four trades so if you're struggling or having trouble with
+[15:40] trading this is a thing you should definitely look at Chad Chad's trades
+[15:45] his indicator has done really really well not saying it's perfect but it has
+[15:49] a very high win rate just today for example there was a flip around here
+[15:53] his indicators gave me a hit twice and so I took that trade and it took a
+[15:57] little while but it panned out and today was a plus five hundred dollar day so
+[16:01] highly recommend they couldn't recommend it more what I really love though
+[16:04] is that the signals keep me out of trouble I don't over trade I don't chase
+[16:07] and just wait for the setup follow the plan and just trust the process Chad's
+[16:12] extremely disciplined and it rubs off on all of us in the discord and that's
+[16:15] why I stick with the OTS it works it's structured and it's helping me level
+[16:19] up big time always guys if you want to learn more about the indicator get
+[16:23] access to these buy and sell signals on your chart all you to do is
+[16:26] go over to OT signals calm it makes it a lot easier especially psychologically
+[16:30] kind of gives you more confidence that you know the trade is in place so a lot
+[16:35] of people have been getting good results with them enjoying them it helps with
+[16:38] their psychology they don't feel like they have to FOMO into trades because
+[16:42] they're simply just waiting for the buy and sell signals to appear again
+[16:45] I just showed you how to do it manually without using the indicator that I
+[16:50] created but if you want to make it easier for yourself and your psychology
+[16:53] that's why I created these buying sell signals for like I said just go over to
+[16:57] OT signals calm if you have any questions let me know in the comments
+[17:01] below and I'll see you guys in my next video with another day trading lesson

@@ -1,0 +1,344 @@
+{
+ "3oNAwWjmuuo_crypto_200": {
+  "trades": 74,
+  "avgR": 3.032,
+  "t": 1.52,
+  "win": 23.0,
+  "mkts": "2/2",
+  "best_session": "NY pm 12-17 (+5.745)",
+  "pass": false
+ },
+ "3oNAwWjmuuo_200": {
+  "trades": 1271,
+  "avgR": 0.142,
+  "t": 1.12,
+  "win": 17.0,
+  "mkts": "5/11",
+  "best_session": "Asia 19-03 (+0.778)",
+  "pass": false
+ },
+ "3oNAwWjmuuo_crypto_50": {
+  "trades": 209,
+  "avgR": 0.409,
+  "t": 2.21,
+  "win": 22.5,
+  "mkts": "2/2",
+  "best_session": "Asia 19-03 (+1.156)",
+  "pass": false
+ },
+ "3oNAwWjmuuo_50": {
+  "trades": 2374,
+  "avgR": 0.006,
+  "t": 0.25,
+  "win": 25.8,
+  "mkts": "4/11",
+  "best_session": "NY pm 12-17 (+0.137)",
+  "pass": false
+ },
+ "jI7A8xF14Wg_gold_a": {
+  "trades": 1690,
+  "avgR": -0.203,
+  "t": -7.15,
+  "win": 32.0,
+  "mkts": "0/1",
+  "best_session": "London 03-08 (-0.151)",
+  "pass": false
+ },
+ "jI7A8xF14Wg_m1_a": {
+  "trades": 21345,
+  "avgR": -0.689,
+  "t": -120.14,
+  "win": 12.6,
+  "mkts": "0/11",
+  "best_session": "Overlap 08-12 (-0.600)",
+  "pass": false
+ },
+ "jI7A8xF14Wg_m5_a": {
+  "trades": 19517,
+  "avgR": -0.438,
+  "t": -57.55,
+  "win": 22.9,
+  "mkts": "0/11",
+  "best_session": "Overlap 08-12 (-0.289)",
+  "pass": false
+ },
+ "jI7A8xF14Wg_gold_b": {
+  "trades": 1080,
+  "avgR": -0.207,
+  "t": -5.83,
+  "win": 31.9,
+  "mkts": "0/1",
+  "best_session": "London 03-08 (-0.144)",
+  "pass": false
+ },
+ "jI7A8xF14Wg_m1_b": {
+  "trades": 13638,
+  "avgR": -0.68,
+  "t": -93.15,
+  "win": 13.0,
+  "mkts": "0/11",
+  "best_session": "Overlap 08-12 (-0.600)",
+  "pass": false
+ },
+ "jI7A8xF14Wg_m5_b": {
+  "trades": 12767,
+  "avgR": -0.384,
+  "t": -39.13,
+  "win": 25.2,
+  "mkts": "0/11",
+  "best_session": "Asia 19-03 (+1.500)",
+  "pass": false
+ },
+ "jI7A8xF14Wg_gold_c": {
+  "trades": 1194,
+  "avgR": -0.196,
+  "t": -6.21,
+  "win": 27.2,
+  "mkts": "0/1",
+  "best_session": "London 03-08 (-0.141)",
+  "pass": false
+ },
+ "jI7A8xF14Wg_m1_c": {
+  "trades": 14554,
+  "avgR": -0.669,
+  "t": -99.28,
+  "win": 11.2,
+  "mkts": "0/11",
+  "best_session": "Overlap 08-12 (-0.590)",
+  "pass": false
+ },
+ "jI7A8xF14Wg_m5_c": {
+  "trades": 13859,
+  "avgR": -0.383,
+  "t": -43.58,
+  "win": 21.6,
+  "mkts": "0/11",
+  "best_session": "Asia 19-03 (+1.500)",
+  "pass": false
+ },
+ "jSv-rx8qEv0_eur": {
+  "trades": 150,
+  "avgR": -0.923,
+  "t": -1.86,
+  "win": 56.7,
+  "mkts": "0/1",
+  "best_session": "",
+  "pass": false
+ },
+ "jSv-rx8qEv0": {
+  "trades": 1571,
+  "avgR": -0.494,
+  "t": -3.17,
+  "win": 60.1,
+  "mkts": "4/11",
+  "best_session": "",
+  "pass": false
+ },
+ "jSv-rx8qEv0_2atr": {
+  "trades": 3665,
+  "avgR": -0.158,
+  "t": -7.4,
+  "win": 34.6,
+  "mkts": "1/11",
+  "best_session": "",
+  "pass": false
+ },
+ "FHbJi8Qg-js_us500_1": {
+  "trades": 1311,
+  "avgR": -0.032,
+  "t": -0.59,
+  "win": 21.3,
+  "mkts": "0/1",
+  "best_session": "London 03-08 (+0.223)",
+  "pass": false
+ },
+ "FHbJi8Qg-js_us100_1": {
+  "trades": 1309,
+  "avgR": -0.057,
+  "t": -1.04,
+  "win": 20.2,
+  "mkts": "0/1",
+  "best_session": "Rollover 17-19 (+0.332)",
+  "pass": false
+ },
+ "FHbJi8Qg-js_1": {
+  "trades": 20004,
+  "avgR": -0.25,
+  "t": -20.43,
+  "win": 17.3,
+  "mkts": "0/11",
+  "best_session": "Rollover 17-19 (-0.087)",
+  "pass": false
+ },
+ "FHbJi8Qg-js_us500_2": {
+  "trades": 933,
+  "avgR": -0.062,
+  "t": -1.39,
+  "win": 34.3,
+  "mkts": "0/1",
+  "best_session": "Rollover 17-19 (+0.091)",
+  "pass": false
+ },
+ "FHbJi8Qg-js_us100_2": {
+  "trades": 921,
+  "avgR": -0.08,
+  "t": -1.75,
+  "win": 32.8,
+  "mkts": "0/1",
+  "best_session": "London 03-08 (+0.211)",
+  "pass": false
+ },
+ "FHbJi8Qg-js_2": {
+  "trades": 13399,
+  "avgR": -0.151,
+  "t": -13.56,
+  "win": 32.1,
+  "mkts": "0/11",
+  "best_session": "Rollover 17-19 (+0.064)",
+  "pass": false
+ },
+ "FHbJi8Qg-js_ls": {
+  "trades": 26351,
+  "avgR": -0.176,
+  "t": -22.1,
+  "win": 30.8,
+  "mkts": "0/11",
+  "best_session": "Rollover 17-19 (-0.103)",
+  "pass": false
+ },
+ "d69TULTp3FQ_oil_0.15": {
+  "trades": 2175,
+  "avgR": -0.087,
+  "t": -2.67,
+  "win": 27.9,
+  "mkts": "0/1",
+  "best_session": "London 03-08 (+0.007)",
+  "pass": false
+ },
+ "d69TULTp3FQ_oil_0.1": {
+  "trades": 3616,
+  "avgR": -0.152,
+  "t": -6.04,
+  "win": 25.7,
+  "mkts": "0/1",
+  "best_session": "London 03-08 (-0.117)",
+  "pass": false
+ },
+ "d69TULTp3FQ_oil_0.05": {
+  "trades": 7322,
+  "avgR": -0.273,
+  "t": -15.32,
+  "win": 22.8,
+  "mkts": "0/1",
+  "best_session": "Rollover 17-19 (+0.460)",
+  "pass": false
+ },
+ "d69TULTp3FQ_oil_dual": {
+  "trades": 2143,
+  "avgR": -0.155,
+  "t": -5.53,
+  "win": 29.1,
+  "mkts": "0/1",
+  "best_session": "London 03-08 (-0.103)",
+  "pass": false
+ },
+ "d69TULTp3FQ": {
+  "trades": 19048,
+  "avgR": -0.223,
+  "t": -23.51,
+  "win": 24.2,
+  "mkts": "1/11",
+  "best_session": "London 03-08 (-0.193)",
+  "pass": false
+ },
+ "d69TULTp3FQ_dual": {
+  "trades": 19840,
+  "avgR": -0.304,
+  "t": -37.61,
+  "win": 22.9,
+  "mkts": "0/11",
+  "best_session": "Overlap 08-12 (-0.266)",
+  "pass": false
+ },
+ "2kdAJwZOPAI_SPY_63": {
+  "cagr": 6.65,
+  "dd": -28.0,
+  "sharpe": 0.69,
+  "bh_cagr": 7.98,
+  "bh_dd": -55.2,
+  "bh_sharpe": 0.6,
+  "pass": false
+ },
+ "2kdAJwZOPAI_SPY_126": {
+  "cagr": 5.61,
+  "dd": -33.8,
+  "sharpe": 0.52,
+  "bh_cagr": 7.98,
+  "bh_dd": -55.2,
+  "bh_sharpe": 0.6,
+  "pass": false
+ },
+ "2kdAJwZOPAI_SPY_252": {
+  "cagr": 6.31,
+  "dd": -34.4,
+  "sharpe": 0.56,
+  "bh_cagr": 7.98,
+  "bh_dd": -55.2,
+  "bh_sharpe": 0.6,
+  "pass": false
+ },
+ "2kdAJwZOPAI_QQQ_63": {
+  "cagr": 5.75,
+  "dd": -35.1,
+  "sharpe": 0.46,
+  "bh_cagr": 10.75,
+  "bh_dd": -70.4,
+  "bh_sharpe": 0.55,
+  "pass": false
+ },
+ "2kdAJwZOPAI_QQQ_126": {
+  "cagr": 7.98,
+  "dd": -43.6,
+  "sharpe": 0.6,
+  "bh_cagr": 10.75,
+  "bh_dd": -70.4,
+  "bh_sharpe": 0.55,
+  "pass": false
+ },
+ "2kdAJwZOPAI_QQQ_252": {
+  "cagr": 11.77,
+  "dd": -29.6,
+  "sharpe": 0.82,
+  "bh_cagr": 10.75,
+  "bh_dd": -70.4,
+  "bh_sharpe": 0.55,
+  "pass": true
+ },
+ "2kdAJwZOPAI_EFA_63": {
+  "cagr": 5.07,
+  "dd": -29.9,
+  "sharpe": 0.54,
+  "bh_cagr": 6.55,
+  "bh_dd": -61.0,
+  "bh_sharpe": 0.49,
+  "pass": false
+ },
+ "2kdAJwZOPAI_EFA_126": {
+  "cagr": 5.87,
+  "dd": -37.7,
+  "sharpe": 0.56,
+  "bh_cagr": 6.55,
+  "bh_dd": -61.0,
+  "bh_sharpe": 0.49,
+  "pass": true
+ },
+ "2kdAJwZOPAI_EFA_252": {
+  "cagr": 5.01,
+  "dd": -43.2,
+  "sharpe": 0.51,
+  "bh_cagr": 6.55,
+  "bh_dd": -61.0,
+  "bh_sharpe": 0.49,
+  "pass": false
+ }
+}

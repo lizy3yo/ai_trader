@@ -1,0 +1,173 @@
+# The Best Gold Trading Strategy I Have Tested(with Results)
+# channel: Eddy Pips Trading (https://www.youtube.com/channel/UCUPqQ5aNIrY5m8oAdvg5hEw)
+# url: https://www.youtube.com/watch?v=CdkCkHJ_Qfo
+# uploaded: 20260215 | views: 5165 | duration 11.2 min | model base.en beam 1
+
+[00:01] Is this the best gold trading strategy on YouTube?
+[00:04] Do these analytics make you curious of the trading strategy that gave us these results?
+[00:13] Are you ready to learn about one of the simplest and most mechanical trading strategies to
+[00:17] follow?
+[00:18] Let's dive in!
+[00:19] I'll leave a link in the description for several videos worth checking out.
+[00:24] The link to the original video where Rampton FX explains his strategy.
+[00:28] The link to the video where I back tested it to see if it could stand up to prop from rules
+[00:33] and the video where I back tested it 100 times.
+[00:36] But today I'm giving a breakdown of the strategy, how to set up the Fibonacci, and we're going
+[00:41] to go over a few trades from our 100 trade back test to give you an idea of how the trading
+[00:46] strategy actually works.
+[00:47] First, let's head over to FX Replay and pull up the gold chart and we're going to head
+[00:52] over to the daily time frame.
+[00:55] So what we're waiting for on the daily time frame is until the new daily candle opens at
+[01:00] 6pm on gold.
+[01:02] So we're going to go ahead and we're going to forward over to the next daily candle.
+[01:06] And here it is.
+[01:07] Once the new daily candle opens, we're going to grab our Fibonacci tool and we're going
+[01:12] to measure out the previous day.
+[01:14] Now it is important that you do it from the top to the bottom.
+[01:19] Now don't worry about how this Fibonacci tool looks now because we're going to double
+[01:22] click on it and we're going to set it up so that it looks a lot better.
+[01:27] First things first starting from the top, we're going to uncheck this trend line box.
+[01:31] We're going to come down here and click on the extend lines right box and we only need
+[01:36] six Fib levels.
+[01:38] So we are going to uncheck the rest of them.
+[01:41] So we need the zero and the one and we're just going to keep these six levels here and we're
+[01:45] going to uncheck the rest of the boxes.
+[01:47] It doesn't matter exactly which six levels that you have right now until we put the
+[01:52] values of those levels in.
+[01:55] So then what we're going to do is we're going to put our value for the Fib settings.
+[01:59] We have our zero.
+[02:01] We need a point one.
+[02:04] We need a minus zero point two five.
+[02:09] We need a point nine and we need a one point two five.
+[02:15] Now the fib should already look a lot better, but we're going to make a couple other changes.
+[02:22] Right here, we are going to go to the bottom and we are going to uncheck background where
+[02:26] it says prices and levels where has the labels we're going to select right so that it moves
+[02:33] over here on the right side.
+[02:34] So it's not in the way of the candles.
+[02:37] The font size that is completely up to you.
+[02:39] I like the smallest.
+[02:41] So I'm going to do 10 and what we're going to do is we're going to adjust these colors here.
+[02:46] So the point nine is the stop level.
+[02:49] The one point two five is going to be the take profit.
+[02:52] So it is going to be green and you can see that our point nine level is red right here,
+[02:57] red and green.
+[02:58] So this is our stop loss.
+[03:00] The gray is our entry.
+[03:03] Now down here for the bottom, we are going to do the same thing.
+[03:07] So the point one is a stop loss.
+[03:09] So I make that red.
+[03:11] The minus point two five is a take profit.
+[03:13] So I make that green and zero is an entry.
+[03:16] So we can leave that gray.
+[03:18] So now after everything, this is how your Fibonacci should look.
+[03:24] You have your levels on the right side.
+[03:26] You have our stop level being red.
+[03:29] We have our entry level being gray and we have our take profit being green and that is for
+[03:34] buys and for the sales, you can see our point one stop loss is red.
+[03:39] Our entry is gray and our take profit is green.
+[03:43] All right.
+[03:44] So now that we're on gold on the daily timeframe, have our Fibonacci tool set up, drew the Fibonacci
+[03:51] from top to bottom.
+[03:54] So from high to low, let's take a look at how we would actually execute a trade.
+[04:02] And guys, this is how simple it is.
+[04:04] We're going to drop down onto a lower timeframe, let's say the 15 minute and we're going to place
+[04:09] two stop limit orders, a buy and a sell.
+[04:14] We're essentially buying if price breaks above the previous day's high and selling if price
+[04:20] breaks below the previous day's low and taking advantage of the volatility once one of these
+[04:25] price levels gets hit, we're going to place a buy stop at the one, take profit at the 1.25,
+[04:35] stop loss at the 0.9, then we're going to place a sell stop at the zero, stop loss at the 0.1,
+[04:45] profit at the negative 0.25.
+[04:50] And that's it.
+[04:51] How easy is that?
+[04:53] Once one of these orders triggers, we immediately cancel the other one.
+[04:57] If neither order has been triggered by 12 PM the next day, we cancel both orders and don't
+[05:03] place any other orders until the next daily candles open, which on gold is 6 PM.
+[05:10] So let's go ahead, candle by candle and see what happens.
+[05:16] All right, looks like we're approaching the low.
+[05:22] And here you can see that we have been triggered for our sell limit or our sell stop.
+[05:27] So the first thing that we would do is go ahead and cancel the buy stop and let's see
+[05:31] how this trade plays out and take profit has been hit.
+[05:35] And this is on June 19th.
+[05:37] All right, so now we're going to remove all of this.
+[05:41] We're going to go back up to the daily timeframe and we are going to wait for the next daily
+[05:46] candle to open.
+[05:47] All right, here we are fresh new daily candles.
+[05:50] So first things first, we're going to take our Fibonacci tool.
+[05:53] We're going to draw it from the high to the low of the previous day's candle.
+[05:59] We're going to drop down onto the 15 minute timeframe.
+[06:02] And again, we are going to place our buy stop and sell stop orders.
+[06:07] This is how easy it is guys.
+[06:10] Buy stop at the one, take profit at the 1.25, stop loss at the 0.9 and our sell stop is going
+[06:18] to be at the zero stop loss at the 0.1, take profit at the minus 0.25 and we're going to
+[06:26] hit place order.
+[06:27] And we're going to go ahead and see how this plays out.
+[06:33] And here you can see we are triggered.
+[06:35] So immediately after one limit is triggered, we are going to immediately cancel the other
+[06:42] one.
+[06:43] We're going to see how this plays out.
+[06:44] And you can see that this one here was a loss and that is completely okay.
+[06:48] The strategy does have a 42% ring rate.
+[06:50] So the losses are normal.
+[06:53] So we're going to delete this.
+[06:54] We're going to go back to the daily timeframe and we're going to go ahead to the next day.
+[06:58] Simple as that.
+[07:00] So here hit go to next day open.
+[07:03] All right.
+[07:04] This is one of the questions that I actually had while back testing this strategy.
+[07:09] So you can see here that Monday the next daily candle opens, but it's already above Friday's
+[07:16] daily candle.
+[07:17] So in this case, like let's go down to the five minute timeframe, for example, and you
+[07:22] can see there's no damn way that any of us would have been triggered in this at 6 p.m.
+[07:28] You can see here this happened at exactly 6 p.m.
+[07:31] We wouldn't have been able to put our buy stop or sell stop in time.
+[07:37] So we're going to go ahead.
+[07:39] We're just going to skip that day.
+[07:41] If that happens, I just go ahead and skip the day.
+[07:43] So we're just going to go ahead and skip the day.
+[07:46] And here we are fresh daily candle again, take our Fibonacci retracement tool from the high
+[07:52] to the low of the previous day candle.
+[07:55] Once the new daily candle opens, dropping down onto the 15 minute timeframe, we are going
+[08:00] to place a buy stop at the one, take profit at the 1.25, stop loss at the 0.9, and yep,
+[08:10] you guessed it, sell stop at the zero, stop loss at the 0.1, take profit at the minus 2.5.
+[08:18] So we're going to head and go ahead and place those orders and we're going to see how price
+[08:25] plays out.
+[08:28] And you can see here that price came in, tagged us in.
+[08:31] Let's go down to the one minute timeframe to see and make sure that it didn't tag us out.
+[08:36] So you can see here, triggered us in, almost hit stop loss, went ahead and hit take profit
+[08:42] there for 2.5R as you can see here.
+[08:47] Let's do one more example.
+[08:48] We're going to go back up to the daily timeframe.
+[08:51] We're going to go ahead and hit next candle open, boom.
+[08:56] Of course, remember to cancel your other order and fresh daily candle Fibonacci retracement
+[09:03] tool from the high to the low of the previous days candle, dropping down to the 15 minute timeframe.
+[09:10] We're going to place a buy stop and a sell stop.
+[09:17] And we're going to see how this plays out.
+[09:24] All right.
+[09:26] And here you can see we're at noon the next day and neither order has been triggered.
+[09:32] So we are going to cancel both of them and we are going to delete this and we are going
+[09:36] to move on to the next day because we do not let the orders trigger if it is after 12 PM
+[09:42] the next day.
+[09:43] So we're going to go back to the daily timeframe.
+[09:45] We're going to go ahead and go to the next day.
+[09:48] And here we are Fibonacci tool from the high to the low, drop down onto the 15 minute timeframe.
+[09:54] And you can see how close we are already to triggering.
+[09:57] So we're going to go ahead and put our buy stop and our sell stop.
+[10:05] Probably no need to put the sell stop because this looks like it's going to trigger the
+[10:08] high but let's see how this plays out.
+[10:12] And here you can see that we were triggered.
+[10:14] So we're going to immediately cancel the other one on the other side and you can see that
+[10:19] that was a loss.
+[10:20] And that is pretty much all there is to this trading strategy guys is completely simple,
+[10:25] completely mechanical.
+[10:26] The results speak for themselves.
+[10:28] Let's go back so I can show you the 100 trade back test that I performed.
+[10:32] And here you can see the equity curve.
+[10:34] Absolutely beautiful.
+[10:35] We did have a point in time in March where we went on a long losing streak, but it's okay
+[10:41] because we recovered it plus more.
+[10:44] You can see that the strategy had a about a 41% win rate and gave us about 22% and this
+[10:50] is only risking a half a percent, which would be 44% if we were risking the normal 1%.
+[10:56] If you have any questions, guys, please, please, please do not be afraid to ask.
+[10:59] And I would also love your suggestions on how I can make these videos a lot more beneficial
+[11:03] to you because that is obviously my goal for us to find a trading strategy that we can
+[11:06] use in real time to pass a prop from challenge and eventually get a payoff.

@@ -1,0 +1,36 @@
+ROUND 24 - US-dollar basket trend and gold/silver ratio trend (plan: results/ROUND24_PLAN.md)
+$ = R x $33. XM fills per leg (ask / bid, spread floor) and XM swaps per leg.
+
+A. US-DOLLAR BASKET (7 majors): 2815 sessions 2016-01-04 .. 2026-11-06
+  A1 Keltner 24 / 2
+    BUILD:  83 trades avg -0.21R monthly t -1.32 $  -7.9/mo Sharpe -0.54 drop $ -855 | long -0.03R short -0.40R -> x
+           $ by year: 2017 -48, 2018 -205, 2019 -362, 2020 +36, 2021 -20, 2022 +33
+    CHECK:  24 trades avg +0.10R monthly t +0.34 $  +3.2/mo Sharpe 0.24 drop $ -175 | long +0.31R short -0.09R -> ok
+           $ by year: 2023 +8, 2024 +68
+    EXAM : not shown (failed BUILD / CHECK)
+    -> fail
+  A2 Keltner 50 / 2.5
+    BUILD:  54 trades avg -0.23R monthly t -1.11 $  -5.7/mo Sharpe -0.45 drop $ -731 | long -0.09R short -0.41R -> x
+           $ by year: 2017 -65, 2018 +55, 2019 -335, 2020 -55, 2021 -56, 2022 +46
+    CHECK:  15 trades avg -0.34R monthly t -0.98 $  -7.0/mo Sharpe -0.69 drop $ -251 | long -0.14R short -0.44R -> x
+           $ by year: 2023 -103, 2024 -65
+    EXAM : not shown (failed BUILD / CHECK)
+    -> fail
+
+B. GOLD / SILVER RATIO: 2800 sessions 2016-01-04 .. 2026-11-06
+  B1 Keltner 24 / 2
+    BUILD:  69 trades avg -0.13R monthly t -0.56 $  -4.1/mo Sharpe -0.23 drop $ -693 | long +0.11R short -0.40R -> x
+           $ by year: 2017 -233, 2018 -257, 2019 -169, 2020 +520, 2021 +24, 2022 -182
+    CHECK:  29 trades avg -0.43R monthly t -2.44 $ -17.2/mo Sharpe -1.73 drop $ -506 | long -0.41R short -0.46R -> x
+           $ by year: 2023 -209, 2024 -205
+    EXAM : not shown (failed BUILD / CHECK)
+    -> fail
+  B2 Keltner 50 / 2.5
+    BUILD:  43 trades avg -0.22R monthly t -0.66 $  -4.4/mo Sharpe -0.27 drop $ -440 | long +0.15R short -0.65R -> x
+           $ by year: 2017 -167, 2018 -81, 2019 -110, 2020 +358, 2021 -13, 2022 -303
+    CHECK:  23 trades avg -0.82R monthly t -3.18 $ -25.8/mo Sharpe -2.25 drop $ -682 | long -0.82R short -0.81R -> x
+           $ by year: 2023 -410, 2024 -210
+    EXAM : not shown (failed BUILD / CHECK)
+    -> fail
+
+PASSES: 0 -> none

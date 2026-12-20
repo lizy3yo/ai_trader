@@ -123,6 +123,7 @@ def run_backtest(
     warmup = strat.warmup(scfg)
     ind = strat.add_indicators(bars, scfg)
     exit_hook = getattr(strat, "exit_signal", None)
+    trail_hook = getattr(strat, "trail_stop", None)   # optional: new stop level after a closed bar
 
     # per-bar spread: never below the configured floor, wider when MT5
     # recorded a wider spread on that bar (news, rollover, weekends)
@@ -357,6 +358,12 @@ def run_backtest(
             if verbose:
                 print(f"[backtest] equity ${equity:.2f} fell below min_equity_stop — halted at {ts}")
             break
+
+        # ---- strategy-driven stop move, decided on this closed bar (used from the next bar) ----
+        if pos is not None and trail_hook is not None:
+            new_sl = trail_hook(ind.iloc[: i + 1], scfg, pos.direction, pos.sl)
+            if new_sl is not None:
+                pos.sl = float(new_sl)
 
         # ---- strategy-driven exit, decided on this closed bar ----
         if pos is not None and exit_hook is not None:

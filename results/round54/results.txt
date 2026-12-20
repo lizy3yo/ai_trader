@@ -1,0 +1,14 @@
+Round 54: nearby settings for the 2-hour crypto second leg (plan: results/ROUND54_PLAN.md). Today's XM costs; 1R = the leg's own stop; $ = R x $33.
+
+   round 51 rule     : ok   | BUILD 205 tr +0.759R $+71/mo t 4.13 drop $-165 | CHECK 83 tr +0.554R $+63/mo t 1.54 drop $-246 | EXAM 63 tr +0.316R $+29/mo t 0.85 drop $-416
+   add +1.5 ATR      : ok   | BUILD 234 tr +0.711R $+76/mo t 4.07 drop $-252 | CHECK 100 tr +0.455R $+63/mo t 1.39 drop $-323 | EXAM 83 tr +0.112R $+13/mo t 0.41 drop $-504
+   add +3 ATR        : ok   | BUILD 173 tr +0.785R $+62/mo t 3.83 drop $-216 | CHECK 65 tr +0.676R $+60/mo t 1.56 drop $-174 | EXAM 42 tr +0.444R $+27/mo t 1.11 drop $-313
+   stop 2 ATR        : ok   | BUILD 205 tr +1.069R $+100/mo t 3.98 drop $-217 | CHECK 83 tr +0.814R $+93/mo t 1.62 drop $-445 | EXAM 63 tr +0.230R $+21/mo t 0.63 drop $-626
+   stop 4 ATR        : ok   | BUILD 205 tr +0.635R $+60/mo t 4.05 drop $-134 | CHECK 83 tr +0.392R $+45/mo t 1.45 drop $-236 | EXAM 63 tr +0.224R $+20/mo t 0.80 drop $-334
+   EMA 16            : ok   | BUILD 206 tr +0.499R $+47/mo t 4.12 drop $-178 | CHECK 74 tr +0.217R $+22/mo t 1.22 drop $-233 | EXAM 57 tr +0.052R $+4/mo t 0.27 drop $-309
+   EMA 36            : ok   | BUILD 191 tr +1.159R $+101/mo t 4.31 drop $-448 | CHECK 82 tr +0.892R $+101/mo t 1.78 drop $-212 | EXAM 64 tr +0.413R $+38/mo t 1.00 drop $-588
+   band 1.5 ATR      : ok   | BUILD 235 tr +0.772R $+83/mo t 4.22 drop $-293 | CHECK 98 tr +0.491R $+66/mo t 1.58 drop $-275 | EXAM 91 tr +0.162R $+21/mo t 0.60 drop $-521
+   band 2.5 ATR      : ok   | BUILD 176 tr +0.813R $+66/mo t 4.18 drop $-139 | CHECK 68 tr +0.285R $+27/mo t 1.21 drop $-162 | EXAM 51 tr +0.297R $+22/mo t 0.83 drop $-373
+   1-ATR close trail : ok   | BUILD 205 tr +0.146R $+14/mo t 2.14 drop $-193 | CHECK 83 tr +0.114R $+13/mo t 1.37 drop $-116 | EXAM 63 tr +0.071R $+6/mo t 0.49 drop $-213
+
+Neighbours passing all three periods: 9 of 9; median $/month +66 / +60 / +21 vs rule +71 / +63 / +29 -> ROBUST

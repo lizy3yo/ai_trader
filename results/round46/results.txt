@@ -1,0 +1,28 @@
+Round 46: crypto Keltner rule, long only, on other bar sizes (plan: results/ROUND46_PLAN.md). Today's XM costs; 1R = the 3-ATR stop; $ = R x $33.
+
+    2-hour bars: PASS; coins up 2/2; random copies +0.123R (beat 100%); x1.5 +0.560 / +0.260; old spreads 2017-22 +0.397
+        BUILD: 442 trades, win 43%, avg +0.576R, $+117/month, t 4.62, years up 6/6, worst drop $-306; corr with 4h +0.84; with 4h $+206/month, worst month-end drop $-359
+        CHECK: 194 trades, win 38%, avg +0.284R, $+76/month, t 1.57, years up 2/2, worst drop $-518; corr with 4h +0.92; with 4h $+153/month, worst month-end drop $-608
+        EXAM: 181 trades, win 28%, avg +0.020R, $+5/month, t 0.12, years up 1/2, worst drop $-915; corr with 4h +0.92; with 4h $+18/month, worst month-end drop $-1,379
+    4-hour bars: reference; coins up 2/2; random copies +0.235R (beat 100%); x1.5 +0.873 / +0.569; old spreads 2017-22 +0.771
+        BUILD: 219 trades, win 47%, avg +0.885R, $+89/month, t 3.82, years up 5/6, worst drop $-235
+        CHECK: 95 trades, win 42%, avg +0.591R, $+77/month, t 1.73, years up 2/2, worst drop $-243
+        EXAM: 88 trades, win 27%, avg +0.099R, $+13/month, t 0.37, years up 2/2, worst drop $-576
+    6-hour bars: PASS; coins up 2/2; random copies +0.438R (beat 100%); x1.5 +1.007 / +0.988; old spreads 2017-22 +0.862
+        BUILD: 149 trades, win 52%, avg +1.016R, $+69/month, t 4.12, years up 6/6, worst drop $-102; corr with 4h +0.93; with 4h $+158/month, worst month-end drop $-236
+        CHECK: 64 trades, win 44%, avg +1.001R, $+88/month, t 1.88, years up 2/2, worst drop $-238; corr with 4h +0.97; with 4h $+165/month, worst month-end drop $-444
+        EXAM: 63 trades, win 29%, avg +0.058R, $+5/month, t 0.23, years up 1/2, worst drop $-547; corr with 4h +0.96; with 4h $+18/month, worst month-end drop $-1,071
+    8-hour bars: PASS; coins up 2/2; random copies +0.545R (beat 98%); x1.5 +0.990 / +0.716; old spreads 2017-22 +0.928
+        BUILD: 126 trades, win 48%, avg +0.998R, $+58/month, t 3.68, years up 5/6, worst drop $-263; corr with 4h +0.85; with 4h $+147/month, worst month-end drop $-406
+        CHECK: 54 trades, win 46%, avg +0.731R, $+54/month, t 1.52, years up 2/2, worst drop $-257; corr with 4h +0.96; with 4h $+131/month, worst month-end drop $-452
+        EXAM: 40 trades, win 35%, avg +0.184R, $+11/month, t 0.66, years up 2/2, worst drop $-194; corr with 4h +0.87; with 4h $+23/month, worst month-end drop $-693
+   12-hour bars: fail; coins up 2/2; random copies +0.749R (beat 100%); x1.5 +1.463 / +0.890; old spreads 2017-22 +1.417
+        BUILD: 89 trades, win 52%, avg +1.469R, $+60/month, t 1.90, years up 5/6, worst drop $-161; corr with 4h +0.66; with 4h $+149/month, worst month-end drop $-303
+        CHECK: 36 trades, win 44%, avg +0.899R, $+45/month, t 1.55, years up 2/2, worst drop $-115; corr with 4h +0.92; with 4h $+122/month, worst month-end drop $-253
+        EXAM: 31 trades, win 35%, avg +0.061R, $+3/month, t 0.24, years up 2/2, worst drop $-254; corr with 4h +0.83; with 4h $+15/month, worst month-end drop $-721
+   24-hour bars: fail; coins up 2/2; random copies +3.462R (beat 86%); x1.5 +6.399 / +0.914; old spreads 2017-22 +6.191
+        BUILD: 43 trades, win 53%, avg +6.404R, $+126/month, t 1.29, years up 4/6, worst drop $-88; corr with 4h +0.22; with 4h $+215/month, worst month-end drop $-198
+        CHECK: 20 trades, win 55%, avg +0.921R, $+25/month, t 1.87, years up 2/2, worst drop $-73; corr with 4h +0.79; with 4h $+103/month, worst month-end drop $-231
+        EXAM: 13 trades, win 46%, avg +0.081R, $+2/month, t 0.38, years up 2/2, worst drop $-97; corr with 4h +0.73; with 4h $+14/month, worst month-end drop $-610
+
+Summary: 3 of 5 pass.

@@ -1,0 +1,63 @@
+# The Best Trend Trading Strategy for Crypto (Full Backtest & Results!)
+# channel: Dutch Algotrading (https://www.youtube.com/channel/UC-AOcefy1x7lTc17JiqaxqA)
+# url: https://www.youtube.com/watch?v=xxXqTzVu7bw
+# uploaded: 20250315 | views: 2337 | duration 4.6 min | model base.en beam 1
+
+[00:00] Have you ever felt like you're always too late to a trade?
+[00:03] Like the trend always took off before you entered?
+[00:05] I ran a thousand backtests on this simple strategy, and the results literally surprised me,
+[00:10] where it take an average 4% per trade, over 2,629% total profit.
+[00:16] But here's the thing, one small mistake can ruin everything.
+[00:20] So, stay with me because I'll show you exactly how to use this setup and avoid the number one error that kills profitability.
+[00:35] This strategy is built on 3 core indicators.
+[00:38] The EMA50 confirms if the trend is up or down,
+[00:41] the linear regression slope is a secret weapon for spotting trend shifts before they happen,
+[00:46] and the center of gravity oscillator is the filter that eliminates bad trades and keeps only high profitable setups.
+[00:52] But there is a catch, because if you don't set these indicators up correctly, your win rate drops hard.
+[00:57] And I'll reveal the exact settings in a moment, so keep watching.
+[01:01] Let's discuss first the simple training rules.
+[01:03] Now for a long trade, the price should be above the EMA50.
+[01:06] The linear regression slope should be above 0, and the center of gravity is higher than the previous one.
+[01:12] For short trades, we'll flip the rules.
+[01:14] Price should be below the EMA50, linear regression slope should be below 0, and the center of gravity should be lower than the previous one.
+[01:21] Well, this sounds easy, right?
+[01:23] But missing just one of these can destroy your profitability.
+[01:27] And I'll show you why in just a second, but first, let's talk exits,
+[01:30] because getting in is easy, but it's more important to know when to get out.
+[01:34] For long trades, you should exit when the linear regression crosses below its signal line.
+[01:39] And for short trades, you'll exit when the linear regression crosses above its signal line.
+[01:44] If you exit too early, you will leave money on the table.
+[01:46] But if you exit too late, your profits will disappear.
+[01:49] But now let's go into the most exciting part, the results.
+[01:53] I tested this strategy on cryptocurrency, and after testing over 1,000 trades, here's what I found.
+[01:58] The average profit per trade is over 4%.
+[02:01] And this resulted in a total profit of over 2,600%.
+[02:05] I've got a win rate of 43%, and with proper risk management, this is quite good for a trend trading strategy on the one-day timeframe.
+[02:13] The max drawdown I got in this test is only 24%, and this is also very favorable because it controls your risks.
+[02:20] Now let's take a look at the more important charts.
+[02:22] This chart here is the full equity curve of the strategy.
+[02:25] You can see, consisted profit growth, especially during the 2021 bull run.
+[02:30] But beware, drawdowns can exceed over 20% in some cases.
+[02:34] And what you can say about this is that this strategy is powerful in strong trends,
+[02:38] but you must manage risks during choppy markets.
+[02:41] Most trades close between 100 and 250 minutes, and this indicates that this is a short-term trend strategy.
+[02:47] So this strategy aims for quick exits, perfect for traders who want to have fast-moving trends.
+[02:52] If we inspect the crypto pairs used during the backtest, we can find out where the strategy thrives and struggles.
+[02:58] Here are some pairs with over 300% returns, but also big losers with over 200% losses.
+[03:04] Although 75% of trading pairs favor this algorithm, the main takeaway is that this strategy works best on strong trending outcomes,
+[03:12] not all pairs are suitable, and you will have to find out yourself if your preferred trading pairs will work well with this strategy too.
+[03:19] But now the secret setting that boosts profits, because most traders get this run and it costs them thousands.
+[03:25] Here is the optimized setting you need to use for the linear regression slope.
+[03:29] The curve length should be 21, the slope length 10, and the signal length also 10.
+[03:34] And with these settings, this strategy became way more responsive, improving the win rate and overall profitability.
+[03:40] Without this week, the profits will drop, and that's why most traders fail with trend strategies.
+[03:45] They don't optimize their indicators well enough.
+[03:48] If you want to have the exact Python code I used for backtesting, or want to have the full strategy report with all trades, win rates and settings,
+[03:55] everything is available on my Patreon right now.
+[03:58] The link is in the description.
+[04:00] And if you're new to algorithmic trading, I've got you covered as well, because I wrote a step-by-step book that teaches you how to create your own trading board,
+[04:07] how to back test strategies like a pro, and how to analyze your results before trading life.
+[04:12] I wish I had this book when I started out this great endeavor, but you will have the chance to get it right now.
+[04:17] If this strategy got you excited, then smash that like button, and if you want to have more high profitability trading setups, then subscribe right now.
+[04:25] In the meantime, I will continue to find more successful trading strategies, and I will see you in the next video.
+[04:31] Goodbye!

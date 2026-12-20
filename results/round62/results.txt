@@ -1,0 +1,33 @@
+Round 62: practical profile of the 30-minute crypto second leg (plan: results/ROUND62_PLAN.md). Round 53 trades, BTC + ETH, today's XM costs, $33 a trade unless stated.
+
+1. By calendar year (by exit date)
+   2017: 131 trades (2.5/week), win 45%, avg win $+86, avg loss $-25, total $+3,258 ($+272/month), worst drop $-334
+   2018:  85 trades (1.6/week), win 36%, avg win $+35, avg loss $-22, total $-93 ($-8/month), worst drop $-265
+   2019:  80 trades (1.5/week), win 51%, avg win $+76, avg loss $-20, total $+2,353 ($+196/month), worst drop $-185
+   2020: 132 trades (2.5/week), win 42%, avg win $+66, avg loss $-22, total $+2,041 ($+170/month), worst drop $-261
+   2021: 118 trades (2.3/week), win 36%, avg win $+34, avg loss $-18, total $+75 ($+6/month), worst drop $-179
+   2022: 115 trades (2.2/week), win 36%, avg win $+41, avg loss $-21, total $+152 ($+13/month), worst drop $-322
+   2023: 131 trades (2.5/week), win 41%, avg win $+54, avg loss $-25, total $+973 ($+81/month), worst drop $-533
+   2024: 155 trades (3.0/week), win 35%, avg win $+50, avg loss $-24, total $+289 ($+24/month), worst drop $-501
+   2025: 138 trades (2.7/week), win 34%, avg win $+53, avg loss $-24, total $+254 ($+21/month), worst drop $-427
+   2026: 102 trades (2.1/week), win 33%, avg win $+83, avg loss $-25, total $+1,152 ($+105/month), worst drop $-798
+
+2. Months and streaks (2017-01 to 2026-11)
+   2017-22: months up 61%, best month $+1,154, worst month $-193, longest run of losing months 4, longest losing streak 13 trades
+   2023-24: months up 58%, best month $+334, worst month $-183, longest run of losing months 3, longest losing streak 11 trades
+   2025-26: months up 57%, best month $+1,176, worst month $-265, longest run of losing months 4, longest losing streak 17 trades
+   all: months up 60%, best month $+1,176, worst month $-265, longest run of losing months 4, longest losing streak 17 trades
+
+3. Weekday vs weekend entries (New York clock; weekend = Saturday / Sunday)
+   2017-22: weekday 568 trades +0.367R | weekend 93 trades +0.298R
+   2023-24: weekday 217 trades +0.254R | weekend 69 trades -0.243R
+   2025-26: weekday 168 trades +0.269R | weekend 72 trades -0.037R
+
+4. Worst drop 2017-26 at $33 a trade: $-871. To keep it within 25% of $1,650 ($412): about $16 a trade (then 2025-26 earns about $+29/month).
+
+5. Together with the live crypto bots' rule (4-hour Keltner, round 46 trades), both at $33 a trade
+   2017-22: Keltner alone $+92/month (drop $-235) | both $+200/month, worst drop $-398, months up 64%, worst month $-228
+   2023-24: Keltner alone $+77/month (drop $-243) | both $+130/month, worst drop $-673, months up 58%, worst month $-251
+   2025-26: Keltner alone $+13/month (drop $-576) | both $+74/month, worst drop $-1,316, months up 52%, worst month $-313
+
+6. XM's M30 bars on server time start on the same clock minutes as the New-York-clock 30-minute bars used here (both time zones are whole hours apart), so a bot can use the platform's M30 chart directly.

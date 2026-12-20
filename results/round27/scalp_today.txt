@@ -1,0 +1,50 @@
+Scalping search round 3 (5 / 15-minute bars), GOLD / BTCUSD / ETHUSD, at today's spreads vs XM's recorded spreads
+gold    old costs:  3984 configs | BUILD pass    0 | BUILD+CHECK   0 | build avg>0   402 | check avg>0   521 | median build avg -0.082 check avg -0.053
+gold    today    :  3984 configs | BUILD pass    0 | BUILD+CHECK   0 | build avg>0   733 | check avg>0   828 | median build avg -0.042 check avg -0.035
+btcusd  old costs:  3960 configs | BUILD pass    0 | BUILD+CHECK   0 | build avg>0  1557 | check avg>0     1 | median build avg -0.048 check avg -0.306
+btcusd  today    :  3960 configs | BUILD pass    2 | BUILD+CHECK   0 | build avg>0  1501 | check avg>0   232 | median build avg -0.027 check avg -0.129
+ethusd  old costs:  3960 configs | BUILD pass    0 | BUILD+CHECK   0 | build avg>0  1507 | check avg>0     0 | median build avg -0.065 check avg -0.359
+ethusd  today    :  3960 configs | BUILD pass    1 | BUILD+CHECK   0 | build avg>0  1543 | check avg>0     0 | median build avg -0.047 check avg -0.359
+ALL     today    :  3996 configs | BUILD pass    8 | BUILD+CHECK   0 | build avg>0  1250 | check avg>0   579 | median build avg -0.030 check avg -0.101
+
+BUILD+CHECK passes at today's costs:
+none
+
+Best BUILD passes that failed CHECK (top 15 by build t):
+       market       family    params         grid  tf gate   side  build_n  build_avg  build_td  build_yrs_pos  check_n  check_avg  check_td  check_per_day
+1473   btcusd    rsi2_fade      th 5  (4.0, None)  15  g05   both      383      0.054     3.621            5.0       10        NaN       NaN            NaN
+12188     ALL     orb_fade  asia 30m   (2.5, 1.5)  15  g10  short      350      0.154     3.337            5.0       35      0.133     0.951          1.029
+12215     ALL     orb_fade  asia 30m   (4.0, 1.5)  15  g10  short      350      0.114     3.318            5.0       35      0.061     0.566          1.029
+12224     ALL     orb_fade  asia 30m   (4.0, 2.0)  15  g10  short      350      0.116     3.206            5.0       35      0.065     0.567          1.029
+12179     ALL     orb_fade  asia 30m   (2.5, 1.0)  15  g10  short      350      0.130     3.184            5.0       35      0.131     1.058          1.029
+12206     ALL     orb_fade  asia 30m   (4.0, 1.0)  15  g10  short      350      0.096     3.170            5.0       35      0.069     0.689          1.029
+12213     ALL     orb_fade  asia 30m   (4.0, 1.5)  15  g10   both      663      0.079     3.166            4.0       84      0.096     1.457          1.091
+1464   btcusd    rsi2_fade      th 5  (2.5, None)  15  g05   both      383      0.074     3.099            5.0       10        NaN       NaN            NaN
+12222     ALL     orb_fade  asia 30m   (4.0, 2.0)  15  g10   both      663      0.080     3.083            4.0       84      0.099     1.446          1.091
+7513   ethusd  bigbar_fade      x2.0   (1.5, 1.5)   5  g05   long      510      0.178     3.065            4.0        0        NaN       NaN            NaN
+12197     ALL     orb_fade  asia 30m   (2.5, 2.0)  15  g10  short      350      0.152     3.064            5.0       35      0.100     0.698          1.029
+
+Scalping search round 4 (1-hour / 4-hour bars), same markets
+gold    old costs:  2631 configs | BUILD pass    0 | BUILD+CHECK   0 | build avg>0   572 | check avg>0   678 | median build avg -0.023 check avg -0.020
+gold    today    :  2631 configs | BUILD pass    0 | BUILD+CHECK   0 | build avg>0   893 | check avg>0   659 | median build avg -0.012 check avg -0.017
+btcusd  old costs:  2637 configs | BUILD pass    0 | BUILD+CHECK   0 | build avg>0   825 | check avg>0   124 | median build avg -0.053 check avg -0.076
+btcusd  today    :  2637 configs | BUILD pass    5 | BUILD+CHECK   0 | build avg>0  1053 | check avg>0   493 | median build avg -0.009 check avg -0.038
+ethusd  old costs:  2637 configs | BUILD pass    0 | BUILD+CHECK   0 | build avg>0   840 | check avg>0    58 | median build avg -0.039 check avg -0.083
+ethusd  today    :  2637 configs | BUILD pass    1 | BUILD+CHECK   0 | build avg>0   820 | check avg>0    57 | median build avg -0.024 check avg -0.083
+ALL     today    :  2637 configs | BUILD pass    4 | BUILD+CHECK   0 | build avg>0   806 | check avg>0   492 | median build avg -0.012 check avg -0.033
+
+BUILD+CHECK passes at today's costs:
+none
+
+Best BUILD passes that failed CHECK (top 15 by build t):
+       market       family params         grid  tf gate  side  build_n  build_avg  build_td  build_yrs_pos  check_n  check_avg  check_td  check_per_day
+2262   btcusd  bigbar_cont   x3.0   (2.5, 1.0)  60  g10  both      647      0.076     3.604            6.0      230     -0.018    -0.503          1.250
+10159     ALL  bigbar_cont   x3.0   (1.5, 1.5)  60  g10  long      847      0.105     3.330            5.0      276      0.034     0.606          1.278
+10150     ALL  bigbar_cont   x3.0   (1.5, 1.0)  60  g10  long      847      0.090     3.302            6.0      276      0.016     0.325          1.278
+2254   btcusd  bigbar_cont   x3.0   (1.5, 1.5)  60  g10  long      278      0.165     3.286            6.0      103      0.087     1.103          1.132
+10168     ALL  bigbar_cont   x3.0   (2.5, 1.0)  60  g10  long      847      0.071     3.271            5.0      276     -0.003    -0.064          1.278
+2265   btcusd  bigbar_cont   x3.0   (2.5, 1.0)  60  g05  both      293      0.108     3.270            6.0       35      0.040     0.458          1.207
+2263   btcusd  bigbar_cont   x3.0   (2.5, 1.0)  60  g10  long      278      0.109     3.256            6.0      103      0.038     0.723          1.132
+4783   ethusd    rsi2_fade  th 10  (4.0, None)  60  g10  long      258      0.050     3.227            6.0        7        NaN       NaN            NaN
+2245   btcusd  bigbar_cont   x3.0   (1.5, 1.0)  60  g10  long      278      0.136     3.178            6.0      103      0.051     0.729          1.132
+10171     ALL  bigbar_cont   x3.0   (2.5, 1.0)  60  g05  long      428      0.099     3.126            6.0      116     -0.051    -0.799          1.105

@@ -1,0 +1,36 @@
+ROUND 24 - US-dollar basket trend and gold/silver ratio trend (plan: results/ROUND24_PLAN.md)
+$ = R x $33. XM fills per leg (ask / bid, spread floor) and XM swaps per leg.
+
+A. US-DOLLAR BASKET (7 majors): 2815 sessions 2016-01-04 .. 2026-11-06
+  A1 Keltner 24 / 2
+    BUILD:  83 trades avg -0.09R monthly t -0.55 $  -3.4/mo Sharpe -0.22 drop $ -623 | long +0.00R short -0.19R -> x
+           $ by year: 2017 +22, 2018 -158, 2019 -314, 2020 +103, 2021 +45, 2022 +59
+    CHECK:  24 trades avg +0.24R monthly t +0.81 $  +7.9/mo Sharpe 0.58 drop $ -150 | long +0.34R short +0.15R -> ok
+           $ by year: 2023 +53, 2024 +137
+    EXAM : not shown (failed BUILD / CHECK)
+    -> fail
+  A2 Keltner 50 / 2.5
+    BUILD:  54 trades avg -0.06R monthly t -0.29 $  -1.6/mo Sharpe -0.12 drop $ -542 | long -0.07R short -0.06R -> x
+           $ by year: 2017 +6, 2018 +93, 2019 -295, 2020 +18, 2021 +5, 2022 +58
+    CHECK:  15 trades avg -0.14R monthly t -0.40 $  -2.9/mo Sharpe -0.28 drop $ -193 | long -0.12R short -0.16R -> x
+           $ by year: 2023 -66, 2024 -5
+    EXAM : not shown (failed BUILD / CHECK)
+    -> fail
+
+B. GOLD / SILVER RATIO: 2800 sessions 2016-01-04 .. 2026-11-06
+  B1 Keltner 24 / 2
+    BUILD:  69 trades avg +0.18R monthly t +0.76 $  +5.8/mo Sharpe 0.31 drop $ -335 | long +0.46R short -0.12R -> x
+           $ by year: 2017 -64, 2018 -96, 2019 -34, 2020 +598, 2021 +105, 2022 -95
+    CHECK:  29 trades avg -0.27R monthly t -1.51 $ -10.8/mo Sharpe -1.07 drop $ -387 | long -0.26R short -0.28R -> x
+           $ by year: 2023 -116, 2024 -142
+    EXAM : not shown (failed BUILD / CHECK)
+    -> fail
+  B2 Keltner 50 / 2.5
+    BUILD:  43 trades avg +0.22R monthly t +0.62 $  +4.4/mo Sharpe 0.25 drop $ -315 | long +0.66R short -0.28R -> x
+           $ by year: 2017 -39, 2018 +61, 2019 +32, 2020 +428, 2021 +68, 2022 -232
+    CHECK:  23 trades avg -0.60R monthly t -2.35 $ -19.1/mo Sharpe -1.66 drop $ -551 | long -0.63R short -0.58R -> x
+           $ by year: 2023 -308, 2024 -151
+    EXAM : not shown (failed BUILD / CHECK)
+    -> fail
+
+PASSES: 0 -> none

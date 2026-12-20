@@ -1,0 +1,16 @@
+Round 55: nearby settings for the 30-minute crypto second leg (plan: results/ROUND55_PLAN.md). Today's XM costs; 1R = the leg's own stop; $ = R x $33.
+
+   round 53 rule (30m) : ok   | BUILD 661 tr +0.357R $+108/mo t 3.83 drop $-393 | CHECK 286 tr +0.134R $+53/mo t 1.60 drop $-533 | EXAM 240 tr +0.178R $+61/mo t 1.04 drop $-871
+   15-minute bars      : FAIL | BUILD 1223 tr +0.125R $+70/mo t 2.07 drop $-1,574 | CHECK 530 tr +0.029R $+21/mo t 0.38 drop $-1,152 | EXAM 502 tr -0.089R $-64/mo t -1.20 drop $-2,270
+   45-minute bars      : ok   | BUILD 478 tr +0.450R $+99/mo t 4.59 drop $-295 | CHECK 190 tr +0.194R $+51/mo t 1.43 drop $-468 | EXAM 161 tr +0.250R $+58/mo t 1.17 drop $-447
+   add +1.5 ATR        : ok   | BUILD 751 tr +0.358R $+123/mo t 4.14 drop $-367 | CHECK 329 tr +0.125R $+56/mo t 1.59 drop $-619 | EXAM 288 tr +0.135R $+56/mo t 0.96 drop $-703
+   add +3 ATR          : ok   | BUILD 512 tr +0.386R $+91/mo t 3.66 drop $-510 | CHECK 217 tr +0.110R $+33/mo t 1.15 drop $-724 | EXAM 173 tr +0.321R $+80/mo t 1.31 drop $-363
+   stop 2 ATR          : ok   | BUILD 661 tr +0.473R $+143/mo t 3.63 drop $-634 | CHECK 286 tr +0.148R $+58/mo t 1.25 drop $-819 | EXAM 240 tr +0.301R $+104/mo t 1.17 drop $-970
+   stop 4 ATR          : ok   | BUILD 661 tr +0.292R $+89/mo t 4.30 drop $-277 | CHECK 286 tr +0.124R $+49/mo t 1.84 drop $-447 | EXAM 240 tr +0.136R $+47/mo t 1.12 drop $-591
+   EMA 16              : ok   | BUILD 596 tr +0.238R $+65/mo t 2.90 drop $-634 | CHECK 252 tr +0.116R $+40/mo t 1.32 drop $-556 | EXAM 200 tr +0.089R $+26/mo t 1.05 drop $-552
+   EMA 36              : ok   | BUILD 642 tr +0.555R $+163/mo t 4.75 drop $-433 | CHECK 297 tr +0.148R $+60/mo t 1.22 drop $-869 | EXAM 261 tr +0.131R $+49/mo t 0.77 drop $-565
+   band 1.5 ATR        : ok   | BUILD 818 tr +0.352R $+132/mo t 3.99 drop $-568 | CHECK 365 tr +0.132R $+66/mo t 1.53 drop $-697 | EXAM 327 tr +0.094R $+44/mo t 0.75 drop $-1,103
+   band 2.5 ATR        : ok   | BUILD 528 tr +0.362R $+88/mo t 3.50 drop $-497 | CHECK 227 tr +0.122R $+38/mo t 1.10 drop $-689 | EXAM 180 tr +0.260R $+67/mo t 1.14 drop $-467
+   bars shifted 15 min : ok   | BUILD 650 tr +0.369R $+110/mo t 4.09 drop $-547 | CHECK 287 tr +0.096R $+38/mo t 1.11 drop $-844 | EXAM 229 tr +0.227R $+75/mo t 1.26 drop $-606
+
+Neighbours passing all three periods: 10 of 11; median $/month +99 / +49 / +56 vs rule +108 / +53 / +61 -> ROBUST

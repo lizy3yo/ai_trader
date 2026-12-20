@@ -1,0 +1,10 @@
+Round 49: crypto Keltner entries confirmed by the other coin (plan: results/ROUND49_PLAN.md). Today's XM costs; 1R = the 3-ATR stop; $ = R x $33.
+
+   BUILD (reference): kept 189 of 199 avg +0.718R vs removed -0.297R; random filters +0.666R (beat 96%); $/month all +61 -> kept +62 (at equal drop +62); drop $-235 -> $-235; x1.5 kept > removed True -> ok
+        BTCUSD: kept 96 +0.727R vs removed -0.561R | ETHUSD: kept 93 +0.708R vs removed +0.099R
+   CHECK: kept 92 of 95 avg +0.621R vs removed -0.339R; random filters +0.588R (beat 78%); $/month all +77 -> kept +79 (at equal drop +79); drop $-243 -> $-243; x1.5 kept > removed True -> no
+        BTCUSD: kept 48 +0.758R vs removed -0.107R | ETHUSD: kept 44 +0.472R vs removed -0.803R
+   EXAM: kept 85 of 88 avg +0.131R vs removed -0.784R; random filters +0.100R (beat 92%); $/month all +13 -> kept +16 (at equal drop +16); drop $-576 -> $-576; x1.5 kept > removed True -> no
+        BTCUSD: kept 46 +0.062R vs removed -0.848R | ETHUSD: kept 39 +0.212R vs removed -0.752R
+
+Summary: OTHER-UP fail.

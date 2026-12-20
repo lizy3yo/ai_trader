@@ -1,0 +1,50 @@
+{
+ "Sr9gkLKhORc_m15": {
+  "trades": 188,
+  "avgR": -0.053,
+  "t": -2.23,
+  "win": 23.9,
+  "mkts": "0/1",
+  "best_session": "NY pm 12-17 (-0.006)",
+  "pass": false
+ },
+ "Sr9gkLKhORc_h1": {
+  "trades": 130,
+  "avgR": -0.056,
+  "t": -1.44,
+  "win": 42.3,
+  "mkts": "0/1",
+  "best_session": "Asia 19-03 (+0.121)",
+  "pass": false
+ },
+ "Sr9gkLKhORc_11": {
+  "trades": 3192,
+  "avgR": -0.054,
+  "t": -5.81,
+  "win": 35.9,
+  "mkts": "1/11",
+  "best_session": "NY pm 12-17 (-0.024)",
+  "pass": false
+ },
+ "WJS0YjrdJac_all": {
+  "trades": 14564,
+  "avgR": 0.127,
+  "t": 11.17,
+  "coin": 0.066,
+  "win": 34.0,
+  "pass": true
+ },
+ "WJS0YjrdJac_2016": {
+  "trades": 5931,
+  "avgR": 0.098,
+  "t": 5.58,
+  "coin": 0.052,
+  "win": 33.0,
+  "pass": true
+ },
+ "uZnmmJVqe9Q_both legs": {
+  "trades": 0,
+  "avg_pct": NaN,
+  "t": NaN
+ }
+}

@@ -1,0 +1,15 @@
+5 bots                               fixed $10 : $500 -> $936 | per month avg $6, median $-0, worst $-24, months up 41% | worst drop -10%
+5 bots                               reinvested: $500 -> $1,133 | per month avg $9, median $-0, worst $-81, months up 44% | worst drop -23%
+      reinvested, $ per year: 2021 +97, 2022 +21, 2023 +66, 2024 +181, 2025 +110, 2026 +159
+US100 breakout alone                 fixed $10 : $500 -> $2,065 | per month avg $22, median $17, worst $-64, months up 66% | worst drop -6%
+US100 breakout alone                 reinvested: $500 -> $8,609 | per month avg $114, median $76, worst $-969, months up 65% | worst drop -20%
+      reinvested, $ per year: 2021 +522, 2022 +878, 2023 +706, 2024 +2,271, 2025 +1,430, 2026 +2,302
+US100 + US500 breakouts              fixed $10 : $500 -> $3,225 | per month avg $38, median $23, worst $-142, months up 63% | worst drop -11%
+US100 + US500 breakouts              reinvested: $500 -> $45,537 | per month avg $634, median $106, worst $-11,254, months up 59% | worst drop -41%
+      reinvested, $ per year: 2021 +797, 2022 +3,231, 2023 +2,597, 2024 +7,964, 2025 +10,640, 2026 +19,809
+5 bots + US100 breakout              fixed $10 : $500 -> $2,501 | per month avg $28, median $26, worst $-74, months up 69% | worst drop -6%
+5 bots + US100 breakout              reinvested: $500 -> $87,265 | per month avg $1,222, median $291, worst $-8,633, months up 73% | worst drop -22%
+      reinvested, $ per year: 2021 +789, 2022 +1,004, 2023 +3,743, 2024 +17,588, 2025 +26,329, 2026 +37,311
+5 bots + US100 + US500 breakouts     fixed $10 : $500 -> $3,662 | per month avg $45, median $43, worst $-152, months up 68% | worst drop -9%
+5 bots + US100 + US500 breakouts     reinvested: $500 -> $444,790 | per month avg $6,258, median $398, worst $-84,013, months up 66% | worst drop -33%
+      reinvested, $ per year: 2021 +1,153, 2022 +3,496, 2023 +10,106, 2024 +52,109, 2025 +121,622, 2026 +255,804

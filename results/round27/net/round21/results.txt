@@ -1,0 +1,14 @@
+ROUND 21 - crypto pyramiding follow-up exam, gold pyramiding (plan: results/ROUND21_PLAN.md)
+$ = R x $33 per unit.
+
+A. EXAM-ONLY FOLLOW-UP: CRYPTO KELTNER PYRAMIDING, 2025-01 to 2026-11 (BTC + ETH)
+  base: $  17.2/mo Sharpe 0.32 worst drop $  -542
+  P1 one add-on at +2 ATR: $  38.7/mo Sharpe 0.47 drop $  -810 | at the base's drop $  25.9/mo (a ok) | add-ons n 30 avg +0.50R (b ok) | Sharpe vs base +0.15 (c ok) -> PASS (follow-up exam)
+  P2 add-ons at +2 and +4 ATR: $  55.6/mo Sharpe 0.55 drop $  -910 | at the base's drop $  33.2/mo (a ok) | add-ons n 48 avg +0.56R (b ok) | Sharpe vs base +0.23 (c ok) -> PASS (follow-up exam)
+
+B. PYRAMIDING ON THE GOLD TREND BOT (G1: one add-on at +2 ATR, same target)
+    BUILD: B0 $  10.5/mo Sharpe 0.56 drop $  -295 | G1 $  14.0/mo Sharpe 0.59 drop $  -507 (at B0's drop $   8.2/mo); add-ons n 67 avg +0.11R -> not better
+    CHECK: B0 $  26.2/mo Sharpe 1.41 drop $  -116 | G1 $  35.3/mo Sharpe 1.35 drop $  -149 (at B0's drop $  27.5/mo); add-ons n 30 avg +0.22R -> not better
+    EXAM : not shown (failed BUILD or CHECK)
+
+PASSES: 2 -> P1 one add-on at +2 ATR (follow-up exam), P2 add-ons at +2 and +4 ATR (follow-up exam)

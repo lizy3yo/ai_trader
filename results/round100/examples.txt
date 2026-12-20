@@ -1,0 +1,48 @@
+Recent GOLD 1-hour signals (bar times New York; XM server time = NY + 7 h). Entry = next bar's open.
+Check a few on your chart: trend, pullback, trigger candle and stop should match your rules.
+
+== E1: close above/below prev body
+   signal candle 2026-10-09 09:00 NY  BUY   close 4189.95  stop 4167.00
+   signal candle 2026-10-18 18:00 NY  BUY   close 4174.81  stop 4153.56
+   signal candle 2026-11-02 02:00 NY  SELL  close 3903.19  stop 3920.72
+   signal candle 2026-11-09 04:00 NY  BUY   close 4096.91  stop 4082.46
+   signal candle 2026-11-09 23:00 NY  BUY   close 4114.64  stop 4106.11
+   signal candle 2026-11-16 07:00 NY  SELL  close 3869.03  stop 3878.59
+   signal candle 2026-11-20 07:00 NY  SELL  close 3573.19  stop 3597.87
+   signal candle 2026-11-23 19:00 NY  BUY   close 3669.18  stop 3617.22
+== E1+: E1 + retest of prev low/high
+   signal candle 2026-08-31 04:00 NY  SELL  close 4435.40  stop 4451.45
+   signal candle 2026-09-02 04:00 NY  SELL  close 4312.68  stop 4333.24
+   signal candle 2026-09-17 19:00 NY  BUY   close 4346.21  stop 4337.91
+   signal candle 2026-09-23 21:00 NY  SELL  close 4278.98  stop 4304.74
+   signal candle 2026-09-24 18:00 NY  SELL  close 4272.40  stop 4290.17
+   signal candle 2026-10-18 18:00 NY  BUY   close 4174.81  stop 4153.56
+   signal candle 2026-11-16 12:00 NY  SELL  close 3856.12  stop 3890.70
+   signal candle 2026-11-20 08:00 NY  SELL  close 3571.87  stop 3597.74
+== E2: engulfing wick to wick
+   signal candle 2026-08-03 20:00 NY  SELL  close 4048.93  stop 4070.55
+   signal candle 2026-08-12 14:00 NY  BUY   close 4412.83  stop 4393.95
+   signal candle 2026-08-26 20:00 NY  SELL  close 4604.93  stop 4628.74
+   signal candle 2026-09-02 04:00 NY  SELL  close 4312.68  stop 4333.24
+   signal candle 2026-09-17 23:00 NY  BUY   close 4359.18  stop 4332.74
+   signal candle 2026-09-23 21:00 NY  SELL  close 4278.98  stop 4304.74
+   signal candle 2026-10-18 18:00 NY  BUY   close 4174.81  stop 4153.56
+   signal candle 2026-11-20 10:00 NY  SELL  close 3551.03  stop 3597.62
+== E3: double bottom/top
+   signal candle 2026-04-15 18:00 NY  BUY   close 4807.43  stop 4784.35
+   signal candle 2026-06-09 00:00 NY  SELL  close 4332.14  stop 4347.79
+   signal candle 2026-07-05 18:00 NY  BUY   close 4188.09  stop 4153.97
+   signal candle 2026-08-11 19:00 NY  BUY   close 4371.37  stop 4355.13
+   signal candle 2026-08-31 22:00 NY  SELL  close 4442.96  stop 4465.60
+   signal candle 2026-09-18 00:00 NY  BUY   close 4366.54  stop 4332.78
+   signal candle 2026-09-25 00:00 NY  SELL  close 4263.07  stop 4297.25
+   signal candle 2026-11-17 01:00 NY  SELL  close 3870.77  stop 3890.26
+== E3+: double bottom/top, full retest
+   signal candle 2026-04-16 11:00 NY  BUY   close 4806.80  stop 4771.37
+   signal candle 2026-04-28 21:00 NY  SELL  close 4584.73  stop 4612.22
+   signal candle 2026-06-09 03:00 NY  SELL  close 4326.39  stop 4352.69
+   signal candle 2026-07-03 12:00 NY  BUY   close 4174.95  stop 4154.04
+   signal candle 2026-08-31 22:00 NY  SELL  close 4442.96  stop 4465.60
+   signal candle 2026-09-18 00:00 NY  BUY   close 4366.54  stop 4332.78
+   signal candle 2026-09-24 23:00 NY  SELL  close 4269.85  stop 4297.32
+   signal candle 2026-11-17 12:00 NY  SELL  close 3863.17  stop 3892.39

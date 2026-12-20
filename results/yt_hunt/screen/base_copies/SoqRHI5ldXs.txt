@@ -1,0 +1,91 @@
+# VIX Trading: 4 Algo Strategies (Backtests & Rules)
+# channel: Quantified Strategies (https://www.youtube.com/channel/UCBP0QGCn6bKRHJRsEmh7Q5A)
+# url: https://www.youtube.com/watch?v=SoqRHI5ldXs
+# uploaded: 20230418 | views: 36513 | duration 5.9 min | model base.en beam 1
+
+[00:00] In this video, we explain what the VIX is, how it works, whether or not it can be useful
+[00:05] for traders, and we end the article by backtesting four specific VIX trading strategies with complete
+[00:11] trading rules and results.
+[00:13] Each strategy is better than the previous, so make sure you stick to the end.
+[00:18] The study of finance is in practice a study of how people behave with money.
+[00:23] This means greed and fear are some of the main determinants, at least in the short run.
+[00:28] How do we measure greed and fear?
+[00:30] The VIX indicator is an excellent tool for measuring greed and fear.
+[00:34] But what exactly is the VIX index?
+[00:38] VIX is called the fear index because it measures the implied volatility of the option premiums
+[00:43] on the S&P 500.
+[00:45] The higher the option premium, the more fear in the market.
+[00:48] When the uncertainty is high, the higher the implied volatility and VIX values.
+[00:53] The VIX index is listed with the ticker symbol VIX and is calculated in real time.
+[00:59] Let's show you a graphic daily display of the VIX index.
+[01:03] As you can see, VIX goes from overbod to oversold conditions, high readings which signals fear
+[01:09] is often short-lived, but VIX tends to rise quickly but drop slowly.
+[01:14] What's a good reading of the VIX index?
+[01:18] The VIX and the stock market are inversely related.
+[01:21] When the VIX rises, the stock market normally heads south.
+[01:25] A low reading means the market is complacent and could be a signal that the market participants
+[01:30] are being too bullish and we're ripe for a negative surprise.
+[01:33] Opposite, a high reading might suggest the fear is too high and a rise in the stock market
+[01:39] is imminent.
+[01:40] However, there's no definite answer of what a good VIX rating is, because you need to do
+[01:44] some quantified tests to establish what has historically worked and not worked.
+[01:49] Let's go on to back test the first strategy based on the VIX indicator.
+[01:54] What is the daily return of the S&P 500 when the VIX is above and under its 20-day moving
+[02:00] average?
+[02:01] When the VIX is above its 20-day moving average, the average daily return in the S&P 500 from
+[02:06] close until tomorrow's close is 0.05%.
+[02:10] The chart shows the equity curve of the strategy.
+[02:14] When the VIX is under its 20-day moving average, the daily return in the S&P 500 drops to 0.03
+[02:19] percent.
+[02:20] Thus, the return is significantly higher when the risk premium increases.
+[02:25] We discover the same pattern on weekly bars.
+[02:28] If the VIX pattern is above its 10-week average, the weekly return in the S&P 500 has been 0.25%.
+[02:35] If the VIX has been under its 10-week average, the weekly return in the S&P 500 drops to
+[02:40] 0.1%.
+[02:43] The conclusion is that we can expect higher future returns when VIX is rising.
+[02:48] Let's backtest a strategy that's combing VIX and bowling are bands to trade S&P 500.
+[02:54] We make the following trading rules.
+[02:56] Let's buy the S&P 500 if the VIX breaks above its 10-day upper band two standard deviations
+[03:02] away from the moving average.
+[03:04] Exit when today's close is higher than yesterday's high.
+[03:08] The strategy makes 0.45% per trade, which translates into 4.6% annual returns.
+[03:14] The equity rises steadily most of the time.
+[03:17] The return is below buy and holds 7.6% annual returns, but the strategy is invested only 13%
+[03:24] of the time.
+[03:25] Max drawdown for the strategy is only 22% compared to 55% for S&P 500.
+[03:33] Let's jump to our third VIX strategy, which is a breakout strategy.
+[03:37] The trading rules read like this.
+[03:39] Buy when VIX sets a new 20-day high and the 5-day RSI must be over 65.
+[03:46] Exit when today's close is higher than yesterday's high.
+[03:49] We coated the strategy in ammo broker and got the following equity curve.
+[03:54] The strategy is better than the last one and it makes 0.55% per trade, which translates into
+[04:00] 4.8% annual returns.
+[04:03] The return is below buy and holds 7.6% annual returns, but the strategy is invested only 12%
+[04:09] of the time.
+[04:11] Max drawdown for the strategy is only 22% compared to 55% for S&P 500.
+[04:18] Let's back test the fourth and last VIX strategy.
+[04:21] This strategy is the best to trade VIX and it's what we like to call an overnight strategy
+[04:26] because it holds the position only 24 hours.
+[04:29] We buy S&P 500 at the close and we sell at the close the next trading day.
+[04:34] The equity curve looks like this.
+[04:37] It's the year 2000, it's generated 577 trades with an average of 0.28%.
+[04:44] We would argue this is pretty good for owning S&P 500 for only 24 hours.
+[04:49] Actually, the strategy is beaten by and hold with a wide margin despite being invested
+[04:53] less than 10% of the time.
+[04:56] How good the strategy is can be shown by 69% risk adjusted returns, which we calculate by
+[05:01] dividing the annual returns by the exposure or time spent in the market.
+[05:06] What is the trading rules of the strategy?
+[05:09] The trading strategy consists of three simple variables and we developed the strategy many
+[05:13] years ago.
+[05:14] However, because the strategy is so good, we only reveal the trading rules for our gold
+[05:19] members.
+[05:21] In conclusion, the VIX indicator can be a powerful tool to help you identify potential trading entries
+[05:26] in the stock market.
+[05:27] We've explained how you can use the VIX indicator and in the long run it pays off to buy when there's
+[05:32] fear in the market.
+[05:34] Or as Nathan Rothschild once said, the time to buy is when there's blood in the streets.
+[05:39] Thank you for watching and if you have any questions or feedback, please leave them in
+[05:44] the comments section below.
+[05:46] And don't forget to hit the like button and subscribe to our channel to stay up to date
+[05:50] on future videos.
+[05:52] Good luck and good trading!

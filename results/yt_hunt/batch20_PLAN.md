@@ -1,0 +1,6 @@
+# Hunt batch 20 plan (2026-11-26), written before testing - new rules from screen files s017-s019
+
+| # | Video (id) | Rule as coded | Data |
+|---|---|---|---|
+| 1 | Coppock Curve timing (qsGods8F-9c, Quantified Strategies; "6.1%/yr since 1960 vs 7% hold, max drop 30% vs 52%") | month end: Coppock = WMA10(ROC14 + ROC11) of monthly SPY closes; hold SPY next month while Coppock is above its own 10-month average, else T-bills (BIL from 2007, 0% before). 0.05% per switch. Investing bar vs holding SPY. The same video's Fabian and 200-day rules are duplicates (tested in batch 2) | SPY 1993-2026 (dividends in), also 2007-2026 |
+| 2 | ZigZag channel trend (nOnMtJr87WY, Trading Systems & Data Lab; profit/drawdown 6.68 on 18 FX pairs; ZigZag step not disclosed) | ZigZag on closes with a reversal step of 1.0% (FX) / 2% (gold, indices) / 5% (BTC); variant 0.5x step. Fit straight lines through the last 8 confirmed peaks and the last 8 troughs; channel direction = +1 when both lines slope up, -1 when both slope down. When the direction flips, enter that way at the next open and hold until the opposite flip (always in, no stop; results in units of 2 ATR at entry, like the Keltner test). Filter: skip the entry if price already moved more than half a step in the trade's direction over the last 72 hours | 7 FX majors H1 (video) + 11 markets H1 |

@@ -1,0 +1,175 @@
+# We Tested the Bitcoin Halving Cycle Rule: Why $1K → $896K Isn't Proof
+# channel: Crypto Without Illusions (https://www.youtube.com/channel/UCNPXxOkC9h0hBAGLpZMWsZA)
+# url: https://www.youtube.com/watch?v=reA1mxHkEFA
+# uploaded: 20261118 | views: 9 | duration 12.0 min | model base.en beam 1
+
+[00:00] $1,000 became about 896,000 by following Bitcoin's four-year having cycle since 2014.
+[00:09] Holding Bitcoin over the same years ended at $149,000.
+[00:14] The rule, by six months before each having, sell 18 months after it and sit in cash in
+[00:20] between.
+[00:21] That looks like proof.
+[00:23] It isn't, and this episode is about why.
+[00:27] The whole result rests on three trades, and the rule itself was drawn from past cycles,
+[00:33] including the very ones we tested on.
+[00:35] This is episode four of our series Testing Crypto Trading Myths.
+[00:40] Our method, Yahoo Finance Daily Closes.
+[00:43] We hold from six months before each having to 18 months after it, then sit in cash, earning
+[00:48] nothing.
+[00:50] Every buy and every sell pays 0.1%.
+[00:53] We compare with holding random strategies, stocks, and each half of the data.
+[00:59] We wrote the rules down before the run, but one line was ambiguous.
+[01:03] It said both buy on having day and stay in cash until six months before the next having.
+[01:09] We coded the six months before reading.
+[01:12] The having day reading comes later.
+[01:14] A 500-day variant was added after research, and later checks are labeled on screen.
+[01:20] First, what a having is.
+[01:22] Bitcoin pays miners a reward for each new block.
+[01:26] Bitcoin's code cuts that reward in half every 210,000 blocks, which is roughly every four
+[01:33] years.
+[01:34] Note what has.
+[01:35] The new supply per block, not the coins that already exist.
+[01:39] There have been four having's.
+[01:41] November 2012, July 2016, May 2020 and April 2024.
+[01:47] At about 10 minutes per block, the next should come around April 2028, an estimate not a date.
+[01:55] Because the schedule is in the code, everyone knows these dates years ahead.
+[01:59] A fortune explainer from March 2024 listed the gains after earlier having's, starting
+[02:05] with 8,760%.
+[02:09] It reported one analyst as saying Bitcoin typically peaks 6 to 12 months after a having,
+[02:15] and another as saying the best day to sell has historically been 500 days after.
+[02:21] Neither gives a buy date, and neither says 18 months.
+[02:25] The exact rule we test in six months before, out 18 months after, is our own version.
+[02:32] We found no date at source for it.
+[02:34] And it's exit lands three to 24 days after each of the three peaks.
+[02:38] What does research say?
+[02:41] The most direct study we found is a 2025 per print, not yet peer reviewed.
+[02:46] Using a method called synthetic control, it found a positive effect of the 2024 having
+[02:52] on the price three months later, and could not find a statistically significant, robust effect
+[02:58] for 2020.
+[02:59] Two events, one positive estimate, one inconclusive.
+[03:03] Now our result.
+[03:05] Three trades in 12 years, $1,000 became about 896,000.
+[03:12] The rule was in the market about half the time, and its worst fall was 58% against 83 for holding.
+[03:20] Note the log scale.
+[03:22] Over the same dates, the S and P 500 with dividends turned $1,000 into 4,660.
+[03:31] With Treasury bill interest on its idle cash, the rule would have passed $1 million.
+[03:36] Both halves look good too.
+[03:38] Up to 2020, about 108,000 against 63,000 for holding.
+[03:45] Since 2021, about 8,200 against 2,300 for holding.
+[03:51] Inside the three trades, January 2016 to January 2018, about 3,160%.
+[04:00] November 2019 to November 2021, 642%.
+[04:05] October 2023 to October 2025, 273%.
+[04:11] Every trade made money.
+[04:13] Every trade made less than the one before.
+[04:16] On closing prices, each cycle peaked between 525 and 546 days after its halving.
+[04:24] But the size of each peak kept shrinking.
+[04:27] About 30 times the halving day price, then about 8 times, then about 2.
+[04:33] The last cycle also broke the pattern.
+[04:36] In March 2024, Bitcoin closed at a record more than a month before the halving.
+[04:41] An analyst quoted by Fortune said that had not happened before.
+[04:46] One candidate explanation.
+[04:48] Two months earlier, US regulators approved spot Bitcoin exchange traded products.
+[04:54] Plausible, not proven.
+[04:56] Holding isn't the only fair comparison.
+[04:59] The rule was out of the market half the time.
+[05:02] So we built 10,000 random strategies, each with three two-year trades on random dates.
+[05:08] The halving rule beat 99.2% of them.
+[05:13] Random strategies don't know where Bitcoin's booms were.
+[05:16] A rule drawn from past charts does.
+[05:19] You'll see three boxes around the three biggest rallies on a chart you've already seen.
+[05:24] And you'll beat almost any random guests.
+[05:27] That's hindsight, not a forecast.
+[05:29] We have three cycles in our data.
+[05:32] Three.
+[05:33] With three points, almost any four-year story fits.
+[05:36] The same years had other big shocks.
+[05:39] The COVID crash of March 2020, the collapse of FTX in 2022, the Federal Reserve's rate
+[05:46] cycles and spot Bitcoin funds in 2024.
+[05:50] Three cycles can't tell the halving apart from those.
+[05:53] Next, a check added after the main test.
+[05:56] The clock's four-year length comes from Bitcoin's code, where it is a choice made by looking at
+[06:01] past charts.
+[06:03] So we tried every starting month, 48 versions of the same two years in, two years out clock.
+[06:10] Hours came second.
+[06:11] Only 13 beat holding, all of them complete three-trade versions.
+[06:16] Pick the setting after seeing the chart, and you'll find one that looks brilliant.
+[06:19] Is there any truly new data?
+[06:22] For our exact rule, no.
+[06:24] It's our own version, written in November 2026, after all three cycles had peaked.
+[06:30] So even our two halves aren't a clean out-of-sample test.
+[06:34] We had seen both halves before writing it down.
+[06:37] Also added after the main test.
+[06:40] The two claims in that Fortune article are dated March 19, 2024, a month before the last
+[06:46] halving.
+[06:47] For them, the 2024 cycle is new data.
+[06:51] Peak six to 12 months after.
+[06:53] The closing peak came after about 17.5 months.
+[06:58] Outside that window, the highest close inside it in January 2025 was 15% lower.
+[07:05] Sell after 500 days.
+[07:08] That was September 2nd, 2025, 34 days before the closing peak and about 11% below it.
+[07:16] Same check added after the main test.
+[07:18] From that article's date to now, buying on having day and selling after 500 days turned
+[07:24] $1,000 into $1,708.
+[07:27] Holding Bitcoin, 1,101.
+[07:31] The S&P 500, 1,509.
+[07:35] A real point for that rule but from one cycle, one data point.
+[07:39] How fragile is the timing?
+[07:42] Again after the main test, we moved only the exit.
+[07:46] Selling at 17 months gave about 863,000.
+[07:50] At 18, 896,000.
+[07:54] At 19, 319,000.
+[07:57] About a third.
+[07:58] At 12 or 24, about 104,000 less than holding.
+[08:03] Then also after the main test, we moved entry and exit by up to 6 months each way.
+[08:09] 49 versions.
+[08:11] Results ranged from 33,000 to 1.9 million.
+[08:14] 32 of the 49 beat holding.
+[08:17] The big rallies were hard to miss entirely.
+[08:20] But the headline depends on a few weeks around 3 peaks.
+[08:23] And the other reading of our own written design, buying on having day itself, gave 286,000.
+[08:30] About a third of the headline.
+[08:32] 5 hundred day rule added after research.
+[08:35] $1,000 became $110,000.
+[08:39] Less than holding, even though it beat 96.5% of random strategies, because it was in the
+[08:46] market only a third of the time.
+[08:48] What does the rule say today?
+[08:50] It sold on October 20, 2025 at about $110,600, two weeks after the closing peak.
+[08:59] On November 13, 2026, Bitcoin closed at about 68,200, 38% lower.
+[09:08] The rule sat that out in cash.
+[09:10] Its next buy would come 6 months before the next having.
+[09:14] At 10 minutes per block, that's around October 2027.
+[09:19] It is not a forecast.
+[09:21] And nothing in our test says the next cycle will look like the last three.
+[09:24] How close is this to evidence?
+[09:27] For the run, our design said that with so few cycles we draw no statistical conclusions.
+[09:34] A common bar is beating at least 95% of random strategies.
+[09:39] We did not set that bar in advance, so it's a check, not a verdict.
+[09:44] And this time the rule passes it.
+[09:47] 99.2 overall, 99.9 in the older half, 99.8 in the newer.
+[09:54] The 500-day variant, 96.5, 99.83.
+[10:01] So why isn't it evidence?
+[10:02] That bar assumes the rule was chosen before the data.
+[10:06] This one's shape was drawn from past cycles, including the ones we tested.
+[10:11] It has three trades, two in each half.
+[10:14] And in a check added after the main test, among 48 settings of the same clock, it came
+[10:20] second.
+[10:21] Using a bar you were shaped to pass tells you very little.
+[10:25] Objection, but the halving is real, it's in the code.
+[10:28] Yes, the schedule is real.
+[10:31] What we're testing is the claim that it moves the price on a timetable.
+[10:35] The same fortune article quoted a market participant, demand, or the absence of it, now plays a
+[10:42] more pivotal role in driving the price than the cut in new supply.
+[10:46] Another objection, it won three times out of three.
+[10:50] But our version was written after all three wins, so of course it shows three wins.
+[10:55] What does the halving cycle tell you?
+[10:58] That Bitcoin's three big rallies in our data peaked about a year and a half after a halving.
+[11:03] That describes the past.
+[11:05] It isn't a law.
+[11:07] With three cycles, nobody can tell whether the pattern comes from the halving, from other
+[11:11] events, or from coincidence.
+[11:14] These are backdists on past prices, with rules written down before the run.
+[11:20] One ambiguous line shown both ways and labeled variants.
+[11:25] Move the dates a little and the numbers change a lot.
+[11:28] Past returns don't guarantee future ones, and this is not financial advice.
+[11:34] That's myth.
+[11:35] Do weekends and weekdays matter for Bitcoin?
+[11:38] The full series and sources are in the description.

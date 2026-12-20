@@ -1,0 +1,14 @@
+Five risk-taker configs, month by month. $ = on a $1,650 balance at the start of the month. Exact sizing (no lot rounding).
+  2% 2017-22: 72 months, up 58%, middle $+34 (+2.0%), usual range $-46 to $+171, best $+3020, worst $-198 (-12%), months with +50%: 4, doubled: 1, longest run without a winning month 4
+  2% 2023-24: 24 months, up 62%, middle $+17 (+1.0%), usual range $-79 to $+297, best $+1274, worst $-215 (-13%), months with +50%: 1, doubled: 0, longest run without a winning month 3
+  2% 2025-26: 22 months, up 41%, middle $-57 (-3.5%), usual range $-101 to $+86, best $+1181, worst $-170 (-10%), months with +50%: 1, doubled: 0, longest run without a winning month 6
+  2% 2023-26: 46 months, up 52%, middle $+0 (+0.0%), usual range $-88 to $+253, best $+1274, worst $-215 (-13%), months with +50%: 2, doubled: 0, longest run without a winning month 6
+  5% 2017-22: 72 months, up 58%, middle $+76 (+4.6%), usual range $-114 to $+415, best $+9830, worst $-466 (-28%), months with +50%: 10, doubled: 4, longest run without a winning month 4
+  5% 2023-24: 24 months, up 62%, middle $+39 (+2.4%), usual range $-193 to $+748, best $+2724, worst $-499 (-30%), months with +50%: 6, doubled: 2, longest run without a winning month 3
+  5% 2025-26: 22 months, up 32%, middle $-142 (-8.6%), usual range $-254 to $+198, best $+3120, worst $-401 (-24%), months with +50%: 4, doubled: 1, longest run without a winning month 9
+  5% 2023-26: 46 months, up 48%, middle $-9 (-0.5%), usual range $-220 to $+616, best $+3120, worst $-499 (-30%), months with +50%: 10, doubled: 3, longest run without a winning month 9
+     2025-26 by month: Jan25 -17% Feb25 -12% Mar25 -8% Apr25 +15% May25 +60% Jun25 -24% Jul25 +93% Aug25 +20% Sep25 +3% Oct25 +63% Nov25 -8% Dec25 -16% Jan26 -1% Feb26 -13% Mar26 -22% Apr26 -17% May26 -9% Jun26 -9% Jul26 -18% Aug26 +189% Sep26 -0% Oct26 -13%
+  10% 2017-22: 72 months, up 58%, middle $+130 (+7.9%), usual range $-226 to $+768, best $+26426, worst $-840 (-51%), months with +50%: 18, doubled: 10, longest run without a winning month 4
+  10% 2023-24: 24 months, up 54%, middle $+65 (+4.0%), usual range $-369 to $+1490, best $+4121, worst $-882 (-53%), months with +50%: 10, doubled: 6, longest run without a winning month 3
+  10% 2025-26: 22 months, up 32%, middle $-291 (-17.7%), usual range $-506 to $+342, best $+6767, worst $-729 (-44%), months with +50%: 4, doubled: 4, longest run without a winning month 9
+  10% 2023-26: 46 months, up 43%, middle $-61 (-3.7%), usual range $-421 to $+1183, best $+6767, worst $-882 (-53%), months with +50%: 14, doubled: 10, longest run without a winning month 9

@@ -1,0 +1,83 @@
+# Backtesting the best stock market strategy
+# channel: Chicken Genius Singapore (https://www.youtube.com/channel/UC0OnreqP55xLpA6W5nzxb5Q)
+# url: https://www.youtube.com/watch?v=XlRJguaGKd0
+# uploaded: 20220218 | views: 112075 | duration 5.1 min | model base.en beam 1
+
+[00:00] Guys, what if this an indicator that tells you to buy here and sell here?
+[00:06] Buy sell, buy sell.
+[00:08] What if it's a leading indicator and you will know months in advance?
+[00:12] I gotta be clear, else some clown might do some reaction video.
+[00:16] Anyway, hi everybody, welcome back, me Ken here.
+[00:20] And I'm going to sell you a course.
+[00:22] Inter-cossed.
+[00:23] So sorry.
+[00:25] You know how much I will charge you for the course?
+[00:29] 690.
+[00:30] I'm recording.
+[00:33] I'll share the findings of the back test results first.
+[00:36] Nothing beats buy and hold.
+[00:38] And if you want to know more, stay on.
+[00:42] I've invested for over 10 years.
+[00:43] I've done lots of stupid things.
+[00:46] And time and time again, doing less has always made me farm our money.
+[00:51] And if you look at your own portfolio and your journey, over time,
+[00:57] professionals, I'll retail.
+[00:59] The results are the same.
+[01:01] Two years ago, I made this video on the best stock market strategy.
+[01:05] Those who follow exactly you will be rich by now.
+[01:09] There's also a Reddit thread and I'll link it below.
+[01:13] Back testing 40 years of data, 40 years to prove that buy and hold wins
+[01:19] the best timing in the world.
+[01:22] This video, I attempt to take it further.
+[01:25] The reason why I hesitated to do this video months ago
+[01:29] is if I shown you this indicator, some donkeys will attempt to time the market
+[01:35] and destroy their returns.
+[01:37] And in fact, I may regret doing this video, but recently,
+[01:41] there are so many people believing in clowns,
+[01:44] so I better put this information out there.
+[01:47] This indicator, the moon face indicator is used by many people.
+[01:52] Basically, full moon, you buy and the full moon disappears, you sell.
+[01:57] So you buy here and you sell here.
+[02:00] You can Google moon phasers 2022 and you will get the dates.
+[02:05] So why does this work?
+[02:06] The capital markets are driven by a collective of human emotions.
+[02:11] There are many scientific studies shows that a full moon has a positive effect
+[02:16] on human emotions because it affects the tides.
+[02:20] And humans are mostly made out of water.
+[02:23] As stupid as it sounds, the full moon, the human species collectively feels good.
+[02:29] The stock goes up and vice versa on days with no moon.
+[02:33] So that's the accuracy of this indicator.
+[02:37] It's not perfect, but it is one of the most reliable forward-looking leading indicators.
+[02:43] History has proven its reliability.
+[02:46] Buying during full moon and sell at no moon.
+[02:50] You can't argue its effectiveness.
+[02:53] Look, you buy, you sell, you buy, you sell, you scroll back, you buy, you sell,
+[03:01] you buy and you sell.
+[03:03] Many times, you sell just before a massive drop.
+[03:08] So the question is, despite being right most of the time, does this win by and whole?
+[03:15] I modified the code so I could back test the moon strategy.
+[03:20] And because I wanted to prove to myself that there is no strategy better than buy and whole,
+[03:26] the code is simple.
+[03:28] You buy at full moon and you sell at no moon.
+[03:31] So here are the results.
+[03:33] On the SPY, the moon strategy, net 79%, while buy and whole, 113%.
+[03:42] Tesla net 571%, while buy and whole net 4941%.
+[03:51] Here is Apple with similar results across the board.
+[03:55] Buy and whole is still the winner.
+[03:58] Wrapping up, it's been two years since I've done that video and since that video, I constantly
+[04:06] need to drop reminders because we are humans and emotions make us do stupid things.
+[04:14] Investors like to think that they have an age.
+[04:16] But at the end of the day, and it doesn't mean shit, short term, you think you buy your
+[04:22] genius.
+[04:23] But the truth is, you couldn't look more like a clown.
+[04:27] In my 10 years, over 10 years of investing, I've tried everything from programming, my
+[04:32] own script, setting up, stop losses, macroeconomics, futures, options, futures, CFDs, you name it,
+[04:38] I've done it.
+[04:39] I tried it all.
+[04:40] As simple as it sounds, buy and whole is still king and I've proven this to you transparently
+[04:46] with my results, my portfolio, my traits.
+[04:49] I'm not here to make money off you.
+[04:51] I have nothing to sell you.
+[04:53] Not even into a cause.
+[04:55] I just want to make this world better, please.
+[04:57] As always, invest safe.

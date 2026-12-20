@@ -1,0 +1,175 @@
+# I Backtested the Internet's Favorite Trading Strategies (with statistics)
+# channel: Strix Systems (https://www.youtube.com/channel/UCynChW4yLCjLh07XBVAvEeg)
+# url: https://www.youtube.com/watch?v=qDtlJZE3Bvo
+# uploaded: 20260321 | views: 1430 | duration 9.7 min | model base.en beam 1
+
+[00:00] There are thousands of YouTube videos all claiming to have the perfect trading strategy.
+[00:05] This one has more than 100,000 views in only a few weeks, and so does this one.
+[00:10] And the comment section is full of people saying that these strategies change their trading
+[00:14] forever.
+[00:15] But do these strategies actually work?
+[00:17] Are they really as good as they claim to be?
+[00:20] Today I'm putting two of them to the test.
+[00:22] But unlike the original videos, I'm not just going to show you one profitable trade and
+[00:26] call it a day.
+[00:27] I'm going to back us them properly.
+[00:29] With code and statistics.
+[00:31] And here's how I'm going to do that.
+[00:33] For each strategy, I'll take the exact rules from the original video and translate them into
+[00:37] a Python function.
+[00:39] Then I'll back test the strategy and measure the win rate, profit factor, and total return.
+[00:44] And after that, I'll do something called a permutation test to see if these results are
+[00:48] actually better than random chance.
+[00:50] But more on that later.
+[00:51] Let's get into the first strategy.
+[00:53] The first strategy comes from Casper SMC, a trader with almost half a million subscribers
+[00:58] on YouTube.
+[00:59] This five minute scalping strategy got him over a hundred thousand views in only a few weeks,
+[01:04] so clearly people like this content.
+[01:06] Casper SMC also runs a trading room where members pay to follow his live trades.
+[01:11] So if people are paying money to watch him trade, he probably knows what he's talking
+[01:15] about.
+[01:16] The strategy has three steps.
+[01:18] Let's go through each one.
+[01:20] Step one.
+[01:21] At the 930 market open, mark the high and low of the first five minute candle.
+[01:27] That range becomes our playing field for the rest of the setup.
+[01:30] Step two.
+[01:31] We wait for a five minute candle to close either above the high or below the low of the opening
+[01:36] range.
+[01:37] That's our breakout signal.
+[01:39] Then we wait for price to retest that level.
+[01:42] Specifically we want to see a candle that wicks inside the range but closes outside the
+[01:46] range.
+[01:47] We enter the trade on the close of the retest candle.
+[01:51] Step three.
+[01:52] We place our stop loss at the midpoint of the opening range and we place our take
+[01:56] profit so that we get a one to two risk to reward ratio.
+[02:00] And apparently this works on every market.
+[02:03] So now let's translate this into a Python function.
+[02:06] The trading rules are very clear so this is actually pretty straightforward.
+[02:09] First, we identify the opening five minute candle and store its high and low as our range
+[02:14] boundaries.
+[02:15] Then for each subsequent candle, we check whether a breakout has occurred, meaning a close
+[02:20] above the high or below the low of the range.
+[02:23] Once we have a confirmed breakout, we look for the retest.
+[02:26] A valid retest means the wick dip back into the opening range but the candle closed outside
+[02:31] the range.
+[02:32] If we get that, we enter on the close of the retest candle.
+[02:36] From there we simply check on each bar whether the stop loss or the profit target is hit first.
+[02:41] And finally we calculate the performance metrics.
+[02:43] Win rate, profit factor and total return.
+[02:46] Since the video didn't specify, I set the risk to 1% per trade.
+[02:51] By the way, if you want to check my work or try it out for yourself, the full code is
+[02:54] linked in the description.
+[02:56] Let's look at the backtest results.
+[02:58] This is the equity curve over six months of Bitcoin data.
+[03:02] Not great.
+[03:04] This strategy has a profit factor below one and a total return of negative 14%.
+[03:09] So in other words, it consistently loses money.
+[03:13] But you might be thinking maybe this is just a bad stretch of data.
+[03:17] Maybe the Bitcoin market was just unusually choppy.
+[03:20] And that's a fair point.
+[03:21] So we need to dig a little deeper before we can draw any major conclusions.
+[03:25] What we really need to know is if these results are better or worse than random chance.
+[03:30] To answer this question, we can use a permutation test.
+[03:33] This is how it works.
+[03:35] We take the historical price data and randomly shuffle the order of the candles and we do
+[03:39] this thousands of times.
+[03:41] Each shuffle creates an alternative price history where any real pattern in the market no longer
+[03:46] exists.
+[03:48] We then run the strategy on each of those shuffle data sets and record the performance metrics.
+[03:53] This is an oversimplified exclamation of permutation testing.
+[03:56] If you want to understand exactly how and why this method works, I cover it in depth in
+[04:01] my previous video, link in the description.
+[04:04] The end product of our permutation test is a distribution of results that we would expect
+[04:08] from pure chance.
+[04:10] If our strategy has a real edge, the real metrics should sit far to the right of the distribution
+[04:15] like this.
+[04:17] Let's see what this actually looks like for our strategy.
+[04:20] We can see in these graphs that our real results are well within the range of what we would expect
+[04:24] from random data, which means that this strategy has no statistically detectable edge.
+[04:30] So unless you enjoy gambling, I'd think twice before joining Casper SMC's trading room.
+[04:35] Anyway, let's see if the second strategy is any better.
+[04:39] This one comes from ProRealAlgos, a trader and developer with over 50,000 subscribers.
+[04:45] This video also got over 100,000 views in only a few weeks time.
+[04:49] But this guy doesn't just make YouTube videos.
+[04:52] He also sells trading algorithms, courses and indicators.
+[04:55] A two-year license will set you back 3,000 euros.
+[04:59] Although according to this website, the actual value is closer to 30,000 euros.
+[05:03] So if it's worth that much, he clearly knows his stuff.
+[05:07] This is getting exciting.
+[05:08] So let's see what the actual strategy looks like.
+[05:11] Just like the last strategy, this one has three simple steps.
+[05:15] Step one is again marking the opening range.
+[05:18] This one uses the first 15-minute candle, so from 9.30 to 9.45.
+[05:23] You mark the high and low of that candle, and you also draw the 38.2 and 61.8% Fibonacci levels.
+[05:30] In step two, we need to confirm that the opening candle is a liquidity candle.
+[05:34] The opening range needs to be larger than 25% of the 14-day average true range, which is
+[05:40] a measure of recent volatility.
+[05:42] Step three is our entry.
+[05:44] If the opening candle closed red, we go along with a limit order at the low of the range.
+[05:49] If it closed green, we go short at the high.
+[05:52] We set the take profit at the 38.2% Fibonacci level, and we set our stop loss so that we get
+[05:57] a 1-2 risk-to-reward ratio.
+[06:00] And the final rule is that the entry must occur within 90 minutes of the market open.
+[06:05] All of these rules are objective, so we can easily turn this into code.
+[06:08] Here's the function that I wrote.
+[06:11] It loops through the day-to-day by day.
+[06:13] For each day, it does three things in order.
+[06:15] First, it marks the highs and lows of the opening range.
+[06:18] Then it checks if the opening candle is a liquidity candle.
+[06:22] If it is a liquidity candle, the next step is determining the entry price, stop loss, and
+[06:26] take profit.
+[06:28] Then it loops through the session bars looking for limit order fills.
+[06:32] If price reaches our entry level within 90 minutes, we enter the trade.
+[06:36] Once we're in a position, the rest of the code checks if the stop loss was hit or the take
+[06:40] profit was reached.
+[06:42] At the end, we again calculate the performance metrics.
+[06:45] And just like with the previous strategy, I set the risk to 1% since the video didn't
+[06:49] clarify.
+[06:50] I went through this pretty quickly, and I also skipped some details, so if you want to
+[06:54] check it out at your own pace, the full code is linked in the description.
+[06:58] Now let's look at the results.
+[07:00] This already looks a lot better than the previous strategy.
+[07:03] The equity curve isn't amazing, but at least it's going up instead of down.
+[07:07] And the metrics tell the same story.
+[07:09] Based on 6 months of Bitcoin data, this strategy has a 39% win rate, a profit factor of 1.26,
+[07:15] and a total return of about 6%.
+[07:18] So unlike the first strategy, at least this one has a positive expected value.
+[07:23] But let's run the permutation test to see if this is actually better than random chance.
+[07:28] The win rate and profit factor P values are pretty high, so those are definitely not better
+[07:32] than random chance.
+[07:34] But if we look at the total return, that looks very promising.
+[07:38] If you watched my previous video, you'll know that I like to see a P value below 0.01
+[07:43] before I get excited.
+[07:44] And this is getting pretty close, so there might actually be something here.
+[07:48] But before we get carried away, let's add one thing that we've been ignoring so far.
+[07:53] Trading costs.
+[07:54] To give this strategy every possible benefit of the doubt, I'm using the lowest fees I could
+[07:59] find.
+[08:00] 0.018% per side on Binance, assuming limit orders on both entries and exits.
+[08:06] In reality, the exit is a market order which costs more, but let's be generous.
+[08:11] Here's what happens when we add the trading costs.
+[08:14] Now the average win drops from $201 to $179, and the average loss grows from $102 to $116.
+[08:23] The profit factor falls from 1.26 to 0.98, and the total return becomes negative.
+[08:29] If we look at the updated permutation results, now none of the three metrics outperform random
+[08:34] chance.
+[08:35] So maybe this strategy had a small edge in theory, but the edge completely disappears once
+[08:40] you add commissions.
+[08:42] So unfortunately neither of the strategies that we tested today are profitable.
+[08:45] To be fair, two strategies is not a large sample, but before you pay for anyone's trading signals,
+[08:51] courses, or algorithms, you should probably run the numbers first.
+[08:55] Just because some guy named Mike said this strategy works in the comments section, doesn't
+[09:00] mean it actually works.
+[09:02] YouTube comments cannot replace a proper backtest.
+[09:05] Not only I would always be skeptical of anybody that shares their strategies, because sharing
+[09:09] your strategies is basically guaranteed to make them worse.
+[09:13] If you're wondering how that works, let me know in the comments section.
+[09:16] Maybe I'll make a video about it.
+[09:18] By the way, my name is Strix, and I'm a statistician by training.
+[09:21] I've been trading and designing trading systems full-time since 2018, and I mostly trade crypto
+[09:27] and 4x.
+[09:28] If you made it this far, please like and subscribe.
+[09:31] If you want to check out the code, look for the GitHub link in the description.
+[09:35] Thanks for watching, happy trading, and I will see you in the next one.

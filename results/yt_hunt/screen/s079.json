@@ -1,0 +1,112 @@
+[
+ {
+  "id": "hEUALimWs7E",
+  "verdict": "duplicate",
+  "family": "MA pullbacks (20 MA) + candlestick patterns (hammer/shooting star)",
+  "style": "Day trading",
+  "market_tf": "FX pairs, mostly 4h",
+  "claim": "Since 2018 about 64-65% win rate at 1:1 reward to risk (not optimised)",
+  "rule": "Price above 20 SMA/EMA (uptrend). Candle whose body sits in the top 38.2% of its range (hammer-type, mirrored for sells) touches the 20 MA with its wick. Enter at that candle's close. Stop beyond candle extreme, target 1:1.",
+  "own_test": "Only chart examples; the 64-65% since 2018 is stated, not shown.",
+  "note": "Candlestick pattern plus 20 MA pullback; both are tested failed families. Rest of the 58 min is pattern theory."
+ },
+ {
+  "id": "xSoTqE9wyRo",
+  "verdict": "duplicate",
+  "family": "Support/resistance; break-and-retest",
+  "style": "Day trading",
+  "market_tf": "FX (CADCHF, USDJPY, AUD pairs), daily zones with 1h entries",
+  "claim": "none (live example trades, 1.4:1 reward to risk)",
+  "rule": "Optimal trading zone: the most recent broken S/R level that was also tested multiple times. Price pulls back into zone, then on 1h wait for reversal candle (reverse hammer) followed by a close below it; sell, stop above zone, target next level, at least 1.4R.",
+  "own_test": "",
+  "note": "Zones drawn by eye with no set-in-stone rules; S/R and break-retest are already tested."
+ },
+ {
+  "id": "OlGstDPiX94",
+  "verdict": "duplicate",
+  "family": "Chart patterns (double tops) / break-and-retest",
+  "style": "Day trading",
+  "market_tf": "FX, AUD and EUR pairs, multi-timeframe",
+  "claim": "Example trade 5.5:1 reward to risk; says it is more accurate than normal double tops",
+  "rule": "After a new lower low, find double top: second top touches first top's zone (bodies to wick high) without a close above. Close below neckline, pullback touching neckline, then a red candle: sell. Exit at next major structure level.",
+  "own_test": "",
+  "note": "Trend-aligned double top with neckline retest; chart pattern plus break-and-retest are tested failed."
+ },
+ {
+  "id": "C2qRW9_via4",
+  "verdict": "duplicate",
+  "family": "Support/resistance",
+  "style": "Day trading",
+  "market_tf": "FX (EURUSD, GBPUSD), higher timeframe levels with lower timeframe entries",
+  "claim": "none (example trades only)",
+  "rule": "Mark structure levels on a higher timeframe, wait for price to reach one, drop to a lower timeframe for an entry reason (candle reversal). Stop just beyond the level or entry candle (about 12 pips), target the previous level.",
+  "own_test": "",
+  "note": "Discretionary levels and entry reason; support/resistance is a tested failed family."
+ },
+ {
+  "id": "K3FV36YHdRk",
+  "verdict": "duplicate",
+  "family": "Support/resistance + candlestick patterns (shooting star)",
+  "style": "Day trading",
+  "market_tf": "FX, 4h levels and 15m entries",
+  "claim": "none (examples; says 1.7:1 beat 2:1 in his testing)",
+  "rule": "Mark 4h areas tested multiple times by eye. On 15m at the zone, find a shooting star (body below the 38.2% retracement of the range), then a candle closing below its low within 3 candles. Sell; stop 1 ATR(14) above the star high; target 1.7R.",
+  "own_test": "",
+  "note": "Zones are discretionary; entry is candlestick plus S/R, both tested failed families."
+ },
+ {
+  "id": "GAH9EyydEsM",
+  "verdict": "duplicate",
+  "family": "MA pullbacks (20 EMA) / EMA stack trend",
+  "style": "Day trading",
+  "market_tf": "FX (AUDUSD example), 5m",
+  "claim": "Single live example about 16 pips for 2:1; no stats",
+  "rule": "Trend: 20 EMA above 50 EMA and no candle closes below the 50. Pullback must touch the 20 EMA after a new high. Entry on close above the previous swing high. Stop about 6-8 pips below, target 2R. Mirror for sells.",
+  "own_test": "",
+  "note": "EMA20/50 trend, pullback to 20 EMA, swing-high breakout; tested MA pullback and Donchian-style breakout. The video is mainly about rule-writing (CEST)."
+ },
+ {
+  "id": "FsrKOqRlXMo",
+  "verdict": "new",
+  "family": "ATR-sized false breakout fade (swing break candle 1-2 ATR)",
+  "style": "Day trading",
+  "market_tf": "FX (USDCAD shown), 4h",
+  "claim": "USDCAD since 2018: 31 trades, 20 winners, 65% win rate at 1:1",
+  "rule": "Swing high/low = 2 lower highs before and after (2 higher lows for a low). When a candle breaks a swing low and its high-low range is between 1 and 2 times its own ATR(14), buy at that candle's close (mirror for highs). Stop 1 ATR below the candle low. Target 1R.",
+  "own_test": "",
+  "note": "Fade of an ATR-sized swing break entered at the breakout candle close, no re-entry-inside wait; differs from Turtle Soup, SFP and big-candle momentum, though close to them."
+ },
+ {
+  "id": "VI-rzf3nfJc",
+  "verdict": "duplicate",
+  "family": "Break-and-retest + chart patterns (double bottom / head and shoulders)",
+  "style": "Day trading",
+  "market_tf": "FX (CADJPY), 4h trend and 15m entry",
+  "claim": "Single example about 2.1:1; no stats",
+  "rule": "4h: price above 50 EMA with clear higher highs and lows. Wait for pullback to the broken previous resistance zone. On 15m, enter on a close above the neckline of a double bottom or inverse head and shoulders in that zone. Stop below the zone; target next level.",
+  "own_test": "",
+  "note": "Trend plus retest zone plus neckline break; all tested failed families (break-and-retest, chart patterns)."
+ },
+ {
+  "id": "VYjFoksdH5c",
+  "verdict": "duplicate",
+  "family": "Support/resistance + RSI divergence + chart patterns (exit-side)",
+  "style": "Day trading",
+  "market_tf": "FX, 4h trade with daily signals",
+  "claim": "none",
+  "rule": "Exit logic for a trend long: take 1.4R then break-even stop and trail below swing lows. Exit when price reaches a daily resistance tested multiple times, daily RSI(14) above 70 or showing divergence, and a double top or bearish candle appears. Reversal entries use the same three signs.",
+  "own_test": "",
+  "note": "Discretionary exit and reversal checklist built from tested S/R, RSI divergence and pattern ideas."
+ },
+ {
+  "id": "tNkibT_htPk",
+  "verdict": "new",
+  "family": "Harmonic patterns (Gartley / Cypher)",
+  "style": "Day trading",
+  "market_tf": "FX (EURGBP 1h, USDCHF 5m examples)",
+  "claim": "none (a few chart examples hit targets)",
+  "rule": "Bullish Cypher: X to A impulse; B retraces 38.2%-61.8% of XA with no close below 61.8; C extends 127.2%-141.4% of XA, no close above 141.4. Limit buy at D, 78.6% of XC. Stop beyond X, target 38.2% retracement of CD (second target 61.8%).",
+  "own_test": "",
+  "note": "Reclassified by the lead: harmonic XABCD ratios are not in the tested families; coded on a causal ZigZag (results/TTC_PLAN.md R4). Fib-ratio harmonic pattern needing swing detection by eye; fits the tested Fibonacci and chart-pattern families but too fuzzy to code faithfully."
+ }
+]

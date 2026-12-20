@@ -1,0 +1,134 @@
+{
+ "VNQbHIa5KE8_m5": {
+  "trades": 122,
+  "avgR": -0.006,
+  "t": -0.09,
+  "win": 70.5,
+  "mkts": "1/2",
+  "best_session": "Overlap 08-12 (-0.003)",
+  "pass": false
+ },
+ "VNQbHIa5KE8_m15": {
+  "trades": 169,
+  "avgR": -0.141,
+  "t": -3.07,
+  "win": 60.9,
+  "mkts": "0/2",
+  "best_session": "Overlap 08-12 (-0.118)",
+  "pass": false
+ },
+ "16kGbl7p2JY_h1": {
+  "trades": 42025,
+  "avgR": -0.139,
+  "t": -22.3,
+  "win": 32.3,
+  "mkts": "0/11",
+  "best_session": "Asia 19-03 (-0.110)",
+  "pass": false
+ },
+ "16kGbl7p2JY_h4": {
+  "trades": 28485,
+  "avgR": -0.087,
+  "t": -11.08,
+  "win": 33.4,
+  "mkts": "0/11",
+  "best_session": "NY pm 12-17 (-0.047)",
+  "pass": false
+ },
+ "16kGbl7p2JY_d1": {
+  "trades": 5645,
+  "avgR": -0.05,
+  "t": -2.77,
+  "win": 34.9,
+  "mkts": "2/11",
+  "best_session": "",
+  "pass": false
+ },
+ "16kGbl7p2JY_h4_ema": {
+  "trades": 23153,
+  "avgR": -0.087,
+  "t": -10.05,
+  "win": 33.5,
+  "mkts": "0/11",
+  "best_session": "Asia 19-03 (-0.045)",
+  "pass": false
+ },
+ "3FOB45B8IAk_both": {
+  "cagr": 6.68,
+  "dd": -33.7,
+  "sharpe": 0.53,
+  "bench": "GLD hold",
+  "b_cagr": 7.4,
+  "b_dd": -45.6,
+  "b_sharpe": 0.49,
+  "pass": true
+ },
+ "3FOB45B8IAk_gold": {
+  "cagr": 6.2,
+  "dd": -33.7,
+  "sharpe": 0.47,
+  "bench": "GLD hold",
+  "b_cagr": 7.4,
+  "b_dd": -45.6,
+  "b_sharpe": 0.49,
+  "pass": false
+ },
+ "3FOB45B8IAk_both_2005": {
+  "cagr": 6.68,
+  "dd": -33.7,
+  "sharpe": 0.53,
+  "bench": "GLD hold",
+  "b_cagr": 7.4,
+  "b_dd": -45.6,
+  "b_sharpe": 0.49,
+  "pass": true
+ },
+ "3FOB45B8IAk_both_2016": {
+  "cagr": 9.1,
+  "dd": -26.4,
+  "sharpe": 0.73,
+  "bench": "GLD hold",
+  "b_cagr": 10.89,
+  "b_dd": -34.9,
+  "b_sharpe": 0.72,
+  "pass": false
+ },
+ "AQV4B8jR9Rw_spy": {
+  "cagr": 10.75,
+  "dd": -20.8,
+  "sharpe": 0.95,
+  "bench": "SPY",
+  "b_cagr": 10.56,
+  "b_dd": -55.2,
+  "b_sharpe": 0.73,
+  "pass": true
+ },
+ "AQV4B8jR9Rw_6040": {
+  "cagr": 10.75,
+  "dd": -20.8,
+  "sharpe": 0.95,
+  "bench": "60/40",
+  "b_cagr": 8.4,
+  "b_dd": -29.9,
+  "b_sharpe": 0.83,
+  "pass": true
+ },
+ "C_h6WzGDyuA_BTCUSD": {
+  "cagr": 87.7,
+  "dd": -75.9,
+  "sharpe": 0.83,
+  "b_cagr": 81.66,
+  "b_dd": -90.9,
+  "b_sharpe": 0.8,
+  "pass": true
+ },
+ "C_h6WzGDyuA_ETHUSD": {
+  "cagr": 111.68,
+  "dd": -67.2,
+  "sharpe": 1.0,
+  "b_cagr": 76.24,
+  "b_dd": -93.5,
+  "b_sharpe": 0.89,
+  "pass": true
+ }
+}

@@ -1,0 +1,20 @@
+Round 51: crypto second leg on other bar sizes (plan: results/ROUND51_PLAN.md). Today's XM costs; 1R = the second leg's 3-ATR stop; $ = R x $33.
+
+   2-hour bars: PASS; coins up 2/2; random copies +0.124R (beat 100%); x1.5 +0.742 / +0.569; old spreads 2017-22 +0.463
+        BUILD: 205 trades, win 52%, avg +0.759R, $+71/month, t 4.13, years up 5/6, worst drop $-165
+        CHECK: 83 trades, win 42%, avg +0.554R, $+63/month, t 1.54, years up 2/2, worst drop $-246
+        EXAM: 63 trades, win 33%, avg +0.316R, $+29/month, t 0.85, years up 2/2, worst drop $-416
+   4-hour bars: reference; coins up 2/2; random copies +0.296R (beat 100%); x1.5 +1.126 / +1.051; old spreads 2017-22 +0.971
+        BUILD: 117 trades, win 52%, avg +1.144R, $+61/month, t 3.68, years up 6/6, worst drop $-104
+        CHECK: 41 trades, win 44%, avg +1.030R, $+58/month, t 1.81, years up 2/2, worst drop $-136
+        EXAM: 30 trades, win 30%, avg +0.317R, $+14/month, t 0.77, years up 1/2, worst drop $-264
+   6-hour bars: PASS; coins up 2/2; random copies +0.560R (beat 97%); x1.5 +1.015 / +1.474; old spreads 2017-22 +0.854
+        BUILD: 91 trades, win 53%, avg +1.027R, $+43/month, t 3.41, years up 4/6, worst drop $-117
+        CHECK: 31 trades, win 58%, avg +1.488R, $+63/month, t 1.72, years up 2/2, worst drop $-150
+        EXAM: 20 trades, win 35%, avg +0.486R, $+14/month, t 1.17, years up 1/2, worst drop $-147
+   8-hour bars: PASS; coins up 2/2; random copies +0.604R (beat 96%); x1.5 +1.025 / +1.065; old spreads 2017-22 +1.038
+        BUILD: 69 trades, win 57%, avg +1.044R, $+33/month, t 2.85, years up 5/6, worst drop $-141
+        CHECK: 27 trades, win 52%, avg +1.087R, $+40/month, t 1.48, years up 2/2, worst drop $-105
+        EXAM: 17 trades, win 53%, avg +0.302R, $+7/month, t 0.87, years up 1/2, worst drop $-99
+
+Summary: 3 of 3 pass.

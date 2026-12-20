@@ -1,0 +1,156 @@
+[
+ {
+  "id": "ySWckp357xc",
+  "verdict": "not_testable",
+  "family": "gold EA black box",
+  "style": "Day trading",
+  "market_tf": "XAUUSD, EA run July 2026",
+  "claim": "$500 into $800; 7 wins, 5 losses",
+  "rule": "No entry rule spoken; only fixed $30 stop, $80 take profit, 0.2 lot. 'Previous day strategy' undefined.",
+  "own_test": "Shows EA tester run only; no rule disclosed.",
+  "note": "Black-box EA, no mechanical entry given."
+ },
+ {
+  "id": "e32cqnu8wVU",
+  "verdict": "duplicate",
+  "family": "Other: pairs trading",
+  "style": "Swing",
+  "market_tf": "Gold vs silver ratio, daily",
+  "claim": "Gold/silver ratio mean-reverts; ratio 75+ means buy silver, sell gold",
+  "rule": "Trade gold/silver ratio mean reversion: ratio historical average 55-68; when ratio very high (about 75+) favour silver over gold, expect reversion. Entry/exit levels vague. Transcript garbled.",
+  "own_test": "",
+  "note": "Ratio mean-reversion is pairs trading; silver not in universe; mixed-language garbled audio."
+ },
+ {
+  "id": "iO91OgzoPgQ",
+  "verdict": "not_testable",
+  "family": "HalfTrend indicator",
+  "style": "Trend",
+  "market_tf": "TradingView, unspecified",
+  "claim": "Quotes 400% return, 20% and 39% (garbled)",
+  "rule": "No usable rule heard; HalfTrend buy/sell labels coded in Pine, garbled transcript.",
+  "own_test": "",
+  "note": "No spoken mechanical rule; trend-flip indicator similar to SuperTrend anyway."
+ },
+ {
+  "id": "qBC-fNXa8Og",
+  "verdict": "duplicate",
+  "family": "Indicator signals and crosses (EMA/MACD/RSI/Bollinger/breakouts)",
+  "style": "Swing",
+  "market_tf": "Hero MotoCorp (India stock), weekly",
+  "claim": "MACD cross best: +2,170% vs buy-hold +1,341%, 80% win rate",
+  "rule": "Tests EMA 9/21, golden cross, RSI30 bounce, MACD cross, Bollinger reversal, 20/55-day breakout, volume breakout on one Indian stock.",
+  "own_test": "Few trades (1-5) on a single stock; no robustness.",
+  "note": "Standard indicator rules already failed; Indian stock untestable."
+ },
+ {
+  "id": "rd8ZHncGPCE",
+  "verdict": "not_strategy",
+  "family": "",
+  "style": "Day trading",
+  "market_tf": "TradingView",
+  "claim": "none",
+  "rule": "",
+  "own_test": "",
+  "note": "Strategy Tester tutorial; no trading rule."
+ },
+ {
+  "id": "yApullcg0M4",
+  "verdict": "not_strategy",
+  "family": "",
+  "style": "Day trading",
+  "market_tf": "MT5",
+  "claim": "none",
+  "rule": "",
+  "own_test": "",
+  "note": "MT5 no-trades troubleshooting tutorial."
+ },
+ {
+  "id": "T37DCFOEP40",
+  "verdict": "not_strategy",
+  "family": "",
+  "style": "Investing",
+  "market_tf": "stocks",
+  "claim": "none",
+  "rule": "",
+  "own_test": "",
+  "note": "Backtest methodology commentary; rules kept private."
+ },
+ {
+  "id": "sko-HlCcxQk",
+  "verdict": "not_testable",
+  "family": "options strangle allocation",
+  "style": "Investing",
+  "market_tf": "SPX options strangles, 16 years",
+  "claim": "Dynamic IVR-based allocation gives better P&L per risk than constant",
+  "rule": "Sell 30/20/16/10 delta strangles at 45 DTE, manage at 21 DTE; allocate 25% capital when IV rank below 15, up to 50% when above 30.",
+  "own_test": "",
+  "note": "Options strategy; no option data."
+ },
+ {
+  "id": "BqsuSJ3YETA",
+  "verdict": "duplicate",
+  "family": "Price action: ICT / SMC, Fibonacci (OTE 0.62-0.79)",
+  "style": "Day trading",
+  "market_tf": "USDJPY 5 min, NY session",
+  "claim": "Discretionary manual replay; small sample",
+  "rule": "Trade NY session in direction of daily bias; enter long at 62-79% Fibonacci OTE of last swing near round-number level; stop beyond prior daily high; target 1.5R.",
+  "own_test": "Manual bar replay of one week; 2 trades, mixed.",
+  "note": "Discretionary ICT/fib; already tested."
+ },
+ {
+  "id": "NzUNLjpcu40",
+  "verdict": "duplicate",
+  "family": "Price action: chart patterns (flags), break-and-retest, market structure",
+  "style": "Day trading",
+  "market_tf": "AUDUSD 1h, one month",
+  "claim": "Replay of a month; entries on flag retests, trailing under structure lows",
+  "rule": "After impulse push and small pullback/flag, enter above retest candle high; 12 pip stop; trail stop to structure lows. Discretionary.",
+  "own_test": "",
+  "note": "Discretionary with no strict rule; flags/retests tested."
+ },
+ {
+  "id": "ePDRLyMWYAM",
+  "verdict": "duplicate",
+  "family": "Price action: break-and-retest, support/resistance, previous-day levels",
+  "style": "Day trading",
+  "market_tf": "Tesla 2 min, thinkorswim",
+  "claim": "none",
+  "rule": "Mark prior day high/low/close and key levels; take break and retest entry, stop at candle low, 2R target.",
+  "own_test": "Two manual trades, one stop, one win.",
+  "note": "Tutorial of replay; break-and-retest tested; single stock intraday."
+ },
+ {
+  "id": "AmqAYdOKNk8",
+  "verdict": "duplicate",
+  "family": "Price action: ICT / SMC (sweeps, FVG, OTE)",
+  "style": "Day trading",
+  "market_tf": "Forex, 15m/4h replay",
+  "claim": "none",
+  "rule": "Liquidity sweep, structure shift, enter at 0.5-0.618 fib or fair value gap, 1:1 target. Discretionary.",
+  "own_test": "Manual replay; early trade lost.",
+  "note": "ICT/SMC already tested; transcript garbled."
+ },
+ {
+  "id": "mG_CGXdEpzE",
+  "verdict": "duplicate",
+  "family": "Price action: market structure (CHoCH), support/resistance, double top/bottom",
+  "style": "Day trading",
+  "market_tf": "EURUSD 1h/lower TF",
+  "claim": "10 winners, zero losses, 1:5 to 1:10 (cherry-picked)",
+  "rule": "Mark support/resistance on 1h; after change of character, enter on W/M pattern pullback at level, stop below lows, target 1:5.",
+  "own_test": "Hindsight showcase, not a test.",
+  "note": "Discretionary structure/CHoCH, hindsight picks; tested family."
+ },
+ {
+  "id": "iW6rcjA80n0",
+  "verdict": "not_testable",
+  "family": "Phase Flux proprietary strategy",
+  "style": "Day trading",
+  "market_tf": "NEAR crypto, 5m-1h",
+  "claim": "none",
+  "rule": "Proprietary adaptive momentum entry with volatility/phase filters; no formula given.",
+  "own_test": "",
+  "note": "Closed product demo of optimization workflow; no formula."
+ }
+]

@@ -1,0 +1,18 @@
+HUNT BATCH 12 - robustness of the TLT end-of-month rule (long last 4 days, short to day 7)
+
+   TLT long+short (base)                  584 trades, avg +0.301%, t +3.9 | 6.9%/yr, worst drop -22%, Sharpe 0.80 (hold 3.5%, -48%)
+   TLT long only                          292 trades, avg +0.297%, t +3.8 | 3.5%/yr, worst drop -13%, Sharpe 0.78 (hold 3.5%, -48%)
+   TLT long from 3th-last day             292 trades, avg +0.243%, t +3.7 | 2.9%/yr, worst drop -9%, Sharpe 0.75 (hold 3.5%, -48%)
+   TLT long from 5th-last day             292 trades, avg +0.284%, t +3.3 | 3.3%/yr, worst drop -13%, Sharpe 0.66 (hold 3.5%, -48%)
+   TLT short covered day 5                292 trades, avg +0.196%, t +1.5 | 2.1%/yr, worst drop -17%, Sharpe 0.31 (hold 3.5%, -48%)
+   TLT short covered day 9                292 trades, avg +0.280%, t +1.9 | 2.9%/yr, worst drop -23%, Sharpe 0.36 (hold 3.5%, -48%)
+   TLT long+short, costs x3               584 trades, avg +0.181%, t +2.3 | 3.9%/yr, worst drop -24%, Sharpe 0.48 (hold 3.5%, -48%)
+   IEF long+short                         584 trades, avg +0.097%, t +2.6 | 2.2%/yr, worst drop -11%, Sharpe 0.56 (hold 3.5%, -24%)
+   IEF long only                          292 trades, avg +0.164%, t +4.2 | 2.0%/yr, worst drop -6%, Sharpe 0.86 (hold 3.5%, -24%)
+   SHY long+short                         584 trades, avg -0.029%, t -3.6 | -0.7%/yr, worst drop -16%, Sharpe -0.82 (hold 2.0%, -6%)
+   SHY long only                          292 trades, avg +0.015%, t +1.9 | 0.2%/yr, worst drop -2%, Sharpe 0.39 (hold 2.0%, -6%)
+
+   years positive: 17 of 25; worst year -8.5% (2008)
+   by year: 2002 -4%, 2003 +5%, 2004 -2%, 2005 +7%, 2006 +2%, 2007 +9%, 2008 -8%, 2009 +21%, 2010 +29%, 2011 -6%, 2012 +12%, 2013 +15%, 2014 +7%, 2015 +19%, 2016 +7%, 2017 -1%, 2018 +15%, 2019 +11%, 2020 +4%, 2021 +9%, 2022 +24%, 2023 -1%, 2024 -0%, 2025 +8%, 2026 -2%
+   TLT long+short 2016+ only              261 trades, avg +0.295%, t +2.6 | 6.6%/yr, worst drop -16%, Sharpe 0.79 (hold -0.7%, -48%)
+   random 4-day long TLT windows (1,000 draws): avg -0.008% (97.5th pct +0.169%) vs rule +0.297% -> rule beats 99.9% of draws

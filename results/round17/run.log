@@ -1,0 +1,81 @@
+ROUND 17 - dollar filter on the gold bot, weekend-gap fade (plan: results/ROUND17_PLAN.md)
+$ = R x $33.
+
+A. DOLLAR-TREND FILTER ON THE GOLD TREND BOT (skip a long when the dollar index is above its EMA)
+  A skip if DXY > EMA20
+    BUILD: bot n 101 avg +0.26R $  12.2/mo drop $  -278 | filtered n  70 avg +0.28R $   9.0/mo drop $  -190 (at the bot's drop $  13.1/mo) -> better
+    CHECK: bot n  39 avg +0.43R $  23.3/mo drop $  -104 | filtered n  27 avg +0.52R $  19.3/mo drop $  -101 (at the bot's drop $  19.8/mo) -> not better
+    EXAM : not shown (failed BUILD or CHECK)
+  A skip if DXY > EMA50
+    BUILD: bot n 101 avg +0.26R $  12.2/mo drop $  -278 | filtered n  62 avg +0.32R $   9.1/mo drop $  -218 (at the bot's drop $  11.6/mo) -> not better
+    CHECK: bot n  39 avg +0.43R $  23.3/mo drop $  -104 | filtered n  24 avg +0.38R $  12.6/mo drop $  -114 (at the bot's drop $  11.4/mo) -> not better
+    EXAM : not shown (failed BUILD or CHECK)
+  A skip if DXY > EMA100
+    BUILD: bot n 101 avg +0.26R $  12.2/mo drop $  -278 | filtered n  54 avg +0.33R $   8.2/mo drop $  -203 (at the bot's drop $  11.2/mo) -> not better
+    CHECK: bot n  39 avg +0.43R $  23.3/mo drop $  -104 | filtered n  22 avg +0.39R $  11.8/mo drop $  -101 (at the bot's drop $  12.1/mo) -> not better
+    EXAM : not shown (failed BUILD or CHECK)
+
+B. WEEKEND-GAP FADE (enter 30 min after the Sunday reopen, target the Friday close, out by Monday 12:00 NY)
+  B k 0.10
+    BUILD pooled n  853 avg -0.137R day-t -4.19 yrs up 0/6 months up 35% = $ -4.52/trade $ -53.5/mo -> fail
+           GOLD   n  120 avg +0.050R day-t +0.69 yrs up 4/6 months up 53% = $ +1.65/trade $  +2.8/mo
+           EURUSD n   86 avg -0.203R day-t -2.33 yrs up 3/6 months up 44% = $ -6.69/trade $  -8.0/mo
+           GBPUSD n  108 avg -0.241R day-t -3.17 yrs up 0/6 months up 42% = $ -7.94/trade $ -11.9/mo
+           USDJPY n  106 avg -0.068R day-t -0.90 yrs up 2/6 months up 54% = $ -2.25/trade $  -3.3/mo
+           USDCHF n   86 avg -0.292R day-t -3.69 yrs up 1/6 months up 49% = $ -9.65/trade $ -11.5/mo
+           USDCAD n  108 avg -0.184R day-t -2.48 yrs up 1/6 months up 46% = $ -6.06/trade $  -9.1/mo
+           AUDUSD n  112 avg -0.070R day-t -0.96 yrs up 2/6 months up 55% = $ -2.30/trade $  -3.6/mo
+           NZDUSD n  127 avg -0.152R day-t -2.29 yrs up 2/6 months up 40% = $ -5.03/trade $  -8.9/mo
+    CHECK pooled n  178 avg -0.153R day-t -2.09 yrs up 0/2 months up 42% = $ -5.05/trade $ -37.4/mo -> fail
+           GOLD   n   31 avg +0.005R day-t +0.03 yrs up 1/2 months up 60% = $ +0.17/trade $  +0.2/mo
+           EURUSD n   30 avg -0.062R day-t -0.45 yrs up 0/2 months up 62% = $ -2.06/trade $  -2.6/mo
+           GBPUSD n   21 avg -0.078R day-t -0.51 yrs up 0/2 months up 57% = $ -2.58/trade $  -2.3/mo
+           USDJPY n   23 avg -0.351R day-t -2.24 yrs up 0/2 months up 29% = $-11.57/trade $ -11.1/mo
+           USDCHF n   13 avg -0.385R day-t -1.90 yrs up 0/2 months up 33% = $-12.72/trade $  -6.9/mo
+           USDCAD n   22 avg -0.071R day-t -0.45 yrs up 0/2 months up 67% = $ -2.33/trade $  -2.1/mo
+           AUDUSD n   22 avg -0.254R day-t -1.63 yrs up 0/2 months up 50% = $ -8.39/trade $  -7.7/mo
+           NZDUSD n   16 avg -0.228R day-t -1.36 yrs up 0/2 months up 45% = $ -7.52/trade $  -5.0/mo
+    EXAM : not shown (failed BUILD or CHECK)
+  B k 0.25
+    BUILD pooled n  259 avg -0.133R day-t -1.84 yrs up 2/6 months up 40% = $ -4.40/trade $ -15.8/mo -> fail
+           GOLD   n   42 avg -0.043R day-t -0.31 yrs up 2/6 months up 45% = $ -1.40/trade $  -0.8/mo
+           EURUSD n   26 avg -0.143R day-t -0.76 yrs up 2/6 months up 43% = $ -4.73/trade $  -1.7/mo
+           GBPUSD n   32 avg -0.214R day-t -1.30 yrs up 2/6 months up 39% = $ -7.05/trade $  -3.1/mo
+           USDJPY n   34 avg -0.041R day-t -0.27 yrs up 1/6 months up 48% = $ -1.35/trade $  -0.6/mo
+           USDCHF n   31 avg -0.260R day-t -1.78 yrs up 1/5 months up 50% = $ -8.59/trade $  -3.7/mo
+           USDCAD n   25 avg -0.269R day-t -1.59 yrs up 1/6 months up 32% = $ -8.88/trade $  -3.1/mo
+           AUDUSD n   33 avg +0.029R day-t +0.19 yrs up 2/6 months up 57% = $ +0.96/trade $  +0.4/mo
+           NZDUSD n   36 avg -0.194R day-t -1.35 yrs up 3/6 months up 46% = $ -6.39/trade $  -3.2/mo
+    CHECK pooled n   68 avg -0.289R day-t -1.89 yrs up 0/2 months up 38% = $ -9.52/trade $ -27.0/mo -> fail
+           GOLD   n   11 avg +0.120R day-t +0.42 yrs up 1/2 months up 50% = $ +3.96/trade $  +1.8/mo
+           EURUSD n   11 avg -0.275R day-t -1.03 yrs up 0/2 months up 29% = $ -9.08/trade $  -4.2/mo
+           GBPUSD n    6 avg -0.242R day-t -0.71 yrs up 1/2 months up 40% = $ -8.00/trade $  -2.0/mo
+           USDJPY n   11 avg -0.503R day-t -1.95 yrs up 0/2 months up 22% = $-16.59/trade $  -7.6/mo
+           USDCHF n    9 avg -0.393R day-t -1.53 yrs up 0/2 months up 43% = $-12.96/trade $  -4.9/mo
+           USDCAD n    4 avg -0.591R day-t -1.45 yrs up 0/2 months up 33% = $-19.51/trade $  -3.3/mo
+           AUDUSD n    8 avg -0.415R day-t -1.41 yrs up 1/2 months up 20% = $-13.69/trade $  -4.6/mo
+           NZDUSD n    8 avg -0.214R day-t -0.82 yrs up 0/2 months up 50% = $ -7.07/trade $  -2.4/mo
+    EXAM : not shown (failed BUILD or CHECK)
+  B k 0.50
+    BUILD pooled n   79 avg +0.084R day-t +0.70 yrs up 4/5 months up 56% = $ +2.78/trade $  +3.1/mo -> fail
+           GOLD   n   18 avg +0.170R day-t +1.05 yrs up 3/5 months up 57% = $ +5.63/trade $  +1.4/mo
+           EURUSD n    6 avg +0.116R day-t +0.31 yrs up 3/5 months up 60% = $ +3.84/trade $  +0.3/mo
+           GBPUSD n    6 avg +0.335R day-t +1.05 yrs up 4/4 months up 80% = $+11.04/trade $  +0.9/mo
+           USDJPY n   16 avg -0.143R day-t -0.74 yrs up 2/5 months up 46% = $ -4.73/trade $  -1.1/mo
+           USDCHF n    8 avg +0.006R day-t +0.02 yrs up 1/3 months up 43% = $ +0.19/trade $  +0.0/mo
+           USDCAD n    8 avg -0.288R day-t -1.14 yrs up 1/4 months up 14% = $ -9.50/trade $  -1.1/mo
+           AUDUSD n    9 avg +0.266R day-t +1.19 yrs up 4/5 months up 71% = $ +8.79/trade $  +1.1/mo
+           NZDUSD n    8 avg +0.381R day-t +1.46 yrs up 3/4 months up 83% = $+12.57/trade $  +1.4/mo
+    CHECK pooled n   24 avg -0.253R day-t -1.40 yrs up 0/2 months up 33% = $ -8.35/trade $  -8.3/mo -> fail
+           GOLD   n    5 avg +0.264R day-t +0.69 yrs up 1/2 months up 60% = $ +8.72/trade $  +1.8/mo
+           EURUSD n    7 avg -0.642R day-t -2.53 yrs up 0/2 months up 20% = $-21.20/trade $  -6.2/mo
+           GBPUSD n    2
+           USDJPY n    4 avg -0.541R day-t -1.18 yrs up 0/2 months up 25% = $-17.85/trade $  -3.0/mo
+           USDCHF n    3 avg -0.499R day-t -1.00 yrs up 0/1 months up 50% = $-16.47/trade $  -2.1/mo
+           USDCAD n    1
+           AUDUSD n    1
+           NZDUSD n    1
+    EXAM : not shown (failed BUILD or CHECK)
+
+PASSES: 0 -> none
+(run time 18 s)

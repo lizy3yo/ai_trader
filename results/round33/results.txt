@@ -1,0 +1,32 @@
+Round 33: fade 20-hour stretches only in calm hours (plan: results/ROUND33_PLAN.md). Today's XM costs; 1R = 0.5 ATR; $ = R x $33.
+
+A. The same fade in calm / all / storm hours: average R (trades) per period
+   FX     Z2  : CALM BUILD -0.072 (3266) CHECK -0.091 (1082) EXAM -0.055 (1050) | ALL BUILD -0.079 (14413) CHECK -0.076 (4749) EXAM -0.102 (4420) | STORM BUILD -0.089 (8102) CHECK -0.067 (2625) EXAM -0.124 (2437)
+   FX     Z15 : CALM BUILD -0.068 (6913) CHECK -0.086 (2289) EXAM -0.057 (2173) | ALL BUILD -0.076 (21865) CHECK -0.071 (7311) EXAM -0.097 (6907) | STORM BUILD -0.083 (11747) CHECK -0.070 (3814) EXAM -0.111 (3648)
+   GOLD   Z2  : CALM BUILD +0.015 (338) CHECK -0.042 (87) EXAM -0.058 (168) | ALL BUILD -0.043 (1948) CHECK -0.034 (672) EXAM -0.048 (606) | STORM BUILD -0.072 (964) CHECK -0.027 (366) EXAM -0.066 (274)
+   GOLD   Z15 : CALM BUILD -0.023 (837) CHECK -0.031 (216) EXAM -0.011 (368) | ALL BUILD -0.044 (2991) CHECK -0.015 (1041) EXAM -0.059 (966) | STORM BUILD -0.048 (1475) CHECK -0.031 (550) EXAM -0.094 (423)
+   CRYPTO Z2  : CALM BUILD -0.021 (792) CHECK -0.087 (215) EXAM -0.060 (264) | ALL BUILD -0.117 (3917) CHECK -0.128 (1949) EXAM -0.111 (1783) | STORM BUILD -0.171 (2099) CHECK -0.134 (1290) EXAM -0.134 (1181)
+   CRYPTO Z15 : CALM BUILD -0.024 (1672) CHECK -0.068 (433) EXAM -0.042 (516) | ALL BUILD -0.096 (5917) CHECK -0.117 (2760) EXAM -0.107 (2649) | STORM BUILD -0.151 (2992) CHECK -0.125 (1780) EXAM -0.139 (1680)
+
+B. Candidates (CALM hours only)
+   group  level | 2023-24: trades  win%   avg R  $/mo    t  mkts+ random avg(beat) x1.5  vs ALL | 2025-26: trades  avg R  $/mo  x1.5 | gate
+   FX     Z2    |   1082   42%  -0.091  -135 -4.25  0/7 -0.081(24%)  -0.130  -0.076 |   1050  -0.055   -84  -0.097 | fail
+        CHECK: win 42%, avg win +0.30R, longest losing streak 12, worst drop $-3,621, months up 12%
+        EXAM: win 47%, avg win +0.34R, longest losing streak 12, worst drop $-2,107, months up 26%
+   FX     Z15   |   2289   43%  -0.086  -270 -4.66  0/7 -0.078(20%)  -0.125  -0.071 |   2173  -0.057  -178  -0.095 | fail
+        CHECK: win 43%, avg win +0.30R, longest losing streak 15, worst drop $-6,989, months up 17%
+        EXAM: win 46%, avg win +0.34R, longest losing streak 22, worst drop $-4,270, months up 17%
+   GOLD   Z2    |     87   48%  -0.042    -5 -1.15  0/1 -0.027(40%)  -0.050  -0.034 |    168  -0.058   -14  -0.065 | fail
+        CHECK: win 48%, avg win +0.28R, longest losing streak 10, worst drop $-161, months up 29%
+        EXAM: win 51%, avg win +0.37R, longest losing streak 5, worst drop $-465, months up 35%
+   GOLD   Z15   |    216   54%  -0.031    -9 -1.15  0/1 -0.041(64%)  -0.040  -0.015 |    368  -0.011    -6  -0.015 | fail
+        CHECK: win 54%, avg win +0.28R, longest losing streak 5, worst drop $-359, months up 38%
+        EXAM: win 54%, avg win +0.40R, longest losing streak 6, worst drop $-444, months up 39%
+   CRYPTO Z2    |    215   57%  -0.087   -26 -3.15  0/2 -0.071(36%)  -0.123  -0.128 |    264  -0.060   -23  -0.086 | fail
+        CHECK: win 57%, avg win +0.25R, longest losing streak 4, worst drop $-624, months up 29%
+        EXAM: win 50%, avg win +0.27R, longest losing streak 9, worst drop $-548, months up 30%
+   CRYPTO Z15   |    433   56%  -0.068   -40 -3.06  0/2 -0.083(74%)  -0.085  -0.117 |    516  -0.042   -31  -0.059 | fail
+        CHECK: win 56%, avg win +0.26R, longest losing streak 6, worst drop $-1,070, months up 25%
+        EXAM: win 55%, avg win +0.27R, longest losing streak 8, worst drop $-816, months up 39%
+
+Summary: 0 pass 2023-24, 0 pass both (of 6).

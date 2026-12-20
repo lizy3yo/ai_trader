@@ -1,0 +1,101 @@
+# Search round 6 (2026-11-27): named traders and their setups, cycles, intermarket ratios, FX flow timing, crypto
+# market-structure quirks, less common indicators and chart methods, portfolio construction, ML/sentiment results.
+Mark Fisher ACD method
+Jeff Cooper hit and run setups
+Stockbee momentum burst strategy
+episodic pivot strategy backtest
+pocket pivot strategy backtest
+high tight flag backtest
+Dan Zanger strategy
+Oliver Velez strategy backtest
+Brian Shannon moving average strategy
+Ross Cameron strategy backtest
+Cesar Alvarez strategy backtest
+Michael Harris price action lab
+Andrea Unger strategy
+Welles Wilder strategy backtest
+Joseph Granville strategy
+presidential cycle stock market backtest
+decennial cycle stock market
+four year cycle bitcoin strategy
+midterm election year stock market strategy
+triple witching strategy backtest
+pre FOMC drift strategy
+gotobi day USDJPY strategy
+month end rebalancing FX flows strategy
+London gold fix strategy
+hour of day seasonality forex backtest
+intraday seasonality gold backtest
+Sydney open forex strategy
+bitcoin CME gap strategy backtest
+bitcoin hour of day strategy
+bitcoin ETF flows strategy
+altcoin season index strategy
+stablecoin supply bitcoin strategy
+crypto liquidation strategy backtest
+copper gold ratio strategy
+gold oil ratio strategy
+dollar index gold strategy backtest
+high yield credit spread stock market timing
+intermarket analysis strategy backtest
+bond stock correlation strategy
+yield spread market timing backtest
+TD sequential backtest results
+DeMarker indicator strategy
+Hikkake pattern backtest
+Ross hook strategy
+1 2 3 reversal pattern backtest
+Andrews pitchfork strategy backtest
+Murrey math lines strategy
+Chande momentum oscillator strategy
+ultimate oscillator strategy backtest
+know sure thing indicator strategy
+detrended price oscillator strategy
+klinger oscillator strategy
+accumulation distribution line strategy
+relative vigor index strategy
+stochastic momentum index strategy
+mass index reversal bulge strategy
+Hurst exponent trading strategy
+fractal dimension trading
+ATR channel breakout strategy backtest
+three day pullback strategy backtest
+buy at all time highs backtest
+buy after 10 percent drop backtest
+monthly RSI S&P 500 strategy
+sector ETF mean reversion strategy
+country ETF momentum strategy
+global market rotation strategy backtest
+minimum variance portfolio backtest
+hierarchical risk parity backtest
+maximum diversification portfolio
+rebalancing bands portfolio backtest
+gold allocation portfolio backtest
+bitcoin allocation portfolio backtest
+trend following stocks universe backtest
+short selling strategy backtest results
+parabolic short strategy
+first red day strategy
+VIX ETF mean reversion strategy
+VXX strategy backtest
+genetic algorithm trading strategy results
+random forest trading strategy backtest
+XGBoost trading strategy backtest
+reinforcement learning trading bot results
+LLM trading agent backtest
+twitter sentiment trading strategy backtest
+google trends trading strategy
+wallstreetbets sentiment strategy
+news sentiment trading backtest
+order book imbalance strategy
+spread trading futures strategy backtest
+calendar spread futures strategy
+commodity term structure strategy
+roll yield strategy commodities
+FX value strategy PPP
+interest rate differential forex strategy
+central bank trading strategy forex
+quarter end rebalancing strategy
+opening auction strategy
+closing auction imbalance strategy
+MOC imbalance strategy

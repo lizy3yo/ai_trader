@@ -1,0 +1,33 @@
+807928 library trades, 102 entries x 22 markets, 2017-2026
+
+== STANDARD spread (control): per market x entry BUILD 2017-22 t >= 3 (>= 60) -> CHECK 2023-24 > 0, t >= 1.5 -> EXAM 2025-26 > 0
+   build survivors 0, check 0, PASS 0
+
+== ULTRA LOW spread: per market x entry BUILD 2017-22 t >= 3 (>= 60) -> CHECK 2023-24 > 0, t >= 1.5 -> EXAM 2025-26 > 0
+   build survivors 0, check 0, PASS 0
+
+== average gain per trade from the lower spread (R), by market and timeframe
+tf             1h     4h      D
+sym                            
+AUDUSD      0.036  0.015  0.019
+AUS200Cash  0.025  0.010  0.003
+BTCUSD      0.091  0.105  0.035
+CA60Cash    0.016  0.006  0.004
+ETHUSD      0.056  0.060  0.012
+EU50Cash    0.021  0.009  0.006
+EURUSD      0.027  0.014  0.012
+FRA40Cash   0.007  0.003  0.002
+GBPUSD      0.027  0.011  0.018
+GER40Cash   0.004  0.003  0.002
+GOLD        0.016  0.008  0.003
+HK50Cash    0.014  0.007  0.003
+JP225Cash   0.015  0.007  0.005
+NZDUSD      0.035  0.015  0.015
+UK100Cash   0.015  0.007  0.005
+US100Cash   0.012  0.005  0.002
+US2000Cash  0.008  0.003  0.001
+US30Cash    0.009  0.004  0.001
+US500Cash   0.006  0.002  0.001
+USDCAD      0.033  0.015  0.014
+USDCHF      0.047  0.018  0.028
+USDJPY      0.027  0.012  0.012

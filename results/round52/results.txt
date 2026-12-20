@@ -1,0 +1,76 @@
+Round 52: the second leg on gold, FX majors and crypto shorts (plan: results/ROUND52_PLAN.md). Today's XM costs; 1R = the second leg's 3-ATR stop; $ = R x $33.
+
+   GOLD LONG 2-hour: fail; markets up 1/1; random copies +0.013R (beat 93%); x1.5 +0.147 / +0.102; old spreads 2017-22 +0.147
+        BUILD: 94 trades, win 38%, avg +0.160R, $+7/month, t 0.86, years up 3/6, worst drop $-311
+        CHECK: 43 trades, win 42%, avg +0.107R, $+6/month, t 0.52, years up 1/2, worst drop $-141
+        EXAM: 44 trades, win 39%, avg +0.053R, $+3/month, t 0.28, years up 1/2, worst drop $-174
+   GOLD LONG 4-hour: fail; markets up 1/1; random copies +0.086R (beat 59%); x1.5 +0.094 / +0.095; old spreads 2017-22 +0.092
+        BUILD: 56 trades, win 39%, avg +0.103R, $+3/month, t 0.46, years up 3/6, worst drop $-227
+        CHECK: 25 trades, win 36%, avg +0.098R, $+3/month, t 0.30, years up 1/2, worst drop $-190
+        EXAM: 23 trades, win 43%, avg +0.329R, $+11/month, t 0.88, years up 2/2, worst drop $-93
+   GOLD SHORT 2-hour: fail; markets up 0/1; random copies -0.038R (beat 57%); x1.5 -0.026 / -0.003; old spreads 2017-22 -0.033
+        BUILD: 76 trades, win 37%, avg -0.021R, $-1/month, t -0.21, years up 2/6, worst drop $-249
+        CHECK: 25 trades, win 28%, avg +0.002R, $+0/month, t 0.01, years up 1/2, worst drop $-184
+        EXAM: 25 trades, win 36%, avg +0.154R, $+6/month, t 0.51, years up 1/2, worst drop $-121
+   GOLD SHORT 4-hour: fail; markets up 0/1; random copies +0.034R (beat 10%); x1.5 -0.150 / +0.051; old spreads 2017-22 -0.155
+        BUILD: 42 trades, win 31%, avg -0.147R, $-3/month, t -1.32, years up 2/6, worst drop $-273
+        CHECK: 10 trades, win 30%, avg +0.054R, $+1/month, t 0.13, years up 1/2, worst drop $-82
+        EXAM: 15 trades, win 27%, avg -0.183R, $-4/month, t -0.70, years up 0/2, worst drop $-154
+   FX LONG 2-hour: fail; markets up 2/7; random copies -0.002R (beat 4%); x1.5 -0.095 / -0.145; old spreads 2017-22 -0.073
+        BUILD: 618 trades, win 32%, avg -0.072R, $-21/month, t -1.54, years up 1/6, worst drop $-1,512
+        CHECK: 200 trades, win 32%, avg -0.138R, $-38/month, t -1.71, years up 0/2, worst drop $-1,094
+        EXAM: 183 trades, win 30%, avg -0.005R, $-1/month, t -0.03, years up 1/2, worst drop $-781
+          EURUSD : BUILD 94 tr -0.221R $-10/mo | CHECK 24 tr -0.120R $-4/mo | EXAM 25 tr +0.034R $+1/mo
+          GBPUSD : BUILD 89 tr -0.080R $-3/mo | CHECK 29 tr +0.066R $+3/mo | EXAM 26 tr -0.031R $-1/mo
+          USDJPY : BUILD 96 tr +0.201R $+9/mo | CHECK 42 tr -0.179R $-10/mo | EXAM 32 tr -0.202R $-9/mo
+          USDCHF : BUILD 70 tr +0.082R $+3/mo | CHECK 24 tr -0.046R $-2/mo | EXAM 27 tr -0.093R $-4/mo
+          USDCAD : BUILD 95 tr -0.060R $-3/mo | CHECK 31 tr +0.058R $+2/mo | EXAM 22 tr +0.663R $+21/mo
+          AUDUSD : BUILD 86 tr -0.192R $-8/mo | CHECK 25 tr -0.377R $-13/mo | EXAM 27 tr -0.169R $-7/mo
+          NZDUSD : BUILD 88 tr -0.225R $-9/mo | CHECK 25 tr -0.411R $-14/mo | EXAM 24 tr -0.084R $-3/mo
+   FX LONG 4-hour: fail; markets up 2/7; random copies +0.062R (beat 0%); x1.5 -0.057 / +0.001; old spreads 2017-22 -0.053
+        BUILD: 313 trades, win 32%, avg -0.053R, $-8/month, t -0.99, years up 4/6, worst drop $-988
+        CHECK: 100 trades, win 38%, avg +0.002R, $+0/month, t 0.01, years up 1/2, worst drop $-579
+        EXAM: 94 trades, win 36%, avg +0.002R, $+0/month, t 0.01, years up 1/2, worst drop $-357
+          EURUSD : BUILD 42 tr -0.159R $-3/mo | CHECK 16 tr -0.242R $-5/mo | EXAM 14 tr +0.006R $+0/mo
+          GBPUSD : BUILD 50 tr -0.102R $-2/mo | CHECK 10 tr +0.591R $+8/mo | EXAM 16 tr -0.069R $-2/mo
+          USDJPY : BUILD 44 tr +0.245R $+5/mo | CHECK 20 tr +0.205R $+6/mo | EXAM 12 tr -0.332R $-6/mo
+          USDCHF : BUILD 35 tr +0.215R $+3/mo | CHECK 12 tr +0.018R $+0/mo | EXAM 14 tr -0.309R $-6/mo
+          USDCAD : BUILD 56 tr -0.180R $-5/mo | CHECK 17 tr -0.021R $-1/mo | EXAM 15 tr +0.539R $+12/mo
+          AUDUSD : BUILD 42 tr -0.086R $-2/mo | CHECK 15 tr -0.197R $-4/mo | EXAM 10 tr +0.132R $+2/mo
+          NZDUSD : BUILD 44 tr -0.217R $-4/mo | CHECK 10 tr -0.287R $-4/mo | EXAM 13 tr +0.005R $+0/mo
+   FX SHORT 2-hour: fail; markets up 4/7; random copies -0.012R (beat 34%); x1.5 -0.054 / -0.164; old spreads 2017-22 -0.029
+        BUILD: 623 trades, win 37%, avg -0.029R, $-8/month, t -0.49, years up 4/6, worst drop $-1,305
+        CHECK: 209 trades, win 30%, avg -0.145R, $-42/month, t -1.58, years up 0/2, worst drop $-1,384
+        EXAM: 203 trades, win 30%, avg -0.188R, $-55/month, t -2.35, years up 0/2, worst drop $-1,490
+          EURUSD : BUILD 96 tr -0.007R $-0/mo | CHECK 30 tr -0.123R $-5/mo | EXAM 24 tr -0.105R $-4/mo
+          GBPUSD : BUILD 85 tr +0.072R $+3/mo | CHECK 28 tr -0.194R $-7/mo | EXAM 30 tr -0.194R $-8/mo
+          USDJPY : BUILD 97 tr -0.255R $-11/mo | CHECK 29 tr -0.045R $-2/mo | EXAM 24 tr -0.175R $-6/mo
+          USDCHF : BUILD 84 tr +0.027R $+1/mo | CHECK 29 tr +0.082R $+3/mo | EXAM 33 tr -0.259R $-12/mo
+          USDCAD : BUILD 83 tr -0.136R $-5/mo | CHECK 29 tr -0.297R $-12/mo | EXAM 34 tr -0.284R $-14/mo
+          AUDUSD : BUILD 90 tr +0.058R $+2/mo | CHECK 32 tr -0.295R $-13/mo | EXAM 24 tr -0.004R $-0/mo
+          NZDUSD : BUILD 88 tr +0.059R $+2/mo | CHECK 32 tr -0.132R $-6/mo | EXAM 34 tr -0.215R $-10/mo
+   FX SHORT 4-hour: fail; markets up 3/7; random copies -0.027R (beat 60%); x1.5 -0.023 / -0.163; old spreads 2017-22 -0.007
+        BUILD: 327 trades, win 37%, avg -0.007R, $-1/month, t -0.09, years up 3/6, worst drop $-1,066
+        CHECK: 105 trades, win 30%, avg -0.151R, $-22/month, t -1.42, years up 0/2, worst drop $-717
+        EXAM: 104 trades, win 31%, avg -0.122R, $-18/month, t -0.94, years up 1/2, worst drop $-802
+          EURUSD : BUILD 49 tr +0.044R $+1/mo | CHECK 16 tr -0.254R $-6/mo | EXAM 12 tr +0.300R $+5/mo
+          GBPUSD : BUILD 51 tr -0.023R $-1/mo | CHECK 13 tr -0.217R $-4/mo | EXAM 14 tr +0.052R $+1/mo
+          USDJPY : BUILD 50 tr -0.230R $-5/mo | CHECK 18 tr -0.382R $-9/mo | EXAM 14 tr -0.365R $-7/mo
+          USDCHF : BUILD 45 tr -0.021R $-0/mo | CHECK 13 tr +0.206R $+4/mo | EXAM 18 tr -0.338R $-9/mo
+          USDCAD : BUILD 42 tr +0.002R $+0/mo | CHECK 13 tr -0.046R $-1/mo | EXAM 17 tr -0.055R $-1/mo
+          AUDUSD : BUILD 50 tr -0.050R $-1/mo | CHECK 19 tr -0.287R $-8/mo | EXAM 12 tr -0.011R $-0/mo
+          NZDUSD : BUILD 40 tr +0.291R $+5/mo | CHECK 13 tr +0.100R $+2/mo | EXAM 17 tr -0.278R $-7/mo
+   CRYPTO SHORT 2-hour: fail; markets up 2/2; random copies +0.041R (beat 98%); x1.5 +0.227 / +0.107; old spreads 2017-22 -0.018
+        BUILD: 172 trades, win 37%, avg +0.237R, $+19/month, t 0.95, years up 3/6, worst drop $-493
+        CHECK: 60 trades, win 35%, avg +0.138R, $+11/month, t 0.57, years up 2/2, worst drop $-271
+        EXAM: 81 trades, win 33%, avg +0.099R, $+11/month, t 0.47, years up 1/2, worst drop $-298
+          BTCUSD : BUILD 83 tr +0.290R $+11/mo | CHECK 32 tr +0.068R $+3/mo | EXAM 48 tr -0.075R $-5/mo
+          ETHUSD : BUILD 89 tr +0.189R $+8/mo | CHECK 28 tr +0.219R $+8/mo | EXAM 33 tr +0.352R $+17/mo
+   CRYPTO SHORT 4-hour: fail; markets up 2/2; random copies +0.125R (beat 82%); x1.5 +0.227 / -0.213; old spreads 2017-22 +0.071
+        BUILD: 91 trades, win 31%, avg +0.234R, $+10/month, t 0.82, years up 3/6, worst drop $-318
+        CHECK: 33 trades, win 30%, avg -0.176R, $-8/month, t -0.96, years up 0/2, worst drop $-272
+        EXAM: 36 trades, win 42%, avg +0.387R, $+20/month, t 1.05, years up 1/2, worst drop $-220
+          BTCUSD : BUILD 43 tr +0.348R $+7/mo | CHECK 14 tr -0.130R $-3/mo | EXAM 18 tr +0.398R $+10/mo
+          ETHUSD : BUILD 48 tr +0.131R $+3/mo | CHECK 19 tr -0.210R $-5/mo | EXAM 18 tr +0.376R $+10/mo
+
+Summary: 0 of 10 pass.
