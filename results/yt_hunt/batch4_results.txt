@@ -1,0 +1,47 @@
+HUNT BATCH 4 - results (plan: results/yt_hunt/batch4_PLAN.md)
+
+== 1 Noise-area intraday breakout with VWAP trail, flat at 16:00 (Quantified Strategies / Zarattini paper)
+   US500Cash VWAP trail: 1790 trades, win 37%, avg +0.009% per trade, t +0.7, halves +0.011/+0.007% | unlevered 1.6%/yr, worst drop -15%, Sharpe 0.29 | paper sizing (2% vol, max 4x) 6.6%/yr, drop -33%, Sharpe 0.55 | buy-hold 12.6%/yr, drop -34%, Sharpe 0.80
+      by year (unlevered %): 2018:+5 2019:-3 2020:-6 2021:+6 2022:+13 2023:+7 2024:+0 2025:+0 2026:-7
+   US500Cash band only : 1790 trades, win 37%, avg +0.009% per trade, t +0.7, halves +0.011/+0.007% | unlevered 1.6%/yr, worst drop -15%, Sharpe 0.29 | paper sizing (2% vol, max 4x) 6.6%/yr, drop -33%, Sharpe 0.55 | buy-hold 12.6%/yr, drop -34%, Sharpe 0.80
+      by year (unlevered %): 2018:+5 2019:-3 2020:-6 2021:+6 2022:+13 2023:+7 2024:+0 2025:+0 2026:-7
+   US100Cash VWAP trail: 1733 trades, win 40%, avg +0.047% per trade, t +3.1, halves +0.046/+0.048% | unlevered 9.8%/yr, worst drop -8%, Sharpe 1.26 | paper sizing (2% vol, max 4x) 15.0%/yr, drop -16%, Sharpe 1.15 | buy-hold 17.4%/yr, drop -36%, Sharpe 0.88
+      by year (unlevered %): 2018:+15 2019:-2 2020:+9 2021:+6 2022:+16 2023:+15 2024:+8 2025:+10 2026:+5
+   US100Cash band only : 1733 trades, win 40%, avg +0.047% per trade, t +3.1, halves +0.046/+0.048% | unlevered 9.8%/yr, worst drop -8%, Sharpe 1.26 | paper sizing (2% vol, max 4x) 15.0%/yr, drop -16%, Sharpe 1.15 | buy-hold 17.4%/yr, drop -36%, Sharpe 0.88
+      by year (unlevered %): 2018:+15 2019:-2 2020:+9 2021:+6 2022:+16 2023:+15 2024:+8 2025:+10 2026:+5
+
+== 2 TQQQ / GLD / BIL thirds with +-30% bands, monthly check (Jacob Analyzing)
+   2010-03 -> 2026-11 (21 rebalances): CAGR 18.2%, worst drop -42%, Sharpe 0.93 | SPY 13.7%, -34%, 0.95 -> fail
+      QQQ same window: 18.1%/yr, worst drop -35%, Sharpe 1.01
+      2010-2018: 18.0%/yr drop -18% Sharpe 1.04 | SPY 14.1% -19% 1.13
+      2018-2027: 18.2%/yr drop -42% Sharpe 0.83 | SPY 13.3% -34% 0.82
+      bands 80%/120%: 18.0%/yr drop -39% Sharpe 0.92
+      bands 60%/140%: 18.3%/yr drop -39% Sharpe 0.91
+      bands 50%/150%: 19.2%/yr drop -40% Sharpe 0.94
+      plain yearly rebalance thirds: 19.7%/yr drop -32% Sharpe 0.98
+
+== 3 ETF momentum rotation, score 1m + 2m return (Techno Charts, US analog of the NSE ETF list)
+   top 2, sell below rank 4, 2004-2026 (264 buys): CAGR 9.6%, worst drop -39%, Sharpe 0.69 | SPY 10.6%, -55%, 0.76 -> fail
+   top 5, sell below rank 8, 2004-2026 (370 buys): CAGR 11.2%, worst drop -33%, Sharpe 0.94 | SPY 10.6%, -55%, 0.76 -> PASS
+   top 2, sell below rank 2, 2004-2026 (370 buys): CAGR 8.5%, worst drop -29%, Sharpe 0.64 | SPY 10.6%, -55%, 0.76 -> fail
+   equal weight all 13, yearly rebalance: CAGR 9.7%, worst drop -45%, Sharpe 0.80 | SPY 10.6%, -55%, 0.76 -> PASS
+
+== 4 Hull Suite (9) + SMMA100 + SMA800 + CMO(200) vs EMA20, stop 2 ATR(50), half at 1R, rest 2R (TradeSmart)
+   US500 M15 (video market): 2102 trades, win 46%, avg -0.079R, t -3.3, markets + 0/1, halves -0.077/-0.080, coin -0.060 | best session NY pm 12-17 (-0.004) -> fail
+   11 markets M15: 24325 trades, win 40%, avg -0.211R, t -31.6, markets + 0/11, halves -0.214/-0.207, coin -0.188 | best session Asia 19-03 (-0.187) -> fail
+
+== 5 BB(40, 2.5) breakout above EMA200, exit Force Index EMA55 < 0, stop 2 ATR, long only (Quant Tactics)
+   BTC + ETH H4: 243 trades, win 42%, avg +1.468R, t +4.8, markets + 2/2, halves +1.788/+1.150, coin +0.589 | best session London 03-08 (+2.085) -> PASS
+   BTC + ETH H1: 978 trades, win 30%, avg +0.520R, t +4.4, markets + 2/2, halves +0.872/+0.167, coin +0.123 | best session Asia 19-03 (+1.075) -> PASS
+   11 markets H4: 2196 trades, win 32%, avg +0.130R, t +2.7, markets + 7/11, halves +0.064/+0.197, coin -0.011 | best session London 03-08 (+0.414) -> fail
+
+== 6 EMA stack + %B + ADX + AO, fixed % exits (The Trading Muse)
+   ETH+BTC M5 TP1%/SL2%: 1816 trades, win 61%, avg -0.090R, t -5.2, markets + 0/2, halves -0.088/-0.092, coin -0.080 | best session Overlap 08-12 (-0.038) -> fail
+   ETH+BTC M5 'optimized' 15/8 long, 12/6 short: 48 trades, win 38%, avg -0.000R, t -0.0, markets + 1/2, halves +0.053/-0.053, coin -0.065 | best session Rollover 17-19 (+1.755) -> fail
+   ETH+BTC M15 TP1%/SL2%: 4910 trades, win 62%, avg -0.079R, t -7.6, markets + 0/2, halves -0.079/-0.078, coin -0.081 | best session Overlap 08-12 (-0.038) -> fail
+   ETH+BTC M15 'optimized' 15/8 long, 12/6 short: 215 trades, win 32%, avg -0.137R, t -1.5, markets + 0/2, halves -0.249/-0.025, coin -0.065 | best session NY pm 12-17 (+0.072) -> fail
+
+== 7 UT Bot (2, 6) + Schaff Trend Cycle (80, 27, 50), stop 10-bar swing, 1.5R (TradeIQ)
+   ETH M5 (video market): 976 trades, win 29%, avg -0.285R, t -7.9, markets + 0/1, halves -0.250/-0.321, coin -0.289 | best session Overlap 08-12 (-0.100) -> fail
+   ETH + 11 markets M5: 13747 trades, win 29%, avg -0.289R, t -29.5, markets + 0/12, halves -0.300/-0.278, coin -0.258 | best session Overlap 08-12 (-0.176) -> fail
+NOTE: rule 1 above ran with the VWAP-exit bug ("VWAP trail" = "band only"); fixed numbers are in batch4_robust.txt.

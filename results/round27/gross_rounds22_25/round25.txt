@@ -1,0 +1,19 @@
+ROUND 25 - crypto volume ignition (plan: results/ROUND25_PLAN.md)
+$ = R x $33. XM costs + swaps.
+
+  A1 volume > 2x, strong close, wide bar
+    BUILD:  57 trades avg +0.84R monthly t +2.25 alone $  22.0/mo drop $ -125 Sharpe 0.92 [BTCUSD +0.91R ETHUSD +0.79R] | random avg +0.48R, beats 88%
+           with Keltner bots: $  95.9/mo at their drop vs $ 100.5 alone (raw $ 122.5, drop $ -228); monthly corr with Keltner +0.53 -> x
+    CHECK:  27 trades avg +0.62R monthly t +1.35 alone $  23.0/mo drop $ -192 Sharpe 0.95 [BTCUSD +0.65R ETHUSD +0.59R]
+           with Keltner bots: $  70.8/mo at their drop vs $  86.3 alone (raw $ 109.3, drop $ -460); monthly corr with Keltner +0.26 -> x
+    EXAM : not shown (failed BUILD / CHECK)
+    -> fail
+  A2 volume > 3x, up bar
+    BUILD:  21 trades avg +0.94R monthly t +1.46 alone $   9.0/mo drop $  -83 Sharpe 0.60 [BTCUSD +0.84R ETHUSD +1.03R] | random avg +0.55R, beats 78%
+           with Keltner bots: $ 108.2/mo at their drop vs $ 100.5 alone (raw $ 109.5, drop $ -181); monthly corr with Keltner +0.32 -> x
+    CHECK:   8 trades avg +1.60R monthly t +1.22 alone $  17.6/mo drop $  -66 Sharpe 0.86 [BTCUSD +1.68R ETHUSD +1.35R]
+           with Keltner bots: $  85.1/mo at their drop vs $  86.3 alone (raw $ 103.9, drop $ -364); monthly corr with Keltner +0.17 -> x
+    EXAM : not shown (failed BUILD / CHECK)
+    -> fail
+
+PASSES: 0 -> none

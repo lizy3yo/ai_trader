@@ -1,0 +1,75 @@
+Round 110: the risk-taker. Proven rules at bigger risk, compounding, real lot sizes at today's prices, today's XM costs
+Average R a trade (2017-22 / 2023-24 / 2025-26), trades a year, $ the smallest lot risks at today's prices (median 2025-26):
+  ADD BTCUSD  +0.93 / +1.31 / +0.31      9 a year   $19
+  ADD ETHUSD  +0.76 / +0.50 / +0.56      9 a year   $2
+  GB  GOLD    +0.11 / +0.21 / +0.36     28 a year   $37
+  K4  BTCUSD  +0.76 / +0.75 / +0.06     19 a year   $21
+  K4  ETHUSD  +0.64 / +0.37 / +0.27     19 a year   $2
+  S30 BTCUSD  +0.35 / +0.27 / +0.15     60 a year   $7
+  S30 ETHUSD  +0.22 / -0.03 / +0.21     54 a year   $1
+
+=================== start $500: one-year odds (middle result | double | end down | bust | middle worst drop), by pool
+  A crypto trend         2% | 2017-22 $    619 x2   6% down   4% bust   0% drop   4% n  19 | 2023-26 $    601 x2   8% down  23% bust   0% drop  11% n  29 | replay 2023-> $1,607 (drop 25%) 2025-> $724 (drop 19%)  ok
+  A crypto trend         5% | 2017-22 $  1,096 x2  57% down   6% bust   0% drop  15% n  30 | 2023-26 $    718 x2  30% down  28% bust   0% drop  34% n  49 | replay 2023-> $3,025 (drop 52%) 2025-> $572 (drop 51%)  ok
+  A crypto trend        10% | 2017-22 $  2,031 x2  80% down   3% bust   0% drop  27% n  34 | 2023-26 $    703 x2  39% down  38% bust   5% drop  59% n  50 | replay 2023-> $3,780 (drop 79%) 2025-> $318 (drop 78%)  ok
+  A crypto trend        15% | 2017-22 $  3,073 x2  83% down   4% bust   0% drop  40% n  34 | 2023-26 $    521 x2  35% down  49% bust  23% drop  77% n  47 | replay 2023-> $1,610 (drop 93%) 2025-> $90 (drop 82%)
+  A crypto trend        20% | 2017-22 $  4,120 x2  83% down   6% bust   1% drop  51% n  34 | 2023-26 $    217 x2  28% down  62% bust  44% drop  83% n  40 | replay 2023-> $315 (drop 98%) 2025-> $85 (drop 83%)
+  A crypto trend        30% | 2017-22 $  5,072 x2  79% down  13% bust   7% drop  70% n  33 | 2023-26 $     91 x2  16% down  81% bust  75% drop  88% n  27 | replay 2023-> $69 (drop 99%) 2025-> $67 (drop 87%)
+  B A + add to winners   2% | 2017-22 $    683 x2  19% down   6% bust   0% drop   6% n  29 | 2023-26 $    612 x2  17% down  25% bust   0% drop  16% n  44 | replay 2023-> $2,387 (drop 36%) 2025-> $862 (drop 32%)  ok
+  B A + add to winners   5% | 2017-22 $  1,504 x2  71% down   6% bust   0% drop  19% n  46 | 2023-26 $    862 x2  42% down  28% bust   0% drop  45% n  68 | replay 2023-> $6,171 (drop 71%) 2025-> $687 (drop 69%)  ok
+  B A + add to winners  10% | 2017-22 $  3,238 x2  83% down   5% bust   0% drop  36% n  51 | 2023-26 $    709 x2  41% down  40% bust  17% drop  73% n  67 | replay 2023-> $4,491 (drop 93%) 2025-> $345 (drop 91%)
+  B A + add to winners  15% | 2017-22 $  4,950 x2  84% down   7% bust   1% drop  51% n  51 | 2023-26 $    268 x2  31% down  59% bust  42% drop  83% n  57 | replay 2023-> $467 (drop 98%) 2025-> $84 (drop 83%)
+  B A + add to winners  20% | 2017-22 $  6,256 x2  82% down  10% bust   4% drop  63% n  51 | 2023-26 $     95 x2  20% down  75% bust  67% drop  88% n  45 | replay 2023-> $94 (drop 99%) 2025-> $84 (drop 83%)
+  B A + add to winners  30% | 2017-22 $  5,829 x2  71% down  23% bust  18% drop  81% n  47 | 2023-26 $     81 x2   6% down  93% bust  91% drop  90% n  25 | replay 2023-> $47 (drop 100%) 2025-> $93 (drop 81%)
+  C B + gold bot         2% | 2017-22 $    702 x2  20% down   7% bust   0% drop   8% n  35 | 2023-26 $    630 x2  19% down  25% bust   0% drop  17% n  48 | replay 2023-> $4,569 (drop 30%) 2025-> $879 (drop 33%)  ok
+  C B + gold bot         5% | 2017-22 $  1,559 x2  69% down   9% bust   0% drop  27% n  69 | 2023-26 $  1,031 x2  51% down  24% bust   0% drop  47% n  93 | replay 2023-> $20,801 (drop 64%) 2025-> $1,175 (drop 58%)  ok
+  C B + gold bot        10% | 2017-22 $  3,266 x2  79% down   8% bust   0% drop  48% n  76 | 2023-26 $  1,055 x2  51% down  34% bust  15% drop  75% n  97 | replay 2023-> $29,917 (drop 89%) 2025-> $1,078 (drop 89%)
+  C B + gold bot        15% | 2017-22 $  4,574 x2  77% down  13% bust   5% drop  65% n  75 | 2023-26 $    423 x2  39% down  52% bust  40% drop  85% n  84 | replay 2023-> $2,249 (drop 98%) 2025-> $93 (drop 81%)
+  C B + gold bot        20% | 2017-22 $  4,179 x2  70% down  21% bust  13% drop  78% n  72 | 2023-26 $     95 x2  25% down  70% bust  64% drop  90% n  66 | replay 2023-> $99 (drop 99%) 2025-> $100 (drop 80%)
+  C B + gold bot        30% | 2017-22 $    895 x2  49% down  45% bust  43% drop  89% n  59 | 2023-26 $     76 x2   8% down  91% bust  90% drop  94% n  38 | replay 2023-> $89 (drop 99%) 2025-> $93 (drop 81%)
+  D 30-min add-on        2% | 2017-22 $    800 x2  25% down   6% bust   0% drop  14% n  98 | 2023-26 $    608 x2  11% down  25% bust   0% drop  25% n 144 | replay 2023-> $1,137 (drop 36%) 2025-> $910 (drop 38%)  ok
+  D 30-min add-on        5% | 2017-22 $  1,260 x2  61% down  10% bust   0% drop  34% n 109 | 2023-26 $    596 x2  28% down  40% bust   1% drop  55% n 146 | replay 2023-> $1,664 (drop 76%) 2025-> $746 (drop 75%)  ok
+  D 30-min add-on       10% | 2017-22 $  1,839 x2  66% down  17% bust   2% drop  61% n 108 | 2023-26 $    295 x2  22% down  63% bust  34% drop  82% n 126 | replay 2023-> $98 (drop 98%) 2025-> $92 (drop 92%)
+  D 30-min add-on       15% | 2017-22 $  1,616 x2  60% down  29% bust  15% drop  78% n 102 | 2023-26 $     97 x2  10% down  83% bust  72% drop  89% n  89 | replay 2023-> $91 (drop 99%) 2025-> $72 (drop 92%)
+  D 30-min add-on       20% | 2017-22 $    722 x2  46% down  46% bust  34% drop  86% n  90 | 2023-26 $     92 x2   4% down  94% bust  90% drop  91% n  59 | replay 2023-> $96 (drop 99%) 2025-> $72 (drop 90%)
+  D 30-min add-on       30% | 2017-22 $     92 x2  18% down  78% bust  75% drop  92% n  55 | 2023-26 $     85 x2   0% down 100% bust  99% drop  91% n  27 | replay 2023-> $71 (drop 99%) 2025-> $94 (drop 89%)
+  E everything           2% | 2017-22 $  1,154 x2  58% down   2% bust   0% drop  17% n 144 | 2023-26 $    707 x2  32% down  25% bust   0% drop  32% n 194 | replay 2023-> $6,640 (drop 55%) 2025-> $916 (drop 57%)  ok
+  E everything           5% | 2017-22 $  3,336 x2  84% down   5% bust   0% drop  41% n 181 | 2023-26 $    879 x2  46% down  35% bust   8% drop  68% n 228 | replay 2023-> $19,654 (drop 88%) 2025-> $610 (drop 89%)  ok
+  E everything          10% | 2017-22 $  7,246 x2  82% down  11% bust   5% drop  69% n 182 | 2023-26 $    109 x2  29% down  64% bust  52% drop  86% n 176 | replay 2023-> $92 (drop 99%) 2025-> $98 (drop 84%)
+  E everything          15% | 2017-22 $  5,465 x2  67% down  27% bust  23% drop  84% n 163 | 2023-26 $     93 x2  12% down  85% bust  81% drop  91% n 119 | replay 2023-> $93 (drop 99%) 2025-> $93 (drop 86%)
+  E everything          20% | 2017-22 $    878 x2  49% down  47% bust  44% drop  90% n 136 | 2023-26 $     89 x2   4% down  96% bust  94% drop  91% n  77 | replay 2023-> $86 (drop 99%) 2025-> $66 (drop 91%)
+  E everything          30% | 2017-22 $     89 x2  13% down  84% bust  89% drop  94% n  64 | 2023-26 $     78 x2   0% down  99% bust 100% drop  91% n  33 | replay 2023-> $0 (drop 100%) 2025-> $63 (drop 92%)
+  CHOSEN by the rule: C (B + gold bot) at 5% a trade
+
+=================== start $1,650: one-year odds (middle result | double | end down | bust | middle worst drop), by pool
+  A crypto trend         2% | 2017-22 $  2,396 x2  12% down   3% bust   0% drop   6% n  32 | 2023-26 $  1,981 x2   6% down  24% bust   0% drop  15% n  51 | replay 2023-> $4,516 (drop 25%) 2025-> $1,944 (drop 24%)  ok
+  A crypto trend         5% | 2017-22 $  3,792 x2  61% down   3% bust   0% drop  15% n  34 | 2023-26 $  2,363 x2  33% down  28% bust   0% drop  35% n  51 | replay 2023-> $11,431 (drop 53%) 2025-> $1,913 (drop 50%)  ok
+  A crypto trend        10% | 2017-22 $  7,043 x2  80% down   3% bust   0% drop  29% n  34 | 2023-26 $  2,307 x2  39% down  38% bust   7% drop  61% n  51 | replay 2023-> $13,384 (drop 79%) 2025-> $976 (drop 78%)  ok
+  A crypto trend        15% | 2017-22 $ 10,574 x2  83% down   5% bust   0% drop  42% n  34 | 2023-26 $  1,751 x2  36% down  48% bust  27% drop  78% n  51 | replay 2023-> $5,176 (drop 93%) 2025-> $350 (drop 90%)
+  A crypto trend        20% | 2017-22 $ 14,224 x2  84% down   6% bust   1% drop  53% n  34 | 2023-26 $  1,055 x2  30% down  59% bust  49% drop  89% n  49 | replay 2023-> $828 (drop 98%) 2025-> $84 (drop 95%)
+  A crypto trend        30% | 2017-22 $ 17,446 x2  80% down  12% bust   8% drop  71% n  34 | 2023-26 $     98 x2  18% down  76% bust  76% drop  95% n  38 | replay 2023-> $95 (drop 100%) 2025-> $89 (drop 95%)
+  B A + add to winners   2% | 2017-22 $  2,882 x2  37% down   4% bust   0% drop   8% n  49 | 2023-26 $  2,242 x2  19% down  21% bust   0% drop  20% n  72 | replay 2023-> $8,606 (drop 38%) 2025-> $2,308 (drop 35%)  ok
+  B A + add to winners   5% | 2017-22 $  5,415 x2  74% down   4% bust   0% drop  20% n  52 | 2023-26 $  2,787 x2  43% down  28% bust   0% drop  47% n  73 | replay 2023-> $26,251 (drop 72%) 2025-> $1,937 (drop 70%)  ok
+  B A + add to winners  10% | 2017-22 $ 11,500 x2  83% down   6% bust   0% drop  37% n  52 | 2023-26 $  2,303 x2  42% down  41% bust  19% drop  75% n  72 | replay 2023-> $17,434 (drop 93%) 2025-> $676 (drop 92%)
+  B A + add to winners  15% | 2017-22 $ 17,289 x2  84% down   7% bust   1% drop  52% n  52 | 2023-26 $  1,215 x2  34% down  55% bust  47% drop  89% n  69 | replay 2023-> $1,905 (drop 99%) 2025-> $86 (drop 97%)
+  B A + add to winners  20% | 2017-22 $ 21,616 x2  82% down  10% bust   5% drop  64% n  52 | 2023-26 $    299 x2  23% down  68% bust  70% drop  95% n  60 | replay 2023-> $72 (drop 100%) 2025-> $95 (drop 94%)
+  B A + add to winners  30% | 2017-22 $ 21,241 x2  75% down  17% bust  20% drop  82% n  51 | 2023-26 $     85 x2   8% down  90% bust  91% drop  97% n  36 | replay 2023-> $90 (drop 100%) 2025-> $66 (drop 96%)
+  C B + gold bot         2% | 2017-22 $  2,948 x2  41% down   4% bust   0% drop  11% n  74 | 2023-26 $  2,580 x2  31% down  14% bust   0% drop  21% n 104 | replay 2023-> $14,982 (drop 31%) 2025-> $3,421 (drop 29%)  ok
+  C B + gold bot         5% | 2017-22 $  5,632 x2  72% down   6% bust   0% drop  27% n  77 | 2023-26 $  3,797 x2  55% down  20% bust   0% drop  47% n 107 | replay 2023-> $88,319 (drop 64%) 2025-> $4,309 (drop 63%)  ok
+  C B + gold bot        10% | 2017-22 $ 11,270 x2  79% down   9% bust   0% drop  50% n  77 | 2023-26 $  3,802 x2  53% down  33% bust  16% drop  76% n 107 | replay 2023-> $103,493 (drop 89%) 2025-> $2,330 (drop 89%)
+  C B + gold bot        15% | 2017-22 $ 15,510 x2  77% down  13% bust   5% drop  67% n  77 | 2023-26 $  1,989 x2  43% down  47% bust  45% drop  91% n 101 | replay 2023-> $10,677 (drop 98%) 2025-> $305 (drop 98%)
+  C B + gold bot        20% | 2017-22 $ 16,651 x2  73% down  18% bust  17% drop  80% n  77 | 2023-26 $    402 x2  30% down  63% bust  67% drop  95% n  87 | replay 2023-> $99 (drop 100%) 2025-> $76 (drop 97%)
+  C B + gold bot        30% | 2017-22 $  7,635 x2  57% down  36% bust  47% drop  94% n  70 | 2023-26 $     84 x2  10% down  88% bust  91% drop  98% n  53 | replay 2023-> $79 (drop 100%) 2025-> $80 (drop 95%)
+  D 30-min add-on        2% | 2017-22 $  2,621 x2  29% down   7% bust   0% drop  15% n 109 | 2023-26 $  2,030 x2  12% down  27% bust   0% drop  26% n 146 | replay 2023-> $4,603 (drop 41%) 2025-> $2,747 (drop 41%)  ok
+  D 30-min add-on        5% | 2017-22 $  4,360 x2  64% down  10% bust   0% drop  35% n 109 | 2023-26 $  2,052 x2  29% down  39% bust   2% drop  57% n 146 | replay 2023-> $6,116 (drop 77%) 2025-> $2,622 (drop 77%)  ok
+  D 30-min add-on       10% | 2017-22 $  6,311 x2  67% down  17% bust   2% drop  61% n 109 | 2023-26 $  1,101 x2  23% down  61% bust  37% drop  85% n 143 | replay 2023-> $824 (drop 99%) 2025-> $779 (drop 96%)
+  D 30-min add-on       15% | 2017-22 $  5,728 x2  61% down  26% bust  16% drop  79% n 109 | 2023-26 $    251 x2  11% down  80% bust  72% drop  95% n 123 | replay 2023-> $96 (drop 100%) 2025-> $94 (drop 97%)
+  D 30-min add-on       20% | 2017-22 $  3,338 x2  50% down  40% bust  37% drop  90% n 104 | 2023-26 $     94 x2   5% down  92% bust  91% drop  97% n  92 | replay 2023-> $99 (drop 100%) 2025-> $81 (drop 97%)
+  D 30-min add-on       30% | 2017-22 $     98 x2  26% down  70% bust  76% drop  97% n  78 | 2023-26 $     85 x2   0% down  99% bust  99% drop  97% n  46 | replay 2023-> $44 (drop 100%) 2025-> $84 (drop 97%)
+  E everything           2% | 2017-22 $  4,596 x2  70% down   3% bust   0% drop  18% n 185 | 2023-26 $  2,886 x2  42% down  19% bust   0% drop  34% n 248 | replay 2023-> $27,249 (drop 55%) 2025-> $4,447 (drop 50%)  ok
+  E everything           5% | 2017-22 $ 12,470 x2  85% down   4% bust   0% drop  42% n 188 | 2023-26 $  3,328 x2  50% down  31% bust   8% drop  68% n 251 | replay 2023-> $68,653 (drop 88%) 2025-> $3,285 (drop 88%)  ok
+  E everything          10% | 2017-22 $ 25,456 x2  83% down   9% bust   6% drop  70% n 188 | 2023-26 $  1,081 x2  34% down  56% bust  53% drop  93% n 228 | replay 2023-> $2,186 (drop 99%) 2025-> $83 (drop 99%)
+  E everything          15% | 2017-22 $ 22,653 x2  73% down  18% bust  25% drop  87% n 184 | 2023-26 $     98 x2  16% down  80% bust  82% drop  96% n 173 | replay 2023-> $97 (drop 100%) 2025-> $94 (drop 96%)
+  E everything          20% | 2017-22 $  8,644 x2  59% down  36% bust  48% drop  95% n 168 | 2023-26 $     89 x2   5% down  92% bust  95% drop  97% n 116 | replay 2023-> $66 (drop 100%) 2025-> $93 (drop 96%)
+  E everything          30% | 2017-22 $     94 x2  21% down  78% bust  89% drop  99% n 100 | 2023-26 $     75 x2   0% down 100% bust 100% drop  98% n  51 | replay 2023-> $0 (drop 100%) 2025-> $23 (drop 100%)
+  CHOSEN by the rule: C (B + gold bot) at 5% a trade

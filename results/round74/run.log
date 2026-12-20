@@ -1,0 +1,53 @@
+GOLD 15-minute done (7s)
+GOLD 30-minute done (8s)
+GOLD 60-minute done (9s)
+GOLD 120-minute done (9s)
+CRYPTO 15-minute done (25s)
+CRYPTO 30-minute done (27s)
+CRYPTO 60-minute done (28s)
+CRYPTO 120-minute done (29s)
+Round 74: catch the next wave after a pullback (plan: results/ROUND74_PLAN.md). Today's XM costs; 1R = entry - stop (0.25 ATR beyond the pullback low); $ = R x $33.
+
+== GOLD ==
+A. Selection on 2017-22 only: 23 of 96 versions positive; 0 qualify.
+   Top 10 by 2017-22 t (2017-22 numbers only):
+      120m wave 3 ATR SHALLOW exit=R2 LONG        :   138 trades, win 41%, avg +0.176R, $+11/month, t 1.28, years up 4/6, markets up 1/1
+      60m wave 5 ATR DEEP exit=R2 BOTH            :   446 trades, win 36%, avg +0.063R, $+13/month, t 0.95, years up 4/6, markets up 1/1
+      30m wave 5 ATR SHALLOW exit=T21 LONG        :   519 trades, win 26%, avg +0.069R, $+16/month, t 0.94, years up 3/6, markets up 1/1
+      120m wave 3 ATR DEEP exit=T21 LONG          :   261 trades, win 30%, avg +0.082R, $+10/month, t 0.87, years up 3/6, markets up 1/1
+      120m wave 5 ATR DEEP exit=T21 BOTH          :   347 trades, win 29%, avg +0.051R, $+8/month, t 0.72, years up 4/6, markets up 1/1
+      60m wave 5 ATR DEEP exit=R2 LONG            :   275 trades, win 37%, avg +0.048R, $+6/month, t 0.64, years up 4/6, markets up 1/1
+      60m wave 5 ATR DEEP exit=MM LONG            :   260 trades, win 31%, avg +0.071R, $+8/month, t 0.58, years up 4/6, markets up 1/1
+      120m wave 3 ATR DEEP exit=MM LONG           :   191 trades, win 38%, avg +0.056R, $+5/month, t 0.46, years up 3/6, markets up 1/1
+      30m wave 5 ATR SHALLOW exit=MM LONG         :   496 trades, win 26%, avg +0.034R, $+8/month, t 0.40, years up 2/6, markets up 1/1
+      120m wave 3 ATR DEEP exit=T21 BOTH          :   476 trades, win 27%, avg +0.023R, $+5/month, t 0.39, years up 4/6, markets up 1/1
+B. Finalists (0), one try on 2023-24 and 2025-26:
+C. CHECK: 39 of 96 versions positive; of the 0 that qualified, 0 positive.
+C. EXAM: 74 of 96 versions positive; of the 0 that qualified, 0 positive.
+
+== CRYPTO ==
+A. Selection on 2017-22 only: 38 of 96 versions positive; 2 qualify.
+   Top 10 by 2017-22 t (2017-22 numbers only):
+      120m wave 3 ATR SHALLOW exit=T21 LONG       :   353 trades, win 35%, avg +0.615R, $+99/month, t 3.28, years up 5/6, markets up 2/2
+      120m wave 5 ATR SHALLOW exit=T21 LONG       :   338 trades, win 33%, avg +0.601R, $+93/month, t 3.12, years up 6/6, markets up 2/2
+      120m wave 3 ATR SHALLOW exit=T21 BOTH       :   571 trades, win 32%, avg +0.422R, $+111/month, t 2.83, years up 6/6, markets up 2/2
+      120m wave 5 ATR SHALLOW exit=T21 BOTH       :   592 trades, win 30%, avg +0.384R, $+104/month, t 2.67, years up 6/6, markets up 2/2
+      60m wave 3 ATR SHALLOW exit=T21 LONG        :   667 trades, win 28%, avg +0.263R, $+80/month, t 2.57, years up 4/6, markets up 2/2
+      60m wave 3 ATR SHALLOW exit=T21 BOTH        :  1149 trades, win 27%, avg +0.160R, $+84/month, t 2.53, years up 5/6, markets up 2/2
+      120m wave 3 ATR SHALLOW exit=MM LONG        :   346 trades, win 36%, avg +0.267R, $+42/month, t 2.14, years up 5/6, markets up 2/2
+      120m wave 5 ATR SHALLOW exit=MM LONG        :   330 trades, win 33%, avg +0.317R, $+48/month, t 2.13, years up 5/6, markets up 2/2
+      120m wave 3 ATR DEEP exit=T21 LONG          :   557 trades, win 27%, avg +0.189R, $+48/month, t 1.99, years up 4/6, markets up 2/2
+      120m wave 3 ATR SHALLOW exit=MM BOTH        :   510 trades, win 34%, avg +0.189R, $+44/month, t 1.88, years up 5/6, markets up 2/2
+B. Finalists (2), one try on 2023-24 and 2025-26:
+   120m wave 3 ATR SHALLOW exit=T21 LONG: pass 1; random copies +0.074R (beat 100%); x1.5 +0.563 / +0.010; median hold 18.0 h
+        BUILD: 353 trades, win 35%, avg +0.615R, $+99/month, t 3.28, years up 5/6, worst drop $-601
+        CHECK: 149 trades, win 22%, avg +0.049R, $+10/month, t 0.30, years up 2/2, worst drop $-642
+        EXAM: 118 trades, win 27%, avg +0.149R, $+25/month, t 0.53, years up 2/2, worst drop $-682
+   120m wave 5 ATR SHALLOW exit=T21 LONG: pass 1; random copies +0.062R (beat 100%); x1.5 +0.550 / -0.033; median hold 17.9 h
+        BUILD: 338 trades, win 33%, avg +0.601R, $+93/month, t 3.12, years up 6/6, worst drop $-645
+        CHECK: 150 trades, win 26%, avg +0.001R, $+0/month, t 0.01, years up 1/2, worst drop $-443
+        EXAM: 116 trades, win 23%, avg +0.083R, $+14/month, t 0.29, years up 1/2, worst drop $-968
+C. CHECK: 9 of 96 versions positive; of the 2 that qualified, 2 positive.
+C. EXAM: 23 of 96 versions positive; of the 2 that qualified, 2 positive.
+
+Summary: 0 finalist(s) pass.

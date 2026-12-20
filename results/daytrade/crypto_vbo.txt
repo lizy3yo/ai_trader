@@ -1,0 +1,15 @@
+BTCUSD: 2025-26 median spread 0.061% of price, median day range 2.92%
+ETHUSD: 2025-26 median spread 0.176% of price, median day range 4.49%
+BUILD k 0.3 both: today's spread n 2701 avg +0.096 t +1.9 yrs 5/6 months up 58% | recorded old spread avg -0.392 t -11.3
+BUILD k 0.3 long: today's spread n 1412 avg +0.137 t +1.9 yrs 5/6 months up 56% | recorded old spread avg -0.528 t -14.7
+BUILD k 0.5 both: today's spread n 2091 avg +0.151 t +3.6 yrs 5/6 months up 77% | recorded old spread avg -0.272 t -9.1
+BUILD k 0.5 long: today's spread n 1038 avg +0.219 t +3.4 yrs 5/6 months up 65% | recorded old spread avg -0.373 t -10.3
+BUILD k 0.7 both: today's spread n 1525 avg +0.152 t +3.7 yrs 5/6 months up 71% | recorded old spread avg -0.205 t -6.9
+BUILD k 0.7 long: today's spread n 708 avg +0.247 t +3.9 yrs 5/6 months up 65% | recorded old spread avg -0.270 t -6.9
+CHOSEN k 0.7 long
+G1 BUILD (today's spread) n 708 avg +0.247 t +3.9 yrs 5/6 months up 65% -> pass
+   BTCUSD: check n 230 avg +0.032 t +0.4 yrs 2/2 months up 50% | exam n 188 avg +0.068 t +0.9 yrs 2/2 months up 57%
+   ETHUSD: check n 225 avg +0.024 t +0.3 yrs 1/2 months up 42% | exam n 214 avg -0.036 t -0.4 yrs 1/2 months up 57%
+G2 CHECK n 455 avg +0.028 t +0.4 yrs 2/2 months up 42% | EXAM n 402 avg +0.013 t +0.2 yrs 1/2 months up 61% -> FAIL
+G3 next-minute fill 2017-26 -0.148 (2023-26 +0.004) | double spread -0.394 (2023-26 -0.074) -> FAIL
+G4 altcoins: no altcoin 1-minute data

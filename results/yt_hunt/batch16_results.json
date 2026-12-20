@@ -1,0 +1,74 @@
+{
+ "pmiSf7txM60_BTC weekly": {
+  "trades": 40,
+  "avgR": 0.115,
+  "t": 0.28,
+  "win": 25.0,
+  "mkts": "1/1",
+  "best_session": "Asia 19-03 (+0.158)",
+  "pass": false
+ },
+ "pmiSf7txM60_11 markets weekly": {
+  "trades": 959,
+  "avgR": 0.076,
+  "t": 0.78,
+  "win": 25.1,
+  "mkts": "7/11",
+  "best_session": "Asia 19-03 (-0.163)",
+  "pass": false
+ },
+ "JrdEQwOhCA0_jpy_1.0": {
+  "trades": 414,
+  "avgR": -0.188,
+  "t": -3.81,
+  "win": 42.0,
+  "mkts": "0/1",
+  "best_session": "Rollover 17-19 (+0.158)",
+  "pass": false
+ },
+ "JrdEQwOhCA0_1.0": {
+  "trades": 3731,
+  "avgR": -0.156,
+  "t": -9.55,
+  "win": 42.7,
+  "mkts": "0/11",
+  "best_session": "NY pm 12-17 (-0.095)",
+  "pass": false
+ },
+ "JrdEQwOhCA0_jpy_1.2": {
+  "trades": 515,
+  "avgR": -0.145,
+  "t": -3.01,
+  "win": 40.2,
+  "mkts": "0/1",
+  "best_session": "Rollover 17-19 (+0.148)",
+  "pass": false
+ },
+ "JrdEQwOhCA0_1.2": {
+  "trades": 4646,
+  "avgR": -0.134,
+  "t": -8.41,
+  "win": 39.9,
+  "mkts": "0/11",
+  "best_session": "Rollover 17-19 (-0.026)",
+  "pass": false
+ },
+ "JrdEQwOhCA0_jpy_2.0": {
+  "trades": 419,
+  "avgR": -0.244,
+  "t": -3.76,
+  "win": 26.3,
+  "mkts": "0/1",
+  "best_session": "Rollover 17-19 (-0.008)",
+  "pass": false
+ },
+ "JrdEQwOhCA0_2.0": {
+  "trades": 3775,
+  "avgR": -0.228,
+  "t": -10.54,
+  "win": 26.2,
+  "mkts": "0/11",
+  "best_session": "NY pm 12-17 (-0.197)",
+  "pass": false
+ }
+}

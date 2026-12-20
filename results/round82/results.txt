@@ -1,0 +1,37 @@
+Round 82: more day-trading streams (plan: results/ROUND82_PLAN.md). Today's XM costs; 1R = the trade's stop; $ = R x $33.
+
+Engine check (BTC 30-min second leg vs round 53): 620 vs 620 trades, identical: True
+CRYPTO-SECOND-15M: fail; parts positive in 2017-22 2/2; random -0.053R (beat 100%); x1.5 spread +0.072 / -0.009R
+     BUILD: 1223 tr, win 35%, +0.125R, $+70/mo, t 2.07, yrs up 3/6, drop $-1,574
+     CHECK: 530 tr, win 32%, +0.029R, $+21/mo, t 0.38, yrs up 1/2, drop $-1,152
+     EXAM: 502 tr, win 29%, -0.089R, $-64/mo, t -1.20, yrs up 0/2, drop $-2,270
+       BTCUSD+: BUILD 624 tr, win 37%, +0.187R, $+54/mo, t 2.48, yrs up 4/6, drop $-514 | CHECK 292 tr, win 34%, +0.136R, $+55/mo, t 1.29, yrs up 2/2, drop $-634 | EXAM 280 tr, win 29%, -0.157R, $-63/mo, t -3.15, yrs up 0/2, drop $-1,512
+       ETHUSD+: BUILD 599 tr, win 34%, +0.060R, $+16/mo, t 0.81, yrs up 3/6, drop $-1,695 | CHECK 238 tr, win 30%, -0.102R, $-33/mo, t -1.35, yrs up 1/2, drop $-1,204 | EXAM 222 tr, win 29%, -0.004R, $-1/mo, t -0.03, yrs up 1/2, drop $-1,121
+CRYPTO-SECOND-30M-SHORT: fail; parts positive in 2017-22 1/2; random -0.055R (beat 100%); x1.5 spread +0.024 / -0.159R
+     BUILD: 660 tr, win 35%, +0.052R, $+16/mo, t 0.79, yrs up 3/6, drop $-1,065
+     CHECK: 279 tr, win 28%, -0.131R, $-50/mo, t -1.53, yrs up 0/2, drop $-1,379
+     EXAM: 306 tr, win 31%, -0.002R, $-1/mo, t -0.02, yrs up 1/2, drop $-1,162
+       BTCUSD-: BUILD 315 tr, win 35%, +0.117R, $+17/mo, t 1.47, yrs up 5/6, drop $-532 | CHECK 141 tr, win 27%, -0.163R, $-32/mo, t -1.53, yrs up 0/2, drop $-998 | EXAM 162 tr, win 31%, -0.003R, $-1/mo, t -0.04, yrs up 1/2, drop $-583
+       ETHUSD-: BUILD 345 tr, win 34%, -0.007R, $-1/mo, t -0.10, yrs up 2/6, drop $-784 | CHECK 138 tr, win 28%, -0.098R, $-19/mo, t -1.20, yrs up 1/2, drop $-636 | EXAM 144 tr, win 31%, -0.000R, $-0/mo, t -0.00, yrs up 1/2, drop $-658
+CRYPTO-SECOND-1H-SHORT: fail; parts positive in 2017-22 1/2; random +0.003R (beat 84%); x1.5 spread +0.033 / +0.095R
+     BUILD: 345 tr, win 37%, +0.061R, $+10/mo, t 0.69, yrs up 3/6, drop $-724
+     CHECK: 125 tr, win 32%, +0.140R, $+24/mo, t 0.76, yrs up 2/2, drop $-494
+     EXAM: 158 tr, win 30%, +0.046R, $+10/mo, t 0.31, yrs up 2/2, drop $-640
+       BTCUSD-: BUILD 160 tr, win 39%, +0.135R, $+10/mo, t 1.41, yrs up 4/6, drop $-278 | CHECK 64 tr, win 30%, +0.044R, $+4/mo, t 0.22, yrs up 1/2, drop $-329 | EXAM 84 tr, win 30%, -0.057R, $-7/mo, t -0.36, yrs up 1/2, drop $-404
+       ETHUSD-: BUILD 185 tr, win 35%, -0.004R, $-0/mo, t -0.04, yrs up 3/6, drop $-463 | CHECK 61 tr, win 34%, +0.242R, $+20/mo, t 1.11, yrs up 1/2, drop $-238 | EXAM 74 tr, win 31%, +0.162R, $+17/mo, t 1.00, yrs up 2/2, drop $-281
+GOLD-SECOND-30M: fail; parts positive in 2017-22 1/2; random -0.020R (beat 87%); x1.5 spread +0.023 / -0.024R
+     BUILD: 631 tr, win 37%, +0.029R, $+8/mo, t 0.65, yrs up 4/6, drop $-614
+     CHECK: 222 tr, win 33%, -0.008R, $-2/mo, t -0.10, yrs up 1/2, drop $-651
+     EXAM: 199 tr, win 46%, +0.240R, $+68/mo, t 2.31, yrs up 2/2, drop $-286
+       GOLD+: BUILD 326 tr, win 40%, +0.073R, $+11/mo, t 1.06, yrs up 3/6, drop $-761 | CHECK 124 tr, win 33%, -0.013R, $-2/mo, t -0.11, yrs up 1/2, drop $-412 | EXAM 108 tr, win 51%, +0.378R, $+59/mo, t 2.63, yrs up 2/2, drop $-203
+       GOLD-: BUILD 305 tr, win 34%, -0.018R, $-3/mo, t -0.26, yrs up 3/6, drop $-993 | CHECK 98 tr, win 34%, -0.002R, $-0/mo, t -0.02, yrs up 1/2, drop $-314 | EXAM 91 tr, win 40%, +0.076R, $+10/mo, t 0.50, yrs up 1/2, drop $-321
+
+CRYPTO-PULLBACK-MODEL-30M (model trained on 2017-22 BTC + ETH signals; test = 2023-26):
+   BTCUSD: 430 trades picked
+   ETHUSD: 413 trades picked
+     BUILD: 453 tr, win 53%, +2.217R, $+460/mo, t 8.76, yrs up 6/6, drop $-348  (fitted - not a test)
+     CHECK: 177 tr, win 20%, +0.028R, $+7/mo, t 0.10, yrs up 1/2, drop $-1,040
+     EXAM: 213 tr, win 27%, +0.283R, $+87/mo, t 1.54, yrs up 2/2, drop $-566
+   2023-26 random timing: real +0.167R vs random -0.152R -> beat 100%; x1.5 spread -0.021 / +0.172R -> FAIL
+
+Passed: none. Run time 29s

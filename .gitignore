@@ -5,3 +5,76 @@ venv/
 .env
 .claude/
 handoff/
+
+# S&P 500 price download (45 MB, re-creatable with tools/sp500_download.py)
+data/sp500/
+data/m1/
+data/us100cash_m1_full.csv
+data/us100cash_m1_2021.csv
+data/ml/
+data/adaptive/
+
+# big trade lists from the scalping searches (re-creatable with tools/scalp_search3.py)
+results/scalp*/trades_*.pkl
+results/session_ema/trades_*.pkl
+
+# dashboard: saved account list, generated bot configs/logs, per-account trade journals, backtest trade lists
+dashboard/accounts.json
+dashboard/runtime/
+data/accounts/
+data/backtests/
+
+# Invest page: Yahoo Finance price/profile cache and the saved portfolio plan
+data/invest/
+results/round99/*.pkl
+results/round100/*.pkl
+results/round101/*.pkl
+results/round102/*.pkl
+results/round103/*.pkl
+results/round104/*.pkl
+results/round105/*.pkl
+results/round106/*.pkl
+results/round107/*.pkl
+results/round108/*.pkl
+results/round109/*.pkl
+results/round110/*.pkl
+results/round111/*.pkl
+results/round112/*.pkl
+results/analyst/
+
+# big files that the tools can rebuild (some are over GitHub's 100 MB limit)
+*.pkl
+*.npy
+*.npz
+results/video_r2*/trades*.csv
+results/scalp*/configs.csv
+
+# downloaded or exported price, tick and report data (re-creatable with the export / fetch tools)
+data/ticks/
+data/ticks10s/
+data/cot/
+data/etf/
+data/crypto_ext/
+data/forecasts/ff_hf_cache.csv
+data/*_m5.csv
+data/*_m15.csv
+data/*_h1.csv
+data/*_h4.csv
+data/*_d1.csv
+!data/ethusd_h1.csv
+!data/ethusd_h4.csv
+!data/btcusd_h1.csv
+!data/btcusd_h4.csv
+!data/gold_h1.csv
+!data/gold_h4.csv
+
+# other people's video transcripts and video lists (not ours to publish)
+videos/yt/
+data/yt/
+
+# trade journals and logs that name an account
+data/trades_*.db
+data/trades_*.csv
+results/export_m1_full.log
+results/yt_hunt/*transcribe*.log
+results/yt_hunt/triage.csv

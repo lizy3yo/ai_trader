@@ -1,0 +1,20 @@
+Round 38: ETH vs BTC pair snap-back (plan: results/ROUND38_PLAN.md). Today's XM costs; 1R = a 2-standard-deviation move of the spread against the trade; $ = R x $33.
+
+   Z2    lookback 10d : fail; random copies -0.267R (beat 0%); x1.5 2017-22 -0.661 / 2023-24 -0.581; old spreads 2017-22 -1.123
+        BUILD: 286 trades, win 36%, avg -0.611R, $-80/month, t -5.83, years up 0/6, worst drop $-5,969
+        CHECK: 137 trades, win 36%, avg -0.483R, $-91/month, t -4.29, years up 0/2, worst drop $-2,202
+        EXAM: 144 trades, win 42%, avg -0.311R, $-64/month, t -3.25, years up 0/2, worst drop $-1,607
+   Z2.5  lookback 10d : fail; random copies -0.197R (beat 0%); x1.5 2017-22 -0.682 / 2023-24 -0.551; old spreads 2017-22 -1.154
+        BUILD: 239 trades, win 32%, avg -0.631R, $-69/month, t -5.85, years up 0/6, worst drop $-5,198
+        CHECK: 115 trades, win 33%, avg -0.455R, $-72/month, t -3.50, years up 0/2, worst drop $-1,762
+        EXAM: 120 trades, win 37%, avg -0.266R, $-46/month, t -2.43, years up 0/2, worst drop $-1,230
+   Z2    lookback 30d : fail; random copies -0.171R (beat 13%); x1.5 2017-22 -0.271 / 2023-24 -0.128; old spreads 2017-22 -0.375
+        BUILD: 144 trades, win 31%, avg -0.248R, $-16/month, t -3.07, years up 0/6, worst drop $-1,230
+        CHECK: 53 trades, win 49%, avg -0.088R, $-6/month, t -0.73, years up 0/2, worst drop $-370
+        EXAM: 86 trades, win 33%, avg -0.169R, $-21/month, t -2.22, years up 0/2, worst drop $-577
+   Z2.5  lookback 30d : fail; random copies -0.172R (beat 6%); x1.5 2017-22 -0.311 / 2023-24 -0.086; old spreads 2017-22 -0.426
+        BUILD: 107 trades, win 25%, avg -0.286R, $-14/month, t -2.67, years up 0/6, worst drop $-1,009
+        CHECK: 41 trades, win 49%, avg -0.044R, $-2/month, t -0.34, years up 0/2, worst drop $-328
+        EXAM: 71 trades, win 32%, avg -0.127R, $-13/month, t -1.33, years up 0/2, worst drop $-404
+
+Summary: 0 of 4 pass.

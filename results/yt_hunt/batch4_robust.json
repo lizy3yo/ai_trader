@@ -1,0 +1,305 @@
+{
+ "na_US100Cash_vwap": {
+  "trades": 1894,
+  "avg_pct": 0.0411,
+  "t": 2.98,
+  "cagr": 9.3,
+  "dd": -9.3,
+  "sharpe": 1.21,
+  "lev_cagr": 14.2,
+  "lev_dd": -17.1,
+  "lev_sharpe": 1.11
+ },
+ "na_US100Cash_band": {
+  "trades": 1733,
+  "avg_pct": 0.0471,
+  "t": 3.05,
+  "cagr": 9.8,
+  "dd": -8.4,
+  "sharpe": 1.26,
+  "lev_cagr": 15.0,
+  "lev_dd": -16.1,
+  "lev_sharpe": 1.15
+ },
+ "na_US100Cash_sp2": {
+  "trades": 1894,
+  "avg_pct": 0.0237,
+  "t": 1.72,
+  "cagr": 5.1,
+  "dd": -12.3,
+  "sharpe": 0.7,
+  "lev_cagr": 6.1,
+  "lev_dd": -24.2,
+  "lev_sharpe": 0.51
+ },
+ "na_US100Cash_l10": {
+  "trades": 1942,
+  "avg_pct": 0.0321,
+  "t": 2.39,
+  "cagr": 7.3,
+  "dd": -12.0,
+  "sharpe": 1.0,
+  "lev_cagr": 10.8,
+  "lev_dd": -22.7,
+  "lev_sharpe": 0.88
+ },
+ "na_US100Cash_l20": {
+  "trades": 1843,
+  "avg_pct": 0.0397,
+  "t": 2.77,
+  "cagr": 8.7,
+  "dd": -10.2,
+  "sharpe": 1.25,
+  "lev_cagr": 13.4,
+  "lev_dd": -18.1,
+  "lev_sharpe": 1.16
+ },
+ "na_US100Cash_hour": {
+  "trades": 1370,
+  "avg_pct": 0.0639,
+  "t": 3.41,
+  "cagr": 10.6,
+  "dd": -6.3,
+  "sharpe": 1.48,
+  "lev_cagr": 17.1,
+  "lev_dd": -15.6,
+  "lev_sharpe": 1.38
+ },
+ "na_US100Cash_long": {
+  "trades": 967,
+  "avg_pct": 0.0491,
+  "t": 2.59,
+  "cagr": 5.7,
+  "dd": -6.1,
+  "sharpe": 1.1,
+  "lev_cagr": 8.5,
+  "lev_dd": -9.3,
+  "lev_sharpe": 1.07
+ },
+ "na_US100Cash_short": {
+  "trades": 927,
+  "avg_pct": 0.0328,
+  "t": 1.63,
+  "cagr": 3.5,
+  "dd": -8.9,
+  "sharpe": 0.64,
+  "lev_cagr": 5.2,
+  "lev_dd": -18.9,
+  "lev_sharpe": 0.54
+ },
+ "na_US100Cash_m15": {
+  "trades": 1252,
+  "avg_pct": 0.0189,
+  "t": 1.24,
+  "cagr": 5.7,
+  "dd": -12.2,
+  "sharpe": 1.01,
+  "lev_cagr": 11.1,
+  "lev_dd": -20.6,
+  "lev_sharpe": 0.95
+ },
+ "na_US100Cash_m15h": {
+  "trades": 925,
+  "avg_pct": 0.0403,
+  "t": 1.99,
+  "cagr": 9.1,
+  "dd": -9.5,
+  "sharpe": 1.25,
+  "lev_cagr": 16.7,
+  "lev_dd": -18.2,
+  "lev_sharpe": 1.3
+ },
+ "na_US500Cash_vwap": {
+  "trades": 1921,
+  "avg_pct": 0.0059,
+  "t": 0.55,
+  "cagr": 1.1,
+  "dd": -16.4,
+  "sharpe": 0.21,
+  "lev_cagr": 5.4,
+  "lev_dd": -36.8,
+  "lev_sharpe": 0.45
+ },
+ "na_US500Cash_band": {
+  "trades": 1790,
+  "avg_pct": 0.0086,
+  "t": 0.74,
+  "cagr": 1.6,
+  "dd": -15.2,
+  "sharpe": 0.29,
+  "lev_cagr": 6.6,
+  "lev_dd": -33.0,
+  "lev_sharpe": 0.55
+ },
+ "na_US500Cash_sp2": {
+  "trades": 1921,
+  "avg_pct": -0.0113,
+  "t": -1.05,
+  "cagr": -2.7,
+  "dd": -25.2,
+  "sharpe": -0.4,
+  "lev_cagr": -4.5,
+  "lev_dd": -47.0,
+  "lev_sharpe": -0.27
+ },
+ "na_US500Cash_l10": {
+  "trades": 1969,
+  "avg_pct": 0.0013,
+  "t": 0.13,
+  "cagr": 0.1,
+  "dd": -17.2,
+  "sharpe": 0.05,
+  "lev_cagr": 3.7,
+  "lev_dd": -35.3,
+  "lev_sharpe": 0.34
+ },
+ "na_US500Cash_l20": {
+  "trades": 1864,
+  "avg_pct": 0.0091,
+  "t": 0.82,
+  "cagr": 1.8,
+  "dd": -14.4,
+  "sharpe": 0.33,
+  "lev_cagr": 6.1,
+  "lev_dd": -32.9,
+  "lev_sharpe": 0.48
+ },
+ "na_US500Cash_hour": {
+  "trades": 1405,
+  "avg_pct": 0.0047,
+  "t": 0.34,
+  "cagr": 0.6,
+  "dd": -12.9,
+  "sharpe": 0.14,
+  "lev_cagr": 3.1,
+  "lev_dd": -30.4,
+  "lev_sharpe": 0.3
+ },
+ "na_US500Cash_long": {
+  "trades": 992,
+  "avg_pct": 0.0075,
+  "t": 0.59,
+  "cagr": 0.8,
+  "dd": -9.4,
+  "sharpe": 0.23,
+  "lev_cagr": 1.4,
+  "lev_dd": -24.9,
+  "lev_sharpe": 0.23
+ },
+ "na_US500Cash_short": {
+  "trades": 929,
+  "avg_pct": 0.0042,
+  "t": 0.23,
+  "cagr": 0.3,
+  "dd": -12.0,
+  "sharpe": 0.09,
+  "lev_cagr": 3.8,
+  "lev_dd": -26.6,
+  "lev_sharpe": 0.37
+ },
+ "na_US500Cash_m15": {
+  "trades": 1318,
+  "avg_pct": -0.0042,
+  "t": -0.42,
+  "cagr": -1.3,
+  "dd": -20.4,
+  "sharpe": -0.19,
+  "lev_cagr": -1.9,
+  "lev_dd": -44.1,
+  "lev_sharpe": -0.06
+ },
+ "na_US500Cash_m15h": {
+  "trades": 981,
+  "avg_pct": 0.0019,
+  "t": 0.15,
+  "cagr": 0.3,
+  "dd": -16.3,
+  "sharpe": 0.15,
+  "lev_cagr": 0.4,
+  "lev_dd": -36.4,
+  "lev_sharpe": 0.12
+ },
+ "mom_top5 keep8": [
+  "2004-2014: 12.9%/-33% (1.06) vs EW 9.4%/-45% (0.76) vs SPY 7.9%/-55% (0.59)",
+  "2015-2026: 9.7%/-20% (0.83) vs EW 9.9%/-29% (0.84) vs SPY 12.9%/-34% (0.91)"
+ ],
+ "mom_top5 keep8 1 day late": [
+  "2004-2014: 11.3%/-35% (0.94) vs EW 9.4%/-45% (0.76) vs SPY 7.9%/-55% (0.59)",
+  "2015-2026: 8.7%/-19% (0.75) vs EW 9.9%/-29% (0.84) vs SPY 12.9%/-34% (0.91)"
+ ],
+ "mom_top3 keep6": [
+  "2004-2014: 14.1%/-34% (1.05) vs EW 9.4%/-45% (0.76) vs SPY 7.9%/-55% (0.59)",
+  "2015-2026: 9.5%/-25% (0.73) vs EW 9.9%/-29% (0.84) vs SPY 12.9%/-34% (0.91)"
+ ],
+ "mom_top4 keep7": [
+  "2004-2014: 12.7%/-34% (1.00) vs EW 9.4%/-45% (0.76) vs SPY 7.9%/-55% (0.59)",
+  "2015-2026: 9.3%/-21% (0.77) vs EW 9.9%/-29% (0.84) vs SPY 12.9%/-34% (0.91)"
+ ],
+ "mom_top6 keep9": [
+  "2004-2014: 11.8%/-35% (0.94) vs EW 9.4%/-45% (0.76) vs SPY 7.9%/-55% (0.59)",
+  "2015-2026: 9.6%/-22% (0.83) vs EW 9.9%/-29% (0.84) vs SPY 12.9%/-34% (0.91)"
+ ],
+ "mom_top2 keep4": [
+  "2004-2014: 12.6%/-39% (0.86) vs EW 9.4%/-45% (0.76) vs SPY 7.9%/-55% (0.59)",
+  "2015-2026: 7.2%/-26% (0.53) vs EW 9.9%/-29% (0.84) vs SPY 12.9%/-34% (0.91)"
+ ],
+ "bb_stop 1.5 ATR": {
+  "trades": 262,
+  "avgR": 1.627,
+  "t": 4.44,
+  "win": 35.5,
+  "mkts": "2/2",
+  "best_session": "London 03-08 (+2.929)",
+  "pass": true
+ },
+ "bb_stop 3 ATR": {
+  "trades": 234,
+  "avgR": 1.028,
+  "t": 4.63,
+  "win": 45.3,
+  "mkts": "2/2",
+  "best_session": "London 03-08 (+1.364)",
+  "pass": true
+ },
+ "bb_no EMA200 filter": {
+  "trades": 285,
+  "avgR": 1.273,
+  "t": 4.92,
+  "win": 40.7,
+  "mkts": "2/2",
+  "best_session": "London 03-08 (+1.967)",
+  "pass": true
+ },
+ "bb_fill one bar late": {
+  "trades": 241,
+  "avgR": 1.431,
+  "t": 4.33,
+  "win": 41.1,
+  "mkts": "2/2",
+  "best_session": "Overlap 08-12 (+2.795)",
+  "pass": true
+ },
+ "bb_sp2": {
+  "trades": 243,
+  "avgR": 1.263,
+  "t": 4.5,
+  "win": 41.2,
+  "mkts": "2/2",
+  "best_session": "London 03-08 (+1.822)",
+  "pass": true
+ },
+ "bb_8h": {
+  "trades": 118,
+  "avgR": 1.804,
+  "t": 4.46,
+  "win": 48.3,
+  "mkts": "2/2",
+  "best_session": "Asia 19-03 (+1.994)",
+  "pass": true
+ },
+ "bb_random": {
+  "mean": 0.576,
+  "p975": 0.877,
+  "rule": 1.468
+ }
+}

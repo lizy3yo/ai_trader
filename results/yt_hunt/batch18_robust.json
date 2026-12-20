@@ -1,0 +1,371 @@
+{
+ "gold_12 months, IEF (as tested)": {
+  "cagr": 6.68,
+  "dd": -33.7,
+  "sharpe": 0.53,
+  "b": [
+   7.4,
+   -45.56,
+   0.49
+  ],
+  "pass": true
+ },
+ "gold_6 months": {
+  "cagr": 7.82,
+  "dd": -25.2,
+  "sharpe": 0.68,
+  "b": [
+   7.9,
+   -45.56,
+   0.52
+  ],
+  "pass": true
+ },
+ "gold_9 months": {
+  "cagr": 3.28,
+  "dd": -42.3,
+  "sharpe": 0.31,
+  "b": [
+   6.76,
+   -45.56,
+   0.46
+  ],
+  "pass": false
+ },
+ "gold_TLT instead of IEF": {
+  "cagr": 4.56,
+  "dd": -33.7,
+  "sharpe": 0.4,
+  "b": [
+   7.4,
+   -45.56,
+   0.49
+  ],
+  "pass": false
+ },
+ "gold_weekly check": {
+  "cagr": 6.27,
+  "dd": -33.9,
+  "sharpe": 0.51,
+  "b": [
+   7.4,
+   -45.56,
+   0.49
+  ],
+  "pass": false
+ },
+ "gold_half_2005": {
+  "cagr": 3.38,
+  "dd": -31.3,
+  "sharpe": 0.29,
+  "b": [
+   1.98,
+   -45.56,
+   0.2
+  ],
+  "pass": true
+ },
+ "gold_half_2016": {
+  "cagr": 9.05,
+  "dd": -26.4,
+  "sharpe": 0.73,
+  "b": [
+   11.22,
+   -34.89,
+   0.72
+  ],
+  "pass": false
+ },
+ "rp_10% target, 60d, 2x (as tested)": {
+  "cagr": 10.75,
+  "dd": -20.8,
+  "sharpe": 0.95,
+  "b": [
+   10.56,
+   -55.19,
+   0.73
+  ],
+  "pass": true
+ },
+ "rp_8% target": {
+  "cagr": 8.85,
+  "dd": -16.9,
+  "sharpe": 0.97,
+  "b": [
+   10.56,
+   -55.19,
+   0.73
+  ],
+  "pass": false
+ },
+ "rp_12% target": {
+  "cagr": 12.29,
+  "dd": -24.5,
+  "sharpe": 0.94,
+  "b": [
+   10.56,
+   -55.19,
+   0.73
+  ],
+  "pass": true
+ },
+ "rp_20-day window": {
+  "cagr": 11.39,
+  "dd": -21.7,
+  "sharpe": 0.97,
+  "b": [
+   10.35,
+   -55.19,
+   0.72
+  ],
+  "pass": true
+ },
+ "rp_120-day window": {
+  "cagr": 9.45,
+  "dd": -22.0,
+  "sharpe": 0.86,
+  "b": [
+   10.64,
+   -53.89,
+   0.73
+  ],
+  "pass": false
+ },
+ "rp_leverage cap 1.5x": {
+  "cagr": 10.15,
+  "dd": -20.8,
+  "sharpe": 0.95,
+  "b": [
+   10.56,
+   -55.19,
+   0.73
+  ],
+  "pass": true
+ },
+ "rp_borrow at T-bills + 1.5%": {
+  "cagr": 10.2,
+  "dd": -20.8,
+  "sharpe": 0.91,
+  "b": [
+   10.56,
+   -55.19,
+   0.73
+  ],
+  "pass": true
+ },
+ "rp_no gold (SPY/TLT)": {
+  "cagr": 10.22,
+  "dd": -24.1,
+  "sharpe": 0.94,
+  "b": [
+   10.56,
+   -55.19,
+   0.73
+  ],
+  "pass": true
+ },
+ "rp_half_2007": {
+  "cagr": 11.09,
+  "dd": -17.0,
+  "sharpe": 0.98,
+  "b": [
+   6.81,
+   -55.19,
+   0.5
+  ],
+  "pass": true
+ },
+ "rp_half_2017": {
+  "cagr": 10.33,
+  "dd": -20.8,
+  "sharpe": 0.9,
+  "b": [
+   14.15,
+   -33.72,
+   0.93
+  ],
+  "pass": false
+ },
+ "rp_2008": {
+  "cagr": 10.12,
+  "dd": -20.8,
+  "sharpe": 0.9
+ },
+ "cm_BTCUSD_4 weeks + XM swap": {
+  "cagr": 73.01,
+  "dd": -78.3,
+  "sharpe": 0.76,
+  "b": [
+   81.66,
+   -90.93,
+   0.8
+  ],
+  "pass": false
+ },
+ "cm_BTCUSD_2 weeks": {
+  "cagr": 86.41,
+  "dd": -68.3,
+  "sharpe": 0.85,
+  "b": [
+   84.9,
+   -90.93,
+   0.83
+  ],
+  "pass": true
+ },
+ "cm_BTCUSD_3 weeks": {
+  "cagr": 78.71,
+  "dd": -67.2,
+  "sharpe": 0.82,
+  "b": [
+   83.68,
+   -90.93,
+   0.83
+  ],
+  "pass": false
+ },
+ "cm_BTCUSD_6 weeks": {
+  "cagr": 74.39,
+  "dd": -70.1,
+  "sharpe": 0.8,
+  "b": [
+   78.3,
+   -90.93,
+   0.8
+  ],
+  "pass": false
+ },
+ "cm_BTCUSD_8 weeks": {
+  "cagr": 67.29,
+  "dd": -68.0,
+  "sharpe": 0.72,
+  "b": [
+   75.46,
+   -90.93,
+   0.76
+  ],
+  "pass": false
+ },
+ "cm_BTCUSD_daily check": {
+  "cagr": 74.43,
+  "dd": -76.2,
+  "sharpe": 0.66,
+  "b": [
+   79.43,
+   -91.68,
+   0.75
+  ],
+  "pass": false
+ },
+ "cm_BTCUSD_first half": {
+  "cagr": 116.68,
+  "dd": -78.3,
+  "sharpe": 0.86,
+  "b": [
+   139.16,
+   -90.93,
+   0.95
+  ],
+  "pass": false
+ },
+ "cm_BTCUSD_second half": {
+  "cagr": 39.0,
+  "dd": -35.8,
+  "sharpe": 0.92,
+  "b": [
+   38.42,
+   -74.61,
+   0.87
+  ],
+  "pass": true
+ },
+ "cm_ETHUSD_4 weeks + XM swap": {
+  "cagr": 95.17,
+  "dd": -71.9,
+  "sharpe": 0.93,
+  "b": [
+   76.24,
+   -93.52,
+   0.89
+  ],
+  "pass": true
+ },
+ "cm_ETHUSD_2 weeks": {
+  "cagr": 90.23,
+  "dd": -80.7,
+  "sharpe": 0.89,
+  "b": [
+   74.58,
+   -93.52,
+   0.87
+  ],
+  "pass": true
+ },
+ "cm_ETHUSD_3 weeks": {
+  "cagr": 101.89,
+  "dd": -56.5,
+  "sharpe": 0.95,
+  "b": [
+   77.29,
+   -93.52,
+   0.89
+  ],
+  "pass": true
+ },
+ "cm_ETHUSD_6 weeks": {
+  "cagr": 59.21,
+  "dd": -71.4,
+  "sharpe": 0.75,
+  "b": [
+   79.38,
+   -93.52,
+   0.89
+  ],
+  "pass": false
+ },
+ "cm_ETHUSD_8 weeks": {
+  "cagr": 94.12,
+  "dd": -63.5,
+  "sharpe": 0.92,
+  "b": [
+   73.56,
+   -93.52,
+   0.86
+  ],
+  "pass": true
+ },
+ "cm_ETHUSD_daily check": {
+  "cagr": 81.43,
+  "dd": -72.5,
+  "sharpe": 0.9,
+  "b": [
+   77.19,
+   -93.83,
+   0.91
+  ],
+  "pass": false
+ },
+ "cm_ETHUSD_first half": {
+  "cagr": 211.52,
+  "dd": -71.9,
+  "sharpe": 1.21,
+  "b": [
+   255.04,
+   -93.52,
+   1.34
+  ],
+  "pass": false
+ },
+ "cm_ETHUSD_second half": {
+  "cagr": 23.79,
+  "dd": -38.1,
+  "sharpe": 0.66,
+  "b": [
+   -11.53,
+   -74.37,
+   0.17
+  ],
+  "pass": true
+ },
+ "cm_corr_keltner": 0.74
+}

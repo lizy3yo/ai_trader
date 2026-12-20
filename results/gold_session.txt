@@ -1,0 +1,14 @@
+GOLD BY SESSION - dollars at $10 risk a trade (1R = $10, disaster stop 1 x daily ATR)
+
+A Asia 18-03                filter none            build 1542 tr $-0.06/tr t -0.7 (random hours $-0.10) | check  515 tr $+0.34/tr t +2.5 (random hours $+0.18) | exam  490 tr $+0.44/tr t +2.2 (random hours $+0.18)  fail
+A Asia 18-03                filter gold > 200-day  build  885 tr $-0.10/tr t -0.9 (random hours $-0.06) | check  465 tr $+0.34/tr t +2.4 (random hours $+0.26) | exam  359 tr $+0.66/tr t +2.8 (random hours $+0.45)  fail
+B Asia+London 18-08         filter none            build 1542 tr $-0.06/tr t -0.6 (random hours $-0.08) | check  515 tr $+0.49/tr t +2.8 (random hours $+0.56) | exam  490 tr $+0.60/tr t +2.5 (random hours $+0.53)  fail
+B Asia+London 18-08         filter gold > 200-day  build  885 tr $-0.16/tr t -1.0 (random hours $-0.12) | check  465 tr $+0.48/tr t +2.7 (random hours $+0.62) | exam  359 tr $+0.84/tr t +2.9 (random hours $+0.89)  fail
+C London 03-08              filter none            build 1548 tr $-0.22/tr t -2.9 (random hours $-0.22) | check  516 tr $+0.01/tr t +0.1 (random hours $+0.06) | exam  493 tr $+0.09/tr t +0.7 (random hours $+0.07)  fail
+C London 03-08              filter gold > 200-day  build  892 tr $-0.17/tr t -1.7 (random hours $-0.16) | check  467 tr $-0.01/tr t -0.1 (random hours $+0.07) | exam  361 tr $+0.15/tr t +1.0 (random hours $+0.20)  fail
+D Asia 20-03                filter none            build 1542 tr $-0.24/tr t -3.1 (random hours $-0.20) | check  515 tr $+0.05/tr t +0.4 (random hours $+0.07) | exam  490 tr $+0.16/tr t +0.9 (random hours $+0.20)  fail
+D Asia 20-03                filter gold > 200-day  build  885 tr $-0.30/tr t -2.9 (random hours $-0.13) | check  465 tr $+0.04/tr t +0.3 (random hours $+0.09) | exam  359 tr $+0.26/tr t +1.3 (random hours $+0.37)  fail
+E New York 08-16:55 SHORT   filter none            build 1548 tr $-0.30/tr t -2.1 (random hours $-0.33) | check  516 tr $-0.00/tr t -0.0 (random hours $-0.25) | exam  492 tr $+0.03/tr t +0.2 (random hours $-0.13)  fail
+E New York 08-16:55 SHORT   filter gold > 200-day  build  892 tr $-0.29/tr t -1.5 (random hours $-0.29) | check  467 tr $-0.06/tr t -0.2 (random hours $-0.26) | exam  361 tr $-0.21/tr t -0.8 (random hours $-0.26)  fail
+
+passes: 0 of 10

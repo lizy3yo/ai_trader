@@ -1,0 +1,5 @@
+Hours with a 4-hour reading in ROLL: [0.993, 0.995]
+$ = R x $33 a trade ($1,650 at 2%). Periods 2017-22 / 2023-24 / 2025-26
+H4    trades a year 29 / 48 / 51 | avg R (t) +0.63 (+3.2) / +0.67 (+2.1) / +0.19 (+0.8) | 1.5x spread +0.62 / +0.65 / +0.17 | $ a week +11.4 / +20.3 / +6.1 drop -276 / -227 / -485 | $ a week at H4's drop +11.4 / +20.3 / +6.1 | wins 34% | months 2023-26 up 46% middle $+0 average $+60 best $+851 worst $-162
+H1    trades a year 125 / 209 / 189 | avg R (t) +0.36 (+4.1) / +0.15 (+1.5) / +0.03 (+0.3) | 1.5x spread +0.33 / +0.07 / -0.02 | $ a week +28.8 / +19.3 / +3.3 drop -695 / -1,090 / -836 | $ a week at H4's drop +11.4 / +4.0 / +1.9 | wins 32% | months 2023-26 up 41% middle $-17 average $+51 best $+1095 worst $-364 | better than H4 in all periods: False
+ROLL  trades a year 33 / 59 / 61 | avg R (t) +0.61 (+3.5) / +0.41 (+2.1) / +0.10 (+0.5) | 1.5x spread +0.59 / +0.40 / +0.08 | $ a week +12.5 / +15.3 / +3.8 drop -185 / -245 / -539 | $ a week at H4's drop +18.6 / +14.2 / +3.4 | wins 33% | months 2023-26 up 39% middle $-22 average $+44 best $+845 worst $-145 | better than H4 in all periods: False

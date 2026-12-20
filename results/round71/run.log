@@ -1,0 +1,30 @@
+5-minute done (7s)
+15-minute done (7s)
+30-minute done (8s)
+60-minute done (8s)
+Round 71: tailoring the user's gold EMA-fan pattern (plan: results/ROUND71_PLAN.md). Today's XM costs; 1R = the 2-ATR stop; $ = R x $33.
+
+A. Selection on 2017-22 only: 45 of 144 versions positive; 0 qualify (>= 100 trades, >= +0.10R, t >= 3.0, >= 4 of 6 years up).
+   Top 15 versions by 2017-22 t (2017-22 numbers only):
+      60m POWER ctx=NONE exit=T2 BOTH           :    65 trades, win 40%, avg +0.261R, $+8/month, t 1.84, years up 4/6
+      60m POWER ctx=NONE exit=E8 BOTH           :    65 trades, win 42%, avg +0.285R, $+8/month, t 1.71, years up 4/6
+      60m POWER ctx=HTF exit=E8 BOTH            :    26 trades, win 50%, avg +0.452R, $+5/month, t 1.64, years up 4/6
+      60m POWER ctx=DAILY exit=T2 BOTH          :    37 trades, win 41%, avg +0.315R, $+5/month, t 1.56, years up 3/6
+      60m POWER ctx=HTF exit=T2 BOTH            :    26 trades, win 46%, avg +0.398R, $+5/month, t 1.47, years up 5/6
+      60m POWER ctx=HTF exit=E8 LONG            :    14 trades, win 50%, avg +0.525R, $+3/month, t 1.37, years up 3/5
+      60m POWER ctx=HTF exit=E21 BOTH           :    26 trades, win 42%, avg +0.566R, $+7/month, t 1.36, years up 4/6
+      60m POWER ctx=HTF exit=T2 LONG            :    14 trades, win 50%, avg +0.464R, $+3/month, t 1.19, years up 3/5
+      60m POWER ctx=NONE exit=E21 BOTH          :    65 trades, win 37%, avg +0.249R, $+7/month, t 1.18, years up 4/6
+      60m POWER ctx=NONE exit=T2 LONG           :    34 trades, win 35%, avg +0.261R, $+4/month, t 1.10, years up 4/6
+      60m FAN ctx=DAILY exit=E21 BOTH           :   179 trades, win 31%, avg +0.186R, $+15/month, t 1.08, years up 3/6
+      60m POWER ctx=NONE exit=E8 LONG           :    34 trades, win 38%, avg +0.282R, $+4/month, t 1.04, years up 3/6
+      60m POWER ctx=HTF exit=E21 LONG           :    14 trades, win 50%, avg +0.434R, $+3/month, t 1.04, years up 3/5
+      60m FAN ctx=DAILY exit=E8 BOTH            :   179 trades, win 35%, avg +0.099R, $+8/month, t 1.03, years up 5/6
+      60m FAN ctx=NONE exit=E21 BOTH            :   271 trades, win 29%, avg +0.129R, $+16/month, t 1.02, years up 3/6
+
+B. Finalists (0), one try on 2023-24 and 2025-26:
+
+C. CHECK: 30 of 144 versions positive; of the 0 that qualified in 2017-22, 0 positive.
+C. EXAM: 71 of 144 versions positive; of the 0 that qualified in 2017-22, 0 positive.
+
+Summary: 0 of 0 finalists pass.

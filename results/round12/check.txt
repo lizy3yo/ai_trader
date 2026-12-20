@@ -1,0 +1,37 @@
+ROUND 12 - post-hoc checks of the two passing filters ($33 a trade). Not part of the verdict.
+
+Skip a bot entry when funding rank >= threshold
+  BUILD (2020-01 to 2023-01): all 120 trades avg +0.59R
+    >= 0.80: skips 24 trades, their avg +0.04R ($   +33 total), kept avg +0.72R; random skips of 24 do as well 12% of the time | BTC skips 12 (avg -0.03R); ETH skips 12 (avg +0.11R)
+    >= 0.85: skips 12 trades, their avg +0.03R ($   +12 total), kept avg +0.65R; random skips of 12 do as well 24% of the time | BTC skips 7 (avg -0.09R); ETH skips 5 (avg +0.20R)
+    >= 0.90: skips  9 trades, their avg -0.01R ($    -2 total), kept avg +0.64R; random skips of 9 do as well 26% of the time | BTC skips 5 (avg +0.02R); ETH skips 4 (avg -0.05R)
+    >= 0.95: skips  6 trades, their avg -0.71R ($  -140 total), kept avg +0.65R; random skips of 6 do as well 1% of the time | BTC skips 3 (avg -0.79R); ETH skips 3 (avg -0.62R)
+  CHECK (2023-01 to 2025-01): all 102 trades avg +0.56R
+    >= 0.80: skips 29 trades, their avg +0.62R ($  +597 total), kept avg +0.53R; random skips of 29 do as well 59% of the time | BTC skips 18 (avg +1.06R); ETH skips 11 (avg -0.09R)
+    >= 0.85: skips 18 trades, their avg -0.04R ($   -21 total), kept avg +0.69R; random skips of 18 do as well 12% of the time | BTC skips 10 (avg +0.01R); ETH skips 8 (avg -0.09R)
+    >= 0.90: skips 11 trades, their avg -0.54R ($  -196 total), kept avg +0.69R; random skips of 11 do as well 1% of the time | BTC skips 6 (avg -0.65R); ETH skips 5 (avg -0.41R)
+    >= 0.95: skips  8 trades, their avg -0.56R ($  -147 total), kept avg +0.65R; random skips of 8 do as well 2% of the time | BTC skips 4 (avg -0.66R); ETH skips 4 (avg -0.46R)
+  EXAM (2025-01 to 2026-12): all 88 trades avg +0.14R
+    >= 0.80: skips  8 trades, their avg -0.53R ($  -139 total), kept avg +0.20R; random skips of 8 do as well 15% of the time | BTC skips 5 (avg -0.23R); ETH skips 3 (avg -1.02R)
+    >= 0.85: skips  4 trades, their avg -0.86R ($  -114 total), kept avg +0.19R; random skips of 4 do as well 2% of the time | BTC skips 2 (avg -0.72R); ETH skips 2 (avg -1.00R)
+    >= 0.90: skips  3 trades, their avg -0.82R ($   -81 total), kept avg +0.17R; random skips of 3 do as well 7% of the time | BTC skips 2 (avg -0.72R); ETH skips 1 (avg -1.01R)
+    >= 0.95: skips  1 trades, their avg -0.43R ($   -14 total), kept avg +0.14R; random skips of 1 do as well 56% of the time | BTC skips 1 (avg -0.43R)
+
+Skip a bot entry when DVOL rank >= threshold
+  BUILD (2021-06 to 2023-01): all 61 trades avg +0.09R
+    >= 0.70: skips 13 trades, their avg -0.32R ($  -137 total), kept avg +0.21R; random skips of 13 do as well 5% of the time | BTC skips 6 (avg -0.19R); ETH skips 7 (avg -0.44R)
+    >= 0.80: skips  5 trades, their avg -0.11R ($   -18 total), kept avg +0.11R; random skips of 5 do as well 39% of the time | BTC skips 2 (avg -0.25R); ETH skips 3 (avg -0.02R)
+    >= 0.90: skips  3 trades, their avg -0.16R ($   -16 total), kept avg +0.11R; random skips of 3 do as well 40% of the time | BTC skips 2 (avg -0.25R); ETH skips 1 (avg +0.01R)
+  CHECK (2023-01 to 2025-01): all 102 trades avg +0.56R
+    >= 0.70: skips 31 trades, their avg +0.02R ($   +17 total), kept avg +0.80R; random skips of 31 do as well 6% of the time | BTC skips 17 (avg -0.10R); ETH skips 14 (avg +0.15R)
+    >= 0.80: skips 25 trades, their avg +0.16R ($  +130 total), kept avg +0.69R; random skips of 25 do as well 18% of the time | BTC skips 14 (avg -0.00R); ETH skips 11 (avg +0.36R)
+    >= 0.90: skips 15 trades, their avg +0.36R ($  +176 total), kept avg +0.59R; random skips of 15 do as well 43% of the time | BTC skips 6 (avg +0.31R); ETH skips 9 (avg +0.39R)
+  EXAM (2025-01 to 2026-12): all 88 trades avg +0.14R
+    >= 0.70: skips 14 trades, their avg -0.47R ($  -216 total), kept avg +0.25R; random skips of 14 do as well 11% of the time | BTC skips 8 (avg -0.43R); ETH skips 6 (avg -0.52R)
+    >= 0.80: skips 10 trades, their avg -0.44R ($  -144 total), kept avg +0.21R; random skips of 10 do as well 19% of the time | BTC skips 5 (avg -0.43R); ETH skips 5 (avg -0.44R)
+    >= 0.90: skips  3 trades, their avg -0.74R ($   -73 total), kept avg +0.17R; random skips of 3 do as well 13% of the time | BTC skips 3 (avg -0.74R)
+
+Both filters together (skip if funding rank >= 0.90 OR DVOL rank >= 0.80)
+  BUILD: bots n 120 avg +0.59R $  64.6/mo drop $ -206 | both filters n 106 avg +0.67R $  65.1/mo drop $ -190
+  CHECK: bots n 102 avg +0.56R $  78.5/mo drop $ -328 | both filters n 74 avg +0.75R $  76.3/mo drop $ -295
+  EXAM: bots n 88 avg +0.14R $  17.4/mo drop $ -541 | both filters n 75 avg +0.25R $  27.2/mo drop $ -466

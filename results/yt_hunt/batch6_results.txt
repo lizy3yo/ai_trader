@@ -1,0 +1,53 @@
+HUNT BATCH 6 - results (plan: results/yt_hunt/batch6_PLAN.md)
+
+== 1 VWAP + MACD momentum, H4, exit 2 closes past VWAP, 3 ATR stop (Quant Tactics)
+   BTC + ETH H4 VWAP 200: 74 trades, win 23%, avg +3.032R, t +1.5, markets + 2/2, halves +5.907/+0.156, coin +1.431 | best session NY pm 12-17 (+5.745) -> fail
+   11 markets H4 VWAP 200: 1271 trades, win 17%, avg +0.142R, t +1.1, markets + 5/11, halves +0.062/+0.222, coin +0.047 | best session Asia 19-03 (+0.778) -> fail
+   BTC + ETH H4 VWAP 50: 209 trades, win 22%, avg +0.409R, t +2.2, markets + 2/2, halves +0.660/+0.160, coin +0.124 | best session Asia 19-03 (+1.156) -> fail
+   11 markets H4 VWAP 50: 2374 trades, win 26%, avg +0.006R, t +0.2, markets + 4/11, halves -0.005/+0.017, coin -0.038 | best session NY pm 12-17 (+0.137) -> fail
+
+== 2 EMA 50/200 pullback, stop at the dip low, 1.5R (The Philanthropic Trader)
+   GOLD M1 as video: 1690 trades, win 32%, avg -0.203R, t -7.2, markets + 0/1, halves -0.199/-0.208, coin -0.208 | best session London 03-08 (-0.151) -> fail
+   10 markets M1 as video: 21345 trades, win 13%, avg -0.689R, t -120.1, markets + 0/11, halves -0.721/-0.656, coin -0.680 | best session Overlap 08-12 (-0.600) -> fail
+   11 markets M5 as video: 19517 trades, win 23%, avg -0.438R, t -57.5, markets + 0/11, halves -0.438/-0.438, coin -0.429 | best session Overlap 08-12 (-0.289) -> fail
+   GOLD M1 skip Asia: 1080 trades, win 32%, avg -0.207R, t -5.8, markets + 0/1, halves -0.179/-0.235, coin -0.204 | best session London 03-08 (-0.144) -> fail
+   10 markets M1 skip Asia: 13638 trades, win 13%, avg -0.680R, t -93.2, markets + 0/11, halves -0.709/-0.651, coin -0.660 | best session Overlap 08-12 (-0.600) -> fail
+   11 markets M5 skip Asia: 12767 trades, win 25%, avg -0.384R, t -39.1, markets + 0/11, halves -0.382/-0.386, coin -0.373 | best session Asia 19-03 (+1.500) -> fail
+   GOLD M1 skip Asia + stop to entry at 1R: 1194 trades, win 27%, avg -0.196R, t -6.2, markets + 0/1, halves -0.157/-0.234, coin -0.202 | best session London 03-08 (-0.141) -> fail
+   10 markets M1 skip Asia + stop to entry at 1R: 14554 trades, win 11%, avg -0.669R, t -99.3, markets + 0/11, halves -0.693/-0.646, coin -0.652 | best session Overlap 08-12 (-0.590) -> fail
+   11 markets M5 skip Asia + stop to entry at 1R: 13859 trades, win 22%, avg -0.383R, t -43.6, markets + 0/11, halves -0.380/-0.386, coin -0.374 | best session Asia 19-03 (+1.500) -> fail
+
+== 3 Bollinger 20/2 daily, sell above / buy below, no stop, exit at the other band (Trading Strategy Testing)
+   (no stop: results in units of entry ATR)
+   EURUSD D1 no stop (ATR units): 150 trades, win 57%, avg -0.923R, t -1.9, markets + 0/1, halves -1.054/-0.793, coin -0.282 -> fail
+   11 markets D1 no stop (ATR units): 1571 trades, win 60%, avg -0.494R, t -3.2, markets + 4/11, halves -0.586/-0.402, coin -0.370 -> fail
+   11 markets D1 with 2 ATR stop: 3665 trades, win 35%, avg -0.158R, t -7.4, markets + 1/11, halves -0.158/-0.158, coin -0.055 -> fail
+
+== 4 Bollinger 30/2 + RSI 13 < 30, target middle band, long only, H1 (Trading Steady)
+   US500 H1 stop 1 ATR: 1311 trades, win 21%, avg -0.032R, t -0.6, markets + 0/1, halves -0.091/+0.027, coin -0.019 | best session London 03-08 (+0.223) -> fail
+   US100 H1 stop 1 ATR: 1309 trades, win 20%, avg -0.057R, t -1.0, markets + 0/1, halves -0.146/+0.031, coin -0.008 | best session Rollover 17-19 (+0.332) -> fail
+   11 markets H1 stop 1 ATR, longs: 20004 trades, win 17%, avg -0.250R, t -20.4, markets + 0/11, halves -0.268/-0.232, coin -0.220 | best session Rollover 17-19 (-0.087) -> fail
+   US500 H1 stop 2 ATR: 933 trades, win 34%, avg -0.062R, t -1.4, markets + 0/1, halves -0.081/-0.043, coin -0.024 | best session Rollover 17-19 (+0.091) -> fail
+   US100 H1 stop 2 ATR: 921 trades, win 33%, avg -0.080R, t -1.8, markets + 0/1, halves -0.080/-0.080, coin -0.013 | best session London 03-08 (+0.211) -> fail
+   11 markets H1 stop 2 ATR, longs: 13399 trades, win 32%, avg -0.151R, t -13.6, markets + 0/11, halves -0.160/-0.141, coin -0.116 | best session Rollover 17-19 (+0.064) -> fail
+   11 markets H1 stop 2 ATR, long + short: 26351 trades, win 31%, avg -0.176R, t -22.1, markets + 0/11, halves -0.186/-0.167, coin -0.126 | best session Rollover 17-19 (-0.103) -> fail
+
+== 5 Renko z-score / MA cross, stop at the 5-brick turning point, exit on the opposite cross (TheStopHunter)
+   $0.15 brick on oil = 1.1 x median M5 ATR; same multiple elsewhere
+   OILCash M5 brick $0.15: 2175 trades, win 28%, avg -0.087R, t -2.7, markets + 0/1, halves -0.033/-0.142, coin -0.097 | best session London 03-08 (+0.007) -> fail
+   OILCash M5 brick $0.10: 3616 trades, win 26%, avg -0.152R, t -6.0, markets + 0/1, halves -0.123/-0.182, coin -0.154 | best session London 03-08 (-0.117) -> fail
+   OILCash M5 brick $0.05: 7322 trades, win 23%, avg -0.273R, t -15.3, markets + 0/1, halves -0.252/-0.293, coin -0.284 | best session Rollover 17-19 (+0.460) -> fail
+   OILCash M5 dual $0.075 / filter $0.25: 2143 trades, win 29%, avg -0.155R, t -5.5, markets + 0/1, halves -0.136/-0.174, coin -0.169 | best session London 03-08 (-0.103) -> fail
+   11 markets M5 brick = oil multiple: 19048 trades, win 24%, avg -0.223R, t -23.5, markets + 1/11, halves -0.223/-0.223, coin -0.205 | best session London 03-08 (-0.193) -> fail
+   11 markets M5 dual filter: 19840 trades, win 23%, avg -0.304R, t -37.6, markets + 0/11, halves -0.313/-0.294, coin -0.289 | best session Overlap 08-12 (-0.266) -> fail
+
+== 6 Index ROC timing, check every 15 trading days, ROC > 0 = 100% index else cash (Markets With Vishesh)
+   SPY ROC 63d (77 switches): CAGR 6.7%, worst drop -28%, Sharpe 0.69 | hold SPY 8.0%, -55%, 0.60 -> fail
+   SPY ROC 126d (49 switches): CAGR 5.6%, worst drop -34%, Sharpe 0.52 | hold SPY 8.0%, -55%, 0.60 -> fail
+   SPY ROC 252d (23 switches): CAGR 6.3%, worst drop -34%, Sharpe 0.56 | hold SPY 8.0%, -55%, 0.60 -> fail
+   QQQ ROC 63d (78 switches): CAGR 5.7%, worst drop -35%, Sharpe 0.46 | hold QQQ 10.7%, -70%, 0.55 -> fail
+   QQQ ROC 126d (46 switches): CAGR 8.0%, worst drop -44%, Sharpe 0.60 | hold QQQ 10.7%, -70%, 0.55 -> fail
+   QQQ ROC 252d (19 switches): CAGR 11.8%, worst drop -30%, Sharpe 0.82 | hold QQQ 10.7%, -70%, 0.55 -> PASS
+   EFA ROC 63d (84 switches): CAGR 5.1%, worst drop -30%, Sharpe 0.54 | hold EFA 6.5%, -61%, 0.49 -> fail
+   EFA ROC 126d (47 switches): CAGR 5.9%, worst drop -38%, Sharpe 0.56 | hold EFA 6.5%, -61%, 0.49 -> PASS
+   EFA ROC 252d (29 switches): CAGR 5.0%, worst drop -43%, Sharpe 0.51 | hold EFA 6.5%, -61%, 0.49 -> fail

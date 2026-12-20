@@ -1,0 +1,13 @@
+HUNT BATCH 11 - robustness of the Keltner EMA24 +- 2 ATR breakout, middle-line exit, BTC + ETH H4
+
+   base (length 24, x2): 412 trades, win 41%, avg +1.103R, t +4.9, markets + 2/2, halves +1.734/+0.472, coin -0.215 | best session Overlap 08-12 (+2.208) -> PASS
+   length 12, x2: 394 trades, win 44%, avg +0.884R, t +3.9, markets + 2/2, halves +1.441/+0.327, coin -0.154 | best session Overlap 08-12 (+1.277) -> PASS
+   length 36, x2: 385 trades, win 40%, avg +1.169R, t +4.8, markets + 2/2, halves +1.772/+0.570, coin -0.256 | best session Overlap 08-12 (+1.982) -> PASS
+   length 24, x1: 795 trades, win 32%, avg +0.557R, t +4.4, markets + 2/2, halves +0.961/+0.155, coin -0.166 | best session London 03-08 (+0.903) -> PASS
+   length 24, x3: 233 trades, win 47%, avg +1.619R, t +4.9, markets + 2/2, halves +2.509/+0.737, coin -0.299 | best session London 03-08 (+2.725) -> PASS
+   spread x2: 412 trades, win 39%, avg +0.993R, t +4.4, markets + 2/2, halves +1.564/+0.423, coin -0.325 | best session Overlap 08-12 (+2.100) -> PASS
+   8-hour bars: 238 trades, win 43%, avg +1.333R, t +4.2, markets + 2/2, halves +2.214/+0.452, coin -0.233 | best session Overlap 08-12 (+1.154) -> PASS
+   fill one bar late: 412 trades, win 39%, avg +1.073R, t +4.8, markets + 2/2, halves +1.707/+0.440, coin -0.211 | best session NY pm 12-17 (+2.047) -> PASS
+   grouped by month: 128 months, avg +3.551R, t +4.2; top 10 trades = 50% of profit
+   random long entries, same middle-line exit (200 draws): avg +0.215R (95% range +0.044 .. +0.430) vs rule +1.103R -> rule beats 100% of draws
+   overlap with the batch-4 Bollinger + Force Index trades: 187 of 412 Keltner entries (45%) happen while a BB+FI trade is open

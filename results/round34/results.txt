@@ -1,0 +1,35 @@
+Round 34: leave or protect a trend trade when calm hours are predicted (plan: results/ROUND34_PLAN.md). Today's XM costs; 1R = the 3-ATR stop; $ = R x $33.
+
+A. Candidates (same entries; paired comparison with the normal exit)
+   KELTNER-4H   CALM-TAKE : fail
+      BUILD (in-sample scores): normal +0.069R -> +0.078R; changed 23% of trades
+      CHECK: normal 831 trades -0.015R $-18/mo drop $-2,335 | new -0.016R $-18/mo drop $-1,981 (at equal drop $-21) | paired -0.000R t -0.01; changed 20% of trades; x1.5 diff -0.000 -> no
+      EXAM: normal 752 trades +0.018R $+20/mo drop $-1,266 | new +0.012R $+13/mo drop $-1,069 (at equal drop $+16) | paired -0.006R t -0.28; changed 23% of trades; x1.5 diff -0.013 -> no
+   KELTNER-4H   CALM-OUT  : fail
+      BUILD (in-sample scores): normal +0.069R -> +0.065R; changed 88% of trades
+      CHECK: normal 831 trades -0.015R $-18/mo drop $-2,335 | new +0.016R $+18/mo drop $-834 (at equal drop $+50) | paired +0.031R t 1.05; changed 84% of trades; x1.5 diff +0.031 -> no
+      EXAM: normal 752 trades +0.018R $+20/mo drop $-1,266 | new +0.029R $+32/mo drop $-488 (at equal drop $+82) | paired +0.011R t 0.32; changed 86% of trades; x1.5 diff +0.010 -> ok
+   KELTNER-4H   CALM-BE   : fail
+      BUILD (in-sample scores): normal +0.069R -> +0.112R; changed 71% of trades
+      CHECK: normal 831 trades -0.015R $-18/mo drop $-2,335 | new +0.005R $+6/mo drop $-1,626 (at equal drop $+8) | paired +0.020R t 0.96; changed 67% of trades; x1.5 diff +0.010 -> no
+      EXAM: normal 752 trades +0.018R $+20/mo drop $-1,266 | new +0.033R $+36/mo drop $-755 (at equal drop $+60) | paired +0.015R t 0.65; changed 67% of trades; x1.5 diff +0.007 -> ok
+   DONCHIAN-1H  CALM-TAKE : fail
+      BUILD (in-sample scores): normal +0.002R -> +0.012R; changed 13% of trades
+      CHECK: normal 936 trades -0.062R $-80/mo drop $-2,588 | new -0.063R $-82/mo drop $-2,807 (at equal drop $-75) | paired -0.001R t -0.08; changed 13% of trades; x1.5 diff -0.004 -> no
+      EXAM: normal 845 trades +0.002R $+3/mo drop $-1,504 | new -0.019R $-23/mo drop $-1,901 (at equal drop $-18) | paired -0.021R t -1.93; changed 13% of trades; x1.5 diff -0.017 -> no
+   DONCHIAN-1H  CALM-OUT  : fail
+      BUILD (in-sample scores): normal +0.002R -> +0.030R; changed 56% of trades
+      CHECK: normal 936 trades -0.062R $-80/mo drop $-2,588 | new -0.022R $-28/mo drop $-1,239 (at equal drop $-58) | paired +0.041R t 1.39; changed 55% of trades; x1.5 diff +0.019 -> no
+      EXAM: normal 845 trades +0.002R $+3/mo drop $-1,504 | new +0.016R $+19/mo drop $-1,022 (at equal drop $+28) | paired +0.013R t 0.42; changed 59% of trades; x1.5 diff +0.020 -> ok
+   DONCHIAN-1H  CALM-BE   : fail
+      BUILD (in-sample scores): normal +0.002R -> +0.030R; changed 43% of trades
+      CHECK: normal 936 trades -0.062R $-80/mo drop $-2,588 | new -0.053R $-69/mo drop $-1,882 (at equal drop $-95) | paired +0.009R t 0.37; changed 40% of trades; x1.5 diff -0.001 -> no
+      EXAM: normal 845 trades +0.002R $+3/mo drop $-1,504 | new +0.037R $+45/mo drop $-1,014 (at equal drop $+67) | paired +0.035R t 1.33; changed 44% of trades; x1.5 diff +0.022 -> ok
+
+B. Live-bot look-alikes (unseen years): normal -> each new exit, average R and $/month
+   Keltner BTC+ETH longs  CHECK: NORMAL +0.591R $+77/mo drop $-243 | CALM-TAKE +0.494R $+65/mo drop $-231 | CALM-OUT +0.438R $+57/mo drop $-261 | CALM-BE +0.516R $+67/mo drop $-333
+   Keltner BTC+ETH longs  EXAM: NORMAL +0.099R $+13/mo drop $-576 | CALM-TAKE +0.070R $+9/mo drop $-538 | CALM-OUT +0.195R $+25/mo drop $-311 | CALM-BE +0.164R $+21/mo drop $-432
+   Donchian gold longs    CHECK: NORMAL +0.303R $+24/mo drop $-203 | CALM-TAKE +0.318R $+25/mo drop $-230 | CALM-OUT +0.268R $+21/mo drop $-103 | CALM-BE +0.192R $+15/mo drop $-208
+   Donchian gold longs    EXAM: NORMAL +0.330R $+33/mo drop $-134 | CALM-TAKE +0.299R $+30/mo drop $-134 | CALM-OUT +0.234R $+24/mo drop $-91 | CALM-BE +0.297R $+30/mo drop $-103
+
+Summary: 0 of 6 pass.

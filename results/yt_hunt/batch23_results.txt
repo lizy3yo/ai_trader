@@ -1,0 +1,14 @@
+HUNT BATCH 23 - results (plan: results/yt_hunt/batch23_PLAN.md)
+
+== 1 Prior-day range breakout, stop 10% of the range back inside, 2.5R target, cancel at noon (Rampton FX via Eddy Pips)
+   GOLD M15 2022-26 (video's market): 847 trades, win 13%, avg -0.575R, t -14.9, markets + 0/1, halves -0.544/-0.606, coin +0.082 | best session Rollover 17-19 (-0.372) -> fail
+   GOLD H1 2010-26: 4909 trades, win 3%, avg -0.896R, t -97.8, markets + 0/1, halves -0.944/-0.847, coin +0.031 | best session Rollover 17-19 (-0.698) -> fail
+   11 markets H1: 38198 trades, win 4%, avg -0.859R, t -204.6, markets + 0/11, halves -0.870/-0.848, coin -0.164 | best session Rollover 17-19 (-0.800) -> fail
+
+== 2 Market Facilitation Index rising on falling volume, below its 21-day average (Quantified Strategies)
+   SPY 1993-2026, exit close > yesterday's high: 604 trades, win 71%, avg +0.24%, t +3.9, 4.2%/yr while invested 22%, halves +0.18%/+0.30%
+   SPY 1993-2026, exit 5-day exit: 519 trades, win 57%, avg +0.14%, t +1.5, 1.9%/yr while invested 30%, halves +0.01%/+0.28%
+   QQQ 1999-2026, exit close > yesterday's high: 450 trades, win 71%, avg +0.17%, t +1.3, 2.2%/yr while invested 21%, halves +0.25%/+0.09%
+   QQQ 1999-2026, exit 5-day exit: 407 trades, win 59%, avg +0.16%, t +1.0, 1.6%/yr while invested 29%, halves +0.12%/+0.20%
+   (compare: the proven S&P dip-buyer family wins on SPY with t 4-5; the pass bar here is t >= 3 on SPY and a positive second half)
+   control (plan addendum): MFI entry avg +0.240% (604 trades) vs random entry days with the same exit +0.173% (95th pct +0.272%) -> beats 86% of random draws: the exit, not the MFI entry, makes the profit -> fail

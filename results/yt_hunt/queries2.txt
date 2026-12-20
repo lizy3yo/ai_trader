@@ -1,0 +1,31 @@
+# round 2 terms (2026-11-26): families not yet covered
+seasonality trading strategy backtest
+turn of the month strategy backtest
+overnight edge strategy backtest
+gap fill strategy backtest
+pairs trading strategy backtest
+VIX trading strategy backtest
+volatility targeting backtest
+carry trade strategy backtest
+dual momentum backtest
+risk parity portfolio backtest
+trend following managed futures backtest
+time series momentum backtest
+end of month strategy backtest
+day of week effect backtest
+NR7 narrow range strategy backtest
+TTM squeeze backtest
+mean reversion strategy backtest results
+leveraged ETF strategy backtest
+golden butterfly portfolio backtest
+permanent portfolio backtest
+buy the dip strategy backtest
+FOMC day strategy backtest
+options expiration week strategy backtest
+pre holiday effect backtest
+low volatility anomaly backtest
+crypto weekend effect backtest
+bitcoin halving strategy backtest
+gold silver ratio strategy backtest
+yield curve strategy backtest
+moving average crossover monthly backtest

@@ -1,0 +1,72 @@
+INTRADAY ROUND 6 (plan results/INTRADAY_R6_PLAN.md) - XM 1-minute bars, XM spread floor, R after costs; 1R = $33
+Run 2026-11-30 04:34, 28s
+
+A. META-LABELING THE US100 / US500 BREAKOUT (walk-forward, trained only on earlier years)
+
+A1_gbm: pass 2019-22 + 2023-24 on both = False (exam not shown)
+  market     years     all n   avg R  Sharpe |  taken   avg R  Sharpe  kept better  $/mo all -> taken
+  US100Cash  2019-22     764  +0.118    1.40 |    369  +0.102    0.90   48% False  $    62 -> $    26
+  US100Cash  2023-24     370  +0.140    1.69 |    207  +0.179    1.71   56% True   $    72 -> $    51
+  US500Cash  2019-22     770  +0.091    1.07 |    360  +0.066    0.58   47% False  $    48 -> $    16
+  US500Cash  2023-24     365  +0.064    0.78 |    194  +0.091    0.83   53% True   $    32 -> $    24
+
+A2_logit: pass 2019-22 + 2023-24 on both = False (exam not shown)
+  market     years     all n   avg R  Sharpe |  taken   avg R  Sharpe  kept better  $/mo all -> taken
+  US100Cash  2019-22     764  +0.118    1.40 |    382  +0.105    0.90   50% False  $    62 -> $    28
+  US100Cash  2023-24     370  +0.140    1.69 |    191  +0.139    1.29   52% False  $    72 -> $    37
+  US500Cash  2019-22     770  +0.091    1.07 |    336  +0.094    0.74   44% False  $    48 -> $    22
+  US500Cash  2023-24     365  +0.064    0.78 |    156  +0.120    1.02   43% True   $    32 -> $    26
+
+B. OVERNIGHT-RANGE BREAKOUT / FADE: 30 tests, BUILD gate 0, BUILD + CHECK 0
+     config     market  b_n  b_avg    b_t  b_yrs  c_n  c_avg    c_t    G1    G2
+  B1_bo_mid  US100Cash 1410  0.054  1.279      4  478  0.083  1.081 False False
+  B1_bo_mid  US500Cash 1361 -0.004 -0.107      4  472 -0.030 -0.434 False False
+  B1_bo_mid   US30Cash 1392 -0.035 -0.983      2  473 -0.066 -0.856 False False
+  B1_bo_mid US2000Cash 1244 -0.029 -0.619      2  463 -0.043 -0.597 False False
+  B1_bo_mid       GOLD 1159 -0.025 -0.890      2  404  0.005  0.092 False False
+  B1_bo_mid     POOLED 6566 -0.007 -0.264      3 2290 -0.010 -0.242 False False
+ B2_bo_open  US100Cash 1345  0.205  1.427      4  430  0.209  1.110 False False
+ B2_bo_open  US500Cash 1293 -0.138 -2.074      2  435 -0.124 -1.130 False False
+ B2_bo_open   US30Cash 1322 -0.122 -2.167      0  437 -0.173 -1.541 False False
+ B2_bo_open US2000Cash 1192 -0.477 -2.265      1  433 -0.287 -2.876 False False
+ B2_bo_open       GOLD 1132 -0.219 -3.737      2  395 -0.123 -1.464 False False
+ B2_bo_open     POOLED 6284 -0.140 -2.315      1 2130 -0.100 -1.504 False False
+  B3_bo_atr  US100Cash 1409  0.067  1.427      4  478  0.181  1.870 False False
+  B3_bo_atr  US500Cash 1361  0.076  1.145      4  472 -0.047 -0.605 False False
+  B3_bo_atr   US30Cash 1392  0.004  0.099      4  471 -0.002 -0.025 False False
+  B3_bo_atr US2000Cash 1242 -0.020 -0.418      3  462 -0.099 -1.025 False False
+  B3_bo_atr       GOLD 1155 -0.016 -0.317      3  404 -0.000 -0.001 False False
+  B3_bo_atr     POOLED 6559  0.024  0.744      4 2287  0.008  0.149 False False
+B4_fade_mid  US100Cash 1085 -0.064 -1.997      1  371 -0.066 -1.305 False False
+B4_fade_mid  US500Cash 1030 -0.078 -2.247      1  364  0.010  0.165 False False
+B4_fade_mid   US30Cash 1066 -0.103 -3.103      0  370  0.001  0.013 False False
+B4_fade_mid US2000Cash  973 -0.105 -3.254      0  361 -0.114 -2.262 False False
+B4_fade_mid       GOLD  810 -0.123 -2.832      1  297  0.055  0.727 False False
+B4_fade_mid     POOLED 4964 -0.093 -4.894      0 1763 -0.026 -0.916 False False
+B5_fade_opp  US100Cash 1104 -0.050 -1.191      3  376 -0.040 -0.582 False False
+B5_fade_opp  US500Cash 1037 -0.064 -1.390      2  369  0.044  0.528 False False
+B5_fade_opp   US30Cash 1074 -0.092 -2.070      0  379 -0.082 -1.217 False False
+B5_fade_opp US2000Cash 1019 -0.073 -1.772      0  381 -0.092 -1.465 False False
+B5_fade_opp       GOLD  810 -0.120 -2.412      1  299 -0.056 -0.664 False False
+B5_fade_opp     POOLED 5044 -0.078 -3.135      0 1804 -0.045 -1.171 False False
+
+C. INTRADAY INDEX PAIRS: 15 tests, BUILD gate 0, BUILD + CHECK 0
+config       market  b_n  b_avg     b_t  b_yrs  c_n  c_avg    c_t    G1    G2
+  z2.0  US100/US500 1016 -0.272  -7.047      0  393 -0.158 -2.973 False False
+  z2.0   US30/US500 1045 -0.327  -9.191      0  406 -0.076 -1.399 False False
+  z2.0 US2000/US500  649 -0.094  -1.893      2  385 -0.208 -3.728 False False
+  z2.0   GER40/EU50  622 -0.459  -7.622      0  292 -0.461 -5.485 False False
+  z2.0       POOLED 3332 -0.290 -12.179      0 1476 -0.209 -6.034 False False
+  z2.5  US100/US500  686 -0.336  -6.390      0  264 -0.226 -2.954 False False
+  z2.5   US30/US500  683 -0.333  -6.901      0  298 -0.069 -0.976 False False
+  z2.5 US2000/US500  403 -0.065  -0.972      2  250 -0.292 -4.007 False False
+  z2.5   GER40/EU50  379 -0.432  -5.003      0  172 -0.528 -4.250 False False
+  z2.5       POOLED 2151 -0.301  -9.337      0  984 -0.248 -5.153 False False
+  z3.0  US100/US500  458 -0.353  -5.095      1  182 -0.105 -1.199 False False
+  z3.0   US30/US500  429 -0.324  -4.832      0  187 -0.160 -1.647 False False
+  z3.0 US2000/US500  231  0.072   0.670      2  170 -0.373 -3.670 False False
+  z3.0   GER40/EU50  228 -0.371  -3.067      0   99 -0.594 -3.122 False False
+  z3.0       POOLED 1346 -0.274  -6.041      1  638 -0.269 -4.229 False False
+
+EXAM 2025-26 (run once; 0 finalists from B / C):
+  none reached the exam

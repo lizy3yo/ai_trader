@@ -1,0 +1,226 @@
+# I Tested One 5-Minute Gold Scalping Strategy for 5 Years
+# channel: Transparent Fx Academy (https://www.youtube.com/channel/UC-vGMbd-jPqGpsuaObDHvmA)
+# url: https://www.youtube.com/watch?v=PSbjFBGT42U
+# uploaded: 20261124 | views: 3121 | duration 14.4 min | model base.en beam 1
+
+[00:00] In this video, I'll show you the full rules of a five-minute gold scalping strategy.
+[00:05] So it trades on the five-minute time frame and it trades at the New York Open.
+[00:09] And there's a specific reason for that and we will get into it.
+[00:12] And I will also show you a full five-years back test of the strategy.
+[00:16] So by the end of the video, not only you will see all the rules and you can make them your own,
+[00:22] but you also see already all the historical back tests.
+[00:26] So a quite important video, make sure to watch it till the end.
+[00:29] Now, if you're new to the channel, I'm Nick.
+[00:31] I'm one of the only traders on YouTube who would have fully verified my Facebook track record,
+[00:36] have been a top-out-run trading view for many years.
+[00:39] So if you want to elevate your trading, you're definitely in the right place.
+[00:43] So let's get right into it.
+[00:44] Take a second, pause the video, read the disclaimer and I will see you on the charts.
+[00:51] Okay, so first of all, let's start from the rules of this strategy.
+[00:55] This is a five-minute gold scalping strategy.
+[00:57] Now, of course, we are on the five-minute time frame and we are on gold.
+[01:01] Now, what you see here, this vertical line, this is the New York Cash Open.
+[01:05] Okay, so it's basically 9.30 AM New York time.
+[01:09] So the cash open of New York.
+[01:12] And it is important because that is a quite important event in the market
+[01:16] and we will be taking advantage of weakness going into the open.
+[01:21] So I will now show you exactly how.
+[01:23] So what we have to do is identify the three hours before the New York Cash Open,
+[01:30] what is going on?
+[01:31] Where is the price?
+[01:33] Okay, what was the price three hours before the New York Cash Open,
+[01:38] which is a good gauge of essentially how the price action is going before the open.
+[01:43] And then we want to compare that with where we are right now.
+[01:47] So what we want to have is a market which is going above the previous level
+[01:53] that we were three hours before.
+[01:54] So essentially, we have a higher price now compared to what we had three hours before.
+[01:59] It's that simple.
+[02:00] Just are we above where we were three hours ago before the New York Cash Open?
+[02:07] That is the first rule.
+[02:08] Okay.
+[02:09] Then the second rule is as well quite simple.
+[02:12] We have here a 150 EMA.
+[02:15] Okay.
+[02:16] It's very simple, 150 period exponential moving average.
+[02:20] And what we want is yes, we want the price to be above what we were three hours ago.
+[02:26] But we want the price to be below that moving average.
+[02:29] The 150 exponential moving average is a moving average that a lot of traders are looking at.
+[02:36] And if price is still below it, even though we had a strong price action in gold going
+[02:42] into that New York Cash Open, it means that it is actually possibly a weekday.
+[02:48] And that is exactly what we want to exploit, right?
+[02:51] Something that it seems like is going to be strong day, but in reality, a lot of traders
+[02:55] will be trapped.
+[02:56] So they will start entering longs, but in reality, this will be a short day.
+[03:01] So we want to essentially trade a day that it's looking strong, but in a fake way.
+[03:07] It's not really strong.
+[03:08] It's actually going to be a weekday.
+[03:10] That is why this is a short only strategy.
+[03:12] So we compare the price three hours earlier.
+[03:15] Again, I continue to repeat the rules.
+[03:16] So I start to build up the rules in your head so you have the full understanding.
+[03:21] Three hours earlier.
+[03:22] We want to be above.
+[03:23] But we want to be below the 150 moving average is that simple.
+[03:27] Then once we are at the bell open, we have essentially a period of 15 minutes.
+[03:33] So essentially three, five minutes candles in which we want to see a red close.
+[03:38] So what we want is a candle to close red within these 15 minutes.
+[03:43] We have three candles in which we can take a trade.
+[03:46] If that happens, so if a candle closes red below the 115 moving average, that is our entry signal.
+[03:53] Once that happens, once we have a red close around the cash open of New York, that is when
+[03:59] we take the sale because it shows that essentially we are already starting to see a weakness in
+[04:05] high probability potential week day because this move to the upside looks fake.
+[04:10] So these are the rules.
+[04:11] Once we enter, where is the stop and where is the take profit?
+[04:14] So for stop plus and take profit is actually very simple.
+[04:17] We have a stop plus, which is three times the ATR and we have a take profit, which at the
+[04:23] same time is as well three times ATR.
+[04:27] So essentially we have the same distance to the stop and the take profit.
+[04:32] And both of them are three ATR.
+[04:35] Now you might be wondering what ATR period, the standard one standard ATR, if you pull
+[04:40] it up on any charting software is usually 14.
+[04:44] That is what we will use for this strategy.
+[04:46] Now as we can see in this particular case, the market followed through.
+[04:50] So essentially we had the drop lower, the market fell and we had the 3 ATR take profit being hit.
+[04:59] So essentially going into the New York cash open here on the five minutes time frame, this
+[05:04] push to the upside was fake because in reality the market structure and essentially a lot
+[05:09] of things were bearish.
+[05:11] So by simply using this extrapolated weakness view by looking at the 150 period moving average
+[05:18] and the fact that the market was going up into that level but then already starting to show
+[05:23] weakness, there is a high probability in that case is that even though you're seeing strength,
+[05:28] that strength will not be sustained going into the New York session because that would
+[05:33] require more buying during the New York session.
+[05:37] And in that case, there's a low probability that happens and therefore the price drops.
+[05:41] So this is essentially the strategy and the reason for which this strategy has a reason
+[05:48] to exist in the first place.
+[05:50] Now here what I have for you is my strategy tester.
+[05:54] Now the strategy tester, if you don't know what it is, it is built inside of MT5 and it
+[05:58] helps you test strategies on high quality historical data.
+[06:01] If you don't know what the strategy tester is, the chances are you don't have a real strategy
+[06:06] because a real strategy should always be rule based and that is in fact what I teach inside
+[06:10] of my academy, all my strategies are rule based so they can be tested and they can be proven
+[06:16] profitable on high quality historical data.
+[06:18] Otherwise, how can you trust the strategy that you're using actually works, right?
+[06:23] You have to be able to test your strategy on high quality historical data and that is what
+[06:27] the strategy tester is for.
+[06:29] And by the way, if you still haven't, you can go in and gain access to the academy completely
+[06:33] for free.
+[06:34] In fact, if you head over to the website which is linked in description here, you can gain
+[06:37] access to all my courses, one on one, private mentoring with me, all the tools that I have,
+[06:42] you can watch me trade live every day, the pro firm passes, all my strategies built already
+[06:47] into AAs because again, I only trade rule based systems.
+[06:50] So again, the link is pinned in the comment section, you can go and check it out.
+[06:54] But as I was saying, this is the strategy tester.
+[06:57] And the strategy tester helps us test rules on years and years and years on tens of thousands
+[07:03] of trades in basically minutes, okay, something that is impossible to do by hand, okay?
+[07:09] So let's see here, I already built a strategy, the rules of the strategy, I have already put
+[07:14] them here inside of the tester, inside of an EA.
+[07:17] So as you can see basically here, it is replaying everything that happened in the past with the
+[07:22] gold price.
+[07:23] And this is exactly the trade that we were speaking about, right?
+[07:25] Three hours earlier, open was here, the market here had the red close, this candle here closed
+[07:32] below, when we had the 15 minutes moment in which we could open the position, those three,
+[07:39] those three five minutes candles, right where we can place the scalp trade, 38 ER stop plus
+[07:44] 38 ER target in this case, it went for our take profit.
+[07:48] So let's pause this.
+[07:50] Now what we will do now is remove the visual mode.
+[07:53] This is called a visual mode in the strategy tester.
+[07:56] And we will perform a full five years back test to see how the strategy actually performs.
+[08:01] So it will essentially open a lot of trades, all the ones that qualify in the last five
+[08:07] years and show us how the account would have grown.
+[08:10] Now the way in which you do that is very simple.
+[08:12] In here, we essentially stop the visual test, we just have to unlink this and we will be testing
+[08:20] from essentially 2021.
+[08:23] And we will be looking at the full five years.
+[08:27] So essentially that will be 2021, 11, 26, 11, 11 on the five minutes timeframe on a high
+[08:34] quality historical data for gold.
+[08:36] So it will be a 100% history quality back test with basically every tick based on real tick.
+[08:44] So it will be a real tick back test, meaning every single tick will be checked to see if
+[08:49] the conditions are actually satisfied, which is the highest quality type of back test, which
+[08:53] you can do, which again is impossible to do by hand.
+[08:56] You need to be able to learn how to do this.
+[08:58] If you want to learn how to do this kind of test to actually develop good strategies, get
+[09:02] the Academy for free.
+[09:04] And also let me know if you want, if you want me to make more YouTube videos about this,
+[09:08] I can do that as well.
+[09:09] So now I started the back test.
+[09:11] So essentially what this is, this is our equity curve, right?
+[09:13] We started with 10,000, but simply because we put it here in the inputs, but everything
+[09:17] scales with percentage.
+[09:19] So doesn't really matter.
+[09:21] And it is basically showing how the account is growing.
+[09:23] Now we're risking 1% per trade, but this can be scaled up down.
+[09:27] You can risk 2% per trade.
+[09:28] Of course, it will be better or like it will increase the performance.
+[09:32] It will even increase the drawdowns when we have them here, but the overall performance
+[09:36] will be increased.
+[09:37] So you don't have to look at the actual numbers.
+[09:40] We have to look at it basically how the equity curve is looking like.
+[09:43] Is it steady?
+[09:44] Is it straight enough?
+[09:45] Or we have too many drawdowns because with something like this, essentially if we go and
+[09:49] see the back test, we can see that we had a quite low drawdown, right?
+[09:54] 3%, 3.72% drawdown.
+[09:58] So we can scale the risk much, much higher for this kind of strategy because of course
+[10:03] with just a 1% per trade, the stop and take profits in this case are very low.
+[10:08] So we can scale this up.
+[10:10] Let me show you what happens if we scale the risk up.
+[10:13] Of course the drawdown will also increase.
+[10:15] So what we can do is we can scale it by the drawdown.
+[10:18] So we say, okay, we want a maximum 30% historical drawdown.
+[10:22] Let me change that in the rules and show you the actual equity curve if we model it for a
+[10:28] 30% maximum drawdown with this strategy.
+[10:31] So the lot sizes will automatically adjust.
+[10:34] Okay, so I changed the risk settings.
+[10:37] Here we go with a full back test that now has a new collaboration towards a higher risk
+[10:44] per trade for a maximum drawdown of 30%.
+[10:48] And as we can see, we started from 10K this account, which of course is just arbitrary,
+[10:54] I just put in 10K, it can be less, can be more everything is percentage based, so it doesn't
+[10:58] really matter.
+[10:59] And we can see we're already at 30K, the count 40K.
+[11:03] Let's see if we go even higher than that.
+[11:07] I think we will.
+[11:08] Yeah, we're now at 50K.
+[11:10] Let's see if we reach 60K.
+[11:12] Yeah, 60K, 70K.
+[11:16] So we basically seven next the account with this five minutes called a scalping strategy.
+[11:22] Another nice thing to see is that basically this strategy made money in every single year.
+[11:28] So in all of these five years, we had every single year a profitable return.
+[11:33] Now is this strategy ready to be deployed on a live account?
+[11:37] Now in my opinion, it is still not ready to be deployed on a live account because when it
+[11:42] comes to developing strategies, and again, I get into this a lot inside of the economy,
+[11:47] when it comes to developing strategies, which really hold up in a lot of live market conditions,
+[11:54] even into the future.
+[11:55] So not only back testing, but actually like live trading, like my two master, yes, these
+[12:02] are essentially eight strategies for gold and six strategies for USD, GPU, I all combined
+[12:08] into one account, trading the account altogether.
+[12:12] These kind of strategies went through a much deeper validation process.
+[12:16] So essentially what I like to do is I like to separate the data in three parts.
+[12:21] This is what I'll just give you a quick lesson on strategy development, strategy development.
+[12:26] So what I like to do, let's say I have this amount of data.
+[12:30] Let's say from 2020, okay, to 2030.
+[12:36] I'm just pretending here, okay, from 2020 to 2030.
+[12:40] So I have 10 years.
+[12:41] What I like to do is I like to split the data in three, okay.
+[12:46] I have one period, which I call the discovery period.
+[12:51] Here I'm testing all my strategies, ideas to try to find things that actually work.
+[12:55] Then I test those ideas on this middle part, which I call selection.
+[13:00] So essentially the strategies that worked well here, I test them on data that do strategy
+[13:05] never saw.
+[13:06] So price action and those strategies never saw.
+[13:09] And the ones that pass this selection, they go to final validation.
+[13:13] So essentially in extra out of sample data period that hasn't been seen at all, not even
+[13:21] during selection.
+[13:22] And only the strategies that pass all of this and also live trading essentially situations
+[13:28] that are matching the back desk, only at that point I include them in my masters.
+[13:33] And you can gain access to a masters again, completely for free, like fully validated strategies
+[13:37] completely for free from the academy.
+[13:41] So this strategy has not passed the full process yet.
+[13:44] There is a lot more studying that this strategy needs to go through, but it is a good starting
+[13:49] point for a potential edge here that we could have with this five minutes gold scouting strategy.
+[13:55] So definitely something to investigate further.
+[13:58] If you enjoyed the video, make sure to drop a like and a comment.
+[14:01] Also, let me know any new topics that you would like me to cover in my new videos, any kind
+[14:07] of new kind of strategy ideas that you would like me to cover.
+[14:09] I'm always open to suggestions or new pairs you will likely to analyze.
+[14:13] And I will see you in my next videos.
+[14:15] Don't forget to subscribe to the channel.

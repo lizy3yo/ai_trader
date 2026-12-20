@@ -1,0 +1,20 @@
+ROUND 20 - pyramiding on the crypto Keltner bots (plan: results/ROUND20_PLAN.md)
+$ = R x $33 per unit.
+
+  sanity BUILD: re-simulated base $  93.8/mo Sharpe 1.52 drop $  -202 | bot backtests $  84.3/mo Sharpe 1.35 drop $  -278
+  sanity CHECK: re-simulated base $  76.1/mo Sharpe 1.33 drop $  -335 | bot backtests $  78.5/mo Sharpe 1.31 drop $  -328
+  sanity EXAM: re-simulated base $  17.2/mo Sharpe 0.32 drop $  -542 | bot backtests $  17.4/mo Sharpe 0.33 drop $  -541
+  P1 one add-on at +2 ATR
+    BUILD: base $  93.8/mo Sharpe 1.52 drop $  -202 | variant $ 159.9/mo Sharpe 1.42 drop $  -289 (at base drop $ 111.8/mo); add-ons n 115 avg +1.25R -> not better
+    CHECK: base $  76.1/mo Sharpe 1.33 drop $  -335 | variant $ 133.2/mo Sharpe 1.36 drop $  -469 (at base drop $  95.1/mo); add-ons n 44 avg +0.94R -> better
+    EXAM : not shown (failed BUILD or CHECK)
+  P2 add-ons at +2 and +4 ATR
+    BUILD: base $  93.8/mo Sharpe 1.52 drop $  -202 | variant $ 198.5/mo Sharpe 1.31 drop $  -327 (at base drop $ 123.0/mo); add-ons n 197 avg +1.16R -> not better
+    CHECK: base $  76.1/mo Sharpe 1.33 drop $  -335 | variant $ 172.4/mo Sharpe 1.30 drop $  -529 (at base drop $ 109.2/mo); add-ons n 78 avg +0.90R -> not better
+    EXAM : not shown (failed BUILD or CHECK)
+  P3 add-on at a second breakout
+    BUILD: base $  93.8/mo Sharpe 1.52 drop $  -202 | variant $ 139.0/mo Sharpe 1.52 drop $  -307 (at base drop $  91.5/mo); add-ons n 108 avg +0.91R -> not better
+    CHECK: base $  76.1/mo Sharpe 1.33 drop $  -335 | variant $ 111.9/mo Sharpe 1.18 drop $  -382 (at base drop $  98.2/mo); add-ons n 49 avg +0.53R -> not better
+    EXAM : not shown (failed BUILD or CHECK)
+
+PASSES: 0 -> none

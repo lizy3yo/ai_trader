@@ -1,0 +1,14 @@
+BASE US100 k 0.5 stop@open 2017-2026: 1880 trades, avg +0.120 x risk, per-day t +4.4, months up 65%, years up 10/10
+   by year: 2017 +0.02, 2018 +0.17, 2019 +0.05, 2020 +0.06, 2021 +0.21, 2022 +0.18, 2023 +0.10, 2024 +0.19, 2025 +0.10, 2026 +0.11
+k 0.3: 2349 trades, avg +0.143 x risk, per-day t +4.0, months up 69%, years up 10/10
+k 0.4: 2132 trades, avg +0.136 x risk, per-day t +4.5, months up 67%, years up 10/10
+k 0.6: 1634 trades, avg +0.096 x risk, per-day t +3.8, months up 61%, years up 9/10
+k 0.7: 1383 trades, avg +0.081 x risk, per-day t +3.3, months up 62%, years up 9/10
+spread x2: 1899 trades, avg +0.090 x risk, per-day t +3.4, months up 61%, years up 9/10
+bot fill (next minute open after the touch): 1876 trades, avg +0.110 x risk, per-day t +4.1, months up 62%, years up 10/10
+bot fill + spread x2: 1894 trades, avg +0.080 x risk, per-day t +3.1, months up 60%, years up 9/10
+longs only: 977 trades, avg +0.105 x risk, per-day t +3.1, months up 61%, years up 10/10
+shorts only: 903 trades, avg +0.135 x risk, per-day t +3.2, months up 60%, years up 8/10
+same rule on US500Cash: 1871 trades, avg +0.084 x risk, per-day t +3.1, months up 60%, years up 9/10
+same rule on US30Cash: 1884 trades, avg +0.011 x risk, per-day t +0.4, months up 49%, years up 5/10
+same rule on GER40Cash: 1913 trades, avg +0.068 x risk, per-day t +2.4, months up 61%, years up 9/10

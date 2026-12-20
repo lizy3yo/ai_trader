@@ -1,0 +1,86 @@
+# round 4 terms (2026-11-26): user asked to search wider. Families, tools, markets and styles not in rounds 1-3.
+# indicators / tools not yet searched
+renko strategy backtest
+pivot points strategy backtest
+camarilla pivot strategy
+hull moving average strategy backtest
+kaufman adaptive moving average strategy
+linear regression channel strategy
+z score mean reversion strategy
+chandelier exit strategy backtest
+QQE indicator strategy backtest
+UT bot strategy backtest
+squeeze momentum indicator strategy tested
+connors RSI strategy backtest
+internal bar strength IBS strategy
+darvas box strategy backtest
+harmonic pattern strategy backtest
+gann strategy backtest
+bill williams fractal strategy backtest
+volume weighted strategy backtest
+market profile strategy backtest
+anchored VWAP strategy backtest
+# stock selection / investing rules
+post earnings announcement drift strategy
+insider buying strategy backtest
+magic formula investing backtest
+piotroski f score backtest
+dogs of the dow backtest
+small cap value strategy backtest
+low volatility ETF strategy backtest
+shareholder yield strategy backtest
+52 week high strategy backtest
+stocks above 200 day moving average strategy
+# options and volatility (rule-based)
+wheel strategy backtest results
+0DTE options strategy backtest
+iron condor backtest results
+put selling strategy backtest
+VIX term structure strategy
+# crypto beyond BTC/ETH basics
+altcoin rotation strategy backtest
+bitcoin 200 week moving average strategy
+grid trading bot backtest
+crypto DCA bot backtest
+bitcoin trend following strategy tested
+# markets and sessions not covered
+asian session range breakout strategy
+DAX opening strategy backtest
+FTSE trading strategy backtest
+silver trading strategy backtest
+natural gas trading strategy
+gold miners strategy backtest
+forex correlation strategy backtest
+USDJPY trading strategy backtest
+EURUSD strategy backtest results
+GBPJPY strategy backtest
+# risk / exits / method research
+stop loss vs no stop loss backtest
+trailing stop backtest results
+take profit vs trailing stop tested
+position sizing strategy backtest
+walk forward optimization trading strategy
+monte carlo trading strategy test
+# automated / tester channels
+tradingview strategy tester results
+pine script strategy backtest
+python backtest trading strategy results
+AI trading strategy backtest results
+chatgpt trading strategy tested
+prop firm strategy backtest
+expert advisor backtest results MT5
+I automated this trading strategy
+I coded a trading strategy and tested it
+trading strategy tested on 10 years of data
+trading strategy tested on every market
+# trader names not in rounds 1-3
+Jesse Livermore strategy backtest
+Nicolas Darvas strategy
+Victor Sperandeo 123 rule
+Toby Crabel strategy
+John Carter strategy backtest
+Al Brooks strategy backtest
+Adam Grimes strategy
+Peter Brandt strategy rules
+William O'Neil cup and handle backtest
+Ray Dalio strategy backtest

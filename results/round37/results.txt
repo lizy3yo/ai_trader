@@ -1,0 +1,47 @@
+Round 37: the live bots' rules on the other markets, one side at a time (plan: results/ROUND37_PLAN.md). Today's XM costs; 1R = the 3-ATR stop; $ = R x $33.
+
+   system       side  group  | 2017-22: trades win%  avg R  $/mo    t  yrs  mkts+ random(beat) | 2023-24 avg   t | x1.5 17-22 / 23-24 | 2025-26 trades avg  $/mo | gate
+   KELTNER-4H   LONG  GOLD   |    121  33% +0.109    +6  0.82 3/6 1/1 +0.067(66%) |  +0.208  0.85 | +0.105 / +0.204 |   39  +0.488   +27 | fail
+        GOLD   : BUILD 121 trades +0.109R $+6/mo | CHECK 45 trades +0.208R $+13/mo | EXAM 39 trades +0.488R $+27/mo
+   KELTNER-4H   LONG  FX     |    811  31% -0.048   -18 -1.33 1/6 3/7 +0.010(4%) |  -0.088 -1.22 | -0.063 / -0.101 |  244  +0.003    +1 | fail
+        EURUSD : BUILD 127 trades -0.149R $-9/mo | CHECK 38 trades -0.219R $-11/mo | EXAM 34 trades +0.101R $+5/mo
+        GBPUSD : BUILD 118 trades -0.045R $-2/mo | CHECK 42 trades -0.132R $-8/mo | EXAM 39 trades -0.006R $-0/mo
+        USDJPY : BUILD 119 trades +0.089R $+5/mo | CHECK 40 trades +0.306R $+17/mo | EXAM 40 trades -0.182R $-10/mo
+        USDCHF : BUILD 98 trades +0.053R $+2/mo | CHECK 41 trades -0.147R $-8/mo | EXAM 33 trades -0.188R $-9/mo
+        USDCAD : BUILD 117 trades +0.000R $+0/mo | CHECK 45 trades -0.067R $-4/mo | EXAM 29 trades +0.429R $+18/mo
+        AUDUSD : BUILD 112 trades -0.096R $-5/mo | CHECK 33 trades -0.085R $-4/mo | EXAM 35 trades -0.036R $-2/mo
+        NZDUSD : BUILD 120 trades -0.163R $-9/mo | CHECK 36 trades -0.297R $-15/mo | EXAM 34 trades -0.003R $-0/mo
+   KELTNER-4H   SHORT FX     |    831  32% -0.062   -24 -1.28 2/6 1/7 -0.018(10%) |  -0.152 -2.14 | -0.079 / -0.170 |  264  -0.106   -40 | fail
+        EURUSD : BUILD 115 trades +0.052R $+3/mo | CHECK 46 trades -0.101R $-6/mo | EXAM 36 trades -0.071R $-4/mo
+        GBPUSD : BUILD 118 trades -0.019R $-1/mo | CHECK 44 trades -0.225R $-14/mo | EXAM 35 trades -0.030R $-1/mo
+        USDJPY : BUILD 121 trades -0.174R $-10/mo | CHECK 37 trades -0.187R $-9/mo | EXAM 42 trades -0.280R $-17/mo
+        USDCHF : BUILD 123 trades -0.155R $-9/mo | CHECK 39 trades -0.105R $-6/mo | EXAM 40 trades -0.145R $-8/mo
+        USDCAD : BUILD 117 trades -0.126R $-7/mo | CHECK 33 trades -0.084R $-4/mo | EXAM 37 trades +0.021R $+1/mo
+        AUDUSD : BUILD 119 trades -0.005R $-0/mo | CHECK 50 trades -0.206R $-14/mo | EXAM 32 trades -0.098R $-4/mo
+        NZDUSD : BUILD 118 trades -0.002R $-0/mo | CHECK 48 trades -0.133R $-9/mo | EXAM 42 trades -0.106R $-6/mo
+   KELTNER-4H   SHORT GOLD   |     96  40% +0.051    +2  0.64 3/6 1/1 +0.015(68%) |  -0.117 -0.62 | +0.047 / -0.120 |   30  +0.057    +2 | fail
+        GOLD   : BUILD 96 trades +0.051R $+2/mo | CHECK 35 trades -0.117R $-6/mo | EXAM 30 trades +0.057R $+2/mo
+   DONCHIAN-1H  LONG  CRYPTO |    349  48% +0.335   +54  3.35 5/6 2/2 +0.165(98%) |  +0.090  0.49 | +0.329 / +0.072 |   98  +0.036    +5 | pass 1
+        BTCUSD : BUILD 161 trades +0.316R $+23/mo | CHECK 82 trades +0.148R $+17/mo | EXAM 50 trades -0.019R $-1/mo
+        ETHUSD : BUILD 188 trades +0.352R $+30/mo | CHECK 64 trades +0.016R $+1/mo | EXAM 48 trades +0.092R $+6/mo
+   DONCHIAN-1H  LONG  FX     |    892  35% -0.076   -31 -1.60 2/6 1/7 +0.033(1%) |  -0.096 -1.83 | -0.108 / -0.114 |  276  -0.004    -2 | fail
+        EURUSD : BUILD 122 trades -0.226R $-13/mo | CHECK 48 trades -0.314R $-21/mo | EXAM 37 trades +0.051R $+3/mo
+        GBPUSD : BUILD 119 trades -0.093R $-5/mo | CHECK 52 trades -0.091R $-6/mo | EXAM 42 trades -0.128R $-8/mo
+        USDJPY : BUILD 152 trades +0.159R $+11/mo | CHECK 76 trades +0.095R $+10/mo | EXAM 43 trades +0.125R $+8/mo
+        USDCHF : BUILD 109 trades -0.055R $-3/mo | CHECK 49 trades -0.261R $-18/mo | EXAM 34 trades +0.051R $+2/mo
+        USDCAD : BUILD 124 trades -0.086R $-5/mo | CHECK 48 trades +0.066R $+4/mo | EXAM 42 trades +0.413R $+25/mo
+        AUDUSD : BUILD 136 trades -0.189R $-12/mo | CHECK 37 trades -0.069R $-4/mo | EXAM 43 trades -0.348R $-21/mo
+        NZDUSD : BUILD 130 trades -0.086R $-5/mo | CHECK 40 trades -0.222R $-12/mo | EXAM 35 trades -0.204R $-10/mo
+   DONCHIAN-1H  SHORT FX     |    883  34% -0.131   -53 -2.80 1/6 1/7 -0.001(0%) |  -0.125 -1.68 | -0.170 / -0.131 |  263  -0.117   -44 | fail
+        EURUSD : BUILD 127 trades -0.136R $-8/mo | CHECK 53 trades -0.237R $-17/mo | EXAM 40 trades +0.274R $+16/mo
+        GBPUSD : BUILD 131 trades +0.082R $+5/mo | CHECK 40 trades -0.285R $-16/mo | EXAM 36 trades -0.054R $-3/mo
+        USDJPY : BUILD 103 trades -0.217R $-10/mo | CHECK 34 trades -0.093R $-4/mo | EXAM 26 trades -0.125R $-5/mo
+        USDCHF : BUILD 134 trades -0.402R $-25/mo | CHECK 36 trades +0.102R $+5/mo | EXAM 39 trades -0.198R $-11/mo
+        USDCAD : BUILD 116 trades -0.085R $-5/mo | CHECK 30 trades +0.091R $+4/mo | EXAM 40 trades -0.186R $-11/mo
+        AUDUSD : BUILD 134 trades -0.015R $-1/mo | CHECK 49 trades -0.316R $-21/mo | EXAM 36 trades -0.129R $-7/mo
+        NZDUSD : BUILD 138 trades -0.150R $-9/mo | CHECK 48 trades +0.001R $+0/mo | EXAM 46 trades -0.364R $-24/mo
+   DONCHIAN-1H  SHORT CRYPTO |    193  47% +0.219   +19  1.79 6/6 2/2 +0.126(82%) |  -0.180 -0.85 | +0.213 / -0.197 |  110  +0.029    +5 | fail
+        BTCUSD : BUILD 92 trades +0.195R $+8/mo | CHECK 32 trades -0.266R $-12/mo | EXAM 54 trades +0.021R $+2/mo
+        ETHUSD : BUILD 101 trades +0.241R $+11/mo | CHECK 32 trades -0.095R $-4/mo | EXAM 56 trades +0.036R $+3/mo
+
+Summary: 0 of 8 pass.

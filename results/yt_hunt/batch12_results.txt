@@ -1,0 +1,40 @@
+HUNT BATCH 12 - results (plan: results/yt_hunt/batch12_PLAN.md)
+
+== 1 NR7 + close above yesterday's high, 3 ATR stop, exit after 21 bars (SoloQuantTrader)
+   US100 D1 longs (video): 113 trades, win 64%, avg +0.223R, t +2.5, markets + 1/1, halves +0.304/+0.144, coin -0.000 -> fail
+   11 markets D1 longs: 1872 trades, win 48%, avg +0.044R, t +1.9, markets + 6/11, halves +0.049/+0.039, coin -0.028 -> fail
+   11 markets D1 long + short: 2605 trades, win 44%, avg -0.030R, t -1.5, markets + 3/11, halves -0.005/-0.056, coin -0.032 -> fail
+
+== 2 Turn of the month: last trading day + first 3 days (Models And Money)
+   SPY 4-day window: 406 trades, win 56%, avg +0.209% per trade, t +2.0, halves +0.231/+0.187%, in market 19%
+      curve: CAGR 2.3%, worst drop -19%, Sharpe 0.34 | hold 10.6%, -55%, 0.76 -> fail (investing bar)
+   SPY last day -> first day: 406 trades, win 59%, avg +0.117% per trade, t +1.9, halves +0.191/+0.044%, in market 5%
+      curve: CAGR 1.3%, worst drop -13%, Sharpe 0.33 | hold 10.6%, -55%, 0.76 -> fail (investing bar)
+   QQQ 4-day window: 333 trades, win 54%, avg +0.312% per trade, t +1.7, halves +0.407/+0.217%, in market 19%
+      curve: CAGR 3.2%, worst drop -39%, Sharpe 0.33 | hold 10.2%, -83%, 0.53 -> fail (investing bar)
+   QQQ last day -> first day: 332 trades, win 56%, avg +0.113% per trade, t +1.2, halves +0.182/+0.044%, in market 5%
+      curve: CAGR 1.2%, worst drop -17%, Sharpe 0.22 | hold 10.2%, -83%, 0.53 -> fail (investing bar)
+
+== 3 Pairs trading, walk-forward selection every 6 months, S&P 500 members (Algovibes)
+   top-5 cointegrated pairs 2006-2026 (return on gross, 5 bp/leg/side): 1655 trades, win 48%, avg +0.059% per trade, t +0.9, halves +0.018/+0.101%
+
+== 4 TTM Squeeze momentum crosses zero with the EMA200 trend, 2 ATR stop, 2R (Trade Pro)
+   11 markets H1: 19589 trades, win 30%, avg -0.107R, t -10.9, markets + 2/11, halves -0.107/-0.107, coin -0.113 | best session Overlap 08-12 (-0.089) -> fail
+   11 markets H4: 7344 trades, win 33%, avg -0.043R, t -2.6, markets + 4/11, halves -0.049/-0.037, coin -0.074 | best session Asia 19-03 (+0.011) -> fail
+
+== 5 Gap fade 0.05-0.3%, enter at the 2nd 5-min bar, target yesterday's close, out by 10:30 (KNOWN ISSUE)
+   US500 + US100 M5: 194 trades, win 45%, avg -0.111R, t -1.7, markets + 0/2, halves -0.097/-0.125, coin -0.121 | best session Overlap 08-12 (-0.111) -> fail
+
+== 6 Turnaround Tuesday: Monday down -> buy the close, sell on strength or after 5 days (Quantified Strategies)
+   SPY: 695 trades, win 71%, avg +0.398% per trade, t +5.2, halves +0.486/+0.310%, in market 24%
+      curve: CAGR 8.2%, worst drop -24%, Sharpe 0.92 | hold 10.6%, -55%, 0.76 -> fail (investing bar)
+   QQQ: 551 trades, win 71%, avg +0.383% per trade, t +3.1, halves +0.353/+0.413%, in market 23%
+      curve: CAGR 7.2%, worst drop -49%, Sharpe 0.64 | hold 10.2%, -83%, 0.53 -> fail (investing bar)
+
+== 7 TLT end-of-month: long the last 4 days, short into day 7 of the new month (Quantified Strategies)
+   TLT long: 292 trades, win 61%, avg +0.297% per trade, t +3.8, halves +0.345/+0.250%, in market 14%
+      curve: CAGR 3.5%, worst drop -13%, Sharpe 0.78 | hold 3.5%, -48%, 0.32 -> PASS (investing bar)
+   TLT short: 292 trades, win 58%, avg +0.304% per trade, t +2.2, halves +0.228/+0.380%, in market 33%
+      curve: CAGR 3.3%, worst drop -21%, Sharpe 0.44 | hold 3.5%, -48%, 0.32 -> PASS (investing bar)
+   TLT both: 584 trades, win 59%, avg +0.301% per trade, t +3.9, halves +0.286/+0.315%, in market 48%
+      curve: CAGR 6.9%, worst drop -22%, Sharpe 0.80 | hold 3.5%, -48%, 0.32 -> PASS (investing bar)

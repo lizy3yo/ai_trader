@@ -1,0 +1,17 @@
+HUNT BATCH 8 - results (plan: results/yt_hunt/batch8_PLAN.md)
+
+== 1 Fractal breakout with EMA200 filter, stop at the opposite fractal (TRADING RUSH)
+   11 markets M15 target 1.5R: 15755 trades, win 32%, avg -0.208R, t -22.2, markets + 0/11, halves -0.218/-0.198, coin -0.165 | best session Overlap 08-12 (-0.144) -> fail
+   11 markets M15 target 1R: 21302 trades, win 40%, avg -0.206R, t -30.4, markets + 0/11, halves -0.206/-0.207, coin -0.163 | best session Overlap 08-12 (-0.140) -> fail
+   11 markets M15 target 2R: 12365 trades, win 27%, avg -0.204R, t -16.9, markets + 0/11, halves -0.207/-0.202, coin -0.168 | best session Overlap 08-12 (-0.150) -> fail
+   11 markets H1 target 1.5R: 16129 trades, win 37%, avg -0.110R, t -11.6, markets + 0/11, halves -0.129/-0.090, coin -0.092 | best session NY pm 12-17 (-0.055) -> fail
+   11 markets H1 target 1R: 21811 trades, win 45%, avg -0.107R, t -15.9, markets + 0/11, halves -0.121/-0.094, coin -0.088 | best session NY pm 12-17 (-0.054) -> fail
+   11 markets H1 target 2R: 12383 trades, win 31%, avg -0.104R, t -8.4, markets + 1/11, halves -0.120/-0.088, coin -0.092 | best session NY pm 12-17 (-0.085) -> fail
+
+== 2 Power of Stocks 5 EMA alert candle, 3R, NY session (Ayudroker; published rules)
+   US500Cash M5 shorts: 1750 trades, win 20%, avg -0.287R, t -8.2, markets + 0/1, halves -0.310/-0.263, coin -0.220 | best session Overlap 08-12 (-0.272) -> fail
+   US500Cash M15 longs: 2213 trades, win 26%, avg -0.202R, t -6.7, markets + 0/1, halves -0.181/-0.222, coin -0.094 | best session Overlap 08-12 (-0.165) -> fail
+   US100Cash M5 shorts: 1775 trades, win 21%, avg -0.215R, t -5.9, markets + 0/1, halves -0.236/-0.194, coin -0.119 | best session Overlap 08-12 (-0.214) -> fail
+   US100Cash M15 longs: 2184 trades, win 28%, avg -0.177R, t -5.9, markets + 0/1, halves -0.144/-0.210, coin -0.071 | best session Overlap 08-12 (-0.171) -> fail
+   11 markets M5 shorts: 14816 trades, win 20%, avg -0.390R, t -37.3, markets + 0/11, halves -0.378/-0.402, coin -0.333 | best session Overlap 08-12 (-0.372) -> fail
+   11 markets M15 longs: 23613 trades, win 25%, avg -0.328R, t -42.8, markets + 0/11, halves -0.329/-0.328, coin -0.267 | best session Overlap 08-12 (-0.279) -> fail

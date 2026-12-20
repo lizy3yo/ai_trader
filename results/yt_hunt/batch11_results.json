@@ -1,0 +1,80 @@
+{
+ "SXXv3uuc_XQ_SPY": {
+  "trades": 122,
+  "avg_pct": 0.981,
+  "t": 4.48
+ },
+ "SXXv3uuc_XQ_QQQ": {
+  "trades": 111,
+  "avg_pct": 1.615,
+  "t": 5.58
+ },
+ "SXXv3uuc_XQ_xm": {
+  "trades": 902,
+  "avgR": 0.02,
+  "t": 0.41,
+  "win": 64.7,
+  "mkts": "5/11",
+  "best_session": "",
+  "pass": false
+ },
+ "q3I0PN12axM_h1": {
+  "trades": 34036,
+  "avgR": -0.138,
+  "t": -21.21,
+  "win": 35.2,
+  "mkts": "0/11",
+  "best_session": "Overlap 08-12 (-0.110)",
+  "pass": false
+ },
+ "q3I0PN12axM_h4": {
+  "trades": 12293,
+  "avgR": -0.067,
+  "t": -6.14,
+  "win": 38.4,
+  "mkts": "0/11",
+  "best_session": "NY pm 12-17 (-0.053)",
+  "pass": false
+ },
+ "7u41sM2vyjo_crypto": {
+  "trades": 525,
+  "avgR": -0.139,
+  "t": -2.14,
+  "win": 31.0,
+  "mkts": "0/2",
+  "best_session": "Rollover 17-19 (+0.269)",
+  "pass": false
+ },
+ "7u41sM2vyjo": {
+  "trades": 2464,
+  "avgR": -0.127,
+  "t": -4.12,
+  "win": 29.9,
+  "mkts": "3/11",
+  "best_session": "Asia 19-03 (-0.096)",
+  "pass": false
+ },
+ "mUPzr5MSWjg": {
+  "trades": 185,
+  "avg_pct": 2.364,
+  "t": 2.88
+ },
+ "DhnwMO6bjQg_crypto": {
+  "trades": 412,
+  "avgR": 1.103,
+  "t": 4.91,
+  "win": 40.8,
+  "mkts": "2/2",
+  "best_session": "Overlap 08-12 (+2.208)",
+  "pass": true
+ },
+ "DhnwMO6bjQg": {
+  "trades": 4442,
+  "avgR": 0.011,
+  "t": 0.39,
+  "win": 35.4,
+  "mkts": "5/11",
+  "best_session": "Asia 19-03 (+0.093)",
+  "pass": false
+ }
+}

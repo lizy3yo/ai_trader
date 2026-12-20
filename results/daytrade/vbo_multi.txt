@@ -1,0 +1,11 @@
+US100Cash: 1878 trades (15.8/month), avg +0.122 x risk, per-day t +4.5, years up 10/10 | build +0.120 check +0.145 exam +0.104 | bot fill +0.112 -> JOINS
+US500Cash: 1869 trades (15.7/month), avg +0.085 x risk, per-day t +3.2, years up 9/10 | build +0.080 check +0.071 exam +0.117 | bot fill +0.075 -> JOINS
+US30Cash: 1880 trades (15.8/month), avg +0.014 x risk, per-day t +0.5, years up 5/10 | build +0.045 check -0.061 exam -0.006 | bot fill +0.002 -> out
+GER40Cash: 1910 trades (16.1/month), avg +0.072 x risk, per-day t +2.6, years up 9/10 | build +0.107 check -0.029 exam +0.075 | bot fill +0.067 -> out
+UK100Cash: 1962 trades (16.5/month), avg -0.067 x risk, per-day t -2.7, years up 2/10 | build -0.040 check -0.194 exam -0.016 | bot fill -0.071 -> out
+FRA40Cash: 1968 trades (16.5/month), avg -0.036 x risk, per-day t -1.5, years up 2/10 | build -0.021 check -0.082 exam -0.030 | bot fill -0.046 -> out
+EU50Cash: 1738 trades (14.7/month), avg -0.057 x risk, per-day t -2.2, years up 3/10 | build -0.076 check -0.089 exam +0.022 | bot fill -0.064 -> out
+JP225Cash: 1785 trades (15.5/month), avg +0.041 x risk, per-day t +1.4, years up 9/10 | build +0.035 check +0.058 exam +0.037 | bot fill +0.032 -> out
+HK50Cash: 1902 trades (16.0/month), avg -0.018 x risk, per-day t -0.8, years up 5/10 | build +0.001 check +0.030 exam -0.121 | bot fill -0.021 -> out
+AUS200Cash: 1945 trades (16.3/month), avg -0.066 x risk, per-day t -2.7, years up 2/10 | build -0.057 check -0.118 exam -0.043 | bot fill -0.074 -> out
+CA60Cash: 1236 trades (15.6/month), avg -0.045 x risk, per-day t -1.5, years up 2/7 | build +0.064 check -0.123 exam -0.088 | bot fill -0.062 -> out

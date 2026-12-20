@@ -1,0 +1,20 @@
+Round 45: fade the push into the 4 pm London fix (plan: results/ROUND45_PLAN.md). Today's XM costs; 1R = the pre-fix move; $ = R x $33.
+
+   k 0.10 H30: fail; markets up 0/7; random copies -0.172R (beat 64%); x1.5 -0.204 / -0.198; old spreads 2017-22 -0.170
+        BUILD: 4355 trades, win 39%, avg -0.170R, $-339/month, t -14.58, years up 0/6
+        CHECK: 1254 trades, win 38%, avg -0.174R, $-300/month, t -5.89, years up 0/2
+        EXAM: 1130 trades, win 39%, avg -0.157R, $-254/month, t -4.31, years up 0/2
+   k 0.10 H60: fail; markets up 0/7; random copies -0.165R (beat 70%); x1.5 -0.192 / -0.248; old spreads 2017-22 -0.159
+        BUILD: 4328 trades, win 40%, avg -0.158R, $-313/month, t -10.27, years up 0/6
+        CHECK: 1253 trades, win 38%, avg -0.210R, $-361/month, t -6.68, years up 0/2
+        EXAM: 1130 trades, win 41%, avg -0.152R, $-247/month, t -3.20, years up 0/2
+   k 0.15 H30: fail; markets up 0/7; random copies -0.152R (beat 85%); x1.5 -0.184 / -0.194; old spreads 2017-22 -0.143
+        BUILD: 3022 trades, win 39%, avg -0.143R, $-198/month, t -10.03, years up 0/6
+        CHECK: 792 trades, win 36%, avg -0.165R, $-180/month, t -5.57, years up 0/2
+        EXAM: 776 trades, win 38%, avg -0.155R, $-172/month, t -5.21, years up 0/2
+   k 0.15 H60: fail; markets up 0/7; random copies -0.148R (beat 84%); x1.5 -0.172 / -0.240; old spreads 2017-22 -0.136
+        BUILD: 2999 trades, win 42%, avg -0.136R, $-187/month, t -8.00, years up 0/6
+        CHECK: 792 trades, win 39%, avg -0.206R, $-224/month, t -7.46, years up 0/2
+        EXAM: 776 trades, win 41%, avg -0.156R, $-174/month, t -4.32, years up 0/2
+
+Summary: 0 of 4 pass.

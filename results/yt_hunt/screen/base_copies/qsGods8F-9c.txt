@@ -1,0 +1,63 @@
+# Market Timing Strategy (Backtest + Trading Rules)
+# channel: Quantified Strategies (https://www.youtube.com/channel/UCBP0QGCn6bKRHJRsEmh7Q5A)
+# url: https://www.youtube.com/watch?v=qsGods8F-9c
+# uploaded: 20250402 | views: 1597 | duration 6.2 min | model base.en beam 1
+
+[00:04] Would you like to buy low and sell high or perhaps ride a long rising trend?
+[00:10] If so, then this video about market timing strategies is what you are looking for.
+[00:15] Today, we'll show you three market timing strategies with specific trading rules that might help you time the markets.
+[00:21] You can see their performance on the screen, so make sure you stick to the end.
+[00:25] We go straight at it and present the first one, which is the Fabian Timing Model.
+[00:30] The Fabian Timing Model was developed in the 1960s and is not the typical average strategy.
+[00:35] It uses the power of numbers to time when to buy and sell S&P 500.
+[00:41] Fabian used to track the movements of three players, the S&P 500, the Dow Jones Industrial Average, and the utilities sector.
+[00:50] When these indices dance in tandem, the model identifies a buying opportunity for the S&P 500.
+[00:57] But when two or start to buck the trend, it identifies a sell signal.
+[01:02] Let's summarize the trading rules for the Fabian Market Timing Model.
+[01:06] When S&P 500, Dow Jones Industrial and the utilities sector are all above their 39-week averages, it flashes a buy signal.
+[01:16] Fabian Timing Model sends a sell signal when two or more of the indices are under their 39-week moving average.
+[01:22] When we backtest S&P 500 from year 2000 until today, we get an impressive performance.
+[01:29] But it's not a get-rich-quick scheme. It handily beat a buy and hold strategy by 2% annually,
+[01:36] even while being out of the market 44% of the time.
+[01:39] This long-term, low-maintenance market timing strategy focuses on trends, not fleeting news, and relies on clear signals for entering and exiting the market.
+[01:49] While it won't make you rich overnight, it has the potential to significantly boost your returns over time.
+[01:55] Before we present you the second market timing strategy, we briefly mentioned that our website
+[02:00] QuantifiedStrategies.com contains many market timing strategies and hundreds of other types of strategies.
+[02:07] All backtested, of course.
+[02:09] Let's go to our second market timing strategy, which is called the Copock Curve.
+[02:14] The Copock Curve created by Edwin Copock helps investors see major market shifts over time.
+[02:20] Unlike hand-drawn lines, the Copock Curve uses precise math to analyze price changes and identify major market trends.
+[02:28] Think of it as a sophisticated market timing filter or indicator, separating bull from bear markets and guiding your investment decisions.
+[02:37] The trading rules are easy to understand, although the Copock Curve itself requires some calculations.
+[02:43] We buy when the Copock Curve rises above its 10-month moving average, and we sell when the curve dips below the average.
+[02:50] Our backtest of the Copock Curve on the S&P 500 from 1960 until today showed a 6.1% average annual return, slightly lower than the market's 7%.
+[03:02] But remember, risk and volatility matter too.
+[03:06] We see a significantly lower maximum drawdown of 30% compared to 52% for buy and hold, meaning your ride is smoother.
+[03:16] While the raw return might be slightly lower, the Copock Curve shines when considering risk.
+[03:22] Its risk-adjusted return of 8.2% beats the market 7%, suggesting it delivered better returns per unit of risk.
+[03:31] The third market timing strategy uses the 200-day moving average.
+[03:36] It's the simplest strategy in this video, yet perhaps the best of the three market timing strategies.
+[03:42] Even Wall Street legend, Paul Tudor-Jones relies on it. Let's show you an example of the 200-day average.
+[03:49] It's a lagging indicator, meaning it reacts with a delay.
+[03:54] This delay is actually an advantage. The 200-day smooths out all the tiny price wiggles and reveals the big picture.
+[04:01] The trend. This long-term focus helps you spot market entry and exit points without too many whipsaws.
+[04:08] Now even experienced investors like Paul Tudor-Jones know the 200-day isn't perfect.
+[04:14] It can miss some quick turns. The trading rules are simple. We buy when it crosses above the 200-day moving average,
+[04:22] and we sell when it crosses below. The 6.75% average annual return since 1960 for S&P 500
+[04:31] might seem a tad smaller than the buy and hold strategy's 7%.
+[04:35] However, it delivers a smoother ride, protecting your capital with a significantly lower maximum
+[04:40] drawdown of 28%, compared to buy and holds bumpy 56%. By strategically stepping off the rollercoaster
+[04:48] during downpours, you shield your investment, allowing it to grow from a higher base when the
+[04:53] market recovers. Remember, smart investing is about protecting your wealth, not just chasing the highest
+[05:00] returns. This indicator helps you do just that. Stay out of the market during those gut-wrenching
+[05:05] downturns, ultimately leading to stronger, overall risk-adjusted returns over time.
+[05:11] Imagine steering clear of the 2008 crash without having a crystal ball about what was to happen.
+[05:17] See how we exited the market in late 2007, saving ourselves from the 55% plunge while others got
+[05:23] caught in the market implosion. By using this indicator, we identified the potential storm and
+[05:28] step-to-side. When the dust settled in 2009, we re-entered the market, poised to ride the recovery
+[05:35] with more of our capital intact. Even accounting for whipsaws, this indicator has delivered impressive
+[05:41] results. This is the core of Paul Tudor Jones' renowned approach, relying on a simple yet powerful
+[05:48] tool like the 200-day moving average. Remember, trading and investing aren't about complex tactics.
+[05:55] Sometimes simplicity shines brightest. This indicator proves just that.
+[06:00] Today we have shown you three market timing strategies, and we hope you liked it. Please
+[06:06] like and subscribe to help us grow so we can make more videos like this.

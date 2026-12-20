@@ -1,0 +1,58 @@
+Round 90: my gold playbook - 30-minute pullback with the 4-hour trend, staircase stop (plan: results/ROUND90_PLAN.md)
+Today's XM costs; $ = R x $33 a trade unless said otherwise; periods by entry date.
+
+A. The rules
+   bot (one trade at a time): 2017-22 542 tr +0.205R t 1.37 $+51/mo | 2023-24 182 tr +0.155R t 0.92 $+39/mo | 2025-26 163 tr +0.596R t 2.13 $+139/mo
+   one buy + one sell allowed (round 80 style): 2017-22 542 tr +0.205R t 1.37 $+51/mo | 2023-24 182 tr +0.155R t 0.92 $+39/mo | 2025-26 163 tr +0.596R t 2.13 $+139/mo
+   2017-22: $+2.34 a trading day | win 23% | buys 281 tr $+43/mo, sells 261 tr $+8/mo | median hold 8 h
+   2023-24: $+1.79 a trading day | win 29% | buys 108 tr $+30/mo, sells 74 tr $+9/mo | median hold 9 h
+   2025-26: $+6.42 a trading day | win 31% | buys 94 tr $+54/mo, sells 69 tr $+85/mo | median hold 12 h
+
+B. Tests
+   1. random timing 2017-22: rules +0.205R vs random -0.027R -> beats 100%
+   1. random timing 2023-26: rules +0.363R vs random +0.025R -> beats 100%
+      -> yes
+   2. 1.5 x spread: 2017-22 544 tr +0.146R t 1.01 $+36/mo | 2023-24 182 tr +0.139R t 0.83 $+35/mo | 2025-26 163 tr +0.585R t 2.10 $+137/mo -> yes
+   3. nearby settings:
+      push 2 ATR          : 2017-22 520 tr +0.284R t 1.79 $+68/mo | 2023-24 175 tr +0.092R t 0.53 $+22/mo | 2025-26 153 tr +0.596R t 2.08 $+131/mo  ok
+      push 4 ATR          : 2017-22 552 tr +0.094R t 0.69 $+24/mo | 2023-24 177 tr +0.036R t 0.24 $+9/mo | 2025-26 154 tr +0.495R t 2.04 $+109/mo  ok
+      pullback 14.6-38.2% : 2017-22 320 tr +0.053R t 0.25 $+8/mo | 2023-24 117 tr -0.092R t -0.35 $-15/mo | 2025-26 103 tr +0.443R t 1.69 $+65/mo
+      pullback 38.2-61.8% : 2017-22 445 tr +0.078R t 0.59 $+16/mo | 2023-24 141 tr +0.282R t 1.12 $+55/mo | 2025-26 130 tr +0.466R t 1.81 $+87/mo  ok
+      turn 1 bar          : 2017-22 702 tr +0.142R t 1.25 $+46/mo | 2023-24 233 tr +0.080R t 0.52 $+26/mo | 2025-26 224 tr +0.468R t 2.09 $+150/mo  ok
+      turn 3 bars         : 2017-22 454 tr +0.049R t 0.35 $+10/mo | 2023-24 164 tr +0.046R t 0.23 $+10/mo | 2025-26 136 tr +0.300R t 1.11 $+59/mo  ok
+      4-hour fan 4 EMAs   : 2017-22 457 tr +0.205R t 1.25 $+43/mo | 2023-24 168 tr +0.058R t 0.34 $+13/mo | 2025-26 143 tr +0.498R t 1.75 $+102/mo  ok
+      2-hour fan          : 2017-22 613 tr +0.276R t 1.91 $+78/mo | 2023-24 205 tr +0.149R t 0.91 $+42/mo | 2025-26 187 tr +0.427R t 1.72 $+114/mo  ok
+      7 of 8 positive in all three periods -> yes
+   4. years ($ at $33): 2017 +2,581, 2018 -402, 2019 -439, 2020 +1,705, 2021 -371, 2022 +597, 2023 +884, 2024 +49, 2025 +555, 2026 +2,650 -> 7 of 10 up -> yes
+   tests 1-4: all pass (test 5 = the bot, run: python tools/round90.py bot)
+
+   info:
+   longest losing run 21 trades; best 3 trades = 49% of the 2023-26 profit; average risk 4.75 $/oz (median), widest 73.41
+
+C. The $1,000 table (fixed $ a trade; $ a trading day | worst drop, per period):
+   $ 10 a trade: 2017-22 $+0.71 a day (drop $-472) | 2023-24 $+0.54 a day (drop $-220) | 2025-26 $+1.95 a day (drop $-182) | 2025-26 trades skipped at 0.01 lot: 53%
+   $ 20 a trade: 2017-22 $+1.42 a day (drop $-945) | 2023-24 $+1.08 a day (drop $-441) | 2025-26 $+3.89 a day (drop $-365) | 2025-26 trades skipped at 0.01 lot: 13%
+   $ 30 a trade: 2017-22 $+2.13 a day (drop $-1,417) | 2023-24 $+1.62 a day (drop $-661) | 2025-26 $+5.84 a day (drop $-547) | 2025-26 trades skipped at 0.01 lot: 2%
+   $ 50 a trade: 2017-22 $+3.55 a day (drop $-2,362) | 2023-24 $+2.71 a day (drop $-1,102) | 2025-26 $+9.73 a day (drop $-912) | 2025-26 trades skipped at 0.01 lot: 0%
+   $100 a trade: 2017-22 $+7.11 a day (drop $-4,724) | 2023-24 $+5.42 a day (drop $-2,204) | 2025-26 $+19.46 a day (drop $-1,824) | 2025-26 trades skipped at 0.01 lot: 0%
+   for $30 a day (2023-26 average): $244 a trade -> 2017-22 drop $-11,539 | 2023-24 drop $-5,383 | 2025-26 drop $-4,455
+   for $100 a day (2023-26 average): $814 a trade -> 2017-22 drop $-38,462 | 2023-24 drop $-17,943 | 2025-26 drop $-14,848
+
+Run time 9s
+
+D. Test 5 - the bot's own backtester (bot/strategies/gold_playbook.py, M30 bars from XM minute data, server clock):
+   research trades 878, bot trades 883; research trades the bot also takes (same 30-min bar): 100%; bot-only trades 5
+   total R 2017-02..2026-11: research +233.3R, bot +240.6R (+3%)
+   2017-22: bot 533 tr +0.243R win 22% | research 533 tr +0.203R
+   2023-24: bot 185 tr +0.110R win 27% | research 182 tr +0.155R
+   2025-26: bot 165 tr +0.549R win 30% | research 163 tr +0.596R
+   exits: sl 872, time 11
+   -> test 5 yes (both at today's spread)
+   (info) the bot with each year's RECORDED spreads (2017-22 about 2 x today's, relative to the price): 2017-22 +0.064R | 2023-24 +0.109R | 2025-26 +0.549R
+
+E. The bot as configured ($1,000, 2% a trade compounding, $100 daily stop, 0.01-lot minimum), 2017-2026, today's spread:
+   2017-22: 541 trades, $+3,142 = $+2.01 a trading day, average risk $59 a trade
+   2023-24: 178 trades, $+634 = $+1.21 a trading day, average risk $102 a trade
+   2025-26: 164 trades, $+8,101 = $+16.30 a trading day, average risk $117 a trade
+   $1,000 -> $12,877; worst drop $3,537 (floating included); lowest balance $951; breaker days 164
+   $ a year: 2017 +2,550, 2018 -980, 2019 -796, 2020 +2,318, 2021 -781, 2022 +832, 2023 +1,863, 2024 -1,229, 2025 -332, 2026 +8,433

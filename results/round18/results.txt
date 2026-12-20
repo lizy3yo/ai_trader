@@ -1,0 +1,43 @@
+ROUND 18 - new-data exits on the crypto bots, gold bot trade management (plan: results/ROUND18_PLAN.md)
+$ = R x $33.
+
+A. FUNDING / DVOL EXITS ON THE CRYPTO KELTNER BOTS (BTC + ETH, $33 a trade)
+  A1 exit if funding rank >= 0.95
+    BUILD: bots n 120 avg +0.59R $  64.9/mo drop $  -205 | variant avg +0.27R $  30.2/mo drop $  -225 (at the same drop $  27.5/mo) -> not better
+    CHECK: bots n 102 avg +0.56R $  78.9/mo drop $  -327 | variant avg +0.42R $  58.8/mo drop $  -329 (at the same drop $  58.5/mo) -> not better
+    EXAM : not shown (failed BUILD or CHECK)
+  A2 exit if funding rank >= 0.90
+    BUILD: bots n 120 avg +0.59R $  64.9/mo drop $  -205 | variant avg +0.24R $  26.3/mo drop $  -190 (at the same drop $  28.3/mo) -> not better
+    CHECK: bots n 102 avg +0.56R $  78.9/mo drop $  -327 | variant avg +0.33R $  45.9/mo drop $  -305 (at the same drop $  49.1/mo) -> not better
+    EXAM : not shown (failed BUILD or CHECK)
+  A3 exit if DVOL z >= 2.0
+    BUILD: bots n  61 avg +0.10R $  10.1/mo drop $  -205 | variant avg +0.11R $  11.9/mo drop $  -205 (at the same drop $  11.9/mo) -> better
+    CHECK: bots n 102 avg +0.56R $  78.9/mo drop $  -327 | variant avg +0.48R $  67.3/mo drop $  -327 (at the same drop $  67.3/mo) -> not better
+    EXAM : not shown (failed BUILD or CHECK)
+
+B. GOLD TREND BOT TRADE MANAGEMENT (re-simulated, $33 a trade)
+  sanity BUILD: B0 n 125 avg +0.09R $  5.1/mo | bot backtest $ 12.2/mo
+  sanity CHECK: B0 n 47 avg +0.36R $ 23.6/mo | bot backtest $ 23.3/mo
+  sanity EXAM: B0 n 57 avg +0.44R $ 36.2/mo | bot backtest $ 27.7/mo
+  B1 chandelier 3 ATR, no target
+    BUILD: B0 $   5.1/mo Sharpe 0.27 drop $  -370 | variant n 145 $  -0.9/mo Sharpe -0.06 drop $  -431 (at B0's drop $  -0.8/mo) -> not better
+    CHECK: B0 $  23.6/mo Sharpe 1.30 drop $  -137 | variant n  58 $   3.9/mo Sharpe 0.28 drop $  -170 (at B0's drop $   3.1/mo) -> not better
+    EXAM : not shown (failed BUILD or CHECK)
+  B2 target 8 ATR
+    BUILD: B0 $   5.1/mo Sharpe 0.27 drop $  -370 | variant n 105 $  -7.9/mo Sharpe -0.46 drop $  -700 (at B0's drop $  -4.2/mo) -> not better
+    CHECK: B0 $  23.6/mo Sharpe 1.30 drop $  -137 | variant n  42 $  18.9/mo Sharpe 0.95 drop $  -207 (at B0's drop $  12.5/mo) -> not better
+    EXAM : not shown (failed BUILD or CHECK)
+  B3 break-even after +2 ATR
+    BUILD: B0 $   5.1/mo Sharpe 0.27 drop $  -370 | variant n 142 $   1.9/mo Sharpe 0.14 drop $  -334 (at B0's drop $   2.1/mo) -> not better
+    CHECK: B0 $  23.6/mo Sharpe 1.30 drop $  -137 | variant n  56 $  -6.0/mo Sharpe -0.39 drop $  -343 (at B0's drop $  -2.4/mo) -> not better
+    EXAM : not shown (failed BUILD or CHECK)
+  B4 time exit 120 bars
+    BUILD: B0 $   5.1/mo Sharpe 0.27 drop $  -370 | variant n 126 $   5.9/mo Sharpe 0.35 drop $  -312 (at B0's drop $   7.0/mo) -> better
+    CHECK: B0 $  23.6/mo Sharpe 1.30 drop $  -137 | variant n  47 $  23.6/mo Sharpe 1.30 drop $  -137 (at B0's drop $  23.6/mo) -> not better
+    EXAM : not shown (failed BUILD or CHECK)
+  B5 exit on close < EMA100
+    BUILD: B0 $   5.1/mo Sharpe 0.27 drop $  -370 | variant n 129 $   3.5/mo Sharpe 0.21 drop $  -352 (at B0's drop $   3.6/mo) -> not better
+    CHECK: B0 $  23.6/mo Sharpe 1.30 drop $  -137 | variant n  48 $  21.8/mo Sharpe 1.18 drop $  -162 (at B0's drop $  18.5/mo) -> not better
+    EXAM : not shown (failed BUILD or CHECK)
+
+PASSES: 0 -> none

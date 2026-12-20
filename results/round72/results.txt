@@ -1,0 +1,23 @@
+Round 72: the user's gold fan with a POWER candle on slower bars (plan: results/ROUND72_PLAN.md). Today's XM costs; 1R = the 2-ATR stop; $ = R x $33.
+
+A. Selection on 2017-22 only: 40 of 72 versions positive; 0 qualify (>= 50 trades, >= +0.10R, t >= 3.0, >= 4 of 6 years up).
+   Top 12 versions by 2017-22 t (2017-22 numbers only):
+      60m POWER ctx=NONE exit=T2 BOTH           :    78 trades, win 40%, avg +0.202R, $+7/month, t 1.66, years up 4/6
+      60m POWER ctx=NONE exit=E8 BOTH           :    78 trades, win 44%, avg +0.234R, $+8/month, t 1.60, years up 4/6
+      60m POWER2 ctx=NONE exit=E8 BOTH          :    41 trades, win 44%, avg +0.325R, $+6/month, t 1.38, years up 4/6
+      60m POWER ctx=DAILY exit=T2 BOTH          :    48 trades, win 40%, avg +0.217R, $+5/month, t 1.37, years up 2/6
+      60m POWER2 ctx=NONE exit=T2 BOTH          :    41 trades, win 39%, avg +0.195R, $+4/month, t 1.04, years up 4/6
+      60m POWER ctx=NONE exit=T2 LONG           :    43 trades, win 35%, avg +0.191R, $+4/month, t 1.02, years up 4/6
+      60m POWER2 ctx=DAILY exit=E8 BOTH         :    22 trades, win 50%, avg +0.275R, $+3/month, t 1.02, years up 3/5
+      60m POWER ctx=NONE exit=E8 LONG           :    43 trades, win 42%, avg +0.219R, $+4/month, t 0.99, years up 3/6
+      60m POWER2 ctx=NONE exit=E8 LONG          :    23 trades, win 43%, avg +0.311R, $+3/month, t 0.95, years up 2/6
+      60m POWER ctx=NONE exit=E21 BOTH          :    78 trades, win 37%, avg +0.170R, $+6/month, t 0.95, years up 4/6
+      60m POWER2 ctx=NONE exit=T2 LONG          :    23 trades, win 39%, avg +0.239R, $+3/month, t 0.91, years up 3/6
+      60m POWER2 ctx=DAILY exit=T2 BOTH         :    22 trades, win 41%, avg +0.200R, $+2/month, t 0.87, years up 3/5
+
+B. Finalists (0), one try on 2023-24 and 2025-26:
+
+C. CHECK: 26 of 72 versions positive.
+C. EXAM: 24 of 72 versions positive.
+
+Summary: 0 of 0 finalists pass.

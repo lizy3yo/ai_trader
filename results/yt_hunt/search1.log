@@ -1,0 +1,273 @@
+  ! backtested trading strategy (ytsearchdate): Unable to handle request: Unsupported url scheme: "ytsearchdate30" (requests, urllib)
+  backtested trading strategy: registry 30
+  ! trading strategy backtest results (ytsearchdate): Unable to handle request: Unsupported url scheme: "ytsearchdate30" (requests, urllib)
+  trading strategy backtest results: registry 45
+  ! I backtested trading strategy 100 trades (ytsearchdate): Unable to handle request: Unsupported url scheme: "ytsearchdate30" (requests, urllib)
+  I backtested trading strategy 100 trades: registry 65
+  ! trading strategy tested 1000 times (ytsearchdate): Unable to handle request: Unsupported url scheme: "ytsearchdate30" (requests, urllib)
+  trading strategy tested 1000 times: registry 86
+  ! profitable trading strategy rules (ytsearchdate): Unable to handle request: Unsupported url scheme: "ytsearchdate30" (requests, urllib)
+  profitable trading strategy rules: registry 115
+  ! mechanical trading system rules (ytsearchdate): Unable to handle request: Unsupported url scheme: "ytsearchdate30" (requests, urllib)
+  mechanical trading system rules: registry 143
+  ! algorithmic trading strategy that works (ytsearchdate): Unable to handle request: Unsupported url scheme: "ytsearchdate30" (requests, urllib)
+  algorithmic trading strategy that works: registry 166
+  ! quant trading strategy explained backtest (ytsearchdate): Unable to handle request: Unsupported url scheme: "ytsearchdate30" (requests, urllib)
+  quant trading strategy explained backtest: registry 192
+  ! trading strategy profit factor drawdown backtest (ytsearchdate): Unable to handle request: Unsupported url scheme: "ytsearchdate30" (requests, urllib)
+  trading strategy profit factor drawdown backtest: registry 222
+  ! systematic trading strategy out of sample (ytsearchdate): Unable to handle request: Unsupported url scheme: "ytsearchdate30" (requests, urllib)
+  systematic trading strategy out of sample: registry 245
+  ! scalping strategy backtest (ytsearchdate): Unable to handle request: Unsupported url scheme: "ytsearchdate30" (requests, urllib)
+  scalping strategy backtest: registry 266
+  ! 1 minute scalping strategy (ytsearchdate): Unable to handle request: Unsupported url scheme: "ytsearchdate30" (requests, urllib)
+  1 minute scalping strategy: registry 293
+  ! 5 minute scalping strategy (ytsearchdate): Unable to handle request: Unsupported url scheme: "ytsearchdate30" (requests, urllib)
+  5 minute scalping strategy: registry 317
+  ! scalping strategy forex (ytsearchdate): Unable to handle request: Unsupported url scheme: "ytsearchdate30" (requests, urllib)
+  scalping strategy forex: registry 333
+  ! gold scalping strategy (ytsearchdate): Unable to handle request: Unsupported url scheme: "ytsearchdate30" (requests, urllib)
+  gold scalping strategy: registry 354
+  ! nasdaq scalping strategy (ytsearchdate): Unable to handle request: Unsupported url scheme: "ytsearchdate30" (requests, urllib)
+  nasdaq scalping strategy: registry 372
+  ! order flow scalping strategy (ytsearchdate): Unable to handle request: Unsupported url scheme: "ytsearchdate30" (requests, urllib)
+  order flow scalping strategy: registry 402
+  ! tick chart scalping strategy (ytsearchdate): Unable to handle request: Unsupported url scheme: "ytsearchdate30" (requests, urllib)
+  tick chart scalping strategy: registry 431
+  ! EMA scalping strategy tested (ytsearchdate): Unable to handle request: Unsupported url scheme: "ytsearchdate30" (requests, urllib)
+  EMA scalping strategy tested: registry 453
+  ! VWAP scalping strategy (ytsearchdate): Unable to handle request: Unsupported url scheme: "ytsearchdate30" (requests, urllib)
+  VWAP scalping strategy: registry 482
+  ! day trading strategy backtest (ytsearchdate): Unable to handle request: Unsupported url scheme: "ytsearchdate30" (requests, urllib)
+  day trading strategy backtest: registry 491
+  ! opening range breakout strategy backtest (ytsearchdate): Unable to handle request: Unsupported url scheme: "ytsearchdate30" (requests, urllib)
+  opening range breakout strategy backtest: registry 517
+  ! VWAP day trading strategy (ytsearchdate): Unable to handle request: Unsupported url scheme: "ytsearchdate30" (requests, urllib)
+  VWAP day trading strategy: registry 532
+  ! ICT silver bullet backtest (ytsearchdate): Unable to handle request: Unsupported url scheme: "ytsearchdate30" (requests, urllib)
+  ICT silver bullet backtest: registry 561
+  ! first candle rule strategy (ytsearchdate): Unable to handle request: Unsupported url scheme: "ytsearchdate30" (requests, urllib)
+  first candle rule strategy: registry 586
+  ! London session breakout strategy (ytsearchdate): Unable to handle request: Unsupported url scheme: "ytsearchdate30" (requests, urllib)
+  London session breakout strategy: registry 611
+  ! New York open strategy (ytsearchdate): Unable to handle request: Unsupported url scheme: "ytsearchdate30" (requests, urllib)
+  New York open strategy: registry 630
+  ! gap and go strategy backtest (ytsearchdate): Unable to handle request: Unsupported url scheme: "ytsearchdate30" (requests, urllib)
+  gap and go strategy backtest: registry 655
+  ! inside bar day trading strategy (ytsearchdate): Unable to handle request: Unsupported url scheme: "ytsearchdate30" (requests, urllib)
+  inside bar day trading strategy: registry 683
+  ! mean reversion intraday strategy (ytsearchdate): Unable to handle request: Unsupported url scheme: "ytsearchdate30" (requests, urllib)
+  mean reversion intraday strategy: registry 711
+  ! swing trading strategy backtest (ytsearchdate): Unable to handle request: Unsupported url scheme: "ytsearchdate30" (requests, urllib)
+  swing trading strategy backtest: registry 730
+  ! swing trading rules daily chart (ytsearchdate): Unable to handle request: Unsupported url scheme: "ytsearchdate30" (requests, urllib)
+  swing trading rules daily chart: registry 754
+  ! pullback trading strategy backtest (ytsearchdate): Unable to handle request: Unsupported url scheme: "ytsearchdate30" (requests, urllib)
+  pullback trading strategy backtest: registry 776
+  ! breakout trading strategy backtest (ytsearchdate): Unable to handle request: Unsupported url scheme: "ytsearchdate30" (requests, urllib)
+  breakout trading strategy backtest: registry 788
+  ! RSI 2 strategy backtest (ytsearchdate): Unable to handle request: Unsupported url scheme: "ytsearchdate30" (requests, urllib)
+  RSI 2 strategy backtest: registry 816
+  ! Larry Connors strategy backtest (ytsearchdate): Unable to handle request: Unsupported url scheme: "ytsearchdate30" (requests, urllib)
+  Larry Connors strategy backtest: registry 836
+  ! mean reversion strategy stocks backtest (ytsearchdate): Unable to handle request: Unsupported url scheme: "ytsearchdate30" (requests, urllib)
+  mean reversion strategy stocks backtest: registry 859
+  ! 4 hour chart strategy forex (ytsearchdate): Unable to handle request: Unsupported url scheme: "ytsearchdate30" (requests, urllib)
+  4 hour chart strategy forex: registry 883
+  ! weekly chart swing trading strategy (ytsearchdate): Unable to handle request: Unsupported url scheme: "ytsearchdate30" (requests, urllib)
+  weekly chart swing trading strategy: registry 902
+  ! gold swing trading strategy (ytsearchdate): Unable to handle request: Unsupported url scheme: "ytsearchdate30" (requests, urllib)
+  gold swing trading strategy: registry 922
+  ! trend following strategy backtest (ytsearchdate): Unable to handle request: Unsupported url scheme: "ytsearchdate30" (requests, urllib)
+  trend following strategy backtest: registry 945
+  ! turtle trading rules backtest (ytsearchdate): Unable to handle request: Unsupported url scheme: "ytsearchdate30" (requests, urllib)
+  turtle trading rules backtest: registry 974
+  ! Donchian channel breakout strategy (ytsearchdate): Unable to handle request: Unsupported url scheme: "ytsearchdate30" (requests, urllib)
+  Donchian channel breakout strategy: registry 1000
+  ! moving average crossover backtest decades (ytsearchdate): Unable to handle request: Unsupported url scheme: "ytsearchdate30" (requests, urllib)
+  moving average crossover backtest decades: registry 1028
+  ! 200 day moving average strategy backtest (ytsearchdate): Unable to handle request: Unsupported url scheme: "ytsearchdate30" (requests, urllib)
+  200 day moving average strategy backtest: registry 1046
+  ! momentum strategy backtest (ytsearchdate): Unable to handle request: Unsupported url scheme: "ytsearchdate30" (requests, urllib)
+  momentum strategy backtest: registry 1069
+  ! CTA trend following explained (ytsearchdate): Unable to handle request: Unsupported url scheme: "ytsearchdate30" (requests, urllib)
+  CTA trend following explained: registry 1096
+  ! time series momentum strategy (ytsearchdate): Unable to handle request: Unsupported url scheme: "ytsearchdate30" (requests, urllib)
+  time series momentum strategy: registry 1124
+  ! dual momentum strategy backtest (ytsearchdate): Unable to handle request: Unsupported url scheme: "ytsearchdate30" (requests, urllib)
+  dual momentum strategy backtest: registry 1144
+  ! relative strength rotation strategy (ytsearchdate): Unable to handle request: Unsupported url scheme: "ytsearchdate30" (requests, urllib)
+  relative strength rotation strategy: registry 1173
+  ! RSI strategy backtest (ytsearchdate): Unable to handle request: Unsupported url scheme: "ytsearchdate30" (requests, urllib)
+  RSI strategy backtest: registry 1192
+  ! MACD strategy backtest (ytsearchdate): Unable to handle request: Unsupported url scheme: "ytsearchdate30" (requests, urllib)
+  MACD strategy backtest: registry 1214
+  ! Bollinger bands strategy backtest (ytsearchdate): Unable to handle request: Unsupported url scheme: "ytsearchdate30" (requests, urllib)
+  Bollinger bands strategy backtest: registry 1240
+  ! supertrend strategy backtest (ytsearchdate): Unable to handle request: Unsupported url scheme: "ytsearchdate30" (requests, urllib)
+  supertrend strategy backtest: registry 1263
+  ! ichimoku strategy backtest (ytsearchdate): Unable to handle request: Unsupported url scheme: "ytsearchdate30" (requests, urllib)
+  ichimoku strategy backtest: registry 1293
+  ! stochastic strategy backtest (ytsearchdate): Unable to handle request: Unsupported url scheme: "ytsearchdate30" (requests, urllib)
+  stochastic strategy backtest: registry 1318
+  ! ATR trailing stop strategy (ytsearchdate): Unable to handle request: Unsupported url scheme: "ytsearchdate30" (requests, urllib)
+  ATR trailing stop strategy: registry 1348
+  ! Keltner channel strategy backtest (ytsearchdate): Unable to handle request: Unsupported url scheme: "ytsearchdate30" (requests, urllib)
+  Keltner channel strategy backtest: registry 1377
+  ! volume profile strategy backtest (ytsearchdate): Unable to handle request: Unsupported url scheme: "ytsearchdate30" (requests, urllib)
+  volume profile strategy backtest: registry 1404
+  ! ADX trend strategy backtest (ytsearchdate): Unable to handle request: Unsupported url scheme: "ytsearchdate30" (requests, urllib)
+  ADX trend strategy backtest: registry 1430
+  ! heikin ashi strategy backtest (ytsearchdate): Unable to handle request: Unsupported url scheme: "ytsearchdate30" (requests, urllib)
+  heikin ashi strategy backtest: registry 1459
+  ! parabolic SAR strategy backtest (ytsearchdate): Unable to handle request: Unsupported url scheme: "ytsearchdate30" (requests, urllib)
+  parabolic SAR strategy backtest: registry 1488
+  ! williams %R strategy backtest (ytsearchdate): Unable to handle request: Unsupported url scheme: "ytsearchdate30" (requests, urllib)
+  williams %R strategy backtest: registry 1515
+  ! CCI strategy backtest (ytsearchdate): Unable to handle request: Unsupported url scheme: "ytsearchdate30" (requests, urllib)
+  CCI strategy backtest: registry 1543
+  ! price action strategy backtest (ytsearchdate): Unable to handle request: Unsupported url scheme: "ytsearchdate30" (requests, urllib)
+  price action strategy backtest: registry 1561
+  ! supply and demand strategy backtest (ytsearchdate): Unable to handle request: Unsupported url scheme: "ytsearchdate30" (requests, urllib)
+  supply and demand strategy backtest: registry 1591
+  ! order block strategy backtest (ytsearchdate): Unable to handle request: Unsupported url scheme: "ytsearchdate30" (requests, urllib)
+  order block strategy backtest: registry 1620
+  ! fair value gap strategy backtest (ytsearchdate): Unable to handle request: Unsupported url scheme: "ytsearchdate30" (requests, urllib)
+  fair value gap strategy backtest: registry 1643
+  ! liquidity sweep strategy backtest (ytsearchdate): Unable to handle request: Unsupported url scheme: "ytsearchdate30" (requests, urllib)
+  liquidity sweep strategy backtest: registry 1667
+  ! market structure strategy backtest (ytsearchdate): Unable to handle request: Unsupported url scheme: "ytsearchdate30" (requests, urllib)
+  market structure strategy backtest: registry 1685
+  ! support resistance strategy backtest (ytsearchdate): Unable to handle request: Unsupported url scheme: "ytsearchdate30" (requests, urllib)
+  support resistance strategy backtest: registry 1708
+  ! candlestick pattern backtest results (ytsearchdate): Unable to handle request: Unsupported url scheme: "ytsearchdate30" (requests, urllib)
+  candlestick pattern backtest results: registry 1733
+  ! chart pattern backtest results (ytsearchdate): Unable to handle request: Unsupported url scheme: "ytsearchdate30" (requests, urllib)
+  chart pattern backtest results: registry 1754
+  ! fibonacci strategy backtest (ytsearchdate): Unable to handle request: Unsupported url scheme: "ytsearchdate30" (requests, urllib)
+  fibonacci strategy backtest: registry 1778
+  ! wyckoff strategy backtest (ytsearchdate): Unable to handle request: Unsupported url scheme: "ytsearchdate30" (requests, urllib)
+  wyckoff strategy backtest: registry 1808
+  ! elliott wave strategy backtest (ytsearchdate): Unable to handle request: Unsupported url scheme: "ytsearchdate30" (requests, urllib)
+  elliott wave strategy backtest: registry 1838
+  ! smart money concepts backtest (ytsearchdate): Unable to handle request: Unsupported url scheme: "ytsearchdate30" (requests, urllib)
+  smart money concepts backtest: registry 1863
+  ! seasonality trading strategy backtest (ytsearchdate): Unable to handle request: Unsupported url scheme: "ytsearchdate30" (requests, urllib)
+  seasonality trading strategy backtest: registry 1893
+  ! turn of the month strategy (ytsearchdate): Unable to handle request: Unsupported url scheme: "ytsearchdate30" (requests, urllib)
+  turn of the month strategy: registry 1918
+  ! day of week effect trading (ytsearchdate): Unable to handle request: Unsupported url scheme: "ytsearchdate30" (requests, urllib)
+  day of week effect trading: registry 1948
+  ! overnight edge stock market strategy (ytsearchdate): Unable to handle request: Unsupported url scheme: "ytsearchdate30" (requests, urllib)
+  overnight edge stock market strategy: registry 1967
+  ! pre holiday effect trading strategy (ytsearchdate): Unable to handle request: Unsupported url scheme: "ytsearchdate30" (requests, urllib)
+  pre holiday effect trading strategy: registry 1993
+  ! end of month trading strategy S&P 500 (ytsearchdate): Unable to handle request: Unsupported url scheme: "ytsearchdate30" (requests, urllib)
+  end of month trading strategy S&P 500: registry 2021
+  ! sell in may strategy backtest (ytsearchdate): Unable to handle request: Unsupported url scheme: "ytsearchdate30" (requests, urllib)
+  sell in may strategy backtest: registry 2049
+  ! FOMC trading strategy backtest (ytsearchdate): Unable to handle request: Unsupported url scheme: "ytsearchdate30" (requests, urllib)
+  FOMC trading strategy backtest: registry 2078
+  ! earnings trading strategy backtest (ytsearchdate): Unable to handle request: Unsupported url scheme: "ytsearchdate30" (requests, urllib)
+  earnings trading strategy backtest: registry 2102
+  ! S&P 500 trading strategy (ytsearchdate): Unable to handle request: Unsupported url scheme: "ytsearchdate30" (requests, urllib)
+  S&P 500 trading strategy: registry 2122
+  ! nasdaq trading strategy (ytsearchdate): Unable to handle request: Unsupported url scheme: "ytsearchdate30" (requests, urllib)
+  nasdaq trading strategy: registry 2136
+  ! gold trading strategy (ytsearchdate): Unable to handle request: Unsupported url scheme: "ytsearchdate30" (requests, urllib)
+  gold trading strategy: registry 2155
+  ! forex trading strategy that works (ytsearchdate): Unable to handle request: Unsupported url scheme: "ytsearchdate30" (requests, urllib)
+  forex trading strategy that works: registry 2171
+  ! bitcoin trading strategy backtest (ytsearchdate): Unable to handle request: Unsupported url scheme: "ytsearchdate30" (requests, urllib)
+  bitcoin trading strategy backtest: registry 2188
+  ! crypto trading strategy backtest (ytsearchdate): Unable to handle request: Unsupported url scheme: "ytsearchdate30" (requests, urllib)
+  crypto trading strategy backtest: registry 2193
+  ! oil trading strategy backtest (ytsearchdate): Unable to handle request: Unsupported url scheme: "ytsearchdate30" (requests, urllib)
+  oil trading strategy backtest: registry 2220
+  ! futures trading strategy backtest (ytsearchdate): Unable to handle request: Unsupported url scheme: "ytsearchdate30" (requests, urllib)
+  futures trading strategy backtest: registry 2226
+  ! stock trading strategy backtest (ytsearchdate): Unable to handle request: Unsupported url scheme: "ytsearchdate30" (requests, urllib)
+  stock trading strategy backtest: registry 2232
+  ! ETF trading strategy backtest (ytsearchdate): Unable to handle request: Unsupported url scheme: "ytsearchdate30" (requests, urllib)
+  ETF trading strategy backtest: registry 2254
+  ! dow jones trading strategy (ytsearchdate): Unable to handle request: Unsupported url scheme: "ytsearchdate30" (requests, urllib)
+  dow jones trading strategy: registry 2279
+  ! japan nikkei trading strategy (ytsearchdate): Unable to handle request: Unsupported url scheme: "ytsearchdate30" (requests, urllib)
+  japan nikkei trading strategy: registry 2303
+  ! dollar cost averaging vs lump sum backtest (ytsearchdate): Unable to handle request: Unsupported url scheme: "ytsearchdate30" (requests, urllib)
+  dollar cost averaging vs lump sum backtest: registry 2332
+  ! index fund investing strategy (ytsearchdate): Unable to handle request: Unsupported url scheme: "ytsearchdate30" (requests, urllib)
+  index fund investing strategy: registry 2361
+  ! dividend investing strategy backtest (ytsearchdate): Unable to handle request: Unsupported url scheme: "ytsearchdate30" (requests, urllib)
+  dividend investing strategy backtest: registry 2390
+  ! value investing strategy backtest (ytsearchdate): Unable to handle request: Unsupported url scheme: "ytsearchdate30" (requests, urllib)
+  value investing strategy backtest: registry 2412
+  ! momentum investing strategy (ytsearchdate): Unable to handle request: Unsupported url scheme: "ytsearchdate30" (requests, urllib)
+  momentum investing strategy: registry 2432
+  ! factor investing explained (ytsearchdate): Unable to handle request: Unsupported url scheme: "ytsearchdate30" (requests, urllib)
+  factor investing explained: registry 2462
+  ! all weather portfolio backtest (ytsearchdate): Unable to handle request: Unsupported url scheme: "ytsearchdate30" (requests, urllib)
+  all weather portfolio backtest: registry 2492
+  ! 60 40 portfolio backtest (ytsearchdate): Unable to handle request: Unsupported url scheme: "ytsearchdate30" (requests, urllib)
+  60 40 portfolio backtest: registry 2518
+  ! golden butterfly portfolio (ytsearchdate): Unable to handle request: Unsupported url scheme: "ytsearchdate30" (requests, urllib)
+  golden butterfly portfolio: registry 2544
+  ! tactical asset allocation strategy (ytsearchdate): Unable to handle request: Unsupported url scheme: "ytsearchdate30" (requests, urllib)
+  tactical asset allocation strategy: registry 2574
+  ! buy the dip investing strategy backtest (ytsearchdate): Unable to handle request: Unsupported url scheme: "ytsearchdate30" (requests, urllib)
+  buy the dip investing strategy backtest: registry 2600
+  ! market timing strategy backtest (ytsearchdate): Unable to handle request: Unsupported url scheme: "ytsearchdate30" (requests, urllib)
+  market timing strategy backtest: registry 2610
+  ! leveraged ETF strategy backtest (ytsearchdate): Unable to handle request: Unsupported url scheme: "ytsearchdate30" (requests, urllib)
+  leveraged ETF strategy backtest: registry 2636
+  ! covered call ETF strategy (ytsearchdate): Unable to handle request: Unsupported url scheme: "ytsearchdate30" (requests, urllib)
+  covered call ETF strategy: registry 2666
+  ! three fund portfolio backtest (ytsearchdate): Unable to handle request: Unsupported url scheme: "ytsearchdate30" (requests, urllib)
+  three fund portfolio backtest: registry 2693
+  ! growth stock investing strategy rules (ytsearchdate): Unable to handle request: Unsupported url scheme: "ytsearchdate30" (requests, urllib)
+  growth stock investing strategy rules: registry 2721
+  ! CANSLIM strategy backtest (ytsearchdate): Unable to handle request: Unsupported url scheme: "ytsearchdate30" (requests, urllib)
+  CANSLIM strategy backtest: registry 2749
+  ! Minervini VCP strategy (ytsearchdate): Unable to handle request: Unsupported url scheme: "ytsearchdate30" (requests, urllib)
+  Minervini VCP strategy: registry 2778
+  ! Warren Buffett investing strategy (ytsearchdate): Unable to handle request: Unsupported url scheme: "ytsearchdate30" (requests, urllib)
+  Warren Buffett investing strategy: registry 2807
+  ! monthly investing strategy (ytsearchdate): Unable to handle request: Unsupported url scheme: "ytsearchdate30" (requests, urllib)
+  monthly investing strategy: registry 2829
+  ! Linda Raschke strategy (ytsearchdate): Unable to handle request: Unsupported url scheme: "ytsearchdate30" (requests, urllib)
+  Linda Raschke strategy: registry 2859
+  ! Larry Williams strategy backtest (ytsearchdate): Unable to handle request: Unsupported url scheme: "ytsearchdate30" (requests, urllib)
+  Larry Williams strategy backtest: registry 2883
+  ! Mark Minervini strategy backtest (ytsearchdate): Unable to handle request: Unsupported url scheme: "ytsearchdate30" (requests, urllib)
+  Mark Minervini strategy backtest: registry 2901
+  ! Kristjan Kullamagi strategy backtest (ytsearchdate): Unable to handle request: Unsupported url scheme: "ytsearchdate30" (requests, urllib)
+  Kristjan Kullamagi strategy backtest: registry 2928
+  ! Andreas Clenow strategy (ytsearchdate): Unable to handle request: Unsupported url scheme: "ytsearchdate30" (requests, urllib)
+  Andreas Clenow strategy: registry 2955
+  ! Nick Radge strategy backtest (ytsearchdate): Unable to handle request: Unsupported url scheme: "ytsearchdate30" (requests, urllib)
+  Nick Radge strategy backtest: registry 2982
+  ! Stan Weinstein stage analysis backtest (ytsearchdate): Unable to handle request: Unsupported url scheme: "ytsearchdate30" (requests, urllib)
+  Stan Weinstein stage analysis backtest: registry 3011
+  ! Ed Seykota trend following rules (ytsearchdate): Unable to handle request: Unsupported url scheme: "ytsearchdate30" (requests, urllib)
+  Ed Seykota trend following rules: registry 3037
+  ! Richard Dennis turtle rules (ytsearchdate): Unable to handle request: Unsupported url scheme: "ytsearchdate30" (requests, urllib)
+  Richard Dennis turtle rules: registry 3058
+  ! Tom Hougaard strategy (ytsearchdate): Unable to handle request: Unsupported url scheme: "ytsearchdate30" (requests, urllib)
+  Tom Hougaard strategy: registry 3088
+  ! I tested trading strategies so you dont have to (ytsearchdate): Unable to handle request: Unsupported url scheme: "ytsearchdate30" (requests, urllib)
+  I tested trading strategies so you dont have to: registry 3100
+  ! trading strategy myth busted backtest (ytsearchdate): Unable to handle request: Unsupported url scheme: "ytsearchdate30" (requests, urllib)
+  trading strategy myth busted backtest: registry 3128
+  ! does this trading strategy actually work (ytsearchdate): Unable to handle request: Unsupported url scheme: "ytsearchdate30" (requests, urllib)
+  does this trading strategy actually work: registry 3141
+  ! youtube trading strategy tested (ytsearchdate): Unable to handle request: Unsupported url scheme: "ytsearchdate30" (requests, urllib)
+  youtube trading strategy tested: registry 3148
+  ! trading indicator tested 100 times (ytsearchdate): Unable to handle request: Unsupported url scheme: "ytsearchdate30" (requests, urllib)
+  trading indicator tested 100 times: registry 3164
+  ! win rate trading strategy tested (ytsearchdate): Unable to handle request: Unsupported url scheme: "ytsearchdate30" (requests, urllib)
+  win rate trading strategy tested: registry 3175
+  ! best trading strategy backtested (ytsearchdate): Unable to handle request: Unsupported url scheme: "ytsearchdate30" (requests, urllib)
+  best trading strategy backtested: registry 3179
+  ! worst trading strategy backtested (ytsearchdate): Unable to handle request: Unsupported url scheme: "ytsearchdate30" (requests, urllib)
+  worst trading strategy backtested: registry 3201
+search done: 3201 new videos, registry 3201

@@ -1,0 +1,16 @@
+{
+ "symbol": "XAUJPY",
+ "tick_size": 1.0,
+ "tick_value": 0.627,
+ "point": 1.0,
+ "tick_value_profit_ccy": 100.0,
+ "currency_profit": "JPY",
+ "contract_size": 100.0,
+ "volume_min": 0.01,
+ "volume_max": 50.0,
+ "volume_step": 0.001,
+ "swap_mode": 1,
+ "swap_long_points": -111.82,
+ "swap_short_points": 1.99,
+ "swap_rollover3days_mt5": 3
+}

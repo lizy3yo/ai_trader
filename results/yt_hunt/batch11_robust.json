@@ -1,0 +1,83 @@
+{
+ "k_base": {
+  "trades": 412,
+  "avgR": 1.103,
+  "t": 4.91,
+  "win": 40.8,
+  "mkts": "2/2",
+  "best_session": "Overlap 08-12 (+2.208)",
+  "pass": true
+ },
+ "k_12_2.0": {
+  "trades": 394,
+  "avgR": 0.884,
+  "t": 3.9,
+  "win": 44.2,
+  "mkts": "2/2",
+  "best_session": "Overlap 08-12 (+1.277)",
+  "pass": true
+ },
+ "k_36_2.0": {
+  "trades": 385,
+  "avgR": 1.169,
+  "t": 4.83,
+  "win": 40.3,
+  "mkts": "2/2",
+  "best_session": "Overlap 08-12 (+1.982)",
+  "pass": true
+ },
+ "k_24_1.0": {
+  "trades": 795,
+  "avgR": 0.557,
+  "t": 4.43,
+  "win": 31.6,
+  "mkts": "2/2",
+  "best_session": "London 03-08 (+0.903)",
+  "pass": true
+ },
+ "k_24_3.0": {
+  "trades": 233,
+  "avgR": 1.619,
+  "t": 4.92,
+  "win": 46.8,
+  "mkts": "2/2",
+  "best_session": "London 03-08 (+2.725)",
+  "pass": true
+ },
+ "k_sp2": {
+  "trades": 412,
+  "avgR": 0.993,
+  "t": 4.43,
+  "win": 38.6,
+  "mkts": "2/2",
+  "best_session": "Overlap 08-12 (+2.100)",
+  "pass": true
+ },
+ "k_8h": {
+  "trades": 238,
+  "avgR": 1.333,
+  "t": 4.2,
+  "win": 43.3,
+  "mkts": "2/2",
+  "best_session": "Overlap 08-12 (+1.154)",
+  "pass": true
+ },
+ "k_late": {
+  "trades": 412,
+  "avgR": 1.073,
+  "t": 4.81,
+  "win": 38.8,
+  "mkts": "2/2",
+  "best_session": "NY pm 12-17 (+2.047)",
+  "pass": true
+ },
+ "k_random": {
+  "mean": 0.215,
+  "p975": 0.43,
+  "rule": 1.103
+ },
+ "k_overlap": {
+  "overlap": 187,
+  "total": 412
+ }
+}

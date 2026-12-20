@@ -1,0 +1,36 @@
+VOLATILITY BREAKOUT + day-trader filters (dollars at $10 risk a trade; Sharpe = avg / sd x sqrt(trades a year))
+
+== US100Cash: 1864 trades with filter data
+   NO FILTER                build 1142 tr $+1.10/tr t +3.1 Sh 1.27 | check  370 tr $+1.40/tr t +2.4 Sh 1.68 | exam  352 tr $+0.79/tr t +1.3 Sh 0.95
+   NR20 (quiet yesterday)   build  728 tr $+1.61/tr t +3.3 Sh 1.34 | check  236 tr $+1.82/tr t +2.4 Sh 1.68 | exam  223 tr $+0.37/tr t +0.5 Sh 0.33 
+   NR4                      build  352 tr $+2.46/tr t +3.2 Sh 1.29 | check  104 tr $+2.23/tr t +2.0 Sh 1.38 | exam   90 tr $+0.95/tr t +0.6 Sh 0.45 
+   Inside day               build  150 tr $+1.78/tr t +1.6 Sh 0.64 | check   56 tr $+0.76/tr t +0.5 Sh 0.38 | exam   47 tr $+2.85/tr t +1.6 Sh 1.15 
+   Trend 50-day             build  581 tr $+0.97/tr t +2.1 Sh 0.85 | check  191 tr $+1.00/tr t +1.3 Sh 0.92 | exam  176 tr $+1.02/tr t +1.3 Sh 0.92 
+   Trend 200-day            build  585 tr $+1.27/tr t +2.8 Sh 1.13 | check  197 tr $+0.85/tr t +1.1 Sh 0.81 | exam  180 tr $+0.26/tr t +0.4 Sh 0.25 
+   Hot market               build  535 tr $+1.67/tr t +3.1 Sh 1.27 | check  159 tr $+2.31/tr t +2.4 Sh 1.72 | exam  199 tr $+1.37/tr t +1.9 Sh 1.31 BETTER
+   Calm market              build  607 tr $+0.59/tr t +1.3 Sh 0.51 | check  211 tr $+0.72/tr t +1.0 Sh 0.68 | exam  153 tr $+0.03/tr t +0.0 Sh 0.02 
+   With yesterday           build  539 tr $+0.81/tr t +1.7 Sh 0.70 | check  189 tr $+2.27/tr t +2.7 Sh 1.93 | exam  170 tr $+0.84/tr t +0.9 Sh 0.65 
+   Against yesterday        build  603 tr $+1.35/tr t +2.6 Sh 1.06 | check  181 tr $+0.49/tr t +0.6 Sh 0.42 | exam  182 tr $+0.74/tr t +1.0 Sh 0.71 
+
+== US500Cash: 1857 trades with filter data
+   NO FILTER                build 1137 tr $+0.71/tr t +2.0 Sh 0.83 | check  365 tr $+0.64/tr t +1.1 Sh 0.78 | exam  355 tr $+0.89/tr t +1.5 Sh 1.04
+   NR20 (quiet yesterday)   build  737 tr $+1.15/tr t +2.4 Sh 1.00 | check  238 tr $+0.95/tr t +1.2 Sh 0.87 | exam  220 tr $+0.56/tr t +0.7 Sh 0.51 
+   NR4                      build  344 tr $+1.48/tr t +2.0 Sh 0.83 | check  112 tr $+0.79/tr t +0.8 Sh 0.54 | exam   98 tr $+0.91/tr t +0.7 Sh 0.53 
+   Inside day               build  162 tr $+1.11/tr t +1.0 Sh 0.42 | check   43 tr $+1.02/tr t +0.5 Sh 0.39 | exam   44 tr $+0.30/tr t +0.2 Sh 0.14 
+   Trend 50-day             build  572 tr $+0.55/tr t +1.2 Sh 0.48 | check  188 tr $+0.40/tr t +0.5 Sh 0.37 | exam  173 tr $+0.94/tr t +1.3 Sh 0.89 
+   Trend 200-day            build  563 tr $+0.77/tr t +1.7 Sh 0.70 | check  186 tr $+0.89/tr t +1.2 Sh 0.82 | exam  177 tr $+0.34/tr t +0.5 Sh 0.34 
+   Hot market               build  510 tr $+0.91/tr t +1.7 Sh 0.71 | check  143 tr $+0.59/tr t +0.7 Sh 0.46 | exam  163 tr $+2.16/tr t +2.2 Sh 1.55 
+   Calm market              build  627 tr $+0.55/tr t +1.2 Sh 0.48 | check  222 tr $+0.68/tr t +0.9 Sh 0.63 | exam  192 tr $-0.19/tr t -0.3 Sh -0.18 
+   With yesterday           build  562 tr $+1.12/tr t +2.2 Sh 0.89 | check  186 tr $+1.66/tr t +2.0 Sh 1.39 | exam  175 tr $+1.18/tr t +1.4 Sh 0.97 
+   Against yesterday        build  574 tr $+0.33/tr t +0.7 Sh 0.28 | check  178 tr $-0.36/tr t -0.5 Sh -0.32 | exam  180 tr $+0.61/tr t +0.7 Sh 0.51 
+
+== verdict (must be better in all 3 periods on BOTH indices)
+   NR20 (quiet yesterday)   US100 no   US500 no   -> fail
+   NR4                      US100 no   US500 no   -> fail
+   Inside day               US100 no   US500 no   -> fail
+   Trend 50-day             US100 no   US500 no   -> fail
+   Trend 200-day            US100 no   US500 no   -> fail
+   Hot market               US100 yes  US500 no   -> fail
+   Calm market              US100 no   US500 no   -> fail
+   With yesterday           US100 no   US500 no   -> fail
+   Against yesterday        US100 no   US500 no   -> fail

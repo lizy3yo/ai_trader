@@ -1,0 +1,17 @@
+Round 28 extra (python tools/round28.py extra)
+
+Crypto Keltner bots (research copy, today's costs), 2017-26: 403 trades, win 42%, 9 trades >= 10R (best 16.7R), average win 2.43R vs average loss -0.62R (3.9 : 1); best 10% of trades +286R of +272R total
+
+== CRYPTO A1 (squeeze box 8h) runner
+  BUILD: 899 trades, win 23%, avg +0.33R, $+136/month, t 3.26, worst drop $-1,616, longest losing streak 19, months up 60%; best 5 trades +99R, the rest +197R; monthly corr with Keltner -0.09; with Keltner $+230/month, worst month-end drop $-1,589
+  CHECK: 437 trades, win 19%, avg +0.21R, $+128/month, t 1.13, worst drop $-2,148, longest losing streak 28, months up 54%; best 5 trades +111R, the rest -18R; monthly corr with Keltner +0.18; with Keltner $+204/month, worst month-end drop $-1,598
+  EXAM: 400 trades, win 18%, avg +0.01R, $+7/month, t 0.07, worst drop $-1,923, longest losing streak 34, months up 39%; best 5 trades +66R, the rest -61R; monthly corr with Keltner -0.34; with Keltner $+24/month, worst month-end drop $-1,495
+  lot check BTCUSD 2025-26: smallest position (0.01 lot) risks $8.4 (max $17.3); $33 risk = $3,598 notional (max $7,078); XM crypto margin 1% (MT5, 1:100)
+  lot check ETHUSD 2025-26: smallest position (0.02 lot) risks $0.9 (max $2.2); $33 risk = $1,831 notional (max $4,266); XM crypto margin 1% (MT5, 1:100)
+
+== CRYPTO C1 (20-day breakout, tight stop) 30R
+  BUILD: 326 trades, win 16%, avg +2.16R, $+322/month, t 4.21, worst drop $-1,122, longest losing streak 21, months up 49%; best 5 trades +163R, the rest +541R; monthly corr with Keltner +0.17; with Keltner $+416/month, worst month-end drop $-976
+  CHECK: 168 trades, win 8%, avg +0.74R, $+170/month, t 1.01, worst drop $-1,882, longest losing streak 46, months up 29%; best 5 trades +148R, the rest -24R; monthly corr with Keltner +0.63; with Keltner $+246/month, worst month-end drop $-1,440
+  EXAM: 139 trades, win 12%, avg +1.08R, $+215/month, t 1.69, worst drop $-1,150, longest losing streak 21, months up 39%; best 5 trades +145R, the rest +4R; monthly corr with Keltner +0.69; with Keltner $+232/month, worst month-end drop $-765
+  lot check BTCUSD 2025-26: smallest position (0.01 lot) risks $7.4 (max $16.4); $33 risk = $3,908 notional (max $6,335); XM crypto margin 1% (MT5, 1:100)
+  lot check ETHUSD 2025-26: smallest position (0.02 lot) risks $0.8 (max $1.6); $33 risk = $2,150 notional (max $3,628); XM crypto margin 1% (MT5, 1:100)

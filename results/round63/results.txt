@@ -1,0 +1,12 @@
+Round 63: cost / liquidity filters on the 30-minute crypto second leg (plan: results/ROUND63_PLAN.md). Today's XM costs; $ = R x $33.
+
+   LOW-SPREAD: fail
+      BUILD: kept 356 of 661 avg +0.347R vs removed +0.368R, random +0.359R (beat 45%); $/month all +108 -> kept +57 (at equal drop +65); drop -393 -> -342; x1.5 ok False -> no
+      CHECK: kept 160 of 286 avg +0.296R vs removed -0.072R, random +0.132R (beat 98%); $/month all +53 -> kept +65 (at equal drop +71); drop -533 -> -486; x1.5 ok True -> ok
+      EXAM: kept 117 of 240 avg +0.338R vs removed +0.025R, random +0.179R (beat 82%); $/month all +61 -> kept +57 (at equal drop +97); drop -871 -> -511; x1.5 ok True -> no
+   US-HOURS: fail (partly seen: weekend weakness noticed in round 62)
+      BUILD: kept 276 of 661 avg +0.392R vs removed +0.332R, random +0.353R (beat 67%); $/month all +108 -> kept +50 (at equal drop +38); drop -393 -> -514; x1.5 ok True -> ok
+      CHECK: kept 127 of 286 avg +0.335R vs removed -0.027R, random +0.132R (beat 97%); $/month all +53 -> kept +58 (at equal drop +115); drop -533 -> -270; x1.5 ok True -> ok
+      EXAM: kept 97 of 240 avg +0.400R vs removed +0.027R, random +0.175R (beat 86%); $/month all +61 -> kept +56 (at equal drop +94); drop -871 -> -518; x1.5 ok True -> no
+
+Summary: 0 of 2 pass.

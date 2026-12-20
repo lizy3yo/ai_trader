@@ -1,0 +1,37 @@
+{
+ "US100Cash": {
+  "n": 2463,
+  "avg": 0.056,
+  "td": 2.3,
+  "follow": -0.014,
+  "pass": false
+ },
+ "US500Cash": {
+  "n": 2442,
+  "avg": 0.026,
+  "td": 1.05,
+  "follow": -0.031,
+  "pass": false
+ },
+ "US30Cash": {
+  "n": 2462,
+  "avg": -0.019,
+  "td": -0.8,
+  "follow": -0.001,
+  "pass": false
+ },
+ "GER40Cash": {
+  "n": 2510,
+  "avg": 0.005,
+  "td": 0.2,
+  "follow": 0.023,
+  "pass": false
+ },
+ "GOLD": {
+  "n": 2549,
+  "avg": -0.056,
+  "td": -2.49,
+  "follow": -0.043,
+  "pass": false
+ }
+}

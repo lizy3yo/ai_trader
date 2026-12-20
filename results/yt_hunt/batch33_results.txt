@@ -1,0 +1,10 @@
+US100Cash: fade 2463 trades, win 43%, avg +0.056R, per-day t +2.3, halves +0.070/+0.043, longs +0.115 shorts +0.006 | follow-the-candle -0.014R -> fail
+   by year {2017: -0.07, 2018: 0.01, 2019: 0.04, 2020: 0.33, 2021: 0.03, 2022: 0.08, 2023: 0.02, 2024: 0.03, 2025: 0.04, 2026: 0.06}
+US500Cash: fade 2442 trades, win 42%, avg +0.026R, per-day t +1.1, halves -0.006/+0.058, longs +0.070 shorts -0.012 | follow-the-candle -0.031R -> fail
+   by year {2017: -0.08, 2018: -0.07, 2019: -0.03, 2020: 0.23, 2021: -0.08, 2022: 0.13, 2023: 0.06, 2024: 0.04, 2025: 0.09, 2026: -0.06}
+US30Cash: fade 2462 trades, win 41%, avg -0.019R, per-day t -0.8, halves -0.030/-0.008, longs +0.006 shorts -0.040 | follow-the-candle -0.001R -> fail
+   by year {2017: -0.21, 2018: -0.07, 2019: -0.1, 2020: 0.24, 2021: -0.02, 2022: 0.1, 2023: -0.04, 2024: -0.02, 2025: -0.03, 2026: -0.03}
+GER40Cash: fade 2510 trades, win 43%, avg +0.005R, per-day t +0.2, halves +0.015/-0.006, longs +0.008 shorts +0.002 | follow-the-candle +0.023R -> fail
+   by year {2017: 0.0, 2018: 0.09, 2019: -0.01, 2020: 0.06, 2021: -0.06, 2022: -0.02, 2023: -0.1, 2024: 0.03, 2025: 0.07, 2026: -0.01}
+GOLD: fade 2549 trades, win 40%, avg -0.056R, per-day t -2.5, halves -0.081/-0.032, longs -0.064 shorts -0.049 | follow-the-candle -0.043R -> fail
+   by year {2017: -0.12, 2018: -0.14, 2019: -0.13, 2020: -0.01, 2021: 0.0, 2022: -0.06, 2023: -0.09, 2024: -0.06, 2025: 0.1, 2026: -0.06}Verdict: fail. US100 +0.056R, per-day t 2.3 (bar 3), 9/10 years positive but the gain is the long side (buy after a down day = the S&P dip-buy family); US500 t 1.1, US30/GER40/GOLD flat or negative. About $11/month on $500 at 2% even if real.

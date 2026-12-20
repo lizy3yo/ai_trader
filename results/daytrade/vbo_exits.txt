@@ -1,0 +1,68 @@
+BREAKOUT PRO - exit variants (dollars a trade at $10 risk; Sh = avg/sd x sqrt(trades a year); bot fill, XM spread)
+
+== US100Cash
+  BASE          build 1142 tr win  48% $+1.10/tr t +3.1 Sh 1.27 | check  370 tr win  48% $+1.40/tr t +2.4 Sh 1.68 | exam  362 tr win  51% $+0.90/tr t +1.6 Sh 1.13  $+14/mo exam 
+  BE1           build 1142 tr win  44% $+1.13/tr t +3.3 Sh 1.34 | check  370 tr win  43% $+1.15/tr t +2.1 Sh 1.49 | exam  362 tr win  44% $+1.00/tr t +1.8 Sh 1.28  $+16/mo exam 
+  TP1           build 1142 tr win  53% $+0.38/tr t +1.5 Sh 0.63 | check  370 tr win  54% $+0.99/tr t +2.3 Sh 1.60 | exam  362 tr win  56% $+0.91/tr t +2.2 Sh 1.56  $+14/mo exam 
+  TP2           build 1142 tr win  49% $+1.01/tr t +3.3 Sh 1.34 | check  370 tr win  50% $+1.54/tr t +2.8 Sh 1.95 | exam  362 tr win  52% $+1.07/tr t +2.1 Sh 1.49  $+17/mo exam 
+  TP3           build 1142 tr win  48% $+1.04/tr t +3.1 Sh 1.28 | check  370 tr win  48% $+1.59/tr t +2.6 Sh 1.85 | exam  362 tr win  51% $+1.05/tr t +1.9 Sh 1.35  $+17/mo exam 
+  TRAIL1        build 1142 tr win  46% $+1.03/tr t +3.7 Sh 1.50 | check  370 tr win  46% $+1.17/tr t +2.5 Sh 1.74 | exam  362 tr win  48% $+0.79/tr t +1.7 Sh 1.26  $+13/mo exam 
+  TRAIL_AFTER1  build 1142 tr win  53% $+0.96/tr t +3.1 Sh 1.27 | check  370 tr win  54% $+1.32/tr t +2.5 Sh 1.78 | exam  362 tr win  56% $+1.00/tr t +2.0 Sh 1.45  $+16/mo exam 
+  HALF          build 1142 tr win  35% $+1.68/tr t +2.9 Sh 1.17 | check  370 tr win  38% $+2.65/tr t +2.7 Sh 1.91 | exam  362 tr win  37% $+0.89/tr t +0.9 Sh 0.65  $+14/mo exam 
+  HALF_TP2      build 1142 tr win  40% $+0.50/tr t +1.3 Sh 0.54 | check  370 tr win  44% $+2.17/tr t +3.1 Sh 2.18 | exam  362 tr win  43% $+0.84/tr t +1.2 Sh 0.90  $+13/mo exam 
+  TIME12        build 1142 tr win  40% $+0.48/tr t +2.0 Sh 0.82 | check  370 tr win  38% $+0.88/tr t +2.1 Sh 1.49 | exam  362 tr win  42% $+0.73/tr t +1.7 Sh 1.20  $+12/mo exam 
+  TIME14        build 1142 tr win  42% $+0.56/tr t +1.9 Sh 0.77 | check  370 tr win  47% $+1.34/tr t +2.6 Sh 1.83 | exam  362 tr win  48% $+0.79/tr t +1.5 Sh 1.09  $+13/mo exam 
+  VWAP          build 1142 tr win  37% $+0.81/tr t +3.0 Sh 1.23 | check  370 tr win  40% $+1.13/tr t +2.5 Sh 1.78 | exam  362 tr win  41% $+0.80/tr t +1.7 Sh 1.25  $+13/mo exam 
+
+  spread x2 BASE          build 1159 tr win  46% $+0.71/tr t +2.1 Sh 0.85 | check  370 tr win  49% $+1.31/tr t +2.2 Sh 1.59 | exam  363 tr win  49% $+0.69/tr t +1.2 Sh 0.87  $+11/mo exam 
+  spread x2 BE1           build 1159 tr win  42% $+0.74/tr t +2.2 Sh 0.91 | check  370 tr win  44% $+1.14/tr t +2.1 Sh 1.47 | exam  363 tr win  42% $+0.83/tr t +1.5 Sh 1.08  $+13/mo exam 
+  spread x2 TP1           build 1159 tr win  50% $+0.04/tr t +0.2 Sh 0.06 | check  370 tr win  54% $+0.84/tr t +1.9 Sh 1.34 | exam  363 tr win  55% $+0.84/tr t +2.0 Sh 1.46  $+13/mo exam 
+  spread x2 TP2           build 1159 tr win  48% $+0.71/tr t +2.3 Sh 0.95 | check  370 tr win  50% $+1.42/tr t +2.6 Sh 1.81 | exam  363 tr win  49% $+0.75/tr t +1.5 Sh 1.06  $+12/mo exam 
+  spread x2 TP3           build 1159 tr win  46% $+0.62/tr t +1.9 Sh 0.79 | check  370 tr win  49% $+1.46/tr t +2.4 Sh 1.73 | exam  363 tr win  49% $+0.83/tr t +1.5 Sh 1.09  $+13/mo exam 
+  spread x2 TRAIL1        build 1159 tr win  44% $+0.64/tr t +2.3 Sh 0.93 | check  370 tr win  45% $+1.29/tr t +2.7 Sh 1.90 | exam  363 tr win  48% $+0.66/tr t +1.5 Sh 1.06  $+11/mo exam 
+  spread x2 TRAIL_AFTER1  build 1159 tr win  50% $+0.65/tr t +2.2 Sh 0.88 | check  370 tr win  54% $+1.31/tr t +2.5 Sh 1.74 | exam  363 tr win  55% $+0.74/tr t +1.5 Sh 1.10  $+12/mo exam 
+  spread x2 HALF          build 1159 tr win  32% $+0.65/tr t +1.2 Sh 0.48 | check  370 tr win  37% $+2.50/tr t +2.6 Sh 1.81 | exam  363 tr win  36% $+0.74/tr t +0.8 Sh 0.55  $+12/mo exam 
+  spread x2 HALF_TP2      build 1159 tr win  36% $-0.33/tr t -0.9 Sh -0.36 | check  370 tr win  43% $+1.80/tr t +2.6 Sh 1.82 | exam  363 tr win  43% $+0.86/tr t +1.3 Sh 0.94  $+14/mo exam 
+  spread x2 TIME12        build 1159 tr win  38% $+0.05/tr t +0.2 Sh 0.09 | check  370 tr win  39% $+0.77/tr t +1.9 Sh 1.31 | exam  363 tr win  41% $+0.51/tr t +1.2 Sh 0.86  $+8/mo exam 
+  spread x2 TIME14        build 1159 tr win  40% $+0.17/tr t +0.6 Sh 0.25 | check  370 tr win  46% $+1.22/tr t +2.4 Sh 1.69 | exam  363 tr win  47% $+0.54/tr t +1.1 Sh 0.77  $+9/mo exam 
+  spread x2 VWAP          build 1159 tr win  35% $+0.37/tr t +1.4 Sh 0.59 | check  370 tr win  39% $+1.03/tr t +2.3 Sh 1.62 | exam  363 tr win  40% $+0.59/tr t +1.3 Sh 0.94  $+9/mo exam 
+
+== US500Cash
+  BASE          build 1137 tr win  47% $+0.71/tr t +2.0 Sh 0.83 | check  365 tr win  48% $+0.64/tr t +1.1 Sh 0.78 | exam  365 tr win  48% $+1.00/tr t +1.7 Sh 1.22  $+16/mo exam 
+  BE1           build 1137 tr win  43% $+0.70/tr t +2.1 Sh 0.87 | check  365 tr win  44% $+0.96/tr t +1.7 Sh 1.21 | exam  365 tr win  42% $+0.79/tr t +1.4 Sh 1.00  $+13/mo exam 
+  TP1           build 1137 tr win  52% $+0.21/tr t +0.8 Sh 0.34 | check  365 tr win  55% $+0.74/tr t +1.6 Sh 1.16 | exam  365 tr win  53% $+0.59/tr t +1.4 Sh 1.01  $+9/mo exam 
+  TP2           build 1137 tr win  48% $+0.64/tr t +2.1 Sh 0.86 | check  365 tr win  49% $+1.06/tr t +1.9 Sh 1.34 | exam  365 tr win  49% $+0.85/tr t +1.6 Sh 1.19  $+14/mo exam 
+  TP3           build 1137 tr win  47% $+0.69/tr t +2.1 Sh 0.86 | check  365 tr win  48% $+0.68/tr t +1.2 Sh 0.82 | exam  365 tr win  48% $+1.00/tr t +1.8 Sh 1.29  $+16/mo exam 
+  TRAIL1        build 1137 tr win  45% $+0.49/tr t +1.8 Sh 0.75 | check  365 tr win  46% $+1.21/tr t +2.4 Sh 1.67 | exam  365 tr win  46% $+0.42/tr t +0.9 Sh 0.68  $+7/mo exam 
+  TRAIL_AFTER1  build 1137 tr win  52% $+0.55/tr t +1.9 Sh 0.76 | check  365 tr win  55% $+1.36/tr t +2.4 Sh 1.71 | exam  365 tr win  53% $+0.64/tr t +1.3 Sh 0.91  $+10/mo exam 
+  HALF          build 1137 tr win  34% $+0.55/tr t +1.0 Sh 0.40 | check  365 tr win  35% $+1.58/tr t +1.6 Sh 1.15 | exam  365 tr win  36% $+0.61/tr t +0.6 Sh 0.45  $+10/mo exam 
+  HALF_TP2      build 1137 tr win  38% $-0.13/tr t -0.3 Sh -0.14 | check  365 tr win  42% $+1.30/tr t +1.8 Sh 1.30 | exam  365 tr win  41% $+0.44/tr t +0.7 Sh 0.48  $+7/mo exam 
+  TIME12        build 1137 tr win  34% $-0.01/tr t -0.0 Sh -0.02 | check  365 tr win  35% $+0.48/tr t +1.3 Sh 0.95 | exam  365 tr win  40% $+0.85/tr t +2.1 Sh 1.49  $+14/mo exam 
+  TIME14        build 1137 tr win  40% $+0.20/tr t +0.7 Sh 0.28 | check  365 tr win  45% $+0.66/tr t +1.5 Sh 1.03 | exam  365 tr win  43% $+0.73/tr t +1.4 Sh 1.01  $+12/mo exam 
+  VWAP          build 1137 tr win  37% $+0.35/tr t +1.3 Sh 0.53 | check  365 tr win  39% $+0.80/tr t +1.7 Sh 1.21 | exam  365 tr win  36% $+0.44/tr t +0.9 Sh 0.66  $+7/mo exam 
+
+  spread x2 BASE          build 1157 tr win  43% $+0.02/tr t +0.1 Sh 0.02 | check  375 tr win  46% $+0.25/tr t +0.4 Sh 0.31 | exam  368 tr win  47% $+0.75/tr t +1.3 Sh 0.92  $+12/mo exam 
+  spread x2 BE1           build 1157 tr win  40% $-0.06/tr t -0.2 Sh -0.08 | check  375 tr win  42% $+0.47/tr t +0.9 Sh 0.62 | exam  368 tr win  41% $+0.53/tr t +0.9 Sh 0.68  $+8/mo exam 
+  spread x2 TP1           build 1157 tr win  48% $-0.40/tr t -1.7 Sh -0.67 | check  375 tr win  53% $+0.33/tr t +0.7 Sh 0.52 | exam  368 tr win  51% $+0.35/tr t +0.8 Sh 0.61  $+6/mo exam 
+  spread x2 TP2           build 1157 tr win  44% $-0.06/tr t -0.2 Sh -0.09 | check  375 tr win  47% $+0.61/tr t +1.1 Sh 0.79 | exam  368 tr win  47% $+0.48/tr t +0.9 Sh 0.69  $+8/mo exam 
+  spread x2 TP3           build 1157 tr win  43% $+0.03/tr t +0.1 Sh 0.04 | check  375 tr win  46% $+0.33/tr t +0.6 Sh 0.41 | exam  368 tr win  47% $+0.80/tr t +1.4 Sh 1.02  $+13/mo exam 
+  spread x2 TRAIL1        build 1157 tr win  42% $-0.16/tr t -0.6 Sh -0.25 | check  375 tr win  45% $+0.88/tr t +1.7 Sh 1.24 | exam  368 tr win  44% $+0.10/tr t +0.2 Sh 0.16  $+2/mo exam 
+  spread x2 TRAIL_AFTER1  build 1157 tr win  48% $-0.12/tr t -0.4 Sh -0.17 | check  375 tr win  53% $+0.84/tr t +1.5 Sh 1.09 | exam  368 tr win  51% $+0.39/tr t +0.8 Sh 0.56  $+6/mo exam 
+  spread x2 HALF          build 1157 tr win  30% $-0.55/tr t -1.1 Sh -0.43 | check  375 tr win  34% $+0.99/tr t +1.1 Sh 0.75 | exam  368 tr win  34% $-0.08/tr t -0.1 Sh -0.06  $-1/mo exam 
+  spread x2 HALF_TP2      build 1157 tr win  34% $-1.27/tr t -3.5 Sh -1.43 | check  375 tr win  39% $+0.63/tr t +0.9 Sh 0.65 | exam  368 tr win  38% $-0.34/tr t -0.5 Sh -0.38  $-5/mo exam 
+  spread x2 TIME12        build 1157 tr win  32% $-0.65/tr t -2.9 Sh -1.17 | check  375 tr win  32% $+0.19/tr t +0.6 Sh 0.39 | exam  368 tr win  38% $+0.61/tr t +1.5 Sh 1.07  $+10/mo exam 
+  spread x2 TIME14        build 1157 tr win  38% $-0.44/tr t -1.6 Sh -0.67 | check  375 tr win  44% $+0.35/tr t +0.8 Sh 0.56 | exam  368 tr win  40% $+0.47/tr t +0.9 Sh 0.66  $+8/mo exam 
+  spread x2 VWAP          build 1157 tr win  34% $-0.31/tr t -1.2 Sh -0.49 | check  375 tr win  38% $+0.41/tr t +0.9 Sh 0.65 | exam  368 tr win  35% $+0.13/tr t +0.3 Sh 0.20  $+2/mo exam 
+
+== verdict: better than BASE in all 3 periods on BOTH indices, and still better with double spread
+  BE1           normal spread US100 no  US500 no  | double spread US100 no  US500 no  -> fail
+  TP1           normal spread US100 no  US500 no  | double spread US100 no  US500 no  -> fail
+  TP2           normal spread US100 no  US500 no  | double spread US100 no  US500 no  -> fail
+  TP3           normal spread US100 no  US500 no  | double spread US100 no  US500 no  -> fail
+  TRAIL1        normal spread US100 no  US500 no  | double spread US100 no  US500 no  -> fail
+  TRAIL_AFTER1  normal spread US100 no  US500 no  | double spread US100 no  US500 no  -> fail
+  HALF          normal spread US100 no  US500 no  | double spread US100 no  US500 no  -> fail
+  HALF_TP2      normal spread US100 no  US500 no  | double spread US100 no  US500 no  -> fail
+  TIME12        normal spread US100 no  US500 no  | double spread US100 no  US500 no  -> fail
+  TIME14        normal spread US100 no  US500 no  | double spread US100 no  US500 no  -> fail
+  VWAP          normal spread US100 no  US500 no  | double spread US100 no  US500 no  -> fail

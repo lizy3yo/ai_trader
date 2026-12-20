@@ -1,0 +1,61 @@
+# Search round 11 (2026-11-29): US index CFD phrasing (NAS100 / US30 / US500 / SPX / ES / NQ), mirroring round 10 for gold.
+NAS100 strategy backtest
+NAS100 trading strategy tested
+NAS100 scalping strategy
+NAS100 day trading strategy
+NAS100 5 minute strategy
+NAS100 15 minute strategy
+NAS100 1 hour strategy
+NAS100 New York open strategy
+NAS100 opening range breakout
+NAS100 London session strategy
+NAS100 Asian session strategy
+NAS100 EA backtest
+NAS100 strategy 2025
+NAS100 strategy 2026
+US30 strategy backtest
+US30 trading strategy tested
+US30 scalping strategy
+US30 day trading strategy
+US30 5 minute strategy
+US30 New York open strategy
+US30 opening range breakout
+US30 strategy 2025
+US500 strategy backtest
+SPX500 day trading strategy
+S&P 500 scalping strategy tested
+ES futures strategy backtest
+ES futures opening range strategy
+ES futures scalping strategy
+NQ futures strategy backtest
+NQ futures scalping strategy
+NQ futures opening range breakout
+NQ futures day trading strategy tested
+MNQ strategy small account
+MES futures strategy
+YM futures strategy
+RTY futures strategy
+how I trade NAS100
+how I trade US30
+how I trade NQ
+my NQ trading strategy
+simple NAS100 strategy
+indices trading strategy tested
+index CFD strategy backtest
+Nasdaq algorithmic trading strategy
+NQ algo strategy backtest
+ES algo strategy backtest
+futures prop firm strategy NQ
+NQ strategy 100 trades
+NAS100 strategy 100 trades
+US30 strategy 100 trades
+NQ strategy win rate tested
+first 15 minutes NQ strategy
+first hour Nasdaq strategy
+9:30 open strategy futures
+10am reversal strategy
+power hour strategy
+3pm strategy futures
+overnight session NQ strategy
+globex high low strategy
+initial balance strategy futures

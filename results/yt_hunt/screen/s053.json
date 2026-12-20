@@ -1,0 +1,145 @@
+[
+ {
+  "id": "eS19yw9jsGI",
+  "verdict": "not_strategy",
+  "family": "software promo",
+  "style": "Day trading",
+  "market_tf": "NQ/ES futures, 5m (demo)",
+  "claim": "Demo ICT-style tests: one lost $721 at 32% win rate; another made $2365 over 170 trades",
+  "rule": "none",
+  "own_test": "AI backtester demo results on one year of data, illustrative only; strategies are ICT FVG/CHoCH/SMT and Asia sweep.",
+  "note": "TradeZella AI backtesting promo; examples are ICT/SMC (tested family), no own rule."
+ },
+ {
+  "id": "9kOCpkC-PFQ",
+  "verdict": "duplicate",
+  "family": "50% candle retracement",
+  "style": "Day trading",
+  "market_tf": "BTCUSD 15m",
+  "claim": "100 trades, 62% win rate, 55% account gain, 1:1.5 RR, 40 days of data",
+  "rule": "Inventory retracement bar: candle wick retraces >=45% of its range, against trend. Trend = 15m EMA20 vs 1h EMA20, and 15m EMA20 slope ~45 degrees. Stop order beyond bar extreme in trend direction, stop at other end, target 1.5R.",
+  "own_test": "Only 40 days of BTC data, 100 trades; tiny sample.",
+  "note": "Wick-rejection candle break in EMA trend; close to tested 50% candle retracement and MA trend filters."
+ },
+ {
+  "id": "sWaOwWB2akE",
+  "verdict": "not_strategy",
+  "family": "software promo",
+  "style": "Day trading",
+  "market_tf": "BTC options (Delta Exchange)",
+  "claim": "none",
+  "rule": "none",
+  "own_test": "",
+  "note": "Algo backtesting platform promo/interview (Algotest), demo is BTC short strangle options selling; transcript garbled, no tradable rule."
+ },
+ {
+  "id": "eVDFvea6zao",
+  "verdict": "duplicate",
+  "family": "S&P 500 short-term dip buying (RSI(2)/Connors RSI, 3 down closes)",
+  "style": "Swing",
+  "market_tf": "US index futures (ES, NQ, YM, RTY, mid-cap) daily",
+  "claim": "Original R3 on S&P futures: 97 trades, 82% win rate; relaxed version portfolio 2400 trades, 69% win",
+  "rule": "Connors R3: close > 200 SMA, RSI2 < 10, RSI2 down 3 bars in a row, RSI2 3 bars ago < 60. Exit RSI2 > 70 or 10 bars. Variant drops filter, uses 2-4 lower RSI closes.",
+  "own_test": "StrategyQuant optimised in-sample, no out-of-sample shown; parameter-mined.",
+  "note": "Connors RSI(2) dip buying, already passed family."
+ },
+ {
+  "id": "vgMliKHDfac",
+  "verdict": "duplicate",
+  "family": "Opening range breakout (5/15/30 min, first candle rule, Wieland)",
+  "style": "Day trading",
+  "market_tf": "US stocks/indices, 5m range with 1m retest",
+  "claim": "5 days all profitable, one day made $1,600",
+  "rule": "Mark first 5-minute candle high/low after the NY open. Wait for a break, then a retest of the level, enter in break direction. Stop at next structure; target next zone or 1:2/1:3.",
+  "own_test": "Five hand-picked days, all winners; no statistics.",
+  "note": "First-candle ORB with retest; tested families ORB and break-and-retest."
+ },
+ {
+  "id": "17O8otZsOrU",
+  "verdict": "duplicate",
+  "family": "S&P 500 short-term dip buying (close below short band / N-day low on SPY/QQQ)",
+  "style": "Swing",
+  "market_tf": "SPY daily (also AAPL, BTC, 4h, 1h)",
+  "claim": "SPY daily: 74% win rate, 15% max drawdown, over 350% net profit since 1995",
+  "rule": "Long when close > 200-day SMA and close < 10-day SMA. Exit when close > 10-day SMA or at a 10% loss. Long only.",
+  "own_test": "TradingView; SPY good on daily, AAPL daily lost 95%, BTC daily lost 56%. Very inconsistent.",
+  "note": "Pullback below short MA in uptrend on SPY; same as tested dip-buy family."
+ },
+ {
+  "id": "SWwLhH2Bq0g",
+  "verdict": "not_testable",
+  "family": "paid indicator signals",
+  "style": "Scalping",
+  "market_tf": "EURUSD 5m",
+  "claim": "100 trades, 57% win rate at 1:1.5, account $1,000 to $1,850",
+  "rule": "Buy when Smart Forex Buy/Sell Signal indicator gives strong buy and Lark DMI oscillator above zero. Stop at swing low, target 1.5R. Mirror for sells.",
+  "own_test": "",
+  "note": "Core signal is a closed-source TradingView indicator with no formula; also 5m scalping."
+ },
+ {
+  "id": "9bXiYlznMa4",
+  "verdict": "duplicate",
+  "family": "EMA/SMA crosses (9/21, 10/34, 20/50, 50/200, golden cross, 200-day filter)",
+  "style": "Swing",
+  "market_tf": "GBPUSD daily",
+  "claim": "100 trades in 18 months, 40% win rate, ~210% profit, 14% drawdown at 5% risk",
+  "rule": "Long when price crosses above EMA20, short when below. Stop at last swing. When open profit reaches 1R, move stop by 1R (to break even), then trail.",
+  "own_test": "Single pair, 18 months, 5% risk per trade; tiny sample.",
+  "note": "Price/EMA20 cross on daily FX; tested MA cross family."
+ },
+ {
+  "id": "J8azhP5DAmk",
+  "verdict": "duplicate",
+  "family": "EMA/SMA crosses; ADX/DMI",
+  "style": "Swing",
+  "market_tf": "EURUSD, GBPUSD, gold, YM daily and 1h",
+  "claim": "22 of 24 trades won, 91% accuracy",
+  "rule": "Long when close above 20 SMA and 50 SMA and ADX > 20 (ideally rising); short is the opposite. Stop 100 pips (gold $10), first target 100 pips (gold $5), trail rest with 20 SMA.",
+  "own_test": "Hand-picked chart examples only, small count, survivorship in selection.",
+  "note": "MA trend plus ADX filter; both tested failed families. 91% is cherry-picked sample."
+ },
+ {
+  "id": "gU_KbaK6uNg",
+  "verdict": "duplicate",
+  "family": "Donchian / Turtle breakouts",
+  "style": "Trend",
+  "market_tf": "GLD (gold ETF) daily",
+  "claim": "17 years from 2005, avg trade ~2%, drawdown ~21%, 3 negative years, about 3 trades per year",
+  "rule": "Buy stop at upper 170-day Donchian high, sell stop at lower 170-day low. Stop loss 7%, target 10%, break-even stop after +5%, time exit after 35 bars.",
+  "own_test": "Optimised on same data in-sample, only ~3 trades per year; no out-of-sample test.",
+  "note": "Donchian channel breakout on gold; tested Donchian/Turtle family."
+ },
+ {
+  "id": "YTjH9ZQwEP0",
+  "verdict": "not_testable",
+  "family": "paid indicator signals",
+  "style": "Scalping",
+  "market_tf": "EURUSD 3m",
+  "claim": "100 trades, 89% win rate, 2526% account gain at 1:2 RR",
+  "rule": "Long when price above SMA(100), trend indicator green, and indicator buy signal or colour change. Stop at swing low or SMA, target 2R. Mirror for shorts.",
+  "own_test": "",
+  "note": "Relies on three community TradingView indicators without given formulas; 3-minute scalping; implausible 2526% claim."
+ },
+ {
+  "id": "Cnx2Bz8ZXqQ",
+  "verdict": "not_strategy",
+  "family": "Parabolic SAR",
+  "style": "Day trading",
+  "market_tf": "FX 1h/50min",
+  "claim": "Example trades gained 100, 235 and 140 pips with the trail",
+  "rule": "none",
+  "own_test": "",
+  "note": "Tutorial on trailing a stop with Parabolic SAR (0.001/0.01) after a discretionary breakout entry; no entry rule."
+ },
+ {
+  "id": "9_8VMOB-gzI",
+  "verdict": "not_strategy",
+  "family": "none",
+  "style": "Trend",
+  "market_tf": "multi-market futures",
+  "claim": "none",
+  "rule": "none",
+  "own_test": "",
+  "note": "Podcast Q&A on trend following, ATR stops and Donchian trailing in general terms; no specific mechanical rule."
+ }
+]

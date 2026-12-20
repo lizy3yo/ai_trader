@@ -1,0 +1,71 @@
+# ============================================================
+# BOLD bot 1 of 6: Bitcoin momentum push (close above EMA24 + 2 ATR), H4
+# Tight 1-ATR stop, jumps back in up to 5 times while the trend holds, no profit target.
+# DEMO ONLY. Risks 2% of the WHOLE account balance per trade. Loses about 3 of 4 trades by design.
+# Plan + results: results/ROUND111_PLAN.md. Start all six with run_bold.bat.
+# ============================================================
+
+mt5:
+  login: 0
+  password: ""
+  server: ""
+  terminal_path: ""
+
+symbol: "BTCUSD"
+magic: 620111            # unique - never share a magic between configs
+
+capital:
+  allocated: 1650.0
+  hard_max: 1650.0
+  compound: account     # size off the WHOLE account balance: all bots compound together (2026-12-06)
+
+risk:
+  base_risk_pct: 2.0      # level chosen in round 111
+  max_risk_pct: 2.0
+  step_up_pct: 0.0
+  step_up_after_wins: 3
+  drop_to_base_on_loss: true
+  daily_loss_limit: 500.0      # this bot only; one full loss is about $82 on $1,650
+  close_positions_on_limit: true
+  max_open_positions: 1
+  max_spread_points: 8000
+  min_equity_stop: 100.0
+
+strategy:
+  name: "lt_bold"
+  params:
+    entry: kelt
+    n: 24                 # EMA(24) trend line, also the exit
+    k: 2.0                # strength in ATR (kelt, spike)
+    bars: 120             # 20 days of H4 bars (brk)
+    tries: 5              # jumps back in after a stop-out
+  timeframe: "H4"
+  ema_trend: 200          # unused (trend: 0)
+  atr_period: 24
+  atr_sl_mult: 1.0          # tight stop
+  atr_tp_mult: 50.0       # effectively no target: the middle-line rule exits
+  cooldown_bars: 0
+
+session:
+  trade_start: "00:00"
+  trade_end: "23:59"
+  friday_close: "23:59"
+  weekends: true          # crypto trades 7 days a week
+  poll_seconds: 10
+
+tracking:
+  db_path: "data/trades_bold_btc_kelt.db"
+  csv_path: "data/trades_bold_btc_kelt.csv"
+
+backtest:
+  data_csv: "data/btcusd_h4.csv"
+  bars: 20000
+  spread_points: 4000
+  use_bar_spread: true
+  spread_ref_price: 75930.0
+  commission_per_lot: 0.0
+  swap_long_points: -3220.34
+  swap_short_points: -2146.89
+  swap_triple_weekday: -1
+  swap_ref_price: 75930.0
+  swap_every_day: true

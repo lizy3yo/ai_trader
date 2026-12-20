@@ -1,0 +1,8 @@
+G1 Kalman regime 15m: 6820 trades (57.3/month) win 31% avg -0.093R t -5.4 | build -0.118 check -0.040 exam -0.063 | double spread -0.219 -> fail
+G2 Squeeze breakout 15m: 1686 trades (14.2/month) win 26% avg -0.210R t -6.5 | build -0.285 check -0.172 exam -0.035 | double spread -0.348 -> fail
+G3 Trend follow 1h (long): 1087 trades (9.2/month) win 22% avg +0.011R t +0.2 | build -0.059 check +0.202 exam +0.046 | double spread -0.061 | random-long baseline build -0.090 check +0.061 exam +0.107 (does NOT beat it) -> fail
+G4 Cost-gated stretch fade 5m: 1777 trades (15.2/month) win 57% avg -0.064R t -4.0 | build -0.039 check -0.050 exam -0.112 | double spread -0.109 -> fail
+G5 Flight to gold after S&P crash (long): 129 trades (2.3/month) win 50% avg +0.004R t +0.1 | build -0.009 check +0.069 exam +0.008 | double spread -0.068 | random-long baseline build -0.148 check -0.007 exam -0.007 (beats it) -> fail
+G6 Momentum into COMEX settle 13:00-13:30: 2511 trades (21.1/month) win 43% avg -0.056R t -8.5 | build -0.066 check -0.043 exam -0.039 | double spread -0.117 -> fail
+G7 London first-hour fade: 704 trades (6.0/month) win 47% avg -0.044R t -1.4 | build -0.077 check +0.076 exam -0.074 | double spread -0.093 -> fail
+G8 Evening long 18:00-03:00 Mon-Thu (long): 2037 trades (17.1/month) win 50% avg +0.018R t +1.1 | build -0.013 check +0.100 exam +0.030 | double spread -0.038 | random-long baseline build -0.064 check -0.018 exam +0.013 (beats it) -> fail

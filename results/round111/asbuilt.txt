@@ -1,0 +1,41 @@
+  bold_btc_kelt   254 trades, avg R a trade +1.08 / +1.77 / +0.36, wins 25% | research 247 trades, also taken by the bot 97%, bot trades in research 93% | live-size window same signal 446 of 446
+  bold_btc_brk    155 trades, avg R a trade +1.06 / +2.11 / -0.10, wins 25% | research 151 trades, also taken by the bot 94%, bot trades in research 90% | live-size window same signal 347 of 347
+  bold_btc_spike  201 trades, avg R a trade +0.90 / +1.94 / -0.26, wins 23% | research 205 trades, also taken by the bot 93%, bot trades in research 94% | live-size window same signal 392 of 392
+  bold_eth_kelt   247 trades, avg R a trade +0.92 / +1.04 / +1.00, wins 24% | research 252 trades, also taken by the bot 92%, bot trades in research 92% | live-size window same signal 432 of 432
+  bold_eth_brk    146 trades, avg R a trade +1.48 / +1.03 / +1.13, wins 23% | research 149 trades, also taken by the bot 92%, bot trades in research 91% | live-size window same signal 332 of 332
+  bold_eth_spike  191 trades, avg R a trade +0.93 / +0.50 / +0.24, wins 22% | research 197 trades, also taken by the bot 91%, bot trades in research 91% | live-size window same signal 378 of 378
+  $500 OLD       1% | 2017-22 $614 x2 4% down 4% bust 0% drop 3% n 30 | 2023-26 $545 x2 0% down 26% bust 0% drop 6% n 36 | 2025-> $594 (drop 13%)
+  $500 OLD       2% | 2017-22 $791 x2 33% down 8% bust 0% drop 8% n 36 | 2023-26 $608 x2 14% down 25% bust 0% drop 14% n 41 | 2025-> $835 (drop 28%)
+  $500 OLD       5% | 2017-22 $2,208 x2 76% down 8% bust 0% drop 28% n 65 | 2023-26 $1,210 x2 58% down 22% bust 0% drop 44% n 83 | 2025-> $819 (drop 68%)
+  $500 OLD      10% | 2017-22 $5,636 x2 85% down 7% bust 0% drop 50% n 75 | 2023-26 $1,373 x2 56% down 30% bust 13% drop 72% n 87 | 2025-> $1,130 (drop 92%)
+  $500 BOLD      1% | 2017-22 $596 x2 24% down 37% bust 0% drop 23% n 72 | 2023-26 $832 x2 41% down 23% bust 0% drop 27% n 109 | 2025-> $719 (drop 59%)
+  $500 BOLD      2% | 2017-22 $705 x2 42% down 38% bust 0% drop 46% n 92 | 2023-26 $1,090 x2 53% down 27% bust 0% drop 54% n 139 | 2025-> $677 (drop 82%)
+  $500 BOLD      5% | 2017-22 $614 x2 43% down 47% bust 30% drop 80% n 95 | 2023-26 $410 x2 37% down 53% bust 40% drop 82% n 120 | 2025-> $98 (drop 96%)
+  $500 BOLD     10% | 2017-22 $98 x2 23% down 72% bust 70% drop 85% n 62 | 2023-26 $95 x2 10% down 87% bust 85% drop 88% n 65 | 2025-> $63 (drop 87%)
+  $500 OLD+BOLD  1% | 2017-22 $713 x2 33% down 27% bust 0% drop 23% n 107 | 2023-26 $850 x2 43% down 25% bust 0% drop 31% n 147 | 2025-> $786 (drop 66%)
+  $500 OLD+BOLD  2% | 2017-22 $1,178 x2 54% down 28% bust 0% drop 45% n 139 | 2023-26 $1,019 x2 50% down 30% bust 1% drop 60% n 191 | 2025-> $697 (drop 88%)
+  $500 OLD+BOLD  5% | 2017-22 $1,445 x2 55% down 36% bust 23% drop 80% n 152 | 2023-26 $117 x2 30% down 64% bust 53% drop 85% n 158 | 2025-> $99 (drop 80%)
+  $500 OLD+BOLD 10% | 2017-22 $181 x2 30% down 63% bust 72% drop 87% n 96 | 2023-26 $90 x2 6% down 93% bust 94% drop 87% n 72 | 2025-> $90 (drop 82%)
+  $500 best by the rule: OLD at 5% ($1,210)
+  $1,650 OLD       1% | 2017-22 $2,263 x2 19% down 4% bust 0% drop 5% n 46 | 2023-26 $2,093 x2 5% down 19% bust 0% drop 10% n 62 | 2025-> $2,217 (drop 18%)
+  $1,650 OLD       2% | 2017-22 $3,660 x2 57% down 4% bust 0% drop 12% n 71 | 2023-26 $2,692 x2 34% down 12% bust 0% drop 20% n 94 | 2025-> $3,019 (drop 37%)
+  $1,650 OLD       5% | 2017-22 $8,475 x2 80% down 4% bust 0% drop 28% n 77 | 2023-26 $4,326 x2 60% down 18% bust 0% drop 45% n 97 | 2025-> $3,749 (drop 70%)
+  $1,650 OLD      10% | 2017-22 $19,477 x2 84% down 7% bust 0% drop 51% n 77 | 2023-26 $5,030 x2 58% down 28% bust 14% drop 73% n 96 | 2025-> $1,992 (drop 93%)
+  $1,650 BOLD      1% | 2017-22 $2,539 x2 39% down 26% bust 0% drop 27% n 112 | 2023-26 $2,910 x2 43% down 21% bust 0% drop 32% n 152 | 2025-> $2,348 (drop 58%)
+  $1,650 BOLD      2% | 2017-22 $2,890 x2 47% down 32% bust 1% drop 48% n 116 | 2023-26 $3,523 x2 52% down 28% bust 3% drop 56% n 152 | 2025-> $1,857 (drop 85%)
+  $1,650 BOLD      5% | 2017-22 $2,416 x2 46% down 44% bust 35% drop 83% n 112 | 2023-26 $1,781 x2 39% down 49% bust 43% drop 89% n 143 | 2025-> $99 (drop 98%)
+  $1,650 BOLD     10% | 2017-22 $287 x2 30% down 66% bust 72% drop 95% n 86 | 2023-26 $97 x2 13% down 83% bust 87% drop 96% n 94 | 2025-> $86 (drop 95%)
+  $1,650 OLD+BOLD  1% | 2017-22 $3,398 x2 51% down 15% bust 0% drop 25% n 164 | 2023-26 $3,152 x2 48% down 23% bust 0% drop 38% n 219 | 2025-> $2,714 (drop 67%)
+  $1,650 OLD+BOLD  2% | 2017-22 $5,045 x2 62% down 18% bust 0% drop 46% n 184 | 2023-26 $3,848 x2 53% down 29% bust 7% drop 63% n 237 | 2025-> $1,806 (drop 91%)
+  $1,650 OLD+BOLD  5% | 2017-22 $6,376 x2 60% down 30% bust 26% drop 81% n 186 | 2023-26 $979 x2 34% down 56% bust 56% drop 94% n 211 | 2025-> $94 (drop 98%)
+  $1,650 OLD+BOLD 10% | 2017-22 $836 x2 37% down 58% bust 75% drop 95% n 145 | 2023-26 $93 x2 6% down 92% bust 94% drop 97% n 113 | 2025-> $59 (drop 96%)
+  $1,650 best by the rule: OLD at 5% ($4,326)
+  month OLD      1% | up 52% middle $+1 best $+670 worst $-110 usual $-44 to $+130 +50% 0 of 46 dry 6 | 2025-26 up 41% middle $-29
+  month OLD      2% | up 52% middle $+0 best $+1,274 worst $-215 usual $-88 to $+253 +50% 2 of 46 dry 6 | 2025-26 up 41% middle $-57
+  month OLD      5% | up 48% middle $-9 best $+3,120 worst $-499 usual $-220 to $+616 +50% 10 of 46 dry 9 | 2025-26 up 32% middle $-142
+  month BOLD     1% | up 37% middle $-69 best $+3,243 worst $-273 usual $-125 to $+325 +50% 6 of 46 dry 9 | 2025-26 up 27% middle $-73
+  month BOLD     2% | up 37% middle $-137 best $+5,946 worst $-508 usual $-244 to $+626 +50% 9 of 46 dry 9 | 2025-26 up 27% middle $-145
+  month BOLD     5% | up 35% middle $-344 best $+11,361 worst $-1027 usual $-568 to $+1395 +50% 13 of 46 dry 9 | 2025-26 up 23% middle $-355
+  month OLD+BOLD 1% | up 39% middle $-85 best $+3,695 worst $-330 usual $-176 to $+502 +50% 7 of 46 dry 9 | 2025-26 up 27% middle $-105
+  month OLD+BOLD 2% | up 39% middle $-170 best $+6,422 worst $-601 usual $-343 to $+986 +50% 13 of 46 dry 9 | 2025-26 up 27% middle $-207
+  month OLD+BOLD 5% | up 37% middle $-426 best $+10,261 worst $-1148 usual $-786 to $+2009 +50% 13 of 46 dry 9 | 2025-26 up 23% middle $-499

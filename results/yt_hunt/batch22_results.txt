@@ -1,0 +1,10 @@
+HUNT BATCH 22 - results (plan: results/yt_hunt/batch22_PLAN.md)
+
+== 1 Gold Concord: gold in 4 of 5 other currencies breaks its N-day high/low together -> trade gold, 3 ATR stop, chandelier trail
+   GOLD H1, 5-day breakout in 4 of 5 currencies: 861 trades, win 35%, avg +0.027R, t +0.8, markets + 1/1, halves -0.006/+0.059, coin -0.015 | best session NY pm 12-17 (+0.127) -> fail
+   GOLD H1, 5-day breakout in dollars only (control): 1417 trades, win 39%, avg +0.081R, t +2.9, markets + 1/1, halves +0.081/+0.082, coin -0.017 | best session NY pm 12-17 (+0.194) -> fail
+   GOLD H1, 10-day breakout in 4 of 5 currencies: 566 trades, win 35%, avg +0.061R, t +1.3, markets + 1/1, halves +0.038/+0.084, coin -0.007 | best session NY pm 12-17 (+0.193) -> fail
+   GOLD H1, 10-day breakout in dollars only (control): 998 trades, win 40%, avg +0.117R, t +3.2, markets + 1/1, halves +0.125/+0.110, coin -0.004 | best session Rollover 17-19 (+0.191) -> PASS
+
+== 2 15-minute opening candle fade: limit at the candle's far end, 38.2% target, stop 2x the target (Strix Systems)
+   US100 + US500 M15 2022-26: 747 trades, win 61%, avg -0.079R, t -3.0, markets + 0/2, halves -0.074/-0.084, coin -0.011 | best session Overlap 08-12 (-0.079) -> fail

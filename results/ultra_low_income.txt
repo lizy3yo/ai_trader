@@ -1,0 +1,17 @@
+INCOME SYSTEM (V1, 2% each) at Standard vs Ultra Low spreads, 2017-2026, fixed-size dollars
+
+average gain per trade from the Ultra Low spread (R):
+   Gold trend           +0.008R over 233 trades
+   S&P 500 dip-buyer    +0.002R over 292 trades
+   Japan 225 pullback   +0.003R over 43 trades
+   ETH Keltner          +0.007R over 202 trades
+   BTC Keltner          +0.006R over 217 trades
+   US100 breakout       +0.018R over 1874 trades
+   US500 breakout       +0.011R over 1867 trades
+
+   $500 Standard : avg $41/month, median $45, worst $-152, best $252, months up 66%, worst drop -29% | 2023-26 avg $38/month
+   $500 Ultra Low: avg $46/month, median $48, worst $-150, best $254, months up 67%, worst drop -26% | 2023-26 avg $40/month
+   $1,000 Standard : avg $102/month, median $103, worst $-312, best $684, months up 68%, worst drop -29% | 2023-26 avg $96/month
+   $1,000 Ultra Low: avg $112/month, median $109, worst $-307, best $691, months up 69%, worst drop -26% | 2023-26 avg $101/month
+   $2,000 Standard : avg $230/month, median $227, worst $-624, best $1,329, months up 71%, worst drop -30% | 2023-26 avg $229/month
+   $2,000 Ultra Low: avg $249/month, median $242, worst $-614, best $1,342, months up 71%, worst drop -27% | 2023-26 avg $241/month

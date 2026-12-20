@@ -1,0 +1,13 @@
+ROUND 13 - EXAM-only test (2025-01 to 2026-11) of two implied-volatility rules picked from round 12 CHECK
+$ = R x $33. Gate: pooled avg >= +0.10R, t >= 2, both coins > 0, >= half the months up.
+
+  C1 DVOL z >= 1.5, long, hold 7d
+    EXAM pooled n   34 avg -0.018R t -0.19 win 50% yrs up 1/2 months up 62% = $ -0.58/trade $  -0.9/mo -> fail
+         BTC    n   18 avg -0.008R t -0.06 win 56% yrs up 1/2 months up 50% = $ -0.27/trade $  -0.2/mo
+         ETH    n   16 avg -0.028R t -0.23 win 44% yrs up 0/2 months up 50% = $ -0.93/trade $  -0.6/mo
+  C2 VRP rank >= 0.90, long, hold 7d
+    EXAM pooled n   54 avg +0.090R t +0.53 win 43% yrs up 1/2 months up 44% = $ +2.97/trade $  +7.0/mo -> fail
+         BTC    n   27 avg +0.228R t +0.95 win 48% yrs up 2/2 months up 53% = $ +7.52/trade $  +8.8/mo
+         ETH    n   27 avg -0.048R t -0.20 win 37% yrs up 1/2 months up 23% = $ -1.59/trade $  -1.9/mo
+
+PASSES: 0 -> none

@@ -42,14 +42,21 @@ class RiskManager:
 
     # ---------------- equity / compounding ----------------
 
-    def bot_equity(self, cumulative_bot_pnl: float, account_equity: float | None = None) -> float:
+    def bot_equity(self, cumulative_bot_pnl: float, account_equity: float | None = None,
+                   account_balance: float | None = None) -> float:
         """Capital the bot is allowed to treat as its own.
 
-        hard_max caps the allocated BASE only; the full cumulative P&L (losses
-        included) always flows through, so losses shrink equity monotonically
-        and profits compound on top of the capped base.
+        compound "bot" (default): hard_max caps the allocated BASE only; the full
+        cumulative P&L (losses included) always flows through, so losses shrink
+        equity monotonically and profits compound on top of the capped base.
+        compound "account": the whole account balance (every bot's closed P&L),
+        so all bots grow and shrink together. Without a live balance (the
+        single-bot backtest) it falls back to the "bot" rule.
         """
-        eq = min(self.capital.allocated, self.capital.hard_max) + cumulative_bot_pnl
+        if self.capital.compound == "account" and account_balance is not None:
+            eq = account_balance
+        else:
+            eq = min(self.capital.allocated, self.capital.hard_max) + cumulative_bot_pnl
         if account_equity is not None:
             eq = min(eq, account_equity)   # can't manage money that isn't there
         return max(eq, 0.0)

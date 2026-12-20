@@ -1,0 +1,10 @@
+Swing-trail exit (hers): $ a trade today's cost | estimated with NO spread, B / C / E; median stop size in ATR
+  CRYPTO 15m  B $ -5.70 | $ -0.83  C $ -6.24 | $ +0.32  E $ -9.88 | $ -4.15   stop 0.79 ATR
+  CRYPTO 1h   B $ +1.49 | $ +7.10  C $ -4.61 | $ +0.53  E $ -3.60 | $ +3.35   stop 0.73 ATR
+  CRYPTO 5m   B $ -6.41 | $ -0.92  C $ -7.93 | $ -1.78  E $ -9.45 | $ -3.55   stop 0.87 ATR
+  FX     15m  B $ -8.57 | $ -2.44  C $ -8.60 | $ -2.57  E $ -9.28 | $ -3.56   stop 0.94 ATR
+  FX     1h   B $ -6.98 | $ -1.73  C $ -8.64 | $ -2.12  E $ -7.78 | $ -2.49   stop 0.87 ATR
+  FX     5m   B $ -8.32 | $ -2.19  C $ -7.31 | $ -1.07  E $-10.00 | $ -4.44   stop 0.99 ATR
+  GOLD   15m  B $ -4.85 | $ -0.62  C $ -4.49 | $ -0.20  E $ -1.52 | $ +0.83   stop 0.77 ATR
+  GOLD   1h   B $ -0.66 | $ +2.11  C $ -5.38 | $ -4.27  E $ +0.06 | $ +0.94   stop 0.76 ATR
+  GOLD   5m   B $ -7.36 | $ -2.00  C $ -6.10 | $ -0.98  E $ -2.79 | $ +2.56   stop 0.81 ATR

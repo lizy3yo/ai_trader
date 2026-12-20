@@ -1,0 +1,14 @@
+HUNT BATCH 16 - results (plan: results/yt_hunt/batch16_PLAN.md) - final batch
+
+== 1 Weekly swing failure pattern, stop beyond the wick, exit on the opposite SFP or 26 weeks (Trader Mayne)
+   BTC weekly, video's measure: 21 of 58 SFPs reached a 10% move before the stop (36%)
+   BTC weekly: 40 trades, win 25%, avg +0.115R, t +0.3, markets + 1/1, halves +0.184/+0.046, coin -0.048 | best session Asia 19-03 (+0.158) -> fail
+   11 markets weekly: 959 trades, win 25%, avg +0.076R, t +0.8, markets + 7/11, halves +0.239/-0.086, coin -0.056 | best session Asia 19-03 (-0.163) -> fail
+
+== 2 50% retracement limit after a strong candle (body >= 1.5 ATR) (Twisted Trading)
+   USDJPY H4 stop at the candle end, 1R: 414 trades, win 42%, avg -0.188R, t -3.8, markets + 0/1, halves -0.202/-0.174, coin -0.105 | best session Rollover 17-19 (+0.158) -> fail
+   11 markets H4 stop at the candle end, 1R: 3731 trades, win 43%, avg -0.156R, t -9.5, markets + 0/11, halves -0.161/-0.151, coin -0.141 | best session NY pm 12-17 (-0.095) -> fail
+   USDJPY H4 stop at the candle end, 1.2R: 515 trades, win 40%, avg -0.145R, t -3.0, markets + 0/1, halves -0.134/-0.155, coin -0.108 | best session Rollover 17-19 (+0.148) -> fail
+   11 markets H4 stop at the candle end, 1.2R: 4646 trades, win 40%, avg -0.134R, t -8.4, markets + 0/11, halves -0.131/-0.137, coin -0.124 | best session Rollover 17-19 (-0.026) -> fail
+   USDJPY H4 stop at 0.75, 2R: 419 trades, win 26%, avg -0.244R, t -3.8, markets + 0/1, halves -0.235/-0.253, coin -0.143 | best session Rollover 17-19 (-0.008) -> fail
+   11 markets H4 stop at 0.75, 2R: 3775 trades, win 26%, avg -0.228R, t -10.5, markets + 0/11, halves -0.203/-0.252, coin -0.182 | best session NY pm 12-17 (-0.197) -> fail

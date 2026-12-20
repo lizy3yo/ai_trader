@@ -1,0 +1,6 @@
+yVxQW16BotI close-rank dip then new 10-day closing high
+   SPY video exits +50% / -20%: 18 trades, win 61%, avg +20.34%, t +2.5, beats 18% of random entries (random avg +26.83%) -> fail
+   SPY out after 10 days: 254 trades, win 62%, avg +0.14%, t +0.8, beats 20% of random entries (random avg +0.31%) -> fail
+   SPY stop 2 ATR, target 3 ATR: 183 trades, win 47%, avg +0.11%, t +0.4, beats 19% of random entries (random avg +681.32%) -> fail
+   11 markets D1 (exit C): 1363 trades, win 42%, avg -0.004R, t -0.1, markets + 7/11, halves +0.015/-0.023, coin -0.041 -> failNote: the random baseline for exit C is distorted by a few random trades still open at the data end (closed at the last price); the verdict rests on t +0.4 and fails either way.
+Verdict: no pass in batch 32.

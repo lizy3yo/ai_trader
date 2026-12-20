@@ -1,0 +1,116 @@
+Round 31: four new ways to predict the big move + a model of WHEN (plan: results/ROUND31_PLAN.md). Today's XM costs; 1R = 1 ATR (straddle: the distance to its stop); $ = R x $33.
+
+A. Direction of the next 1-ATR move: how often each predictor is right (coin toss 50%), its most confident tenth, AUC (0.5 = chance). Round 30's model for comparison: see results/round30/results.txt
+   FX     SHAPE    CHECK (UNSEEN   ): up first 51.7%, right 49.5%, most confident tenth 47.2%, AUC 0.491, hours with p >= 0.55 / <= 0.45 58.8%
+   FX     SHAPE    EXAM  (UNSEEN   ): up first 50.1%, right 49.5%, most confident tenth 50.6%, AUC 0.494, hours with p >= 0.55 / <= 0.45 56.0%
+   FX     NEURAL   BUILD (in-sample): up first 50.1%, right 59.3%, most confident tenth 75.7%, AUC 0.634, hours with p >= 0.55 / <= 0.45 62.3%
+   FX     NEURAL   CHECK (UNSEEN   ): up first 51.7%, right 50.0%, most confident tenth 50.7%, AUC 0.500, hours with p >= 0.55 / <= 0.45 61.3%
+   FX     NEURAL   EXAM  (UNSEEN   ): up first 50.1%, right 49.9%, most confident tenth 49.7%, AUC 0.499, hours with p >= 0.55 / <= 0.45 61.5%
+   FX     WHOLE    BUILD (in-sample): up first 50.1%, right 62.9%, most confident tenth 84.8%, AUC 0.685, hours with p >= 0.55 / <= 0.45 32.8%
+   FX     WHOLE    CHECK (UNSEEN   ): up first 51.7%, right 49.2%, most confident tenth 47.3%, AUC 0.489, hours with p >= 0.55 / <= 0.45 32.7%
+   FX     WHOLE    EXAM  (UNSEEN   ): up first 50.1%, right 51.4%, most confident tenth 49.4%, AUC 0.515, hours with p >= 0.55 / <= 0.45 26.6%
+   FX     AVERAGE  BUILD (in-sample): up first 50.1%, right 65.8%, most confident tenth 87.4%, AUC 0.720, hours with p >= 0.55 / <= 0.45 35.2%
+   FX     AVERAGE  CHECK (UNSEEN   ): up first 51.7%, right 49.2%, most confident tenth 48.4%, AUC 0.486, hours with p >= 0.55 / <= 0.45 28.7%
+   FX     AVERAGE  EXAM  (UNSEEN   ): up first 50.1%, right 50.8%, most confident tenth 48.4%, AUC 0.507, hours with p >= 0.55 / <= 0.45 24.2%
+   GOLD   SHAPE    CHECK (UNSEEN   ): up first 59.7%, right 55.6%, most confident tenth 66.5%, AUC 0.523, hours with p >= 0.55 / <= 0.45 58.4%
+   GOLD   SHAPE    EXAM  (UNSEEN   ): up first 56.4%, right 54.6%, most confident tenth 58.8%, AUC 0.527, hours with p >= 0.55 / <= 0.45 59.7%
+   GOLD   NEURAL   BUILD (in-sample): up first 54.4%, right 54.7%, most confident tenth 64.8%, AUC 0.551, hours with p >= 0.55 / <= 0.45 60.1%
+   GOLD   NEURAL   CHECK (UNSEEN   ): up first 59.7%, right 55.9%, most confident tenth 58.4%, AUC 0.509, hours with p >= 0.55 / <= 0.45 58.5%
+   GOLD   NEURAL   EXAM  (UNSEEN   ): up first 56.4%, right 54.8%, most confident tenth 64.6%, AUC 0.529, hours with p >= 0.55 / <= 0.45 67.3%
+   GOLD   WHOLE    BUILD (in-sample): up first 54.4%, right 74.7%, most confident tenth 95.5%, AUC 0.829, hours with p >= 0.55 / <= 0.45 73.4%
+   GOLD   WHOLE    CHECK (UNSEEN   ): up first 59.7%, right 52.6%, most confident tenth 52.9%, AUC 0.507, hours with p >= 0.55 / <= 0.45 66.3%
+   GOLD   WHOLE    EXAM  (UNSEEN   ): up first 56.4%, right 55.4%, most confident tenth 59.1%, AUC 0.570, hours with p >= 0.55 / <= 0.45 59.5%
+   GOLD   AVERAGE  BUILD (in-sample): up first 54.4%, right 72.6%, most confident tenth 95.7%, AUC 0.827, hours with p >= 0.55 / <= 0.45 61.7%
+   GOLD   AVERAGE  CHECK (UNSEEN   ): up first 59.7%, right 55.3%, most confident tenth 63.7%, AUC 0.528, hours with p >= 0.55 / <= 0.45 48.1%
+   GOLD   AVERAGE  EXAM  (UNSEEN   ): up first 56.4%, right 58.3%, most confident tenth 73.5%, AUC 0.601, hours with p >= 0.55 / <= 0.45 43.8%
+   CRYPTO SHAPE    CHECK (UNSEEN   ): up first 54.0%, right 51.6%, most confident tenth 55.6%, AUC 0.536, hours with p >= 0.55 / <= 0.45 62.9%
+   CRYPTO SHAPE    EXAM  (UNSEEN   ): up first 49.8%, right 49.9%, most confident tenth 53.6%, AUC 0.501, hours with p >= 0.55 / <= 0.45 61.1%
+   CRYPTO NEURAL   BUILD (in-sample): up first 50.1%, right 64.5%, most confident tenth 85.5%, AUC 0.705, hours with p >= 0.55 / <= 0.45 73.1%
+   CRYPTO NEURAL   CHECK (UNSEEN   ): up first 54.0%, right 50.8%, most confident tenth 52.4%, AUC 0.517, hours with p >= 0.55 / <= 0.45 73.0%
+   CRYPTO NEURAL   EXAM  (UNSEEN   ): up first 49.8%, right 49.2%, most confident tenth 49.5%, AUC 0.490, hours with p >= 0.55 / <= 0.45 76.0%
+   CRYPTO WHOLE    BUILD (in-sample): up first 50.1%, right 71.4%, most confident tenth 93.7%, AUC 0.789, hours with p >= 0.55 / <= 0.45 69.8%
+   CRYPTO WHOLE    CHECK (UNSEEN   ): up first 54.0%, right 50.2%, most confident tenth 49.7%, AUC 0.486, hours with p >= 0.55 / <= 0.45 65.8%
+   CRYPTO WHOLE    EXAM  (UNSEEN   ): up first 49.8%, right 49.4%, most confident tenth 55.0%, AUC 0.499, hours with p >= 0.55 / <= 0.45 53.5%
+   CRYPTO AVERAGE  BUILD (in-sample): up first 50.1%, right 75.0%, most confident tenth 96.8%, AUC 0.834, hours with p >= 0.55 / <= 0.45 63.1%
+   CRYPTO AVERAGE  CHECK (UNSEEN   ): up first 54.0%, right 51.4%, most confident tenth 57.6%, AUC 0.517, hours with p >= 0.55 / <= 0.45 47.1%
+   CRYPTO AVERAGE  EXAM  (UNSEEN   ): up first 49.8%, right 49.1%, most confident tenth 51.7%, AUC 0.489, hours with p >= 0.55 / <= 0.45 44.3%
+
+B. WHEN: a 1-ATR move (either way) within 8 hours - all hours vs the model's top-tenth hours
+   FX     BUILD (in-sample): all hours 4.3%, top hours 19.5% (x4.58, 10% of hours), AUC 0.825
+   FX     CHECK (UNSEEN   ): all hours 4.6%, top hours 22.8% (x4.96, 9% of hours), AUC 0.823
+   FX     EXAM  (UNSEEN   ): all hours 4.4%, top hours 18.1% (x4.14, 10% of hours), AUC 0.774
+   GOLD   BUILD (in-sample): all hours 5.4%, top hours 31.5% (x5.78, 10% of hours), AUC 0.892
+   GOLD   CHECK (UNSEEN   ): all hours 5.4%, top hours 22.1% (x4.12, 10% of hours), AUC 0.825
+   GOLD   EXAM  (UNSEEN   ): all hours 5.1%, top hours 19.0% (x3.74, 11% of hours), AUC 0.796
+   CRYPTO BUILD (in-sample): all hours 6.3%, top hours 31.7% (x5.06, 10% of hours), AUC 0.851
+   CRYPTO CHECK (UNSEEN   ): all hours 7.2%, top hours 20.5% (x2.85, 13% of hours), AUC 0.726
+   CRYPTO EXAM  (UNSEEN   ): all hours 6.4%, top hours 18.9% (x2.97, 10% of hours), AUC 0.742
+   FX     the same straddle at EVERY hour (no model): BUILD -0.057R (71104 hours), CHECK -0.072R (22121 hours), EXAM -0.071R (22122 hours)
+   GOLD   the same straddle at EVERY hour (no model): BUILD -0.011R (9318 hours), CHECK -0.001R (3020 hours), EXAM +0.071R (3107 hours)
+   CRYPTO the same straddle at EVERY hour (no model): BUILD -0.004R (18579 hours), CHECK -0.050R (9564 hours), EXAM -0.019R (9155 hours)
+
+C. The 39 trading systems (2023-24 and 2025-26 unseen)
+   group  predictor/rule      | 2023-24: trades  win%   avg R  $/mo    t  mkts+ random avg(beat) x1.5 | 2025-26: trades  avg R  $/mo  random(beat) x1.5 | gate
+   FX     SHAPE/BET           |   1414   48%  -0.064  -125 -2.21  1/7 -0.052(33%)  -0.080 |   1296  -0.054  -101 -0.039(25%)  -0.054 | fail
+   FX     SHAPE/ALWAYS-IN     |   6373   47%  -0.030  -265 -4.43  0/7 -0.042(98%)  -0.049 |   6615  -0.049  -469 -0.041(8%)  -0.071 | fail
+   FX     SHAPE/CONFIDENT     |   4952   47%  -0.031  -213 -4.04  0/7 -0.045(98%)  -0.050 |   5108  -0.046  -337 -0.043(28%)  -0.066 | fail
+   FX     NEURAL/BET          |   1432   50%  -0.017   -33 -0.66  2/7 -0.059(96%)  -0.035 |   1374  -0.081  -159 -0.054(15%)  -0.109 | fail
+   FX     NEURAL/ALWAYS-IN    |  32514   38%  -0.039 -1759 -19.61  0/7 -0.038(20%)  -0.059 |  28478  -0.039 -1575 -0.042(100%)  -0.060 | fail
+   FX     NEURAL/CONFIDENT    |  29165   37%  -0.039 -1574 -19.64  0/7 -0.039(39%)  -0.059 |  25865  -0.038 -1408 -0.042(100%)  -0.059 | fail
+   FX     WHOLE/BET           |   1149   46%  -0.089  -141 -3.23  2/7 -0.068(20%)  -0.106 |    955  -0.065   -89 -0.064(47%)  -0.095 | fail
+   FX     WHOLE/ALWAYS-IN     |   2305   41%  -0.032  -100 -1.72  2/7 -0.061(98%)  -0.053 |   2073  -0.056  -165 -0.056(52%)  -0.085 | fail
+   FX     WHOLE/CONFIDENT     |   1652   42%  -0.039   -89 -2.07  1/7 -0.059(86%)  -0.060 |   1262  -0.043   -78 -0.056(78%)  -0.068 | fail
+   FX     AVERAGE/BET         |   1340   46%  -0.095  -175 -3.90  2/7 -0.045(2%)  -0.113 |   1247  -0.055   -98 -0.062(57%)  -0.092 | fail
+   FX     AVERAGE/ALWAYS-IN   |   9402   41%  -0.042  -547 -8.39  0/7 -0.044(63%)  -0.062 |   8974  -0.037  -477 -0.043(93%)  -0.059 | fail
+   FX     AVERAGE/CONFIDENT   |   5857   41%  -0.036  -290 -7.16  1/7 -0.045(97%)  -0.056 |   5552  -0.039  -313 -0.042(74%)  -0.061 | fail
+   FX     TIMING/STRADDLE     |   1355   41%  -0.064  -118 -1.59  1/7 -0.083(77%)  -0.089 |   1340  -0.106  -205 -0.076(16%)  -0.133 | fail
+   GOLD   SHAPE/BET           |    197   53%  +0.033    +9  0.38  1/1 +0.053(42%)  +0.018 |    207  +0.025    +7 +0.091(16%)  +0.015 | fail
+   GOLD   SHAPE/ALWAYS-IN     |    716   47%  -0.024   -24 -1.02  0/1 +0.014(4%)  -0.029 |    734  +0.017   +18 +0.005(77%)  +0.013 | fail
+   GOLD   SHAPE/CONFIDENT     |    517   49%  -0.017   -12 -0.52  0/1 +0.020(8%)  -0.021 |    531  +0.021   +16 +0.005(74%)  +0.018 | fail
+   GOLD   NEURAL/BET          |    216   61%  +0.187   +55  2.99  1/1 +0.076(96%)  +0.158 |    229  +0.076   +25 +0.031(80%)  +0.075 | PASS
+   GOLD   NEURAL/ALWAYS-IN    |   2544   47%  +0.001    +5  0.25  1/1 +0.001(56%)  -0.003 |   1406  +0.008   +16 +0.001(78%)  +0.005 | fail
+   GOLD   NEURAL/CONFIDENT    |   2335   48%  -0.001    -2 -0.13  0/1 +0.003(27%)  -0.005 |   1356  +0.003    +5 +0.004(44%)  -0.001 | fail
+   GOLD   WHOLE/BET           |    205   51%  -0.012    -3 -0.12  0/1 -0.038(67%)  -0.041 |    221  +0.054   +17 +0.015(74%)  +0.054 | fail
+   GOLD   WHOLE/ALWAYS-IN     |    771   47%  +0.005    +5  0.21  1/1 -0.011(82%)  -0.001 |    531  +0.025   +19 +0.005(79%)  +0.022 | fail
+   GOLD   WHOLE/CONFIDENT     |    623   48%  +0.004    +3  0.14  1/1 -0.003(64%)  -0.001 |    461  +0.014    +9 +0.015(46%)  +0.011 | fail
+   GOLD   AVERAGE/BET         |    191   54%  +0.056   +15  0.64  1/1 +0.036(62%)  +0.033 |    204  +0.103   +30 +0.057(78%)  +0.112 | fail
+   GOLD   AVERAGE/ALWAYS-IN   |    635   47%  +0.012   +11  0.44  1/1 +0.002(69%)  +0.008 |    459  +0.044   +29 +0.023(72%)  +0.040 | fail
+   GOLD   AVERAGE/CONFIDENT   |    458   44%  +0.009    +6  0.24  1/1 +0.022(36%)  +0.003 |    329  +0.063   +30 +0.020(88%)  +0.060 | fail
+   GOLD   TIMING/STRADDLE     |    196   44%  -0.005    -1 -0.06  0/1 +0.027(34%)  -0.016 |    194  +0.072   +20 +0.005(80%)  +0.062 | fail
+   CRYPTO SHAPE/BET           |    642   52%  +0.010    +9  0.22  1/2 -0.023(80%)  -0.031 |    589  -0.083   -70 -0.052(22%)  -0.088 | fail
+   CRYPTO SHAPE/ALWAYS-IN     |   2271   41%  -0.008   -24 -0.51  1/2 -0.038(100%)  -0.027 |   2442  -0.036  -128 -0.040(65%)  -0.053 | fail
+   CRYPTO SHAPE/CONFIDENT     |   1797   43%  +0.006   +15  0.39  1/2 -0.036(100%)  -0.014 |   1913  -0.032   -88 -0.038(70%)  -0.050 | fail
+   CRYPTO NEURAL/BET          |    675   45%  -0.114  -106 -2.92  0/2 -0.057(5%)  -0.124 |    575  -0.089   -74 -0.065(26%)  -0.138 | fail
+   CRYPTO NEURAL/ALWAYS-IN    |  11549   36%  -0.037  -580 -9.66  0/2 -0.040(95%)  -0.057 |  11995  -0.036  -618 -0.036(43%)  -0.054 | fail
+   CRYPTO NEURAL/CONFIDENT    |  10838   36%  -0.035  -523 -10.58  0/2 -0.040(100%)  -0.055 |  11448  -0.035  -579 -0.035(50%)  -0.053 | fail
+   CRYPTO WHOLE/BET           |    618   48%  -0.057   -49 -1.01  0/2 +0.013(4%)  -0.058 |    535  +0.017   +13 -0.051(94%)  -0.008 | fail
+   CRYPTO WHOLE/ALWAYS-IN     |   1038   38%  -0.017   -24 -0.42  0/2 -0.030(73%)  -0.035 |   1078  -0.035   -55 -0.025(34%)  -0.055 | fail
+   CRYPTO WHOLE/CONFIDENT     |    845   41%  +0.014   +16  0.25  2/2 -0.013(84%)  -0.004 |    838  -0.013   -15 -0.031(76%)  -0.032 | fail
+   CRYPTO AVERAGE/BET         |    618   53%  +0.042   +36  0.83  1/2 +0.030(61%)  -0.002 |    564  -0.047   -38 -0.047(52%)  -0.048 | fail
+   CRYPTO AVERAGE/ALWAYS-IN   |   3266   37%  -0.015   -67 -1.24  0/2 -0.035(99%)  -0.034 |   4620  -0.037  -246 -0.034(32%)  -0.055 | fail
+   CRYPTO AVERAGE/CONFIDENT   |   2487   39%  -0.007   -23 -0.46  1/2 -0.034(100%)  -0.026 |   3528  -0.032  -160 -0.034(64%)  -0.049 | fail
+   CRYPTO TIMING/STRADDLE     |    603   42%  -0.013   -11 -0.23  1/2 -0.059(86%)  -0.035 |    547  -0.009    -7 -0.029(70%)  -0.049 | fail
+
+D. Detail, best 10 by 2023-24 average
+   GOLD   NEURAL/BET CHECK: 216 trades, win 61%, avg +0.187R, $+55/month, t 2.99, longest losing streak 5, worst drop $-251; old spreads avg +0.166
+   GOLD   NEURAL/BET EXAM: 229 trades, win 55%, avg +0.076R, $+25/month, t 1.08, longest losing streak 5, worst drop $-701; old spreads avg +0.076
+   GOLD   AVERAGE/BET CHECK: 191 trades, win 54%, avg +0.056R, $+15/month, t 0.64, longest losing streak 7, worst drop $-691; old spreads avg +0.045
+   GOLD   AVERAGE/BET EXAM: 204 trades, win 56%, avg +0.103R, $+30/month, t 1.62, longest losing streak 5, worst drop $-311; old spreads avg +0.103
+   CRYPTO AVERAGE/BET CHECK: 618 trades, win 53%, avg +0.042R, $+36/month, t 0.83, longest losing streak 8, worst drop $-709; old spreads avg +0.027
+   CRYPTO AVERAGE/BET EXAM: 564 trades, win 49%, avg -0.047R, $-38/month, t -0.94, longest losing streak 10, worst drop $-1,615; old spreads avg -0.048
+   GOLD   SHAPE/BET CHECK: 197 trades, win 53%, avg +0.033R, $+9/month, t 0.38, longest losing streak 8, worst drop $-629; old spreads avg +0.033
+   GOLD   SHAPE/BET EXAM: 207 trades, win 53%, avg +0.025R, $+7/month, t 0.26, longest losing streak 7, worst drop $-687; old spreads avg +0.025
+   CRYPTO WHOLE/CONFIDENT CHECK: 845 trades, win 41%, avg +0.014R, $+16/month, t 0.25, longest losing streak 13, worst drop $-1,577; old spreads avg +0.004
+   CRYPTO WHOLE/CONFIDENT EXAM: 838 trades, win 37%, avg -0.013R, $-15/month, t -0.40, longest losing streak 15, worst drop $-1,123; old spreads avg -0.013
+   GOLD   AVERAGE/ALWAYS-IN CHECK: 635 trades, win 47%, avg +0.012R, $+11/month, t 0.44, longest losing streak 13, worst drop $-631; old spreads avg +0.010
+   GOLD   AVERAGE/ALWAYS-IN EXAM: 459 trades, win 45%, avg +0.044R, $+29/month, t 1.34, longest losing streak 9, worst drop $-479; old spreads avg +0.044
+   CRYPTO SHAPE/BET CHECK: 642 trades, win 52%, avg +0.010R, $+9/month, t 0.22, longest losing streak 7, worst drop $-963; old spreads avg +0.016
+   CRYPTO SHAPE/BET EXAM: 589 trades, win 47%, avg -0.083R, $-70/month, t -1.57, longest losing streak 12, worst drop $-1,877; old spreads avg -0.084
+   GOLD   AVERAGE/CONFIDENT CHECK: 458 trades, win 44%, avg +0.009R, $+6/month, t 0.24, longest losing streak 11, worst drop $-527; old spreads avg +0.005
+   GOLD   AVERAGE/CONFIDENT EXAM: 329 trades, win 50%, avg +0.063R, $+30/month, t 1.36, longest losing streak 8, worst drop $-521; old spreads avg +0.063
+   CRYPTO SHAPE/CONFIDENT CHECK: 1797 trades, win 43%, avg +0.006R, $+15/month, t 0.39, longest losing streak 22, worst drop $-742; old spreads avg -0.004
+   CRYPTO SHAPE/CONFIDENT EXAM: 1913 trades, win 42%, avg -0.032R, $-88/month, t -1.66, longest losing streak 13, worst drop $-2,662; old spreads avg -0.032
+   GOLD   WHOLE/ALWAYS-IN CHECK: 771 trades, win 47%, avg +0.005R, $+5/month, t 0.21, longest losing streak 14, worst drop $-433; old spreads avg +0.001
+   GOLD   WHOLE/ALWAYS-IN EXAM: 531 trades, win 51%, avg +0.025R, $+19/month, t 1.20, longest losing streak 7, worst drop $-358; old spreads avg +0.025
+
+Summary: 1 pass 2023-24, 1 pass both unseen periods (of 39).

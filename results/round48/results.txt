@@ -1,0 +1,28 @@
+Round 48: scale-out versions of the crypto 1:30 breakout (plan: results/ROUND48_PLAN.md). Today's XM costs; $ = R x $33 for the whole position.
+
+   30R (original)  : reference (round 28 pass); random copies +1.464R (beat 96%); x1.5 +2.002 / +0.796; old spreads 2017-22 +1.424
+        BUILD: 326 trades, win 16%, avg +2.158R, $+322/month, t 4.21, longest losing streak 21, worst drop $-1,122 -> for a ~$400 drop risk $12 a trade = $+115/month
+        CHECK: 168 trades, win 8%, avg +0.735R, $+170/month, t 1.01, longest losing streak 46, worst drop $-1,882 -> for a ~$400 drop risk $7 a trade = $+36/month
+        EXAM: 139 trades, win 12%, avg +1.076R, $+215/month, t 1.69, longest losing streak 21, worst drop $-1,150 -> for a ~$400 drop risk $11 a trade = $+75/month
+   3R + 30R        : pass 1; random copies +0.799R (beat 96%); x1.5 +1.134 / +0.414; old spreads 2017-22 +0.761
+        BUILD: 326 trades, win 32%, avg +1.223R, $+183/month, t 4.25, longest losing streak 13, worst drop $-846 -> for a ~$400 drop risk $16 a trade = $+86/month
+        CHECK: 168 trades, win 26%, avg +0.376R, $+87/month, t 0.93, longest losing streak 12, worst drop $-1,311 -> for a ~$400 drop risk $10 a trade = $+27/month
+        EXAM: 139 trades, win 27%, avg +0.577R, $+115/month, t 1.64, longest losing streak 10, worst drop $-621 -> for a ~$400 drop risk $21 a trade = $+74/month
+   5R + 30R        : pass 1; random copies +0.862R (beat 98%); x1.5 +1.266 / +0.481; old spreads 2017-22 +0.922
+        BUILD: 326 trades, win 25%, avg +1.359R, $+203/month, t 4.34, longest losing streak 17, worst drop $-881 -> for a ~$400 drop risk $15 a trade = $+92/month
+        CHECK: 168 trades, win 18%, avg +0.384R, $+89/month, t 0.86, longest losing streak 23, worst drop $-1,265 -> for a ~$400 drop risk $10 a trade = $+28/month
+        EXAM: 139 trades, win 19%, avg +0.587R, $+117/month, t 1.51, longest losing streak 15, worst drop $-629 -> for a ~$400 drop risk $21 a trade = $+74/month
+   10R + 30R       : pass 1; random copies +0.994R (beat 98%); x1.5 +1.474 / +0.492; old spreads 2017-22 +1.082
+        BUILD: 326 trades, win 19%, avg +1.618R, $+242/month, t 4.40, longest losing streak 21, worst drop $-746 -> for a ~$400 drop risk $18 a trade = $+130/month
+        CHECK: 168 trades, win 11%, avg +0.459R, $+106/month, t 0.87, longest losing streak 34, worst drop $-1,531 -> for a ~$400 drop risk $9 a trade = $+28/month
+        EXAM: 139 trades, win 14%, avg +0.763R, $+152/month, t 1.66, longest losing streak 21, worst drop $-871 -> for a ~$400 drop risk $15 a trade = $+70/month
+   5R + runner     : fail; random copies +0.488R (beat 90%); x1.5 +0.717 / +0.403; old spreads 2017-22 +0.547
+        BUILD: 326 trades, win 25%, avg +0.716R, $+107/month, t 3.63, longest losing streak 17, worst drop $-661 -> for a ~$400 drop risk $20 a trade = $+65/month
+        CHECK: 168 trades, win 18%, avg +0.210R, $+49/month, t 0.75, longest losing streak 23, worst drop $-849 -> for a ~$400 drop risk $16 a trade = $+23/month
+        EXAM: 139 trades, win 19%, avg +0.339R, $+68/month, t 1.20, longest losing streak 15, worst drop $-647 -> for a ~$400 drop risk $20 a trade = $+42/month
+   10R + runner    : fail; random copies +0.691R (beat 89%); x1.5 +0.925 / +0.414; old spreads 2017-22 +0.708
+        BUILD: 326 trades, win 23%, avg +0.974R, $+146/month, t 4.09, longest losing streak 17, worst drop $-626 -> for a ~$400 drop risk $21 a trade = $+93/month
+        CHECK: 168 trades, win 17%, avg +0.285R, $+66/month, t 0.79, longest losing streak 23, worst drop $-1,048 -> for a ~$400 drop risk $13 a trade = $+25/month
+        EXAM: 139 trades, win 17%, avg +0.516R, $+103/month, t 1.47, longest losing streak 16, worst drop $-660 -> for a ~$400 drop risk $20 a trade = $+62/month
+
+Summary: 0 of 5 pass.

@@ -143,7 +143,7 @@ def sync_closed_positions(cfg: Config, tracker: TradeTracker, risk: RiskManager,
             last = max(out_deals, key=lambda d: d.time)
             exit_reason = _exit_reason_from_deal(last, pnl)
             cum = mc.cumulative_bot_pnl(cfg.symbol, cfg.magic)
-            equity_after = risk.bot_equity(cum, mc.account_equity())
+            equity_after = risk.bot_equity(cum, mc.account_equity(), mc.account_balance())
             close_dt = _server_naive(last.time)
             tracker.close_trade(
                 row["id"],
@@ -247,6 +247,7 @@ def manage_exits(cfg, tracker, risk, tf_min, need, state, strat, now) -> None:
     if not positions:
         return
     hook = getattr(strat, "exit_signal", None)
+    trail = getattr(strat, "trail_stop", None)
     bars = None
     for p in positions:
         opened = _server_naive(p.time)
@@ -263,6 +264,23 @@ def manage_exits(cfg, tracker, risk, tf_min, need, state, strat, now) -> None:
                 if held >= 1 and hook(strat.add_indicators(bars, cfg.strategy),
                                       cfg.strategy, direction, held):
                     why = "signal"
+        if why is None and trail is not None:
+            # optional strategy hook: move the stop once per new closed bar (backtest: from the next bar)
+            if bars is None:
+                bars = mc.closed_bars(cfg.symbol, cfg.strategy.timeframe, need)
+            newest = bars.index[-1]
+            if state.get("trail_bar") != newest and newest >= _bar_floor(opened, tf_min):
+                state["trail_bar"] = newest
+                direction = LONG if p.type == mc.mt5.POSITION_TYPE_BUY else -1
+                new_sl = trail(strat.add_indicators(bars, cfg.strategy), cfg.strategy, direction, float(p.sl))
+                if new_sl is not None:
+                    tick = mc.current_tick(cfg.symbol)
+                    if (tick.bid <= new_sl) if direction == LONG else (tick.ask >= new_sl):
+                        why = "trail"          # price already through the new stop: out now
+                    else:
+                        res = mc.modify_sl(p, new_sl)
+                        print(f"[trail] ticket {p.ticket} stop {p.sl:.2f} -> {new_sl:.2f}: "
+                              f"retcode {res.retcode} {res.comment}")
         if why:
             res = mc.close_position(p)
             print(f"[exit] {why}: closed ticket {p.ticket} retcode {res.retcode} {res.comment}")
@@ -306,7 +324,14 @@ def _live_tick(cfg, econ, tracker, risk, tf_min, need, state, strat) -> None:
     bars = mc.closed_bars(cfg.symbol, cfg.strategy.timeframe, need)
     newest = bars.index[-1]
     if state["last_bar"] is None:
-        # startup: don't act on a bar that closed before the bot was running
+        # startup: don't act on a bar that closed before the bot was running.
+        # MT5 can first return cached history that is days old (seen 2026-11-26 on crypto H4);
+        # wait until the newest closed bar is recent, or the next poll would treat the
+        # refreshed (already-closed) bar as "new" and trade on it.
+        tf_min = {"M1": 1, "M5": 5, "M15": 15, "M30": 30, "H1": 60, "H4": 240, "D1": 1440}.get(cfg.strategy.timeframe, 60)
+        if (now - newest).total_seconds() > 60 * tf_min * (4 if tf_min >= 1440 else 3):
+            print(f"[live] waiting for MT5 history to sync (newest closed bar {newest})")
+            return
         state["last_bar"] = newest
         return
     if newest <= state["last_bar"]:
@@ -334,7 +359,7 @@ def _live_tick(cfg, econ, tracker, risk, tf_min, need, state, strat) -> None:
         return
 
     cum = mc.cumulative_bot_pnl(cfg.symbol, cfg.magic)
-    equity = risk.bot_equity(cum, mc.account_equity())
+    equity = risk.bot_equity(cum, mc.account_equity(), mc.account_balance())
     decision = risk.size_position(equity, sig.sl_distance, econ, len(open_now))
     if decision.lots <= 0:
         print(f"[risk] no trade: {decision.reason}")
@@ -438,15 +463,18 @@ def cmd_status(cfg: Config) -> None:
         tracker = TradeTracker(cfg.tracking.db_path, cfg.tracking.csv_path)
         risk = RiskManager(cfg.risk, cfg.capital)
         restore_risk_state(risk, tracker)
-        equity = risk.bot_equity(cum, mc.account_equity())
+        equity = risk.bot_equity(cum, mc.account_equity(), mc.account_balance())
         day_start = now.replace(hour=0, minute=0, second=0, microsecond=0)
         today = mc.realized_pnl_since(cfg.symbol, cfg.magic, day_start)
         floating = mc.floating_pnl(cfg.symbol, cfg.magic)
         ok, why = in_session(cfg, now)
         print(f"\nserver time     : {now}  (session: {why})")
         print(f"account equity  : ${mc.account_equity():,.2f}")
-        print(f"bot equity      : ${equity:,.2f}  (allocated ${cfg.capital.allocated:.0f} "
-              f"{cum:+.2f} lifetime P&L)")
+        if cfg.capital.compound == "account":
+            print(f"bot equity      : ${equity:,.2f}  (whole-account sizing; this bot's lifetime P&L {cum:+.2f})")
+        else:
+            print(f"bot equity      : ${equity:,.2f}  (allocated ${cfg.capital.allocated:.0f} "
+                  f"{cum:+.2f} lifetime P&L)")
         print(f"today           : realized {today:+.2f}, floating {floating:+.2f} "
               f"(daily stop -${cfg.risk.daily_loss_limit:.0f})")
         print(f"risk next trade : {risk.current_risk_pct:.1f}% "

@@ -1,0 +1,180 @@
+241 survivors of the first pass, 151 distinct setups; re-scored with real exit times
+('boll_fade', 'z 2.0', '(2.5, None)', 15, 'g05', 'long'): no daily stop build -0.004 (t -0.2) check +0.033
+('boll_fade', 'z 2.0', '(2.5, None)', 15, 'g10', 'long'): no daily stop build -0.016 (t -1.3) check +0.006
+('boll_fade', 'z 2.0', '(4.0, None)', 15, 'g10', 'long'): no daily stop build -0.015 (t -1.5) check -0.000
+('donchian', 'n 20', '(1.0, 2.0)', 15, 'g05', 'both'): no daily stop build +0.020 (t +1.1) check -0.007
+('donchian', 'n 20', '(1.0, 2.0)', 15, 'g05', 'long'): no daily stop build +0.048 (t +2.1) check +0.072
+('donchian', 'n 20', '(1.0, 2.0)', 15, 'g10', 'long'): no daily stop build +0.027 (t +1.4) check +0.044
+('donchian', 'n 20', '(1.0, 2.0)', 5, 'g10', 'long'): no daily stop build +0.049 (t +2.8) check +0.008
+('donchian', 'n 48', '(1.0, 2.0)', 15, 'g05', 'long'): no daily stop build +0.060 (t +2.2) check +0.073
+('donchian', 'n 48', '(1.0, 2.0)', 15, 'g10', 'long'): no daily stop build +0.034 (t +1.6) check +0.048
+('donchian', 'n 48', '(1.0, 2.0)', 5, 'g10', 'both'): no daily stop build +0.029 (t +1.9) check -0.022
+('donchian', 'n 48', '(1.0, 2.0)', 5, 'g10', 'long'): no daily stop build +0.064 (t +3.1) check +0.021
+('hour_hold', '10h long', '(1.5, None)', 15, 'g10', 'both'): no daily stop build -0.027 (t -2.0) check -0.032
+('hour_hold', '10h long', '(1.5, None)', 5, 'g10', 'both'): no daily stop build -0.019 (t -0.9) check -0.048
+('hour_hold', '10h short', '(1.5, None)', 15, 'g10', 'both'): no daily stop build +0.000 (t +0.0) check -0.006
+('hour_hold', '10h short', '(1.5, None)', 5, 'g10', 'both'): no daily stop build +0.015 (t +0.7) check +0.001
+('hour_hold', '11h long', '(1.5, None)', 5, 'g10', 'both'): no daily stop build -0.007 (t -0.4) check +0.031
+('hour_hold', '13h long', '(1.5, None)', 5, 'g10', 'both'): no daily stop build -0.019 (t -1.0) check +0.024
+('hour_hold', '14h long', '(1.5, None)', 5, 'g10', 'both'): no daily stop build +0.013 (t +0.6) check +0.017
+('hour_hold', '15h short', '(1.5, None)', 5, 'g10', 'both'): no daily stop build -0.008 (t -0.3) check +0.019
+('orb_break', 'asia 15m', '(1.5, 2.0)', 15, 'g10', 'long'): no daily stop build +0.034 (t +0.9) check +0.026
+('orb_break', 'asia 30m', '(1.5, 1.0)', 15, 'g10', 'long'): no daily stop build -0.014 (t -0.4) check +0.111
+('orb_break', 'asia 30m', '(1.5, 2.0)', 15, 'g10', 'long'): no daily stop build +0.010 (t +0.3) check +0.140
+('orb_break', 'asia 30m', '(2.5, 1.5)', 15, 'g10', 'long'): no daily stop build +0.011 (t +0.4) check +0.159
+('orb_break', 'asia 30m', '(2.5, 2.0)', 15, 'g10', 'long'): no daily stop build +0.022 (t +0.7) check +0.178
+('orb_break', 'ny 15m', '(1.5, 1.0)', 15, 'g05', 'both'): no daily stop build -0.011 (t -0.5) check +0.027
+('orb_break', 'ny 15m', '(1.5, 1.0)', 15, 'g10', 'both'): no daily stop build -0.011 (t -0.6) check +0.004
+('orb_break', 'ny 15m', '(1.5, 1.5)', 15, 'g10', 'both'): no daily stop build +0.001 (t +0.1) check +0.018
+('orb_break', 'ny 15m', '(1.5, 1.5)', 15, 'g10', 'long'): no daily stop build -0.005 (t -0.2) check +0.085
+('orb_break', 'ny 15m', '(1.5, 2.0)', 15, 'g05', 'both'): no daily stop build +0.010 (t +0.3) check +0.066
+('orb_break', 'ny 15m', '(1.5, 2.0)', 15, 'g10', 'both'): no daily stop build +0.013 (t +0.5) check +0.046
+('orb_break', 'ny 15m', '(1.5, 2.0)', 15, 'g10', 'long'): no daily stop build +0.006 (t +0.2) check +0.114
+('orb_break', 'ny 15m', '(1.5, 2.0)', 5, 'g10', 'both'): no daily stop build -0.000 (t -0.0) check -0.064
+('orb_break', 'ny 15m', '(1.5, 2.0)', 5, 'g10', 'long'): no daily stop build +0.035 (t +0.8) check +0.000
+('orb_break', 'ny 15m', '(2.5, 1.0)', 15, 'g10', 'both'): no daily stop build -0.006 (t -0.4) check +0.006
+('orb_break', 'ny 15m', '(2.5, 1.0)', 15, 'g10', 'long'): no daily stop build -0.013 (t -0.5) check +0.045
+('orb_break', 'ny 15m', '(2.5, 1.0)', 5, 'g10', 'long'): no daily stop build -0.010 (t -0.3) check +0.009
+('orb_break', 'ny 15m', '(2.5, 1.5)', 15, 'g05', 'both'): no daily stop build +0.007 (t +0.3) check +0.056
+('orb_break', 'ny 15m', '(2.5, 1.5)', 15, 'g10', 'both'): no daily stop build +0.002 (t +0.1) check +0.022
+('orb_break', 'ny 15m', '(2.5, 1.5)', 15, 'g10', 'long'): no daily stop build -0.012 (t -0.5) check +0.069
+('orb_break', 'ny 15m', '(2.5, 1.5)', 5, 'g10', 'both'): no daily stop build +0.010 (t +0.4) check -0.034
+('orb_break', 'ny 15m', '(2.5, 1.5)', 5, 'g10', 'long'): no daily stop build +0.008 (t +0.2) check +0.040
+('orb_break', 'ny 15m', '(2.5, 2.0)', 15, 'g05', 'both'): no daily stop build +0.009 (t +0.4) check +0.068
+('orb_break', 'ny 15m', '(2.5, 2.0)', 15, 'g10', 'both'): no daily stop build +0.001 (t +0.1) check +0.016
+('orb_break', 'ny 15m', '(2.5, 2.0)', 15, 'g10', 'long'): no daily stop build -0.018 (t -0.7) check +0.073
+('orb_break', 'ny 15m', '(2.5, 2.0)', 5, 'g10', 'both'): no daily stop build +0.027 (t +1.0) check -0.022
+('orb_break', 'ny 15m', '(2.5, 2.0)', 5, 'g10', 'long'): no daily stop build +0.014 (t +0.4) check +0.068
+('orb_break', 'ny 15m', '(4.0, 1.0)', 15, 'g10', 'short'): no daily stop build +0.010 (t +0.5) check -0.013
+('orb_break', 'ny 15m', '(4.0, 1.0)', 5, 'g10', 'both'): no daily stop build -0.005 (t -0.3) check -0.007
+('orb_break', 'ny 15m', '(4.0, 1.0)', 5, 'g10', 'long'): no daily stop build +0.002 (t +0.1) check +0.047
+('orb_break', 'ny 15m', '(4.0, 1.5)', 5, 'g10', 'both'): no daily stop build +0.010 (t +0.5) check -0.008
+('orb_break', 'ny 15m', '(4.0, 1.5)', 5, 'g10', 'long'): no daily stop build +0.011 (t +0.4) check +0.052
+('orb_break', 'ny 15m', '(4.0, 2.0)', 5, 'g10', 'both'): no daily stop build +0.011 (t +0.5) check -0.004
+('orb_break', 'ny 15m', '(4.0, 2.0)', 5, 'g10', 'long'): no daily stop build +0.007 (t +0.2) check +0.064
+('orb_break', 'ny 30m', '(1.5, 1.0)', 15, 'g05', 'both'): no daily stop build +0.002 (t +0.1) check -0.010
+('orb_break', 'ny 30m', '(1.5, 1.0)', 15, 'g05', 'long'): no daily stop build +0.019 (t +0.6) check +0.130
+('orb_break', 'ny 30m', '(1.5, 1.5)', 15, 'g05', 'both'): no daily stop build +0.004 (t +0.1) check -0.026
+('orb_break', 'ny 30m', '(1.5, 1.5)', 15, 'g05', 'long'): no daily stop build +0.020 (t +0.6) check +0.149
+('orb_break', 'ny 30m', '(1.5, 1.5)', 15, 'g10', 'long'): no daily stop build +0.014 (t +0.5) check +0.068
+('orb_break', 'ny 30m', '(1.5, 1.5)', 5, 'g10', 'both'): no daily stop build +0.006 (t +0.3) check -0.039
+('orb_break', 'ny 30m', '(1.5, 1.5)', 5, 'g10', 'long'): no daily stop build +0.026 (t +0.7) check +0.015
+('orb_break', 'ny 30m', '(1.5, 2.0)', 15, 'g05', 'both'): no daily stop build +0.009 (t +0.3) check +0.010
+('orb_break', 'ny 30m', '(1.5, 2.0)', 15, 'g05', 'long'): no daily stop build +0.021 (t +0.6) check +0.190
+('orb_break', 'ny 30m', '(1.5, 2.0)', 15, 'g10', 'long'): no daily stop build +0.020 (t +0.6) check +0.088
+('orb_break', 'ny 30m', '(1.5, 2.0)', 5, 'g10', 'both'): no daily stop build +0.018 (t +0.6) check -0.037
+('orb_break', 'ny 30m', '(1.5, 2.0)', 5, 'g10', 'long'): no daily stop build +0.022 (t +0.6) check +0.014
+('orb_break', 'ny 30m', '(2.5, 1.0)', 15, 'g05', 'both'): no daily stop build -0.003 (t -0.1) check +0.008
+('orb_break', 'ny 30m', '(2.5, 1.0)', 15, 'g05', 'long'): no daily stop build +0.006 (t +0.2) check +0.125
+('orb_break', 'ny 30m', '(2.5, 1.0)', 15, 'g10', 'both'): no daily stop build -0.003 (t -0.2) check +0.014
+('orb_break', 'ny 30m', '(2.5, 1.0)', 15, 'g10', 'long'): no daily stop build -0.002 (t -0.1) check +0.063
+('orb_break', 'ny 30m', '(2.5, 1.0)', 5, 'g10', 'both'): no daily stop build +0.008 (t +0.4) check -0.026
+('orb_break', 'ny 30m', '(2.5, 1.0)', 5, 'g10', 'long'): no daily stop build +0.004 (t +0.1) check +0.052
+('orb_break', 'ny 30m', '(2.5, 1.5)', 15, 'g05', 'both'): no daily stop build -0.001 (t -0.0) check +0.037
+('orb_break', 'ny 30m', '(2.5, 1.5)', 15, 'g05', 'long'): no daily stop build +0.004 (t +0.1) check +0.151
+('orb_break', 'ny 30m', '(2.5, 1.5)', 15, 'g10', 'both'): no daily stop build +0.001 (t +0.0) check +0.024
+('orb_break', 'ny 30m', '(2.5, 1.5)', 15, 'g10', 'long'): no daily stop build +0.001 (t +0.0) check +0.077
+('orb_break', 'ny 30m', '(2.5, 1.5)', 15, 'g10', 'short'): no daily stop build +0.000 (t +0.0) check -0.033
+('orb_break', 'ny 30m', '(2.5, 1.5)', 5, 'g10', 'both'): no daily stop build +0.026 (t +1.1) check -0.006
+('orb_break', 'ny 30m', '(2.5, 1.5)', 5, 'g10', 'long'): no daily stop build +0.008 (t +0.3) check +0.068
+('orb_break', 'ny 30m', '(2.5, 2.0)', 15, 'g05', 'both'): no daily stop build -0.002 (t -0.1) check +0.039
+('orb_break', 'ny 30m', '(2.5, 2.0)', 15, 'g05', 'long'): no daily stop build -0.001 (t -0.0) check +0.166
+('orb_break', 'ny 30m', '(2.5, 2.0)', 15, 'g10', 'both'): no daily stop build -0.003 (t -0.1) check +0.027
+('orb_break', 'ny 30m', '(2.5, 2.0)', 15, 'g10', 'long'): no daily stop build -0.002 (t -0.1) check +0.083
+('orb_break', 'ny 30m', '(2.5, 2.0)', 15, 'g10', 'short'): no daily stop build -0.004 (t -0.1) check -0.033
+('orb_break', 'ny 30m', '(2.5, 2.0)', 5, 'g10', 'both'): no daily stop build +0.034 (t +1.3) check +0.002
+('orb_break', 'ny 30m', '(2.5, 2.0)', 5, 'g10', 'long'): no daily stop build +0.006 (t +0.2) check +0.094
+('orb_break', 'ny 30m', '(4.0, 1.0)', 5, 'g10', 'both'): no daily stop build +0.013 (t +0.8) check -0.002
+('orb_break', 'ny 30m', '(4.0, 1.0)', 5, 'g10', 'long'): no daily stop build +0.012 (t +0.5) check +0.044
+('orb_break', 'ny 30m', '(4.0, 1.5)', 5, 'g10', 'both'): no daily stop build +0.015 (t +0.8) check +0.000
+('orb_break', 'ny 30m', '(4.0, 1.5)', 5, 'g10', 'long'): no daily stop build +0.010 (t +0.4) check +0.057
+('orb_break', 'ny 30m', '(4.0, 2.0)', 5, 'g10', 'both'): no daily stop build +0.016 (t +0.9) check +0.008
+('orb_break', 'ny 30m', '(4.0, 2.0)', 5, 'g10', 'long'): no daily stop build +0.008 (t +0.3) check +0.059
+('orb_break', 'ny 60m', '(1.5, 1.0)', 15, 'g05', 'both'): no daily stop build +0.008 (t +0.4) check -0.004
+('orb_break', 'ny 60m', '(1.5, 1.0)', 15, 'g05', 'long'): no daily stop build +0.037 (t +1.2) check +0.091
+('orb_break', 'ny 60m', '(1.5, 1.0)', 5, 'g10', 'both'): no daily stop build +0.017 (t +0.8) check -0.001
+('orb_break', 'ny 60m', '(1.5, 1.0)', 5, 'g10', 'long'): no daily stop build +0.020 (t +0.7) check +0.073
+('orb_break', 'ny 60m', '(1.5, 1.5)', 15, 'g05', 'both'): no daily stop build +0.010 (t +0.4) check -0.005
+('orb_break', 'ny 60m', '(1.5, 1.5)', 15, 'g05', 'long'): no daily stop build +0.033 (t +0.9) check +0.147
+('orb_break', 'ny 60m', '(1.5, 1.5)', 15, 'g10', 'both'): no daily stop build -0.000 (t -0.0) check +0.002
+('orb_break', 'ny 60m', '(1.5, 1.5)', 15, 'g10', 'long'): no daily stop build +0.013 (t +0.5) check +0.075
+('orb_break', 'ny 60m', '(1.5, 1.5)', 5, 'g10', 'both'): no daily stop build +0.034 (t +1.4) check -0.004
+('orb_break', 'ny 60m', '(1.5, 1.5)', 5, 'g10', 'long'): no daily stop build +0.054 (t +1.5) check +0.102
+('orb_break', 'ny 60m', '(1.5, 2.0)', 15, 'g05', 'both'): no daily stop build +0.016 (t +0.6) check +0.002
+('orb_break', 'ny 60m', '(1.5, 2.0)', 15, 'g05', 'long'): no daily stop build +0.046 (t +1.2) check +0.154
+('orb_break', 'ny 60m', '(1.5, 2.0)', 15, 'g10', 'both'): no daily stop build +0.001 (t +0.1) check +0.013
+('orb_break', 'ny 60m', '(1.5, 2.0)', 15, 'g10', 'long'): no daily stop build +0.020 (t +0.7) check +0.082
+('orb_break', 'ny 60m', '(1.5, 2.0)', 5, 'g05', 'long'): no daily stop build +0.065 (t +1.5) check +0.080
+('orb_break', 'ny 60m', '(1.5, 2.0)', 5, 'g10', 'both'): no daily stop build +0.039 (t +1.4) check +0.017
+('orb_break', 'ny 60m', '(1.5, 2.0)', 5, 'g10', 'long'): no daily stop build +0.057 (t +1.4) check +0.111
+('orb_break', 'ny 60m', '(2.5, 1.0)', 15, 'g05', 'both'): no daily stop build -0.002 (t -0.1) check -0.012
+('orb_break', 'ny 60m', '(2.5, 1.0)', 15, 'g05', 'long'): no daily stop build +0.012 (t +0.5) check +0.078
+('orb_break', 'ny 60m', '(2.5, 1.0)', 15, 'g10', 'both'): no daily stop build -0.003 (t -0.2) check -0.004
+('orb_break', 'ny 60m', '(2.5, 1.0)', 15, 'g10', 'long'): no daily stop build +0.005 (t +0.3) check +0.041
+('orb_break', 'ny 60m', '(2.5, 1.0)', 5, 'g10', 'both'): no daily stop build +0.026 (t +1.3) check +0.012
+('orb_break', 'ny 60m', '(2.5, 1.0)', 5, 'g10', 'long'): no daily stop build +0.022 (t +0.8) check +0.111
+('orb_break', 'ny 60m', '(2.5, 1.5)', 15, 'g05', 'both'): no daily stop build -0.002 (t -0.1) check +0.016
+('orb_break', 'ny 60m', '(2.5, 1.5)', 15, 'g05', 'long'): no daily stop build +0.013 (t +0.5) check +0.108
+('orb_break', 'ny 60m', '(2.5, 1.5)', 15, 'g10', 'both'): no daily stop build -0.001 (t -0.1) check +0.008
+('orb_break', 'ny 60m', '(2.5, 1.5)', 15, 'g10', 'long'): no daily stop build +0.004 (t +0.2) check +0.055
+('orb_break', 'ny 60m', '(2.5, 1.5)', 5, 'g10', 'both'): no daily stop build +0.027 (t +1.2) check +0.019
+('orb_break', 'ny 60m', '(2.5, 1.5)', 5, 'g10', 'long'): no daily stop build +0.020 (t +0.6) check +0.110
+('orb_break', 'ny 60m', '(2.5, 2.0)', 15, 'g05', 'both'): no daily stop build -0.001 (t -0.1) check +0.018
+('orb_break', 'ny 60m', '(2.5, 2.0)', 15, 'g05', 'long'): no daily stop build +0.018 (t +0.7) check +0.116
+('orb_break', 'ny 60m', '(2.5, 2.0)', 15, 'g10', 'both'): no daily stop build -0.001 (t -0.0) check +0.009
+('orb_break', 'ny 60m', '(2.5, 2.0)', 15, 'g10', 'long'): no daily stop build +0.009 (t +0.4) check +0.065
+('orb_break', 'ny 60m', '(2.5, 2.0)', 5, 'g10', 'both'): no daily stop build +0.032 (t +1.3) check +0.032
+('orb_break', 'ny 60m', '(2.5, 2.0)', 5, 'g10', 'long'): no daily stop build +0.017 (t +0.5) check +0.122
+('orb_break', 'ny 60m', '(4.0, 1.0)', 5, 'g10', 'both'): no daily stop build +0.015 (t +0.9) check +0.007
+('orb_break', 'ny 60m', '(4.0, 1.0)', 5, 'g10', 'long'): no daily stop build +0.014 (t +0.6) check +0.077
+('orb_break', 'ny 60m', '(4.0, 1.5)', 5, 'g10', 'both'): no daily stop build +0.011 (t +0.6) check +0.014
+('orb_break', 'ny 60m', '(4.0, 1.5)', 5, 'g10', 'long'): no daily stop build +0.010 (t +0.4) check +0.090
+('orb_break', 'ny 60m', '(4.0, 2.0)', 5, 'g10', 'both'): no daily stop build +0.010 (t +0.6) check +0.017
+('orb_break', 'ny 60m', '(4.0, 2.0)', 5, 'g10', 'long'): no daily stop build +0.012 (t +0.5) check +0.102
+('orb_fade', 'asia 30m', '(1.5, 2.0)', 15, 'g10', 'long'): no daily stop build +0.092 (t +1.8) check +0.218
+('orb_fade', 'london 30m', '(2.5, 1.0)', 15, 'g10', 'long'): no daily stop build +0.053 (t +1.7) check +0.134
+('orb_fade', 'ny 15m', '(1.5, 1.5)', 15, 'g05', 'long'): no daily stop build +0.056 (t +1.3) check +0.089
+('orb_fade', 'ny 15m', '(1.5, 2.0)', 15, 'g05', 'long'): no daily stop build +0.079 (t +1.7) check +0.051
+('orb_fade', 'ny 15m', '(2.5, 1.0)', 15, 'g10', 'long'): no daily stop build +0.034 (t +1.4) check +0.019
+('orb_fade', 'ny 15m', '(2.5, 1.5)', 15, 'g10', 'long'): no daily stop build +0.040 (t +1.5) check +0.020
+('orb_fade', 'ny 15m', '(2.5, 2.0)', 15, 'g10', 'long'): no daily stop build +0.036 (t +1.3) check +0.029
+('orb_fade', 'ny 15m', '(2.5, 2.0)', 5, 'g10', 'long'): no daily stop build +0.007 (t +0.2) check +0.049
+('orb_fade', 'ny 15m', '(4.0, 1.0)', 5, 'g10', 'long'): no daily stop build -0.008 (t -0.3) check +0.045
+('orb_fade', 'ny 30m', '(2.5, 1.0)', 5, 'g05', 'long'): no daily stop build +0.042 (t +1.1) check +0.189
+('orb_fade', 'ny 30m', '(2.5, 1.0)', 5, 'g10', 'long'): no daily stop build +0.003 (t +0.1) check +0.012
+('pd_break', '-', '(1.5, 1.5)', 5, 'g05', 'long'): no daily stop build +0.134 (t +3.2) check +0.274
+('pd_break', '-', '(1.5, 1.5)', 5, 'g10', 'long'): no daily stop build +0.110 (t +2.9) check +0.107
+('pd_break', '-', '(1.5, 2.0)', 5, 'g10', 'long'): no daily stop build +0.161 (t +3.7) check +0.076
+('pd_break', '-', '(2.5, 1.5)', 5, 'g10', 'long'): no daily stop build +0.081 (t +2.3) check +0.070
+('pd_break', '-', '(2.5, 2.0)', 5, 'g10', 'both'): no daily stop build +0.067 (t +2.3) check +0.059
+('pd_break', '-', '(2.5, 2.0)', 5, 'g10', 'long'): no daily stop build +0.108 (t +2.7) check +0.140
+('vwap_fade', 'x3.0', "('own',)", 5, 'g05', 'short'): no daily stop build +0.008 (t +0.3) check +0.067
+('vwap_fade', 'x3.0', "('own',)", 5, 'g10', 'both'): no daily stop build -0.016 (t -1.1) check -0.000
+with real timing: G1 7 | G1+G2 0 of 241
+                                                             key    T    L  first_build  first_check   b_n  b_avg   b_td  b_yrs  c_avg   c_td
+174      ('orb_break', 'ny 60m', '(2.5, 1.0)', 5, 'g10', 'long')  2.0  1.0        0.081        0.191  1688  0.025  0.888      4  0.139  2.792
+173      ('orb_break', 'ny 60m', '(2.5, 1.0)', 5, 'g10', 'long')  inf  1.0        0.115        0.247  1695  0.023  0.814      4  0.130  2.655
+175      ('orb_break', 'ny 60m', '(2.5, 1.0)', 5, 'g10', 'long')  3.0  1.0        0.101        0.224  1692  0.023  0.835      4  0.130  2.642
+210      ('orb_break', 'ny 60m', '(4.0, 2.0)', 5, 'g10', 'long')  3.0  1.0        0.072        0.147  1721  0.014  0.598      3  0.113  2.585
+209      ('orb_break', 'ny 60m', '(4.0, 2.0)', 5, 'g10', 'long')  inf  1.0        0.078        0.175  1723  0.014  0.581      3  0.113  2.585
+113     ('orb_break', 'ny 30m', '(2.5, 2.0)', 15, 'g05', 'long')  inf  1.0        0.082        0.241  1400  0.001  0.040      3  0.166  2.543
+103     ('orb_break', 'ny 30m', '(2.5, 1.5)', 15, 'g05', 'long')  inf  1.0        0.084        0.220  1400  0.006  0.228      3  0.151  2.483
+104     ('orb_break', 'ny 30m', '(2.5, 1.5)', 15, 'g05', 'long')  3.0  1.0        0.079        0.200  1400  0.006  0.228      3  0.151  2.483
+205      ('orb_break', 'ny 60m', '(4.0, 1.5)', 5, 'g10', 'long')  inf  1.0        0.074        0.163  1726  0.010  0.433      3  0.103  2.440
+206      ('orb_break', 'ny 60m', '(4.0, 1.5)', 5, 'g10', 'long')  3.0  1.0        0.068        0.138  1724  0.010  0.450      3  0.103  2.440
+36    ('orb_break', 'asia 30m', '(2.5, 1.5)', 15, 'g10', 'long')  inf  1.0        0.084        0.167  1362  0.012  0.413      3  0.157  2.337
+96      ('orb_break', 'ny 30m', '(2.5, 1.0)', 15, 'g05', 'long')  3.0  1.0        0.079        0.179  1400  0.008  0.312      3  0.125  2.321
+94      ('orb_break', 'ny 30m', '(2.5, 1.0)', 15, 'g05', 'long')  inf  1.0        0.083        0.183  1400  0.008  0.312      3  0.125  2.321
+95      ('orb_break', 'ny 30m', '(2.5, 1.0)', 15, 'g05', 'long')  2.0  1.0        0.070        0.154  1398  0.009  0.339      3  0.125  2.321
+200      ('orb_break', 'ny 60m', '(4.0, 1.0)', 5, 'g10', 'long')  inf  1.0        0.077        0.149  1726  0.015  0.688      3  0.090  2.294
+202      ('orb_break', 'ny 60m', '(4.0, 1.0)', 5, 'g10', 'long')  3.0  1.0        0.073        0.140  1726  0.015  0.688      3  0.090  2.294
+37    ('orb_break', 'asia 30m', '(2.5, 2.0)', 15, 'g10', 'long')  inf  1.0        0.092        0.187  1362  0.023  0.758      2  0.177  2.283
+38    ('orb_break', 'asia 30m', '(2.5, 2.0)', 15, 'g10', 'long')  3.0  1.0        0.089        0.169  1362  0.023  0.758      2  0.177  2.283
+201      ('orb_break', 'ny 60m', '(4.0, 1.0)', 5, 'g10', 'long')  2.0  1.0        0.067        0.114  1721  0.017  0.784      3  0.088  2.265
+212  ('orb_fade', 'london 30m', '(2.5, 1.0)', 15, 'g10', 'long')  inf  1.0        0.102        0.136  1011  0.051  1.606      5  0.130  2.253
+213  ('orb_fade', 'london 30m', '(2.5, 1.0)', 15, 'g10', 'long')  3.0  1.0        0.098        0.132  1009  0.051  1.589      5  0.130  2.253
+196      ('orb_break', 'ny 60m', '(2.5, 2.0)', 5, 'g10', 'long')  inf  1.0        0.132        0.280  1686  0.016  0.490      3  0.137  2.246
+197      ('orb_break', 'ny 60m', '(2.5, 2.0)', 5, 'g10', 'long')  3.0  1.0        0.101        0.214  1683  0.017  0.516      3  0.137  2.246
+184      ('orb_break', 'ny 60m', '(2.5, 1.5)', 5, 'g10', 'long')  inf  1.0        0.124        0.264  1686  0.023  0.714      3  0.127  2.224
+45      ('orb_break', 'ny 15m', '(1.5, 2.0)', 15, 'g10', 'long')  inf  1.0        0.140        0.266  2031  0.020  0.546      3  0.134  2.222
+no G1+G2 with real timing: no exam

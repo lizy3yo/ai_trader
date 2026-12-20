@@ -1,0 +1,102 @@
+ROUND 12 - funding crowding, implied volatility, new-data filters (plan: results/ROUND12_PLAN.md)
+$ = R x $33. Trades on XM 1-hour bars with the XM spread floor and swaps.
+
+A. FUNDING CROWDING, CONTRARIAN (crowded longs -> short, crowded shorts -> long)
+  A q 0.90 hold 3d
+    BUILD pooled n  252 avg -0.025R t -0.79 win 49% yrs up 1/3 months up 50% = $ -0.81/trade $  -5.7/mo -> fail
+           BTC    n  120 avg -0.024R t -0.54 win 48% yrs up 1/3 months up 53% = $ -0.79/trade $  -2.6/mo
+           ETH    n  132 avg -0.025R t -0.57 win 50% yrs up 1/3 months up 48% = $ -0.83/trade $  -3.0/mo
+    CHECK pooled n  186 avg -0.014R t -0.38 win 49% yrs up 0/2 months up 50% = $ -0.45/trade $  -3.5/mo -> fail
+           BTC    n   95 avg -0.029R t -0.61 win 48% yrs up 0/2 months up 48% = $ -0.94/trade $  -3.7/mo
+           ETH    n   91 avg +0.002R t +0.04 win 51% yrs up 1/2 months up 42% = $ +0.06/trade $  +0.2/mo
+    EXAM : not shown (failed BUILD or CHECK)
+  A q 0.90 hold 7d
+    BUILD pooled n  159 avg -0.005R t -0.08 win 48% yrs up 1/3 months up 50% = $ -0.16/trade $  -0.7/mo -> fail
+           BTC    n   76 avg -0.032R t -0.41 win 49% yrs up 1/3 months up 52% = $ -1.06/trade $  -2.2/mo
+           ETH    n   83 avg +0.020R t +0.22 win 47% yrs up 2/3 months up 45% = $ +0.66/trade $  +1.5/mo
+    CHECK pooled n  118 avg +0.027R t +0.34 win 47% yrs up 1/2 months up 42% = $ +0.90/trade $  +4.4/mo -> fail
+           BTC    n   59 avg +0.034R t +0.29 win 49% yrs up 1/2 months up 48% = $ +1.14/trade $  +2.8/mo
+           ETH    n   59 avg +0.020R t +0.19 win 46% yrs up 1/2 months up 38% = $ +0.66/trade $  +1.6/mo
+    EXAM : not shown (failed BUILD or CHECK)
+  A q 0.95 hold 3d
+    BUILD pooled n  161 avg -0.038R t -0.94 win 47% yrs up 1/3 months up 49% = $ -1.25/trade $  -5.6/mo -> fail
+           BTC    n   76 avg -0.044R t -0.84 win 47% yrs up 1/3 months up 52% = $ -1.44/trade $  -3.0/mo
+           ETH    n   85 avg -0.033R t -0.54 win 47% yrs up 1/3 months up 48% = $ -1.08/trade $  -2.6/mo
+    CHECK pooled n  122 avg -0.022R t -0.49 win 48% yrs up 0/2 months up 54% = $ -0.72/trade $  -3.6/mo -> fail
+           BTC    n   65 avg -0.070R t -1.16 win 46% yrs up 0/2 months up 45% = $ -2.32/trade $  -6.3/mo
+           ETH    n   57 avg +0.034R t +0.51 win 51% yrs up 2/2 months up 45% = $ +1.11/trade $  +2.6/mo
+    EXAM : not shown (failed BUILD or CHECK)
+  A q 0.95 hold 7d
+    BUILD pooled n  115 avg +0.001R t +0.01 win 50% yrs up 2/3 months up 46% = $ +0.04/trade $  +0.1/mo -> fail
+           BTC    n   54 avg -0.061R t -0.69 win 43% yrs up 1/3 months up 50% = $ -2.02/trade $  -3.0/mo
+           ETH    n   61 avg +0.056R t +0.45 win 56% yrs up 3/3 months up 52% = $ +1.86/trade $  +3.1/mo
+    CHECK pooled n   80 avg +0.050R t +0.52 win 52% yrs up 1/2 months up 54% = $ +1.65/trade $  +5.5/mo -> fail
+           BTC    n   40 avg +0.042R t +0.31 win 48% yrs up 1/2 months up 50% = $ +1.40/trade $  +2.3/mo
+           ETH    n   40 avg +0.057R t +0.43 win 57% yrs up 1/2 months up 45% = $ +1.90/trade $  +3.2/mo
+    EXAM : not shown (failed BUILD or CHECK)
+
+B. NEW-DATA FILTERS ON THE CRYPTO KELTNER BOTS (portfolio BTC + ETH, $33 a trade)
+  B1 skip if funding rank >= 0.90
+    BUILD: bots n 120 avg +0.59R $  64.6/mo drop $  -206 | filtered n 111 avg +0.64R $  64.6/mo drop $  -194 (at the bots' drop $  68.6/mo) -> better
+    CHECK: bots n 102 avg +0.56R $  78.5/mo drop $  -328 | filtered n  91 avg +0.69R $  86.6/mo drop $  -328 (at the bots' drop $  86.6/mo) -> better
+    EXAM : bots n  88 avg +0.14R $  17.4/mo drop $  -541 | filtered n  85 avg +0.17R $  20.9/mo drop $  -527 (at the bots' drop $  21.4/mo) -> better
+  B2 skip if funding rank >= 0.80
+    BUILD: bots n 120 avg +0.59R $  64.6/mo drop $  -206 | filtered n  96 avg +0.72R $  63.6/mo drop $  -206 (at the bots' drop $  63.7/mo) -> not better
+    CHECK: bots n 102 avg +0.56R $  78.5/mo drop $  -328 | filtered n  73 avg +0.53R $  53.6/mo drop $  -299 (at the bots' drop $  58.7/mo) -> not better
+    EXAM : not shown (failed BUILD or CHECK)
+  B3 skip if DVOL rank >= 0.80
+    BUILD: bots n  61 avg +0.09R $  10.0/mo drop $  -206 | filtered n  56 avg +0.11R $  10.9/mo drop $  -202 (at the bots' drop $  11.1/mo) -> better
+    CHECK: bots n 102 avg +0.56R $  78.5/mo drop $  -328 | filtered n  77 avg +0.69R $  73.1/mo drop $  -295 (at the bots' drop $  81.3/mo) -> better
+    EXAM : bots n  88 avg +0.14R $  17.4/mo drop $  -541 | filtered n  78 avg +0.21R $  23.7/mo drop $  -480 (at the bots' drop $  26.7/mo) -> better
+
+C. IMPLIED VOLATILITY (DVOL), LONGS ONLY
+  C1 DVOL z >= 1.5 hold 3d
+    BUILD pooled n   40 avg -0.094R t -1.36 win 48% yrs up 0/2 months up 36% = $ -3.10/trade $  -6.5/mo -> fail
+           BTC    n   18 avg -0.126R t -1.06 win 50% yrs up 0/2 months up 38% = $ -4.16/trade $  -3.9/mo
+           ETH    n   22 avg -0.068R t -0.82 win 45% yrs up 0/2 months up 36% = $ -2.24/trade $  -2.6/mo
+    CHECK pooled n   77 avg +0.152R t +2.60 win 66% yrs up 2/2 months up 60% = $ +5.03/trade $ +16.1/mo -> pass
+           BTC    n   37 avg +0.181R t +2.13 win 65% yrs up 2/2 months up 69% = $ +5.97/trade $  +9.2/mo
+           ETH    n   40 avg +0.126R t +1.54 win 68% yrs up 2/2 months up 67% = $ +4.15/trade $  +6.9/mo
+    EXAM : not shown (failed BUILD or CHECK)
+  C1 DVOL z >= 1.5 hold 7d
+    BUILD pooled n   32 avg -0.003R t -0.02 win 50% yrs up 1/2 months up 55% = $ -0.09/trade $  -0.2/mo -> fail
+           BTC    n   14 avg +0.002R t +0.01 win 57% yrs up 1/2 months up 50% = $ +0.07/trade $  +0.0/mo
+           ETH    n   18 avg -0.006R t -0.04 win 44% yrs up 1/2 months up 45% = $ -0.21/trade $  -0.2/mo
+    CHECK pooled n   46 avg +0.362R t +2.65 win 63% yrs up 2/2 months up 67% = $+11.95/trade $ +22.9/mo -> pass
+           BTC    n   22 avg +0.463R t +2.22 win 73% yrs up 2/2 months up 85% = $+15.28/trade $ +14.0/mo
+           ETH    n   24 avg +0.269R t +1.49 win 54% yrs up 2/2 months up 58% = $ +8.89/trade $  +8.9/mo
+    EXAM : not shown (failed BUILD or CHECK)
+  C1 DVOL z >= 2.0 hold 3d
+    BUILD pooled n   25 avg -0.025R t -0.26 win 60% yrs up 1/2 months up 50% = $ -0.82/trade $  -1.1/mo -> fail
+           BTC    n   13 avg -0.062R t -0.42 win 62% yrs up 1/2 months up 50% = $ -2.04/trade $  -1.4/mo
+           ETH    n   12 avg +0.015R t +0.12 win 58% yrs up 1/2 months up 57% = $ +0.50/trade $  +0.3/mo
+    CHECK pooled n   49 avg +0.155R t +2.02 win 65% yrs up 2/2 months up 75% = $ +5.12/trade $ +10.5/mo -> pass
+           BTC    n   26 avg +0.100R t +0.85 win 62% yrs up 1/2 months up 55% = $ +3.29/trade $  +3.6/mo
+           ETH    n   23 avg +0.218R t +2.25 win 70% yrs up 2/2 months up 88% = $ +7.19/trade $  +6.9/mo
+    EXAM : not shown (failed BUILD or CHECK)
+  C1 DVOL z >= 2.0 hold 7d
+    BUILD pooled n   20 avg -0.066R t -0.42 win 45% yrs up 1/2 months up 50% = $ -2.17/trade $  -2.3/mo -> fail
+           BTC    n   10 avg +0.015R t +0.06 win 60% yrs up 1/2 months up 50% = $ +0.50/trade $  +0.3/mo
+           ETH    n   10 avg -0.147R t -0.78 win 30% yrs up 0/2 months up 29% = $ -4.85/trade $  -2.6/mo
+    CHECK pooled n   27 avg +0.481R t +2.34 win 63% yrs up 2/2 months up 82% = $+15.87/trade $ +17.9/mo -> pass
+           BTC    n   14 avg +0.565R t +1.90 win 71% yrs up 2/2 months up 82% = $+18.63/trade $ +10.9/mo
+           ETH    n   13 avg +0.391R t +1.33 win 54% yrs up 2/2 months up 86% = $+12.90/trade $  +7.0/mo
+    EXAM : not shown (failed BUILD or CHECK)
+  C2 VRP rank >= 0.90 hold 3d
+    BUILD pooled n   89 avg -0.025R t -0.44 win 52% yrs up 1/2 months up 53% = $ -0.83/trade $  -3.9/mo -> fail
+           BTC    n   46 avg -0.087R t -1.07 win 46% yrs up 0/2 months up 36% = $ -2.88/trade $  -7.0/mo
+           ETH    n   43 avg +0.041R t +0.51 win 58% yrs up 1/2 months up 67% = $ +1.36/trade $  +3.1/mo
+    CHECK pooled n   93 avg +0.109R t +1.69 win 56% yrs up 2/2 months up 59% = $ +3.61/trade $ +14.0/mo -> pass
+           BTC    n   54 avg +0.032R t +0.43 win 50% yrs up 1/2 months up 50% = $ +1.06/trade $  +2.4/mo
+           ETH    n   39 avg +0.216R t +1.89 win 64% yrs up 2/2 months up 64% = $ +7.14/trade $ +11.6/mo
+    EXAM : not shown (failed BUILD or CHECK)
+  C2 VRP rank >= 0.90 hold 7d
+    BUILD pooled n   59 avg +0.036R t +0.34 win 51% yrs up 1/2 months up 41% = $ +1.18/trade $  +3.7/mo -> fail
+           BTC    n   31 avg -0.023R t -0.16 win 45% yrs up 1/2 months up 43% = $ -0.75/trade $  -1.2/mo
+           ETH    n   28 avg +0.101R t +0.64 win 57% yrs up 1/2 months up 47% = $ +3.32/trade $  +4.9/mo
+    CHECK pooled n   51 avg +0.408R t +2.54 win 63% yrs up 2/2 months up 53% = $+13.46/trade $ +28.6/mo -> pass
+           BTC    n   30 avg +0.303R t +1.45 win 57% yrs up 2/2 months up 50% = $ +9.99/trade $ +12.5/mo
+           ETH    n   21 avg +0.558R t +2.19 win 71% yrs up 2/2 months up 64% = $+18.42/trade $ +16.1/mo
+    EXAM : not shown (failed BUILD or CHECK)
+
+PASSES: 2 -> B1 skip if funding rank >= 0.90, B3 skip if DVOL rank >= 0.80

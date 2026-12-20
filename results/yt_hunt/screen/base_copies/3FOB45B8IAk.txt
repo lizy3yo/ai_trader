@@ -1,0 +1,60 @@
+# Gold Trend-Following Strategy (Backtested)
+# channel: Quantified Strategies (https://www.youtube.com/channel/UCBP0QGCn6bKRHJRsEmh7Q5A)
+# url: https://www.youtube.com/watch?v=3FOB45B8IAk
+# uploaded: 20260222 | views: 1078 | duration 3.8 min | model base.en beam 1
+
+[00:02] Gold has traditionally been one of the most talked about assets in finance.
+[00:06] Be it a safe haven or an inflation hedge?
+[00:09] Yet most traders just buy and hold.
+[00:12] But what if we told you there might be a systematic way to time gold that's backed by 50 years
+[00:17] of data and can help you reduce sideways markets and drawdowns, but capture large rallies?
+[00:23] In this video we're breaking down a simple yet powerful gold momentum trading strategy.
+[00:28] One that doesn't rely on guesswork or complex indicators but on the momentum relationship
+[00:32] between gold and US treasuries.
+[00:36] We'll walk through exactly how it works, the rules you can test yourself, and what decades
+[00:41] of backtesting tell us about its performance.
+[00:45] If you're tired of emotional trading and want a rules-based approach to precious metals,
+[00:50] stick around because this strategy might change the way you think about trading gold forever.
+[00:56] So what is the gold momentum trading strategy?
+[00:59] At its core it's a dual momentum filter.
+[01:03] Instead of just looking at gold's price trend on its own, this strategy compares gold's momentum
+[01:08] with the momentum of 10-year US treasuries.
+[01:12] Every month end you calculate the 12-month total return of gold, for example the GL-DETF.
+[01:20] 10-year US treasury bonds.
+[01:23] Here's the simple rule.
+[01:24] If both gold and treasuries have positive momentum over the last 12 months, then go long gold.
+[01:30] If either one is negative, then move to cash until the next evaluation.
+[01:34] That's it, no complicated oscillators, no machine learning black box.
+[01:40] Just two things moving in the same positive direction.
+[01:43] Why pair gold with treasuries?
+[01:46] Because cross-asset momentum can help filter out bad environments.
+[01:50] When gold is rising and bonds are rising, it suggests a broader risk on environment where
+[01:54] gold trends more reliably.
+[01:57] Conversely if one of them is lagging, the strategy sits in cash, avoiding sideways or lower returns.
+[02:03] This simplicity prevents overfitting.
+[02:06] So what does the data actually show?
+[02:09] Looking at 50-plus years of history, this strategy has delivered a consistent trend-following
+[02:14] edge compared with simple buy and hold, according to the website AllocateSmartly where
+[02:20] we found the back test.
+[02:22] The reason is that it cuts out many of the flat or low return periods and only participates
+[02:27] when momentum in both assets is positive.
+[02:30] That said, there are two important nuances.
+[02:33] Over the last 20 years, the benefit versus buy and hold has been weaker, as shown on the
+[02:37] graph.
+[02:39] Gold itself is extremely volatile.
+[02:41] The system can go through long periods where it underperforms buy and hold.
+[02:46] That's a common feature of momentum strategies.
+[02:49] They shine over long horizons but can lag in specific timeframes.
+[02:54] Despite this, once you're only looking at periods when the strategy is actually in the
+[02:57] market, the performance profile is compelling, especially if you're using it as part of a
+[03:03] broader tactical allocation.
+[03:05] We also back-tested the exact same trading rules using weekly bars since GLD's inception.
+[03:12] The results improved and the annual returns increased from 6-6.2%.
+[03:18] The average gain per trade was 2.2%.
+[03:21] In summary, the gold momentum trading strategy is simple to understand, easy to backest and
+[03:27] grounded in cross-asset momentum logic that stood up over decades.
+[03:32] It's not perfect, no strategy is.
+[03:35] But it's a great example of how rules-based thinking can improve your approach to volatile
+[03:39] markets like gold.
+[03:41] And if you found this helpful, like a subscribe and hit the bell, more systematic trading strategies
+[03:46] are coming.

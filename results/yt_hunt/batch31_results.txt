@@ -1,0 +1,13 @@
+A. January barometer (Y8pFmOMluTs): down January -> T-bills February-December
+   S&P 500 1928-2026: Feb-Dec after up January +8.9% (n 62) vs after down January +3.1% (n 37), Welch t +1.6, gap halves +6.8/+5.1% | strategy 6.7%/yr worst -80% Sharpe 0.32 vs hold 6.3%/yr worst -86% Sharpe 0.26 -> fail
+   SPY 1993-2026: Feb-Dec after up January +12.8% (n 20) vs after down January +8.6% (n 13), Welch t +0.6, gap halves +7.5/+0.4% | strategy 8.4%/yr worst -30% Sharpe 0.51 vs hold 10.6%/yr worst -55% Sharpe 0.50 -> fail
+B. First-half filter (_rXJFL5S20Y): hold July-December only after a positive January-June
+   S&P 500 1928-2026: Jul-Dec after positive H1 +5.8% (n 64) vs after negative H1 +1.3% (n 34), Welch t +1.3, gap halves +5.0/+3.8% | rule's trade vs holding every Jul-Dec (+4.3%) t +0.7 -> fail
+   Dow 1992-2026: Jul-Dec after positive H1 +7.7% (n 20) vs after negative H1 +3.3% (n 13), Welch t +1.2, gap halves +7.5/-0.4% | rule's trade vs holding every Jul-Dec (+6.0%) t +0.8 -> fail
+   SPY 1993-2026: Jul-Dec after positive H1 +8.5% (n 23) vs after negative H1 +0.4% (n 9), Welch t +1.5, gap halves +18.2/-9.2% | rule's trade vs holding every Jul-Dec (+6.2%) t +0.9 -> fail
+C. Last-half-hour momentum (y9vzAlgmFvA): 15:30 move >= 0.25 ADR -> follow it to the close, stop 0.25 ADR
+   US100 + US500 M15: 1471 trades, win 42%, avg -0.094R, t -5.7, markets + 0/2, halves -0.041/-0.147, coin -0.049 | best session NY pm 12-17 (-0.094) -> fail
+   US100 only M15 (video): 738 trades, win 41%, avg -0.087R, t -3.9, markets + 0/1, halves -0.057/-0.117, coin -0.035 | best session NY pm 12-17 (-0.087) -> fail
+   US100 + US500 M5: 501 trades, win 44%, avg -0.065R, t -2.9, markets + 0/2, halves -0.059/-0.072, coin -0.049 | best session NY pm 12-17 (-0.065) -> fail
+   US100 only M5 (video): 250 trades, win 44%, avg -0.050R, t -1.7, markets + 0/1, halves -0.062/-0.037, coin -0.036 | best session NY pm 12-17 (-0.050) -> fail
+Verdict: no pass in batch 31

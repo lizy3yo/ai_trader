@@ -1,0 +1,126 @@
+ROUND 8 (plan results/ROUND8_PLAN.md) - scope gold + 7 majors + BTC + ETH; XM spreads + swaps; R after costs; 1R = $33
+Run 2026-11-30 17:02, 81s
+
+A. CRYPTO WEEKEND-GAP CONTINUATION (exam-only: BTC 2025-26 avg >= +0.05R, t >= 2, ETH 2025-26 avg > 0)
+  g0.1   BTC 2018-24 n 285 avg +0.382 | 2025-26 n 82 avg -0.281 t -0.93 || ETH 2018-24 n 293 avg +0.059 | 2025-26 n 82 avg -0.452 t -2.48 -> fail
+  g0.25  BTC 2018-24 n 200 avg +0.081 | 2025-26 n 49 avg -0.241 t -0.86 || ETH 2018-24 n 216 avg -0.050 | 2025-26 n 52 avg -0.304 t -1.35 -> fail
+  g0.5   BTC 2018-24 n 107 avg +0.235 | 2025-26 n 27 avg -0.141 t -0.37 || ETH 2018-24 n 133 avg +0.079 | 2025-26 n 28 avg -0.228 t -0.97 -> fail
+
+B. VARIANCE-RATIO REGIME SWITCH H1 (TREND / FADE = controls): 11 gated tests, BUILD gate 0, BUILD + CHECK 0
+config market   b_n  b_avg     b_t  b_yrs  c_n  c_avg    c_t    G1    G2
+SWITCH EURUSD  1434 -0.147  -4.788      0  529 -0.104 -1.967 False False
+SWITCH GBPUSD  1444 -0.098  -3.526      0  512 -0.115 -2.182 False False
+SWITCH USDJPY  1290 -0.089  -2.504      1  437 -0.214 -4.027 False False
+SWITCH USDCHF  1524 -0.125  -4.321      0  524 -0.207 -4.599 False False
+SWITCH USDCAD  1433 -0.094  -3.187      1  487 -0.148 -2.792 False False
+SWITCH AUDUSD  1298 -0.097  -3.403      0  406 -0.209 -4.194 False False
+SWITCH NZDUSD  1400 -0.166  -6.090      0  413 -0.213 -3.872 False False
+SWITCH   GOLD  1252 -0.153  -4.529      0  432  0.013  0.189 False False
+SWITCH BTCUSD  1363 -0.167  -4.402      0  678 -0.173 -3.895 False False
+SWITCH ETHUSD  1555 -0.236  -7.408      0  740 -0.278 -6.996 False False
+SWITCH POOLED 13993 -0.138 -12.083      0 5158 -0.170 -8.127 False False
+ TREND EURUSD  1285 -0.087  -1.966      0  439 -0.078 -1.060 False False
+ TREND GBPUSD  1292 -0.126  -3.031      0  452 -0.176 -2.686 False False
+ TREND USDJPY  1139  0.021   0.393      3  410 -0.035 -0.416 False False
+ TREND USDCHF  1288 -0.200  -4.840      0  418 -0.154 -1.927 False False
+ TREND USDCAD  1309 -0.141  -3.398      0  444 -0.152 -1.923 False False
+ TREND AUDUSD  1228 -0.102  -2.174      2  445 -0.260 -3.863 False False
+ TREND NZDUSD  1256 -0.177  -4.393      0  439 -0.295 -4.399 False False
+ TREND   GOLD  1139 -0.009  -0.169      2  377  0.004  0.047 False False
+ TREND BTCUSD  1057  0.309   3.481      5  526  0.092  0.800 False False
+ TREND ETHUSD  1190  0.203   2.750      5  567 -0.181 -2.280 False False
+ TREND POOLED 12183 -0.040  -1.912      2 4517 -0.124 -3.435 False False
+  FADE EURUSD  2457 -0.066  -3.106      0  830 -0.072 -1.980 False False
+  FADE GBPUSD  2531 -0.056  -2.671      0  837 -0.035 -0.976 False False
+  FADE USDJPY  2170 -0.118  -5.217      0  734 -0.163 -4.166 False False
+  FADE USDCHF  2475 -0.143  -6.967      0  799 -0.163 -4.433 False False
+  FADE USDCAD  2368 -0.070  -3.194      1  807 -0.111 -3.046 False False
+  FADE AUDUSD  2140 -0.096  -4.698      0  700 -0.064 -1.856 False False
+  FADE NZDUSD  2156 -0.144  -6.943      0  690 -0.121 -3.315 False False
+  FADE   GOLD  2114 -0.077  -3.453      0  733 -0.044 -1.181 False False
+  FADE BTCUSD  2291 -0.145  -5.976      0 1164 -0.130 -4.294 False False
+  FADE ETHUSD  2531 -0.222  -9.735      0 1192 -0.199 -6.978 False False
+  FADE POOLED 23233 -0.114 -12.093      0 8486 -0.115 -6.631 False False
+
+B. VARIANCE-RATIO REGIME SWITCH H4 (TREND / FADE = controls): 11 gated tests, BUILD gate 0, BUILD + CHECK 0
+config market  b_n  b_avg    b_t  b_yrs  c_n  c_avg    c_t    G1    G2
+SWITCH EURUSD  306 -0.106 -1.964      2   98 -0.062 -0.599 False False
+SWITCH GBPUSD  270 -0.065 -1.053      2  111  0.063  0.625 False False
+SWITCH USDJPY  275 -0.126 -1.688      1   88  0.077  0.550 False False
+SWITCH USDCHF  310 -0.179 -2.887      0  101 -0.161 -1.492 False False
+SWITCH USDCAD  251 -0.071 -1.203      1  101 -0.143 -1.455 False False
+SWITCH AUDUSD  267 -0.171 -2.828      3  102 -0.152 -1.648 False False
+SWITCH NZDUSD  282 -0.091 -1.493      1   95 -0.249 -2.956 False False
+SWITCH   GOLD  282 -0.207 -3.288      1  102  0.080  0.707 False False
+SWITCH BTCUSD  268 -0.027 -0.225      3  161 -0.112 -1.258 False False
+SWITCH ETHUSD  337 -0.144 -1.481      1  138 -0.264 -2.971 False False
+SWITCH POOLED 2848 -0.121 -4.717      0 1097 -0.099 -2.630 False False
+ TREND EURUSD  309 -0.097 -1.186      2  106 -0.245 -2.216 False False
+ TREND GBPUSD  291 -0.035 -0.393      3  108 -0.212 -1.549 False False
+ TREND USDJPY  290 -0.008 -0.084      2   91  0.035  0.226 False False
+ TREND USDCHF  302 -0.178 -2.142      1  104 -0.189 -1.352 False False
+ TREND USDCAD  300 -0.116 -1.200      2   98 -0.101 -0.719 False False
+ TREND AUDUSD  325 -0.152 -2.064      1  110 -0.287 -2.594 False False
+ TREND NZDUSD  305 -0.076 -0.933      2  111 -0.287 -2.751 False False
+ TREND   GOLD  256  0.135  1.074      5   89  0.083  0.428 False False
+ TREND BTCUSD  254  0.699  2.751      5  118  0.667  1.470 False False
+ TREND ETHUSD  294  0.557  3.013      5  124  0.202  0.856 False False
+ TREND POOLED 2926  0.059  1.214      5 1059 -0.026 -0.304 False False
+  FADE EURUSD  503 -0.135 -3.217      1  156  0.106  1.321 False False
+  FADE GBPUSD  484 -0.038 -0.876      1  161  0.124  1.636 False False
+  FADE USDJPY  510 -0.179 -4.025      0  167 -0.100 -1.207 False False
+  FADE USDCHF  488 -0.150 -3.533      0  161 -0.037 -0.494 False False
+  FADE USDCAD  495 -0.031 -0.742      2  157 -0.016 -0.213 False False
+  FADE AUDUSD  507 -0.041 -0.991      2  168  0.062  0.873 False False
+  FADE NZDUSD  496 -0.092 -2.152      2  165 -0.050 -0.744 False False
+  FADE   GOLD  494 -0.050 -1.133      2  170  0.047  0.611 False False
+  FADE BTCUSD  564 -0.223 -4.572      0  292 -0.079 -1.325 False False
+  FADE ETHUSD  678 -0.310 -7.508      0  283 -0.156 -2.597 False False
+  FADE POOLED 5219 -0.133 -7.441      0 1880 -0.024 -0.769 False False
+
+C. MARKET INTRADAY MOMENTUM AT SETTLEMENT: 44 gated tests, BUILD gate 0, BUILD + CHECK 0
+ config market   b_n  b_avg     b_t  b_yrs  c_n  c_avg     c_t    G1    G2
+W30_all EURUSD  1547 -0.212  -8.749      0  516 -0.248  -6.468 False False
+W30_all GBPUSD  1548 -0.168  -6.627      1  516 -0.203  -4.893 False False
+W30_all USDJPY  1546 -0.193  -7.951      0  517 -0.102  -2.390 False False
+W30_all USDCHF  1545 -0.471 -20.515      0  516 -0.397  -9.754 False False
+W30_all USDCAD  1546 -0.264 -10.694      0  517 -0.394 -10.387 False False
+W30_all AUDUSD  1545 -0.341 -14.111      0  517 -0.403 -12.318 False False
+W30_all NZDUSD  1545 -0.549 -22.174      0  514 -0.548 -14.153 False False
+W30_all   GOLD  1510 -0.054  -1.947      1  513 -0.048  -1.077 False False
+W30_all BTCUSD  1435 -0.029  -1.014      2  731 -0.231  -5.426 False False
+W30_all ETHUSD  1477 -0.339 -12.247      0  731 -0.925 -25.821 False False
+W30_all POOLED 15244 -0.264 -22.234      0 5588 -0.368 -19.133 False False
+W30_thr EURUSD   477 -0.146  -3.045      2  158 -0.342  -5.042 False False
+W30_thr GBPUSD   435 -0.141  -2.960      1  149 -0.251  -3.532 False False
+W30_thr USDJPY   464 -0.122  -2.374      1  138 -0.101  -1.102 False False
+W30_thr USDCHF   454 -0.481 -10.205      0  143 -0.412  -5.069 False False
+W30_thr USDCAD   461 -0.194  -4.032      0  156 -0.334  -4.282 False False
+W30_thr AUDUSD   471 -0.273  -5.850      0  146 -0.425  -6.469 False False
+W30_thr NZDUSD   487 -0.460 -10.179      0  144 -0.567  -8.254 False False
+W30_thr   GOLD   390  0.049   0.675      4  151 -0.040  -0.442 False False
+W30_thr BTCUSD   337 -0.034  -0.444      1  175 -0.225  -2.140 False False
+W30_thr ETHUSD   361 -0.259  -3.394      0  181 -0.949 -11.220 False False
+W30_thr POOLED  4337 -0.215  -9.305      0 1541 -0.375  -9.700 False False
+W60_all EURUSD  1546 -0.144  -5.865      0  516 -0.121  -2.361 False False
+W60_all GBPUSD  1547 -0.105  -4.544      0  517 -0.077  -1.651 False False
+W60_all USDJPY  1547 -0.149  -6.062      0  514 -0.058  -1.091 False False
+W60_all USDCHF  1546 -0.303 -12.670      0  517 -0.315  -8.248 False False
+W60_all USDCAD  1546 -0.191  -7.500      0  517 -0.223  -4.720 False False
+W60_all AUDUSD  1547 -0.213  -8.912      0  517 -0.191  -4.001 False False
+W60_all NZDUSD  1546 -0.366 -15.159      0  516 -0.349  -9.001 False False
+W60_all   GOLD  1511 -0.016  -0.570      2  513  0.021   0.480 False False
+W60_all BTCUSD  1436  0.019   0.642      4  731 -0.103  -2.345 False False
+W60_all ETHUSD  1480 -0.150  -5.300      0  731 -0.543 -13.906 False False
+W60_all POOLED 15252 -0.163 -13.568      0 5589 -0.206  -9.012 False False
+W60_thr EURUSD   471 -0.107  -2.538      1  153 -0.156  -2.270 False False
+W60_thr GBPUSD   425 -0.108  -2.203      1  145 -0.090  -1.159 False False
+W60_thr USDJPY   463 -0.122  -2.267      2  136 -0.126  -1.504 False False
+W60_thr USDCHF   455 -0.332  -7.379      0  139 -0.281  -3.767 False False
+W60_thr USDCAD   470 -0.140  -3.055      0  144 -0.214  -2.983 False False
+W60_thr AUDUSD   456 -0.159  -3.561      0  153 -0.268  -3.920 False False
+W60_thr NZDUSD   481 -0.355  -8.337      0  142 -0.325  -3.670 False False
+W60_thr   GOLD   373  0.104   1.398      4  141  0.075   0.817 False False
+W60_thr BTCUSD   332  0.052   0.550      3  174 -0.086  -0.731 False False
+W60_thr ETHUSD   371 -0.061  -0.785      2  178 -0.467  -4.861 False False
+W60_thr POOLED  4297 -0.135  -5.715      0 1505 -0.198  -4.831 False False

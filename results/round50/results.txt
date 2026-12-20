@@ -1,0 +1,9 @@
+Round 50: 200-day bear-market guard on the gold bot (plan: results/ROUND50_PLAN.md). Bot backtest trades; $ = R x $33.
+
+   2013-16: all 45 trades +0.011R $+0.4/month drop $-267 | guarded 21 trades -0.151R $-2.4/month drop $-169 (at equal drop $-3.8) | removed 24 trades, 11 winners, sum +3.7R
+   2017-22: all 101 trades +0.263R $+12.2/month drop $-278 | guarded 72 trades +0.318R $+10.5/month drop $-204 (at equal drop $+14.3) | removed 29 trades, 13 winners, sum +3.6R
+   2023-24: all 39 trades +0.434R $+23.3/month drop $-104 | guarded 38 trades +0.404R $+21.1/month drop $-104 (at equal drop $+21.1) | removed 1 trades, 1 winners, sum +1.6R
+   2025-26: all 45 trades +0.429R $+27.7/month drop $-114 | guarded 41 trades +0.377R $+22.2/month drop $-151 (at equal drop $+16.8) | removed 4 trades, 3 winners, sum +3.9R
+   2017-26: all 185 trades +0.339R $+17.4/month drop $-376 | guarded 151 trades +0.356R $+14.9/month drop $-305 (at equal drop $+18.3) | removed 34 trades, 17 winners, sum +9.1R
+
+Gate: 2013-16 better and smaller drop: False; 2017-26 money at equal drop not worse and >= 80% kept: True -> fail

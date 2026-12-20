@@ -1,0 +1,36 @@
+== 1h
+   EURUSD      5416 trades (45.5/month) win  55% avg -0.040R t  -6.7 | build -0.041 check -0.036 exam -0.040 | double spread -0.094 | swap nights/trade 0.1 -> fail
+   GBPUSD      5449 trades (45.8/month) win  56% avg -0.036R t  -5.9 | build -0.037 check -0.035 exam -0.036 | double spread -0.085 | swap nights/trade 0.1 -> fail
+   USDJPY      5153 trades (43.3/month) win  58% avg -0.036R t  -6.2 | build -0.043 check -0.010 exam -0.044 | double spread -0.082 | swap nights/trade 0.1 -> fail
+   USDCHF      5422 trades (45.6/month) win  51% avg -0.068R t -11.0 | build -0.057 check -0.056 exam -0.113 | double spread -0.154 | swap nights/trade 0.1 -> fail
+   USDCAD      5264 trades (44.2/month) win  53% avg -0.045R t  -7.7 | build -0.034 check -0.056 exam -0.067 | double spread -0.109 | swap nights/trade 0.1 -> fail
+   AUDUSD      5414 trades (45.5/month) win  54% avg -0.050R t  -9.2 | build -0.040 check -0.070 exam -0.060 | double spread -0.117 | swap nights/trade 0.1 -> fail
+   NZDUSD      5419 trades (45.5/month) win  47% avg -0.081R t -14.8 | build -0.071 check -0.085 exam -0.106 | double spread -0.179 | swap nights/trade 0.1 -> fail
+   GOLD        4950 trades (41.6/month) win  60% avg -0.024R t  -4.0 | build -0.039 check -0.017 exam +0.016 | double spread -0.054 | swap nights/trade 0.1 -> fail
+   BTCUSD      6364 trades (55.8/month) win  43% avg -0.203R t -21.5 | build -0.330 check -0.073 exam -0.037 | double spread -0.351 | swap nights/trade 0.1 -> fail
+   US500Cash   4814 trades (40.5/month) win  61% avg -0.026R t  -3.7 | build -0.034 check -0.012 exam -0.018 | double spread -0.056 | swap nights/trade 0.1 -> fail
+   US100Cash   4988 trades (41.9/month) win  60% avg -0.032R t  -4.4 | build -0.047 check -0.006 exam -0.010 | double spread -0.065 | swap nights/trade 0.1 -> fail
+== 4h
+   EURUSD      1332 trades (11.2/month) win  56% avg -0.019R t  -1.9 | build -0.023 check -0.013 exam -0.015 | double spread -0.045 | swap nights/trade 0.8 -> fail
+   GBPUSD      1344 trades (11.3/month) win  57% avg -0.020R t  -1.9 | build -0.020 check -0.016 exam -0.021 | double spread -0.044 | swap nights/trade 0.7 -> fail
+   USDJPY      1243 trades (10.4/month) win  60% avg -0.032R t  -2.8 | build -0.035 check -0.015 exam -0.040 | double spread -0.056 | swap nights/trade 0.7 -> fail
+   USDCHF      1290 trades (10.8/month) win  54% avg -0.058R t  -5.1 | build -0.048 check -0.064 exam -0.087 | double spread -0.103 | swap nights/trade 0.7 -> fail
+   USDCAD      1311 trades (11.0/month) win  58% avg -0.015R t  -1.5 | build -0.003 check -0.026 exam -0.050 | double spread -0.049 | swap nights/trade 0.7 -> fail
+   AUDUSD      1326 trades (11.1/month) win  57% avg -0.047R t  -4.5 | build -0.037 check -0.080 exam -0.042 | double spread -0.083 | swap nights/trade 0.7 -> fail
+   NZDUSD      1337 trades (11.2/month) win  52% avg -0.058R t  -5.9 | build -0.050 check -0.100 exam -0.041 | double spread -0.114 | swap nights/trade 0.7 -> fail
+   GOLD        1246 trades (10.5/month) win  60% avg -0.037R t  -3.3 | build -0.051 check -0.025 exam -0.006 | double spread -0.052 | swap nights/trade 0.7 -> fail
+   BTCUSD      1527 trades (13.4/month) win  48% avg -0.121R t  -9.8 | build -0.195 check -0.047 exam -0.029 | double spread -0.219 | swap nights/trade 0.5 -> fail
+   US500Cash   1187 trades (10.0/month) win  66% avg +0.002R t  +0.2 | build +0.000 check +0.007 exam +0.005 | double spread -0.011 | swap nights/trade 0.6 -> fail
+   US100Cash   1235 trades (10.4/month) win  62% avg -0.012R t  -1.0 | build -0.036 check +0.041 exam +0.004 | double spread -0.025 | swap nights/trade 0.7 -> fail
+== D1  (control)
+   EURUSD       228 trades ( 2.1/month) win  57% avg -0.031R t  -1.5 | build -0.032 check +0.030 exam -0.096 | double spread -0.055 | swap nights/trade 3.8 -> fail
+   GBPUSD       233 trades ( 2.1/month) win  63% avg -0.010R t  -0.4 | build -0.046 check +0.063 exam +0.023 | double spread -0.039 | swap nights/trade 3.3 -> fail
+   USDJPY       197 trades ( 2.0/month) win  62% avg -0.005R t  -0.2 | build -0.023 check +0.031 exam +0.028 | double spread -0.032 | swap nights/trade 3.2 -> fail
+   USDCHF       224 trades ( 2.1/month) win  56% avg -0.044R t  -2.0 | build -0.057 check -0.021 exam -0.027 | double spread -0.098 | swap nights/trade 3.4 -> fail
+   USDCAD       216 trades ( 2.0/month) win  58% avg -0.015R t  -0.7 | build +0.013 check -0.044 exam -0.080 | double spread -0.046 | swap nights/trade 3.8 -> fail
+   AUDUSD       216 trades ( 2.0/month) win  55% avg -0.073R t  -2.8 | build -0.069 check -0.078 exam -0.080 | double spread -0.111 | swap nights/trade 3.7 -> fail
+   NZDUSD       232 trades ( 2.1/month) win  55% avg -0.079R t  -3.4 | build -0.080 check -0.055 exam -0.102 | double spread -0.129 | swap nights/trade 3.7 -> fail
+   GOLD         189 trades ( 1.9/month) win  60% avg -0.031R t  -1.2 | build -0.051 check -0.015 exam +0.022 | double spread -0.037 | swap nights/trade 3.3 -> fail
+   BTCUSD       257 trades ( 2.4/month) win  58% avg -0.070R t  -2.6 | build -0.118 check +0.009 exam -0.046 | double spread -0.098 | swap nights/trade 2.6 -> fail
+   US500Cash    192 trades ( 1.9/month) win  69% avg +0.056R t  +2.0 | build +0.027 check +0.086 exam +0.102 | double spread +0.052 | swap nights/trade 3.0 -> fail
+   US100Cash    196 trades ( 1.8/month) win  67% avg +0.061R t  +2.2 | build +0.048 check +0.111 exam +0.052 | double spread +0.054 | swap nights/trade 3.1 -> fail

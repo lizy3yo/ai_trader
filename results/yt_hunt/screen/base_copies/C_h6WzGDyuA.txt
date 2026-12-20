@@ -1,0 +1,88 @@
+# I Backtested 9 Trading Strategies on 6 Years of Data — Only 1 Won
+# channel: Autopilot Ledger (https://www.youtube.com/channel/UCgpLzHVuq-QkoWTNLYXHeng)
+# url: https://www.youtube.com/watch?v=C_h6WzGDyuA
+# uploaded: 20261019 | views: 9 | duration 4.0 min | model base.en beam 1
+
+[00:00] I gave an AI trading bought $997 of fake money.
+[00:05] One job, beat the market.
+[00:07] One rule, show every receipt.
+[00:09] This is the whole story, the setup, the wins, the wipeouts,
+[00:13] and the one strategy that beat the S&P.
+[00:16] It started with a backtest.
+[00:19] Five famous strategies.
+[00:21] Ten weeks of real crypto data.
+[00:23] Real fees, a quarter percent per side plus slippage.
+[00:27] The famous moving average crossover.
+[00:30] It lost more than half its value to fees.
+[00:32] The RSI scalper.
+[00:34] Down 68%.
+[00:36] One EMA variant lost 88.
+[00:39] Only one survived.
+[00:41] Supertrend on 15-minute bars.
+[00:44] Up 3.69%.
+[00:46] Not exciting, but the only one that didn't bleed.
+[00:49] So the bot went live on paper money,
+[00:52] running supertrend on crypto.
+[00:54] Small size.
+[00:56] One safety rule above everything.
+[00:58] A circuit breaker.
+[00:59] Drop 2% in a day, and everything stops until tomorrow.
+[01:04] Every week, one receipt.
+[01:06] Winds and losses unfiltered.
+[01:08] Then I ran everything on six years of data,
+[01:11] including the 2022 bear market.
+[01:15] And the champion died.
+[01:16] Supertrend went from plus 3.7% to minus 44.6.
+[01:22] Worst drawdown, 82%.
+[01:25] The grid bot died too, from plus 2.4% to minus 10.3.
+[01:30] And every other intraday system lost between 96 and 99.6%.
+[01:37] The fee wall grinds everything to dust.
+[01:40] But first, like share and subscribe.
+[01:43] Because what I tested, next changed the entire project.
+[01:47] I stopped researching day trading.
+[01:50] Under 1% of day traders ever profit.
+[01:53] Instead, I found strategies with decades of published evidence.
+[01:57] Slow ones.
+[01:59] Monthly signals, not minute bars.
+[02:01] Nine of them.
+[02:03] Five from the academic literature.
+[02:06] Four from social media.
+[02:07] The ICT systems and breakout strategies
+[02:11] everyone sells courses about.
+[02:13] The four social media systems all lost.
+[02:16] The ICT strategy had a real 67% win rate.
+[02:21] And still lost 10% because the wins were tiny.
+[02:24] Win rate without expectancy is a trap.
+[02:28] The slow system survived.
+[02:30] But here's the brutal part.
+[02:31] Not one of them beat simply holding the S and P 500.
+[02:36] The S and P returned 107%.
+[02:39] The best slow system managed 55.
+[02:42] Except one.
+[02:44] Crypto weekly momentum.
+[02:46] Hold the coins with a positive last four weeks.
+[02:49] Sell the rest.
+[02:50] Rebalance weekly.
+[02:52] 954% total.
+[02:55] About nine times the S and P.
+[02:57] The honest asterisk.
+[02:59] Almost half of that came from the 2021 mania.
+[03:03] The drawdown was 68%.
+[03:05] And the last two years were flat to down.
+[03:08] A backtest can't tell you if it works now.
+[03:11] So on October 19th, I put it live on paper money.
+[03:15] First signal, only Bitcoin qualified.
+[03:18] I bought $19.89 of Bitcoin.
+[03:22] The strategy doesn't know my name.
+[03:24] It doesn't know yours either.
+[03:26] It just reads four weeks of price history and acts.
+[03:30] This is not financial advice.
+[03:32] This is an experiment with fake money.
+[03:35] And if this strategy is dead in this market,
+[03:37] you'll watch it die in real time.
+[03:40] One more honest number.
+[03:42] The live test is running on $20 of real deployment, not 500.
+[03:47] Sizing stays small until the receipts earn it.
+[03:51] Next video, the YouTube money math.
+[03:54] Five million views, $200.
+[03:57] And why that changes everything about this channel.

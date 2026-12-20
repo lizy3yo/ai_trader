@@ -1,0 +1,31 @@
+
+B. 2017-26, GOLD 1-minute, New York clock, today's XM spread (round 27), $33 a trade
+   234,883 signals; median stop $0.80 an ounce; spread = 26% of the stop
+   X1 1R    both   all hours: BUILD n 58,848 win 33% -0.343R (t -86.4, $-11.30 a trade, $-357.8 a day) | CHECK n 20,013 win 34% -0.316R (t -46.2, $-10.43 a trade, $-336.0 a day) | EXAM n 19,171 win 40% -0.199R (t -26.2, $-6.56 a trade, $-212.3 a day)
+                   no costs: BUILD -0.012R | CHECK -0.000R | EXAM -0.003R   1.5x spread: BUILD -0.469R | CHECK -0.447R | EXAM -0.284R   -> fail
+                   London-NY only: BUILD n 24,337 -0.254R (no costs -0.008) | CHECK n 8,199 -0.206R (no costs +0.021) | EXAM n 7,851 -0.175R (no costs -0.015)
+   X1 1R    shorts all hours: BUILD n 32,296 win 30% -0.400R (t -75.9, $-13.20 a trade, $-229.3 a day) | CHECK n 10,739 win 30% -0.391R (t -43.5, $-12.90 a trade, $-223.0 a day) | EXAM n 9,910 win 39% -0.212R (t -21.3, $-7.00 a trade, $-117.2 a day)
+                   no costs: BUILD -0.003R | CHECK -0.011R | EXAM +0.020R   1.5x spread: BUILD -0.559R | CHECK -0.555R | EXAM -0.322R   -> fail
+                   London-NY only: BUILD n 12,695 -0.277R (no costs +0.003) | CHECK n 4,298 -0.231R (no costs +0.026) | EXAM n 4,030 -0.173R (no costs +0.011)
+   X1 1R    longs  all hours: BUILD n 26,681 win 36% -0.274R (t -45.9, $-9.04 a trade, $-129.8 a day) | CHECK n 9,295 win 38% -0.230R (t -22.2, $-7.59 a trade, $-113.7 a day) | EXAM n 9,282 win 41% -0.184R (t -16.0, $-6.08 a trade, $-95.3 a day)
+                   no costs: BUILD -0.019R | CHECK +0.009R | EXAM -0.024R   1.5x spread: BUILD -0.347R | CHECK -0.307R | EXAM -0.241R   -> fail
+                   London-NY only: BUILD n 11,664 -0.229R (no costs -0.017) | CHECK n 3,906 -0.179R (no costs +0.015) | EXAM n 3,823 -0.178R (no costs -0.038)
+   X2 2R    both   all hours: BUILD n 48,764 win 22% -0.342R (t -59.8, $-11.29 a trade, $-296.2 a day) | CHECK n 16,259 win 23% -0.325R (t -32.8, $-10.73 a trade, $-280.9 a day) | EXAM n 15,334 win 27% -0.187R (t -17.0, $-6.18 a trade, $-160.1 a day)
+                   no costs: BUILD -0.001R | CHECK +0.007R | EXAM +0.020R   1.5x spread: BUILD -0.476R | CHECK -0.459R | EXAM -0.280R   -> fail
+                   London-NY only: BUILD n 20,217 -0.238R (no costs +0.010) | CHECK n 6,715 -0.207R (no costs +0.019) | EXAM n 6,359 -0.168R (no costs +0.004)
+   X2 2R    shorts all hours: BUILD n 27,584 win 20% -0.399R (t -53.7, $-13.15 a trade, $-195.2 a day) | CHECK n 9,060 win 20% -0.406R (t -32.2, $-13.38 a trade, $-195.3 a day) | EXAM n 8,094 win 26% -0.207R (t -13.9, $-6.83 a trade, $-93.4 a day)
+                   no costs: BUILD +0.012R | CHECK -0.019R | EXAM +0.033R   1.5x spread: BUILD -0.565R | CHECK -0.564R | EXAM -0.326R   -> fail
+                   London-NY only: BUILD n 10,743 -0.259R (no costs +0.033) | CHECK n 3,599 -0.233R (no costs +0.016) | EXAM n 3,336 -0.155R (no costs +0.033)
+   X2 2R    longs  all hours: BUILD n 21,407 win 24% -0.272R (t -30.7, $-8.98 a trade, $-103.4 a day) | CHECK n 7,263 win 26% -0.226R (t -14.5, $-7.47 a trade, $-87.3 a day) | EXAM n 7,290 win 28% -0.166R (t -10.2, $-5.47 a trade, $-67.4 a day)
+                   no costs: BUILD -0.014R | CHECK +0.030R | EXAM +0.006R   1.5x spread: BUILD -0.345R | CHECK -0.310R | EXAM -0.226R   -> fail
+                   London-NY only: BUILD n 9,515 -0.218R (no costs -0.011) | CHECK n 3,132 -0.178R (no costs +0.021) | EXAM n 3,039 -0.180R (no costs -0.023)
+   X3 ride  both   all hours: BUILD n 61,477 win 16% -0.364R (t -70.7, $-12.03 a trade, $-397.7 a day) | CHECK n 20,750 win 16% -0.338R (t -38.0, $-11.15 a trade, $-372.4 a day) | EXAM n 19,181 win 20% -0.201R (t -17.3, $-6.63 a trade, $-214.9 a day)
+                   no costs: BUILD -0.019R | CHECK +0.001R | EXAM +0.016R   1.5x spread: BUILD -0.488R | CHECK -0.461R | EXAM -0.297R   -> fail
+                   London-NY only: BUILD n 24,662 -0.272R (no costs -0.006) | CHECK n 8,172 -0.205R (no costs +0.040) | EXAM n 7,682 -0.174R (no costs +0.002)
+   X3 ride  shorts all hours: BUILD n 31,471 win 15% -0.431R (t -56.9, $-14.23 a trade, $-240.9 a day) | CHECK n 10,381 win 15% -0.409R (t -30.0, $-13.49 a trade, $-225.4 a day) | EXAM n 9,291 win 19% -0.231R (t -13.3, $-7.64 a trade, $-119.8 a day)
+                   no costs: BUILD -0.020R | CHECK -0.013R | EXAM -0.002R   1.5x spread: BUILD -0.590R | CHECK -0.567R | EXAM -0.354R   -> fail
+                   London-NY only: BUILD n 12,093 -0.305R (no costs +0.004) | CHECK n 4,041 -0.229R (no costs +0.041) | EXAM n 3,696 -0.179R (no costs +0.002)
+   X3 ride  longs  all hours: BUILD n 30,007 win 17% -0.294R (t -42.4, $-9.72 a trade, $-156.8 a day) | CHECK n 10,370 win 18% -0.267R (t -23.4, $-8.80 a trade, $-147.0 a day) | EXAM n 9,891 win 20% -0.173R (t -11.1, $-5.69 a trade, $-95.1 a day)
+                   no costs: BUILD -0.018R | CHECK +0.013R | EXAM +0.033R   1.5x spread: BUILD -0.372R | CHECK -0.347R | EXAM -0.241R   -> fail
+                   London-NY only: BUILD n 12,569 -0.240R (no costs -0.015) | CHECK n 4,131 -0.180R (no costs +0.039) | EXAM n 3,987 -0.170R (no costs +0.002)
+   Gate: 0 of 9 pass

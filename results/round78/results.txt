@@ -1,0 +1,43 @@
+Round 78: is gold's ribbon-pullback long family real? (plan: results/ROUND78_PLAN.md). From round 77's grid; today's XM costs; $ = R x $33.
+
+A. Families: share of versions positive / family $ a month / family t (2017-22 | 2023-24 | 2025-26):
+   F: LONG, RIBBON/HTF, ACTIVE, 15/30m    (1920 versions): 72% pos, $+8/mo, t 2.00, 138 tr | 38% pos, $-1/mo, t -0.26, 44 tr | 67% pos, $+7/mo, t 1.04, 51 tr
+   control: no filter (NONE)              (960 versions): 50% pos, $+2/mo, t 0.33, 279 tr | 25% pos, $-8/mo, t -1.08, 84 tr | 57% pos, $+7/mo, t 0.67, 97 tr
+   control: all hours (ALL)               (1920 versions): 51% pos, $+2/mo, t 0.22, 370 tr | 44% pos, $-0/mo, t -0.02, 124 tr | 90% pos, $+29/mo, t 1.94, 116 tr
+   control: SHORT mirror                  (1920 versions): 38% pos, $-1/mo, t -0.32, 123 tr | 37% pos, $-4/mo, t -0.76, 38 tr | 62% pos, $+7/mo, t 1.00, 45 tr
+   F by exit / filter / bar size ($ a month 2017-22 | 2023-24 | 2025-26):
+      exit R2: $+7 (81% pos) | $-2 (37% pos) | $+5 (71% pos)
+      exit MM: $+9 (78% pos) | $+2 (53% pos) | $+10 (79% pos)
+      exit T8: $-0 (47% pos) | $-2 (29% pos) | $-5 (36% pos)
+      exit T21: $+4 (67% pos) | $-2 (33% pos) | $+2 (66% pos)
+      exit T55: $+13 (81% pos) | $-3 (33% pos) | $+11 (77% pos)
+      exit SWING: $+16 (81% pos) | $+1 (45% pos) | $+16 (75% pos)
+      filter RIBBON: $+8 (76% pos) | $-4 (32% pos) | $-1 (52% pos)
+      filter HTF: $+8 (68% pos) | $+1 (44% pos) | $+15 (83% pos)
+      bar 15: $+8 (75% pos) | $-3 (36% pos) | $+3 (54% pos)
+      bar 30: $+8 (70% pos) | $+0 (41% pos) | $+10 (81% pos)
+
+B. Random timing (2017-22) for 20 sampled members of F:
+   30m wave 3 ATR pullback 14-38% turn 5 LONG HTF ACTIVE exit=T55                : real -0.479R vs random -0.028R -> beat 0%
+   15m wave 4 ATR pullback 24-50% turn 3 LONG HTF ACTIVE exit=MM                 : real +0.301R vs random -0.050R -> beat 100%
+   30m wave 2 ATR pullback 24-50% turn 3 LONG RIBBON ACTIVE exit=R2              : real +0.299R vs random -0.095R -> beat 100%
+   15m wave 6 ATR pullback 50-79% turn 3 LONG HTF ACTIVE exit=T21                : real -0.091R vs random -0.053R -> beat 30%
+   15m wave 6 ATR pullback 50-79% turn 5 LONG HTF ACTIVE exit=SWING              : real +0.063R vs random -0.151R -> beat 86%
+   30m wave 3 ATR pullback 38-62% turn 5 LONG RIBBON ACTIVE exit=T8              : real +0.035R vs random -0.054R -> beat 72%
+   15m wave 3 ATR pullback 24-50% turn 3 LONG HTF ACTIVE exit=SWING              : real +0.683R vs random -0.030R -> beat 100%
+   15m wave 4 ATR pullback 50-79% turn 3 LONG HTF ACTIVE exit=R2                 : real +0.049R vs random -0.056R -> beat 78%
+   15m wave 3 ATR pullback 24-50% turn 5 LONG HTF ACTIVE exit=R2                 : real +0.403R vs random -0.042R -> beat 100%
+   30m wave 6 ATR pullback 14-38% turn 3 LONG RIBBON ACTIVE exit=T21             : real +0.446R vs random -0.040R -> beat 98%
+   15m wave 4 ATR pullback 38-62% turn 1 LONG HTF ACTIVE exit=T21                : real -0.016R vs random -0.074R -> beat 86%
+   30m wave 4 ATR pullback 38-62% turn 1 LONG HTF ACTIVE exit=T8                 : real -0.020R vs random -0.048R -> beat 68%
+   15m wave 4 ATR pullback 50-79% turn 2 LONG RIBBON ACTIVE exit=T21             : real +0.131R vs random -0.084R -> beat 95%
+   15m wave 4 ATR pullback 24-79% turn 5 LONG HTF ACTIVE exit=T21                : real +0.169R vs random -0.034R -> beat 100%
+   15m wave 6 ATR pullback 14-38% turn 1 LONG HTF ACTIVE exit=R2                 : real +0.138R vs random -0.100R -> beat 100%
+   30m wave 2 ATR pullback 24-50% turn 5 LONG HTF ACTIVE exit=SWING              : real +0.265R vs random -0.005R -> beat 92%
+   15m wave 2 ATR pullback 50-79% turn 1 LONG HTF ACTIVE exit=T21                : real -0.029R vs random -0.047R -> beat 64%
+   15m wave 2 ATR pullback 24-79% turn 3 LONG HTF ACTIVE exit=T21                : real -0.014R vs random -0.065R -> beat 84%
+   30m wave 3 ATR pullback 14-38% turn 1 LONG RIBBON ACTIVE exit=T55             : real +0.672R vs random -0.052R -> beat 100%
+   15m wave 2 ATR pullback 24-50% turn 2 LONG RIBBON ACTIVE exit=T55             : real +0.173R vs random -0.058R -> beat 99%
+   median beat 93%
+
+C. Verdict: 1 (family $ > 0 all periods, t >= 2 / >= 1) NO; 2 (> half positive 2023-24 and 2025-26) NO; 3 (filter beats no filter) yes; 4 (random timing >= 90%) yes -> not a real family

@@ -1,0 +1,112 @@
+[
+ {
+  "id": "eynxyoKgpng",
+  "verdict": "not_strategy",
+  "family": "TA full course (S/R, break and retest, ATR stops)",
+  "style": "Swing",
+  "market_tf": "Forex, mixed TF",
+  "claim": "none (8.5h course, ends with mentorship sales pitch)",
+  "rule": "Generic teaching: break and retest of S/R zone, stop beyond the level, target at previous high/structure, ATR used to size stop (e.g. 67 pips ATR gives 97 pip stop, about 1.4x-1.5x ATR). No single complete rule set.",
+  "own_test": "",
+  "note": "Educational course with no complete mechanical strategy; the parts overlap support/resistance and break-and-retest families."
+ },
+ {
+  "id": "w3nwil4KV-8",
+  "verdict": "duplicate",
+  "family": "chart patterns (triangles, flags, double tops) / break-and-retest",
+  "style": "Swing",
+  "market_tf": "Forex (EURUSD etc), mostly 1h-4h",
+  "claim": "none stated as a result; examples only",
+  "rule": "CEST: price above 50 EMA, pullback never touches 50 EMA, multiple swing highs/lows; enter on candle closing above flag trendline; entry candle >= 0.5 ATR; stop under swing low or entry candle; target 1.4R, then breakeven and trail. Double bottom/top <30 candles, close beyond neckline, stop 2 ATR, 1.4R.",
+  "own_test": "",
+  "note": "Flag/double-top breakouts plus break-and-retest with 50 EMA filter: tested chart pattern and break-and-retest families."
+ },
+ {
+  "id": "hTDVTH8umR8",
+  "verdict": "duplicate",
+  "family": "MA pullbacks (EMA ribbons/stacks) + support/resistance candlestick",
+  "style": "Swing",
+  "market_tf": "Forex, 1h-4h",
+  "claim": "none; live trades 'one loss two wins'",
+  "rule": "20/50/200 MAs fanned out (space between them); wait for touch of 20 or 200 MA at a horizontal level; enter on hammer or selling-pressure candle; stop beyond candle/level; target 1.4R. Also double bottom/top second test touching 50 MA.",
+  "own_test": "",
+  "note": "MA touch pullback with candle trigger and fan-out filter equals tested MA pullback / ribbon and candlestick families."
+ },
+ {
+  "id": "U_i1uKYI6Ug",
+  "verdict": "duplicate",
+  "family": "support/resistance + candlestick patterns (hammer, engulfing, double bottom)",
+  "style": "Swing",
+  "market_tf": "Forex, 1h-4h",
+  "claim": "none",
+  "rule": "Level tested 2+ times, or role-reversal in trend. Entry: hammer (close in top 33.3% of candle range) or engulfing (body bigger than prior, colour change), or double bottom whose second low wicks into zone with no body close below, then green candle. Stop under pattern; target previous resistance.",
+  "own_test": "",
+  "note": "Buying at support with hammer/engulfing/double bottom: tested support/resistance, candlestick and chart pattern families."
+ },
+ {
+  "id": "tvij0lImOPY",
+  "verdict": "duplicate",
+  "family": "support/resistance, supply and demand, break-and-retest",
+  "style": "Swing",
+  "market_tf": "Forex/stocks/crypto, 4h with 1h entry",
+  "claim": "87% return in Forex this year, 42% stocks, 120% crypto in 2023, trading twice a week",
+  "rule": "Level tested 2+ times; trend continuation: price above 50 EMA, bullish engulfing closing above previous high (colour change) at level, stop below swing low, target 1.4R. Counter-trend: double top at level on one TF lower, red candle entry, stop above double top, 1.4R.",
+  "own_test": "",
+  "note": "Role-reversal / level reaction with engulfing or double top trigger: tested S/R, supply-demand and candlestick families."
+ },
+ {
+  "id": "iyevbcom-Ss",
+  "verdict": "duplicate",
+  "family": "support/resistance + candlestick patterns (shooting star, hammer, engulfing)",
+  "style": "Swing",
+  "market_tf": "Forex, 1h-4h",
+  "claim": "none; says 60% win at 1:1 would be an edge",
+  "rule": "Trend continuation or counter-trend at a level: enter at close of hammer/shooting star or engulfing candle; stop 1 ATR beyond high/low or beyond entry candle; target 1:1 reward-risk or previous structure.",
+  "own_test": "",
+  "note": "Level plus hammer/engulfing entry: tested support/resistance and candlestick families."
+ },
+ {
+  "id": "ZTIj7YDrQPo",
+  "verdict": "duplicate",
+  "family": "RSI levels (momentum use, RSI(10) oversold/overbought)",
+  "style": "Day trading",
+  "market_tf": "Forex (CADJPY, EURUSD), 1h-ish",
+  "claim": "65% win rate, 32 of 49 trades in 3 months",
+  "rule": "RSI(10): first time it goes oversold (<30) after a reset, short at that candle close (momentum, not reversal); stop just above entry candle; target 1.4-1.5R. Overbought mirrors long. Re-enter only after pullback to 20 MA.",
+  "own_test": "",
+  "note": "Inverse RSI-level signal with 1.4R target: tested RSI levels family (number of trades 49 is small)."
+ },
+ {
+  "id": "A63gPm-48Ks",
+  "verdict": "duplicate",
+  "family": "chart patterns (triangles, flags, double tops) with 200 EMA trend",
+  "style": "Swing",
+  "market_tf": "EURUSD, intraday-to-daily",
+  "claim": "none",
+  "rule": "Break above 200 EMA, pullback, then new high; trade flag/pennant/ascending-descending triangle breakout in trend direction; triangle allowed anywhere between prior low and higher high. Stop and target not specified numerically.",
+  "own_test": "",
+  "note": "Flag/pennant/triangle breakouts with 200 EMA filter: tested chart-pattern family; rules are partly subjective."
+ },
+ {
+  "id": "nY7gXqWR8eE",
+  "verdict": "duplicate",
+  "family": "RSI divergence / levels + chart patterns at support/resistance",
+  "style": "Swing",
+  "market_tf": "Forex, 4h entry with daily levels",
+  "claim": "none; shows USDCAD example trades",
+  "rule": "Price inside daily structure zone; daily and 4h RSI(14) below 30 (or above 70); optional RSI divergence on 4h; enter on double bottom/top or head-and-shoulders neckline break with buying/selling candle; stop beyond zone; target 2R.",
+  "own_test": "",
+  "note": "RSI extreme plus divergence plus S/R plus double top/bottom: all tested families."
+ },
+ {
+  "id": "2Q3ozkuF17s",
+  "verdict": "new",
+  "family": "Harmonic patterns (Gartley / Cypher)",
+  "style": "Day trading",
+  "market_tf": "Forex, 15m-1h",
+  "claim": "34 pips on one live Gartley trade",
+  "rule": "Gartley XABCD: B retraces 0.618 of XA but not beyond 0.786; C retraces at least 0.618 of AB, not past A; D at 0.786 of XA (or 1.27 extension if not aligned); enter at D, stop beyond X, target 0.382 retrace of AD.",
+  "own_test": "",
+  "note": "Reclassified by the lead: harmonic XABCD ratios are not in the tested families; coded on a causal ZigZag (results/TTC_PLAN.md R4). Harmonic pattern is a Fibonacci ratio entry on swings; closest tested family is Fibonacci/0.618/0.88; heavy pattern-detection subjectivity."
+ }
+]

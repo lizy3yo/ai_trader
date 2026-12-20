@@ -1,0 +1,20 @@
+Round 41: turn of the month, long gold / crypto (plan: results/ROUND41_PLAN.md). Today's XM costs; 1R = one daily ATR at entry; $ = R x $33.
+
+   GOLD   TOM5: fail; random copies +0.035R (beat 58%); x1.5 +0.047 / +0.162; old spreads 2017-22 +0.039
+        BUILD: 72 trades, win 50%, avg +0.055R, $+2/month, t 0.30, years up 3/6, worst drop $-400
+        CHECK: 24 trades, win 50%, avg +0.168R, $+6/month, t 0.42, years up 1/2, worst drop $-299
+        EXAM: 21 trades, win 62%, avg +0.681R, $+21/month, t 1.76, years up 1/2, worst drop $-135
+   GOLD   TOM3: fail; random copies -0.012R (beat 97%); x1.5 +0.259 / +0.030; old spreads 2017-22 +0.251
+        BUILD: 72 trades, win 56%, avg +0.267R, $+9/month, t 1.78, years up 6/6, worst drop $-161
+        CHECK: 24 trades, win 42%, avg +0.038R, $+1/month, t 0.13, years up 1/2, worst drop $-223
+        EXAM: 21 trades, win 57%, avg +0.381R, $+11/month, t 1.33, years up 1/2, worst drop $-123
+   CRYPTO TOM5: pass 1; random copies +0.279R (beat 100%); x1.5 +0.710 / -0.416; old spreads 2017-22 +0.613
+        BUILD: 144 trades, win 59%, avg +0.721R, $+48/month, t 2.97, years up 4/6, worst drop $-368
+        CHECK: 48 trades, win 33%, avg -0.397R, $-26/month, t -1.53, years up 0/2, worst drop $-715
+        EXAM: 42 trades, win 57%, avg -0.069R, $-4/month, t -0.18, years up 1/2, worst drop $-474
+   CRYPTO TOM3: fail; random copies +0.252R (beat 90%); x1.5 +0.458 / -0.278; old spreads 2017-22 +0.362
+        BUILD: 144 trades, win 58%, avg +0.470R, $+31/month, t 3.00, years up 6/6, worst drop $-250
+        CHECK: 48 trades, win 42%, avg -0.258R, $-17/month, t -1.19, years up 1/2, worst drop $-601
+        EXAM: 42 trades, win 62%, avg +0.056R, $+3/month, t 0.19, years up 1/2, worst drop $-235
+
+Summary: 0 of 4 pass.

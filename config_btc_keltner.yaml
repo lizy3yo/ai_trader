@@ -1,0 +1,80 @@
+# ============================================================
+# Crypto Keltner breakout (BTCUSD, 4-hour chart) - DEMO FORWARD TEST.
+# Found by the YouTube hunt, batch 11 (AlgoTrading Strategies, youtube.com/watch?v=DhnwMO6bjQg).
+#
+# Rule: at each 4h close, if the close crosses above EMA(24) + 2 x ATR(24), buy at
+# the next open. Exit at the next open after a close below EMA(24) (the middle line).
+# Longs only. Broker-side backup stop 3 x ATR(24) (keeps the edge: +1.08R vs +1.10R
+# with no stop, per 2 ATR, BTC+ETH 2013-2026); no fixed target (atr_tp_mult very wide).
+#
+# Evidence (XM costs + swaps, BTC+ETH 4h): 412 trades, +1.10R per 2 ATR, t 4.9; survives
+# length 12/36, x1/x3, double spread, 8h bars, a late fill; beats all random entries.
+# Weak spots: crypto only; 2021+ much weaker (+0.45R per 2 ATR, t 2.4); half the profit
+# from the 10 best trades; same edge as the Bollinger + Force Index find.
+# Purpose here: forward-test on the XM DEMO before any real money.
+# ============================================================
+
+mt5:
+  login: 0
+  password: ""
+  server: ""
+  terminal_path: ""
+
+symbol: "BTCUSD"
+magic: 620072            # unique - never share a magic between configs
+
+capital:
+  allocated: 1650.0
+  hard_max: 1650.0
+  compound: account     # size off the WHOLE account balance: all bots compound together (2026-12-06)
+
+risk:
+  base_risk_pct: 2.0      # 2% of the allocated capital per trade, risked at the 3-ATR stop
+  max_risk_pct: 2.0
+  step_up_pct: 0.0
+  step_up_after_wins: 3
+  drop_to_base_on_loss: true
+  daily_loss_limit: 165.0      # 10% of $1,650 (2026-11-30 demo); keep it above 2x one trade's risk
+  close_positions_on_limit: true
+  max_open_positions: 1
+  max_spread_points: 8000
+  min_equity_stop: 100.0
+
+strategy:
+  name: "lt_keltner"
+  params:
+    n: 24                 # EMA(24) middle line
+    k: 2.0                # bands = EMA +/- 2 x ATR(24)
+    side: "long"
+    trend: 0
+    exit: "mid"           # exit after a close below the middle line
+  timeframe: "H4"
+  ema_trend: 200          # unused (trend: 0)
+  atr_period: 24
+  atr_sl_mult: 3.0        # backup stop on the broker's server
+  atr_tp_mult: 50.0       # effectively no target: the middle-line rule exits
+  cooldown_bars: 0
+
+session:
+  trade_start: "00:00"
+  trade_end: "23:59"
+  friday_close: "23:59"
+  weekends: true          # crypto trades 7 days a week
+  poll_seconds: 10
+
+tracking:
+  db_path: "data/trades_btc_keltner.db"
+  csv_path: "data/trades_btc_keltner.csv"
+
+backtest:
+  data_csv: "data/btcusd_h4.csv"
+  bars: 20000
+  spread_points: 4000
+  use_bar_spread: true
+  spread_ref_price: 75930.0
+  commission_per_lot: 0.0
+  swap_long_points: -3220.34
+  swap_short_points: -2146.89
+  swap_triple_weekday: -1
+  swap_ref_price: 75930.0
+  swap_every_day: true

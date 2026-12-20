@@ -1,0 +1,20 @@
+Round 60: storm-score filters on the crypto second leg (plan: results/ROUND60_PLAN.md). Today's XM costs; $ = R x $33.
+
+   SECOND-30M STORM-ONLY: fail
+      BUILD (in-sample): kept 281 of 588 avg +0.576R vs removed +0.051R, random +0.303R (beat 100%); $/month all +81 -> kept +74 (at equal drop +105); drop -474 -> -334; x1.5 ok True -> ok | no score 73
+      CHECK: kept 178 of 286 avg +0.213R vs removed +0.002R, random +0.136R (beat 87%); $/month all +53 -> kept +52 (at equal drop +76); drop -533 -> -368; x1.5 ok True -> no | no score 0
+      EXAM: kept 150 of 240 avg +0.306R vs removed -0.037R, random +0.171R (beat 84%); $/month all +61 -> kept +66 (at equal drop +89); drop -871 -> -649; x1.5 ok True -> no | no score 0
+   SECOND-30M NOT-CALM: fail
+      BUILD (in-sample): kept 491 of 588 avg +0.367R vs removed -0.026R, random +0.303R (beat 97%); $/month all +81 -> kept +83 (at equal drop +107); drop -474 -> -367; x1.5 ok True -> ok | no score 73
+      CHECK: kept 268 of 286 avg +0.127R vs removed +0.241R, random +0.133R (beat 36%); $/month all +53 -> kept +47 (at equal drop +47); drop -533 -> -533; x1.5 ok False -> no | no score 0
+      EXAM: kept 217 of 240 avg +0.206R vs removed -0.090R, random +0.179R (beat 64%); $/month all +61 -> kept +64 (at equal drop +73); drop -871 -> -765; x1.5 ok True -> no | no score 0
+   SECOND-2H STORM-ONLY: fail
+      BUILD (in-sample): kept 124 of 179 avg +0.611R vs removed +0.205R, random +0.483R (beat 91%); $/month all +40 -> kept +35 (at equal drop +33); drop -165 -> -172; x1.5 ok True -> no | no score 26
+      CHECK: kept 71 of 83 avg +0.645R vs removed +0.017R, random +0.552R (beat 77%); $/month all +63 -> kept +63 (at equal drop +72); drop -252 -> -220; x1.5 ok True -> no | no score 0
+      EXAM: kept 48 of 63 avg +0.385R vs removed +0.095R, random +0.315R (beat 63%); $/month all +29 -> kept +27 (at equal drop +33); drop -416 -> -330; x1.5 ok True -> no | no score 0
+   SECOND-2H NOT-CALM: fail
+      BUILD (in-sample): kept 167 of 179 avg +0.499R vs removed +0.303R, random +0.487R (beat 58%); $/month all +40 -> kept +38 (at equal drop +38); drop -165 -> -165; x1.5 ok True -> no | no score 26
+      CHECK: kept 82 of 83 avg +0.573R vs removed -1.015R, random +0.553R (beat 93%); $/month all +63 -> kept +65 (at equal drop +65); drop -252 -> -252; x1.5 ok True -> no | no score 0
+      EXAM: kept 59 of 63 avg +0.349R vs removed -0.171R, random +0.315R (beat 56%); $/month all +29 -> kept +30 (at equal drop +31); drop -416 -> -394; x1.5 ok True -> no | no score 0
+
+Summary: 0 of 4 pass.

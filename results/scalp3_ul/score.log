@@ -1,0 +1,31 @@
+scored trades_audusd_15.pkl
+scored trades_audusd_5.pkl
+scored trades_btcusd_15.pkl
+scored trades_btcusd_5.pkl
+scored trades_ethusd_15.pkl
+scored trades_ethusd_5.pkl
+scored trades_eurusd_15.pkl
+scored trades_eurusd_5.pkl
+scored trades_gbpusd_15.pkl
+scored trades_gbpusd_5.pkl
+scored trades_ger40cash_15.pkl
+scored trades_ger40cash_5.pkl
+scored trades_gold_15.pkl
+scored trades_gold_5.pkl
+scored trades_nzdusd_15.pkl
+scored trades_nzdusd_5.pkl
+scored trades_us100cash_15.pkl
+scored trades_us100cash_5.pkl
+scored trades_us30cash_15.pkl
+scored trades_us30cash_5.pkl
+scored trades_us500cash_15.pkl
+scored trades_us500cash_5.pkl
+scored trades_usdcad_15.pkl
+scored trades_usdcad_5.pkl
+scored trades_usdchf_15.pkl
+scored trades_usdchf_5.pkl
+scored trades_usdjpy_15.pkl
+scored trades_usdjpy_5.pkl
+configs 59556 (pooled 3996) | G1 19 | G1+G2 1
+      market    family params        grid  tf gate  side  build_n  build_avg  build_td  build_yrs_pos  check_n  check_avg  check_td  check_per_day
+59335    ALL  pd_break      -  (1.5, 1.5)   5  g10  long     1727      0.098     3.075            6.0      552      0.096     1.746          1.764

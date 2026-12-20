@@ -1,0 +1,9 @@
+fit FX k0.5: BUILD right 0.588 (top tenth 0.729) AUC 0.626 confident 15.7%, CHECK right 0.497 (top tenth 0.506) AUC 0.498 confident 16.0%, EXAM right 0.519 (top tenth 0.507) AUC 0.518 confident 11.5%
+fit FX k1.0: BUILD right 0.621 (top tenth 0.835) AUC 0.676 confident 35.7%, CHECK right 0.491 (top tenth 0.478) AUC 0.486 confident 37.2%, EXAM right 0.517 (top tenth 0.497) AUC 0.520 confident 28.4%
+fit FX k2.0: BUILD right 0.659 (top tenth 0.894) AUC 0.730 confident 57.9%, CHECK right 0.495 (top tenth 0.540) AUC 0.502 confident 57.1%, EXAM right 0.532 (top tenth 0.529) AUC 0.534 confident 44.4%
+fit GOLD k0.5: BUILD right 0.677 (top tenth 0.870) AUC 0.741 confident 54.0%, CHECK right 0.505 (top tenth 0.551) AUC 0.508 confident 47.9%, EXAM right 0.547 (top tenth 0.568) AUC 0.547 confident 45.6%
+fit GOLD k1.0: BUILD right 0.729 (top tenth 0.951) AUC 0.806 confident 72.6%, CHECK right 0.539 (top tenth 0.651) AUC 0.538 confident 64.9%, EXAM right 0.592 (top tenth 0.641) AUC 0.620 confident 62.5%
+fit GOLD k2.0: BUILD right 0.804 (top tenth 0.981) AUC 0.878 confident 83.1%, CHECK right 0.563 (top tenth 0.729) AUC 0.568 confident 79.5%, EXAM right 0.588 (top tenth 0.718) AUC 0.601 confident 77.7%
+fit CRYPTO k0.5: BUILD right 0.647 (top tenth 0.879) AUC 0.712 confident 56.3%, CHECK right 0.507 (top tenth 0.491) AUC 0.516 confident 49.2%, EXAM right 0.506 (top tenth 0.422) AUC 0.496 confident 43.9%
+fit CRYPTO k1.0: BUILD right 0.698 (top tenth 0.926) AUC 0.778 confident 67.3%, CHECK right 0.511 (top tenth 0.546) AUC 0.509 confident 65.0%, EXAM right 0.499 (top tenth 0.441) AUC 0.490 confident 50.8%
+fit CRYPTO k2.0: BUILD right 0.758 (top tenth 0.974) AUC 0.839 confident 78.3%, CHECK right 0.483 (top tenth 0.515) AUC 0.454 confident 80.4%, EXAM right 0.490 (top tenth 0.461) AUC 0.522 confident 63.7%

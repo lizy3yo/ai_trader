@@ -1,0 +1,21 @@
+HUNT BATCH 5 - Turtle Soup robustness, fills resolved hour by hour (hourly data 2010/11+)
+
+== exits from the video, 11 markets
+   20-day, 4 old, exit after 2 days: 2800 trades, win 10%, avg -0.268R, t -5.0, markets + 1/11, halves -0.184/-0.352, coin +0.191 -> fail
+   20-day, 4 old, 3R or 5 days: 2796 trades, win 11%, avg -0.576R, t -24.5, markets + 0/11, halves -0.556/-0.596, coin +0.189 -> fail
+   10-day, exit day 10 (best in daily test): 11203 trades, win 5%, avg -0.271R, t -6.5, markets + 0/11, halves -0.275/-0.268, coin -0.201 -> fail
+      stopped out on the fill day: 75% of trades
+   10-day, half day 10 / half day 20 (video winner): 10085 trades, win 5%, avg -0.287R, t -6.4, markets + 0/11, halves -0.285/-0.289, coin -0.206 -> fail
+
+== checks on 10-day / exit day 10
+   spread x2: 11237 trades, win 5%, avg -0.327R, t -8.4, markets + 0/11, halves -0.332/-0.323, coin -0.348 -> fail
+   entry offset 0.2 ATR: 8314 trades, win 10%, avg -0.353R, t -12.6, markets + 0/11, halves -0.318/-0.387, coin -0.105 -> fail
+   longs only: 5668 trades, win 6%, avg -0.047R, t -0.7, markets + 5/11, halves -0.124/+0.031, coin -0.297 -> fail
+   shorts only: 6830 trades, win 4%, avg -0.443R, t -10.1, markets + 0/11, halves -0.426/-0.461, coin -0.108 -> fail
+   2016+ only: 8456 trades, win 5%, avg -0.240R, t -4.8, markets + 1/11, halves -0.254/-0.226, coin -0.201 -> fail
+   grouped by day: 3689 days, avg -0.824R per day, t -5.9
+   US100Cash  837 trades, avg -0.305R, t -1.8, win 4%
+   US500Cash  846 trades, avg -0.361R, t -2.3, win 3%
+   GOLD       869 trades, avg -0.104R, t -0.6, win 7%
+   BTCUSD     650 trades, avg -0.335R, t -2.2, win 7%
+   7 FX majors 8001 trades, avg -0.271R, t -5.6

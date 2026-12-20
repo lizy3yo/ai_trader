@@ -1,17 +1,27 @@
 # Lot-size check: 2% risk (updated by `tools/lot_check.py`)
 
-A trade is **skipped** when the broker's smallest position would lose more than 1.5 x the intended risk. At 2% of $500 the intended risk is $10, so anything above $15 is skipped.
+A trade is **skipped** when the broker's smallest position would lose more than 1.5 x the intended risk. At 2% of $1,650 the intended risk is $33, so anything above $50 is skipped.
 
 ## 1. Live bot configs
 
-| Bot | Market | Smallest position risks about | At 2% of $500 | Account needed |
+| Bot | Market | Smallest position risks about | At 2% of $1,650 | Account needed |
 |---|---|---|---|---|
-| config.yaml (trend_donchian, H1) | GOLD | $49 | ❌ Skipped | $1,617+ |
-| config_fast.yaml (fast_channel, M30) | GOLD | $44 | ❌ Skipped | $1,458+ |
+| config.yaml (trend_donchian, H1) | GOLD | $49 | ✅ Trades | $1,617+ |
+| config_btc_keltner.yaml (lt_keltner, H4) | BTCUSD | $25 | ✅ Trades | $841+ |
+| config_eth_keltner.yaml (lt_keltner, H4) | ETHUSD | $2.06 | ✅ Trades | $69+ |
+| config_fast.yaml (fast_channel, M30) | GOLD | $44 | ✅ Trades | $1,458+ |
 | config_jp225_pullback.yaml (lt_pullback, D1) | JP225Cash | $2.97 | ✅ Trades | $99+ |
-| config_orb.yaml (ses_orb, M15) | GOLD | $19 | ⚠️ Sometimes | $632+ |
-| config_rsi2.yaml (mr_rsi2, M30) | GOLD | $31 | ❌ Skipped | $1,041+ |
-| config_us500_rsi2.yaml (lm_meanrev, D1) | US500Cash | $25 | ❌ Skipped | $828+ |
+| config_nq_lead.yaml (nq_lead, M1) | US100Cash | $1.95 | ✅ Trades | $65+ |
+| config_nq_lead_research_a.yaml (nq_lead, M1) | US100Cash | $1.95 | ✅ Trades | $65+ |
+| config_nq_lead_research_b.yaml (nq_lead, M1) | US100Cash | $1.95 | ✅ Trades | $65+ |
+| config_nq_lead_research_c.yaml (nq_lead, M1) | US100Cash | $1.95 | ✅ Trades | $65+ |
+| config_nq_vbo.yaml (nq_vbo, M1) | US100Cash | $1.95 | ✅ Trades | $65+ |
+| config_nq_vbo_research.yaml (nq_vbo, M1) | US100Cash | $1.95 | ✅ Trades | $65+ |
+| config_orb.yaml (ses_orb, M15) | GOLD | $19 | ✅ Trades | $632+ |
+| config_rsi2.yaml (mr_rsi2, M30) | GOLD | $31 | ✅ Trades | $1,041+ |
+| config_spx_vbo.yaml (nq_vbo, M1) | US500Cash | $0.80 | ✅ Trades | $27+ |
+| config_spx_vbo_research.yaml (nq_vbo, M1) | US500Cash | $0.80 | ✅ Trades | $27+ |
+| config_us500_rsi2.yaml (lm_meanrev, D1) | US500Cash | $25 | ✅ Trades | $828+ |
 
 ## 2. Minimum account to trade at 2% risk
 

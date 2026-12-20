@@ -1,0 +1,100 @@
+  Mark Fisher ACD method: registry 29030
+  Jeff Cooper hit and run setups: registry 29143
+  Stockbee momentum burst strategy: registry 29262
+  episodic pivot strategy backtest: registry 29309
+  pocket pivot strategy backtest: registry 29367
+  high tight flag backtest: registry 29441
+  Dan Zanger strategy: registry 29539
+  Oliver Velez strategy backtest: registry 29631
+  Brian Shannon moving average strategy: registry 29740
+  Ross Cameron strategy backtest: registry 29816
+  Cesar Alvarez strategy backtest: registry 29875
+  Michael Harris price action lab: registry 29983
+  Andrea Unger strategy: registry 30107
+  Welles Wilder strategy backtest: registry 30190
+  Joseph Granville strategy: registry 30314
+  presidential cycle stock market backtest: registry 30428
+  decennial cycle stock market: registry 30521
+  four year cycle bitcoin strategy: registry 30624
+  midterm election year stock market strategy: registry 30740
+  triple witching strategy backtest: registry 30857
+  pre FOMC drift strategy: registry 30965
+  gotobi day USDJPY strategy: registry 30983
+  month end rebalancing FX flows strategy: registry 31090
+  London gold fix strategy: registry 31176
+  hour of day seasonality forex backtest: registry 31237
+  intraday seasonality gold backtest: registry 31287
+  Sydney open forex strategy: registry 31381
+  bitcoin CME gap strategy backtest: registry 31484
+  bitcoin hour of day strategy: registry 31554
+  bitcoin ETF flows strategy: registry 31680
+  altcoin season index strategy: registry 31789
+  stablecoin supply bitcoin strategy: registry 31913
+  crypto liquidation strategy backtest: registry 32010
+  copper gold ratio strategy: registry 32124
+  gold oil ratio strategy: registry 32274
+  dollar index gold strategy backtest: registry 32378
+  high yield credit spread stock market timing: registry 32499
+  intermarket analysis strategy backtest: registry 32617
+  bond stock correlation strategy: registry 32733
+  yield spread market timing backtest: registry 32846
+  TD sequential backtest results: registry 32946
+  DeMarker indicator strategy: registry 33050
+  Hikkake pattern backtest: registry 33100
+  Ross hook strategy: registry 33221
+  1 2 3 reversal pattern backtest: registry 33256
+  Andrews pitchfork strategy backtest: registry 33384
+  Murrey math lines strategy: registry 33517
+  Chande momentum oscillator strategy: registry 33623
+  ultimate oscillator strategy backtest: registry 33656
+  know sure thing indicator strategy: registry 33762
+  detrended price oscillator strategy: registry 33870
+  klinger oscillator strategy: registry 33953
+  accumulation distribution line strategy: registry 34078
+  relative vigor index strategy: registry 34193
+  stochastic momentum index strategy: registry 34297
+  mass index reversal bulge strategy: registry 34357
+  Hurst exponent trading strategy: registry 34465
+  fractal dimension trading: registry 34592
+  ATR channel breakout strategy backtest: registry 34633
+  three day pullback strategy backtest: registry 34666
+  buy at all time highs backtest: registry 34744
+  buy after 10 percent drop backtest: registry 34763
+  monthly RSI S&P 500 strategy: registry 34861
+  sector ETF mean reversion strategy: registry 34957
+  country ETF momentum strategy: registry 35055
+  global market rotation strategy backtest: registry 35121
+  minimum variance portfolio backtest: registry 35227
+  hierarchical risk parity backtest: registry 35288
+  maximum diversification portfolio: registry 35400
+  rebalancing bands portfolio backtest: registry 35474
+  gold allocation portfolio backtest: registry 35537
+  bitcoin allocation portfolio backtest: registry 35620
+  trend following stocks universe backtest: registry 35691
+  short selling strategy backtest results: registry 35738
+  parabolic short strategy: registry 35828
+  first red day strategy: registry 35938
+  VIX ETF mean reversion strategy: registry 36026
+  VXX strategy backtest: registry 36124
+  genetic algorithm trading strategy results: registry 36236
+  random forest trading strategy backtest: registry 36315
+  XGBoost trading strategy backtest: registry 36404
+  reinforcement learning trading bot results: registry 36501
+  LLM trading agent backtest: registry 36596
+  twitter sentiment trading strategy backtest: registry 36697
+  google trends trading strategy: registry 36825
+  wallstreetbets sentiment strategy: registry 36965
+  news sentiment trading backtest: registry 37047
+  order book imbalance strategy: registry 37131
+  spread trading futures strategy backtest: registry 37188
+  calendar spread futures strategy: registry 37305
+  commodity term structure strategy: registry 37404
+  roll yield strategy commodities: registry 37506
+  FX value strategy PPP: registry 37638
+  interest rate differential forex strategy: registry 37749
+  central bank trading strategy forex: registry 37879
+  quarter end rebalancing strategy: registry 37988
+  opening auction strategy: registry 38103
+  closing auction imbalance strategy: registry 38203
+  MOC imbalance strategy: registry 38298
+search done: 9375 new videos, registry 38298

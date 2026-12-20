@@ -1,0 +1,150 @@
+# YouTube hunt search terms (2026-11-26). Each line is searched twice: most relevant and newest uploads.
+# Coverage: every style (scalping -> investing), every concept, every market. Popularity is ignored.
+# --- backtested / rule-based
+backtested trading strategy
+trading strategy backtest results
+I backtested trading strategy 100 trades
+trading strategy tested 1000 times
+profitable trading strategy rules
+mechanical trading system rules
+algorithmic trading strategy that works
+quant trading strategy explained backtest
+trading strategy profit factor drawdown backtest
+systematic trading strategy out of sample
+# --- scalping
+scalping strategy backtest
+1 minute scalping strategy
+5 minute scalping strategy
+scalping strategy forex
+gold scalping strategy
+nasdaq scalping strategy
+order flow scalping strategy
+tick chart scalping strategy
+EMA scalping strategy tested
+VWAP scalping strategy
+# --- day trading
+day trading strategy backtest
+opening range breakout strategy backtest
+VWAP day trading strategy
+ICT silver bullet backtest
+first candle rule strategy
+London session breakout strategy
+New York open strategy
+gap and go strategy backtest
+inside bar day trading strategy
+mean reversion intraday strategy
+# --- swing
+swing trading strategy backtest
+swing trading rules daily chart
+pullback trading strategy backtest
+breakout trading strategy backtest
+RSI 2 strategy backtest
+Larry Connors strategy backtest
+mean reversion strategy stocks backtest
+4 hour chart strategy forex
+weekly chart swing trading strategy
+gold swing trading strategy
+# --- trend following / position
+trend following strategy backtest
+turtle trading rules backtest
+Donchian channel breakout strategy
+moving average crossover backtest decades
+200 day moving average strategy backtest
+momentum strategy backtest
+CTA trend following explained
+time series momentum strategy
+dual momentum strategy backtest
+relative strength rotation strategy
+# --- indicators
+RSI strategy backtest
+MACD strategy backtest
+Bollinger bands strategy backtest
+supertrend strategy backtest
+ichimoku strategy backtest
+stochastic strategy backtest
+ATR trailing stop strategy
+Keltner channel strategy backtest
+volume profile strategy backtest
+ADX trend strategy backtest
+heikin ashi strategy backtest
+parabolic SAR strategy backtest
+williams %R strategy backtest
+CCI strategy backtest
+# --- price action / concepts
+price action strategy backtest
+supply and demand strategy backtest
+order block strategy backtest
+fair value gap strategy backtest
+liquidity sweep strategy backtest
+market structure strategy backtest
+support resistance strategy backtest
+candlestick pattern backtest results
+chart pattern backtest results
+fibonacci strategy backtest
+wyckoff strategy backtest
+elliott wave strategy backtest
+smart money concepts backtest
+# --- seasonality / calendar / anomalies
+seasonality trading strategy backtest
+turn of the month strategy
+day of week effect trading
+overnight edge stock market strategy
+pre holiday effect trading strategy
+end of month trading strategy S&P 500
+sell in may strategy backtest
+FOMC trading strategy backtest
+earnings trading strategy backtest
+# --- markets
+S&P 500 trading strategy
+nasdaq trading strategy
+gold trading strategy
+forex trading strategy that works
+bitcoin trading strategy backtest
+crypto trading strategy backtest
+oil trading strategy backtest
+futures trading strategy backtest
+stock trading strategy backtest
+ETF trading strategy backtest
+dow jones trading strategy
+japan nikkei trading strategy
+# --- investing
+dollar cost averaging vs lump sum backtest
+index fund investing strategy
+dividend investing strategy backtest
+value investing strategy backtest
+momentum investing strategy
+factor investing explained
+all weather portfolio backtest
+60 40 portfolio backtest
+golden butterfly portfolio
+tactical asset allocation strategy
+buy the dip investing strategy backtest
+market timing strategy backtest
+leveraged ETF strategy backtest
+covered call ETF strategy
+three fund portfolio backtest
+growth stock investing strategy rules
+CANSLIM strategy backtest
+Minervini VCP strategy
+Warren Buffett investing strategy
+monthly investing strategy
+# --- famous traders / systems
+Linda Raschke strategy
+Larry Williams strategy backtest
+Mark Minervini strategy backtest
+Kristjan Kullamagi strategy backtest
+Andreas Clenow strategy
+Nick Radge strategy backtest
+Stan Weinstein stage analysis backtest
+Ed Seykota trend following rules
+Richard Dennis turtle rules
+Tom Hougaard strategy
+# --- tested-by-others / myth busting
+I tested trading strategies so you dont have to
+trading strategy myth busted backtest
+does this trading strategy actually work
+youtube trading strategy tested
+trading indicator tested 100 times
+win rate trading strategy tested
+best trading strategy backtested
+worst trading strategy backtested

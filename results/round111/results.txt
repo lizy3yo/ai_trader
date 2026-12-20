@@ -1,0 +1,402 @@
+Round 111: riskier trades (longs / shorts, tight stops, re-entry, stacked units). R per campaign, today's XM costs; $ = R x $33
+=================== CRYPTO: campaigns a year | avg R 2017-22 (t) / 2023-24 / 2025-26 | 1.5x spread | wins
+  30m KELT  buy  T05  204/yr | +0.09 (+0.7) / -0.07 / -0.49 | -0.02 / -0.25 / -0.56 | 11%
+  30m KELT  buy  T1   294/yr | +0.34 (+3.3) / +0.07 / -0.20 | +0.15 / -0.01 / -0.28 | 21%
+  30m KELT  buy  RE   219/yr | +0.49 (+3.4) / +0.06 / -0.34 | +0.32 / -0.04 / -0.51 | 27%
+  30m KELT  buy  PYR  377/yr | +0.06 (+0.6) / -0.02 / -0.12 | -0.10 / -0.05 / -0.27 | 18%
+  30m KELT  sell T05  228/yr | -0.14 (-1.3) / -0.46 / -0.46 | -0.25 / -0.52 / -0.53 | 9%
+  30m KELT  sell T1   317/yr | +0.09 (+1.2) / -0.32 / -0.13 | -0.02 / -0.38 / -0.33 | 19%
+  30m KELT  sell RE   236/yr | +0.07 (+0.6) / -0.60 / -0.28 | -0.09 / -0.76 / -0.55 | 24%
+  30m KELT  sell PYR  399/yr | -0.09 (-1.1) / -0.38 / -0.29 | -0.24 / -0.48 / -0.42 | 16%
+  30m BRK   buy  T05   51/yr | +0.58 (+1.4) / +0.49 / -0.26 | +0.53 / +0.19 / -0.33 | 10%
+  30m BRK   buy  T1    67/yr | +0.52 (+1.8) / +0.42 / +0.92 | +0.39 / +0.34 / +0.70 | 20%
+  30m BRK   buy  RE    48/yr | +0.82 (+1.9) / +0.59 / +1.24 | +0.65 / +0.45 / +0.89 | 29%
+  30m BRK   buy  PYR   84/yr | +0.01 (+0.1) / +0.25 / +0.41 | +0.00 / -0.04 / +0.09 | 19%
+  30m BRK   sell T05   35/yr | -0.25 (-0.8) / +0.25 / -0.18 | -0.27 / +0.18 / -0.27 | 8%
+  30m BRK   sell T1    41/yr | +0.01 (+0.0) / +0.39 / +0.42 | -0.05 / +0.34 / +0.26 | 20%
+  30m BRK   sell RE    28/yr | +0.47 (+1.1) / +0.45 / +0.46 | +0.34 / +0.04 / +0.28 | 30%
+  30m BRK   sell PYR   48/yr | -0.15 (-0.6) / +0.30 / -0.12 | -0.22 / +0.02 / -0.18 | 18%
+  30m SPIKE buy  T05   97/yr | +0.27 (+1.1) / +0.44 / -0.16 | +0.24 / +0.18 / -0.26 | 14%
+  30m SPIKE buy  T1   160/yr | +0.34 (+2.6) / +0.53 / +0.23 | +0.24 / +0.45 / +0.12 | 24%  GATE
+  30m SPIKE buy  RE   146/yr | +0.39 (+2.4) / +0.47 / +0.10 | +0.25 / +0.34 / -0.07 | 30%
+  30m SPIKE buy  PYR  201/yr | +0.16 (+1.0) / +0.16 / -0.05 | -0.03 / +0.04 / -0.20 | 20%
+  30m SPIKE sell T05  113/yr | -0.21 (-1.7) / -0.07 / -0.55 | -0.25 / -0.17 / -0.64 | 9%
+  30m SPIKE sell T1   183/yr | +0.15 (+1.4) / -0.10 / -0.12 | +0.04 / -0.15 / -0.31 | 20%
+  30m SPIKE sell RE   165/yr | +0.11 (+0.9) / -0.20 / -0.25 | -0.03 / -0.39 / -0.50 | 26%
+  30m SPIKE sell PYR  223/yr | -0.05 (-0.5) / -0.33 / -0.26 | -0.15 / -0.48 / -0.40 | 18%
+  1h  KELT  buy  T05  148/yr | +0.45 (+2.0) / +0.35 / -0.24 | +0.35 / +0.28 / -0.39 | 12%
+  1h  KELT  buy  T1   176/yr | +0.58 (+4.0) / +0.30 / +0.11 | +0.48 / +0.15 / +0.03 | 23%  GATE
+  1h  KELT  buy  RE   133/yr | +0.77 (+4.0) / +0.40 / +0.12 | +0.65 / +0.09 / -0.07 | 29%
+  1h  KELT  buy  PYR  200/yr | +0.41 (+2.1) / +0.23 / -0.06 | +0.40 / -0.04 / -0.22 | 20%
+  1h  KELT  sell T05  164/yr | -0.15 (-1.3) / -0.31 / -0.12 | -0.30 / -0.44 / -0.23 | 10%
+  1h  KELT  sell T1   183/yr | +0.12 (+1.3) / -0.20 / +0.05 | +0.01 / -0.25 / -0.04 | 20%
+  1h  KELT  sell RE   138/yr | +0.17 (+1.3) / -0.31 / -0.02 | +0.04 / -0.45 / -0.16 | 26%
+  1h  KELT  sell PYR  204/yr | +0.01 (+0.1) / -0.11 / -0.04 | -0.07 / -0.18 / -0.23 | 17%
+  1h  BRK   buy  T05   50/yr | +0.67 (+1.4) / +0.33 / +0.38 | +0.48 / +0.26 / +0.37 | 12%
+  1h  BRK   buy  T1    55/yr | +0.69 (+2.3) / +0.42 / +1.08 | +0.64 / +0.20 / +0.97 | 22%  GATE
+  1h  BRK   buy  RE    40/yr | +1.31 (+2.9) / +0.76 / +1.21 | +1.07 / +0.11 / +1.13 | 33%  GATE
+  1h  BRK   buy  PYR   64/yr | +0.53 (+1.3) / -0.05 / +0.73 | +0.57 / -0.20 / +0.34 | 20%
+  1h  BRK   sell T05   34/yr | -0.26 (-0.9) / +0.74 / -0.02 | -0.41 / +0.13 / -0.28 | 9%
+  1h  BRK   sell T1    34/yr | -0.06 (-0.3) / +0.16 / +0.46 | -0.17 / -0.04 / +0.44 | 19%
+  1h  BRK   sell RE    24/yr | +0.31 (+0.8) / +0.32 / +0.45 | +0.20 / +0.21 / +0.29 | 28%
+  1h  BRK   sell PYR   38/yr | -0.30 (-1.9) / +0.05 / +0.35 | -0.36 / +0.01 / -0.10 | 18%
+  1h  SPIKE buy  T05   79/yr | +0.28 (+1.4) / +0.41 / +0.10 | +0.15 / +0.28 / -0.19 | 15%
+  1h  SPIKE buy  T1   107/yr | +0.47 (+3.2) / +0.44 / +0.47 | +0.35 / +0.33 / +0.38 | 25%  GATE
+  1h  SPIKE buy  RE    96/yr | +0.69 (+3.4) / +0.62 / +0.46 | +0.57 / +0.48 / +0.25 | 32%  GATE
+  1h  SPIKE buy  PYR  122/yr | +0.20 (+1.3) / +0.35 / +0.18 | +0.17 / +0.23 / -0.12 | 22%
+  1h  SPIKE sell T05   83/yr | +0.17 (+0.9) / -0.34 / -0.34 | -0.08 / -0.41 / -0.52 | 13%
+  1h  SPIKE sell T1   114/yr | +0.23 (+1.9) / -0.29 / +0.19 | +0.10 / -0.33 / +0.14 | 23%
+  1h  SPIKE sell RE   104/yr | +0.24 (+1.5) / -0.36 / +0.20 | +0.08 / -0.45 / -0.04 | 28%
+  1h  SPIKE sell PYR  128/yr | +0.11 (+0.7) / -0.21 / -0.07 | +0.03 / -0.32 / -0.40 | 19%
+  4h  KELT  buy  T05   60/yr | +1.17 (+2.7) / +0.03 / +0.27 | +1.04 / +0.00 / +0.26 | 14%  GATE
+  4h  KELT  buy  T1    48/yr | +1.07 (+3.6) / +1.31 / +0.60 | +0.95 / +1.17 / +0.18 | 28%  GATE
+  4h  KELT  buy  RE    38/yr | +1.83 (+4.0) / +1.70 / +0.80 | +1.67 / +1.62 / +0.51 | 36%  GATE
+  4h  KELT  buy  PYR   54/yr | +0.97 (+2.1) / +0.77 / +0.81 | +0.89 / +0.83 / +0.98 | 22%  GATE
+  4h  KELT  sell T05   55/yr | +0.60 (+1.5) / -0.44 / +0.35 | +0.52 / -0.50 / +0.30 | 14%
+  4h  KELT  sell T1    46/yr | +0.52 (+1.7) / -0.24 / +0.33 | +0.51 / -0.26 / +0.30 | 24%
+  4h  KELT  sell RE    35/yr | +0.68 (+1.7) / -0.29 / +0.40 | +0.66 / -0.36 / +0.34 | 31%
+  4h  KELT  sell PYR   47/yr | +0.23 (+0.9) / +0.21 / +0.19 | +0.20 / +0.20 / +0.18 | 21%
+  4h  BRK   buy  T05   37/yr | +1.21 (+2.1) / +0.41 / +1.40 | +1.17 / +0.36 / +1.39 | 14%  GATE
+  4h  BRK   buy  T1    29/yr | +1.24 (+2.9) / +1.57 / +0.63 | +1.16 / +1.36 / +0.44 | 28%  GATE
+  4h  BRK   buy  RE    22/yr | +2.26 (+3.4) / +1.96 / +1.10 | +2.14 / +1.90 / +0.97 | 39%  GATE
+  4h  BRK   buy  PYR   32/yr | +1.30 (+1.9) / +1.21 / +2.25 | +1.23 / +1.33 / +2.24 | 26%
+  4h  BRK   sell T05   23/yr | +0.92 (+1.8) / -0.51 / +0.51 | +0.62 / -0.51 / +0.22 | 15%
+  4h  BRK   sell T1    19/yr | +0.61 (+1.5) / -0.22 / +0.84 | +0.60 / -0.23 / +0.83 | 26%
+  4h  BRK   sell RE    16/yr | +0.73 (+1.5) / -0.34 / +1.21 | +0.71 / -0.35 / +1.16 | 31%
+  4h  BRK   sell PYR   20/yr | +0.90 (+1.6) / +0.50 / +0.28 | +0.82 / +0.48 / +0.27 | 24%
+  4h  SPIKE buy  T05   35/yr | +0.91 (+1.7) / +0.73 / +0.24 | +0.90 / +0.69 / +0.23 | 15%
+  4h  SPIKE buy  T1    34/yr | +0.95 (+2.5) / +1.58 / +0.10 | +0.83 / +1.40 / +0.04 | 28%  GATE
+  4h  SPIKE buy  RE    30/yr | +1.51 (+3.1) / +1.50 / +0.25 | +1.37 / +1.46 / +0.11 | 34%  GATE
+  4h  SPIKE buy  PYR   36/yr | +0.72 (+1.3) / +0.52 / +0.57 | +0.62 / +0.53 / +0.64 | 21%
+  4h  SPIKE sell T05   33/yr | +0.11 (+0.4) / -0.67 / +0.63 | +0.01 / -0.67 / +0.09 | 13%
+  4h  SPIKE sell T1    32/yr | +0.49 (+1.6) / -0.15 / +0.65 | +0.47 / -0.19 / +0.63 | 24%
+  4h  SPIKE sell RE    30/yr | +0.51 (+1.5) / -0.29 / +0.56 | +0.48 / -0.36 / +0.50 | 27%
+  4h  SPIKE sell PYR   33/yr | +0.13 (+0.5) / -0.01 / +0.26 | +0.13 / -0.02 / +0.25 | 20%
+=================== GOLD: campaigns a year | avg R 2017-22 (t) / 2023-24 / 2025-26 | 1.5x spread | wins
+  30m KELT  buy  T05  231/yr | -0.14 (-1.3) / -0.20 / +0.39 | -0.22 / -0.35 / +0.22 | 10%
+  30m KELT  buy  T1   180/yr | +0.01 (+0.2) / -0.05 / +0.38 | -0.03 / -0.06 / +0.34 | 22%
+  30m KELT  buy  RE   138/yr | +0.04 (+0.3) / -0.10 / +0.46 | -0.02 / -0.13 / +0.41 | 28%
+  30m KELT  buy  PYR  185/yr | -0.12 (-1.4) / -0.02 / +0.66 | -0.20 / -0.07 / +0.54 | 18%
+  30m KELT  sell T05  198/yr | -0.16 (-1.6) / +0.17 / +0.20 | -0.27 / +0.08 / +0.18 | 12%
+  30m KELT  sell T1   164/yr | -0.07 (-0.9) / -0.02 / +0.01 | -0.13 / -0.03 / +0.01 | 21%
+  30m KELT  sell RE   125/yr | -0.02 (-0.2) / -0.02 / -0.06 | -0.13 / -0.05 / -0.07 | 26%
+  30m KELT  sell PYR  168/yr | -0.14 (-1.7) / -0.09 / +0.08 | -0.17 / -0.16 / +0.07 | 18%
+  30m BRK   buy  T05   52/yr | +0.25 (+0.8) / +0.24 / +1.03 | +0.13 / +0.01 / +0.86 | 14%
+  30m BRK   buy  T1    38/yr | +0.35 (+1.5) / +0.11 / +1.27 | +0.30 / +0.10 / +1.08 | 26%
+  30m BRK   buy  RE    29/yr | +0.53 (+1.6) / +0.11 / +1.65 | +0.46 / +0.10 / +1.49 | 34%
+  30m BRK   buy  PYR   42/yr | +0.07 (+0.3) / +0.22 / +0.65 | +0.05 / -0.00 / +0.56 | 23%
+  30m BRK   sell T05   27/yr | -0.25 (-1.1) / -0.01 / +0.46 | -0.28 / -0.12 / +0.45 | 11%
+  30m BRK   sell T1    19/yr | +0.22 (+0.9) / +0.31 / +0.52 | +0.21 / +0.26 / +0.52 | 26%
+  30m BRK   sell RE    15/yr | +0.20 (+0.7) / +0.38 / +0.87 | +0.17 / +0.32 / +0.87 | 33%
+  30m BRK   sell PYR   22/yr | -0.37 (-2.7) / +0.69 / +0.39 | -0.31 / +0.68 / +0.39 | 20%
+  30m SPIKE buy  T05   92/yr | +0.07 (+0.4) / +0.09 / +0.68 | -0.02 / -0.09 / +0.32 | 13%
+  30m SPIKE buy  T1    87/yr | +0.29 (+2.3) / +0.19 / +0.42 | +0.23 / +0.18 / +0.28 | 25%  GATE
+  30m SPIKE buy  RE    80/yr | +0.41 (+2.5) / +0.11 / +0.73 | +0.35 / +0.09 / +0.66 | 32%  GATE
+  30m SPIKE buy  PYR   87/yr | +0.18 (+1.2) / +0.25 / +0.74 | +0.09 / +0.18 / +0.71 | 22%
+  30m SPIKE sell T05   96/yr | -0.35 (-2.9) / -0.15 / -0.31 | -0.36 / -0.19 / -0.31 | 9%
+  30m SPIKE sell T1    92/yr | -0.04 (-0.4) / -0.16 / -0.48 | -0.08 / -0.18 / -0.49 | 18%
+  30m SPIKE sell RE    85/yr | -0.03 (-0.2) / +0.02 / -0.69 | -0.09 / -0.01 / -0.70 | 24%
+  30m SPIKE sell PYR   93/yr | -0.14 (-1.1) / -0.07 / -0.57 | -0.21 / -0.08 / -0.59 | 17%
+  1h  KELT  buy  T05  113/yr | +0.16 (+0.9) / +0.29 / +0.67 | +0.01 / +0.27 / +0.65 | 15%
+  1h  KELT  buy  T1    88/yr | +0.21 (+1.5) / +0.27 / +0.51 | +0.19 / +0.26 / +0.51 | 27%
+  1h  KELT  buy  RE    69/yr | +0.23 (+1.3) / +0.54 / +0.66 | +0.18 / +0.53 / +0.65 | 34%
+  1h  KELT  buy  PYR   92/yr | +0.44 (+1.4) / +0.15 / +0.32 | +0.39 / +0.12 / +0.31 | 22%
+  1h  KELT  sell T05  101/yr | -0.17 (-1.3) / +0.07 / +0.06 | -0.18 / -0.02 / +0.06 | 12%
+  1h  KELT  sell T1    81/yr | -0.04 (-0.4) / -0.04 / -0.04 | -0.05 / -0.08 / -0.05 | 22%
+  1h  KELT  sell RE    64/yr | -0.04 (-0.3) / -0.10 / +0.02 | -0.07 / -0.12 / +0.01 | 27%
+  1h  KELT  sell PYR   85/yr | -0.19 (-1.5) / -0.01 / -0.28 | -0.21 / -0.02 / -0.28 | 18%
+  1h  BRK   buy  T05   35/yr | +0.71 (+1.4) / +0.28 / +1.11 | +0.44 / +0.15 / +1.09 | 18%
+  1h  BRK   buy  T1    27/yr | +0.40 (+1.2) / +0.03 / +1.19 | +0.39 / +0.02 / +1.18 | 28%
+  1h  BRK   buy  RE    21/yr | +0.55 (+1.2) / +0.19 / +1.36 | +0.50 / +0.15 / +1.35 | 35%
+  1h  BRK   buy  PYR   29/yr | +0.40 (+1.2) / +0.72 / +0.63 | +0.24 / +0.70 / +0.65 | 24%
+  1h  BRK   sell T05   20/yr | -0.15 (-0.5) / +0.62 / -0.20 | -0.15 / +0.60 / -0.20 | 13%
+  1h  BRK   sell T1    15/yr | -0.08 (-0.4) / +0.15 / +0.45 | -0.09 / +0.14 / +0.44 | 25%
+  1h  BRK   sell RE    12/yr | -0.05 (-0.2) / +0.01 / +0.71 | -0.09 / +0.00 / +0.71 | 32%
+  1h  BRK   sell PYR   16/yr | -0.32 (-1.7) / +0.21 / +0.10 | -0.32 / +0.20 / +0.10 | 20%
+  1h  SPIKE buy  T05   51/yr | +0.05 (+0.3) / +0.71 / +0.03 | -0.02 / +0.71 / +0.03 | 15%
+  1h  SPIKE buy  T1    48/yr | +0.24 (+1.4) / +0.45 / +0.03 | +0.21 / +0.44 / +0.02 | 26%
+  1h  SPIKE buy  RE    46/yr | +0.37 (+1.6) / +0.40 / +0.15 | +0.30 / +0.38 / +0.14 | 32%
+  1h  SPIKE buy  PYR   50/yr | +0.29 (+1.2) / +0.31 / -0.02 | +0.26 / +0.26 / -0.13 | 20%
+  1h  SPIKE sell T05   51/yr | -0.19 (-1.1) / -0.09 / -0.71 | -0.20 / -0.09 / -0.71 | 12%
+  1h  SPIKE sell T1    49/yr | +0.05 (+0.4) / -0.07 / -0.27 | +0.04 / -0.08 / -0.27 | 23%
+  1h  SPIKE sell RE    46/yr | -0.03 (-0.2) / -0.13 / -0.53 | -0.05 / -0.15 / -0.53 | 27%
+  1h  SPIKE sell PYR   50/yr | -0.29 (-2.1) / -0.19 / -0.49 | -0.29 / -0.19 / -0.49 | 18%
+  4h  KELT  buy  T05   32/yr | +0.37 (+0.8) / +0.11 / +0.53 | +0.36 / +0.10 / +0.52 | 14%
+  4h  KELT  buy  T1    24/yr | +0.50 (+1.5) / +0.28 / +0.81 | +0.49 / +0.23 / +0.81 | 27%
+  4h  KELT  buy  RE    19/yr | +0.54 (+1.4) / +0.36 / +0.87 | +0.52 / +0.26 / +0.87 | 32%
+  4h  KELT  buy  PYR   26/yr | +0.40 (+1.0) / +0.56 / +0.88 | +0.39 / +0.56 / +0.96 | 23%
+  4h  KELT  sell T05   24/yr | -0.06 (-0.2) / -0.54 / +0.27 | -0.06 / -0.54 / +0.24 | 12%
+  4h  KELT  sell T1    19/yr | +0.14 (+0.7) / -0.33 / +0.07 | +0.13 / -0.33 / +0.07 | 24%
+  4h  KELT  sell RE    16/yr | +0.15 (+0.6) / -0.35 / +0.00 | +0.12 / -0.35 / -0.00 | 27%
+  4h  KELT  sell PYR   21/yr | -0.37 (-2.9) / -0.53 / -0.22 | -0.37 / -0.53 / -0.22 | 17%
+  4h  BRK   buy  T05   20/yr | +0.72 (+1.0) / -0.33 / +1.45 | +0.72 / -0.33 / +1.44 | 15%
+  4h  BRK   buy  T1    14/yr | +0.43 (+0.9) / +0.06 / +2.13 | +0.40 / +0.06 / +2.12 | 30%
+  4h  BRK   buy  RE    11/yr | +0.77 (+1.2) / +0.45 / +2.60 | +0.62 / +0.45 / +2.59 | 41%
+  4h  BRK   buy  PYR   16/yr | +0.52 (+1.0) / -0.15 / +0.51 | +0.48 / -0.15 / +0.56 | 26%
+  4h  BRK   sell T05   12/yr | -0.39 (-1.8) / +0.69 / +1.33 | -0.40 / +0.68 / +1.33 | 12%
+  4h  BRK   sell T1    10/yr | -0.26 (-1.3) / +0.04 / +0.39 | -0.26 / +0.04 / +0.39 | 20%
+  4h  BRK   sell RE     7/yr | -0.27 (-0.9) / +0.20 / +0.33 | -0.28 / +0.20 / +0.33 | 29%
+  4h  BRK   sell PYR   10/yr | -0.38 (-2.2) / -0.21 / -0.22 | -0.40 / -0.22 / -0.22 | 18%
+  4h  SPIKE buy  T05   12/yr | +0.65 (+1.2) / -0.24 / +1.15 | +0.64 / -0.24 / +1.14 | 16%
+  4h  SPIKE buy  T1    11/yr | +0.53 (+1.1) / +0.69 / +1.74 | +0.53 / +0.33 / +1.73 | 26%
+  4h  SPIKE buy  RE    10/yr | +0.76 (+1.4) / +1.08 / +2.30 | +0.75 / +0.85 / +2.29 | 33%
+  4h  SPIKE buy  PYR   11/yr | +1.00 (+1.5) / +2.13 / +4.15 | +0.95 / +2.44 / +4.14 | 26%
+  4h  SPIKE sell T05   12/yr | -0.36 (-1.2) / -0.15 / -0.21 | -0.36 / -0.16 / -0.21 | 10%
+  4h  SPIKE sell T1    11/yr | -0.23 (-1.1) / -0.03 / -0.39 | -0.24 / -0.03 / -0.39 | 20%
+  4h  SPIKE sell RE    11/yr | -0.16 (-0.6) / -0.22 / -0.51 | -0.17 / -0.27 / -0.51 | 25%
+  4h  SPIKE sell PYR   11/yr | -0.08 (-0.3) / -0.31 / -0.41 | -0.09 / -0.32 / -0.41 | 19%
+  positive in all three periods: 61 of 144; pass the gate: 17
+=================== random-start control
+  CRYPTO 30m SPIKE buy  T1 : beats 100% / 100% (random start makes -0.05 / -0.16R) -> PASS
+  CRYPTO 1h  KELT  buy  T1 : beats 100% / 100% (random start makes +0.05 / -0.10R) -> PASS
+  CRYPTO 1h  BRK   buy  T1 : beats  97% / 100% (random start makes +0.15 / -0.05R) -> PASS
+  CRYPTO 1h  BRK   buy  RE : beats 100% / 100% (random start makes +0.27 / -0.01R) -> PASS
+  CRYPTO 1h  SPIKE buy  T1 : beats 100% / 100% (random start makes +0.06 / -0.06R) -> PASS
+  CRYPTO 1h  SPIKE buy  RE : beats 100% / 100% (random start makes +0.10 / -0.14R) -> PASS
+  CRYPTO 4h  KELT  buy  T05: beats 100% /  65% (random start makes +0.37 / +0.06R) -> fail
+  CRYPTO 4h  KELT  buy  T1 : beats 100% / 100% (random start makes +0.45 / +0.12R) -> PASS
+  CRYPTO 4h  KELT  buy  RE : beats 100% / 100% (random start makes +0.70 / +0.22R) -> PASS
+  CRYPTO 4h  KELT  buy  PYR: beats  92% / 100% (random start makes +0.53 / +0.10R) -> PASS
+  CRYPTO 4h  BRK   buy  T05: beats  87% /  97% (random start makes +0.71 / +0.03R) -> fail
+  CRYPTO 4h  BRK   buy  T1 : beats  97% / 100% (random start makes +0.64 / +0.24R) -> PASS
+  CRYPTO 4h  BRK   buy  RE : beats 100% / 100% (random start makes +0.99 / +0.28R) -> PASS
+  CRYPTO 4h  SPIKE buy  T1 : beats  87% / 100% (random start makes +0.51 / +0.15R) -> fail
+  CRYPTO 4h  SPIKE buy  RE : beats 100% /  97% (random start makes +0.72 / +0.22R) -> PASS
+  GOLD   30m SPIKE buy  T1 : beats 100% /  95% (random start makes -0.06 / +0.03R) -> PASS
+  GOLD   30m SPIKE buy  RE : beats 100% /  98% (random start makes -0.08 / +0.08R) -> PASS
+
+C30 exit times worked out again, trades matching round 28's R: BTCUSD 97%, ETHUSD 98%
+NEW = CRYPTO 4h SPIKE buy RE; CRYPTO 4h KELT buy RE; CRYPTO 4h BRK buy RE; GOLD 30m SPIKE buy RE
+=================== start $500: one year (middle result | double | end down | bust | middle worst drop)
+  OLD                         1% | 2017-22 $     573 x2   0% down   5% bust   0% drop   3% n   27 | 2023-26 $     538 x2   0% down  28% bust   0% drop   6% n   35 | 2025-> $587 (drop 14%)  ok
+  OLD                         2% | 2017-22 $     709 x2  23% down   7% bust   0% drop   8% n   35 | 2023-26 $     613 x2  17% down  26% bust   0% drop  17% n   46 | 2025-> $879 (drop 33%)  ok
+  OLD                         5% | 2017-22 $   1,690 x2  71% down   9% bust   0% drop  27% n   70 | 2023-26 $   1,003 x2  50% down  25% bust   0% drop  47% n   92 | 2025-> $1,175 (drop 58%)  ok
+  OLD                        10% | 2017-22 $   3,602 x2  80% down   7% bust   0% drop  47% n   76 | 2023-26 $     958 x2  49% down  36% bust  17% drop  75% n   95 | 2025-> $1,078 (drop 89%)
+  C30                         1% | 2017-22 $   1,202 x2  63% down   5% bust   0% drop  14% n   47 | 2023-26 $     743 x2  27% down  22% bust   0% drop  27% n   75 | 2025-> $1,380 (drop 23%)  ok
+  C30                         2% | 2017-22 $   2,330 x2  84% down   2% bust   0% drop  27% n   57 | 2023-26 $     763 x2  38% down  29% bust   0% drop  46% n   81 | 2025-> $2,442 (drop 48%)  ok
+  C30                         5% | 2017-22 $   7,426 x2  87% down   5% bust   1% drop  57% n   58 | 2023-26 $     458 x2  34% down  52% bust  30% drop  80% n   72 | 2025-> $2,146 (drop 81%)
+  C30                        10% | 2017-22 $   9,357 x2  72% down  23% bust  21% drop  81% n   51 | 2023-26 $      97 x2  13% down  83% bust  80% drop  85% n   41 | 2025-> $130 (drop 87%)
+  CRYPTO 30m SPIKE buy T1     1% | 2017-22 $     713 x2  20% down  18% bust   0% drop  22% n  162 | 2023-26 $     715 x2  28% down  21% bust   0% drop  24% n  178 | 2025-> $664 (drop 48%)  ok
+  CRYPTO 30m SPIKE buy T1     2% | 2017-22 $     858 x2  43% down  28% bust   3% drop  41% n  166 | 2023-26 $     883 x2  45% down  26% bust   0% drop  46% n  178 | 2025-> $745 (drop 76%)  ok
+  CRYPTO 30m SPIKE buy T1     5% | 2017-22 $     852 x2  47% down  41% bust  28% drop  77% n  147 | 2023-26 $     609 x2  42% down  46% bust  27% drop  81% n  157 | 2025-> $98 (drop 96%)
+  CRYPTO 30m SPIKE buy T1    10% | 2017-22 $      97 x2  26% down  70% bust  64% drop  90% n  103 | 2023-26 $      97 x2  17% down  80% bust  75% drop  89% n   90 | 2025-> $98 (drop 83%)
+  CRYPTO 1h KELT buy T1       1% | 2017-22 $     968 x2  47% down   7% bust   0% drop  21% n  154 | 2023-26 $     591 x2  12% down  36% bust   0% drop  32% n  222 | 2025-> $611 (drop 42%)  ok
+  CRYPTO 1h KELT buy T1       2% | 2017-22 $   1,487 x2  67% down   9% bust   0% drop  39% n  166 | 2023-26 $     538 x2  23% down  46% bust   1% drop  56% n  225 | 2025-> $334 (drop 70%)  ok
+  CRYPTO 1h KELT buy T1       5% | 2017-22 $   2,512 x2  67% down  22% bust  12% drop  75% n  159 | 2023-26 $     100 x2  14% down  76% bust  56% drop  84% n  171 | 2025-> $97 (drop 84%)
+  CRYPTO 1h KELT buy T1      10% | 2017-22 $      99 x2  35% down  62% bust  58% drop  90% n  106 | 2023-26 $      95 x2   2% down  98% bust  96% drop  87% n   67 | 2025-> $96 (drop 86%)
+  CRYPTO 1h BRK buy T1        1% | 2017-22 $     643 x2   6% down  14% bust   0% drop  12% n   51 | 2023-26 $     600 x2   8% down  25% bust   0% drop  15% n   64 | 2025-> $1,052 (drop 16%)  ok
+  CRYPTO 1h BRK buy T1        2% | 2017-22 $     765 x2  30% down  14% bust   0% drop  22% n   56 | 2023-26 $     679 x2  26% down  28% bust   0% drop  29% n   65 | 2025-> $1,547 (drop 34%)  ok
+  CRYPTO 1h BRK buy T1        5% | 2017-22 $   1,072 x2  53% down  20% bust   0% drop  49% n   56 | 2023-26 $     673 x2  36% down  40% bust   4% drop  61% n   65 | 2025-> $2,763 (drop 68%)  ok
+  CRYPTO 1h BRK buy T1       10% | 2017-22 $     817 x2  46% down  40% bust  22% drop  77% n   50 | 2023-26 $     233 x2  25% down  63% bust  41% drop  82% n   53 | 2025-> $1,723 (drop 92%)
+  CRYPTO 1h BRK buy RE        1% | 2017-22 $     708 x2  15% down  13% bust   0% drop  12% n   56 | 2023-26 $     616 x2  10% down  25% bust   0% drop  16% n   71 | 2025-> $917 (drop 21%)  ok
+  CRYPTO 1h BRK buy RE        2% | 2017-22 $     883 x2  42% down  11% bust   0% drop  23% n   61 | 2023-26 $     736 x2  30% down  25% bust   0% drop  29% n   72 | 2025-> $1,297 (drop 45%)  ok
+  CRYPTO 1h BRK buy RE        5% | 2017-22 $   1,527 x2  62% down  17% bust   1% drop  50% n   61 | 2023-26 $     749 x2  39% down  37% bust   5% drop  62% n   71 | 2025-> $1,673 (drop 80%)  ok
+  CRYPTO 1h BRK buy RE       10% | 2017-22 $   1,324 x2  55% down  34% bust  20% drop  78% n   55 | 2023-26 $     217 x2  26% down  63% bust  43% drop  83% n   57 | 2025-> $98 (drop 96%)
+  CRYPTO 1h SPIKE buy T1      1% | 2017-22 $     747 x2  17% down   7% bust   0% drop  15% n   94 | 2023-26 $     690 x2  19% down  20% bust   0% drop  21% n  129 | 2025-> $948 (drop 30%)  ok
+  CRYPTO 1h SPIKE buy T1      2% | 2017-22 $     929 x2  45% down  14% bust   0% drop  28% n  103 | 2023-26 $     779 x2  38% down  27% bust   0% drop  40% n  131 | 2025-> $1,237 (drop 55%)  ok
+  CRYPTO 1h SPIKE buy T1      5% | 2017-22 $   1,491 x2  61% down  20% bust   3% drop  60% n  103 | 2023-26 $     626 x2  40% down  45% bust  17% drop  76% n  125 | 2025-> $792 (drop 91%)
+  CRYPTO 1h SPIKE buy T1     10% | 2017-22 $     741 x2  46% down  45% bust  34% drop  84% n   86 | 2023-26 $      97 x2  18% down  78% bust  69% drop  87% n   78 | 2025-> $96 (drop 98%)
+  CRYPTO 1h SPIKE buy RE      1% | 2017-22 $     819 x2  28% down   6% bust   0% drop  16% n  121 | 2023-26 $     711 x2  22% down  20% bust   0% drop  23% n  170 | 2025-> $879 (drop 32%)  ok
+  CRYPTO 1h SPIKE buy RE      2% | 2017-22 $   1,090 x2  55% down  11% bust   0% drop  32% n  132 | 2023-26 $     844 x2  41% down  27% bust   0% drop  44% n  171 | 2025-> $1,034 (drop 61%)  ok
+  CRYPTO 1h SPIKE buy RE      5% | 2017-22 $   1,802 x2  66% down  20% bust   5% drop  65% n  130 | 2023-26 $     597 x2  38% down  47% bust  25% drop  80% n  155 | 2025-> $365 (drop 94%)
+  CRYPTO 1h SPIKE buy RE     10% | 2017-22 $     518 x2  43% down  50% bust  43% drop  86% n  100 | 2023-26 $      97 x2  13% down  83% bust  78% drop  89% n   87 | 2025-> $99 (drop 95%)
+  CRYPTO 4h KELT buy T1       1% | 2017-22 $     609 x2   3% down  10% bust   0% drop   7% n   28 | 2023-26 $     720 x2  19% down  15% bust   0% drop  15% n   53 | 2025-> $785 (drop 29%)  ok
+  CRYPTO 4h KELT buy T1       2% | 2017-22 $     908 x2  42% down   8% bust   0% drop  15% n   41 | 2023-26 $     820 x2  38% down  20% bust   0% drop  29% n   63 | 2025-> $983 (drop 45%)  ok
+  CRYPTO 4h KELT buy T1       5% | 2017-22 $   1,683 x2  72% down   7% bust   0% drop  35% n   44 | 2023-26 $     943 x2  48% down  30% bust   4% drop  61% n   63 | 2025-> $598 (drop 81%)  ok
+  CRYPTO 4h KELT buy T1      10% | 2017-22 $   2,695 x2  75% down  13% bust   3% drop  60% n   44 | 2023-26 $     344 x2  34% down  55% bust  39% drop  83% n   52 | 2025-> $97 (drop 81%)
+  CRYPTO 4h KELT buy RE       1% | 2017-22 $     659 x2  14% down   9% bust   0% drop   7% n   30 | 2023-26 $     721 x2  20% down  15% bust   0% drop  16% n   57 | 2025-> $809 (drop 30%)  ok
+  CRYPTO 4h KELT buy RE       2% | 2017-22 $   1,099 x2  56% down   7% bust   0% drop  16% n   42 | 2023-26 $     839 x2  39% down  19% bust   0% drop  30% n   68 | 2025-> $1,016 (drop 51%)  ok
+  CRYPTO 4h KELT buy RE       5% | 2017-22 $   2,412 x2  79% down   6% bust   0% drop  35% n   46 | 2023-26 $     970 x2  49% down  30% bust   5% drop  63% n   67 | 2025-> $647 (drop 85%)  ok
+  CRYPTO 4h KELT buy RE      10% | 2017-22 $   4,385 x2  80% down  11% bust   3% drop  60% n   45 | 2023-26 $     277 x2  34% down  57% bust  42% drop  83% n   55 | 2025-> $94 (drop 81%)
+  CRYPTO 4h KELT buy PYR      1% | 2017-22 $     514 x2   5% down  43% bust   0% drop   9% n   56 | 2023-26 $     571 x2  17% down  36% bust   0% drop  14% n   71 | 2025-> $851 (drop 30%)  ok
+  CRYPTO 4h KELT buy PYR      2% | 2017-22 $     595 x2  23% down  36% bust   0% drop  22% n   72 | 2023-26 $     900 x2  43% down  20% bust   0% drop  32% n  115 | 2025-> $1,426 (drop 49%)  ok
+  CRYPTO 4h KELT buy PYR      5% | 2017-22 $     986 x2  50% down  26% bust   0% drop  48% n   96 | 2023-26 $     842 x2  45% down  34% bust   5% drop  64% n  120 | 2025-> $981 (drop 84%)  ok
+  CRYPTO 4h KELT buy PYR     10% | 2017-22 $     854 x2  47% down  39% bust  19% drop  76% n   93 | 2023-26 $     180 x2  29% down  62% bust  49% drop  83% n   97 | 2025-> $180 (drop 98%)
+  CRYPTO 4h BRK buy T1        1% | 2017-22 $     585 x2   1% down  10% bust   0% drop   5% n   18 | 2023-26 $     641 x2   7% down  18% bust   0% drop  10% n   30 | 2025-> $681 (drop 19%)  ok
+  CRYPTO 4h BRK buy T1        2% | 2017-22 $     741 x2  26% down   7% bust   0% drop  14% n   27 | 2023-26 $     656 x2  21% down  27% bust   0% drop  20% n   36 | 2025-> $758 (drop 35%)  ok
+  CRYPTO 4h BRK buy T1        5% | 2017-22 $   1,183 x2  58% down   6% bust   0% drop  30% n   28 | 2023-26 $     815 x2  42% down  31% bust   0% drop  44% n   36 | 2025-> $874 (drop 69%)  ok
+  CRYPTO 4h BRK buy T1       10% | 2017-22 $   1,778 x2  68% down  10% bust   0% drop  55% n   28 | 2023-26 $     693 x2  42% down  42% bust  12% drop  72% n   35 | 2025-> $600 (drop 91%)
+  CRYPTO 4h BRK buy RE        1% | 2017-22 $     600 x2   4% down   8% bust   0% drop   5% n   19 | 2023-26 $     652 x2   7% down  14% bust   0% drop  10% n   31 | 2025-> $765 (drop 19%)  ok
+  CRYPTO 4h BRK buy RE        2% | 2017-22 $     862 x2  41% down   6% bust   0% drop  13% n   28 | 2023-26 $     721 x2  25% down  21% bust   0% drop  21% n   39 | 2025-> $901 (drop 35%)  ok
+  CRYPTO 4h BRK buy RE        5% | 2017-22 $   1,524 x2  68% down   5% bust   0% drop  29% n   29 | 2023-26 $     920 x2  47% down  27% bust   0% drop  46% n   39 | 2025-> $1,240 (drop 67%)  ok
+  CRYPTO 4h BRK buy RE       10% | 2017-22 $   2,569 x2  76% down   8% bust   0% drop  53% n   29 | 2023-26 $     768 x2  45% down  41% bust  15% drop  73% n   37 | 2025-> $776 (drop 91%)
+  CRYPTO 4h SPIKE buy RE      1% | 2017-22 $     578 x2   4% down  20% bust   0% drop   6% n   22 | 2023-26 $     592 x2   3% down  23% bust   0% drop  15% n   44 | 2025-> $595 (drop 31%)  ok
+  CRYPTO 4h SPIKE buy RE      2% | 2017-22 $     825 x2  36% down  10% bust   0% drop  14% n   33 | 2023-26 $     605 x2  15% down  34% bust   0% drop  29% n   54 | 2025-> $537 (drop 51%)  ok
+  CRYPTO 4h SPIKE buy RE      5% | 2017-22 $   1,232 x2  60% down  12% bust   0% drop  33% n   36 | 2023-26 $     580 x2  30% down  45% bust   6% drop  60% n   54 | 2025-> $308 (drop 85%)  ok
+  CRYPTO 4h SPIKE buy RE     10% | 2017-22 $   1,898 x2  67% down  16% bust   2% drop  57% n   36 | 2023-26 $     205 x2  23% down  65% bust  44% drop  82% n   44 | 2025-> $97 (drop 93%)
+  GOLD 30m SPIKE buy T1       1% | 2017-22 $     592 x2   2% down  28% bust   0% drop  15% n   77 | 2023-26 $     579 x2   1% down  28% bust   0% drop  15% n   59 | 2025-> $604 (drop 9%)  ok
+  GOLD 30m SPIKE buy T1       2% | 2017-22 $     711 x2  23% down  20% bust   0% drop  23% n   93 | 2023-26 $     706 x2  22% down  21% bust   0% drop  26% n   88 | 2025-> $973 (drop 20%)  ok
+  GOLD 30m SPIKE buy T1       5% | 2017-22 $     925 x2  47% down  29% bust   1% drop  55% n   93 | 2023-26 $     771 x2  41% down  33% bust   2% drop  59% n   90 | 2025-> $2,292 (drop 52%)  ok
+  GOLD 30m SPIKE buy T1      10% | 2017-22 $     587 x2  41% down  47% bust  28% drop  81% n   81 | 2023-26 $     388 x2  35% down  54% bust  33% drop  82% n   77 | 2025-> $2,027 (drop 80%)
+  GOLD 30m SPIKE buy RE       1% | 2017-22 $     644 x2   7% down  24% bust   0% drop  17% n  102 | 2023-26 $     583 x2   1% down  27% bust   0% drop  17% n   78 | 2025-> $1,072 (drop 9%)  ok
+  GOLD 30m SPIKE buy RE       2% | 2017-22 $     765 x2  34% down  19% bust   0% drop  28% n  121 | 2023-26 $     762 x2  25% down  18% bust   0% drop  29% n  113 | 2025-> $1,697 (drop 17%)  ok
+  GOLD 30m SPIKE buy RE       5% | 2017-22 $     986 x2  50% down  29% bust   5% drop  63% n  120 | 2023-26 $     838 x2  44% down  34% bust   4% drop  63% n  114 | 2025-> $9,608 (drop 53%)  ok
+  GOLD 30m SPIKE buy RE      10% | 2017-22 $     338 x2  37% down  54% bust  41% drop  84% n   95 | 2023-26 $     236 x2  34% down  57% bust  43% drop  85% n   89 | 2025-> $17,097 (drop 82%)
+  OLD+C30                     1% | 2017-22 $   1,359 x2  71% down   3% bust   0% drop  13% n   79 | 2023-26 $     772 x2  32% down  22% bust   0% drop  29% n  112 | 2025-> $1,393 (drop 27%)  ok
+  OLD+C30                     2% | 2017-22 $   3,322 x2  89% down   1% bust   0% drop  27% n  109 | 2023-26 $     800 x2  43% down  30% bust   0% drop  50% n  136 | 2025-> $2,431 (drop 51%)  ok
+  OLD+C30                     5% | 2017-22 $  14,649 x2  93% down   3% bust   1% drop  57% n  128 | 2023-26 $     350 x2  34% down  55% bust  39% drop  81% n  134 | 2025-> $1,329 (drop 76%)
+  OLD+C30                    10% | 2017-22 $  22,780 x2  78% down  19% bust  18% drop  82% n  117 | 2023-26 $      96 x2  10% down  88% bust  85% drop  85% n   73 | 2025-> $99 (drop 80%)
+  OLD+NEW                     1% | 2017-22 $   1,437 x2  66% down   6% bust   0% drop  23% n  225 | 2023-26 $     994 x2  50% down  24% bust   0% drop  41% n  255 | 2025-> $1,728 (drop 55%)  ok
+  OLD+NEW                     2% | 2017-22 $   3,951 x2  84% down   6% bust   0% drop  43% n  278 | 2023-26 $   1,017 x2  50% down  30% bust   7% drop  69% n  309 | 2025-> $2,543 (drop 84%)  ok
+  OLD+NEW                     5% | 2017-22 $  10,029 x2  78% down  16% bust  12% drop  80% n  283 | 2023-26 $      98 x2  24% down  71% bust  65% drop  89% n  217 | 2025-> $99 (drop 84%)
+  OLD+NEW                    10% | 2017-22 $     308 x2  36% down  58% bust  68% drop  93% n  167 | 2023-26 $      85 x2   2% down  98% bust  98% drop  90% n   78 | 2025-> $86 (drop 90%)
+  OLD+NEW+C30                 1% | 2017-22 $   3,276 x2  90% down   2% bust   0% drop  25% n  294 | 2023-26 $   1,049 x2  52% down  25% bust   0% drop  49% n  325 | 2025-> $2,809 (drop 47%)  ok
+  OLD+NEW+C30                 2% | 2017-22 $  13,202 x2  96% down   1% bust   0% drop  46% n  343 | 2023-26 $     902 x2  48% down  38% bust  15% drop  77% n  364 | 2025-> $3,533 (drop 80%)
+  OLD+NEW+C30                 5% | 2017-22 $  66,372 x2  89% down   8% bust   8% drop  81% n  344 | 2023-26 $      98 x2  13% down  83% bust  83% drop  88% n  187 | 2025-> $291 (drop 85%)
+  OLD+NEW+C30                10% | 2017-22 $     649 x2  44% down  47% bust  67% drop  94% n  188 | 2023-26 $      88 x2   1% down  95% bust 100% drop  90% n   56 | 2025-> $64 (drop 92%)
+  CHOSEN by the rule: OLD+NEW+C30 at 1%: $1,049
+=================== start $1,650: one year (middle result | double | end down | bust | middle worst drop)
+  OLD                         1% | 2017-22 $   2,015 x2   4% down  10% bust   0% drop   6% n   47 | 2023-26 $   2,033 x2   3% down  19% bust   0% drop  12% n   75 | 2025-> $2,135 (drop 18%)  ok
+  OLD                         2% | 2017-22 $   3,039 x2  43% down   5% bust   0% drop  11% n   75 | 2023-26 $   2,511 x2  29% down  16% bust   0% drop  21% n  103 | 2025-> $3,421 (drop 29%)  ok
+  OLD                         5% | 2017-22 $   5,923 x2  73% down   6% bust   0% drop  27% n   78 | 2023-26 $   3,483 x2  52% down  22% bust   0% drop  47% n  106 | 2025-> $4,309 (drop 63%)  ok
+  OLD                        10% | 2017-22 $  12,514 x2  80% down   8% bust   1% drop  50% n   78 | 2023-26 $   3,352 x2  50% down  35% bust  17% drop  76% n  105 | 2025-> $2,330 (drop 89%)
+  C30                         1% | 2017-22 $   4,098 x2  66% down   2% bust   0% drop  14% n   58 | 2023-26 $   2,344 x2  27% down  23% bust   0% drop  27% n   83 | 2025-> $4,420 (drop 28%)  ok
+  C30                         2% | 2017-22 $   8,278 x2  84% down   3% bust   0% drop  28% n   58 | 2023-26 $   2,596 x2  40% down  31% bust   0% drop  49% n   83 | 2025-> $7,867 (drop 49%)  ok
+  C30                         5% | 2017-22 $  25,566 x2  87% down   5% bust   2% drop  58% n   58 | 2023-26 $   1,638 x2  35% down  50% bust  35% drop  83% n   81 | 2025-> $6,800 (drop 81%)
+  C30                        10% | 2017-22 $  36,443 x2  79% down  15% bust  24% drop  84% n   57 | 2023-26 $     142 x2  17% down  78% bust  81% drop  95% n   60 | 2025-> $378 (drop 96%)
+  CRYPTO 30m SPIKE buy T1     1% | 2017-22 $   2,461 x2  27% down  20% bust   0% drop  23% n  171 | 2023-26 $   2,464 x2  32% down  21% bust   0% drop  27% n  178 | 2025-> $2,414 (drop 51%)  ok
+  CRYPTO 30m SPIKE buy T1     2% | 2017-22 $   3,098 x2  47% down  26% bust   6% drop  42% n  171 | 2023-26 $   3,020 x2  47% down  25% bust   0% drop  48% n  178 | 2025-> $2,238 (drop 78%)  ok
+  CRYPTO 30m SPIKE buy T1     5% | 2017-22 $   3,117 x2  49% down  39% bust  29% drop  78% n  155 | 2023-26 $   2,271 x2  44% down  43% bust  30% drop  84% n  174 | 2025-> $469 (drop 98%)
+  CRYPTO 30m SPIKE buy T1    10% | 2017-22 $     448 x2  31% down  63% bust  65% drop  95% n  132 | 2023-26 $      99 x2  23% down  72% bust  76% drop  96% n  128 | 2025-> $96 (drop 99%)
+  CRYPTO 1h KELT buy T1       1% | 2017-22 $   3,257 x2  49% down   7% bust   0% drop  22% n  167 | 2023-26 $   1,968 x2  14% down  36% bust   0% drop  34% n  227 | 2025-> $1,848 (drop 48%)  ok
+  CRYPTO 1h KELT buy T1       2% | 2017-22 $   5,489 x2  71% down   9% bust   0% drop  40% n  167 | 2023-26 $   1,793 x2  24% down  46% bust   2% drop  58% n  227 | 2025-> $1,257 (drop 75%)  ok
+  CRYPTO 1h KELT buy T1       5% | 2017-22 $   9,154 x2  71% down  19% bust  12% drop  76% n  167 | 2023-26 $     505 x2  15% down  75% bust  61% drop  92% n  214 | 2025-> $100 (drop 96%)
+  CRYPTO 1h KELT buy T1      10% | 2017-22 $   1,419 x2  43% down  51% bust  59% drop  95% n  136 | 2023-26 $      96 x2   2% down  97% bust  97% drop  96% n  112 | 2025-> $95 (drop 96%)
+  CRYPTO 1h BRK buy T1        1% | 2017-22 $   2,154 x2   9% down  12% bust   0% drop  12% n   56 | 2023-26 $   2,043 x2  10% down  24% bust   0% drop  16% n   65 | 2025-> $3,341 (drop 19%)  ok
+  CRYPTO 1h BRK buy T1        2% | 2017-22 $   2,658 x2  34% down  13% bust   0% drop  23% n   56 | 2023-26 $   2,271 x2  28% down  27% bust   0% drop  30% n   65 | 2025-> $5,446 (drop 36%)  ok
+  CRYPTO 1h BRK buy T1        5% | 2017-22 $   3,655 x2  54% down  19% bust   1% drop  50% n   56 | 2023-26 $   2,203 x2  36% down  40% bust   5% drop  62% n   65 | 2025-> $9,216 (drop 69%)  ok
+  CRYPTO 1h BRK buy T1       10% | 2017-22 $   2,916 x2  47% down  39% bust  25% drop  78% n   53 | 2023-26 $     993 x2  26% down  61% bust  44% drop  88% n   63 | 2025-> $5,656 (drop 92%)
+  CRYPTO 1h BRK buy RE        1% | 2017-22 $   2,328 x2  18% down  10% bust   0% drop  12% n   61 | 2023-26 $   2,131 x2  13% down  22% bust   0% drop  16% n   72 | 2025-> $3,149 (drop 25%)  ok
+  CRYPTO 1h BRK buy RE        2% | 2017-22 $   3,141 x2  47% down  11% bust   0% drop  23% n   61 | 2023-26 $   2,461 x2  31% down  26% bust   0% drop  32% n   72 | 2025-> $4,445 (drop 46%)  ok
+  CRYPTO 1h BRK buy RE        5% | 2017-22 $   5,251 x2  63% down  17% bust   1% drop  51% n   61 | 2023-26 $   2,429 x2  39% down  37% bust   7% drop  64% n   72 | 2025-> $5,545 (drop 81%)  ok
+  CRYPTO 1h BRK buy RE       10% | 2017-22 $   4,920 x2  57% down  31% bust  22% drop  78% n   59 | 2023-26 $   1,003 x2  27% down  60% bust  46% drop  89% n   68 | 2025-> $1,717 (drop 97%)
+  CRYPTO 1h SPIKE buy T1      1% | 2017-22 $   2,431 x2  19% down  10% bust   0% drop  15% n  105 | 2023-26 $   2,298 x2  22% down  22% bust   0% drop  23% n  131 | 2025-> $3,243 (drop 33%)  ok
+  CRYPTO 1h SPIKE buy T1      2% | 2017-22 $   3,309 x2  50% down  12% bust   0% drop  30% n  105 | 2023-26 $   2,678 x2  41% down  26% bust   0% drop  42% n  131 | 2025-> $4,266 (drop 57%)  ok
+  CRYPTO 1h SPIKE buy T1      5% | 2017-22 $   5,053 x2  62% down  20% bust   5% drop  62% n  105 | 2023-26 $   2,112 x2  40% down  44% bust  19% drop  78% n  131 | 2025-> $2,617 (drop 91%)
+  CRYPTO 1h SPIKE buy T1     10% | 2017-22 $   3,424 x2  51% down  39% bust  36% drop  88% n  100 | 2023-26 $     240 x2  22% down  72% bust  71% drop  95% n  109 | 2025-> $95 (drop 99%)
+  CRYPTO 1h SPIKE buy RE      1% | 2017-22 $   2,692 x2  31% down   8% bust   0% drop  17% n  133 | 2023-26 $   2,418 x2  26% down  21% bust   0% drop  25% n  172 | 2025-> $2,825 (drop 36%)  ok
+  CRYPTO 1h SPIKE buy RE      2% | 2017-22 $   3,912 x2  60% down  10% bust   0% drop  33% n  133 | 2023-26 $   2,901 x2  44% down  26% bust   0% drop  46% n  172 | 2025-> $3,287 (drop 62%)  ok
+  CRYPTO 1h SPIKE buy RE      5% | 2017-22 $   6,183 x2  67% down  19% bust   6% drop  66% n  133 | 2023-26 $   2,055 x2  39% down  45% bust  28% drop  82% n  170 | 2025-> $995 (drop 94%)
+  CRYPTO 1h SPIKE buy RE     10% | 2017-22 $   2,961 x2  49% down  40% bust  44% drop  92% n  123 | 2023-26 $      99 x2  17% down  78% bust  78% drop  95% n  126 | 2025-> $97 (drop 99%)
+  CRYPTO 4h KELT buy T1       1% | 2017-22 $   2,317 x2  10% down   4% bust   0% drop   8% n   44 | 2023-26 $   2,308 x2  18% down  17% bust   0% drop  16% n   64 | 2025-> $2,588 (drop 27%)  ok
+  CRYPTO 4h KELT buy T1       2% | 2017-22 $   3,079 x2  45% down   6% bust   0% drop  15% n   44 | 2023-26 $   2,794 x2  41% down  20% bust   0% drop  31% n   64 | 2025-> $2,774 (drop 50%)  ok
+  CRYPTO 4h KELT buy T1       5% | 2017-22 $   5,949 x2  74% down   7% bust   0% drop  36% n   44 | 2023-26 $   3,108 x2  49% down  31% bust   6% drop  63% n   64 | 2025-> $1,717 (drop 84%)  ok
+  CRYPTO 4h KELT buy T1      10% | 2017-22 $   9,476 x2  75% down  12% bust   4% drop  62% n   44 | 2023-26 $   1,535 x2  35% down  51% bust  43% drop  89% n   61 | 2025-> $85 (drop 96%)
+  CRYPTO 4h KELT buy RE       1% | 2017-22 $   2,573 x2  24% down   3% bust   0% drop   8% n   45 | 2023-26 $   2,315 x2  20% down  16% bust   0% drop  16% n   69 | 2025-> $2,618 (drop 31%)  ok
+  CRYPTO 4h KELT buy RE       2% | 2017-22 $   3,808 x2  59% down   5% bust   0% drop  15% n   46 | 2023-26 $   2,876 x2  42% down  20% bust   0% drop  32% n   69 | 2025-> $3,056 (drop 54%)  ok
+  CRYPTO 4h KELT buy RE       5% | 2017-22 $   8,613 x2  81% down   6% bust   0% drop  36% n   46 | 2023-26 $   3,213 x2  49% down  31% bust   7% drop  65% n   68 | 2025-> $2,015 (drop 87%)  ok
+  CRYPTO 4h KELT buy RE      10% | 2017-22 $  15,259 x2  81% down  10% bust   4% drop  61% n   46 | 2023-26 $   1,484 x2  36% down  51% bust  46% drop  90% n   65 | 2025-> $90 (drop 97%)
+  CRYPTO 4h KELT buy PYR      1% | 2017-22 $   2,160 x2  17% down  17% bust   0% drop  12% n   93 | 2023-26 $   2,178 x2  20% down  23% bust   0% drop  17% n  123 | 2025-> $2,973 (drop 28%)  ok
+  CRYPTO 4h KELT buy PYR      2% | 2017-22 $   2,554 x2  35% down  21% bust   0% drop  22% n   99 | 2023-26 $   2,776 x2  41% down  23% bust   0% drop  33% n  123 | 2025-> $3,947 (drop 50%)  ok
+  CRYPTO 4h KELT buy PYR      5% | 2017-22 $   3,450 x2  51% down  25% bust   0% drop  50% n   99 | 2023-26 $   2,784 x2  46% down  35% bust   7% drop  66% n  123 | 2025-> $3,015 (drop 84%)  ok
+  CRYPTO 4h KELT buy PYR     10% | 2017-22 $   3,078 x2  49% down  37% bust  21% drop  77% n   99 | 2023-26 $   1,065 x2  32% down  57% bust  52% drop  91% n  117 | 2025-> $459 (drop 98%)
+  CRYPTO 4h BRK buy T1        1% | 2017-22 $   2,090 x2   4% down   4% bust   0% drop   6% n   28 | 2023-26 $   1,989 x2   5% down  22% bust   0% drop  10% n   36 | 2025-> $2,196 (drop 20%)  ok
+  CRYPTO 4h BRK buy T1        2% | 2017-22 $   2,554 x2  29% down   5% bust   0% drop  13% n   28 | 2023-26 $   2,262 x2  24% down  25% bust   0% drop  21% n   36 | 2025-> $2,560 (drop 37%)  ok
+  CRYPTO 4h BRK buy T1        5% | 2017-22 $   4,136 x2  62% down   6% bust   0% drop  32% n   28 | 2023-26 $   2,715 x2  43% down  31% bust   0% drop  46% n   36 | 2025-> $2,957 (drop 70%)  ok
+  CRYPTO 4h BRK buy T1       10% | 2017-22 $   6,081 x2  70% down  10% bust   0% drop  56% n   28 | 2023-26 $   2,349 x2  42% down  41% bust  15% drop  72% n   36 | 2025-> $1,915 (drop 92%)
+  CRYPTO 4h BRK buy RE        1% | 2017-22 $   2,246 x2  10% down   4% bust   0% drop   6% n   29 | 2023-26 $   2,074 x2   5% down  17% bust   0% drop  11% n   39 | 2025-> $2,409 (drop 19%)  ok
+  CRYPTO 4h BRK buy RE        2% | 2017-22 $   2,946 x2  42% down   4% bust   0% drop  13% n   29 | 2023-26 $   2,460 x2  29% down  20% bust   0% drop  22% n   39 | 2025-> $3,112 (drop 36%)  ok
+  CRYPTO 4h BRK buy RE        5% | 2017-22 $   5,289 x2  70% down   6% bust   0% drop  31% n   29 | 2023-26 $   3,104 x2  48% down  27% bust   0% drop  48% n   39 | 2025-> $4,002 (drop 68%)  ok
+  CRYPTO 4h BRK buy RE       10% | 2017-22 $   8,755 x2  77% down   9% bust   0% drop  54% n   29 | 2023-26 $   2,640 x2  45% down  40% bust  18% drop  74% n   39 | 2025-> $2,498 (drop 91%)
+  CRYPTO 4h SPIKE buy RE      1% | 2017-22 $   2,096 x2   9% down   8% bust   0% drop   7% n   36 | 2023-26 $   1,886 x2   3% down  29% bust   0% drop  15% n   55 | 2025-> $1,796 (drop 30%)  ok
+  CRYPTO 4h SPIKE buy RE      2% | 2017-22 $   2,664 x2  35% down   9% bust   0% drop  14% n   36 | 2023-26 $   2,070 x2  19% down  33% bust   0% drop  30% n   55 | 2025-> $1,776 (drop 54%)  ok
+  CRYPTO 4h SPIKE buy RE      5% | 2017-22 $   4,385 x2  63% down  11% bust   0% drop  34% n   36 | 2023-26 $   1,922 x2  32% down  45% bust   7% drop  62% n   55 | 2025-> $1,029 (drop 87%)  ok
+  CRYPTO 4h SPIKE buy RE     10% | 2017-22 $   6,385 x2  68% down  15% bust   3% drop  59% n   36 | 2023-26 $     879 x2  25% down  62% bust  48% drop  88% n   52 | 2025-> $87 (drop 98%)
+  GOLD 30m SPIKE buy T1       1% | 2017-22 $   2,051 x2   3% down  17% bust   0% drop  13% n   93 | 2023-26 $   1,957 x2   2% down  21% bust   0% drop  14% n   91 | 2025-> $2,501 (drop 11%)  ok
+  GOLD 30m SPIKE buy T1       2% | 2017-22 $   2,447 x2  28% down  20% bust   0% drop  27% n   93 | 2023-26 $   2,304 x2  25% down  24% bust   0% drop  29% n   91 | 2025-> $4,097 (drop 25%)  ok
+  GOLD 30m SPIKE buy T1       5% | 2017-22 $   3,171 x2  48% down  29% bust   3% drop  58% n   93 | 2023-26 $   2,632 x2  43% down  33% bust   4% drop  62% n   91 | 2025-> $7,710 (drop 54%)  ok
+  GOLD 30m SPIKE buy T1      10% | 2017-22 $   2,243 x2  43% down  44% bust  33% drop  85% n   91 | 2023-26 $   1,535 x2  37% down  51% bust  39% drop  88% n   88 | 2025-> $6,381 (drop 81%)
+  GOLD 30m SPIKE buy RE       1% | 2017-22 $   2,148 x2  10% down  18% bust   0% drop  16% n  122 | 2023-26 $   2,016 x2   3% down  18% bust   0% drop  16% n  116 | 2025-> $3,110 (drop 9%)  ok
+  GOLD 30m SPIKE buy RE       2% | 2017-22 $   2,649 x2  38% down  20% bust   0% drop  32% n  122 | 2023-26 $   2,415 x2  29% down  22% bust   0% drop  32% n  117 | 2025-> $7,077 (drop 24%)  ok
+  GOLD 30m SPIKE buy RE       5% | 2017-22 $   3,357 x2  50% down  30% bust   8% drop  66% n  122 | 2023-26 $   2,829 x2  45% down  34% bust   8% drop  66% n  117 | 2025-> $32,699 (drop 54%)  ok
+  GOLD 30m SPIKE buy RE      10% | 2017-22 $   1,727 x2  40% down  49% bust  45% drop  91% n  114 | 2023-26 $   1,262 x2  36% down  53% bust  48% drop  92% n  107 | 2025-> $63,888 (drop 82%)
+  OLD+C30                     1% | 2017-22 $   5,193 x2  77% down   1% bust   0% drop  14% n  117 | 2023-26 $   2,626 x2  38% down  23% bust   0% drop  30% n  159 | 2025-> $5,626 (drop 26%)  ok
+  OLD+C30                     2% | 2017-22 $  12,917 x2  91% down   1% bust   0% drop  28% n  133 | 2023-26 $   3,136 x2  48% down  26% bust   1% drop  52% n  180 | 2025-> $11,012 (drop 41%)  ok
+  OLD+C30                     5% | 2017-22 $  52,282 x2  94% down   2% bust   1% drop  58% n  135 | 2023-26 $   1,772 x2  39% down  49% bust  39% drop  86% n  176 | 2025-> $5,385 (drop 75%)
+  OLD+C30                    10% | 2017-22 $  99,798 x2  86% down   9% bust  20% drop  84% n  133 | 2023-26 $     100 x2  16% down  80% bust  86% drop  95% n  121 | 2025-> $92 (drop 94%)
+  OLD+NEW                     1% | 2017-22 $   6,368 x2  78% down   3% bust   0% drop  24% n  293 | 2023-26 $   3,595 x2  54% down  20% bust   0% drop  44% n  357 | 2025-> $5,861 (drop 60%)  ok
+  OLD+NEW                     2% | 2017-22 $  15,608 x2  86% down   5% bust   0% drop  45% n  308 | 2023-26 $   4,091 x2  54% down  29% bust  11% drop  72% n  370 | 2025-> $8,845 (drop 86%)
+  OLD+NEW                     5% | 2017-22 $  38,705 x2  82% down  12% bust  16% drop  81% n  307 | 2023-26 $     408 x2  31% down  63% bust  68% drop  95% n  300 | 2025-> $482 (drop 99%)
+  OLD+NEW                    10% | 2017-22 $   2,806 x2  49% down  47% bust  71% drop  97% n  239 | 2023-26 $      87 x2   3% down  97% bust  98% drop  98% n  125 | 2025-> $93 (drop 96%)
+  OLD+NEW+C30                 1% | 2017-22 $  13,978 x2  94% down   0% bust   0% drop  26% n  356 | 2023-26 $   3,771 x2  55% down  22% bust   0% drop  52% n  436 | 2025-> $10,664 (drop 54%)  ok
+  OLD+NEW+C30                 2% | 2017-22 $  52,911 x2  97% down   1% bust   0% drop  47% n  367 | 2023-26 $   3,358 x2  50% down  35% bust  21% drop  80% n  443 | 2025-> $12,947 (drop 80%)
+  OLD+NEW+C30                 5% | 2017-22 $ 245,229 x2  94% down   4% bust  13% drop  82% n  366 | 2023-26 $     142 x2  19% down  76% bust  85% drop  96% n  297 | 2025-> $97 (drop 97%)
+  OLD+NEW+C30                10% | 2017-22 $  29,048 x2  60% down  37% bust  71% drop  97% n  280 | 2023-26 $      85 x2   1% down  98% bust 100% drop  97% n   90 | 2025-> $75 (drop 97%)
+  CHOSEN by the rule: OLD+NEW+C30 at 1%: $3,771
+=================== month by month, 2023-01 to 2026-10, $ on $1,650 at the start of the month (exact sizing)
+  OLD                         1% | up  46% | middle $    -8 | best $   +719 worst $  -114 | +50% months 0 of 46 | 2025-26 up  41% middle $   -29
+  OLD                         2% | up  43% | middle $   -17 | best $ +1,416 worst $  -223 | +50% months 2 of 46 | 2025-26 up  36% middle $   -57
+  OLD                         5% | up  43% | middle $   -48 | best $ +3,363 worst $  -516 | +50% months 8 of 46 | 2025-26 up  36% middle $  -143
+  OLD                        10% | up  43% | middle $  -117 | best $ +7,125 worst $  -904 | +50% months 14 of 46 | 2025-26 up  36% middle $  -283
+  C30                         1% | up  37% | middle $   -91 | best $   +914 worst $  -249 | +50% months 2 of 46 | 2025-26 up  32% middle $   -67
+  C30                         2% | up  37% | middle $  -178 | best $ +1,798 worst $  -463 | +50% months 7 of 46 | 2025-26 up  32% middle $  -131
+  C30                         5% | up  37% | middle $  -419 | best $ +4,278 worst $  -942 | +50% months 12 of 46 | 2025-26 up  32% middle $  -312
+  C30                        10% | up  35% | middle $  -759 | best $ +7,855 worst $ -1370 | +50% months 14 of 46 | 2025-26 up  32% middle $  -575
+  CRYPTO 30m SPIKE buy T1     1% | up  52% | middle $    +5 | best $ +1,271 worst $  -277 | +50% months 2 of 46 | 2025-26 up  45% middle $   -44
+  CRYPTO 30m SPIKE buy T1     2% | up  50% | middle $    -0 | best $ +2,478 worst $  -510 | +50% months 3 of 46 | 2025-26 up  45% middle $   -93
+  CRYPTO 30m SPIKE buy T1     5% | up  43% | middle $   -72 | best $ +9,069 worst $ -1008 | +50% months 13 of 46 | 2025-26 up  32% middle $  -246
+  CRYPTO 30m SPIKE buy T1    10% | up  43% | middle $   -15 | best $+29,420 worst $ -1355 | +50% months 13 of 46 | 2025-26 up  41% middle $    +0
+  CRYPTO 1h KELT buy T1       1% | up  46% | middle $   -29 | best $   +848 worst $  -348 | +50% months 2 of 46 | 2025-26 up  45% middle $   -56
+  CRYPTO 1h KELT buy T1       2% | up  43% | middle $   -69 | best $ +1,691 worst $  -626 | +50% months 5 of 46 | 2025-26 up  45% middle $  -119
+  CRYPTO 1h KELT buy T1       5% | up  39% | middle $  -272 | best $ +3,962 worst $ -1163 | +50% months 8 of 46 | 2025-26 up  36% middle $  -336
+  CRYPTO 1h KELT buy T1      10% | up  43% | middle $   -35 | best $ +8,594 worst $ -1330 | +50% months 9 of 46 | 2025-26 up  41% middle $    +0
+  CRYPTO 1h BRK buy T1        1% | up  40% | middle $    +0 | best $   +915 worst $  -161 | +50% months 1 of 45 | 2025-26 up  43% middle $    +0
+  CRYPTO 1h BRK buy T1        2% | up  40% | middle $    +0 | best $ +1,811 worst $  -309 | +50% months 4 of 45 | 2025-26 up  43% middle $    +0
+  CRYPTO 1h BRK buy T1        5% | up  38% | middle $    +0 | best $ +4,387 worst $  -682 | +50% months 5 of 45 | 2025-26 up  38% middle $    +0
+  CRYPTO 1h BRK buy T1       10% | up  38% | middle $    +0 | best $ +8,304 worst $ -1116 | +50% months 6 of 45 | 2025-26 up  38% middle $    +0
+  CRYPTO 1h BRK buy RE        1% | up  42% | middle $    +0 | best $   +915 worst $  -175 | +50% months 1 of 45 | 2025-26 up  43% middle $    +0
+  CRYPTO 1h BRK buy RE        2% | up  42% | middle $    +0 | best $ +1,811 worst $  -335 | +50% months 4 of 45 | 2025-26 up  43% middle $    +0
+  CRYPTO 1h BRK buy RE        5% | up  38% | middle $    +0 | best $ +4,387 worst $  -731 | +50% months 7 of 45 | 2025-26 up  38% middle $    +0
+  CRYPTO 1h BRK buy RE       10% | up  38% | middle $    +0 | best $ +8,304 worst $ -1173 | +50% months 7 of 45 | 2025-26 up  38% middle $    +0
+  CRYPTO 1h SPIKE buy T1      1% | up  37% | middle $   -35 | best $ +1,052 worst $  -170 | +50% months 2 of 46 | 2025-26 up  41% middle $   -14
+  CRYPTO 1h SPIKE buy T1      2% | up  37% | middle $   -79 | best $ +2,200 worst $  -324 | +50% months 4 of 46 | 2025-26 up  41% middle $   -32
+  CRYPTO 1h SPIKE buy T1      5% | up  37% | middle $  -220 | best $ +7,057 worst $  -706 | +50% months 10 of 46 | 2025-26 up  41% middle $  -100
+  CRYPTO 1h SPIKE buy T1     10% | up  26% | middle $  -465 | best $+18,985 worst $ -1132 | +50% months 12 of 46 | 2025-26 up  23% middle $  -248
+  CRYPTO 1h SPIKE buy RE      1% | up  46% | middle $   -17 | best $ +1,159 worst $  -224 | +50% months 2 of 46 | 2025-26 up  50% middle $    -2
+  CRYPTO 1h SPIKE buy RE      2% | up  46% | middle $   -35 | best $ +2,279 worst $  -423 | +50% months 5 of 46 | 2025-26 up  50% middle $   -11
+  CRYPTO 1h SPIKE buy RE      5% | up  39% | middle $  -106 | best $ +6,156 worst $  -887 | +50% months 10 of 46 | 2025-26 up  36% middle $   -95
+  CRYPTO 1h SPIKE buy RE     10% | up  30% | middle $  -284 | best $+15,877 worst $ -1331 | +50% months 10 of 46 | 2025-26 up  23% middle $  -281
+  CRYPTO 4h KELT buy T1       1% | up  43% | middle $   -28 | best $ +1,069 worst $  -131 | +50% months 2 of 46 | 2025-26 up  27% middle $   -40
+  CRYPTO 4h KELT buy T1       2% | up  41% | middle $   -57 | best $ +2,137 worst $  -254 | +50% months 3 of 46 | 2025-26 up  27% middle $   -79
+  CRYPTO 4h KELT buy T1       5% | up  41% | middle $  -150 | best $ +5,343 worst $  -574 | +50% months 10 of 46 | 2025-26 up  27% middle $  -194
+  CRYPTO 4h KELT buy T1      10% | up  39% | middle $  -320 | best $+10,686 worst $  -975 | +50% months 11 of 46 | 2025-26 up  27% middle $  -378
+  CRYPTO 4h KELT buy RE       1% | up  46% | middle $   -22 | best $ +1,069 worst $  -129 | +50% months 2 of 46 | 2025-26 up  32% middle $   -42
+  CRYPTO 4h KELT buy RE       2% | up  43% | middle $   -46 | best $ +2,137 worst $  -250 | +50% months 3 of 46 | 2025-26 up  32% middle $   -84
+  CRYPTO 4h KELT buy RE       5% | up  43% | middle $  -128 | best $ +5,343 worst $  -571 | +50% months 10 of 46 | 2025-26 up  32% middle $  -207
+  CRYPTO 4h KELT buy RE      10% | up  43% | middle $  -293 | best $+10,686 worst $  -983 | +50% months 13 of 46 | 2025-26 up  32% middle $  -401
+  CRYPTO 4h KELT buy PYR      1% | up  35% | middle $   -41 | best $ +1,074 worst $  -101 | +50% months 1 of 46 | 2025-26 up  27% middle $   -44
+  CRYPTO 4h KELT buy PYR      2% | up  35% | middle $   -82 | best $ +2,101 worst $  -198 | +50% months 6 of 46 | 2025-26 up  27% middle $   -88
+  CRYPTO 4h KELT buy PYR      5% | up  35% | middle $  -204 | best $ +4,895 worst $  -463 | +50% months 11 of 46 | 2025-26 up  27% middle $  -217
+  CRYPTO 4h KELT buy PYR     10% | up  33% | middle $  -397 | best $ +8,604 worst $  -825 | +50% months 11 of 46 | 2025-26 up  27% middle $  -423
+  CRYPTO 4h BRK buy T1        1% | up  36% | middle $    +0 | best $ +1,031 worst $   -82 | +50% months 1 of 45 | 2025-26 up  29% middle $    +0
+  CRYPTO 4h BRK buy T1        2% | up  36% | middle $    +0 | best $ +2,027 worst $  -161 | +50% months 2 of 45 | 2025-26 up  29% middle $    +0
+  CRYPTO 4h BRK buy T1        5% | up  36% | middle $    +0 | best $ +4,806 worst $  -379 | +50% months 7 of 45 | 2025-26 up  29% middle $    +0
+  CRYPTO 4h BRK buy T1       10% | up  36% | middle $    +0 | best $ +8,773 worst $  -687 | +50% months 8 of 45 | 2025-26 up  29% middle $    +0
+  CRYPTO 4h BRK buy RE        1% | up  36% | middle $    +0 | best $ +1,031 worst $  -106 | +50% months 1 of 45 | 2025-26 up  29% middle $    +0
+  CRYPTO 4h BRK buy RE        2% | up  36% | middle $    +0 | best $ +2,027 worst $  -206 | +50% months 2 of 45 | 2025-26 up  29% middle $    +0
+  CRYPTO 4h BRK buy RE        5% | up  36% | middle $    +0 | best $ +4,806 worst $  -478 | +50% months 8 of 45 | 2025-26 up  29% middle $    +0
+  CRYPTO 4h BRK buy RE       10% | up  36% | middle $    +0 | best $ +8,773 worst $  -841 | +50% months 9 of 45 | 2025-26 up  29% middle $    +0
+  CRYPTO 4h SPIKE buy RE      1% | up  37% | middle $   -28 | best $ +1,016 worst $  -145 | +50% months 1 of 46 | 2025-26 up  23% middle $   -33
+  CRYPTO 4h SPIKE buy RE      2% | up  37% | middle $   -56 | best $ +1,951 worst $  -280 | +50% months 1 of 46 | 2025-26 up  23% middle $   -67
+  CRYPTO 4h SPIKE buy RE      5% | up  37% | middle $  -138 | best $ +4,305 worst $  -624 | +50% months 9 of 46 | 2025-26 up  23% middle $  -165
+  CRYPTO 4h SPIKE buy RE     10% | up  37% | middle $  -273 | best $ +6,864 worst $ -1038 | +50% months 10 of 46 | 2025-26 up  23% middle $  -326
+  GOLD 30m SPIKE buy T1       1% | up  52% | middle $    +8 | best $   +649 worst $  -158 | +50% months 0 of 46 | 2025-26 up  55% middle $   +20
+  GOLD 30m SPIKE buy T1       2% | up  52% | middle $   +14 | best $ +1,437 worst $  -302 | +50% months 1 of 46 | 2025-26 up  55% middle $   +36
+  GOLD 30m SPIKE buy T1       5% | up  52% | middle $   +20 | best $ +4,740 worst $  -662 | +50% months 6 of 46 | 2025-26 up  55% middle $   +67
+  GOLD 30m SPIKE buy T1      10% | up  48% | middle $   -21 | best $+13,979 worst $ -1075 | +50% months 11 of 46 | 2025-26 up  55% middle $   +62
+  GOLD 30m SPIKE buy RE       1% | up  54% | middle $   +28 | best $   +649 worst $  -196 | +50% months 0 of 46 | 2025-26 up  59% middle $   +56
+  GOLD 30m SPIKE buy RE       2% | up  54% | middle $   +52 | best $ +1,437 worst $  -371 | +50% months 1 of 46 | 2025-26 up  59% middle $  +110
+  GOLD 30m SPIKE buy RE       5% | up  52% | middle $   +55 | best $ +4,740 worst $  -786 | +50% months 8 of 46 | 2025-26 up  59% middle $  +237
+  GOLD 30m SPIKE buy RE      10% | up  50% | middle $   -52 | best $+13,979 worst $ -1214 | +50% months 13 of 46 | 2025-26 up  59% middle $  +374
+  OLD+C30                     1% | up  41% | middle $   -22 | best $ +1,507 worst $  -240 | +50% months 5 of 46 | 2025-26 up  36% middle $   -22
+  OLD+C30                     2% | up  43% | middle $   -48 | best $ +2,992 worst $  -449 | +50% months 8 of 46 | 2025-26 up  41% middle $   -42
+  OLD+C30                     5% | up  39% | middle $  -202 | best $ +7,292 worst $  -926 | +50% months 12 of 46 | 2025-26 up  41% middle $  -123
+  OLD+C30                    10% | up  39% | middle $  -541 | best $+13,806 worst $ -1369 | +50% months 14 of 46 | 2025-26 up  45% middle $  -292
+  OLD+NEW                     1% | up  48% | middle $   -11 | best $ +3,530 worst $  -404 | +50% months 8 of 46 | 2025-26 up  41% middle $   -30
+  OLD+NEW                     2% | up  48% | middle $   -44 | best $ +6,316 worst $  -718 | +50% months 13 of 46 | 2025-26 up  41% middle $   -78
+  OLD+NEW                     5% | up  46% | middle $  -198 | best $+19,289 worst $ -1287 | +50% months 16 of 46 | 2025-26 up  41% middle $  -309
+  OLD+NEW                    10% | up  43% | middle $  -448 | best $+52,945 worst $ -1597 | +50% months 15 of 46 | 2025-26 up  45% middle $  -355
+  OLD+NEW+C30                 1% | up  48% | middle $   -21 | best $ +4,170 worst $  -482 | +50% months 8 of 46 | 2025-26 up  50% middle $    -1
+  OLD+NEW+C30                 2% | up  48% | middle $   -59 | best $ +8,337 worst $  -843 | +50% months 11 of 46 | 2025-26 up  50% middle $   -13
+  OLD+NEW+C30                 5% | up  41% | middle $  -328 | best $+25,012 worst $ -1432 | +50% months 15 of 46 | 2025-26 up  41% middle $  -250
+  OLD+NEW+C30                10% | up  46% | middle $    +0 | best $+65,194 worst $ -1650 | +50% months 19 of 46 | 2025-26 up  45% middle $    +0

@@ -1,0 +1,31 @@
+ETHUSD [today] 8s: base 197; DIP-HOLD 297, DIP-BOUNCE 753, DEEP-DIP-BOUNCE 566
+BTCUSD [today] 8s: base 208; DIP-HOLD 280, DIP-BOUNCE 747, DEEP-DIP-BOUNCE 555
+[today] done in 8s
+ETHUSD [today_x1.5] 7s: base 197; DIP-HOLD 308, DIP-BOUNCE 768, DEEP-DIP-BOUNCE 584
+BTCUSD [today_x1.5] 7s: base 209; DIP-HOLD 292, DIP-BOUNCE 757, DEEP-DIP-BOUNCE 558
+[today_x1.5] done in 8s
+ETHUSD [net] 7s: base 199; DIP-HOLD 397, DIP-BOUNCE 860, DEEP-DIP-BOUNCE 617
+BTCUSD [net] 7s: base 209; DIP-HOLD 419, DIP-BOUNCE 895, DEEP-DIP-BOUNCE 609
+[net] done in 7s
+Round 58: buy 30-minute dips while the 4-hour crypto Keltner trade is open (plan: results/ROUND58_PLAN.md). Today's XM costs; 1R = the 3-ATR (30-minute) stop; $ = R x $33.
+
+   DIP-HOLD: PASS; coins up 2/2; random copies +0.224R (beat 100%); x1.5 +0.974 / +0.734; old spreads 2017-22 -0.208; monthly corr: 4h Keltner 0.82 / 0.96 / 0.93; 30m second leg 0.47 / 0.57 / 0.61
+        BUILD: 310 trades, win 30%, avg +1.084R, $+154/month, t 3.34, years up 5/6, worst drop $-829
+        CHECK: 135 trades, win 24%, avg +0.640R, $+119/month, t 1.41, years up 2/2, worst drop $-672
+        EXAM: 130 trades, win 17%, avg +0.024R, $+4/month, t 0.07, years up 1/2, worst drop $-1,399
+          BTCUSD: BUILD 147 tr +1.046R $+70/mo | CHECK 67 tr +0.760R $+70/mo | EXAM 65 tr +0.340R $+32/mo
+          ETHUSD: BUILD 163 tr +1.118R $+84/mo | CHECK 68 tr +0.522R $+49/mo | EXAM 65 tr -0.292R $-27/mo
+   DIP-BOUNCE: fail; coins up 2/2; random copies -0.001R (beat 94%); x1.5 +0.023 / -0.045; old spreads 2017-22 -0.418; monthly corr: 4h Keltner 0.61 / 0.78 / 0.60; 30m second leg 0.28 / 0.34 / 0.13
+        BUILD: 834 trades, win 48%, avg +0.060R, $+23/month, t 1.52, years up 5/6, worst drop $-976
+        CHECK: 381 trades, win 48%, avg +0.015R, $+8/month, t 0.21, years up 2/2, worst drop $-1,051
+        EXAM: 280 trades, win 40%, avg -0.158R, $-63/month, t -2.27, years up 0/2, worst drop $-1,557
+          BTCUSD: BUILD 409 tr +0.082R $+15/mo | CHECK 189 tr +0.058R $+15/mo | EXAM 145 tr -0.123R $-26/mo
+          ETHUSD: BUILD 425 tr +0.039R $+8/mo | CHECK 192 tr -0.027R $-7/mo | EXAM 135 tr -0.196R $-38/mo
+   DEEP-DIP-BOUNCE: fail; coins up 2/2; random copies +0.024R (beat 96%); x1.5 +0.042 / -0.035; old spreads 2017-22 -0.301; monthly corr: 4h Keltner 0.60 / 0.80 / 0.52; 30m second leg 0.31 / 0.43 / 0.34
+        BUILD: 618 trades, win 44%, avg +0.101R, $+29/month, t 1.87, years up 4/6, worst drop $-711
+        CHECK: 280 trades, win 44%, avg +0.042R, $+16/month, t 0.50, years up 1/2, worst drop $-636
+        EXAM: 221 trades, win 38%, avg -0.114R, $-36/month, t -1.61, years up 0/2, worst drop $-895
+          BTCUSD: BUILD 293 tr +0.097R $+13/mo | CHECK 142 tr +0.136R $+27/mo | EXAM 119 tr -0.067R $-11/mo
+          ETHUSD: BUILD 325 tr +0.106R $+16/mo | CHECK 138 tr -0.055R $-10/mo | EXAM 102 tr -0.168R $-25/mo
+
+Summary: 1 of 3 pass.

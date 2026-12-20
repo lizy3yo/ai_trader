@@ -1,0 +1,62 @@
+# Search round 9 (2026-11-27): verified track records, trading championships, funded-trader rules, remaining markets and
+# order-flow / market-internals scalping phrasing.
+myfxbook verified strategy explained
+verified track record trading strategy rules
+trading championship winner strategy
+world cup trading championship strategy
+robotrader championship strategy
+funded trader exact strategy rules
+prop firm payout strategy explained
+my exact trading strategy full rules backtest
+oil scalping strategy backtest
+silver scalping strategy
+JPN225 trading strategy
+UK100 trading strategy backtest
+Bund futures strategy
+DAX scalping strategy backtest
+gold 1 minute strategy tested
+nasdaq 1 minute strategy tested
+market internals scalping strategy
+TICK divergence strategy
+delta divergence scalping
+footprint chart strategy backtest
+liquidity heatmap strategy
+DOM scalping strategy
+tape reading strategy rules
+spread betting strategy backtest
+CFD trading strategy backtest
+index CFD scalping strategy
+forex news scalping backtest
+high frequency retail strategy test
+statistical scalping strategy
+mean reversion scalping backtest
+momentum scalping backtest
+range scalping strategy tested
+breakout scalping strategy tested
+trend scalping strategy tested
+EMA ribbon scalping tested
+VWAP reversion scalping tested
+keltner scalping strategy tested
+bollinger scalping strategy tested
+stochastic scalping strategy tested
+RSI scalping strategy tested 100 times
+MACD scalping strategy tested 100 times
+supertrend scalping tested 100 times
+heikin ashi scalping tested
+renko scalping strategy tested
+tick chart strategy tested
+range bar strategy tested
+volume bar strategy
+time of day scalping strategy
+London open scalping backtest
+New York open scalping backtest
+Asian session scalping backtest
+crypto scalping strategy backtest
+bitcoin 1 minute scalping tested
+ethereum scalping strategy tested
+gold scalping EA results
+scalping EA myfxbook
+best scalping indicator tested
+scalping strategy that actually works proof
+scalping vs swing trading backtest
+how much can you make scalping backtest

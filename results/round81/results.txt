@@ -1,0 +1,28 @@
+Round 81: dollars a day of everything that passed, together, on $1,650 at $33 a trade (plan: results/ROUND81_PLAN.md).
+Data to 2026-11-25. Gold model trades skipped for the 0.01-lot limit: 4.
+
+S1 income system (7 bots):
+   2017-22: $+8.98 a trading day ($+195 a month), 1.74 trades a day, days >= $30 23%, weeks up 58%, worst month $-412, worst drop $-796, most at risk at once $198
+   2023-24: $+9.90 a trading day ($+215 a month), 1.76 trades a day, days >= $30 26%, weeks up 58%, worst month $-300, worst drop $-536, most at risk at once $198
+   2025-26: $+7.49 a trading day ($+162 a month), 1.84 trades a day, days >= $30 23%, weeks up 54%, worst month $-514, worst drop $-656, most at risk at once $198
+S2 = S1 + crypto 30-min second leg:
+   2017-22: $+13.95 a trading day ($+303 a month), 2.16 trades a day, days >= $30 26%, weeks up 61%, worst month $-408, worst drop $-843, most at risk at once $231
+   2023-24: $+12.32 a trading day ($+268 a month), 2.30 trades a day, days >= $30 29%, weeks up 60%, worst month $-368, worst drop $-571, most at risk at once $264
+   2025-26: $+10.32 a trading day ($+223 a month), 2.32 trades a day, days >= $30 25%, weeks up 53%, worst month $-740, worst drop $-1,126, most at risk at once $264
+S3 = S2 + gold 30-min model:
+   2017-22: $+19.56 a trading day ($+425 a month), 2.30 trades a day, days >= $30 29%, weeks up 65%, worst month $-419, worst drop $-887, most at risk at once $264
+   2023-24: $+13.90 a trading day ($+302 a month), 2.43 trades a day, days >= $30 31%, weeks up 60%, worst month $-399, worst drop $-556, most at risk at once $297
+   2025-26: $+13.40 a trading day ($+289 a month), 2.47 trades a day, days >= $30 26%, weeks up 55%, worst month $-762, worst drop $-1,077, most at risk at once $264
+
+Each stream on its own, 2023-26 ($ a trading day):
+   US100 breakout             $ +2.74 a day (732 trades, worst month $-210)
+   Crypto 30-min second leg   $ +2.62 a day (526 trades, worst month $-265)
+   Gold 30-min model          $ +2.31 a day (142 trades, worst month $-186)
+   US500 breakout             $ +1.95 a day (730 trades, worst month $-259)
+   Gold trend                 $ +1.43 a day (86 trades, worst month $-78)
+   BTC Keltner                $ +1.28 a day (101 trades, worst month $-93)
+   ETH Keltner                $ +0.97 a day (89 trades, worst month $-80)
+   S&P 500 dip-buyer          $ +0.28 a day (78 trades, worst month $-29)
+   Japan 225 pullback         $ +0.08 a day (13 trades, worst month $-34)
+
+The gap (2023-26): S3 makes $13.66 a trading day. To average $30 a day at the same 2% risk the account would need about $3,624 (x2.2); on $1,650 it would take about 6 more streams as good as the crypto 30-min leg ($2.62 a day each), and they would have to be unrelated to each other.

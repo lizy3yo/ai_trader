@@ -1,0 +1,11 @@
+ROUND 26 - crypto second leg as its own bot (plan: results/ROUND26_PLAN.md)
+$ = R x $33 per trade, one unit per coin at a time. XM costs + swaps.
+
+  BUILD: 115 trades avg +1.25R ($+41.4/trade) win 52% | $  66.1/month, monthly t +3.14, Sharpe 1.28, worst drop $ -138 (8% of $1,650), months up 39% of 72 | BTCUSD +1.15R (57) ETHUSD +1.35R (58) | corr with Keltner bots +0.98 -> ok
+           $ by year: 2017 +2462, 2018 +100, 2019 +639, 2020 +908, 2021 +690, 2022 -39 | best 5 trades = 38% of the profit
+  CHECK:  44 trades avg +0.94R ($+31.2/trade) win 50% | $  57.1/month, monthly t +1.90, Sharpe 1.35, worst drop $ -147 (9% of $1,650), months up 50% of 24 | BTCUSD +1.31R (23) ETHUSD +0.55R (21) | corr with Keltner bots +0.93 -> ok
+           $ by year: 2023 +919, 2024 +452 | best 5 trades = 81% of the profit
+  EXAM :  30 trades avg +0.50R ($+16.5/trade) win 37% | $  21.6/month, monthly t +1.00, Sharpe 0.72, worst drop $ -267 (16% of $1,650), months up 26% of 23 | BTCUSD +0.40R (14) ETHUSD +0.59R (16) | corr with Keltner bots +0.92 -> ok
+           $ by year: 2025 +404, 2026 +92 | best 5 trades = 158% of the profit
+
+VERDICT: FOLLOW-UP PASS (standalone gate; rule fixed in round 20, 2025-26 first seen in round 21)

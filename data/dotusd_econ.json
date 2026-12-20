@@ -1,0 +1,16 @@
+{
+ "symbol": "DOTUSD",
+ "tick_size": 0.0001,
+ "tick_value": 0.01,
+ "point": 0.0001,
+ "tick_value_profit_ccy": 0.01,
+ "currency_profit": "USD",
+ "contract_size": 100.0,
+ "volume_min": 0.2,
+ "volume_max": 801.0,
+ "volume_step": 0.01,
+ "swap_mode": 1,
+ "swap_long_points": -5.39,
+ "swap_short_points": -5.39,
+ "swap_rollover3days_mt5": 7
+}

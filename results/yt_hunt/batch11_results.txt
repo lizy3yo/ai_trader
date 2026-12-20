@@ -1,0 +1,23 @@
+HUNT BATCH 11 - results (plan: results/yt_hunt/batch11_PLAN.md)
+
+== 1 Volume RSI(5) < 20 -> buy, sell when close > yesterday's high (Quantified Strategies)
+   video: SPY 1993+ 353 trades, +0.5% per trade, 5.5%/yr, in market 14%
+   SPY: 122 trades, win 81%, avg +0.98% per trade, t +4.5, halves +0.94/+1.02%, compounded 3.5%/yr, in market 5%
+   QQQ: 111 trades, win 79%, avg +1.62% per trade, t +5.6, halves +2.13/+1.10%, compounded 6.4%/yr, in market 5%
+   11 markets D1 (tick volume, ATR units): 902 trades, win 65%, avg +0.020R, t +0.4, markets + 5/11, halves -0.048/+0.088, coin -0.073 -> fail
+
+== 2 Double CCI 25/50 > 0 + close > EMA34, 2 ATR stop, 3 ATR target (backtest graveyard)
+   11 markets H1: 34036 trades, win 35%, avg -0.138R, t -21.2, markets + 0/11, halves -0.136/-0.139, coin -0.118 | best session Overlap 08-12 (-0.110) -> fail
+   11 markets H4: 12293 trades, win 38%, avg -0.067R, t -6.1, markets + 0/11, halves -0.069/-0.066, coin -0.065 | best session NY pm 12-17 (-0.053) -> fail
+
+== 3 Follow Line flip + HMA60 + Choppiness < 40, 2% stop, half at 4%, rest at 8% (Tradingade)
+   2% of BTC = 7.2 x median M15 ATR; same multiple elsewhere
+   BTC + ETH M15: 525 trades, win 31%, avg -0.139R, t -2.1, markets + 0/2, halves -0.023/-0.255, coin -0.144 | best session Rollover 17-19 (+0.269) -> fail
+   11 markets M15: 2464 trades, win 30%, avg -0.127R, t -4.1, markets + 3/11, halves -0.125/-0.128, coin -0.088 | best session Asia 19-03 (-0.096) -> fail
+
+== 4 Overnight bounce after a > 20% intraday drop (StrategyQuant; video universe Russell 2000 - here S&P 500 members, info only)
+   185 trades 1995-2026, win 58%, avg +2.36% per trade (after 0.1%/side), t +2.9
+
+== 5 Keltner EMA24 +- 2 ATR breakout, exit on a close below the EMA, long only (AlgoTrading Strategies)
+   BTC + ETH H4 (R per 2 ATR): 412 trades, win 41%, avg +1.103R, t +4.9, markets + 2/2, halves +1.734/+0.472, coin -0.215 | best session Overlap 08-12 (+2.208) -> PASS
+   11 markets H4: 4442 trades, win 35%, avg +0.011R, t +0.4, markets + 5/11, halves -0.015/+0.037, coin -0.092 | best session Asia 19-03 (+0.093) -> fail

@@ -1,0 +1,47 @@
+Round 86: one model on the pooled trades of all passed streams (plan: results/ROUND86_PLAN.md). $33 a trade.
+   6286 trades, 10 streams, 23 inputs; 2017-22 entries: 3605; first entry 2011-09-22
+
+A. Information: how well the score ranks trades (rank correlation score vs R; 0 = no skill):
+   2017-22: +0.039 (3608 trades)
+   2023-24: +0.006 (1270 trades)
+   2025-26: -0.010 (1227 trades)
+   Per stream, 2023-26 (rank corr):
+      BTC Keltner            101 trades -0.075
+      Crypto leg BTC         282 trades +0.115
+      Crypto leg ETH         244 trades -0.028
+      ETH Keltner             89 trades +0.097
+      Gold 30-min model      141 trades -0.030
+      Gold trend              86 trades -0.063
+      S&P 500 dip-buyer       78 trades -0.094
+      US100 breakout         732 trades -0.045
+      US500 breakout         730 trades -0.054
+   Inputs the model leans on (drop in 2017-22 rank corr when shuffled): stream +0.018, er40 +0.017, rpos +0.008, all10 +0.008, hour +0.008, all30 +0.007, ymove +0.006, d200 +0.004
+
+B. No change: 2017-22 $+14.11 a day, worst month $-482, worst drop $-974, days lost 69 || 2023-24 $+13.90 a day, worst month $-399, worst drop $-556, days lost 40 || 2025-26 $+13.40 a day, worst month $-762, worst drop $-1,077, days lost 80
+   SKIP bottom 10%: 2017-22 $+13.02 a day, worst month $-417, worst drop $-910, days lost 70 || 2023-24 $+11.95 a day, worst month $-399, worst drop $-556, days lost 46 || 2025-26 $+12.62 a day, worst month $-730, worst drop $-996, days lost 79
+      2017-22 cut +0.14R / kept +0.19R | 2023-24 cut +0.45R / kept +0.16R | 2025-26 cut +0.18R / kept +0.16R
+   SKIP bottom 20%: 2017-22 $+11.97 a day, worst month $-370, worst drop $-1,078, days lost 90 || 2023-24 $+9.85 a day, worst month $-384, worst drop $-544, days lost 55 || 2025-26 $+12.33 a day, worst month $-730, worst drop $-979, days lost 79
+      2017-22 cut +0.14R / kept +0.19R | 2023-24 cut +0.31R / kept +0.15R | 2025-26 cut +0.09R / kept +0.18R
+   SKIP bottom 33%: 2017-22 $+10.81 a day, worst month $-405, worst drop $-1,047, days lost 97 || 2023-24 $+8.38 a day, worst month $-324, worst drop $-638, days lost 76 || 2025-26 $+11.71 a day, worst month $-678, worst drop $-801, days lost 68
+      2017-22 cut +0.13R / kept +0.21R | 2023-24 cut +0.21R / kept +0.15R | 2025-26 cut +0.08R / kept +0.19R
+   SKIP bottom 50%: 2017-22 $+9.17 a day, worst month $-292, worst drop $-871, days lost 95 || 2023-24 $+8.57 a day, worst month $-245, worst drop $-365, days lost 43 || 2025-26 $+10.22 a day, worst month $-541, worst drop $-815, days lost 80
+      2017-22 cut +0.13R / kept +0.23R | 2023-24 cut +0.12R / kept +0.23R | 2025-26 cut +0.09R / kept +0.22R
+   HALF bottom 10%: 2017-22 $+13.57 a day, worst month $-450, worst drop $-934, days lost 69 || 2023-24 $+12.93 a day, worst month $-399, worst drop $-556, days lost 43 || 2025-26 $+13.01 a day, worst month $-746, worst drop $-1,026, days lost 79
+      2017-22 cut +0.14R / kept +0.19R | 2023-24 cut +0.45R / kept +0.16R | 2025-26 cut +0.18R / kept +0.16R
+   HALF bottom 20%: 2017-22 $+13.04 a day, worst month $-426, worst drop $-964, days lost 74 || 2023-24 $+11.87 a day, worst month $-392, worst drop $-521, days lost 44 || 2025-26 $+12.86 a day, worst month $-746, worst drop $-1,000, days lost 78
+      2017-22 cut +0.14R / kept +0.19R | 2023-24 cut +0.31R / kept +0.15R | 2025-26 cut +0.09R / kept +0.18R
+   HALF bottom 33%: 2017-22 $+12.46 a day, worst month $-358, worst drop $-856, days lost 69 || 2023-24 $+11.14 a day, worst month $-362, worst drop $-490, days lost 44 || 2025-26 $+12.55 a day, worst month $-720, worst drop $-911, days lost 73
+      2017-22 cut +0.13R / kept +0.21R | 2023-24 cut +0.21R / kept +0.15R | 2025-26 cut +0.08R / kept +0.19R
+   HALF bottom 50%: 2017-22 $+11.64 a day, worst month $-304, worst drop $-774, days lost 67 || 2023-24 $+11.23 a day, worst month $-322, worst drop $-437, days lost 39 || 2025-26 $+11.81 a day, worst month $-652, worst drop $-805, days lost 68
+      2017-22 cut +0.13R / kept +0.23R | 2023-24 cut +0.12R / kept +0.23R | 2025-26 cut +0.09R / kept +0.22R
+   CHOSEN on 2017-22: HALF bottom 50%
+      1. days lost lower in both: yes (39 vs 40; 68 vs 80)
+      2. $ a day >= 80% in both: yes ($11.23 vs $13.90; $11.81 vs $13.40)
+      3. beats random cutting of the same number of trades: 2023-24 80% (686 trades cut); 2025-26 93% (538 trades cut) -> no
+   -> does not work
+
+C. Back to $1,000:
+   no change: $10.17 a trade for a $300 worst drop in 2017-22 -> 2017-22 $+4.35 a day (drop $-300) | 2023-24 $+4.28 a day (drop $-171) | 2025-26 $+4.13 a day (drop $-332)
+      for $30 a day in 2023-26: $72 a trade -> 2023-26 worst drop $-2,366
+   HALF bottom 50%: $12.79 a trade for a $300 worst drop in 2017-22 -> 2017-22 $+4.51 a day (drop $-300) | 2023-24 $+4.35 a day (drop $-169) | 2025-26 $+4.58 a day (drop $-312)
+      for $30 a day in 2023-26: $86 a trade -> 2023-26 worst drop $-2,097

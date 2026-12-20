@@ -1,0 +1,28 @@
+Round 43: Market Profile 80% rule (plan: results/ROUND43_PLAN.md). Today's XM costs; 1R = the distance to the stop; $ = R x $33.
+
+   FX     R2: fail; markets up 0/7; random copies -0.094R (beat 32%); x1.5 -0.126 / -0.152; old spreads 2017-22 -0.103
+        BUILD: 1691 trades, win 45%, avg -0.103R, $-80/month, t -4.05, years up 1/6
+        CHECK: 562 trades, win 45%, avg -0.100R, $-77/month, t -2.35, years up 0/2
+        EXAM: 564 trades, win 46%, avg -0.099R, $-80/month, t -1.68, years up 0/2
+   FX     R1: fail; markets up 0/7; random copies -0.097R (beat 14%); x1.5 -0.140 / -0.179; old spreads 2017-22 -0.118
+        BUILD: 2212 trades, win 43%, avg -0.119R, $-120/month, t -5.38, years up 1/6
+        CHECK: 698 trades, win 42%, avg -0.143R, $-137/month, t -3.77, years up 0/2
+        EXAM: 688 trades, win 44%, avg -0.117R, $-115/month, t -1.81, years up 0/2
+   GOLD   R2: fail; markets up 0/1; random copies -0.054R (beat 63%); x1.5 -0.042 / +0.059; old spreads 2017-22 -0.078
+        BUILD: 258 trades, win 46%, avg -0.027R, $-3/month, t -0.43, years up 2/6
+        CHECK: 89 trades, win 49%, avg +0.085R, $+10/month, t 0.78, years up 1/2
+        EXAM: 101 trades, win 47%, avg -0.101R, $-15/month, t -0.87, years up 1/2
+   GOLD   R1: fail; markets up 0/1; random copies -0.041R (beat 16%); x1.5 -0.136 / +0.001; old spreads 2017-22 -0.152
+        BUILD: 323 trades, win 41%, avg -0.104R, $-15/month, t -1.72, years up 1/6
+        CHECK: 102 trades, win 43%, avg +0.017R, $+2/month, t 0.14, years up 1/2
+        EXAM: 122 trades, win 44%, avg -0.088R, $-15/month, t -0.83, years up 1/2
+   CRYPTO R2: fail; markets up 0/2; random copies -0.079R (beat 22%); x1.5 -0.139 / -0.076; old spreads 2017-22 -0.199
+        BUILD: 414 trades, win 44%, avg -0.116R, $-22/month, t -2.17, years up 1/6
+        CHECK: 196 trades, win 48%, avg -0.037R, $-10/month, t -0.75, years up 1/2
+        EXAM: 220 trades, win 45%, avg -0.042R, $-13/month, t -0.46, years up 1/2
+   CRYPTO R1: fail; markets up 0/2; random copies -0.078R (beat 2%); x1.5 -0.171 / -0.058; old spreads 2017-22 -0.229
+        BUILD: 556 trades, win 41%, avg -0.165R, $-42/month, t -3.44, years up 0/6
+        CHECK: 246 trades, win 47%, avg -0.037R, $-13/month, t -0.60, years up 1/2
+        EXAM: 283 trades, win 46%, avg -0.008R, $-3/month, t -0.10, years up 1/2
+
+Summary: 0 of 6 pass.

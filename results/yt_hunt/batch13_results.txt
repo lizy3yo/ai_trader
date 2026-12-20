@@ -1,0 +1,41 @@
+HUNT BATCH 13 - results (plan: results/yt_hunt/batch13_PLAN.md)
+
+== 1 TQQQ timing (synthetic 3x QQQ incl. fees + financing, cash earns T-bills) (The Antifragile Investor)
+   vol(20) < 30% -> 3x QQQ (114 switches)       CAGR   28.1%, worst drop  -77%, Sharpe 0.76 | hold QQQ 8.1%, -83%, 0.46 -> PASS
+      ($1 -> $775; hold QQQ $8.2; hold 3x QQQ $0.5)
+   threshold 25% (138 switches)                 CAGR   24.3%, worst drop  -77%, Sharpe 0.72 | hold QQQ 8.1%, -83%, 0.46 -> PASS
+   threshold 35% (88 switches)                  CAGR   19.7%, worst drop  -89%, Sharpe 0.61 | hold QQQ 8.1%, -83%, 0.46 -> fail
+   lookback 10 (228 switches)                   CAGR   21.4%, worst drop  -79%, Sharpe 0.65 | hold QQQ 8.1%, -83%, 0.46 -> PASS
+   lookback 60 (36 switches)                    CAGR   22.6%, worst drop  -80%, Sharpe 0.68 | hold QQQ 8.1%, -83%, 0.46 -> PASS
+   0.2% per switch (114 switches)               CAGR   27.2%, worst drop  -78%, Sharpe 0.74 | hold QQQ 8.1%, -83%, 0.46 -> PASS
+   same rule on SPY / 3x SPY (80 switches)      CAGR    7.8%, worst drop  -96%, Sharpe 0.39 | hold SPY 7.9%, -55%, 0.58 -> fail
+   QQQ rule from 2010 (TQQQ launch)             CAGR   44.5%, worst drop  -65%, Sharpe 0.97 | hold QQQ 18.3%, -35%, 1.03 -> fail
+   S&P 200-day +-4% buffer -> 3x QQQ (20 switches) CAGR   19.2%, worst drop  -83%, Sharpe 0.61 | hold QQQ 8.1%, -83%, 0.46 -> PASS
+   QQQ, switch to 3x after a 25% drop           CAGR   -4.1%, worst drop -100%, Sharpe 0.26 | hold QQQ 8.1%, -83%, 0.46 -> fail
+
+== 2 Santa Claus rally Dec 20 -> Jan 7 (TradeWaveAI)
+   SPY                                          33 trades, win 82%, avg +1.179%, t +3.1, halves +1.154/+1.203%
+   QQQ                                          27 trades, win 67%, avg +1.144%, t +1.9, halves +2.144/+0.217%
+   midterm-year Sep 27 -> Jul 18 (SPY, info only): 1994 +23%, 1998 +36%, 2002 +22%, 2006 +17%, 2010 +16%, 2014 +9%, 2018 +4%, 2022 +26%
+
+== 3 OPEX week (Quantified Strategies)
+   SPY Mon open -> OPEX Fri close               406 trades, win 54%, avg +0.104%, t +0.9, halves +0.254/-0.045%
+   SPY quad-witching months only                135 trades, win 59%, avg +0.249%, t +1.3, halves +0.409/+0.091%
+      (average SPY week +0.221%)
+   SPY Mon open -> OPEX Fri open                406 trades, win 59%, avg +0.252%, t +2.4, halves +0.416/+0.087%
+   SPY short OPEX Fri open -> close             406 trades, win 48%, avg +0.047%, t +1.1, halves +0.062/+0.032%
+   QQQ Mon open -> OPEX Fri close               333 trades, win 51%, avg +0.085%, t +0.5, halves +0.124/+0.047%
+   QQQ Mon open -> OPEX Fri open                333 trades, win 56%, avg +0.329%, t +1.9, halves +0.381/+0.277%
+   QQQ short OPEX Fri open -> close             333 trades, win 53%, avg +0.141%, t +2.2, halves +0.149/+0.133%
+
+== 4 BTC/ETH ratio: below mean - 1 sd -> hold BTC, above mean + 2 sd -> hold ETH (Algovibes)
+   same close (video) (67 switches)             CAGR   46.6%, worst drop  -94%, Sharpe 0.81 | hold ETH 78.0%, -94%, 0.94 -> fail
+      vs hold BTC: 58.6%/yr, worst drop -83%
+   next close (67 switches)                     CAGR   51.9%, worst drop  -94%, Sharpe 0.83 | hold ETH 78.0%, -94%, 0.94 -> fail
+      vs hold BTC: 58.6%/yr, worst drop -83%
+
+== 5 Four lower highs -> buy stop at the prior high, out at the close (mirror shorts) (Trading Steady)
+   9 stock indices D1 long + short (ATR units): 2607 trades, win 48%, avg -0.008R, t -0.7, markets + 3/9, halves +0.006/-0.022, coin +0.000 -> fail
+   9 stock indices D1 longs only: 1069 trades, win 55%, avg +0.043R, t +2.2, markets + 7/9, halves +0.050/+0.035, coin +0.000 -> fail
+   11 markets D1 long + short (ATR units): 5748 trades, win 46%, avg -0.044R, t -5.6, markets + 2/11, halves -0.047/-0.040, coin +0.000 -> fail
+   11 markets D1 longs only: 2724 trades, win 47%, avg -0.045R, t -4.0, markets + 2/11, halves -0.033/-0.058, coin +0.000 -> fail

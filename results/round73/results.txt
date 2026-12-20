@@ -1,0 +1,35 @@
+Round 73: the user's EMA-fan staircase on BTC / ETH (plan: results/ROUND73_PLAN.md). Today's XM costs; 1R = the 2-ATR stop; $ = R x $33.
+
+A. Selection on 2017-22 only: 29 of 48 versions positive; 3 qualify (>= 100 trades, >= +0.10R, t >= 3.0, >= 4 of 6 years up, both coins positive).
+   Top 12 versions by 2017-22 t (2017-22 numbers only):
+      120m FAN exit=E21 BOTH        :   571 trades, win 33%, avg +0.369R, $+96/month, t 3.46, years up 5/6, coins up 2/2
+      120m FAN exit=E21 LONG        :   285 trades, win 38%, avg +0.680R, $+89/month, t 3.43, years up 5/6, coins up 2/2
+      120m FAN exit=T2 LONG         :   285 trades, win 38%, avg +0.306R, $+40/month, t 3.12, years up 5/6, coins up 2/2
+      60m FAN exit=E21 LONG         :   586 trades, win 31%, avg +0.358R, $+96/month, t 2.85, years up 4/6, coins up 2/2
+      60m FAN exit=E21 BOTH         :  1159 trades, win 30%, avg +0.192R, $+102/month, t 2.78, years up 4/6, coins up 2/2
+      120m FAN exit=E8 LONG         :   285 trades, win 39%, avg +0.280R, $+37/month, t 2.69, years up 4/6, coins up 2/2
+      120m POWER exit=E8 LONG       :    17 trades, win 65%, avg +0.812R, $+6/month, t 2.35, years up 4/4, coins up 2/2
+      120m POWER exit=E21 LONG      :    17 trades, win 71%, avg +0.980R, $+8/month, t 2.34, years up 4/4, coins up 2/2
+      120m FAN exit=T2 BOTH         :   571 trades, win 33%, avg +0.136R, $+36/month, t 2.29, years up 5/6, coins up 2/2
+      120m POWER exit=E21 BOTH      :    36 trades, win 58%, avg +0.804R, $+13/month, t 2.16, years up 5/6, coins up 2/2
+      120m POWER exit=T2 LONG       :    17 trades, win 65%, avg +1.081R, $+8/month, t 2.09, years up 4/4, coins up 2/2
+      120m POWER exit=T2 BOTH       :    36 trades, win 56%, avg +0.652R, $+11/month, t 2.08, years up 5/6, coins up 2/2
+
+B. Finalists (3), one try on 2023-24 and 2025-26:
+   120m FAN exit=E21 BOTH: pass 1; random copies +0.082R (beat 100%); x1.5 +0.346 / -0.056; median hold 20.0 h; corr with the 30m second leg 0.29 / 0.33 / -0.23; BTC 0.01 lot ~$14.07 (max $44.46); ETH 0.01 lot ~$0.61 (max $1.70)
+        BUILD: 571 trades, win 33%, avg +0.369R, $+96/month, t 3.46, years up 5/6, worst drop $-677
+        CHECK: 245 trades, win 21%, avg -0.023R, $-8/month, t -0.17, years up 1/2, worst drop $-1,099
+        EXAM: 246 trades, win 26%, avg -0.083R, $-29/month, t -0.78, years up 1/2, worst drop $-828
+   120m FAN exit=E21 LONG: pass 1; random copies +0.077R (beat 100%); x1.5 +0.659 / +0.094; median hold 22.0 h; corr with the 30m second leg 0.34 / 0.28 / -0.40; BTC 0.01 lot ~$12.75 (max $44.46); ETH 0.01 lot ~$0.58 (max $1.60)
+        BUILD: 285 trades, win 38%, avg +0.680R, $+89/month, t 3.43, years up 5/6, worst drop $-364
+        CHECK: 136 trades, win 25%, avg +0.123R, $+23/month, t 0.59, years up 1/2, worst drop $-773
+        EXAM: 105 trades, win 23%, avg -0.292R, $-44/month, t -3.54, years up 0/2, worst drop $-1,033
+   120m FAN exit=T2 LONG: pass 1; random copies +0.012R (beat 100%); x1.5 +0.290 / -0.159; median hold 18.0 h; corr with the 30m second leg 0.41 / 0.12 / -0.42; BTC 0.01 lot ~$12.75 (max $44.46); ETH 0.01 lot ~$0.58 (max $1.60)
+        BUILD: 285 trades, win 38%, avg +0.306R, $+40/month, t 3.12, years up 5/6, worst drop $-292
+        CHECK: 136 trades, win 26%, avg -0.138R, $-26/month, t -1.51, years up 0/2, worst drop $-984
+        EXAM: 105 trades, win 26%, avg -0.138R, $-21/month, t -1.61, years up 1/2, worst drop $-640
+
+C. CHECK: 8 of 48 versions positive; of the 3 that qualified, 1 positive.
+C. EXAM: 11 of 48 versions positive; of the 3 that qualified, 0 positive.
+
+Summary: 0 of 3 finalists pass.

@@ -1,0 +1,24 @@
+[backtest] loading bars from data/us100cash_m1_full.csv
+[backtest] 3521220 bars: 2016-01-04 00:00:00 -> 2026-11-27 12:17:00
+[backtest] equity $99.75 fell below min_equity_stop — halted at 2017-01-11 18:22:00
+
+==========================================================
+  BACKTEST REPORT — reuses the live strategy & risk code
+==========================================================
+  start equity      : $500.00
+  end equity        : $99.75
+  total return      : -80.1%
+  trades            : 119  (win rate 15.1%)
+  profit factor     : 0.20
+  gross profit/loss : $100.80 / $-501.05
+  max drawdown      : $413.92
+  daily-breaker hit : 0 day(s) (limit $50)
+----------------------------------------------------------
+  MONTHLY P&L
+    2016-11      -147.92   equity $352.08
+    2016-12      -225.22   equity $126.86
+    2017-01       -27.11   equity $99.75
+==========================================================
+  Past performance in a backtest does NOT guarantee future profit.
+==========================================================
+[backtest] every simulated trade logged to data/trades_nq_lead.db and data/trades_nq_lead.csv (mode='backtest')

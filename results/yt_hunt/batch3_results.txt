@@ -1,0 +1,26 @@
+HUNT BATCH 3 - results (plan: results/yt_hunt/batch3_PLAN.md)
+
+== 1 ADX(14) > 20 + DMI cross + EMA150, 3-candle trade (Alice | Binary Guides). Binary break-even = 55.6% wins
+   M1: 14980 signals, price moved the right way after 3 candles 46.9% (need 55.6% for binary), CFD after spread -2.894 ATR per trade (t -92.0), markets + 0/11
+   M5: 14672 signals, price moved the right way after 3 candles 48.5% (need 55.6% for binary), CFD after spread -0.943 ATR per trade (t -64.2), markets + 0/11
+   M15: 15080 signals, price moved the right way after 3 candles 48.1% (need 55.6% for binary), CFD after spread -0.458 ATR per trade (t -35.3), markets + 0/11
+
+== 2 UT Bot (3, 5) + Donchian Trend Ribbon, stop at the signal candle, 2R (TradingBrain)
+   11 markets M1: 15815 trades, win 14%, avg -0.601R, t -73.2, markets + 0/11, halves -0.618/-0.584, coin -0.581 | best session Overlap 08-12 (-0.519) -> fail
+   11 markets M5: 17535 trades, win 19%, avg -0.442R, t -49.4, markets + 0/11, halves -0.456/-0.428, coin -0.416 | best session Overlap 08-12 (-0.324) -> fail
+   11 markets M15: 17681 trades, win 24%, avg -0.296R, t -30.7, markets + 0/11, halves -0.295/-0.297, coin -0.265 | best session Overlap 08-12 (-0.178) -> fail
+
+== 3 APPROXIMATE RSI-adaptive T3 + Squeeze Momentum (BB 27), always in, reverse (Forex Trading Lab)
+   BTC M30 2024-01 -> now (video period+): 198 trades, win 45%, profit factor 1.17, growth x1.33 (video: 181 trades, 47.5% wins, PF 2.06)
+   growth by market (full stake, M30 history): AUDUSD x0.57, BTCUSD x0.25, EURUSD x0.83, GBPUSD x1.12, GOLD x1.37, NZDUSD x0.45, US100Cash x0.38, US500Cash x0.48, USDCAD x0.75, USDCHF x0.49, USDJPY x0.79
+
+== 4 Markowitz max-Sharpe, walk-forward (weights from the previous 3 years only), QQQ SPY GLD VNQ TLT (AlgoVantages)
+   walk-forward max-Sharpe uncapped 2008-2026: CAGR 10.8%, worst drop -33%, Sharpe 0.83 | SPY 10.8%, -52%, 0.76 -> PASS
+      weights picked: 2023: QQQ 52% GLD 48%; 2024: SPY 100%; 2025: QQQ 13% SPY 12% GLD 75%; 2026: QQQ 40% GLD 60%
+   walk-forward max-Sharpe 35% cap 2008-2026: CAGR 10.8%, worst drop -29%, Sharpe 0.94 | SPY 10.8%, -52%, 0.76 -> PASS
+   equal weight 20% each 2008-2026: CAGR 9.6%, worst drop -33%, Sharpe 0.85 | SPY 10.8%, -52%, 0.76 -> fail
+   60/40 SPY/TLT 2008-2026: CAGR 8.3%, worst drop -28%, Sharpe 0.83 | SPY 10.8%, -52%, 0.76 -> fail
+
+== 5 1h candle >= 1.5 ATR -> trade its colour, stop 1 ATR, target 2 ATR (Trading Uncovered)
+   11 markets H1 2016-2026: 90808 trades, win 25%, avg -0.261R, t -60.3, markets + 0/11, halves -0.281/-0.241, coin -0.229 | best session NY pm 12-17 (-0.213) -> fail
+      Bitcoin alone (video market): 8170 trades, avg -0.395R, win 21%

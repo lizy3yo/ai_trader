@@ -1,0 +1,26 @@
+BREAKOUT PRO 4 - pyramiding (dollars at $10 first risk; bot fill; XM spread)
+
+== US100Cash
+  BASE  build $+1.10/tr Sh 1.27 | check $+1.40/tr Sh 1.68 | exam $+0.90/tr Sh 1.13 | $+18/mo, best $+152, worst $-81, months up 62%, worst drop $-152, worst trade $-10.24, biggest $77, days with adds 0%
+  P1    build $+1.67/tr Sh 1.33 | check $+1.31/tr Sh 1.20 | exam $+0.97/tr Sh 0.82 | $+23/mo, best $+197, worst $-86, months up 62%, worst drop $-234, worst trade $-10.24, biggest $144, days with adds 35%
+  P2    build $+1.80/tr Sh 1.24 | check $+1.45/tr Sh 1.27 | exam $+1.07/tr Sh 0.79 | $+25/mo, best $+262, worst $-91, months up 55%, worst drop $-256, worst trade $-10.24, biggest $201, days with adds 35%
+  P3    build $+2.05/tr Sh 1.50 | check $+1.79/tr Sh 1.43 | exam $+0.74/tr Sh 0.58 | $+27/mo, best $+275, worst $-100, months up 62%, worst drop $-281, worst trade $-10.25, biggest $149, days with adds 58%
+  x2 spread BASE  build $+0.71/tr Sh 0.85 | check $+1.31/tr Sh 1.59 | exam $+0.69/tr Sh 0.87 | $+13/mo, best $+139, worst $-82, months up 60%, worst drop $-235, worst trade $-10.23, biggest $75, days with adds 0%
+  x2 spread P1    build $+1.17/tr Sh 0.99 | check $+1.19/tr Sh 1.11 | exam $+0.79/tr Sh 0.69 | $+18/mo, best $+177, worst $-88, months up 57%, worst drop $-318, worst trade $-10.23, biggest $140, days with adds 34%
+  x2 spread P2    build $+1.44/tr Sh 1.05 | check $+1.23/tr Sh 1.09 | exam $+1.12/tr Sh 0.83 | $+21/mo, best $+231, worst $-92, months up 57%, worst drop $-250, worst trade $-10.23, biggest $195, days with adds 34%
+  x2 spread P3    build $+1.24/tr Sh 0.97 | check $+1.61/tr Sh 1.30 | exam $+0.41/tr Sh 0.33 | $+18/mo, best $+194, worst $-102, months up 58%, worst drop $-371, worst trade $-10.46, biggest $145, days with adds 57%
+
+== US500Cash
+  BASE  build $+0.71/tr Sh 0.83 | check $+0.64/tr Sh 0.78 | exam $+1.00/tr Sh 1.22 | $+12/mo, best $+137, worst $-79, months up 58%, worst drop $-269, worst trade $-10.41, biggest $90, days with adds 0%
+  P1    build $+0.97/tr Sh 0.81 | check $+1.14/tr Sh 1.01 | exam $+0.81/tr Sh 0.67 | $+15/mo, best $+222, worst $-93, months up 57%, worst drop $-316, worst trade $-11.36, biggest $170, days with adds 34%
+  P2    build $+1.09/tr Sh 0.81 | check $+1.54/tr Sh 1.25 | exam $+0.93/tr Sh 0.66 | $+18/mo, best $+283, worst $-105, months up 54%, worst drop $-299, worst trade $-11.36, biggest $240, days with adds 34%
+  P3    build $+1.29/tr Sh 0.96 | check $+1.60/tr Sh 1.31 | exam $+1.08/tr Sh 0.83 | $+21/mo, best $+246, worst $-105, months up 56%, worst drop $-443, worst trade $-11.53, biggest $175, days with adds 58%
+  x2 spread BASE  build $+0.02/tr Sh 0.02 | check $+0.25/tr Sh 0.31 | exam $+0.75/tr Sh 0.92 | $+3/mo, best $+131, worst $-93, months up 50%, worst drop $-599, worst trade $-10.60, biggest $88, days with adds 0%
+  x2 spread P1    build $-0.07/tr Sh -0.06 | check $+0.47/tr Sh 0.44 | exam $+0.35/tr Sh 0.30 | $+2/mo, best $+220, worst $-104, months up 49%, worst drop $-680, worst trade $-11.27, biggest $165, days with adds 32%
+  x2 spread P2    build $+0.03/tr Sh 0.02 | check $+0.91/tr Sh 0.77 | exam $+0.50/tr Sh 0.37 | $+5/mo, best $+279, worst $-134, months up 50%, worst drop $-748, worst trade $-11.27, biggest $233, days with adds 32%
+  x2 spread P3    build $-0.23/tr Sh -0.19 | check $+1.05/tr Sh 0.89 | exam $+0.22/tr Sh 0.18 | $+2/mo, best $+245, worst $-160, months up 48%, worst drop $-1100, worst trade $-12.96, biggest $171, days with adds 57%
+
+== verdict (US100, US500)
+   P1: [False, False] -> fail
+   P2: [False, False] -> fail
+   P3: [False, False] -> fail

@@ -1,0 +1,43 @@
+regime ON share of days 2013-16: 29%, 2017-26: 72%
+
+== 2013-16 (blind)
+   ENSEMBLE no switch         n  2186 (50.8/mo) avg -0.047R t  -0.8 | $-24.1/mo worst month $-335 worst drop $-2527 up 33%
+   ENSEMBLE switch            n   640 (19.4/mo) avg -0.217R t  -2.7 | $-42.1/mo worst month $-353 worst drop $-1368 up 12%
+   bot rule, no switch        n    44 ( 1.1/mo) avg +0.037R t  +0.2 | $ +0.4/mo worst month $-31 worst drop $-60 up 27%
+   bot rule, switch           n 17
+
+== 2017-26
+   ENSEMBLE no switch         n  6656 (55.9/mo) avg +0.192R t  +3.5 | $+107.6/mo worst month $-510 worst drop $-2863 up 43%
+   ENSEMBLE switch            n  4802 (42.1/mo) avg +0.233R t  +3.4 | $+98.0/mo worst month $-490 worst drop $-2430 up 33%
+   bot rule, no switch        n   169 ( 1.6/mo) avg +0.346R t  +3.4 | $ +5.4/mo worst month $-31 worst drop $-125 up 46%
+   bot rule, switch           n   137 ( 1.3/mo) avg +0.404R t  +3.5 | $ +5.3/mo worst month $-25 worst drop $-94 up 39%
+
+== 2013-26
+   ENSEMBLE no switch         n  8842 (54.6/mo) avg +0.133R t  +3.1 | $+72.7/mo worst month $-510 worst drop $-2863 up 40%
+   ENSEMBLE switch            n  5442 (36.0/mo) avg +0.180R t  +3.0 | $+64.8/mo worst month $-490 worst drop $-2898 up 28%
+   bot rule, no switch        n   213 ( 1.4/mo) avg +0.282R t  +3.1 | $ +4.0/mo worst month $-31 worst drop $-125 up 40%
+   bot rule, switch           n   154 ( 1.1/mo) avg +0.348R t  +3.2 | $ +3.8/mo worst month $-31 worst drop $-94 up 31%
+
+== members 2013-16 (blind): no switch -> switch
+   1h F1 donchian 100 long          84 tr -0.009R ->   22 tr -0.194R
+   1h F1 donchian 20 long          322 tr -0.061R ->   90 tr -0.136R
+   1h F2 ema 20/100 long           140 tr -0.104R ->   38 tr -0.171R
+   1h F3 keltner 20 1.5 long       379 tr -0.038R ->  113 tr -0.211R
+   1h F3 keltner 50 1.5 long       294 tr -0.092R ->   87 tr -0.240R
+   1h F3 keltner 50 2.5 long       198 tr -0.037R ->   61 tr -0.222R
+   4h F1 donchian 100 long          22 tr -0.270R ->    5 tr -0.991R
+   4h F1 donchian 20 long           70 tr +0.025R ->   18 tr -0.125R
+   4h F1 donchian 50 long           36 tr +0.006R ->   10 tr -0.522R
+   4h F2 ema 20/100 long            32 tr +0.015R ->    9 tr -0.281R
+   4h F3 keltner 20 1.5 long        89 tr -0.043R ->   25 tr -0.212R
+   4h F3 keltner 20 2.5 long        45 tr -0.055R ->   14 tr -0.211R
+   4h F3 keltner 50 1.5 long        60 tr +0.188R ->   20 tr -0.305R
+   4h F3 keltner 50 2.5 long        45 tr -0.042R ->   16 tr -0.542R
+   4h F6 momentum 100 long         112 tr -0.121R ->   36 tr -0.277R
+   4h F6 momentum 200 long          69 tr -0.175R ->   21 tr -0.085R
+   4h F6 momentum 50 long          121 tr +0.059R ->   30 tr -0.219R
+   BOT trend_donchian 360h          44 tr +0.037R ->   17 tr -0.101R
+   D F6 momentum 50 long            24 tr -0.100R ->    8 tr +0.045R
+
+VERDICT switch: FAIL (2013-16 -0.217R, 2017-26 +0.233 vs +0.192, 2013-26 t +3.0)
+ensemble with switch, R by year: 2014: 143 tr -84.5R, 2015: 12 tr -2.2R, 2016: 485 tr -52.1R, 2017: 327 tr -22.8R, 2018: 274 tr -101.4R, 2019: 734 tr +188.1R, 2020: 649 tr +343.6R, 2021: 161 tr -85.8R, 2022: 321 tr -1.5R, 2023: 666 tr -49.5R, 2024: 717 tr +295.5R, 2025: 704 tr +515.4R, 2026: 249 tr +35.7R

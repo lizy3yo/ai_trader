@@ -1,0 +1,24 @@
+Round 83: my risk engine for $1,000 at up to 10% a trade (plan: results/ROUND83_PLAN.md). Fixed $1,000 base, $ = R x risk.
+Streams: income system 7 bots, crypto 30-min second leg, gold 30-min model (2017-22 cross-fitted), no round 82 stream. 6290 trades.
+
+A. 2017-22: 0 of 96 engine settings keep the worst month >= -$200 and the worst drop >= -$300.
+   Highest $ a day with no loss limit: risk 10.0% ($100), open cap 30%, day stop off, shrink off, hot hand off: $+30.52 a day ($+663/mo), 1.93 trades a day, days >= $30 34%, weeks up 58%, worst month $-1,266, worst drop $-2,759
+   Plain 10% a trade, 30% cap, no other rules: $+30.52 a day ($+663/mo), 1.93 trades a day, days >= $30 34%, weeks up 58%, worst month $-1,266, worst drop $-2,759
+No engine setting is allowed - stop (verdict: FAILED).
+
+After the verdict (information only - not a pass): what each size of worst drop buys
+   worst drop >= $-300 in 2017-22: no setting
+   worst drop >= $-500 in 2017-22: no setting
+   worst drop >= $-750 in 2017-22 -> risk 2.5% ($25), open cap 20%, day stop off, shrink off, hot hand off
+      2017-22 $+10.50 a day ($+228/mo), 2.30 trades a day, days >= $30 24%, weeks up 58%, worst month $-365, worst drop $-738
+      2023-26 $+10.14 a day ($+220/mo), 2.45 trades a day, days >= $30 24%, weeks up 57%, worst month $-578, worst drop $-790
+      one year: falls to $500 at some point 7%, ends up 99%, median $+2,535, bad year (1 in 10) $+1,149, averages >= $30 a day 0%
+   worst drop >= $-1,000 in 2017-22 -> risk 2.5% ($25), open cap 20%, day stop off, shrink off, hot hand off
+      2017-22 $+10.50 a day ($+228/mo), 2.30 trades a day, days >= $30 24%, weeks up 58%, worst month $-365, worst drop $-738
+      2023-26 $+10.14 a day ($+220/mo), 2.45 trades a day, days >= $30 24%, weeks up 57%, worst month $-578, worst drop $-790
+      one year: falls to $500 at some point 7%, ends up 99%, median $+2,502, bad year (1 in 10) $+1,137, averages >= $30 a day 0%
+   worst drop >= $-1,500 in 2017-22 -> risk 5.0% ($50), open cap 30%, day stop on, shrink off, hot hand off
+      2017-22 $+21.33 a day ($+464/mo), 2.25 trades a day, days >= $30 31%, weeks up 59%, worst month $-731, worst drop $-1,455
+      2023-26 $+18.49 a day ($+401/mo), 2.39 trades a day, days >= $30 32%, weeks up 56%, worst month $-1,172, worst drop $-1,649
+      one year: falls to $500 at some point 22%, ends up 99%, median $+4,915, bad year (1 in 10) $+2,160, averages >= $30 a day 14%
+   Smallest worst drop of all 96 (2017-22): risk 2.5% ($25), open cap 10%, day stop off, shrink on, hot hand on: $+4.75 a day ($+103/mo), 1.39 trades a day, days >= $30 15%, weeks up 49%, worst month $-315, worst drop $-608

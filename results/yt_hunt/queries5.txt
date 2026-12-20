@@ -1,0 +1,106 @@
+# Search round 5 (2026-11-27): names, indicators, crypto cycle tools, breadth/sentiment timing, asset-allocation variants,
+# day-trading setups and "results" phrasing that rounds 1-4 did not use.
+Zweig breadth thrust strategy
+advance decline line trading strategy
+McClellan oscillator strategy backtest
+new highs new lows indicator strategy
+put call ratio trading strategy
+AAII sentiment strategy backtest
+fear and greed index strategy backtest
+COT report trading strategy backtest
+CAPE ratio market timing backtest
+unemployment rate market timing strategy
+M2 money supply stock market strategy
+growth trend timing model
+Meb Faber GTAA backtest
+Gary Antonacci dual momentum results
+Keller defensive asset allocation
+vigilant asset allocation backtest
+bold asset allocation strategy
+accelerating dual momentum backtest
+hedgefundie adventure backtest
+Paul Tudor Jones 200 day moving average rule
+Elder triple screen strategy backtest
+Elder impulse system backtest
+Fisher transform strategy backtest
+Schaff trend cycle strategy
+Laguerre RSI strategy
+Aroon indicator strategy backtest
+vortex indicator strategy backtest
+TRIX indicator strategy backtest
+Chaikin money flow strategy backtest
+on balance volume strategy backtest
+awesome oscillator strategy backtest
+choppiness index strategy
+McGinley dynamic strategy backtest
+ALMA moving average strategy
+Nadaraya Watson strategy backtest
+Lorentzian classification strategy tested
+WaveTrend oscillator strategy backtest
+SSL channel strategy backtest
+range filter strategy backtest
+half trend indicator strategy tested
+Ehlers indicator strategy backtest
+Bulkowski chart pattern statistics
+bull flag pattern backtest results
+head and shoulders pattern backtest
+double bottom pattern backtest results
+cup and handle backtest results
+triangle breakout backtest results
+engulfing candle strategy backtest
+pin bar strategy backtest results
+three bar play strategy
+Raschke 80 20 strategy
+holy grail setup Raschke backtest
+Taylor trading technique
+opening drive strategy
+relative volume day trading strategy
+premarket high breakout strategy
+red to green move strategy
+ABCD pattern day trading backtest
+low float momentum strategy backtest
+short squeeze strategy backtest
+end of day trading strategy backtest
+last hour trading strategy stocks
+intraday momentum first half hour last half hour
+overnight gap strategy futures backtest
+ES futures strategy backtest
+micro futures strategy backtest results
+crude oil futures strategy backtest
+treasury futures strategy backtest
+pi cycle top indicator strategy
+Mayer multiple strategy backtest
+MVRV z score strategy
+hash ribbons strategy backtest
+bitcoin rainbow chart strategy
+bitcoin power law strategy
+bitcoin dominance strategy altcoins
+ETH BTC ratio strategy
+crypto open interest strategy
+statistical arbitrage strategy backtest
+cointegration pairs trading results
+Kalman filter trading strategy
+hidden markov model regime trading
+regime filter trading strategy backtest
+volatility regime strategy backtest
+equity curve trading filter
+Kelly criterion trading backtest
+volatility risk premium strategy
+short VIX strategy backtest
+bond momentum strategy backtest
+gold trend following backtest
+trading bot results after 1 year
+my algo trading results 2025
+forward test results trading strategy
+I gave AI money to trade results
+quant strategy live results
+tested every indicator on tradingview
+100 years of data trading strategy
+Kevin Davey strategy
+Perry Kaufman strategy
+Ernie Chan strategy
+Tom Basso strategy
+Lance Breitstein strategy
+Jim Simons strategy explained backtest
+Ed Thorp strategy
+Steve Nison candlestick strategy

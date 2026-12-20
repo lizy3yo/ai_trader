@@ -1,0 +1,29 @@
+DOUBLING AFTER A LOSS vs FLAT $10 (start $500; stake = amount lost at the stop)
+
+A S&P 500 dip-buyer: 292 trades 2011-09 -> 2026-11, 1.6 a month, win 73%, avg +0.084 x risk
+   flat $10: final $747, worst drop 7%, biggest stake $10, longest losing streak 3
+   doubling: final $926, worst drop 5%, biggest stake $80, longest losing streak 3
+   doubling, chance of being wiped out within  1 month(s) of trading: 0% (15 starting points)
+   doubling, chance of being wiped out within  3 month(s) of trading: 0% (15 starting points)
+   doubling, chance of being wiped out within 12 month(s) of trading: 0% (14 starting points)
+
+B Gold trend breakout: 233 trades 2013-07 -> 2026-08, 1.5 a month, win 48%, avg +0.326 x risk
+   flat $10: final $1,259, worst drop 14%, biggest stake $10, longest losing streak 6
+   doubling: final $20  WIPED OUT, worst drop 100%, biggest stake $640, longest losing streak 6
+   doubling, chance of being wiped out within  1 month(s) of trading: 0% (12 starting points)
+   doubling, chance of being wiped out within  3 month(s) of trading: 0% (12 starting points)
+   doubling, chance of being wiped out within 12 month(s) of trading: 36% (11 starting points)
+
+C Crypto Keltner ETH: 202 trades 2016-12 -> 2026-11, 1.7 a month, win 41%, avg +0.679 x risk
+   flat $10: final $1,872, worst drop 5%, biggest stake $10, longest losing streak 7
+   doubling: final $7,492, worst drop 14%, biggest stake $1,280, longest losing streak 7
+   doubling, chance of being wiped out within  1 month(s) of trading: 0% (10 starting points)
+   doubling, chance of being wiped out within  3 month(s) of trading: 0% (10 starting points)
+   doubling, chance of being wiped out within 12 month(s) of trading: 10% (10 starting points)
+
+D US100 volatility breakout (watch): 1880 trades 2017-01 -> 2026-11, 15.8 a month, win 49%, avg +0.046 x risk
+   flat $10: final $1,363, worst drop 13%, biggest stake $10, longest losing streak 12
+   doubling: final $326  WIPED OUT, worst drop 100%, biggest stake $640, longest losing streak 6
+   doubling, chance of being wiped out within  1 month(s) of trading: 9% (94 starting points)
+   doubling, chance of being wiped out within  3 month(s) of trading: 36% (92 starting points)
+   doubling, chance of being wiped out within 12 month(s) of trading: 84% (85 starting points)

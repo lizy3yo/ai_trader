@@ -1,0 +1,16 @@
+Round 76: nearby settings for the crypto next-wave pass (plan: results/ROUND76_PLAN.md). Today's XM costs; 1R = entry - stop; $ = R x $33.
+
+   round 75 rule         : ok   | BUILD 221 tr +1.115R $+113/mo t 3.29 drop $-299 | CHECK 86 tr +0.409R $+48/mo t 1.11 drop $-412 | EXAM 73 tr +0.043R $+4/mo t 0.17 drop $-551
+   150-minute bars       : ok   | BUILD 269 tr +0.685R $+84/mo t 2.78 drop $-403 | CHECK 118 tr +0.265R $+43/mo t 0.80 drop $-604 | EXAM 86 tr +0.159R $+20/mo t 0.70 drop $-376
+   210-minute bars       : FAIL | BUILD 182 tr +0.979R $+82/mo t 3.38 drop $-311 | CHECK 82 tr +0.336R $+38/mo t 0.88 drop $-332 | EXAM 57 tr -0.259R $-21/mo t -2.04 drop $-572
+   240-minute bars       : FAIL | BUILD 168 tr +0.578R $+44/mo t 2.55 drop $-292 | CHECK 67 tr +0.183R $+17/mo t 0.48 drop $-437 | EXAM 52 tr -0.104R $-8/mo t -0.63 drop $-319
+   wave 4 ATR            : ok   | BUILD 237 tr +0.824R $+90/mo t 3.04 drop $-293 | CHECK 92 tr +0.253R $+32/mo t 0.77 drop $-496 | EXAM 78 tr +0.086R $+10/mo t 0.37 drop $-436
+   wave 6 ATR            : ok   | BUILD 202 tr +0.933R $+86/mo t 2.90 drop $-346 | CHECK 75 tr +0.451R $+47/mo t 1.05 drop $-469 | EXAM 66 tr +0.171R $+16/mo t 0.60 drop $-470
+   pullback 23.6-61.8%   : FAIL | BUILD 292 tr +0.800R $+107/mo t 3.21 drop $-365 | CHECK 116 tr +0.410R $+65/mo t 1.33 drop $-362 | EXAM 101 tr -0.032R $-5/mo t -0.17 drop $-729
+   pullback 14.6-50%     : ok   | BUILD 232 tr +1.085R $+115/mo t 3.33 drop $-329 | CHECK 94 tr +0.424R $+55/mo t 1.24 drop $-456 | EXAM 76 tr +0.049R $+5/mo t 0.20 drop $-550
+   2-bar turn            : ok   | BUILD 250 tr +1.089R $+125/mo t 3.40 drop $-384 | CHECK 102 tr +0.233R $+33/mo t 0.75 drop $-474 | EXAM 79 tr +0.101R $+11/mo t 0.38 drop $-442
+   4-bar turn            : ok   | BUILD 201 tr +0.867R $+80/mo t 2.99 drop $-277 | CHECK 75 tr +0.338R $+35/mo t 1.08 drop $-353 | EXAM 66 tr +0.072R $+7/mo t 0.28 drop $-441
+   stop 0.1 ATR under    : FAIL | BUILD 221 tr +1.228R $+124/mo t 3.29 drop $-333 | CHECK 86 tr +0.449R $+53/mo t 1.15 drop $-418 | EXAM 73 tr -0.004R $-0/mo t -0.01 drop $-680
+   stop 0.5 ATR under    : ok   | BUILD 221 tr +0.965R $+98/mo t 3.26 drop $-258 | CHECK 86 tr +0.373R $+44/mo t 1.12 drop $-337 | EXAM 73 tr +0.046R $+5/mo t 0.21 drop $-495
+
+Neighbours passing all three periods: 7 of 11; median $/month +90 / +43 / +5 vs rule +113 / +48 / +4 -> not robust

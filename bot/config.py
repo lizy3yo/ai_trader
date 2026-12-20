@@ -25,6 +25,9 @@ class MT5Cfg:
 class CapitalCfg:
     allocated: float = 500.0
     hard_max: float = 500.0
+    # "bot": size off allocated + this bot's own lifetime P&L (each bot compounds alone).
+    # "account": size off the whole account balance (all bots compound together; 2026-12-06, user's choice).
+    compound: str = "bot"
 
 
 @dataclass
@@ -196,6 +199,8 @@ def _validate(cfg: Config) -> None:
         problems.append("capital.allocated must be > 0")
     if cfg.capital.allocated > cfg.capital.hard_max:
         problems.append("capital.allocated must be <= capital.hard_max")
+    if cfg.capital.compound not in ("bot", "account"):
+        problems.append("capital.compound must be 'bot' or 'account'")
     if cfg.strategy.ema_fast >= cfg.strategy.ema_slow:
         problems.append("strategy.ema_fast must be < ema_slow")
     if cfg.strategy.atr_sl_mult <= 0 or cfg.strategy.atr_tp_mult <= 0:

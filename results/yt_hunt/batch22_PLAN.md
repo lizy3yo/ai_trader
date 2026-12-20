@@ -1,0 +1,6 @@
+# Hunt batch 22 plan (2026-11-27), written before testing - new rules from screen files s024-s028
+
+| # | Video (id) | Rule as coded | Data |
+|---|---|---|---|
+| 1 | Gold Concord EA (_ILiB79RoVY, OptimizedForexEA; "+151% in one year, 168 trades, PF 2.8"; lengths hidden in set files) | gold priced in JPY (GOLD x USDJPY), EUR (GOLD / EURUSD), GBP (GOLD / GBPUSD), CHF (GOLD x USDCHF), AUD (GOLD / AUDUSD) on aligned H1 closes. When at least 4 of the 5 close above their highest close of the last N days (N = 5; variant 10) -> buy GOLD next open (mirror for shorts); stop 3 x ATR(14); trailing exit on a 22-bar chandelier (highest high - 3 ATR). Control: the same breakout on GOLD in dollars alone, to see if the "concord" adds anything (gold trend breakouts were already tested: 2B in WHAT_WORKS) | GOLD + 5 FX pairs H1, 2010-2026 |
+| 2 | 15-minute opening candle fade (qDtlJZE3Bvo, Strix Systems; their own test PF 1.26 before fees, 0.98 after) | first 15-minute candle 09:30-09:45 NY, range > 25% of the 14-day ATR. Red candle -> limit buy at its low; green -> limit sell at its high, valid until 11:00; target 38.2% of the candle's range from the entry, stop twice that distance (1:2 the wrong way round, as in the video); flat at 15:55 | US100, US500 M15 2022-26 |

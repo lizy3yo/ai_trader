@@ -1,0 +1,38 @@
+CRYPTO 180-minute done (13s)
+CRYPTO 240-minute done (13s)
+CRYPTO 360-minute done (13s)
+Round 74: catch the next wave after a pullback (plan: results/ROUND74_PLAN.md). Today's XM costs; 1R = entry - stop (0.25 ATR beyond the pullback low); $ = R x $33.
+
+== CRYPTO ==
+A. Selection on 2017-22 only: 46 of 48 versions positive; 3 qualify.
+   Top 10 by 2017-22 t (2017-22 numbers only):
+      180m wave 3 ATR SHALLOW exit=T21 BOTH       :   360 trades, win 34%, avg +0.618R, $+102/month, t 3.51, years up 5/6, markets up 2/2
+      180m wave 5 ATR SHALLOW exit=T21 LONG       :   221 trades, win 40%, avg +1.115R, $+113/month, t 3.29, years up 6/6, markets up 2/2
+      180m wave 5 ATR SHALLOW exit=T21 BOTH       :   377 trades, win 36%, avg +0.689R, $+119/month, t 3.26, years up 5/6, markets up 2/2
+      180m wave 3 ATR SHALLOW exit=T21 LONG       :   221 trades, win 35%, avg +0.790R, $+80/month, t 2.90, years up 6/6, markets up 2/2
+      240m wave 3 ATR SHALLOW exit=T21 LONG       :   183 trades, win 34%, avg +0.651R, $+55/month, t 2.75, years up 5/6, markets up 2/2
+      180m wave 3 ATR DEEP exit=T21 LONG          :   391 trades, win 31%, avg +0.436R, $+78/month, t 2.57, years up 5/6, markets up 2/2
+      240m wave 3 ATR SHALLOW exit=T21 BOTH       :   294 trades, win 35%, avg +0.674R, $+91/month, t 2.56, years up 5/6, markets up 2/2
+      240m wave 5 ATR SHALLOW exit=T21 LONG       :   168 trades, win 38%, avg +0.578R, $+44/month, t 2.55, years up 5/6, markets up 2/2
+      240m wave 5 ATR DEEP exit=T21 LONG          :   222 trades, win 30%, avg +0.509R, $+52/month, t 2.37, years up 5/6, markets up 2/2
+      240m wave 5 ATR SHALLOW exit=T21 BOTH       :   285 trades, win 36%, avg +0.553R, $+72/month, t 2.34, years up 5/6, markets up 2/2
+B. Finalists (3), one try on 2023-24 and 2025-26:
+   180m wave 3 ATR SHALLOW exit=T21 BOTH: pass 1; random copies +0.106R (beat 100%); x1.5 +0.581 / +0.027; median hold 24.0 h
+        BUILD: 360 trades, win 34%, avg +0.618R, $+102/month, t 3.51, years up 5/6, worst drop $-456
+        CHECK: 155 trades, win 25%, avg +0.059R, $+13/month, t 0.29, years up 2/2, worst drop $-795
+        EXAM: 159 trades, win 26%, avg +0.251R, $+57/month, t 1.18, years up 1/2, worst drop $-637
+   180m wave 5 ATR SHALLOW exit=T21 LONG: PASS; random copies +0.146R (beat 100%); x1.5 +1.049 / +0.369; median hold 29.9 h
+        BUILD: 221 trades, win 40%, avg +1.115R, $+113/month, t 3.29, years up 6/6, worst drop $-299
+        CHECK: 86 trades, win 35%, avg +0.409R, $+48/month, t 1.11, years up 1/2, worst drop $-412
+        EXAM: 73 trades, win 27%, avg +0.043R, $+4/month, t 0.17, years up 1/2, worst drop $-551
+   180m wave 5 ATR SHALLOW exit=T21 BOTH: pass 1; random copies +0.131R (beat 100%); x1.5 +0.644 / +0.173; median hold 27.0 h
+        BUILD: 377 trades, win 36%, avg +0.689R, $+119/month, t 3.26, years up 5/6, worst drop $-484
+        CHECK: 156 trades, win 29%, avg +0.211R, $+45/month, t 0.93, years up 2/2, worst drop $-384
+        EXAM: 151 trades, win 26%, avg +0.243R, $+53/month, t 1.15, years up 1/2, worst drop $-555
+C. CHECK: 36 of 48 versions positive; of the 3 that qualified, 3 positive.
+C. EXAM: 26 of 48 versions positive; of the 3 that qualified, 3 positive.
+
+Summary: 1 finalist(s) pass.
+
+D. Passing finalists: correlation and lot check
+   ('CRYPTO', 180, 5.0, 'SHALLOW', 'T21', 'LONG'): monthly corr live-rule 4h Keltner 0.80 / 0.76 / 0.67; 30m second leg 0.33 / 0.54 / 0.77 | BTC 0.01 lot risks ~$14.78 (max $34.58); ETH 0.01 lot risks ~$0.75 (max $2.54)

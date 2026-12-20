@@ -1,0 +1,48 @@
+# Search round 13 (2026-11-29): code-level phrasing - TradingView / Pine Script, named indicator authors, Python backtests.
+pine script strategy backtest results
+tradingview strategy tester results
+tradingview strategy profit factor
+best tradingview indicator backtested
+LazyBear indicator strategy backtest
+WaveTrend strategy backtest
+Market Cipher strategy tested
+squeeze momentum strategy backtest
+QQE strategy backtest
+QQE mod strategy tested
+SSL channel strategy backtest
+Hull suite strategy backtest
+chandelier exit strategy tested
+range filter strategy backtest
+Schaff trend cycle strategy
+Coral trend strategy
+Kalman filter trading strategy backtest
+Ehlers indicator strategy backtest
+fisher transform strategy tested
+Laguerre RSI strategy
+Vortex indicator strategy backtest
+Aroon strategy backtest
+TTM squeeze strategy tested
+Elder impulse strategy backtest
+Know Sure Thing strategy
+TRIX strategy backtest
+Ultimate oscillator strategy backtest
+Chaikin money flow strategy tested
+money flow index strategy backtest
+Keltner channel strategy tested
+Donchian channel strategy tested
+linear regression channel strategy
+z-score trading strategy backtest
+python trading strategy backtest results
+backtrader strategy results
+vectorbt strategy backtest
+quantconnect strategy results
+algorithmic trading strategy python tested
+machine learning trading strategy backtest honest
+mean reversion python backtest
+momentum strategy python backtest
+open source trading bot strategy results
+freqtrade strategy backtest
+pine script crypto strategy tested
+tradingview strategy forex tested
+tradingview strategy nasdaq tested
+tradingview strategy gold tested

@@ -1,0 +1,99 @@
+# Search round 7 (2026-11-27): time-of-day / weekly levels, market folklore indicators, named portfolios, crypto on-chain,
+# commodity reports, famous CTAs, statistics-style titles.
+previous week high low strategy backtest
+weekly open strategy forex
+monthly open strategy backtest
+Sunday gap forex strategy
+Monday range breakout strategy
+Frankfurt open strategy
+Tokyo open strategy backtest
+London close reversal strategy
+power hour trading strategy backtest
+lunch hour trading strategy
+end of day reversal strategy
+consecutive up days strategy backtest
+streak trading strategy backtest
+large candle reversal backtest
+after big move what happens next backtest
+mean reversion half life strategy
+January barometer backtest
+first five days of January indicator
+Super Bowl indicator backtest
+September effect stock market backtest
+December low indicator
+payday effect stock market
+value averaging vs dollar cost averaging
+CPPI strategy backtest
+volatility harvesting rebalancing
+Shannon's demon rebalancing
+ivy portfolio backtest
+coffeehouse portfolio backtest
+dragon portfolio backtest
+Swensen portfolio backtest
+Larry portfolio backtest
+pinwheel portfolio backtest
+momentum crash protection strategy
+trend following bonds backtest
+commodity index trend following backtest
+gold vs bitcoin portfolio backtest
+bitcoin 20 week moving average strategy
+bull market support band bitcoin
+bitcoin monthly close strategy
+NVT ratio strategy
+SOPR indicator strategy
+exchange reserves bitcoin strategy
+whale alert trading strategy
+bitcoin miner capitulation strategy
+meme coin trading strategy backtest
+new coin listing strategy backtest
+altcoin buy the dip strategy backtest
+currency strength meter strategy backtest
+basket trading forex strategy
+triangular arbitrage forex backtest
+BOJ intervention trading strategy
+SNB trading strategy
+EIA oil inventory trading strategy
+natural gas storage report strategy
+crack spread trading strategy
+grain seasonality trading strategy
+Chuck LeBeau strategy
+Jerry Parker trend following
+Bill Dunn trend following
+Salem Abraham trend following
+Michael Covel trend following rules
+AQR strategy replicate backtest
+Man AHL trend following explained
+Winton trend following
+Renaissance medallion strategy replicate
+Bridgewater all weather replicate
+expected value trading strategy test
+probability based trading strategy backtest
+statistical edge trading strategy tested
+strategy tested on 20 years of data
+I tested this strategy for 30 days results
+100 trades challenge trading results
+strategy that actually works proof backtest
+trading strategy with highest profit factor
+best risk reward strategy backtest
+breakeven stop backtest results
+partial take profit backtest
+time based exit backtest
+pyramiding strategy backtest
+scaling in strategy backtest
+volatility stop backtest
+anti martingale strategy backtest
+equity curve position sizing
+optimal f trading
+trading system robustness test results
+regime switching strategy backtest
+trend vs mean reversion regime
+moving average slope strategy backtest
+price channel strategy backtest
+envelope strategy forex backtest
+bands strategy backtest results
+oscillator divergence backtest results
+hidden divergence backtest
+volume spike strategy backtest
+unusual volume strategy backtest
+gap down reversal strategy
+opening gap statistics backtest

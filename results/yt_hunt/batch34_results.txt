@@ -1,0 +1,26 @@
+HUNT BATCH 34 (dollars a trade at $10 risk; XM spread + swap)
+
+== fGj-kcVqMH8 WaveTrend oversold cross-up, stop 2.6% / target 8%, 4h
+   BTCUSD: 157 trades 2017-26, win 25%, avg $-0.52/tr, per-day t -0.4 | build n 85 $-2.93 check n 32 $+3.28 exam n 40 $+1.56 | random entries $-0.79/tr
+   ETHUSD: 159 trades 2017-26, win 20%, avg $-2.10/tr, per-day t -1.6 | build n 93 $-3.57 check n 34 $-1.17 exam n 32 $+1.20 | random entries $-1.24/tr
+   -> fail
+== wu2Ua1WczGU close > SMA50 & EMA7, RSI(2) > ADX(2), exit RSI(2) < ADX(2), daily
+   BTCUSD: 283 trades 2017-26, win 35%, avg $+1.42/tr, per-day t +2.3 | build n 145 $+1.05 check n 76 $+2.72 exam n 62 $+0.70 | random entries $+0.28/tr | avg hold 4.0 days
+   ETHUSD: 294 trades 2017-26, win 34%, avg $+1.33/tr, per-day t +2.2 | build n 155 $+2.64 check n 82 $-0.38 exam n 57 $+0.25 | random entries $+0.30/tr | avg hold 3.9 days
+   -> fail
+== CUMGS63FbqY Schaff Trend Cycle 25/75 cross + EMA200, stop 10-bar swing, target 1.5R, 5-min
+   EURUSD: build n 6645 $-1.73/tr | check n 2198 $-2.24/tr
+   GBPUSD: build n 6556 $-1.40/tr | check n 2217 $-1.92/tr
+   USDJPY: build n 6270 $-1.58/tr | check n 2095 $-1.56/tr
+   USDCHF: build n 6487 $-2.45/tr | check n 2130 $-2.69/tr
+   USDCAD: build n 6821 $-2.14/tr | check n 2177 $-2.28/tr
+   AUDUSD: build n 6196 $-2.05/tr | check n 2004 $-2.83/tr
+   NZDUSD: build n 6064 $-2.78/tr | check n 1979 $-3.70/tr
+   GOLD: build n 6479 $-1.49/tr | check n 2170 $-0.94/tr
+   BTCUSD: build n 5501 $-3.81/tr | check n 2989 $-2.46/tr
+   ETHUSD: build n 5563 $-3.06/tr | check n 2936 $-2.81/tr
+   US500Cash: build n 6974 $-1.59/tr | check n 2471 $-0.96/tr
+   US100Cash: build n 6901 $-1.41/tr | check n 2462 $-0.34/tr
+   US30Cash: build n 7035 $-0.83/tr | check n 2464 $-1.03/tr
+   GER40Cash: build n 6548 $+0.06/tr | check n 2165 $-0.86/tr
+   pooled build 90040 trades $-1.83/tr t -31.7, win 34% | check $-1.89/tr | markets up in build 1/14 -> fail

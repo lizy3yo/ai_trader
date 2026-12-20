@@ -1,0 +1,16 @@
+GOLD@London: 1888 trades (15.9/month), avg +0.011 x risk, per-day t +0.4, years up 4/10 | build +0.013 check -0.005 exam +0.024 | bot fill -0.005 -> out
+GOLD@NY: 1837 trades (15.4/month), avg +0.034 x risk, per-day t +1.2, years up 7/10 | build +0.016 check +0.143 exam -0.018 | bot fill -0.008 -> out
+EURUSD@London: 1962 trades (16.5/month), avg +0.005 x risk, per-day t +0.2, years up 4/10 | build -0.004 check +0.028 exam +0.008 | bot fill -0.028 -> out
+EURUSD@NY: 1908 trades (16.0/month), avg -0.035 x risk, per-day t -1.3, years up 3/10 | build -0.050 check +0.035 exam -0.060 | bot fill -0.128 -> out
+GBPUSD@London: 1962 trades (16.5/month), avg +0.000 x risk, per-day t +0.0, years up 5/10 | build +0.027 check -0.088 exam +0.007 | bot fill -0.022 -> out
+GBPUSD@NY: 1967 trades (16.5/month), avg -0.042 x risk, per-day t -1.5, years up 2/10 | build -0.055 check -0.054 exam +0.016 | bot fill -0.030 -> out
+USDJPY@London: 1910 trades (16.1/month), avg +0.031 x risk, per-day t +1.1, years up 6/10 | build -0.007 check +0.172 exam +0.005 | bot fill +0.006 -> out
+USDJPY@NY: 1908 trades (16.0/month), avg -0.016 x risk, per-day t -0.5, years up 3/10 | build -0.031 check +0.011 exam +0.004 | bot fill -0.071 -> out
+USDCHF@London: 1999 trades (16.8/month), avg -0.039 x risk, per-day t -1.6, years up 3/10 | build -0.087 check +0.055 exam +0.021 | bot fill -0.080 -> out
+USDCHF@NY: 1963 trades (16.5/month), avg -0.093 x risk, per-day t -3.6, years up 0/10 | build -0.082 check -0.105 exam -0.115 | bot fill -0.138 -> out
+USDCAD@London: 1990 trades (16.7/month), avg -0.069 x risk, per-day t -2.9, years up 1/10 | build -0.040 check -0.157 exam -0.063 | bot fill -0.106 -> out
+USDCAD@NY: 1943 trades (16.3/month), avg -0.075 x risk, per-day t -3.0, years up 1/10 | build -0.067 check -0.071 exam -0.106 | bot fill -0.123 -> out
+AUDUSD@London: 2003 trades (16.8/month), avg -0.103 x risk, per-day t -4.3, years up 0/10 | build -0.072 check -0.162 exam -0.144 | bot fill -0.151 -> out
+AUDUSD@NY: 1934 trades (16.3/month), avg -0.089 x risk, per-day t -3.3, years up 0/10 | build -0.063 check -0.095 exam -0.166 | bot fill -0.145 -> out
+NZDUSD@London: 2022 trades (17.0/month), avg -0.116 x risk, per-day t -5.1, years up 1/10 | build -0.070 check -0.198 exam -0.175 | bot fill -0.145 -> out
+NZDUSD@NY: 1986 trades (16.7/month), avg -0.169 x risk, per-day t -6.7, years up 0/10 | build -0.172 check -0.175 exam -0.153 | bot fill -0.229 -> out

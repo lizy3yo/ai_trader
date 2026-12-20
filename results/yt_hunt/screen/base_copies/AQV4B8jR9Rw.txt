@@ -1,0 +1,133 @@
+# I Backtested Ray Dalio's Strategy. Here's Why Hedge Funds Love It.
+# channel: Perspicium Analytics (https://www.youtube.com/channel/UCYdU7P4Fi6DBgIzBk-QGZxA)
+# url: https://www.youtube.com/watch?v=AQV4B8jR9Rw
+# uploaded: 20260531 | views: 5110 | duration 7.3 min | model base.en beam 1
+
+[00:00] Most investors think leverage is dangerous, and usually they are right.
+[00:04] If you borrow money to buy more stocks, eventually you'll need to pay it back.
+[00:09] And if that payback period is during a crash, you're going to get destroyed.
+[00:13] But what if I told you, there is a way to use leverage that actually reduces portfolio risk.
+[00:19] This strategy is used by hedge funds, institutions, and most famously by rate
+[00:23] delios all weather portfolio.
+[00:25] I back tested it across the 2009 financial crisis, COVID, inflation shocks, and multiple
+[00:31] market regimes.
+[00:32] And the results were honestly surprising.
+[00:34] To understand how it works, first we have to realize that most portfolios are actually diverse
+[00:40] fights.
+[00:40] People think owning 10, 20, 50, 100 stocks means diversification.
+[00:46] But actually, during crashes, correlations go to one.
+[00:49] Everything falls together.
+[00:51] Even if your own tech, banks, industrials, and energy, in a panic they all behave like the
+[00:56] exact same asset.
+[00:58] Diversification across stocks alone fails exactly when you need it the most.
+[01:02] The difference between losing 55% and losing 25% during a crash is not just a number.
+[01:08] A 55% drawdown requires a 122% gain just to break even.
+[01:13] And a 25% drawdown only needs about 33%.
+[01:17] That difference completely changes long term compounding.
+[01:20] Risk vanity solves this differently.
+[01:22] And instead of allocating capital equally, it allocates risk equally.
+[01:26] Notice something strange here?
+[01:28] Bonds completely dominate the capital allocation.
+[01:31] But despite taking up the lion's share of the money, every single asset contributes roughly
+[01:35] the same amount of portfolio risk.
+[01:38] This is the core insight.
+[01:40] Low volatility assets like bonds need more capital to pull their weight.
+[01:44] Highly volatile assets like stocks need less.
+[01:47] When you balance by risk, noticing the asset can drag down the whole portfolio.
+[01:51] None of these ideas are actually new.
+[01:54] Risk parity has existed for decades.
+[01:56] What's interesting is how volatility targeting and regime adaptation improves its weaknesses.
+[02:01] But here's the problem.
+[02:03] Traditional risk parity is very stable.
+[02:06] Too stable to beat market returns.
+[02:09] So institutions apply controlled leverage, not random reckless borrowing,
+[02:13] while utility targeted leverage.
+[02:15] Most people think leverage will increase its risk.
+[02:18] That's incomplete.
+[02:20] Concentration increases risk.
+[02:22] Proper diversification can actually allow you to use leverage safely.
+[02:26] And that might sound backwards at first,
+[02:28] because most people associate leverage with speculation.
+[02:31] But institutions don't use leverage to gain.
+[02:34] They use leverage to amplify diverse flight, lower volatility portfolios.
+[02:38] Instead of permanently sitting at 2, 3 or 5x average,
+[02:41] the system dynamically adjusts based on what the market is doing.
+[02:45] When markets are calm, leverage increases.
+[02:47] When volatility spikes, leverage decreases.
+[02:50] A widely diversified portfolio with moderate leverage can actually be
+[02:54] safer than unlevered, highly concentrated stock portfolio.
+[02:58] Volatility compounds against you symmetrically.
+[03:01] Large losses, mathematically, can damage long-term returns far more than most investors realize.
+[03:07] Reducing volatility and drawdowns can sometimes increase
+[03:11] long-term compound returns even if annual returns stay similar.
+[03:15] This is one reason why macro funds and institutional portfolios
+[03:19] often look very different than retail ones.
+[03:21] They are not trying to maximize draw return alone.
+[03:24] They are trying to maximize return per unit of risk.
+[03:27] This is where things get interesting.
+[03:29] The volatility targeted version dramatically outperforms S&P 500.
+[03:33] But the real story is not the return.
+[03:36] It's the drawdown.
+[03:37] The goal is not to maximize your charge.
+[03:39] It's to maximize survivability.
+[03:42] During diverse crashes in the modern history,
+[03:44] the regime adjusted portfolio lost less than half as much as S&P 500.
+[03:49] Let's look at the tape.
+[03:50] In 2008, stocks completely collapsed.
+[03:53] Because this parity included long duration bonds and gold,
+[03:56] the portfolio remained far more stable.
+[03:58] During the 2020 COVID shock, everything crashed simultaneously.
+[04:02] But the volatility targeting system rapidly reduced exposure,
+[04:05] surviving the drop and even catching a bit of the rebound.
+[04:08] The entire engine behind this is correlations.
+[04:11] Stocks and bonds are usually negatively correlated.
+[04:14] And stocks and precious metals have near zero correlations.
+[04:18] When one crashes, the other stabilizes the portfolio.
+[04:21] This allows leverage to be applied much more safely than most people realize.
+[04:26] But 2022 exposed the biggest weakness of traditional risk parity.
+[04:30] Inflation spiked, the fed height grates, and stocks and bonds felt together.
+[04:35] The negative correlation engine broke down.
+[04:37] And interestingly, even more complex regime-based system didn't solve this problem.
+[04:42] In fact, during certain parts of the inflation shock,
+[04:45] the regime adjusted portfolio struggled more than the RISC parity portfolio.
+[04:50] This highlights an important reality about portfolio engineering.
+[04:53] Adding complexity does not guarantee better performance.
+[04:56] Regime systems can lag, overreact, or misclassify environments,
+[05:00] especially during structural market shifts.
+[05:03] But over the full back test, combining risk parity with volatility targeting
+[05:07] and adaptive regime controls still produce stronger long-term risk adjusted performance overall.
+[05:13] The system monitors factors such as volatility,
+[05:15] trending stability, and changing correlation dynamics to dynamically adjust exposure in unstable environments.
+[05:22] Critics of risk parity usually point out treatings.
+[05:25] First, it can struggle in certain environments like 2022.
+[05:29] Second, it depends heavily on the stock bond correlation relationship.
+[05:33] Third, leverage introduces financing costs and operational complexity.
+[05:37] And honestly, those are all valid criticisms.
+[05:40] Historically, the results were extremely compelling.
+[05:43] A higher compound annual growth rate, drastically smaller drawdowns,
+[05:46] and much better calmer ratio.
+[05:49] This is the holy grail chart in finance.
+[05:51] Higher returns with lower risk.
+[05:53] Notes exactly where the regime adjusted portfolio sits compared to simply holding stocks.
+[05:58] But risk parity is not magic.
+[06:00] It can fail, correlations can break, regimes change, and inflation always matters.
+[06:05] But this framework completely changes how you should think about diversification and portfolio
+[06:09] construction.
+[06:10] While most investors spend all their time thinking about what to buy, professionals spend far more time
+[06:15] thinking about position sizing and risk.
+[06:18] The real lesson is, risk matters more than allocation size, and smart leverage is fundamentally
+[06:23] different from reckless leverage.
+[06:25] If you want to build your own smarter portfolios, check out perspicium.com.
+[06:30] Link in the description.
+[06:31] You can explore stocks, bonds, commodities, crypto, and other asset classes,
+[06:37] compare their risk and return profiles, analyze correlations, and see how they perform in different
+[06:43] market conditions.
+[06:44] You can also explore sectors, identify trends, and dig deeper into assets with detailed
+[06:50] performance and risk analytics.
+[06:52] Then, once you have found the investments you like, use Portfolio Optimizer to build a portfolio
+[06:58] that's tailored to your goals, whether it's maximizing returns, improving risk adjust
+[07:03] performance, or creating a balanced allocation.
+[07:06] If you found this video helpful, please leave a like and consider subscribing.
+[07:10] If you have any questions, suggestions, or topics you would like me to cover,
+[07:14] let me know in the comments below.
+[07:16] Thanks for watching, and I'll see you in the next one.

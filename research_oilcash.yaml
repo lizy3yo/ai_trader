@@ -1,0 +1,38 @@
+# ============================================================
+# RESEARCH base config for OILCash (WTI cash CFD) - YouTube hunt batch 6.
+# Not for live trading. Real broker costs (data/oilcash_econ.json, exported 2026-11-26).
+# Spread floor = 1.3x the median spread MT5 recorded on M5 (5 points), rounded up;
+# wider recorded bar spreads are used when they occur. XM charges no swap on OILCash.
+# ============================================================
+symbol: "OILCash"
+magic: 999031
+capital:
+  allocated: 100000.0
+  hard_max: 100000.0
+risk:
+  base_risk_pct: 1.0
+  max_risk_pct: 1.0
+  step_up_pct: 0.0
+  step_up_after_wins: 3
+  drop_to_base_on_loss: true
+  daily_loss_limit: 100000.0
+  close_positions_on_limit: true
+  max_open_positions: 1
+  max_spread_points: 100000
+  min_equity_stop: 100.0
+strategy:
+  name: "renko_z"
+  timeframe: "M5"
+session:
+  trade_start: "00:00"
+  trade_end: "23:59"
+  friday_close: "23:59"
+  weekends: false
+backtest:
+  spread_points: 7       # = $0.07/barrel
+  use_bar_spread: true
+  spread_ref_price: 85.0
+  commission_per_lot: 0.0
+  swap_long_points: 0.0
+  swap_short_points: 0.0
+  swap_triple_weekday: 2

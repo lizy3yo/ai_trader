@@ -1,0 +1,39 @@
+ROUND 11 - crypto Keltner entry / exit variants ($33 a trade; $/month, monthly Sharpe, worst drop)
+Run 2026-11-30 04:51
+
+BASE            BTCUSD  2017-22: n 110  $  38.4/month  Sharpe  1.18  worst drop $  -333
+BASE            BTCUSD  2023-24: n  57  $  55.5/month  Sharpe  1.41  worst drop $  -261
+BASE            BTCUSD  2025-26: n  53  $   3.7/month  Sharpe  0.12  worst drop $  -361
+BASE            ETHUSD  2017-22: n 125  $  49.4/month  Sharpe  1.11  worst drop $  -153
+BASE            ETHUSD  2023-24: n  55  $  21.6/month  Sharpe  0.72  worst drop $  -328
+BASE            ETHUSD  2025-26: n  44  $  17.6/month  Sharpe  0.54  worst drop $  -263
+
+E1_pullback     BTCUSD  2017-22: n  98  $  23.1/month  Sharpe  0.80  worst drop $  -233  not better
+E1_pullback     BTCUSD  2023-24: n  55  $  40.9/month  Sharpe  1.25  worst drop $  -169  not better
+E1_pullback     ETHUSD  2017-22: n 122  $  35.9/month  Sharpe  0.91  worst drop $  -304  not better
+E1_pullback     ETHUSD  2023-24: n  54  $  25.2/month  Sharpe  0.86  worst drop $  -258  better
+E1_pullback     verdict: FAIL (2025-26 not shown)
+
+E2_spread_wait  BTCUSD  2017-22: n 110  $  37.9/month  Sharpe  1.16  worst drop $  -333  not better
+E2_spread_wait  BTCUSD  2023-24: n  57  $  55.5/month  Sharpe  1.41  worst drop $  -261  not better
+E2_spread_wait  ETHUSD  2017-22: n 125  $  49.2/month  Sharpe  1.11  worst drop $  -157  not better
+E2_spread_wait  ETHUSD  2023-24: n  55  $  21.6/month  Sharpe  0.72  worst drop $  -328  not better
+E2_spread_wait  verdict: FAIL (2025-26 not shown)
+
+X1_chandelier   BTCUSD  2017-22: n 113  $  28.8/month  Sharpe  1.01  worst drop $  -339  not better
+X1_chandelier   BTCUSD  2023-24: n  53  $  62.5/month  Sharpe  1.28  worst drop $  -275  not better
+X1_chandelier   ETHUSD  2017-22: n 120  $  39.8/month  Sharpe  1.13  worst drop $  -194  not better
+X1_chandelier   ETHUSD  2023-24: n  51  $  27.2/month  Sharpe  0.68  worst drop $  -374  not better
+X1_chandelier   verdict: FAIL (2025-26 not shown)
+
+X2_exit_ema12   BTCUSD  2017-22: n 153  $  15.8/month  Sharpe  0.80  worst drop $  -300  not better
+X2_exit_ema12   BTCUSD  2023-24: n  72  $  38.8/month  Sharpe  1.09  worst drop $  -249  not better
+X2_exit_ema12   ETHUSD  2017-22: n 160  $  38.4/month  Sharpe  1.00  worst drop $  -198  not better
+X2_exit_ema12   ETHUSD  2023-24: n  63  $  12.1/month  Sharpe  0.47  worst drop $  -284  not better
+X2_exit_ema12   verdict: FAIL (2025-26 not shown)
+
+X3_exit_ema48   BTCUSD  2017-22: n  96  $  42.3/month  Sharpe  1.07  worst drop $  -348  not better
+X3_exit_ema48   BTCUSD  2023-24: n  49  $  69.2/month  Sharpe  1.22  worst drop $  -287  not better
+X3_exit_ema48   ETHUSD  2017-22: n 114  $  38.1/month  Sharpe  0.91  worst drop $  -198  not better
+X3_exit_ema48   ETHUSD  2023-24: n  45  $  39.3/month  Sharpe  0.83  worst drop $  -320  better
+X3_exit_ema48   verdict: FAIL (2025-26 not shown)

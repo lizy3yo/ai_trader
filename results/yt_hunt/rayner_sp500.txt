@@ -1,0 +1,15 @@
+RAYNER TEO / RADGE BOLLINGER 200/4 BREAKOUT on today's 503 S&P 500 members (survivorship bias!)
+
+   1995-2026 vs equal-weight hold of the same 503: CAGR 24.0%, worst drop -39%, Sharpe 1.01 | EW-503 18.9%, -52%, 1.17 -> fail
+   1995-2026 vs SPY: CAGR 24.0%, worst drop -39%, Sharpe 1.01 | SPY 10.9%, -55%, 0.76 -> PASS
+      218 trades, win 54%, avg +55.3% per trade, t +3.1, avg hold 373 days
+      video (Russell 1000 1995-2021): 13.9%/yr, 56% win, avg win 32% / loss 10%, max drop ~38%
+   1995-2010 only: CAGR 24.0%, worst drop -39%, Sharpe 0.94 | EW-503 20.4%, -52%, 1.18 -> fail
+   2011-2026 only: CAGR 23.9%, worst drop -33%, Sharpe 1.11 | EW-503 17.3%, -38%, 1.14 -> fail
+
+== checks
+   costs x2 (20 bp/side): CAGR 23.8%, worst drop -39%, Sharpe 1.01 | EW-503 18.8%, -52%, 1.16 -> fail
+   5 slots: CAGR 19.0%, worst drop -37%, Sharpe 0.86 | EW-503 18.9%, -52%, 1.17 -> fail
+   20 slots: CAGR 18.2%, worst drop -37%, Sharpe 0.93 | EW-503 18.9%, -52%, 1.17 -> fail
+   no index filter: CAGR 24.3%, worst drop -48%, Sharpe 0.96 | EW-503 18.9%, -52%, 1.17 -> fail
+   start 2000: CAGR 22.7%, worst drop -48%, Sharpe 0.89 | EW-503 16.7%, -52%, 1.05 -> fail

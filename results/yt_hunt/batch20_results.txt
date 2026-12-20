@@ -1,0 +1,15 @@
+HUNT BATCH 20 - results (plan: results/yt_hunt/batch20_PLAN.md)
+
+== 1 Coppock Curve timing on SPY: hold while the curve is above its 10-month average (Quantified Strategies)
+   SPY 1993-2026: Coppock timing 5.2%/yr, worst drop -34%, Sharpe 0.59, invested 46% | hold 10.5%/yr, -55%, Sharpe 0.76 -> fail
+   SPY 2007-2026: Coppock timing 7.0%/yr, worst drop -34%, Sharpe 0.72, invested 52% | hold 10.2%/yr, -55%, Sharpe 0.72 -> fail
+
+== 2 ZigZag channel trend, always in, 72-hour chase filter (Trading Systems & Data Lab); R = 2 ATR at entry
+   7 FX majors H1, filter, step 1% FX / 2% gold+indices / 5% BTC: 241 trades, win 24%, avg -3.343R, t -3.7, markets + 0/7, halves -3.421/-3.266, coin -1.640 | best session NY pm 12-17 (-0.705) -> fail
+   11 markets H1, filter, step 1% FX / 2% gold+indices / 5% BTC: 320 trades, win 25%, avg -2.774R, t -2.8, markets + 2/11, halves -2.694/-2.854, coin -1.466 | best session NY pm 12-17 (+0.367) -> fail
+   7 FX majors H1, no filter, step 1% FX / 2% gold+indices / 5% BTC: 351 trades, win 29%, avg -2.812R, t -3.4, markets + 0/7, halves -2.767/-2.858, coin -1.526 | best session NY pm 12-17 (+0.697) -> fail
+   11 markets H1, no filter, step 1% FX / 2% gold+indices / 5% BTC: 514 trades, win 31%, avg -1.575R, t -1.9, markets + 4/11, halves -1.994/-1.155, coin -1.224 | best session NY pm 12-17 (+0.737) -> fail
+   7 FX majors H1, filter, half step: 416 trades, win 32%, avg -0.539R, t -1.1, markets + 2/7, halves -0.576/-0.502, coin -0.853 | best session London 03-08 (+3.381) -> fail
+   11 markets H1, filter, half step: 583 trades, win 31%, avg -0.327R, t -0.7, markets + 5/11, halves -0.458/-0.196, coin -0.756 | best session London 03-08 (+3.950) -> fail
+   7 FX majors H1, no filter, half step: 1020 trades, win 35%, avg -0.623R, t -2.1, markets + 1/7, halves -0.980/-0.265, coin -0.669 | best session London 03-08 (+1.171) -> fail
+   11 markets H1, no filter, half step: 1476 trades, win 35%, avg -0.444R, t -1.6, markets + 3/11, halves -0.632/-0.256, coin -0.668 | best session London 03-08 (+1.594) -> fail

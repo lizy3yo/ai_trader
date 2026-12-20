@@ -1,0 +1,28 @@
+Round 56: the crypto second leg with other base breakouts (plan: results/ROUND56_PLAN.md). Today's XM costs; 1R = the leg's 3-ATR stop; $ = R x $33.
+
+   DONCHIAN 30-minute: PASS; coins up 2/2; random copies -0.017R (beat 100%); x1.5 +0.271 / +0.076; old spreads 2017-22 +0.051; monthly corr with the Keltner second leg 0.96 / 0.89 / 0.96
+        BUILD: 822 trades, win 41%, avg +0.320R, $+121/month, t 3.83, years up 4/6, worst drop $-744
+        CHECK: 380 trades, win 37%, avg +0.116R, $+61/month, t 1.35, years up 2/2, worst drop $-707
+        EXAM: 348 trades, win 30%, avg +0.088R, $+44/month, t 0.63, years up 1/2, worst drop $-1,070
+   DONCHIAN 120-minute: PASS; coins up 2/2; random copies +0.156R (beat 100%); x1.5 +0.691 / +0.472; old spreads 2017-22 +0.514; monthly corr with the Keltner second leg 0.96 / 0.98 / 0.97
+        BUILD: 250 trades, win 47%, avg +0.708R, $+81/month, t 4.23, years up 5/6, worst drop $-302
+        CHECK: 102 trades, win 41%, avg +0.480R, $+67/month, t 1.62, years up 2/2, worst drop $-221
+        EXAM: 100 trades, win 26%, avg +0.006R, $+1/month, t 0.02, years up 1/2, worst drop $-798
+   BOLLINGER 30-minute: PASS; coins up 2/2; random copies +0.019R (beat 100%); x1.5 +0.303 / +0.043; old spreads 2017-22 +0.071; monthly corr with the Keltner second leg 0.90 / 0.89 / 0.95
+        BUILD: 829 trades, win 39%, avg +0.351R, $+133/month, t 3.99, years up 5/6, worst drop $-760
+        CHECK: 383 trades, win 35%, avg +0.093R, $+49/month, t 1.14, years up 2/2, worst drop $-726
+        EXAM: 338 trades, win 32%, avg +0.101R, $+49/month, t 0.69, years up 2/2, worst drop $-955
+   BOLLINGER 120-minute: PASS; coins up 2/2; random copies +0.132R (beat 100%); x1.5 +0.725 / +0.462; old spreads 2017-22 +0.523; monthly corr with the Keltner second leg 0.97 / 0.98 / 0.96
+        BUILD: 244 trades, win 47%, avg +0.741R, $+83/month, t 4.16, years up 5/6, worst drop $-386
+        CHECK: 102 trades, win 38%, avg +0.463R, $+65/month, t 1.56, years up 2/2, worst drop $-278
+        EXAM: 95 trades, win 27%, avg +0.076R, $+10/month, t 0.31, years up 1/2, worst drop $-648
+   MOMENTUM 30-minute: PASS; coins up 2/2; random copies +0.006R (beat 100%); x1.5 +0.311 / +0.060; old spreads 2017-22 +0.040; monthly corr with the Keltner second leg 0.95 / 0.93 / 0.93
+        BUILD: 669 trades, win 40%, avg +0.353R, $+108/month, t 4.01, years up 4/6, worst drop $-416
+        CHECK: 288 trades, win 39%, avg +0.116R, $+46/month, t 1.32, years up 2/2, worst drop $-480
+        EXAM: 259 trades, win 31%, avg +0.137R, $+51/month, t 0.92, years up 2/2, worst drop $-829
+   MOMENTUM 120-minute: PASS; coins up 2/2; random copies +0.197R (beat 100%); x1.5 +0.838 / +0.563; old spreads 2017-22 +0.603; monthly corr with the Keltner second leg 0.95 / 0.99 / 0.98
+        BUILD: 206 trades, win 52%, avg +0.892R, $+84/month, t 5.11, years up 6/6, worst drop $-133
+        CHECK: 78 trades, win 36%, avg +0.532R, $+57/month, t 1.52, years up 2/2, worst drop $-270
+        EXAM: 71 trades, win 30%, avg +0.184R, $+19/month, t 0.61, years up 2/2, worst drop $-388
+
+Summary: 6 of 6 pass.

@@ -1,0 +1,19 @@
+CRYPTO BREAKOUT COMBO - BTC + ETH 4h, XM costs + swaps, marked to market (plan: crypto_combo_PLAN.md)
+   trades: A 243, B 412, one-per-coin 400; common start 2016-11-07
+
+== 1% risk per trade
+   A Bollinger + Force Index @ 1%         CAGR   37.9%  worst drop   -18%  Sharpe 1.25  months up  48%  worst year -7%
+   B Keltner middle exit @ 1%             CAGR   41.8%  worst drop   -25%  Sharpe 1.29  months up  53%  worst year -2%
+   A + B both @ 1%                        CAGR   88.7%  worst drop   -32%  Sharpe 1.28  months up  52%  worst year -9%
+   A + B, one position per coin @ 1%      CAGR   44.4%  worst drop   -20%  Sharpe 1.29  months up  53%  worst year -8%
+
+== 0.5% risk per trade
+   A Bollinger + Force Index @ 0.5%       CAGR   18.1%  worst drop    -9%  Sharpe 1.27  months up  48%  worst year -3%
+   B Keltner middle exit @ 0.5%           CAGR   19.8%  worst drop   -13%  Sharpe 1.31  months up  54%  worst year -1%
+   A + B both @ 0.5%                      CAGR   40.2%  worst drop   -17%  Sharpe 1.32  months up  53%  worst year -4%
+   A + B, one position per coin @ 0.5%    CAGR   21.0%  worst drop   -10%  Sharpe 1.31  months up  53%  worst year -4%
+
+   buy-and-hold 50/50 BTC+ETH (no swaps)  CAGR   78.2%  worst drop   -88%  Sharpe 0.97  months up  58%  worst year -76%
+
+   correlation of monthly results A vs B: +0.74
+   by year @1% (A / B / A+B one-per-coin): 2017 +183/+240/+247, 2018 -4/+5/+8, 2019 +17/+29/+30, 2020 +49/+93/+77, 2021 +27/+38/+40, 2022 -7/-2/-8, 2023 +82/+58/+88, 2024 +47/+37/+52, 2025 +21/+6/+2, 2026 +19/+6/+11

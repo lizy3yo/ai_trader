@@ -1,0 +1,22 @@
+  analyst_btc  193 trades, avg R +0.65 / +0.77 / +0.29, wins 36% | research 175 trades, also taken by the bot (within 2 bars) 97%, the other way 88% | live window same answer 482 of 482
+  analyst_eth  195 trades, avg R +0.47 / +0.40 / +0.14, wins 32% | research 190 trades, also taken by the bot (within 2 bars) 97%, the other way 94% | live window same answer 481 of 481
+  btc_keltner  208 trades, avg R +0.62 / +0.72 / +0.03, wins 38%
+  eth_keltner  202 trades, avg R +0.94 / +0.39 / +0.26, wins 41%
+  $500 ANALYST  2% | 2017-22 $557 x2 1% down 19% bust 0% drop 6% n 17 | 2023-26 $543 x2 5% down 38% bust 0% drop 14% n 32 | 2025-> $523 (drop 23%)
+  $500 ANALYST  5% | 2017-22 $821 x2 38% down 22% bust 0% drop 23% n 27 | 2023-26 $692 x2 29% down 31% bust 0% drop 35% n 50 | 2025-> $587 (drop 50%)
+  $500 KELTNER  2% | 2017-22 $658 x2 12% down 7% bust 0% drop 5% n 21 | 2023-26 $572 x2 6% down 27% bust 0% drop 10% n 27 | 2025-> $753 (drop 17%)
+  $500 KELTNER  5% | 2017-22 $1,285 x2 63% down 8% bust 0% drop 17% n 31 | 2023-26 $741 x2 33% down 28% bust 0% drop 34% n 48 | 2025-> $626 (drop 56%)
+  $500 BOTH     2% | 2017-22 $739 x2 25% down 8% bust 0% drop 10% n 39 | 2023-26 $586 x2 18% down 33% bust 0% drop 21% n 61 | 2025-> $836 (drop 34%)
+  $500 BOTH     5% | 2017-22 $1,807 x2 72% down 11% bust 0% drop 33% n 60 | 2023-26 $736 x2 40% down 38% bust 0% drop 56% n 93 | 2025-> $531 (drop 72%)
+  $1,650 ANALYST  2% | 2017-22 $2,215 x2 10% down 14% bust 0% drop 10% n 29 | 2023-26 $1,996 x2 7% down 25% bust 0% drop 15% n 53 | 2025-> $2,014 (drop 25%)
+  $1,650 ANALYST  5% | 2017-22 $2,795 x2 41% down 16% bust 0% drop 24% n 35 | 2023-26 $2,271 x2 31% down 32% bust 0% drop 36% n 54 | 2025-> $2,050 (drop 50%)
+  $1,650 KELTNER  2% | 2017-22 $2,650 x2 27% down 5% bust 0% drop 7% n 34 | 2023-26 $2,011 x2 5% down 24% bust 0% drop 16% n 51 | 2025-> $1,958 (drop 27%)
+  $1,650 KELTNER  5% | 2017-22 $4,583 x2 67% down 4% bust 0% drop 18% n 39 | 2023-26 $2,387 x2 33% down 30% bust 0% drop 36% n 52 | 2025-> $1,728 (drop 54%)
+  $1,650 BOTH     2% | 2017-22 $3,381 x2 52% down 7% bust 0% drop 15% n 65 | 2023-26 $2,263 x2 25% down 26% bust 0% drop 27% n 104 | 2025-> $1,854 (drop 46%)
+  $1,650 BOTH     5% | 2017-22 $6,336 x2 74% down 8% bust 0% drop 35% n 73 | 2023-26 $2,366 x2 39% down 37% bust 3% drop 57% n 106 | 2025-> $1,189 (drop 76%)
+  month ANALYST  2% on $1,650 | up 41% middle $-7 average $+54 best $+853 worst $-141 usual $-66 to $+78, longest run without a win 6
+  month ANALYST  5% on $1,650 | up 41% middle $-26 average $+123 best $+2,053 worst $-335 usual $-163 to $+194, longest run without a win 6
+  month KELTNER  2% on $1,650 | up 43% middle $-23 average $+50 best $+772 worst $-137 usual $-72 to $+118, longest run without a win 9
+  month KELTNER  5% on $1,650 | up 43% middle $-58 average $+122 best $+1,853 worst $-330 usual $-178 to $+274, longest run without a win 9
+  month BOTH     2% on $1,650 | up 46% middle $-23 average $+99 best $+1,550 worst $-215 usual $-150 to $+118, longest run without a win 6
+  month BOTH     5% on $1,650 | up 46% middle $-58 average $+221 best $+3,747 worst $-496 usual $-361 to $+283, longest run without a win 6

@@ -1,0 +1,140 @@
+{
+ "VNQbHIa5KE8_plain": {
+  "trades": 169,
+  "avgR": -0.056,
+  "t": -0.91,
+  "win": 61.5,
+  "mkts": "0/2",
+  "best_session": "NY pm 12-17 (+0.312)",
+  "pass": false
+ },
+ "VNQbHIa5KE8_ha": {
+  "trades": 147,
+  "avgR": -0.075,
+  "t": -1.22,
+  "win": 61.2,
+  "mkts": "0/2",
+  "best_session": "NY pm 12-17 (+0.354)",
+  "pass": false
+ },
+ "RNP18fVDZ54_4idx": {
+  "trades": 59,
+  "avgR": -0.112,
+  "t": -2.25,
+  "win": 33.9,
+  "mkts": "0/2",
+  "best_session": "NY pm 12-17 (-0.097)",
+  "pass": false
+ },
+ "nOnMtJr87WY_io_fx_1.0": {
+  "trades": 20,
+  "avgR": -8.845,
+  "t": -1.0,
+  "win": 45.0,
+  "mkts": "3/7",
+  "best_session": "Overlap 08-12 (+9.141)",
+  "pass": false
+ },
+ "nOnMtJr87WY_io_all_1.0": {
+  "trades": 44,
+  "avgR": 9.617,
+  "t": 0.75,
+  "win": 45.5,
+  "mkts": "6/11",
+  "best_session": "Rollover 17-19 (+78.811)",
+  "pass": false
+ },
+ "nOnMtJr87WY_io_fx_0.5": {
+  "trades": 43,
+  "avgR": -8.908,
+  "t": -2.81,
+  "win": 37.2,
+  "mkts": "1/7",
+  "best_session": "London 03-08 (-0.786)",
+  "pass": false
+ },
+ "nOnMtJr87WY_io_all_0.5": {
+  "trades": 73,
+  "avgR": 0.101,
+  "t": 0.02,
+  "win": 39.7,
+  "mkts": "3/11",
+  "best_session": "London 03-08 (+15.581)",
+  "pass": false
+ },
+ "qDtlJZE3Bvo_fixed": {
+  "trades": 747,
+  "avgR": -0.262,
+  "t": -5.53,
+  "win": 24.6,
+  "mkts": "0/2",
+  "best_session": "Overlap 08-12 (-0.262)",
+  "pass": false
+ },
+ "laNeMMUs5Uo_yen_fixed": {
+  "trades": 102,
+  "avgR": -0.044,
+  "t": -1.25,
+  "win": 62.7,
+  "mkts": "0/1",
+  "best_session": "",
+  "pass": false
+ },
+ "laNeMMUs5Uo_11_wide": {
+  "trades": 899,
+  "avgR": 0.009,
+  "t": 0.72,
+  "win": 68.4,
+  "mkts": "8/11",
+  "best_session": "",
+  "pass": false
+ },
+ "WJS0YjrdJac_vcp_all_2.0": {
+  "trades": 338,
+  "avgR": 0.22,
+  "t": 2.7,
+  "coin": 0.3,
+  "win": 41.7,
+  "pass": false
+ },
+ "WJS0YjrdJac_vcp_all_3.0": {
+  "trades": 336,
+  "avgR": 0.358,
+  "t": 3.41,
+  "coin": 0.512,
+  "win": 34.8,
+  "pass": false
+ },
+ "WJS0YjrdJac_vcp_all_ma": {
+  "trades": 338,
+  "avgR": 0.329,
+  "t": 2.67,
+  "coin": 0.073,
+  "win": 38.8,
+  "pass": false
+ },
+ "WJS0YjrdJac_vcp_added_2.0": {
+  "trades": 157,
+  "avgR": 0.179,
+  "t": 1.51,
+  "coin": 0.326,
+  "win": 40.8,
+  "pass": false
+ },
+ "WJS0YjrdJac_vcp_added_3.0": {
+  "trades": 156,
+  "avgR": 0.395,
+  "t": 2.55,
+  "coin": 0.48,
+  "win": 35.9,
+  "pass": false
+ },
+ "WJS0YjrdJac_vcp_added_ma": {
+  "trades": 157,
+  "avgR": 0.309,
+  "t": 2.08,
+  "coin": 0.16,
+  "win": 41.4,
+  "pass": false
+ }
+}

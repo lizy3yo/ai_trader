@@ -1,0 +1,52 @@
+ROUND 9 (plan results/ROUND9_PLAN.md) - XM spreads + swaps, R after costs; 1R = $33
+Run time 47s
+Run 2026-11-30 04:48
+
+A. TREND ENSEMBLE (8 Keltner components per market, each 1/8 of $33) vs THE CURRENT BOTS ($33 a trade)
+  GOLD    2017-22: ensemble $  -5.7/mo Sharpe -0.31 worst drop $   -669 | bot $  12.2/mo Sharpe  0.70 worst drop $   -278
+  GOLD    2023-24: ensemble $  15.9/mo Sharpe  0.79 worst drop $   -215 | bot $  23.3/mo Sharpe  1.15 worst drop $   -104
+  GOLD    2025-26: ensemble $  37.0/mo Sharpe  1.46 worst drop $   -153 | bot $  27.7/mo Sharpe  1.63 worst drop $   -114
+  BTCUSD  2017-22: ensemble $  -7.3/mo Sharpe -0.12 worst drop $  -3001 | bot $  35.1/mo Sharpe  1.16 worst drop $   -299
+  BTCUSD  2023-24: ensemble $  62.1/mo Sharpe  1.45 worst drop $   -345 | bot $  52.1/mo Sharpe  1.35 worst drop $   -178
+  BTCUSD  2025-26: ensemble $   9.6/mo Sharpe  0.25 worst drop $   -459 | bot $   2.2/mo Sharpe  0.08 worst drop $   -214
+  ETHUSD  2017-22: ensemble $  28.6/mo Sharpe  0.49 worst drop $  -2292 | bot $  49.2/mo Sharpe  1.18 worst drop $   -141
+  ETHUSD  2023-24: ensemble $  12.0/mo Sharpe  0.44 worst drop $   -436 | bot $  26.4/mo Sharpe  1.11 worst drop $   -229
+  ETHUSD  2025-26: ensemble $   2.3/mo Sharpe  0.07 worst drop $   -492 | bot $  15.2/mo Sharpe  0.49 worst drop $   -337
+  PORTFOLIO 2017-22: ensemble $  15.5/mo Sharpe  0.15 drop $  -5146 (at the bots' drop: $   1.2/mo) | bots $  96.5/mo Sharpe  1.52 drop $   -393 -> not better
+  PORTFOLIO 2023-24: ensemble $  90.0/mo Sharpe  1.17 drop $   -932 (at the bots' drop: $  33.5/mo) | bots $ 101.8/mo Sharpe  1.66 drop $   -347 -> not better
+  PORTFOLIO 2025-26: not shown (failed earlier periods)
+  verdict: FAIL
+  components 2017-22 avg R per trade (n): GOLD H112 -0.01(359); GOLD H124 -0.01(423); GOLD H148 -0.02(362); GOLD H196 -0.13(303); GOLD H412 -0.03(99); GOLD H424 +0.01(116); GOLD H448 -0.16(106); GOLD H496 -0.23(78); BTCU H112 +0.02(424); BTCU H124 -0.05(544); BTCU H148 -0.19(560); BTCU H196 -0.46(696); BTCU H412 +0.41(112); BTCU H424 +0.65(109); BTCU H448 +0.83(96); BTCU H496 +1.38(67); ETHU H112 +0.11(429); ETHU H124 +0.03(547); ETHU H148 +0.01(556); ETHU H196 +0.03(500); ETHU H412 +0.66(125); ETHU H424 +0.85(124); ETHU H448 +1.05(95); ETHU H496 +1.79(66)
+
+B. GOLD / SILVER RATIO (gate: 2017-22 n>=30, avg>=+0.10R, per-trade t>=3; 2023-24 avg>0; exam avg>0, t>=1.5)
+  z1.5_L60  2017-22 n  36 avg -2.978 t -0.96 | 2023-24 n  15 avg +0.440 -> fail
+  z2.0_L60  2017-22 n  29 avg -3.654 t -0.95 | 2023-24 n  10 avg +0.484 -> fail
+  z2.5_L60  2017-22 n  17 avg -8.914 t -1.34 | 2023-24 n   5 avg +0.878 -> fail
+  z1.5_L120 2017-22 n  33 avg -8.872 t -1.34 | 2023-24 n  13 avg +1.037 -> fail
+  z2.0_L120 2017-22 n  28 avg -10.637 t -1.37 | 2023-24 n   8 avg +1.300 -> fail
+  z2.5_L120 2017-22 n  23 avg -13.198 t -1.41 | 2023-24 n   4 avg +2.215 -> fail
+
+C. ML ON 4-HOUR BARS (walk-forward; BUILD = 2019-22 predictions): 22 tests, BUILD gate 0, BUILD + CHECK 0
+config market  b_n  b_avg    b_t  b_yrs  c_n  c_avg    c_t    G1    G2
+ p0.55 EURUSD  340 -0.045 -1.119      2  120 -0.007 -0.108 False False
+ p0.55 GBPUSD  337 -0.037 -0.832      0  106 -0.062 -0.814 False False
+ p0.55 USDJPY  348 -0.028 -0.592      1  147 -0.059 -0.886 False False
+ p0.55 USDCHF  337 -0.102 -2.413      1  128  0.046  0.594 False False
+ p0.55 USDCAD  336 -0.050 -1.188      2  109 -0.133 -1.634 False False
+ p0.55 AUDUSD  345 -0.113 -2.649      1  107 -0.203 -2.798 False False
+ p0.55 NZDUSD  327 -0.095 -2.139      0  103 -0.237 -3.514 False False
+ p0.55   GOLD  420 -0.052 -1.397      1  207 -0.016 -0.287 False False
+ p0.55 BTCUSD  558 -0.103 -2.351      0  333  0.063  1.116 False False
+ p0.55 ETHUSD  545 -0.092 -2.451      0  282  0.010  0.199 False False
+ p0.55 POOLED 3893 -0.074 -5.213      0 1642 -0.031 -1.333 False False
+  p0.6 EURUSD   56 -0.101 -0.879      1   19    NaN    NaN False False
+  p0.6 GBPUSD   49  0.073  0.527      3   13    NaN    NaN False False
+  p0.6 USDJPY   61  0.219  1.290      2   30  0.223  1.630 False False
+  p0.6 USDCHF   55 -0.075 -0.662      2   17    NaN    NaN False False
+  p0.6 USDCAD   58 -0.076 -0.732      1   23  0.029  0.150 False False
+  p0.6 AUDUSD   55 -0.022 -0.227      2   15    NaN    NaN False False
+  p0.6 NZDUSD   42  0.039  0.314      1   10    NaN    NaN False False
+  p0.6   GOLD   63  0.021  0.162      2   20 -0.071 -0.478 False False
+  p0.6 BTCUSD  128  0.147  1.417      4   54  0.214  1.180 False False
+  p0.6 ETHUSD  125 -0.046 -0.552      2   41 -0.029 -0.227 False False
+  p0.6 POOLED  692  0.025  0.650      3  242  0.085  1.370 False False

@@ -1,0 +1,31 @@
+BREAKOUT PRO 2 - hold strong winners overnight (dollars a trade at $10 risk; XM spread + swap; bot fill)
+
+== US100Cash: BASE build 1142 tr $+1.10/tr Sh 1.27 | check 370 tr $+1.40/tr Sh 1.68 | exam 361 tr $+0.94/tr Sh 1.16
+   H1: build $+1.23/tr Sh 1.25, held 392 leg $+0.40 t +0.7 (every day $+0.83) | check $+1.00/tr Sh 1.13, held 119 leg $-1.24 t -1.4 (every day $-0.32) | exam $+0.92/tr Sh 1.03, held 116 leg $-0.05 t -0.0 (every day $-0.05)
+   H2: build $+1.36/tr Sh 1.29, held 549 leg $+0.55 t +1.0 (every day $+0.83) | check $+1.29/tr Sh 1.32, held 179 leg $-0.23 t -0.3 (every day $-0.32) | exam $+1.63/tr Sh 1.48, held 183 leg $+1.38 t +1.2 (every day $-0.05)
+   H3: build $+1.05/tr Sh 1.07, held 392 leg $-0.12 t -0.2 (every day $+0.83) | check $+1.20/tr Sh 1.26, held 119 leg $-0.63 t -0.6 (every day $-0.32) | exam $+1.26/tr Sh 1.27, held 116 leg $+1.02 t +0.8 (every day $-0.05)
+   H4: build $+1.11/tr Sh 1.01, held 392 leg $+0.04 t +0.0 (every day $+0.83) | check $+1.63/tr Sh 1.50, held 119 leg $+0.71 t +0.5 (every day $-0.32) | exam $+1.23/tr Sh 1.12, held 116 leg $+0.93 t +0.6 (every day $-0.05)
+
+== US100Cash spread x2: BASE build 1159 tr $+0.71/tr Sh 0.85 | check 370 tr $+1.31/tr Sh 1.59 | exam 362 tr $+0.72/tr Sh 0.91
+   H1: build $+0.81/tr Sh 0.85, held 385 leg $+0.30 t +0.5 (every day $+0.97) | check $+0.89/tr Sh 1.01, held 120 leg $-1.30 t -1.5 (every day $-0.35) | exam $+0.62/tr Sh 0.72, held 115 leg $-0.31 t -0.3 (every day $-0.27)
+   H2: build $+0.93/tr Sh 0.91, held 537 leg $+0.47 t +0.9 (every day $+0.97) | check $+1.20/tr Sh 1.25, held 180 leg $-0.22 t -0.3 (every day $-0.35) | exam $+1.22/tr Sh 1.15, held 177 leg $+1.03 t +0.9 (every day $-0.27)
+   H3: build $+0.63/tr Sh 0.66, held 385 leg $-0.25 t -0.4 (every day $+0.97) | check $+1.08/tr Sh 1.16, held 120 leg $-0.69 t -0.7 (every day $-0.35) | exam $+0.94/tr Sh 0.99, held 115 leg $+0.70 t +0.6 (every day $-0.27)
+   H4: build $+0.71/tr Sh 0.67, held 385 leg $-0.00 t -0.0 (every day $+0.97) | check $+1.52/tr Sh 1.41, held 120 leg $+0.66 t +0.4 (every day $-0.35) | exam $+1.00/tr Sh 0.93, held 115 leg $+0.89 t +0.6 (every day $-0.27)
+
+== US500Cash: BASE build 1137 tr $+0.71/tr Sh 0.83 | check 365 tr $+0.64/tr Sh 0.78 | exam 364 tr $+1.03/tr Sh 1.26
+   H1: build $+0.99/tr Sh 0.98, held 352 leg $+0.89 t +1.4 (every day $+0.58) | check $+0.58/tr Sh 0.62, held 121 leg $-0.20 t -0.2 (every day $+0.60) | exam $+1.11/tr Sh 1.15, held 111 leg $+0.26 t +0.2 (every day $-0.27)
+   H2: build $+0.95/tr Sh 0.90, held 530 leg $+0.52 t +1.0 (every day $+0.58) | check $+0.39/tr Sh 0.40, held 174 leg $-0.52 t -0.6 (every day $+0.60) | exam $+1.09/tr Sh 1.06, held 177 leg $+0.11 t +0.1 (every day $-0.27)
+   H3: build $+1.07/tr Sh 1.02, held 352 leg $+1.15 t +1.6 (every day $+0.58) | check $+1.00/tr Sh 1.00, held 121 leg $+1.09 t +1.0 (every day $+0.60) | exam $+1.09/tr Sh 1.16, held 111 leg $+0.18 t +0.1 (every day $-0.27)
+   H4: build $+1.17/tr Sh 1.03, held 352 leg $+1.48 t +1.5 (every day $+0.58) | check $+1.30/tr Sh 1.11, held 121 leg $+1.98 t +1.1 (every day $+0.60) | exam $+0.91/tr Sh 0.87, held 111 leg $-0.42 t -0.2 (every day $-0.27)
+
+== US500Cash spread x2: BASE build 1157 tr $+0.02/tr Sh 0.02 | check 375 tr $+0.25/tr Sh 0.31 | exam 367 tr $+0.78/tr Sh 0.96
+   H1: build $+0.30/tr Sh 0.31, held 339 leg $+0.95 t +1.5 (every day $+0.74) | check $+0.21/tr Sh 0.23, held 120 leg $-0.14 t -0.1 (every day $+0.56) | exam $+0.83/tr Sh 0.88, held 109 leg $+0.17 t +0.1 (every day $-0.18)
+   H2: build $+0.32/tr Sh 0.31, held 497 leg $+0.70 t +1.3 (every day $+0.74) | check $+0.06/tr Sh 0.06, held 172 leg $-0.43 t -0.5 (every day $+0.56) | exam $+0.75/tr Sh 0.75, held 172 leg $-0.06 t -0.1 (every day $-0.18)
+   H3: build $+0.35/tr Sh 0.36, held 339 leg $+1.15 t +1.6 (every day $+0.74) | check $+0.62/tr Sh 0.64, held 120 leg $+1.16 t +1.0 (every day $+0.56) | exam $+0.83/tr Sh 0.89, held 109 leg $+0.15 t +0.1 (every day $-0.18)
+   H4: build $+0.47/tr Sh 0.44, held 339 leg $+1.55 t +1.6 (every day $+0.74) | check $+1.01/tr Sh 0.87, held 120 leg $+2.37 t +1.3 (every day $+0.56) | exam $+0.63/tr Sh 0.62, held 109 leg $-0.50 t -0.3 (every day $-0.18)
+
+== verdict (US100 normal, US100 x2, US500 normal, US500 x2 all needed)
+   H1: ['no', 'no', 'no', 'no'] -> fail
+   H2: ['no', 'no', 'no', 'no'] -> fail
+   H3: ['no', 'no', 'no', 'no'] -> fail
+   H4: ['no', 'no', 'no', 'no'] -> fail

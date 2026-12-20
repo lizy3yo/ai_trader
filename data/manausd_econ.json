@@ -1,0 +1,16 @@
+{
+ "symbol": "MANAUSD",
+ "tick_size": 1e-05,
+ "tick_value": 0.1,
+ "point": 1e-05,
+ "tick_value_profit_ccy": 0.1,
+ "currency_profit": "USD",
+ "contract_size": 10000.0,
+ "volume_min": 0.05,
+ "volume_max": 101.0,
+ "volume_step": 0.01,
+ "swap_mode": 1,
+ "swap_long_points": -4.51,
+ "swap_short_points": -4.51,
+ "swap_rollover3days_mt5": 7
+}

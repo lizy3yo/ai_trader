@@ -1,0 +1,48 @@
+# Testing Bill Williams’ MFI Strategy: What the Backtest Revealed
+# channel: Quantified Strategies (https://www.youtube.com/channel/UCBP0QGCn6bKRHJRsEmh7Q5A)
+# url: https://www.youtube.com/watch?v=ngV0dGe3eqM
+# uploaded: 20250417 | views: 1883 | duration 3.1 min | model base.en beam 1
+
+[00:04] Today, we show you a trading indicator you most likely have never heard of.
+[00:10] The Market Facilitation Index – abbreviated MFE.
+[00:15] We explain what the indicator measures and how you can use it to make trading rules
+[00:18] and strategies.
+[00:20] We show you a back-tested trading strategy.
+[00:24] What is the Market Facilitation Index?
+[00:28] The Market Facilitation Index is a technical analysis indicator developed by Bill Williams
+[00:34] to measure the price movement relative to the volume traded over a chosen period.
+[00:40] Bill Williams is the same man who made Bill Williams' awesome oscillator indicator.
+[00:45] Williams argued the Market Facilitation Index is useful for assessing price movements
+[00:50] and trading volume to measure market strength or weakness.
+[00:55] The MFI assesses the price range within a given time frame alongside the corresponding trading volume.
+[01:02] By measuring the volume linked with a price fluctuation, traders might utilize the indicator
+[01:07] to judge the strength or weakness behind the move.
+[01:10] How is MFI calculated?
+[01:13] The MFI is calculated in two stages.
+[01:16] First you calculate the price range during a specific time frame.
+[01:19] This is the high over the period minus the low.
+[01:23] After getting the price range, then you proceed with the second stage, which is to divide
+[01:26] the range by the volume traded during that period.
+[01:29] The number you get is the MFI for that period or time frame.
+[01:33] What do high and low MFI values indicate?
+[01:38] High MFI values indicate that there's a huge price range and a small traded volume during
+[01:43] the time frame and vice versa.
+[01:46] But an indicator is of little value unless you can make money on it.
+[01:50] Let's back test a Market Facilitation Index trading strategy.
+[01:55] We make the following trading rules.
+[01:57] The MFI reading must be higher than yesterday, but the volume is lower.
+[02:02] In addition, the MFI reading must be lower than its 21-day simple moving average.
+[02:08] If we employ the trading rules on S&P 500, we get the following equity curve from 1993 until
+[02:14] today.
+[02:16] There are 358 trades as shown on the X-axis, but the annual return is perhaps a bit low at
+[02:21] 4.7%.
+[02:23] However, the strategy is only invested 25% of the time, and max drawdown is very low at
+[02:29] less than 10%.
+[02:31] We also made a sensitivity test of the moving average.
+[02:35] As you can see, the strategy performed equally well over a wide range of the settings.
+[02:40] We coded and back tested the strategy using Python, and you find the code in the link
+[02:45] below the video.
+[02:46] If you become a member, you get access to a lot of material, including code and trading
+[02:51] rules for over 350 strategies and indicators.
+[02:56] Please be advised that this video is not investment advice.
+[02:59] If you like this video, please like and subscribe.

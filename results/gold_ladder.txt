@@ -1,0 +1,11 @@
+rung  60h: 408 trades (3.5/month) win 42% avg +0.061R t +0.9 | build -0.058 check +0.077 exam +0.384 | random longs -0.049 -0.035 +0.149 | double spread +0.018 -> new rung fails
+rung 120h: 320 trades (2.8/month) win 42% avg +0.080R t +1.1 | build -0.082 check +0.375 exam +0.226 | random longs -0.019 +0.156 +0.095 | double spread +0.040 -> new rung fails
+rung 240h: 247 trades (2.4/month) win 45% avg +0.157R t +1.8 | build +0.049 check +0.289 exam +0.289 | random longs -0.039 +0.052 +0.095 | double spread +0.134 -> new rung PASSES
+rung 360h: 195 trades (2.3/month) win 48% avg +0.227R t +2.3 | build +0.085 check +0.292 exam +0.484 | random longs +0.016 +0.039 +0.048 | double spread +0.218
+rung 480h: 169 trades (2.3/month) win 46% avg +0.171R t +1.6 | build -0.016 check +0.183 exam +0.581 | random longs +0.024 +0.137 -0.024 | double spread +0.155 -> new rung fails
+ladder A (360,): build t +0.6 avg +0.085 | check +0.292 exam +0.484 | $500 at $10 a trade per rung, 2017-26: $+3.8/month, worst $-32, best $+55, months up 41%
+ladder B (240, 360): build t +0.6 avg +0.064 | check +0.290 exam +0.378 | $500 at $10 a trade per rung, 2017-26: $+7.1/month, worst $-55, best $+110, months up 46%
+ladder C (120, 240, 360): build t +0.0 avg +0.001 | check +0.324 exam +0.317 | $500 at $10 a trade per rung, 2017-26: $+9.4/month, worst $-93, best $+182, months up 46%
+ladder D (60, 120, 240, 360): build t -0.2 avg -0.020 | check +0.236 exam +0.339 | $500 at $10 a trade per rung, 2017-26: $+11.2/month, worst $-138, best $+253, months up 45%
+ladder E (120, 240, 360, 480): build t -0.0 avg -0.002 | check +0.299 exam +0.368 | $500 at $10 a trade per rung, 2017-26: $+11.8/month, worst $-105, best $+237, months up 46%
+CHOSEN ladder A (360,): build t +0.6 yrs 2/6 | check +0.292 (t +1.4) | exam +0.484 (t +2.5, months up 62%) | double spread +0.218 | $+3.8/month vs ladder A $+3.8, worst $-32 vs $-32 -> FAIL

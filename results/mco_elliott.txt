@@ -1,0 +1,60 @@
+== default 1h k3/1 both
+   BTCUSD     n 3
+   ETHUSD     n 1
+   GOLD       n 4
+   EURUSD     n 8
+   GBPUSD     n 3
+   USDJPY     n 1
+   USDCHF     n 1
+   USDCAD     n 4
+   AUDUSD     n 2
+   NZDUSD     n 2
+   US500Cash  n 2
+   US100Cash  n 2
+   ALL        n   33 ( 1.3/mo) win  52% avg +0.457R t  +1.8 | build +0.416 check +0.375 exam +0.584
+   double spread: n   30 ( 1.2/mo) win  53% avg +0.457R t  +1.7 | build +0.405 check +0.328 exam +0.638
+   zero costs:    n   37 ( 1.3/mo) win  57% avg +0.558R t  +2.3 | build +0.535 check +0.499 exam +0.645
+   random entries, same geometry (20 seeds): n  657 ( 5.8/mo) win  34% avg -0.121R t  -2.4 | build -0.091 check -0.081 exam -0.206
+   VERDICT default: FAIL (beats random every period: True)
+== 4h k3/1 both
+   BTCUSD     n 0
+   ETHUSD     n 1
+   GOLD       n 3
+   EURUSD     n 2
+   GBPUSD     n 2
+   USDJPY     n 0
+   USDCHF     n 1
+   USDCAD     n 1
+   AUDUSD     n 2
+   NZDUSD     n 1
+   US500Cash  n 1
+   US100Cash  n 0
+   ALL        n 14
+== 1h k4/1.5 both
+   BTCUSD     n 3
+   ETHUSD     n 3
+   GOLD       n 2
+   EURUSD     n 2
+   GBPUSD     n 3
+   USDJPY     n 3
+   USDCHF     n 1
+   USDCAD     n 0
+   AUDUSD     n 4
+   NZDUSD     n 4
+   US500Cash  n 1
+   US100Cash  n 1
+   ALL        n   27 ( 1.0/mo) win  56% avg +0.311R t  +1.1 | build +0.594 check -0.260 exam +0.114
+== 1h k3/1 long only
+   BTCUSD     n 0
+   ETHUSD     n 1
+   GOLD       n 3
+   EURUSD     n 4
+   GBPUSD     n 2
+   USDJPY     n 0
+   USDCHF     n 1
+   USDCAD     n 1
+   AUDUSD     n 2
+   NZDUSD     n 1
+   US500Cash  n 2
+   US100Cash  n 2
+   ALL        n 19

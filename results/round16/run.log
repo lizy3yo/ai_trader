@@ -1,0 +1,49 @@
+ROUND 16 - home-currency time of day (Ranaldo), gold catching up with the dollar (plan: results/ROUND16_PLAN.md)
+$ = R x $33; R = profit / sigma, stop 2 sigma.
+
+A. HOME-CURRENCY TIME OF DAY (6 pairs)
+  A1 foreign-home leg
+    BUILD pooled n 9315 avg -0.121R day-t -8.95 yrs up 0/6 months up 18% = $ -3.99/trade $-516.7/mo -> fail
+           EURUSD n 1556 avg -0.024R day-t -0.93 yrs up 2/6 months up 49% = $ -0.79/trade $ -17.1/mo
+           GBPUSD n 1556 avg -0.028R day-t -1.08 yrs up 1/6 months up 42% = $ -0.91/trade $ -19.7/mo
+           AUDUSD n 1549 avg -0.198R day-t -7.55 yrs up 0/6 months up 14% = $ -6.54/trade $-140.7/mo
+           NZDUSD n 1549 avg -0.265R day-t -10.24 yrs up 0/6 months up 11% = $ -8.74/trade $-187.9/mo
+           USDJPY n 1549 avg -0.084R day-t -3.26 yrs up 1/6 months up 35% = $ -2.79/trade $ -60.0/mo
+           USDCHF n 1556 avg -0.128R day-t -5.00 yrs up 0/6 months up 32% = $ -4.22/trade $ -91.3/mo
+    CHECK pooled n 3108 avg -0.105R day-t -4.41 yrs up 0/2 months up 17% = $ -3.46/trade $-447.6/mo -> fail
+           EURUSD n  519 avg -0.075R day-t -1.68 yrs up 0/2 months up 42% = $ -2.49/trade $ -53.8/mo
+           GBPUSD n  519 avg -0.068R day-t -1.60 yrs up 0/2 months up 33% = $ -2.26/trade $ -48.8/mo
+           AUDUSD n  517 avg -0.167R day-t -3.76 yrs up 0/2 months up 17% = $ -5.52/trade $-118.8/mo
+           NZDUSD n  517 avg -0.238R day-t -5.37 yrs up 0/2 months up 17% = $ -7.87/trade $-169.5/mo
+           USDJPY n  517 avg -0.010R day-t -0.24 yrs up 1/2 months up 42% = $ -0.34/trade $  -7.4/mo
+           USDCHF n  519 avg -0.069R day-t -1.62 yrs up 0/2 months up 46% = $ -2.28/trade $ -49.3/mo
+    EXAM : not shown (failed BUILD or CHECK)
+  A2 US-home leg
+    BUILD pooled n 9288 avg -0.064R day-t -3.01 yrs up 1/6 months up 35% = $ -2.10/trade $-271.5/mo -> fail
+           EURUSD n 1548 avg -0.023R day-t -0.88 yrs up 1/6 months up 39% = $ -0.75/trade $ -16.2/mo
+           GBPUSD n 1548 avg -0.023R day-t -0.88 yrs up 2/6 months up 44% = $ -0.76/trade $ -16.2/mo
+           AUDUSD n 1548 avg -0.093R day-t -3.59 yrs up 1/6 months up 33% = $ -3.07/trade $ -65.9/mo
+           NZDUSD n 1548 avg -0.133R day-t -5.18 yrs up 0/6 months up 26% = $ -4.40/trade $ -94.6/mo
+           USDJPY n 1548 avg -0.049R day-t -1.86 yrs up 1/6 months up 39% = $ -1.60/trade $ -34.5/mo
+           USDCHF n 1548 avg -0.062R day-t -2.36 yrs up 1/6 months up 38% = $ -2.05/trade $ -44.1/mo
+    CHECK pooled n 3101 avg -0.049R day-t -1.34 yrs up 0/2 months up 50% = $ -1.62/trade $-209.7/mo -> fail
+           EURUSD n  517 avg -0.029R day-t -0.69 yrs up 1/2 months up 50% = $ -0.96/trade $ -20.8/mo
+           GBPUSD n  517 avg -0.007R day-t -0.16 yrs up 1/2 months up 67% = $ -0.23/trade $  -5.0/mo
+           AUDUSD n  517 avg -0.072R day-t -1.72 yrs up 0/2 months up 38% = $ -2.38/trade $ -51.3/mo
+           NZDUSD n  516 avg -0.088R day-t -2.10 yrs up 0/2 months up 38% = $ -2.90/trade $ -62.4/mo
+           USDJPY n  517 avg -0.064R day-t -1.47 yrs up 0/2 months up 42% = $ -2.12/trade $ -45.6/mo
+           USDCHF n  517 avg -0.035R day-t -0.83 yrs up 0/2 months up 46% = $ -1.15/trade $ -24.8/mo
+    EXAM : not shown (failed BUILD or CHECK)
+
+B. GOLD CATCHING UP WITH EURUSD (5-minute z >= 2.5, gold z <= 0.5)
+  B hold 5 min
+    BUILD pooled n 8192 avg -0.458R day-t -23.94 yrs up 0/6 months up 4% = $-15.12/trade $-1720.0/mo -> fail
+    CHECK pooled n 2449 avg -0.325R day-t -10.66 yrs up 0/2 months up 0% = $-10.72/trade $-1093.6/mo -> fail
+    EXAM : not shown (failed BUILD or CHECK)
+  B hold 15 min
+    BUILD pooled n 6858 avg -0.256R day-t -14.17 yrs up 0/6 months up 15% = $ -8.46/trade $-805.7/mo -> fail
+    CHECK pooled n 2085 avg -0.193R day-t -6.34 yrs up 0/2 months up 4% = $ -6.37/trade $-553.3/mo -> fail
+    EXAM : not shown (failed BUILD or CHECK)
+
+PASSES: 0 -> none
+(run time 28 s)

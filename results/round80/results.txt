@@ -1,0 +1,55 @@
+Round 80: the two gold clues from round 79 - real or luck? (plan: results/ROUND80_PLAN.md). Today's XM costs; $ = R x $33.
+
+A. 30-minute entry-time model (any hour, no ribbon filter, SWING exit; top 20% of 2017-22 scores):
+   rule: 2017-22 220 tr +1.242R t 5.38 $+125/mo | 2023-24 66 tr +0.266R t 0.84 $+24/mo | 2025-26 79 tr +0.564R t 1.81 $+64/mo
+   1. 2023-26 together: 145 tr +0.428R t 1.93 $+44/mo -> yes
+   2. random timing 2023-26: real +0.428R vs random +0.111R -> beat 96% -> yes
+   3. 1.5 x spread: 2017-22 220 tr +1.196R t 5.46 $+121/mo | 2023-24 66 tr +0.247R t 0.79 $+22/mo | 2025-26 79 tr +0.552R t 1.79 $+63/mo -> yes
+   4. nearby settings (retrained on 2017-22):
+      top 10%        : 2017-22 120 tr +1.611R t 4.64 $+89/mo | 2023-24 35 tr +0.272R t 0.60 $+13/mo | 2025-26 47 tr +0.655R t 1.21 $+44/mo  ok
+      top 30%        : 2017-22 319 tr +1.180R t 5.23 $+173/mo | 2023-24 99 tr +0.277R t 0.99 $+38/mo | 2025-26 106 tr +0.315R t 1.17 $+48/mo  ok
+      label +2R      : 2017-22 223 tr +1.160R t 4.85 $+119/mo | 2023-24 74 tr +0.022R t 0.10 $+2/mo | 2025-26 96 tr +0.742R t 1.45 $+102/mo  ok
+      label +4R      : 2017-22 210 tr +1.699R t 5.41 $+164/mo | 2023-24 66 tr +0.189R t 0.70 $+17/mo | 2025-26 76 tr +0.474R t 1.39 $+52/mo  ok
+      7 leaves       : 2017-22 220 tr +1.242R t 5.38 $+125/mo | 2023-24 66 tr +0.266R t 0.84 $+24/mo | 2025-26 79 tr +0.564R t 1.81 $+64/mo  ok
+      31 leaves      : 2017-22 220 tr +1.242R t 5.38 $+125/mo | 2023-24 66 tr +0.266R t 0.84 $+24/mo | 2025-26 79 tr +0.564R t 1.81 $+64/mo  ok
+      >=100 per leaf : 2017-22 220 tr +2.595R t 7.95 $+262/mo | 2023-24 57 tr +0.070R t 0.24 $+5/mo | 2025-26 69 tr +0.951R t 1.60 $+94/mo  ok
+      >=400 per leaf : 2017-22 224 tr +0.525R t 2.71 $+54/mo | 2023-24 62 tr +0.195R t 0.88 $+17/mo | 2025-26 80 tr +0.309R t 0.93 $+35/mo  ok
+      rate 0.1       : 2017-22 222 tr +1.771R t 6.66 $+180/mo | 2023-24 63 tr +0.087R t 0.28 $+8/mo | 2025-26 73 tr +0.509R t 1.33 $+53/mo  ok
+      seed 7         : 2017-22 220 tr +1.242R t 5.38 $+125/mo | 2023-24 66 tr +0.266R t 0.84 $+24/mo | 2025-26 79 tr +0.564R t 1.81 $+64/mo  ok
+      10 of 10 positive in both 2023-24 and 2025-26 -> yes
+   5. walk-forward (trained 2017-24): 2025-26 78 tr +0.648R t 1.75 $+73/mo -> yes
+   compare - plain '4-hour fan agrees' filter: 2017-22 542 tr +0.205R t 1.37 $+51/mo | 2023-24 182 tr +0.155R t 0.92 $+39/mo | 2025-26 163 tr +0.596R t 2.13 $+139/mo
+   compare - every signal:                     2017-22 1053 tr +0.052R t 0.63 $+25/mo | 2023-24 361 tr -0.101R t -0.91 $-50/mo | 2025-26 307 tr +0.239R t 1.34 $+105/mo
+   Verdict A: PASS
+   Extra checks (information only, after the verdict):
+      2023-26: 145 trades (3.1 a month), win 34%, median -1.00R, best 3 trades [20.5, 12.2, 8.6]R = 67% of the total; without them $+15/mo
+      buys: 2017-22 117 tr +1.644R | 2023-26 85 tr +0.614R $+37/mo
+      sells: 2017-22 103 tr +0.785R | 2023-26 60 tr +0.166R $+7/mo
+      $ a year: 2017 +1611 2018 +890 2019 +1596 2020 +2337 2021 +836 2022 +1747 2023 +344 2024 +236 2025 +551 2026 +920
+      2023-26 worst drop $-301, longest losing run 8 trades, median hold 16.1 h
+      overlap with the plain 4-hour-fan filter: 225 of 365 model trades
+      Lot check: 2025-26 median stop $19.44 an ounce -> $33 risk = 0.017 lot; XM minimum 0.01 lot risks $19.44 (max stop $73.41)
+      What the model picks (2017-22 top 20% vs the rest, median): hour 12.00 vs 13.00, atr_ratio 1.13 vs 0.90, wave_atr 5.18 vs 5.62, wave_bars 10.00 vs 11.00, depth 0.37 vs 0.38, pb_bars 6.00 vs 7.00, rib_spread 1.99 vs 1.19, htf4 1.00 vs 0.00, d50 0.78 vs 0.13, ret20 0.49 vs 0.15, today 0.40 vs 0.12, vol_ratio 1.07 vs 0.78
+
+B. 30-minute ribbon pullback, London-NY, stop 0.5 ATR beyond the pullback low, 2R target:
+   rule: 2017-22 191 tr +0.259R t 2.35 $+23/mo | 2023-24 65 tr +0.135R t 0.71 $+12/mo | 2025-26 89 tr +0.270R t 1.67 $+34/mo
+   1. 2017-22: 191 trades, +0.259R, t 2.35, 5 of 6 years up -> yes
+   2. random timing 2017-22: real +0.259R vs random -0.058R -> beat 100% -> yes
+   3. 2023-24 65 tr +0.135R t 0.71 $+12/mo; 2025-26 89 tr +0.270R t 1.67 $+34/mo -> NO
+   4. 1.5 x spread: 2017-22 191 tr +0.258R t 2.34 $+23/mo | 2023-24 65 tr +0.135R t 0.71 $+12/mo | 2025-26 89 tr +0.270R t 1.67 $+34/mo -> yes
+   5. nearby settings:
+      stop 0.375 ATR     : 2017-22 191 tr +0.212R t 2.07 $+19/mo | 2023-24 65 tr +0.043R t 0.26 $+4/mo | 2025-26 89 tr +0.238R t 1.48 $+30/mo  ok
+      stop 0.75 ATR      : 2017-22 189 tr +0.243R t 2.23 $+21/mo | 2023-24 65 tr +0.133R t 0.77 $+12/mo | 2025-26 85 tr +0.187R t 1.19 $+23/mo  ok
+      target 1.5R        : 2017-22 192 tr +0.162R t 1.75 $+14/mo | 2023-24 65 tr +0.031R t 0.19 $+3/mo | 2025-26 89 tr +0.170R t 1.41 $+22/mo
+      target 2.5R        : 2017-22 190 tr +0.328R t 2.46 $+29/mo | 2023-24 65 tr +0.159R t 0.74 $+14/mo | 2025-26 86 tr +0.166R t 0.78 $+20/mo  ok
+      target 3R          : 2017-22 187 tr +0.438R t 2.87 $+38/mo | 2023-24 64 tr +0.280R t 1.12 $+25/mo | 2025-26 86 tr +0.236R t 0.98 $+29/mo  ok
+      wave 2 ATR         : 2017-22 171 tr +0.320R t 3.04 $+25/mo | 2023-24 60 tr -0.017R t -0.09 $-1/mo | 2025-26 78 tr +0.219R t 1.20 $+24/mo
+      wave 4 ATR         : 2017-22 201 tr +0.229R t 2.23 $+21/mo | 2023-24 62 tr +0.047R t 0.24 $+4/mo | 2025-26 95 tr +0.127R t 0.77 $+17/mo  ok
+      pullback 14.6-38.2 : 2017-22 82 tr +0.125R t 0.81 $+5/mo | 2023-24 35 tr +0.194R t 0.86 $+9/mo | 2025-26 50 tr +0.070R t 0.32 $+5/mo
+      pullback 38.2-61.8 : 2017-22 159 tr +0.136R t 1.14 $+10/mo | 2023-24 55 tr -0.146R t -0.97 $-11/mo | 2025-26 69 tr +0.082R t 0.41 $+8/mo
+      turn 1 bar         : 2017-22 325 tr +0.120R t 1.57 $+18/mo | 2023-24 107 tr +0.140R t 0.93 $+21/mo | 2025-26 130 tr +0.243R t 2.20 $+45/mo
+      turn 3 bars        : 2017-22 138 tr +0.164R t 1.27 $+10/mo | 2023-24 42 tr +0.126R t 0.65 $+7/mo | 2025-26 67 tr +0.241R t 1.15 $+23/mo
+      5 of 11 robust -> NO
+   Verdict B: FAIL
+
+Result: A PASS, B FAIL. Run time 11s

@@ -1,0 +1,123 @@
+[
+ {
+  "id": "2bMn9mgaS6E",
+  "verdict": "duplicate",
+  "family": "Stochastic / StochRSI",
+  "style": "Swing",
+  "market_tf": "S&P 500 index (^GSPC) daily, long only",
+  "claim": "Beat buy and hold: 294% vs 262%, 80% win rate, 96 trades, 10 years",
+  "rule": "Ratio of SPXL to SPXS OHLC (mixed open/close), full stochastic (10,4,4). Buy next open when %D turns up (D[i]>D[i-1] and D[i-1]<D[i-2]). Stop 5%, target 3.5%, long only, 99% equity.",
+  "own_test": "Own backtest: 294% vs 262% buy and hold, 80% win, 96 trades; no OOS, few trades",
+  "note": "SPXL/SPXS ratio is a function of S&P path; stochastic turn up is the tested stochastic family"
+ },
+ {
+  "id": "uUBVXKCcdfE",
+  "verdict": "duplicate",
+  "family": "WaveTrend (LazyBear) oversold cross (batch 34)",
+  "style": "Scalping",
+  "market_tf": "EURUSD 5m",
+  "claim": "52% win, 136% return over 200 trades, 1:2.2 RR, costs excluded",
+  "rule": "WaveTrend crosses back from overbought/oversold, then wait for all 3 Trend Meter lines same colour plus dot; stop at recent swing, target 2.2R; enter at break of trigger candle.",
+  "own_test": "Own test 200 trades, 52% win, +136%, no spread or commission",
+  "note": "WaveTrend oscillator plus trend filter on 5m; spread eats scalps"
+ },
+ {
+  "id": "n6V4jjtSXhg",
+  "verdict": "duplicate",
+  "family": "MA pullbacks (8/13/21...) / Hull / Volume (CMF)",
+  "style": "Scalping",
+  "market_tf": "BTCUSD 15m",
+  "claim": "84% win, 168 of 200 trades, 236% return, 1.6R target",
+  "rule": "Hull Suite green and price above it; pullback touches Hull line; Chaikin Money Flow crosses above 0; buy at trigger candle high. Stop recent swing low, target 1.6R. Short mirrored.",
+  "own_test": "Own test 200 trades, 84% win, +236%, no costs",
+  "note": "Hull trend plus pullback and CMF volume confirm; claimed numbers odd given 1.6R target and no costs"
+ },
+ {
+  "id": "0TGmX_ysq50",
+  "verdict": "duplicate",
+  "family": "Indicator signals and crosses (RSI, MACD, Bollinger, golden cross, SuperTrend, SAR, ADX)",
+  "style": "Swing",
+  "market_tf": "500 US stocks daily, long only",
+  "claim": "RSI 78% win but 7.9%/yr; golden cross 12.4%/yr; buy and hold 19.2%/yr",
+  "rule": "10 default-setting indicators, long only at close: RSI buys <30 sells >70; Bollinger, Stochastic dips; golden cross 50/200, price above 200 day, MACD, SuperTrend, SAR, OBV, ADX trend. 0.05% cost.",
+  "own_test": "Own test: only Bollinger beat buy and hold on return per drawdown (1.16 vs 0.99); others lost to hold",
+  "note": "Survey of tested indicator families; no new entry idea"
+ },
+ {
+  "id": "zixcw9KZzp0",
+  "verdict": "duplicate",
+  "family": "S&P 500 short-term dip buying (RSI / Connors RSI / IBS)",
+  "style": "Swing",
+  "market_tf": "SPY daily, 1993-2026, long only",
+  "claim": "Williams %R(7)<-95 best: PF 2.61, 288 trades, 76.4% win, max DD 12.1%",
+  "rule": "Oversold signal at close, buy next open, exit next open after SPY closes above prior day high. Oscillators ranked: Williams %R(7)<-95, QSRSI, Stochastic(7)<25, RSI(4)<30, IBS, CMO(7)<-60.",
+  "own_test": "Own test, pre-cost: PF 2.61 Williams %R; RSI(4)<30 PF 1.99, 465 trades",
+  "note": "Same entry idea as passed dip-buy family; Williams %R and CMO variants add nothing new"
+ },
+ {
+  "id": "NKewzVI2mnU",
+  "verdict": "duplicate",
+  "family": "Indicator signals and crosses (RSI, EMA cross, Donchian)",
+  "style": "Scalping",
+  "market_tf": "BTC and ETH 5m, 180 days, Freqtrade",
+  "claim": "All four lost: RSI -6.65%, EMA cross -28.37%, Donchian -33.21%; hold +14%",
+  "rule": "RSI buy <30 sell >70; fast/slow EMA cross; buy every new 20-period high; template strategy. Fees 0.2% round trip.",
+  "own_test": "Own test: RSI -6.65% (505 trades), EMA cross -28.37%, Donchian20 -33.21%, template -0.7%",
+  "note": "Video itself shows failure; same families already failed here"
+ },
+ {
+  "id": "NuAn5oNq9Ms",
+  "verdict": "duplicate",
+  "family": "Bollinger (band-to-band, re-entry, + RSI) / Volume",
+  "style": "Scalping",
+  "market_tf": "Forex, crypto, stocks 15m",
+  "claim": "92% win rate claimed, no test shown",
+  "rule": "Price touches lower Bollinger band, wait for BB+RSI-filter buy signal and bullish close, price-volume-trend histogram blue; stop swing low, target 1.5R or opposite band. Short mirrored; skip tight bands.",
+  "own_test": "",
+  "note": "Bollinger plus RSI plus volume histogram on 15m; no result shown, win rate claim unverified"
+ },
+ {
+  "id": "HkBklM51SJE",
+  "verdict": "duplicate",
+  "family": "Hull / SuperTrend-style trend flip (HalfTrend)",
+  "style": "Day trading",
+  "market_tf": "Altcoins (AMFV, WLD, DOT, KSM, OP, RSR) 30m",
+  "claim": "Best 56-61% win, 1.1 RR, drawdown 40-45%; no pair reached claimed 99%",
+  "rule": "Long when candle closes above Hull MA and HalfTrend flips red to blue; enter at close. Stop recent swing low or ATR stop; target by RR (about 1.1). Short mirrored.",
+  "own_test": "Own TradingView test: win 56-61%, profit 114-516% on cherry-picked coins, DD 40-45%",
+  "note": "HalfTrend is an ATR trend flip like SuperTrend; plus Hull; cherry-picked altcoins"
+ },
+ {
+  "id": "KKJx6l4iPYs",
+  "verdict": "duplicate",
+  "family": "SuperTrend (single, + EMA, DEMA)",
+  "style": "Day trading",
+  "market_tf": "DOGE, LTC 15m",
+  "claim": "60% win, 130% gain over 100 trades in 2.5 months",
+  "rule": "Long if price above DEMA(200) and SuperTrend(12,3) flips to buy, enter after candle close; stop at SuperTrend line; exit when SuperTrend flips to sell. Short mirrored.",
+  "own_test": "Own test: 100 trades, 60% win, +130%, 8 wins in a row, no costs stated",
+  "note": "SuperTrend plus DEMA filter is the tested SuperTrend + EMA family"
+ },
+ {
+  "id": "WFSPPdBS_sQ",
+  "verdict": "duplicate",
+  "family": "WaveTrend (LazyBear) oversold cross (batch 34)",
+  "style": "Scalping",
+  "market_tf": "ADAUSDT 5m perpetual, 5x leverage",
+  "claim": "681% net in under 3 months, max drawdown 20%",
+  "rule": "Trend-follow WaveTrend: long when WT above overbought line, short when below oversold line; only if price above/below JMA(16). Stop 2%, TP 4% (50%) and 6% (50%), stop to breakeven after first TP.",
+  "own_test": "Own test: 681% net on 5x leverage, 3 months, short side 585%; one bull/bear window, leveraged",
+  "note": "WaveTrend breakout variant with MA filter on 5m; short sample, leverage"
+ },
+ {
+  "id": "3JE7uta2yU4",
+  "verdict": "duplicate",
+  "family": "EMA ribbons/stacks / MACD",
+  "style": "Swing",
+  "market_tf": "US large-cap stocks (cap >$10B, vol >2M) daily",
+  "claim": "none; Sharpe and sortino 'really bad', drawdown 18%",
+  "rule": "Entry when EMA13>EMA21>EMA34 and MACD histogram above 0 with above-average volume; stop below EMA13 (exit if price under EMA13 or MACD turns negative). 1% per stock, max 100 stocks.",
+  "own_test": "Own QuantConnect run 2020-2025: positive but PSR 61%, Sharpe poor, 18% drawdown in ranges",
+  "note": "EMA stack plus MACD histogram trend filter; video says it is a demo only"
+ }
+]

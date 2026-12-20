@@ -1,0 +1,226 @@
+Round 29: can we predict the big moves? (plan: results/ROUND29_PLAN.md). Today's XM costs; $ = R x $33.
+
+0. Every hour, both directions (no prediction): how often does the target come before the stop? Coin toss = 1 in (T+1).
+   FX     S1 (0.10 ATR stop): hit 2017-22 10R 5.7% (coin 9.1%), 20R 2.7% (coin 4.8%), 30R 1.2% (coin 3.2%); rows tradable (stop >= 3 spreads) 50%
+          average R of ALL tradable hours: BUILD 10R -0.26 20R -0.27 30R -0.26 runner -0.26 | CHECK 10R -0.26 20R -0.28 30R -0.28 runner -0.27 | EXAM 10R -0.28 20R -0.36 30R -0.43 runner -0.31
+   FX     S2 (0.25 ATR stop): hit 2017-22 10R 5.2% (coin 9.1%), 20R 0.5% (coin 4.8%), 30R 0.1% (coin 3.2%); rows tradable (stop >= 3 spreads) 98%
+          average R of ALL tradable hours: BUILD 10R -0.19 20R -0.17 30R -0.18 runner -0.17 | CHECK 10R -0.18 20R -0.19 30R -0.20 runner -0.18 | EXAM 10R -0.22 20R -0.23 30R -0.23 runner -0.20
+   GOLD   S1 (0.10 ATR stop): hit 2017-22 10R 8.4% (coin 9.1%), 20R 4.0% (coin 4.8%), 30R 1.9% (coin 3.2%); rows tradable (stop >= 3 spreads) 100%
+          average R of ALL tradable hours: BUILD 10R -0.10 20R -0.09 30R -0.06 runner -0.05 | CHECK 10R -0.07 20R -0.00 30R +0.08 runner -0.07 | EXAM 10R +0.05 20R +0.12 30R +0.17 runner +0.06
+   GOLD   S2 (0.25 ATR stop): hit 2017-22 10R 6.3% (coin 9.1%), 20R 0.8% (coin 4.8%), 30R 0.2% (coin 3.2%); rows tradable (stop >= 3 spreads) 100%
+          average R of ALL tradable hours: BUILD 10R -0.05 20R -0.02 30R -0.04 runner -0.01 | CHECK 10R +0.03 20R +0.13 30R +0.14 runner +0.06 | EXAM 10R +0.13 20R +0.22 30R +0.21 runner +0.09
+   CRYPTO S1 (0.10 ATR stop): hit 2017-22 10R 8.2% (coin 9.1%), 20R 4.1% (coin 4.8%), 30R 2.3% (coin 3.2%); rows tradable (stop >= 3 spreads) 66%
+          average R of ALL tradable hours: BUILD 10R -0.09 20R -0.04 30R +0.03 runner -0.02 | CHECK 10R -0.23 20R -0.23 30R -0.23 runner -0.19 | EXAM 10R -0.20 20R -0.28 30R -0.29 runner -0.25
+   CRYPTO S2 (0.25 ATR stop): hit 2017-22 10R 7.7% (coin 9.1%), 20R 2.1% (coin 4.8%), 30R 0.8% (coin 3.2%); rows tradable (stop >= 3 spreads) 98%
+          average R of ALL tradable hours: BUILD 10R +0.04 20R +0.16 30R +0.18 runner +0.09 | CHECK 10R -0.12 20R -0.10 30R -0.04 runner +0.02 | EXAM 10R -0.12 20R -0.08 30R -0.06 runner -0.05
+
+1. Single predictors (S1 stop, 10R target): hit rate of the top / bottom fifth (cut points from 2017-22); 2017-22 -> 2023-24. Coin toss 9.1%.
+   FX: all hours 5.7% -> 5.7%
+     sp_atr      top fifth (>= +0.0497): 3.5% -> 3.2% | bottom fifth (<= +0.0219): 7.6% -> 7.7%
+     mkt         best 5: 7.2% -> 8.0% | worst 9: 4.1% -> 4.0%
+     hour        best 3: 6.8% -> 6.0% | worst 16: 2.1% -> 1.4%
+     rng24       top fifth (>= +1.21): 5.5% -> 5.9% | bottom fifth (<= +0.593): 6.4% -> 5.9%
+     atr5_50     top fifth (>= +1.15): 6.2% -> 6.4% | bottom fifth (<= +0.819): 6.0% -> 5.9%
+     rng_today   top fifth (>= +0.896): 5.1% -> 5.1% | bottom fifth (<= +0.28): 6.2% -> 6.2%
+     dist55      top fifth (>= -1.34): 6.1% -> 5.5% | bottom fifth (<= -6.08): 5.6% -> 5.9%
+     ret1        top fifth (>= +0.0848): 5.5% -> 5.6% | bottom fifth (<= -0.0848): 6.1% -> 5.9%
+     rng_yday    top fifth (>= +1.26): 5.5% -> 5.9% | bottom fifth (<= +0.694): 6.1% -> 5.8%
+     pos_today   top fifth (>= +0.818): 5.3% -> 5.4% | bottom fifth (<= +0.182): 6.0% -> 5.9%
+     ema50       top fifth (>= +1.78): 6.0% -> 5.5% | bottom fifth (<= -1.78): 5.8% -> 5.7%
+     dow         best 6: 6.0% -> 5.3% | worst 3: 5.6% -> 5.7%
+     rng1        top fifth (>= +0.253): 6.0% -> 5.9% | bottom fifth (<= +0.1): 5.7% -> 5.5%
+     pos24       top fifth (>= +0.82): 5.5% -> 5.3% | bottom fifth (<= +0.18): 5.9% -> 6.0%
+     ret4        top fifth (>= +0.173): 5.5% -> 5.4% | bottom fifth (<= -0.173): 5.9% -> 6.1%
+     ret20d      top fifth (>= +1.96): 5.8% -> 5.4% | bottom fifth (<= -1.96): 5.8% -> 5.4%
+     dist20      top fifth (>= -0.739): 5.7% -> 5.7% | bottom fifth (<= -3.66): 5.8% -> 5.5%
+     rng4        top fifth (>= +0.515): 5.7% -> 5.9% | bottom fifth (<= +0.216): 5.8% -> 6.0%
+     news_to     top fifth (>= +1.44e+03): 5.8% -> 5.6% | bottom fifth (<= +1.44e+03): 5.7% -> 5.7%
+     side        top fifth (>= +1): 5.8% -> 5.9% | bottom fifth (<= -1): 5.7% -> 5.5%
+     news_since  top fifth (>= +1.44e+03): 5.8% -> 5.6% | bottom fifth (<= +1.44e+03): 5.7% -> 5.7%
+     ret5d       top fifth (>= +0.952): 5.6% -> 5.1% | bottom fifth (<= -0.952): 5.5% -> 5.8%
+     ret24       top fifth (>= +0.458): 5.5% -> 5.0% | bottom fifth (<= -0.458): 5.6% -> 6.4%
+     vol_ratio   top fifth (>= +1.27): 5.6% -> 5.8% | bottom fifth (<= +0.694): 5.6% -> 5.9%
+   GOLD: all hours 8.4% -> 8.7%
+     dist20      top fifth (>= -0.813): 10.0% -> 9.0% | bottom fifth (<= -3.82): 8.1% -> 9.5%
+     dist55      top fifth (>= -1.43): 9.6% -> 9.8% | bottom fifth (<= -6.39): 8.1% -> 9.2%
+     dow         best 6: 9.5% -> 7.0% | worst 1: 7.3% -> 7.7%
+     ema50       top fifth (>= +1.82): 9.5% -> 9.1% | bottom fifth (<= -1.82): 8.2% -> 8.0%
+     ret5d       top fifth (>= +0.923): 9.4% -> 9.5% | bottom fifth (<= -0.923): 8.1% -> 7.5%
+     hour        best 0: 9.2% -> 8.3% | worst 15: 7.2% -> 8.2%
+     rng_yday    top fifth (>= +1.28): 8.2% -> 8.2% | bottom fifth (<= +0.678): 9.1% -> 9.2%
+     ret20d      top fifth (>= +2): 9.1% -> 7.0% | bottom fifth (<= -2): 8.2% -> 9.6%
+     rng24       top fifth (>= +1.22): 8.0% -> 8.2% | bottom fifth (<= +0.583): 9.1% -> 7.6%
+     side        top fifth (>= +1): 8.8% -> 10.4% | bottom fifth (<= -1): 8.1% -> 7.0%
+     atr5_50     top fifth (>= +1.16): 8.4% -> 8.3% | bottom fifth (<= +0.805): 8.7% -> 7.8%
+     vol_ratio   top fifth (>= +1.26): 8.0% -> 8.8% | bottom fifth (<= +0.716): 8.7% -> 9.1%
+     pos24       top fifth (>= +0.804): 8.7% -> 9.7% | bottom fifth (<= +0.196): 7.8% -> 7.8%
+     rng_today   top fifth (>= +0.858): 7.7% -> 8.5% | bottom fifth (<= +0.275): 8.6% -> 9.7%
+     ret1        top fifth (>= +0.0823): 8.0% -> 8.7% | bottom fifth (<= -0.0823): 8.6% -> 9.1%
+     ret24       top fifth (>= +0.436): 8.5% -> 9.1% | bottom fifth (<= -0.436): 8.1% -> 8.1%
+     news_to     top fifth (>= +1.44e+03): 8.5% -> 8.9% | bottom fifth (<= +1.44e+03): 8.4% -> 8.7%
+     rng4        top fifth (>= +0.519): 8.2% -> 9.2% | bottom fifth (<= +0.213): 8.4% -> 9.6%
+     news_since  top fifth (>= +1.44e+03): 8.4% -> 8.7% | bottom fifth (<= +1.44e+03): 8.4% -> 8.7%
+     rng1        top fifth (>= +0.256): 8.2% -> 8.8% | bottom fifth (<= +0.103): 8.4% -> 9.0%
+     sp_atr      top fifth (>= +0.0122): 8.4% -> 8.3% | bottom fifth (<= +0.00706): 7.9% -> 9.0%
+     pos_today   top fifth (>= +0.805): 8.3% -> 8.6% | bottom fifth (<= +0.195): 7.7% -> 8.4%
+     ret4        top fifth (>= +0.169): 8.2% -> 8.2% | bottom fifth (<= -0.169): 8.1% -> 8.9%
+   CRYPTO: all hours 8.2% -> 5.6%
+     rng24       top fifth (>= +1.26): 6.6% -> 5.3% | bottom fifth (<= +0.521): 10.9% -> 5.4%
+     rng_yday    top fifth (>= +1.28): 6.6% -> 5.3% | bottom fifth (<= +0.576): 10.2% -> 5.5%
+     rng4        top fifth (>= +0.514): 7.1% -> 5.7% | bottom fifth (<= +0.196): 10.1% -> 4.7%
+     rng1        top fifth (>= +0.246): 7.0% -> 5.6% | bottom fifth (<= +0.0918): 9.7% -> 4.9%
+     sp_atr      top fifth (>= +0.0345): 5.8% -> 3.9% | bottom fifth (<= +0.01): 9.7% -> 9.2%
+     vol_ratio   top fifth (>= +1.33): 7.4% -> 5.2% | bottom fifth (<= +0.657): 9.6% -> 5.0%
+     ema50       top fifth (>= +2.38): 9.6% -> 6.3% | bottom fifth (<= -2.38): 7.4% -> 5.5%
+     dist55      top fifth (>= -1.59): 9.5% -> 5.9% | bottom fifth (<= -7.63): 7.5% -> 6.0%
+     atr5_50     top fifth (>= +1.3): 8.2% -> 5.3% | bottom fifth (<= +0.651): 9.5% -> 5.3%
+     dist20      top fifth (>= -0.89): 9.2% -> 5.8% | bottom fifth (<= -4.2): 7.0% -> 4.8%
+     rng_today   top fifth (>= +0.913): 6.6% -> 5.2% | bottom fifth (<= +0.295): 9.2% -> 5.6%
+     hour        best 2: 9.2% -> 5.4% | worst 16: 6.7% -> 5.9%
+     ret20d      top fifth (>= +2.57): 9.2% -> 5.6% | bottom fifth (<= -2.57): 6.7% -> 5.5%
+     dow         best 6: 9.1% -> 5.5% | worst 5: 5.4% -> 4.4%
+     mkt         best 1: 9.1% -> 7.3% | worst 2: 7.3% -> 3.8%
+     pos24       top fifth (>= +0.783): 9.0% -> 5.5% | bottom fifth (<= +0.217): 6.9% -> 5.7%
+     ret5d       top fifth (>= +1.06): 9.0% -> 5.9% | bottom fifth (<= -1.06): 6.4% -> 4.8%
+     pos_today   top fifth (>= +0.779): 8.6% -> 5.9% | bottom fifth (<= +0.221): 7.5% -> 5.2%
+     side        top fifth (>= +1): 7.9% -> 5.9% | bottom fifth (<= -1): 8.5% -> 5.2%
+     news_to     top fifth (>= +1.44e+03): 8.1% -> 5.6% | bottom fifth (<= +1.44e+03): 8.2% -> 5.6%
+     news_since  top fifth (>= +1.44e+03): 8.1% -> 5.4% | bottom fifth (<= +1.44e+03): 8.2% -> 5.6%
+     ret24       top fifth (>= +0.471): 7.9% -> 5.3% | bottom fifth (<= -0.471): 6.4% -> 5.7%
+     ret4        top fifth (>= +0.155): 7.9% -> 5.8% | bottom fifth (<= -0.155): 7.3% -> 5.4%
+     ret1        top fifth (>= +0.0745): 7.5% -> 5.8% | bottom fifth (<= -0.0745): 7.5% -> 5.8%
+
+2. How well the model ranks the hours (AUC 0.5 = no better than chance): hit rate of its best tenth of hours vs all hours
+   FX     S1 10R  BUILD (in-sample): AUC 0.619, all hours 5.7%, best tenth 10.7% (x1.87), model avg 5.7%
+   FX     S1 10R  CHECK (unseen   ): AUC 0.581, all hours 5.7%, best tenth 8.0% (x1.39), model avg 5.7%
+   FX     S1 10R  EXAM  (unseen   ): AUC 0.593, all hours 5.4%, best tenth 8.1% (x1.50), model avg 5.5%
+   FX     S1 20R  BUILD (in-sample): AUC 0.652, all hours 2.7%, best tenth 6.2% (x2.32), model avg 2.7%
+   FX     S1 20R  CHECK (unseen   ): AUC 0.572, all hours 2.6%, best tenth 3.5% (x1.34), model avg 2.7%
+   FX     S1 20R  EXAM  (unseen   ): AUC 0.582, all hours 2.4%, best tenth 3.4% (x1.43), model avg 2.6%
+   FX     S1 30R  BUILD (in-sample): AUC 0.733, all hours 1.2%, best tenth 4.0% (x3.41), model avg 1.2%
+   FX     S1 30R  CHECK (unseen   ): AUC 0.597, all hours 1.0%, best tenth 1.6% (x1.59), model avg 1.2%
+   FX     S1 30R  EXAM  (unseen   ): AUC 0.579, all hours 0.9%, best tenth 1.2% (x1.31), model avg 1.2%
+   FX     S2 10R  BUILD (in-sample): AUC 0.681, all hours 5.2%, best tenth 13.2% (x2.55), model avg 5.2%
+   FX     S2 10R  CHECK (unseen   ): AUC 0.559, all hours 4.9%, best tenth 6.1% (x1.24), model avg 5.2%
+   FX     S2 10R  EXAM  (unseen   ): AUC 0.573, all hours 4.7%, best tenth 6.1% (x1.30), model avg 5.3%
+   FX     S2 20R  BUILD (in-sample): AUC 0.889, all hours 0.5%, best tenth 3.5% (x6.74), model avg 0.5%
+   FX     S2 20R  CHECK (unseen   ): AUC 0.671, all hours 0.4%, best tenth 0.5% (x1.27), model avg 0.5%
+   FX     S2 20R  EXAM  (unseen   ): AUC 0.646, all hours 0.4%, best tenth 0.7% (x1.63), model avg 0.5%
+   FX     S2 30R  BUILD (in-sample): AUC 0.994, all hours 0.1%, best tenth 1.0% (x9.78), model avg 0.1%
+   FX     S2 30R  CHECK (unseen   ): AUC 0.645, all hours 0.0%, best tenth 0.0% (x0.53), model avg 0.1%
+   FX     S2 30R  EXAM  (unseen   ): AUC 0.593, all hours 0.1%, best tenth 0.1% (x0.40), model avg 0.1%
+   GOLD   S1 10R  BUILD (in-sample): AUC 0.697, all hours 8.4%, best tenth 22.9% (x2.71), model avg 8.4%
+   GOLD   S1 10R  CHECK (unseen   ): AUC 0.491, all hours 8.7%, best tenth 8.4% (x0.97), model avg 8.4%
+   GOLD   S1 10R  EXAM  (unseen   ): AUC 0.526, all hours 9.8%, best tenth 14.1% (x1.44), model avg 8.5%
+   GOLD   S1 20R  BUILD (in-sample): AUC 0.780, all hours 4.0%, best tenth 15.7% (x3.87), model avg 4.0%
+   GOLD   S1 20R  CHECK (unseen   ): AUC 0.521, all hours 4.4%, best tenth 4.3% (x0.98), model avg 4.1%
+   GOLD   S1 20R  EXAM  (unseen   ): AUC 0.552, all hours 4.8%, best tenth 6.7% (x1.39), model avg 3.7%
+   GOLD   S1 30R  BUILD (in-sample): AUC 0.879, all hours 1.9%, best tenth 11.5% (x5.93), model avg 1.9%
+   GOLD   S1 30R  CHECK (unseen   ): AUC 0.581, all hours 2.0%, best tenth 3.0% (x1.47), model avg 1.9%
+   GOLD   S1 30R  EXAM  (unseen   ): AUC 0.590, all hours 2.5%, best tenth 5.6% (x2.21), model avg 1.5%
+   GOLD   S2 10R  BUILD (in-sample): AUC 0.841, all hours 6.3%, best tenth 29.4% (x4.69), model avg 6.2%
+   GOLD   S2 10R  CHECK (unseen   ): AUC 0.530, all hours 6.7%, best tenth 6.7% (x1.00), model avg 6.3%
+   GOLD   S2 10R  EXAM  (unseen   ): AUC 0.614, all hours 7.5%, best tenth 16.4% (x2.19), model avg 4.8%
+   GOLD   S2 20R  BUILD (in-sample): AUC 0.982, all hours 0.8%, best tenth 7.9% (x9.62), model avg 0.8%
+   GOLD   S2 20R  CHECK (unseen   ): AUC 0.511, all hours 1.5%, best tenth 2.4% (x1.57), model avg 0.7%
+   GOLD   S2 20R  EXAM  (unseen   ): AUC 0.518, all hours 1.8%, best tenth 2.8% (x1.56), model avg 0.8%
+   GOLD   S2 30R  BUILD (in-sample): AUC 1.000, all hours 0.2%, best tenth 1.6% (x10.00), model avg 0.2%
+   GOLD   S2 30R  CHECK (unseen   ): AUC 0.683, all hours 0.4%, best tenth 1.4% (x3.17), model avg 0.0%
+   GOLD   S2 30R  EXAM  (unseen   ): AUC 0.549, all hours 0.3%, best tenth 0.4% (x1.27), model avg 0.1%
+   CRYPTO S1 10R  BUILD (in-sample): AUC 0.675, all hours 8.2%, best tenth 20.7% (x2.53), model avg 8.2%
+   CRYPTO S1 10R  CHECK (unseen   ): AUC 0.586, all hours 5.6%, best tenth 7.5% (x1.35), model avg 6.2%
+   CRYPTO S1 10R  EXAM  (unseen   ): AUC 0.565, all hours 6.4%, best tenth 8.1% (x1.26), model avg 6.2%
+   CRYPTO S1 20R  BUILD (in-sample): AUC 0.745, all hours 4.1%, best tenth 14.5% (x3.53), model avg 4.1%
+   CRYPTO S1 20R  CHECK (unseen   ): AUC 0.553, all hours 2.9%, best tenth 3.5% (x1.22), model avg 3.4%
+   CRYPTO S1 20R  EXAM  (unseen   ): AUC 0.571, all hours 3.1%, best tenth 4.3% (x1.37), model avg 3.3%
+   CRYPTO S1 30R  BUILD (in-sample): AUC 0.791, all hours 2.3%, best tenth 10.5% (x4.47), model avg 2.4%
+   CRYPTO S1 30R  CHECK (unseen   ): AUC 0.569, all hours 1.6%, best tenth 2.2% (x1.34), model avg 2.0%
+   CRYPTO S1 30R  EXAM  (unseen   ): AUC 0.590, all hours 1.7%, best tenth 2.6% (x1.48), model avg 1.9%
+   CRYPTO S2 10R  BUILD (in-sample): AUC 0.772, all hours 7.7%, best tenth 27.9% (x3.64), model avg 7.7%
+   CRYPTO S2 10R  CHECK (unseen   ): AUC 0.537, all hours 7.3%, best tenth 8.9% (x1.22), model avg 7.4%
+   CRYPTO S2 10R  EXAM  (unseen   ): AUC 0.570, all hours 6.8%, best tenth 9.0% (x1.32), model avg 7.4%
+   CRYPTO S2 20R  BUILD (in-sample): AUC 0.917, all hours 2.1%, best tenth 15.1% (x7.24), model avg 2.1%
+   CRYPTO S2 20R  CHECK (unseen   ): AUC 0.668, all hours 2.1%, best tenth 5.2% (x2.51), model avg 2.9%
+   CRYPTO S2 20R  EXAM  (unseen   ): AUC 0.635, all hours 2.0%, best tenth 4.4% (x2.20), model avg 2.4%
+   CRYPTO S2 30R  BUILD (in-sample): AUC 0.983, all hours 0.8%, best tenth 7.1% (x9.40), model avg 0.8%
+   CRYPTO S2 30R  CHECK (unseen   ): AUC 0.689, all hours 0.9%, best tenth 2.5% (x2.71), model avg 1.4%
+   CRYPTO S2 30R  EXAM  (unseen   ): AUC 0.756, all hours 0.6%, best tenth 2.4% (x3.87), model avg 1.4%
+
+3. Trading only the hours the model likes (expected R >= +0.20): 24 candidates
+   group  stop exit   | 2017-22 in-sample: trades avg | 2023-24 UNSEEN: trades win%  avg R  $/mo    t  mkts+ random avg(beat) x1.5 | 2025-26 UNSEEN: trades avg R  $/mo  random(beat) x1.5 | gate
+   FX     S1  10R    |    428  +1.27 |    93   8.6%  -0.073    -9 -0.31  1/7 -0.102(56%)  -0.549 |    29  -0.247   -10 -0.310(61%)  -0.251 | fail
+   FX     S1  20R    |    517  +1.28 |   170   5.3%  +0.011    +3  0.04  2/7 -0.072(66%)  -0.365 |   117  -0.215   -36 -0.615(92%)  -0.397 | fail
+   FX     S1  30R    |    384  +2.41 |   165   4.2%  +0.040    +9  0.13  2/7 -0.068(66%)  -0.467 |   154  +0.077   +17 -0.667(98%)  -0.329 | fail
+   FX     S1  runner |    410  +1.39 |   106  17.9%  +0.220   +32  0.62  1/7 -0.129(88%)  -0.374 |    33  -0.394   -19 -0.245(39%)  -0.409 | fail
+   FX     S2  10R    |    347  +1.09 |   151   9.9%  -0.064   -13 -0.47  2/7 +0.130(20%)  -0.139 |    91  +0.308   +40 -0.313(99%)  +0.063 | fail
+   FX     S2  20R    |    171  +2.80 |    59  11.9%  +0.668   +54  0.97  3/7 -0.148(95%)  +0.649 |    87  +0.160   +20 -0.384(96%)  -0.088 | fail
+   FX     S2  30R    |    139  +2.92 |    38  23.7%  +1.117   +58  1.61  4/7 +0.427(86%)  +0.996 |   100  -0.446   -64 -0.252(26%)  -0.459 | fail
+   FX     S2  runner |    330  +1.32 |   156  17.9%  +0.024    +5  0.17  2/7 +0.043(50%)  -0.042 |   100  +0.362   +52 -0.284(99%)  +0.064 | fail
+   GOLD   S1  10R    |   1180  +1.10 |   470   8.1%  -0.130   -84 -0.89  0/1 -0.040(26%)  -0.223 |   468  +0.444  +298 +0.053(99%)  +0.375 | fail
+   GOLD   S1  20R    |   1238  +1.20 |   440   5.9%  +0.129   +78  0.46  1/1 -0.054(83%)  -0.010 |   415  +0.663  +395 +0.057(100%)  +0.563 | fail
+   GOLD   S1  30R    |    764  +1.39 |   349   4.0%  -0.044   -21 -0.20  0/1 +0.151(26%)  -0.045 |   275  +0.391  +154 +0.317(62%)  +0.279 | fail
+   GOLD   S1  runner |   1154  +1.20 |   511  14.9%  -0.060   -42 -0.34  0/1 -0.037(44%)  -0.100 |   484  +0.368  +256 -0.004(100%)  +0.325 | fail
+   GOLD   S2  10R    |    512  +1.08 |   199  12.6%  +0.225   +62  0.81  1/1 -0.184(98%)  +0.224 |   139  +0.389   +78 +0.052(92%)  +0.389 | fail
+   GOLD   S2  20R    |    118  +2.54 |    48  12.5%  +0.552   +36  0.71  1/1 +0.733(38%)  +0.553 |    55  +1.005   +79 +0.368(86%)  +1.005 | fail
+   GOLD   S2  30R    |     16  +6.62 |    10  10.0%  +0.134    +2  0.10  1/1 +0.718(39%)  +0.153 |     8  +1.292   +15 +0.401(75%)  +1.289 | fail
+   GOLD   S2  runner |    504  +0.97 |   198  16.2%  +0.155   +42  0.56  1/1 -0.130(92%)  +0.141 |   130  +0.449   +84 -0.049(98%)  +0.439 | fail
+   CRYPTO S1  10R    |   1779  +0.84 |   273   7.3%  -0.220   -83 -1.37  0/2 -0.099(21%)  -0.377 |    74  +0.153   +16 +0.006(63%)  +0.157 | fail
+   CRYPTO S1  20R    |   1537  +1.22 |   425   4.0%  -0.261  -153 -1.41  0/2 +0.020(9%)  -0.306 |   186  -0.242   -65 -0.114(33%)  -0.243 | fail
+   CRYPTO S1  30R    |   1175  +1.50 |   365   2.7%  -0.283  -142 -1.02  0/2 +0.032(10%)  -0.275 |   219  +0.108   +34 -0.264(90%)  +0.002 | fail
+   CRYPTO S1  runner |   1709  +0.91 |   281  13.9%  -0.042   -16 -0.27  0/2 -0.058(56%)  -0.269 |    76  +0.075    +8 -0.141(76%)  +0.065 | fail
+   CRYPTO S2  10R    |   1029  +1.07 |   486   9.9%  -0.030   -20 -0.16  1/2 -0.076(63%)  -0.062 |   346  +0.122   +61 -0.137(96%)  -0.004 | fail
+   CRYPTO S2  20R    |    489  +1.63 |   397   7.1%  -0.049   -27 -0.20  1/2 +0.066(27%)  -0.216 |   283  +0.346  +140 -0.092(97%)  +0.189 | fail
+   CRYPTO S2  30R    |    269  +2.51 |   301   9.0%  +0.253  +105  0.81  2/2 +0.335(42%)  +0.239 |   225  +0.410  +132 -0.061(95%)  +0.272 | fail
+   CRYPTO S2  runner |    955  +1.17 |   492  16.5%  +0.120   +81  0.55  1/2 +0.227(26%)  +0.038 |   317  +0.177   +81 -0.079(93%)  +0.015 | fail
+
+4. Pain and detail (2023-24 and 2025-26, unseen years)
+   FX     S2 30R    CHECK: 38 trades, win 23.7%, avg win +8.0R, avg +1.117R, $+58/month, longest losing streak 8, worst drop $-266, old-spread 2017-22 avg +2.917
+   FX     S2 30R    EXAM: 100 trades, win 7.0%, avg win +7.3R, avg -0.446R, $-64/month, longest losing streak 38, worst drop $-1,645, old-spread 2017-22 avg +2.917
+   FX     S2 20R    CHECK: 59 trades, win 11.9%, avg win +13.4R, avg +0.668R, $+54/month, longest losing streak 15, worst drop $-538, old-spread 2017-22 avg +2.799
+   FX     S2 20R    EXAM: 87 trades, win 9.2%, avg win +11.9R, avg +0.160R, $+20/month, longest losing streak 22, worst drop $-955, old-spread 2017-22 avg +2.799
+   GOLD   S2 20R    CHECK: 48 trades, win 12.5%, avg win +12.0R, avg +0.552R, $+36/month, longest losing streak 18, worst drop $-628, old-spread 2017-22 avg +2.365
+   GOLD   S2 20R    EXAM: 55 trades, win 20.0%, avg win +9.2R, avg +1.005R, $+79/month, longest losing streak 13, worst drop $-683, old-spread 2017-22 avg +2.365
+   CRYPTO S2 30R    CHECK: 301 trades, win 9.0%, avg win +13.3R, avg +0.253R, $+105/month, longest losing streak 35, worst drop $-1,481, old-spread 2017-22 avg +0.194
+   CRYPTO S2 30R    EXAM: 225 trades, win 9.3%, avg win +14.5R, avg +0.410R, $+132/month, longest losing streak 33, worst drop $-2,150, old-spread 2017-22 avg +0.194
+   GOLD   S2 10R    CHECK: 199 trades, win 12.6%, avg win +8.8R, avg +0.225R, $+62/month, longest losing streak 30, worst drop $-1,516, old-spread 2017-22 avg +1.002
+   GOLD   S2 10R    EXAM: 139 trades, win 14.4%, avg win +8.8R, avg +0.389R, $+78/month, longest losing streak 25, worst drop $-1,144, old-spread 2017-22 avg +1.002
+   FX     S1 runner CHECK: 106 trades, win 17.9%, avg win +5.8R, avg +0.220R, $+32/month, longest losing streak 22, worst drop $-1,178, old-spread 2017-22 avg +1.395
+   FX     S1 runner EXAM: 33 trades, win 12.1%, avg win +4.1R, avg -0.394R, $-19/month, longest losing streak 12, worst drop $-519, old-spread 2017-22 avg +1.395
+   GOLD   S2 runner CHECK: 198 trades, win 16.2%, avg win +6.2R, avg +0.155R, $+42/month, longest losing streak 25, worst drop $-1,487, old-spread 2017-22 avg +0.864
+   GOLD   S2 runner EXAM: 130 trades, win 19.2%, avg win +6.6R, avg +0.449R, $+84/month, longest losing streak 19, worst drop $-793, old-spread 2017-22 avg +0.864
+   GOLD   S2 30R    CHECK: 10 trades, win 10.0%, avg win +10.8R, avg +0.134R, $+2/month, longest losing streak 9, worst drop $-313, old-spread 2017-22 avg +6.608
+   GOLD   S2 30R    EXAM: 8 trades, win 12.5%, avg win +17.6R, avg +1.292R, $+15/month, longest losing streak 4, worst drop $-139, old-spread 2017-22 avg +6.608
+   GOLD   S1 20R    CHECK: 440 trades, win 5.9%, avg win +18.5R, avg +0.129R, $+78/month, longest losing streak 55, worst drop $-2,835, old-spread 2017-22 avg +0.942
+   GOLD   S1 20R    EXAM: 415 trades, win 8.9%, avg win +17.8R, avg +0.663R, $+395/month, longest losing streak 46, worst drop $-2,134, old-spread 2017-22 avg +0.942
+   CRYPTO S2 runner CHECK: 492 trades, win 16.5%, avg win +5.9R, avg +0.120R, $+81/month, longest losing streak 22, worst drop $-1,694, old-spread 2017-22 avg -0.088
+   CRYPTO S2 runner EXAM: 317 trades, win 15.1%, avg win +6.9R, avg +0.177R, $+81/month, longest losing streak 31, worst drop $-1,935, old-spread 2017-22 avg -0.088
+   FX     S1 30R    CHECK: 165 trades, win 4.2%, avg win +23.5R, avg +0.040R, $+9/month, longest losing streak 62, worst drop $-2,187, old-spread 2017-22 avg +2.408
+   FX     S1 30R    EXAM: 154 trades, win 3.9%, avg win +27.6R, avg +0.077R, $+17/month, longest losing streak 71, worst drop $-2,431, old-spread 2017-22 avg +2.408
+   FX     S2 runner CHECK: 156 trades, win 17.9%, avg win +4.7R, avg +0.024R, $+5/month, longest losing streak 17, worst drop $-730, old-spread 2017-22 avg +1.323
+   FX     S2 runner EXAM: 100 trades, win 17.0%, avg win +7.1R, avg +0.362R, $+52/month, longest losing streak 19, worst drop $-890, old-spread 2017-22 avg +1.323
+   FX     S1 20R    CHECK: 170 trades, win 5.3%, avg win +18.2R, avg +0.011R, $+3/month, longest losing streak 63, worst drop $-2,097, old-spread 2017-22 avg +1.282
+   FX     S1 20R    EXAM: 117 trades, win 4.3%, avg win +18.0R, avg -0.215R, $-36/month, longest losing streak 59, worst drop $-2,027, old-spread 2017-22 avg +1.282
+   CRYPTO S2 10R    CHECK: 486 trades, win 9.9%, avg win +9.1R, avg -0.030R, $-20/month, longest losing streak 40, worst drop $-1,960, old-spread 2017-22 avg -0.116
+   CRYPTO S2 10R    EXAM: 346 trades, win 11.6%, avg win +8.9R, avg +0.122R, $+61/month, longest losing streak 32, worst drop $-1,717, old-spread 2017-22 avg -0.116
+   CRYPTO S1 runner CHECK: 281 trades, win 13.9%, avg win +6.0R, avg -0.042R, $-16/month, longest losing streak 18, worst drop $-1,623, old-spread 2017-22 avg -0.941
+   CRYPTO S1 runner EXAM: 76 trades, win 18.4%, avg win +4.9R, avg +0.075R, $+8/month, longest losing streak 11, worst drop $-462, old-spread 2017-22 avg -0.941
+   GOLD   S1 30R    CHECK: 349 trades, win 4.0%, avg win +23.9R, avg -0.044R, $-21/month, longest losing streak 54, worst drop $-2,316, old-spread 2017-22 avg +1.090
+   GOLD   S1 30R    EXAM: 275 trades, win 6.2%, avg win +22.0R, avg +0.391R, $+154/month, longest losing streak 95, worst drop $-3,163, old-spread 2017-22 avg +1.090
+   CRYPTO S2 20R    CHECK: 397 trades, win 7.1%, avg win +12.9R, avg -0.049R, $-27/month, longest losing streak 41, worst drop $-3,515, old-spread 2017-22 avg -0.263
+   CRYPTO S2 20R    EXAM: 283 trades, win 9.5%, avg win +13.4R, avg +0.346R, $+140/month, longest losing streak 62, worst drop $-2,216, old-spread 2017-22 avg -0.263
+   GOLD   S1 runner CHECK: 511 trades, win 14.9%, avg win +5.4R, avg -0.060R, $-42/month, longest losing streak 47, worst drop $-3,760, old-spread 2017-22 avg +0.944
+   GOLD   S1 runner EXAM: 484 trades, win 17.8%, avg win +6.7R, avg +0.368R, $+256/month, longest losing streak 20, worst drop $-1,335, old-spread 2017-22 avg +0.944
+   FX     S2 10R    CHECK: 151 trades, win 9.9%, avg win +8.5R, avg -0.064R, $-13/month, longest losing streak 20, worst drop $-858, old-spread 2017-22 avg +1.094
+   FX     S2 10R    EXAM: 91 trades, win 13.2%, avg win +9.1R, avg +0.308R, $+40/month, longest losing streak 27, worst drop $-992, old-spread 2017-22 avg +1.094
+   FX     S1 10R    CHECK: 93 trades, win 8.6%, avg win +10.0R, avg -0.073R, $-9/month, longest losing streak 27, worst drop $-997, old-spread 2017-22 avg +1.273
+   FX     S1 10R    EXAM: 29 trades, win 6.9%, avg win +10.0R, avg -0.247R, $-10/month, longest losing streak 15, worst drop $-501, old-spread 2017-22 avg +1.273
+   GOLD   S1 10R    CHECK: 470 trades, win 8.1%, avg win +10.0R, avg -0.130R, $-84/month, longest losing streak 46, worst drop $-3,278, old-spread 2017-22 avg +0.914
+   GOLD   S1 10R    EXAM: 468 trades, win 13.2%, avg win +9.9R, avg +0.444R, $+298/month, longest losing streak 39, worst drop $-1,584, old-spread 2017-22 avg +0.914
+   CRYPTO S1 10R    CHECK: 273 trades, win 7.3%, avg win +9.9R, avg -0.220R, $-83/month, longest losing streak 26, worst drop $-2,403, old-spread 2017-22 avg -0.937
+   CRYPTO S1 10R    EXAM: 74 trades, win 10.8%, avg win +9.9R, avg +0.153R, $+16/month, longest losing streak 20, worst drop $-685, old-spread 2017-22 avg -0.937
+   CRYPTO S1 20R    CHECK: 425 trades, win 4.0%, avg win +18.2R, avg -0.261R, $-153/month, longest losing streak 85, worst drop $-5,534, old-spread 2017-22 avg -0.762
+   CRYPTO S1 20R    EXAM: 186 trades, win 4.3%, avg win +17.4R, avg -0.242R, $-65/month, longest losing streak 49, worst drop $-2,845, old-spread 2017-22 avg -0.762
+   CRYPTO S1 30R    CHECK: 365 trades, win 2.7%, avg win +26.3R, avg -0.283R, $-142/month, longest losing streak 99, worst drop $-5,483, old-spread 2017-22 avg -0.901
+   CRYPTO S1 30R    EXAM: 219 trades, win 5.0%, avg win +22.1R, avg +0.108R, $+34/month, longest losing streak 54, worst drop $-2,181, old-spread 2017-22 avg -0.901
+
+Summary: 0 pass 2023-24, 0 pass both unseen periods (of 24).

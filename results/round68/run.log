@@ -1,0 +1,47 @@
+EURUSD [today] 11s: k 2.0: 3297, k 2.5: 1676
+GBPUSD [today] 11s: k 2.0: 2925, k 2.5: 1497
+USDJPY [today] 12s: k 2.0: 4154, k 2.5: 2435
+USDCHF [today] 10s: k 2.0: 2511, k 2.5: 1094
+USDCAD [today] 11s: k 2.0: 2911, k 2.5: 1350
+AUDUSD [today] 12s: k 2.0: 4477, k 2.5: 2552
+NZDUSD [today] 10s: k 2.0: 4163, k 2.5: 2125
+USDJPY [today_x1.5] 8s: k 2.0: 4322, k 2.5: 2498
+EURUSD [today_x1.5] 8s: k 2.0: 3482, k 2.5: 1736
+GBPUSD [today_x1.5] 8s: k 2.0: 3045, k 2.5: 1531
+USDCHF [today_x1.5] 8s: k 2.0: 2744, k 2.5: 1175
+AUDUSD [today_x1.5] 8s: k 2.0: 4827, k 2.5: 2675
+USDCAD [today_x1.5] 8s: k 2.0: 3121, k 2.5: 1413
+NZDUSD [today_x1.5] 7s: k 2.0: 4628, k 2.5: 2291
+EURUSD [net] 8s: k 2.0: 3297, k 2.5: 1676
+USDJPY [net] 8s: k 2.0: 4158, k 2.5: 2436
+GBPUSD [net] 8s: k 2.0: 2926, k 2.5: 1497
+USDCHF [net] 8s: k 2.0: 2511, k 2.5: 1094
+AUDUSD [net] 8s: k 2.0: 4482, k 2.5: 2553
+USDCAD [net] 8s: k 2.0: 2911, k 2.5: 1350
+NZDUSD [net] 7s: k 2.0: 4163, k 2.5: 2125
+Round 68: night scalper on the FX majors (plan: results/ROUND68_PLAN.md). Today's XM costs; 1R = the 2-ATR stop; $ = R x $33.
+
+   Bollinger k=2.0: fail; pairs up 0/7; random copies -0.238R (beat 100%); x1.5 -0.317 / -0.366; old spreads 2017-22 -0.192
+        BUILD: 13686 trades, win 44%, avg -0.191R, $-1200/month, t -14.17, years up 0/6, worst drop $-86,521
+        CHECK: 5098 trades, win 42%, avg -0.236R, $-1652/month, t -10.90, years up 0/2, worst drop $-40,152
+        EXAM: 4143 trades, win 40%, avg -0.254R, $-1511/month, t -11.62, years up 0/2, worst drop $-34,759
+          EURUSD: BUILD 1827 tr -0.148R $-124/mo | CHECK 665 tr -0.222R $-203/mo | EXAM 587 tr -0.218R $-183/mo
+          GBPUSD: BUILD 1646 tr -0.098R $-74/mo | CHECK 612 tr -0.138R $-116/mo | EXAM 483 tr -0.204R $-141/mo
+          USDJPY: BUILD 2309 tr -0.149R $-158/mo | CHECK 846 tr -0.113R $-131/mo | EXAM 738 tr -0.141R $-149/mo
+          USDCHF: BUILD 1457 tr -0.307R $-205/mo | CHECK 476 tr -0.325R $-213/mo | EXAM 389 tr -0.352R $-196/mo
+          USDCAD: BUILD 1642 tr -0.172R $-129/mo | CHECK 628 tr -0.276R $-238/mo | EXAM 469 tr -0.322R $-216/mo
+          AUDUSD: BUILD 2497 tr -0.203R $-232/mo | CHECK 974 tr -0.235R $-315/mo | EXAM 746 tr -0.220R $-236/mo
+          NZDUSD: BUILD 2308 tr -0.262R $-278/mo | CHECK 897 tr -0.355R $-437/mo | EXAM 731 tr -0.370R $-389/mo
+   Bollinger k=2.5: fail; pairs up 0/7; random copies -0.230R (beat 100%); x1.5 -0.308 / -0.339; old spreads 2017-22 -0.188
+        BUILD: 7173 trades, win 42%, avg -0.187R, $-615/month, t -10.18, years up 0/6, worst drop $-44,553
+        CHECK: 2709 trades, win 40%, avg -0.216R, $-805/month, t -8.70, years up 0/2, worst drop $-19,783
+        EXAM: 2009 trades, win 40%, avg -0.230R, $-664/month, t -7.27, years up 0/2, worst drop $-15,410
+          EURUSD: BUILD 945 tr -0.132R $-57/mo | CHECK 324 tr -0.214R $-95/mo | EXAM 288 tr -0.178R $-73/mo
+          GBPUSD: BUILD 846 tr -0.107R $-41/mo | CHECK 309 tr -0.135R $-58/mo | EXAM 222 tr -0.227R $-72/mo
+          USDJPY: BUILD 1367 tr -0.156R $-98/mo | CHECK 499 tr -0.107R $-73/mo | EXAM 397 tr -0.096R $-55/mo
+          USDCHF: BUILD 646 tr -0.308R $-91/mo | CHECK 193 tr -0.317R $-84/mo | EXAM 153 tr -0.379R $-83/mo
+          USDCAD: BUILD 789 tr -0.183R $-66/mo | CHECK 307 tr -0.220R $-93/mo | EXAM 180 tr -0.270R $-70/mo
+          AUDUSD: BUILD 1410 tr -0.198R $-128/mo | CHECK 598 tr -0.219R $-180/mo | EXAM 407 tr -0.195R $-114/mo
+          NZDUSD: BUILD 1170 tr -0.250R $-134/mo | CHECK 479 tr -0.337R $-222/mo | EXAM 362 tr -0.377R $-196/mo
+
+Summary: 0 of 2 pass.
