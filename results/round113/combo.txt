@@ -1,0 +1,13 @@
+crypto  2017-01..2022-12 avg $+79 middle $+22 up 60% usual $-26..$+99 best $+1254 worst $-104 drop $-278 dry 4 trades/mo 3.1
+crypto  2023-01..2024-12 avg $+78 middle $+16 up 54% usual $-67..$+171 best $+793 worst $-126 drop $-328 dry 3 trades/mo 4.2
+crypto  2025-01..2026-10 avg $+21 middle $-29 up 32% usual $-84..$+20 best $+711 worst $-141 drop $-541 dry 9 trades/mo 3.9
+crypto  2023-01..2026-10 avg $+51 middle $-23 up 43% usual $-72..$+122 best $+793 worst $-141 drop $-541 dry 9 trades/mo 4.1
+gold    2017-01..2022-12 avg $+12 middle $+0 up 39% usual $-15..$+36 best $+320 worst $-103 drop $-278 dry 8 trades/mo 1.4
+gold    2023-01..2024-12 avg $+23 middle $+0 up 46% usual $+0..$+42 best $+218 worst $-84 drop $-104 dry 3 trades/mo 1.6
+gold    2025-01..2026-10 avg $+29 middle $+3 up 50% usual $+0..$+72 best $+180 worst $-67 drop $-114 dry 6 trades/mo 2.0
+gold    2023-01..2026-10 avg $+26 middle $+0 up 48% usual $+0..$+55 best $+218 worst $-84 drop $-114 dry 6 trades/mo 1.8
+both    2017-01..2022-12 avg $+91 middle $+49 up 64% usual $-28..$+113 best $+1218 worst $-139 drop $-393 dry 4 trades/mo 4.5
+both    2023-01..2024-12 avg $+102 middle $+20 up 62% usual $-58..$+225 best $+709 worst $-152 drop $-347 dry 3 trades/mo 5.9
+both    2025-01..2026-10 avg $+50 middle $-27 up 41% usual $-78..$+89 best $+802 worst $-142 drop $-547 dry 6 trades/mo 6.0
+both    2023-01..2026-10 avg $+77 middle $+8 up 52% usual $-78..$+172 best $+802 worst $-152 drop $-547 dry 6 trades/mo 5.9
+monthly correlation gold/crypto -0.03

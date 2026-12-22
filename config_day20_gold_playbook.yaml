@@ -1,0 +1,73 @@
+# ============================================================
+# $20-A-DAY set, bot 2 of 10: Gold playbook. DEMO ONLY.
+# Same rules as config_gold_playbook.yaml, but risks 3.5% of the WHOLE account balance per trade.
+# Do NOT run together with config_gold_playbook.yaml or any other version of this bot: that doubles the bet.
+# Plan + results: results/ROUND114_PLAN.md. Start all ten with run_20_a_day.bat.
+# ============================================================
+
+mt5:
+  login: 0            # 0 = use the account already logged into the terminal
+  password: ""
+  server: ""
+  terminal_path: ""
+
+symbol: "GOLD"
+magic: 620142            # unique - never share a magic between configs
+
+capital:
+  allocated: 1650.0
+  hard_max: 1650.0
+  compound: account     # size off the WHOLE account balance
+
+risk:
+  base_risk_pct: 3.5      # about $58 on $1,650 (round 114)
+  max_risk_pct: 3.5
+  step_up_pct: 0.0
+  step_up_after_wins: 3
+  drop_to_base_on_loss: true
+  daily_loss_limit: 165.0      # 10% of $1,650, this bot only
+  close_positions_on_limit: true
+  max_open_positions: 1
+  max_spread_points: 90
+  min_equity_stop: 100.0
+
+strategy:
+  name: "gold_playbook"
+  params:
+    push_atr: 3.0
+    pb_min: 0.236
+    pb_max: 0.5
+    turn: 2
+    stop_atr: 0.25
+    min_stop_atr: 0.5
+    htf_min: 240          # 4-hour trend
+    side: "both"
+    server_tz: "Europe/Athens"   # XM server clock (used to find New York hours)
+  timeframe: "M30"
+  atr_period: 14
+  atr_sl_mult: 3.0        # unused: the stop comes from the pullback low
+  atr_tp_mult: 100.0      # unused: no fixed target (the strategy sets it very far away)
+  cooldown_bars: 0
+  max_hold_bars: 240      # 5 days of 30-minute bars
+
+session:
+  trade_start: "00:00"    # the rules themselves skip 16:00-18:59 New York
+  trade_end: "23:59"
+  friday_close: "23:59"
+  poll_seconds: 10
+
+tracking:
+  db_path: "data/trades_day20_gold_playbook.db"
+  csv_path: "data/trades_day20_gold_playbook.csv"
+
+backtest:
+  data_csv: "data/gold_m30.csv"
+  bars: 20000
+  spread_points: 55
+  use_bar_spread: true
+  spread_ref_price: 4070.0
+  commission_per_lot: 0.0
+  swap_long_points: -78.59
+  swap_short_points: 16.81
+  swap_triple_weekday: 2
+  swap_ref_price: 4070.0

@@ -1,0 +1,59 @@
+Round 117 - GFT 2 Step GOAT $100K (Dec 2026 rules: best-vs-worst on, 3% payout fee, price $239 assumed). Plan: results/ROUND117_PLAN.md
+  S2 income system (7): 4728 trades 2011-09..2026-11, average +0.154R after GFT commission
+  S4 ten bots: 5787 trades 2011-09..2026-11, average +0.187R after GFT commission
+=== S2 income system (7)
+  S2 income system (7)       exam 0.25% funded 0.080% 2017-22: pass 100% fail   0% (median  9.7 mo) | paid $   210 a month after split + fee, alive 100%, guard hits 0.0, best-vs-worst blocks 0.0 | $ per attempt +2,285
+  S2 income system (7)       exam 0.25% funded 0.100% 2017-22: pass 100% fail   0% (median  9.7 mo) | paid $   362 a month after split + fee, alive 100%, guard hits 0.0, best-vs-worst blocks 0.0 | $ per attempt +4,103
+  S2 income system (7)       exam 0.25% funded 0.125% 2017-22: pass 100% fail   0% (median  9.7 mo) | paid $   452 a month after split + fee, alive 100%, guard hits 0.0, best-vs-worst blocks 0.0 | $ per attempt +5,185
+  S2 income system (7)       exam 0.25% funded 0.080% 2023-26: pass  81% fail   0% (median  9.6 mo) | paid $    66 a month after split + fee, alive 100%, guard hits 0.0, best-vs-worst blocks 0.0 | $ per attempt +263
+  S2 income system (7)       exam 0.25% funded 0.100% 2023-26: pass  81% fail   0% (median  9.6 mo) | paid $   237 a month after split + fee, alive 100%, guard hits 0.0, best-vs-worst blocks 0.0 | $ per attempt +1,813
+  S2 income system (7)       exam 0.25% funded 0.125% 2023-26: pass  81% fail   0% (median  9.6 mo) | paid $   330 a month after split + fee, alive 100%, guard hits 0.0, best-vs-worst blocks 0.0 | $ per attempt +2,742
+  S2 income system (7)       exam 0.50% funded 0.080% 2017-22: pass  97% fail   3% (median  4.7 mo) | paid $   221 a month after split + fee, alive 100%, guard hits 0.0, best-vs-worst blocks 0.0 | $ per attempt +2,349
+  S2 income system (7)       exam 0.50% funded 0.100% 2017-22: pass  97% fail   3% (median  4.7 mo) | paid $   365 a month after split + fee, alive 100%, guard hits 0.0, best-vs-worst blocks 0.0 | $ per attempt +4,021
+  S2 income system (7)       exam 0.50% funded 0.125% 2017-22: pass  97% fail   3% (median  4.7 mo) | paid $   465 a month after split + fee, alive 100%, guard hits 0.0, best-vs-worst blocks 0.0 | $ per attempt +5,198
+  S2 income system (7)       exam 0.50% funded 0.080% 2023-26: pass  99% fail   0% (median  5.4 mo) | paid $    85 a month after split + fee, alive 100%, guard hits 0.0, best-vs-worst blocks 0.0 | $ per attempt +660
+  S2 income system (7)       exam 0.50% funded 0.100% 2023-26: pass  99% fail   0% (median  5.4 mo) | paid $   296 a month after split + fee, alive 100%, guard hits 0.0, best-vs-worst blocks 0.0 | $ per attempt +2,886
+  S2 income system (7)       exam 0.50% funded 0.125% 2023-26: pass  99% fail   0% (median  5.4 mo) | paid $   379 a month after split + fee, alive 100%, guard hits 0.0, best-vs-worst blocks 0.0 | $ per attempt +3,950
+=== S2 income system (7) - STRESS: every loser 0.15R worse
+  S2 income system (7)       exam 0.25% funded 0.080% 2017-22: pass  80% fail   0% (median 14.2 mo) | paid $    98 a month after split + fee, alive 100%, guard hits 0.0, best-vs-worst blocks 0.0 | $ per attempt +701
+  S2 income system (7)       exam 0.25% funded 0.100% 2017-22: pass  80% fail   0% (median 14.2 mo) | paid $   156 a month after split + fee, alive 100%, guard hits 0.0, best-vs-worst blocks 0.0 | $ per attempt +1,262
+  S2 income system (7)       exam 0.25% funded 0.125% 2017-22: pass  80% fail   0% (median 14.2 mo) | paid $   271 a month after split + fee, alive 100%, guard hits 0.0, best-vs-worst blocks 0.0 | $ per attempt +2,374
+  S2 income system (7)       exam 0.25% funded 0.080% 2023-26: pass  45% fail   0% (median 15.1 mo) | paid $    68 a month after split + fee, alive 100%, guard hits 0.0, best-vs-worst blocks 0.0 | $ per attempt +125
+  S2 income system (7)       exam 0.25% funded 0.100% 2023-26: pass  45% fail   0% (median 15.1 mo) | paid $    84 a month after split + fee, alive 100%, guard hits 0.0, best-vs-worst blocks 0.0 | $ per attempt +216
+  S2 income system (7)       exam 0.25% funded 0.125% 2023-26: pass  45% fail   0% (median 15.1 mo) | paid $   148 a month after split + fee, alive 100%, guard hits 0.0, best-vs-worst blocks 0.0 | $ per attempt +558
+  S2 income system (7)       exam 0.50% funded 0.080% 2017-22: pass  84% fail  15% (median  7.8 mo) | paid $   150 a month after split + fee, alive 100%, guard hits 0.0, best-vs-worst blocks 0.0 | $ per attempt +1,278
+  S2 income system (7)       exam 0.50% funded 0.100% 2017-22: pass  84% fail  15% (median  7.8 mo) | paid $   188 a month after split + fee, alive 100%, guard hits 0.0, best-vs-worst blocks 0.0 | $ per attempt +1,656
+  S2 income system (7)       exam 0.50% funded 0.125% 2017-22: pass  84% fail  15% (median  7.8 mo) | paid $   305 a month after split + fee, alive 100%, guard hits 0.0, best-vs-worst blocks 0.0 | $ per attempt +2,836
+  S2 income system (7)       exam 0.50% funded 0.080% 2023-26: pass  64% fail  25% (median  7.7 mo) | paid $    18 a month after split + fee, alive 100%, guard hits 0.0, best-vs-worst blocks 0.0 | $ per attempt -103
+  S2 income system (7)       exam 0.50% funded 0.100% 2023-26: pass  64% fail  25% (median  7.7 mo) | paid $   104 a month after split + fee, alive 100%, guard hits 0.0, best-vs-worst blocks 0.0 | $ per attempt +562
+  S2 income system (7)       exam 0.50% funded 0.125% 2023-26: pass  64% fail  25% (median  7.7 mo) | paid $   194 a month after split + fee, alive 100%, guard hits 0.0, best-vs-worst blocks 0.0 | $ per attempt +1,249
+=== S4 ten bots
+  S4 ten bots                exam 0.25% funded 0.080% 2017-22: pass 100% fail   0% (median  8.1 mo) | paid $   480 a month after split + fee, alive 100%, guard hits 0.0, best-vs-worst blocks 0.0 | $ per attempt +5,513
+  S4 ten bots                exam 0.25% funded 0.100% 2017-22: pass 100% fail   0% (median  8.1 mo) | paid $   633 a month after split + fee, alive 100%, guard hits 0.0, best-vs-worst blocks 0.0 | $ per attempt +7,351
+  S4 ten bots                exam 0.25% funded 0.125% 2017-22: pass 100% fail   0% (median  8.1 mo) | paid $   778 a month after split + fee, alive 100%, guard hits 0.0, best-vs-worst blocks 0.0 | $ per attempt +9,089
+  S4 ten bots                exam 0.25% funded 0.080% 2023-26: pass 100% fail   0% (median  6.8 mo) | paid $   333 a month after split + fee, alive 100%, guard hits 0.0, best-vs-worst blocks 0.0 | $ per attempt +3,163
+  S4 ten bots                exam 0.25% funded 0.100% 2023-26: pass 100% fail   0% (median  6.8 mo) | paid $   446 a month after split + fee, alive 100%, guard hits 0.0, best-vs-worst blocks 0.0 | $ per attempt +4,466
+  S4 ten bots                exam 0.25% funded 0.125% 2023-26: pass 100% fail   0% (median  6.8 mo) | paid $   551 a month after split + fee, alive 100%, guard hits 0.0, best-vs-worst blocks 0.0 | $ per attempt +5,858
+  S4 ten bots                exam 0.50% funded 0.080% 2017-22: pass  94% fail   6% (median  4.0 mo) | paid $   438 a month after split + fee, alive 100%, guard hits 0.0, best-vs-worst blocks 0.0 | $ per attempt +4,708
+  S4 ten bots                exam 0.50% funded 0.100% 2017-22: pass  94% fail   6% (median  4.0 mo) | paid $   524 a month after split + fee, alive 100%, guard hits 0.0, best-vs-worst blocks 0.0 | $ per attempt +5,687
+  S4 ten bots                exam 0.50% funded 0.125% 2017-22: pass  94% fail   6% (median  4.0 mo) | paid $   677 a month after split + fee, alive 100%, guard hits 0.0, best-vs-worst blocks 0.0 | $ per attempt +7,411
+  S4 ten bots                exam 0.50% funded 0.080% 2023-26: pass  88% fail  12% (median  3.6 mo) | paid $   416 a month after split + fee, alive 100%, guard hits 0.0, best-vs-worst blocks 0.0 | $ per attempt +3,657
+  S4 ten bots                exam 0.50% funded 0.100% 2023-26: pass  88% fail  12% (median  3.6 mo) | paid $   534 a month after split + fee, alive 100%, guard hits 0.0, best-vs-worst blocks 0.0 | $ per attempt +4,924
+  S4 ten bots                exam 0.50% funded 0.125% 2023-26: pass  88% fail  12% (median  3.6 mo) | paid $   733 a month after split + fee, alive 100%, guard hits 0.0, best-vs-worst blocks 0.0 | $ per attempt +6,805
+=== S4 ten bots - STRESS: every loser 0.15R worse
+  S4 ten bots                exam 0.25% funded 0.080% 2017-22: pass  73% fail  26% (median 10.4 mo) | paid $   174 a month after split + fee, alive 100%, guard hits 0.0, best-vs-worst blocks 0.0 | $ per attempt +1,286
+  S4 ten bots                exam 0.25% funded 0.100% 2017-22: pass  73% fail  26% (median 10.4 mo) | paid $   283 a month after split + fee, alive 100%, guard hits 0.0, best-vs-worst blocks 0.0 | $ per attempt +2,247
+  S4 ten bots                exam 0.25% funded 0.125% 2017-22: pass  73% fail  26% (median 10.4 mo) | paid $   353 a month after split + fee, alive 100%, guard hits 0.0, best-vs-worst blocks 0.0 | $ per attempt +2,864
+  S4 ten bots                exam 0.25% funded 0.080% 2023-26: pass  93% fail   1% (median 11.1 mo) | paid $   192 a month after split + fee, alive 100%, guard hits 0.0, best-vs-worst blocks 0.0 | $ per attempt +1,554
+  S4 ten bots                exam 0.25% funded 0.100% 2023-26: pass  93% fail   1% (median 11.1 mo) | paid $   267 a month after split + fee, alive 100%, guard hits 0.0, best-vs-worst blocks 0.0 | $ per attempt +2,145
+  S4 ten bots                exam 0.25% funded 0.125% 2023-26: pass  93% fail   1% (median 11.1 mo) | paid $   259 a month after split + fee, alive 100%, guard hits 0.0, best-vs-worst blocks 0.0 | $ per attempt +2,373
+  S4 ten bots                exam 0.50% funded 0.080% 2017-22: pass  52% fail  48% (median  3.9 mo) | paid $   222 a month after split + fee, alive 100%, guard hits 0.0, best-vs-worst blocks 0.0 | $ per attempt +1,133
+  S4 ten bots                exam 0.50% funded 0.100% 2017-22: pass  52% fail  48% (median  3.9 mo) | paid $   281 a month after split + fee, alive 100%, guard hits 0.0, best-vs-worst blocks 0.0 | $ per attempt +1,499
+  S4 ten bots                exam 0.50% funded 0.125% 2017-22: pass  52% fail  48% (median  3.9 mo) | paid $   361 a month after split + fee, alive 100%, guard hits 0.0, best-vs-worst blocks 0.0 | $ per attempt +1,995
+  S4 ten bots                exam 0.50% funded 0.080% 2023-26: pass  48% fail  52% (median  3.3 mo) | paid $   155 a month after split + fee, alive 100%, guard hits 0.0, best-vs-worst blocks 0.0 | $ per attempt +610
+  S4 ten bots                exam 0.50% funded 0.100% 2023-26: pass  48% fail  52% (median  3.3 mo) | paid $   341 a month after split + fee, alive 100%, guard hits 0.0, best-vs-worst blocks 0.0 | $ per attempt +1,416
+  S4 ten bots                exam 0.50% funded 0.125% 2023-26: pass  48% fail  52% (median  3.3 mo) | paid $   326 a month after split + fee, alive 100%, guard hits 0.0, best-vs-worst blocks 0.0 | $ per attempt +1,463
+
+real	0m7.944s
+user	0m0.031s
+sys	0m0.016s

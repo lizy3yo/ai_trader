@@ -1,0 +1,72 @@
+# ============================================================
+# $20-A-DAY set, bot 9 of 10: US500 dip-buyer. DEMO ONLY.
+# Same rules as config_us500_rsi2.yaml, but risks 3.5% of the WHOLE account balance per trade.
+# Do NOT run together with config_us500_rsi2.yaml or any other version of this bot: that doubles the bet.
+# Plan + results: results/ROUND114_PLAN.md. Start all ten with run_20_a_day.bat.
+# ============================================================
+
+mt5:
+  login: 0
+  password: ""
+  server: ""
+  terminal_path: ""
+
+symbol: "US500Cash"     # XM's S&P 500 cash index CFD (1 lot = 1 x index, min 0.1 lot)
+magic: 620149            # unique - never share a magic between configs
+
+capital:
+  allocated: 1650.0
+  hard_max: 1650.0
+  compound: account     # size off the WHOLE account balance
+
+risk:
+  base_risk_pct: 3.5      # about $58 on $1,650 (round 114)
+  max_risk_pct: 3.5
+  step_up_pct: 0.0        # step-up disabled
+  step_up_after_wins: 3
+  drop_to_base_on_loss: true
+  daily_loss_limit: 165.0      # 10% of $1,650, this bot only
+  close_positions_on_limit: true
+  max_open_positions: 1
+  max_spread_points: 200   # normal ~80-104 pts (0.8-1.0 index points); blocks blowouts
+  min_equity_stop: 100.0
+
+strategy:
+  name: "lm_meanrev"
+  params:
+    mode: "rsi2"
+    rsi_th: 15.0          # buy when RSI(2) < 15
+    exit_ma: 3            # exit when close > 3-day average ...
+    exit_rsi: 70.0        # ... or RSI(2) > 70
+    max_hold: 10          # ... or after 10 days
+    side: "long"          # shorts failed everywhere
+    trend: 0              # no 200-day filter (this version passed the exam)
+  timeframe: "D1"
+  ema_trend: 200          # unused when trend: 0
+  atr_period: 14
+  atr_sl_mult: 3.0        # disaster stop
+  atr_tp_mult: 20.0       # effectively no target: the rule exits
+  cooldown_bars: 0
+
+session:
+  trade_start: "00:00"
+  trade_end: "23:59"
+  friday_close: "23:59"
+  weekends: false
+  poll_seconds: 10
+
+tracking:
+  db_path: "data/trades_day20_us500_dip.db"
+  csv_path: "data/trades_day20_us500_dip.csv"
+
+backtest:
+  data_csv: "data/us500cash_d1.csv"
+  bars: 6000
+  spread_points: 104       # 1.04 index points (1.3x the recorded live spread)
+  use_bar_spread: true
+  spread_ref_price: 7380.72
+  commission_per_lot: 0.0
+  swap_long_points: -132   # -$1.32 per lot per night held long
+  swap_short_points: 19
+  swap_triple_weekday: 4   # Friday rollover charged x3
+  swap_ref_price: 7380.72

@@ -1,0 +1,72 @@
+# ============================================================
+# $20-A-DAY set, bot 10 of 10: Japan 225 pullback. DEMO ONLY.
+# Same rules as config_jp225_pullback.yaml, but risks 3.5% of the WHOLE account balance per trade.
+# Do NOT run together with config_jp225_pullback.yaml or any other version of this bot: that doubles the bet.
+# Plan + results: results/ROUND114_PLAN.md. Start all ten with run_20_a_day.bat.
+# ============================================================
+
+mt5:
+  login: 0
+  password: ""
+  server: ""
+  terminal_path: ""
+
+symbol: "JP225Cash"     # XM's Nikkei 225 cash index CFD (min 0.1 lot)
+magic: 620150            # unique - never share a magic between configs
+
+capital:
+  allocated: 1650.0
+  hard_max: 1650.0
+  compound: account     # size off the WHOLE account balance
+
+risk:
+  base_risk_pct: 3.5      # about $58 on $1,650 (round 114)
+  max_risk_pct: 3.5
+  step_up_pct: 0.0        # step-up disabled
+  step_up_after_wins: 3
+  drop_to_base_on_loss: true
+  daily_loss_limit: 165.0      # 10% of $1,650, this bot only
+  close_positions_on_limit: true
+  max_open_positions: 1
+  max_spread_points: 30    # normal ~9-12 pts (index points); blocks blowouts
+  min_equity_stop: 100.0
+
+strategy:
+  name: "lt_pullback"
+  params:
+    trig: "rsi"           # dip trigger: RSI(n) below thr
+    n: 3
+    thr: 10
+    side: "long"
+    exit: "rec"           # recovery exit: close back above SMA(exit_n)
+    exit_n: 5
+  timeframe: "D1"
+  ema_trend: 200          # uptrend filter: only buy above EMA(200)
+  atr_period: 14
+  atr_sl_mult: 3.0        # disaster stop
+  atr_tp_mult: 20.0       # effectively no target: the rule exits
+  cooldown_bars: 0
+  max_hold_bars: 20       # time exit
+
+session:
+  trade_start: "00:00"
+  trade_end: "23:59"
+  friday_close: "23:59"
+  weekends: false
+  poll_seconds: 10
+
+tracking:
+  db_path: "data/trades_day20_jp225.db"
+  csv_path: "data/trades_day20_jp225.csv"
+
+backtest:
+  data_csv: "data/jp225cash_d1.csv"
+  bars: 6000
+  spread_points: 12        # 12 index points (1.3x the recorded live spread)
+  use_bar_spread: true
+  spread_ref_price: 58102.0
+  commission_per_lot: 0.0
+  swap_long_points: -5.21  # -5.21 (JPY) per lot per night held long
+  swap_short_points: -2.05
+  swap_triple_weekday: 4   # Friday rollover charged x3
+  swap_ref_price: 58102.0

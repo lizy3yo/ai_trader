@@ -1,0 +1,69 @@
+gold playbook columns: k, j, x, R, d, risk, px, T, TX, per
+
+=== A crypto + gold trend (3 bots)
+  $ a trading day at $33 a trade: 2017-22 $+4.44 / 2023-24 $+4.68 / 2025-26 $+2.29 / 2023-26 $+3.54
+  $20 a day at the 2023-26 pace needs $187 a trade (11.3% of $1,650): 2023-26 months avg $+427, middle $+43, up 51%, best $+4,537, worst $-860, worst drop $3,092; days in profit 9%
+     $ 1,650: 11.3% a trade | year odds 2023-26 / 2025-26 pools: end down 9% / 16%, lose half 33% / 45%, lose 80% 19% / 30%
+     $ 3,000:  6.2% a trade | year odds 2023-26 / 2025-26 pools: end down 9% / 16%, lose half 16% / 26%, lose 80% 5% / 11%
+     $ 5,000:  3.7% a trade | year odds 2023-26 / 2025-26 pools: end down 9% / 16%, lose half 4% / 10%, lose 80% 1% / 2%
+     $ 8,000:  2.3% a trade | year odds 2023-26 / 2025-26 pools: end down 9% / 16%, lose half 1% / 2%, lose 80% 0% / 0%  SENSIBLE
+     $10,000:  1.9% a trade | year odds 2023-26 / 2025-26 pools: end down 9% / 16%, lose half 0% / 0%, lose 80% 0% / 0%  SENSIBLE
+     $15,000:  1.2% a trade | year odds 2023-26 / 2025-26 pools: end down 9% / 16%, lose half 0% / 0%, lose 80% 0% / 0%  SENSIBLE
+  $20 a day at the 2025-26 pace needs $288 a trade (17.4% of $1,650): 2023-26 months avg $+658, middle $+67, up 51%, best $+6,994, worst $-1,325, worst drop $4,766; days in profit 9%
+     $ 1,650: 17.4% a trade | year odds 2023-26 / 2025-26 pools: end down 9% / 16%, lose half 46% / 59%, lose 80% 32% / 44%
+     $ 3,000:  9.6% a trade | year odds 2023-26 / 2025-26 pools: end down 9% / 16%, lose half 28% / 40%, lose 80% 15% / 25%
+     $ 5,000:  5.8% a trade | year odds 2023-26 / 2025-26 pools: end down 9% / 16%, lose half 14% / 24%, lose 80% 4% / 9%
+     $ 8,000:  3.6% a trade | year odds 2023-26 / 2025-26 pools: end down 9% / 16%, lose half 4% / 9%, lose 80% 0% / 1%
+     $10,000:  2.9% a trade | year odds 2023-26 / 2025-26 pools: end down 9% / 16%, lose half 2% / 4%, lose 80% 0% / 0%  SENSIBLE
+     $15,000:  1.9% a trade | year odds 2023-26 / 2025-26 pools: end down 9% / 16%, lose half 0% / 0%, lose 80% 0% / 0%  SENSIBLE
+
+=== B risk-taker set (5 bots)
+  $ a trading day at $33 a trade: 2017-22 $+6.15 / 2023-24 $+7.27 / 2025-26 $+3.22 / 2023-26 $+5.33
+  $20 a day at the 2023-26 pace needs $124 a trade (7.5% of $1,650): 2023-26 months avg $+427, middle $+0, up 49%, best $+5,103, worst $-846, worst drop $3,239; days in profit 9%
+     $ 1,650:  7.5% a trade | year odds 2023-26 / 2025-26 pools: end down 10% / 17%, lose half 32% / 45%, lose 80% 18% / 30%
+     $ 3,000:  4.1% a trade | year odds 2023-26 / 2025-26 pools: end down 10% / 17%, lose half 14% / 26%, lose 80% 4% / 10%
+     $ 5,000:  2.5% a trade | year odds 2023-26 / 2025-26 pools: end down 10% / 17%, lose half 4% / 9%, lose 80% 0% / 1%
+     $ 8,000:  1.5% a trade | year odds 2023-26 / 2025-26 pools: end down 10% / 17%, lose half 0% / 1%, lose 80% 0% / 0%  SENSIBLE
+     $10,000:  1.2% a trade | year odds 2023-26 / 2025-26 pools: end down 10% / 17%, lose half 0% / 0%, lose 80% 0% / 0%  SENSIBLE
+     $15,000:  0.8% a trade | year odds 2023-26 / 2025-26 pools: end down 10% / 17%, lose half 0% / 0%, lose 80% 0% / 0%  SENSIBLE
+  $20 a day at the 2025-26 pace needs $205 a trade (12.4% of $1,650): 2023-26 months avg $+706, middle $+0, up 49%, best $+8,445, worst $-1,399, worst drop $5,360; days in profit 9%
+     $ 1,650: 12.4% a trade | year odds 2023-26 / 2025-26 pools: end down 10% / 17%, lose half 48% / 61%, lose 80% 33% / 46%
+     $ 3,000:  6.8% a trade | year odds 2023-26 / 2025-26 pools: end down 10% / 17%, lose half 29% / 41%, lose 80% 15% / 27%
+     $ 5,000:  4.1% a trade | year odds 2023-26 / 2025-26 pools: end down 10% / 17%, lose half 14% / 25%, lose 80% 4% / 10%
+     $ 8,000:  2.6% a trade | year odds 2023-26 / 2025-26 pools: end down 10% / 17%, lose half 4% / 10%, lose 80% 0% / 2%
+     $10,000:  2.0% a trade | year odds 2023-26 / 2025-26 pools: end down 10% / 17%, lose half 2% / 5%, lose 80% 0% / 0%  SENSIBLE
+     $15,000:  1.4% a trade | year odds 2023-26 / 2025-26 pools: end down 10% / 17%, lose half 0% / 0%, lose 80% 0% / 0%  SENSIBLE
+
+=== C income system (7 bots)
+  $ a trading day at $33 a trade: 2017-22 $+8.62 / 2023-24 $+11.19 / 2025-26 $+5.37 / 2023-26 $+8.40
+  $20 a day at the 2023-26 pace needs $79 a trade (4.8% of $1,650): 2023-26 months avg $+427, middle $+378, up 68%, best $+2,840, worst $-1,399, worst drop $1,821; days in profit 39%
+     $ 1,650:  4.8% a trade | year odds 2023-26 / 2025-26 pools: end down 2% / 6%, lose half 19% / 33%, lose 80% 8% / 17%
+     $ 3,000:  2.6% a trade | year odds 2023-26 / 2025-26 pools: end down 2% / 6%, lose half 5% / 14%, lose 80% 0% / 3%
+     $ 5,000:  1.6% a trade | year odds 2023-26 / 2025-26 pools: end down 2% / 6%, lose half 0% / 3%, lose 80% 0% / 0%  SENSIBLE
+     $ 8,000:  1.0% a trade | year odds 2023-26 / 2025-26 pools: end down 2% / 6%, lose half 0% / 0%, lose 80% 0% / 0%  SENSIBLE
+     $10,000:  0.8% a trade | year odds 2023-26 / 2025-26 pools: end down 2% / 6%, lose half 0% / 0%, lose 80% 0% / 0%  SENSIBLE
+     $15,000:  0.5% a trade | year odds 2023-26 / 2025-26 pools: end down 2% / 6%, lose half 0% / 0%, lose 80% 0% / 0%  SENSIBLE
+  $20 a day at the 2025-26 pace needs $123 a trade (7.5% of $1,650): 2023-26 months avg $+668, middle $+592, up 68%, best $+4,442, worst $-2,189, worst drop $2,848; days in profit 39%
+     $ 1,650:  7.5% a trade | year odds 2023-26 / 2025-26 pools: end down 2% / 6%, lose half 35% / 47%, lose 80% 19% / 32%
+     $ 3,000:  4.1% a trade | year odds 2023-26 / 2025-26 pools: end down 2% / 6%, lose half 16% / 29%, lose 80% 5% / 13%
+     $ 5,000:  2.5% a trade | year odds 2023-26 / 2025-26 pools: end down 2% / 6%, lose half 4% / 12%, lose 80% 0% / 2%
+     $ 8,000:  1.5% a trade | year odds 2023-26 / 2025-26 pools: end down 2% / 6%, lose half 0% / 2%, lose 80% 0% / 0%  SENSIBLE
+     $10,000:  1.2% a trade | year odds 2023-26 / 2025-26 pools: end down 2% / 6%, lose half 0% / 1%, lose 80% 0% / 0%  SENSIBLE
+     $15,000:  0.8% a trade | year odds 2023-26 / 2025-26 pools: end down 2% / 6%, lose half 0% / 0%, lose 80% 0% / 0%  SENSIBLE
+
+=== D all of them (10 bots)
+  $ a trading day at $33 a trade: 2017-22 $+12.52 / 2023-24 $+16.04 / 2025-26 $+10.82 / 2023-26 $+13.54
+  $20 a day at the 2023-26 pace needs $49 a trade (3.0% of $1,650): 2023-26 months avg $+427, middle $+379, up 64%, best $+2,551, worst $-830, worst drop $1,441; days in profit 40%
+     $ 1,650:  3.0% a trade | year odds 2023-26 / 2025-26 pools: end down 1% / 2%, lose half 13% / 17%, lose 80% 4% / 7%
+     $ 3,000:  1.6% a trade | year odds 2023-26 / 2025-26 pools: end down 1% / 2%, lose half 2% / 4%, lose 80% 0% / 1%  SENSIBLE
+     $ 5,000:  1.0% a trade | year odds 2023-26 / 2025-26 pools: end down 1% / 2%, lose half 0% / 1%, lose 80% 0% / 0%  SENSIBLE
+     $ 8,000:  0.6% a trade | year odds 2023-26 / 2025-26 pools: end down 1% / 2%, lose half 0% / 0%, lose 80% 0% / 0%  SENSIBLE
+     $10,000:  0.5% a trade | year odds 2023-26 / 2025-26 pools: end down 1% / 2%, lose half 0% / 0%, lose 80% 0% / 0%  SENSIBLE
+     $15,000:  0.3% a trade | year odds 2023-26 / 2025-26 pools: end down 1% / 2%, lose half 0% / 0%, lose 80% 0% / 0%  SENSIBLE
+  $20 a day at the 2025-26 pace needs $61 a trade (3.7% of $1,650): 2023-26 months avg $+534, middle $+474, up 64%, best $+3,192, worst $-1,039, worst drop $1,802; days in profit 40%
+     $ 1,650:  3.7% a trade | year odds 2023-26 / 2025-26 pools: end down 1% / 2%, lose half 22% / 25%, lose 80% 7% / 11%
+     $ 3,000:  2.0% a trade | year odds 2023-26 / 2025-26 pools: end down 1% / 2%, lose half 5% / 9%, lose 80% 1% / 2%
+     $ 5,000:  1.2% a trade | year odds 2023-26 / 2025-26 pools: end down 1% / 2%, lose half 1% / 2%, lose 80% 0% / 0%  SENSIBLE
+     $ 8,000:  0.8% a trade | year odds 2023-26 / 2025-26 pools: end down 1% / 2%, lose half 0% / 0%, lose 80% 0% / 0%  SENSIBLE
+     $10,000:  0.6% a trade | year odds 2023-26 / 2025-26 pools: end down 1% / 2%, lose half 0% / 0%, lose 80% 0% / 0%  SENSIBLE
+     $15,000:  0.4% a trade | year odds 2023-26 / 2025-26 pools: end down 1% / 2%, lose half 0% / 0%, lose 80% 0% / 0%  SENSIBLE
