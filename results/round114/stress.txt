@@ -1,0 +1,25 @@
+each trade 0.00R ($0.0) worse:
+  2017-22: $+20.12 a trading day, month avg $+437 middle $+248 up 64% best $+4,057 worst $-830 | week avg $+101 | days up 37% down 51% worst day $-236 | worst drop $1,908
+  2023-24: $+27.44 a trading day, month avg $+597 middle $+600 up 71% best $+3,141 worst $-754 | week avg $+136 | days up 40% down 50% worst day $-336 | worst drop $1,331
+  2025-26: $+18.44 a trading day, month avg $+386 middle $+449 up 57% best $+2,425 worst $-983 | week avg $+91 | days up 40% down 47% worst day $-278 | worst drop $1,695
+  2023-26: $+23.13 a trading day, month avg $+494 middle $+469 up 64% best $+3,141 worst $-983 | week avg $+115 | days up 40% down 49% worst day $-336 | worst drop $1,695
+  $1,650: lose half in a year 20% / 23% / 22%, lose 80% 6% / 6% / 9% (years from 2017-26 / 2023-26 / 2025-26)
+  $3,000: lose half in a year 4% / 5% / 7%, lose 80% 1% / 1% / 1% (years from 2017-26 / 2023-26 / 2025-26)
+  $5,000: lose half in a year 0% / 0% / 1%, lose 80% 0% / 0% / 0% (years from 2017-26 / 2023-26 / 2025-26)
+each trade 0.05R ($2.9) worse:
+  2017-22: $+14.19 a trading day, month avg $+308 middle $+129 up 58% best $+3,927 worst $-983 | week avg $+71 | days up 35% down 53% worst day $-251 | worst drop $2,362
+  2023-24: $+21.03 a trading day, month avg $+457 middle $+464 up 71% best $+2,991 worst $-881 | week avg $+105 | days up 37% down 53% worst day $-359 | worst drop $1,972
+  2025-26: $+11.90 a trading day, month avg $+249 middle $+302 up 57% best $+2,289 worst $-1,122 | week avg $+59 | days up 37% down 51% worst day $-301 | worst drop $1,951
+  2023-26: $+16.65 a trading day, month avg $+355 middle $+307 up 64% best $+2,991 worst $-1,122 | week avg $+83 | days up 37% down 52% worst day $-359 | worst drop $1,972
+  $1,650: lose half in a year 33% / 36% / 36%, lose 80% 16% / 17% / 20% (years from 2017-26 / 2023-26 / 2025-26)
+  $3,000: lose half in a year 12% / 13% / 16%, lose 80% 3% / 3% / 5% (years from 2017-26 / 2023-26 / 2025-26)
+  $5,000: lose half in a year 3% / 3% / 4%, lose 80% 0% / 0% / 1% (years from 2017-26 / 2023-26 / 2025-26)
+each trade 0.10R ($5.8) worse:
+  2017-22: $+8.26 a trading day, month avg $+180 middle $+9 up 51% best $+3,797 worst $-1,136 | week avg $+41 | days up 33% down 55% worst day $-265 | worst drop $3,239
+  2023-24: $+14.62 a trading day, month avg $+318 middle $+328 up 58% best $+2,840 worst $-1,017 | week avg $+73 | days up 35% down 54% worst day $-382 | worst drop $2,679
+  2025-26: $+5.35 a trading day, month avg $+112 middle $+145 up 52% best $+2,153 worst $-1,261 | week avg $+27 | days up 35% down 53% worst day $-324 | worst drop $2,388
+  2023-26: $+10.18 a trading day, month avg $+217 middle $+155 up 55% best $+2,840 worst $-1,261 | week avg $+51 | days up 35% down 54% worst day $-382 | worst drop $2,679
+  $1,650: lose half in a year 50% / 51% / 54%, lose 80% 33% / 34% / 36% (years from 2017-26 / 2023-26 / 2025-26)
+  $3,000: lose half in a year 28% / 29% / 31%, lose 80% 11% / 11% / 13% (years from 2017-26 / 2023-26 / 2025-26)
+  $5,000: lose half in a year 10% / 10% / 12%, lose 80% 2% / 2% / 3% (years from 2017-26 / 2023-26 / 2025-26)
+open at once 2023-26: usually 2, most 9 trades ($520 at risk)

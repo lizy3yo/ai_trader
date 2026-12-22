@@ -1,0 +1,31 @@
+Each bot: R a trade 2017-22 / 2023-24 / 2025-26 | $ the smallest lot risks at today's price, median 2025-26 (the bot skips a trade above $87 at 3.5% of $1,650)
+  btc            +0.62 (n107) / +0.72 (n53) / +0.03 (n48) | $26, skipped 0%, last trade 2026-11-05
+  btc_add        +1.02 (n56) / +1.29 (n23) / +0.40 (n14) | $23, skipped 0%, last trade 2026-09-23
+  eth            +0.94 (n113) / +0.39 (n49) / +0.26 (n40) | $2, skipped 0%, last trade 2026-11-05
+  eth_add        +1.21 (n57) / +0.63 (n21) / +0.61 (n17) | $2, skipped 0%, last trade 2026-09-23
+  gold_playbook  +0.08 (n372) / +0.11 (n185) / +0.36 (n161) | $16, skipped 0%, last trade 2026-11-06
+  gold_trend     +0.26 (n101) / +0.43 (n39) / +0.43 (n45) | $37, skipped 0%, last trade 2026-08-28
+  jp225          +0.14 (n17) / +0.08 (n6) / +0.28 (n7) | $3, skipped 0%, last trade 2026-10-21
+  us100          +0.11 (n1144) / +0.16 (n377) / +0.06 (n369) | $14, skipped 0%, last trade 2026-11-25
+  us500          +0.05 (n1145) / +0.10 (n371) / +0.10 (n370) | $3, skipped 0%, last trade 2026-11-25
+  us500_dip      +0.03 (n101) / +0.10 (n37) / +0.12 (n41) | $26, skipped 0%, last trade 2026-11-04
+Fixed 3.5% = $57.75 a trade, not growing (start each month at $1,650):
+  2017-01..2022-12: $+16.70 a trading day, month avg $+363, middle $+216, up 62%, best $+2,290, worst $-681, worst drop by month $-1,218
+  2023-01..2024-12: $+22.22 a trading day, month avg $+483, middle $+303, up 71%, best $+2,215, worst $-630, worst drop by month $-748
+  2025-01..2026-10: $+21.44 a trading day, month avg $+466, middle $+280, up 64%, best $+4,086, worst $-741, worst drop by month $-786
+  2023-01..2026-10: $+21.85 a trading day, month avg $+475, middle $+291, up 67%, best $+4,086, worst $-741, worst drop by month $-786
+One year from $1,650, a share of the balance, growing (2,000 random years):
+  2017-22 2%: middle end $5,949, double 77%, end down 5%, bust 0%, middle worst drop 37%, trades 567
+  2017-22 3%: middle end $8,455, double 80%, end down 6%, bust 0%, middle worst drop 52%, trades 572
+  2017-22 3.5%: middle end $9,773, double 80%, end down 8%, bust 1%, middle worst drop 59%, trades 573
+  2017-22 5%: middle end $11,378, double 76%, end down 13%, bust 7%, middle worst drop 74%, trades 572
+  2023-26 2%: middle end $6,292, double 80%, end down 4%, bust 0%, middle worst drop 40%, trades 626
+  2023-26 3%: middle end $9,552, double 83%, end down 6%, bust 0%, middle worst drop 56%, trades 628
+  2023-26 3.5%: middle end $11,259, double 83%, end down 7%, bust 1%, middle worst drop 63%, trades 628
+  2023-26 5%: middle end $13,797, double 79%, end down 12%, bust 8%, middle worst drop 78%, trades 626
+  2025-26 2%: middle end $6,633, double 80%, end down 4%, bust 0%, middle worst drop 41%, trades 627
+  2025-26 3%: middle end $11,326, double 84%, end down 6%, bust 1%, middle worst drop 57%, trades 630
+  2025-26 3.5%: middle end $13,971, double 83%, end down 7%, bust 2%, middle worst drop 64%, trades 630
+  2025-26 5%: middle end $20,059, double 81%, end down 12%, bust 10%, middle worst drop 79%, trades 627
+  straight replay from 2023-01-01: $5,918,186, worst drop 67%
+  straight replay from 2025-01-01: $56,912, worst drop 66%

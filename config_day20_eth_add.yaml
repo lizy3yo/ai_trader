@@ -1,0 +1,70 @@
+# ============================================================
+# $20-A-DAY set, bot 6 of 10: Ethereum add-to-winner. DEMO ONLY.
+# Same rules as config_risk_eth_add.yaml, but risks 3.5% of the WHOLE account balance per trade.
+# Do NOT run together with config_risk_eth_add.yaml or any other version of this bot: that doubles the bet.
+# Plan + results: results/ROUND114_PLAN.md. Start all ten with run_20_a_day.bat.
+# ============================================================
+
+mt5:
+  login: 0
+  password: ""
+  server: ""
+  terminal_path: ""
+
+symbol: "ETHUSD"
+magic: 620146            # unique - never share a magic between configs
+
+capital:
+  allocated: 1650.0
+  hard_max: 1650.0
+  compound: account     # size off the WHOLE account balance
+
+risk:
+  base_risk_pct: 3.5      # about $58 on $1,650 (round 114)
+  max_risk_pct: 3.5
+  step_up_pct: 0.0
+  step_up_after_wins: 3
+  drop_to_base_on_loss: true
+  daily_loss_limit: 165.0      # 10% of $1,650, this bot only
+  close_positions_on_limit: true
+  max_open_positions: 1
+  max_spread_points: 8000
+  min_equity_stop: 100.0
+
+strategy:
+  name: "lt_kelt_add"
+  params:
+    n: 24                 # EMA(24) middle line
+    k: 2.0                # base trade starts above EMA + 2 x ATR(24)
+    add: 2.0              # buy once the base trade is +2 ATR in profit
+    base_stop: 3.0        # the base trade is over at its own 3-ATR stop
+  timeframe: "H4"
+  ema_trend: 200          # unused (trend: 0)
+  atr_period: 24
+  atr_sl_mult: 3.0        # backup stop on the broker's server
+  atr_tp_mult: 50.0       # effectively no target: the middle-line rule exits
+  cooldown_bars: 0
+
+session:
+  trade_start: "00:00"
+  trade_end: "23:59"
+  friday_close: "23:59"
+  weekends: true          # crypto trades 7 days a week
+  poll_seconds: 10
+
+tracking:
+  db_path: "data/trades_day20_eth_add.db"
+  csv_path: "data/trades_day20_eth_add.csv"
+
+backtest:
+  data_csv: "data/ethusd_h4.csv"
+  bars: 20000
+  spread_points: 300
+  use_bar_spread: true
+  spread_ref_price: 2234.34
+  commission_per_lot: 0.0
+  swap_long_points: -93.43
+  swap_short_points: -62.29
+  swap_triple_weekday: -1
+  swap_ref_price: 2234.34
+  swap_every_day: true

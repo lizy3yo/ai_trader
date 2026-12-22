@@ -1,0 +1,107 @@
+Round 113: adaptive bot. $ = R x $33 a trade, today's XM costs. Periods 2019-22 / 2023-24 / 2025-26 (2017-18 is only for learning)
+=================== what each trade type makes in each condition, 4h bars, whole history ($ a trade, n) - hindsight, for information only
+  FX     BREAK buy  up quiet $-2.0 (754) | up normal $-3.0 (681) | up busy $-0.6 (549) | mixed quiet $-0.7 (320) | mixed normal $-2.8 (297) | mixed busy $-3.7 (289) | down quiet - | down normal - | down busy -
+  FX     BREAK sell up quiet - | up normal - | up busy - | mixed quiet $-2.9 (309) | mixed normal $-2.6 (283) | mixed busy $-3.5 (261) | down quiet $-2.3 (641) | down normal $-2.2 (695) | down busy $-2.9 (646)
+  FX     FADE buy   up quiet - | up normal - | up busy - | mixed quiet $-0.2 (415) | mixed normal $-1.9 (368) | mixed busy $-2.2 (328) | down quiet $-2.9 (1225) | down normal $-1.9 (1219) | down busy $-0.9 (1157)
+  FX     FADE sell  up quiet $-2.5 (1474) | up normal $-2.5 (1174) | up busy $-2.6 (940) | mixed quiet $-5.7 (454) | mixed normal $-2.7 (386) | mixed busy $-0.8 (355) | down quiet - | down normal - | down busy -
+  FX     RIDE buy   up quiet $-1.7 (1086) | up normal $-1.6 (1046) | up busy $+0.5 (757)
+  FX     RIDE sell  down quiet $-2.8 (1001) | down normal $-2.7 (1050) | down busy $-2.8 (856)
+  GOLD   BREAK buy  up quiet $+12.5 (92) | up normal $+3.1 (114) | up busy $+4.2 (100) | mixed quiet $-0.9 (34) | mixed normal $-0.5 (44) | mixed busy $+4.1 (25) | down quiet - | down normal - | down busy -
+  GOLD   BREAK sell up quiet - | up normal - | up busy - | mixed quiet $-4.3 (26) | mixed normal $+0.9 (40) | mixed busy $-1.8 (60) | down quiet $+0.9 (59) | down normal $-1.9 (90) | down busy $-3.4 (75)
+  GOLD   FADE buy   up quiet - | up normal - | up busy - | mixed quiet $+7.0 (43) | mixed normal $-2.3 (62) | mixed busy $-2.1 (76) | down quiet $-3.9 (114) | down normal $-0.3 (162) | down busy $+2.4 (134)
+  GOLD   FADE sell  up quiet $-3.0 (195) | up normal $-5.1 (238) | up busy $-4.6 (223) | mixed quiet $-0.1 (51) | mixed normal $+0.0 (56) | mixed busy $-9.0 (50) | down quiet - | down normal - | down busy -
+  GOLD   RIDE buy   up quiet $+7.8 (151) | up normal $+7.3 (175) | up busy $+2.6 (125)
+  GOLD   RIDE sell  down quiet $+2.6 (105) | down normal $-1.2 (136) | down busy $-4.9 (110)
+  CRYPTO BREAK buy  up quiet $+21.4 (203) | up normal $+13.6 (211) | up busy $+9.7 (123) | mixed quiet $+2.0 (115) | mixed normal $+3.7 (100) | mixed busy $-5.1 (66) | down quiet - | down normal - | down busy -
+  CRYPTO BREAK sell up quiet - | up normal - | up busy - | mixed quiet $+3.7 (91) | mixed normal $-5.6 (95) | mixed busy $-4.5 (70) | down quiet $+8.6 (162) | down normal $+1.2 (193) | down busy $+1.3 (157)
+  CRYPTO FADE buy   up quiet - | up normal - | up busy - | mixed quiet $-6.4 (145) | mixed normal $-7.9 (121) | mixed busy $+0.4 (114) | down quiet $-7.0 (344) | down normal $-4.2 (327) | down busy $-2.3 (360)
+  CRYPTO FADE sell  up quiet $-5.7 (450) | up normal $-9.1 (440) | up busy $-5.8 (290) | mixed quiet $+0.7 (164) | mixed normal $-5.5 (138) | mixed busy $-4.5 (78) | down quiet - | down normal - | down busy -
+  CRYPTO RIDE buy   up quiet $+16.6 (326) | up normal $+10.9 (315) | up busy $+8.2 (198)
+  CRYPTO RIDE sell  down quiet $+4.3 (292) | down normal $-1.3 (306) | down busy $-1.7 (234)
+=================== FX (n, $ a trade, t)
+  1h TEXTBOOK                        | n 7830 $ -2.81 t -6.9 / n 4114 $ -2.47 t -4.4 / n 3691 $ -2.92 t -5.1 | 1.5x $-4.18 / $-4.04 / $-4.65 | wins 34%
+  1h 9 conditions 2y t>=1            | n   25 $-15.11 t -4.2 / n   60 $ +2.05 t +0.5 / n   35 $ -5.65 t -1.2 | 1.5x $-15.80 / $-0.76 / $-7.26 | wins 48%
+  1h 27 conditions 2y t>=1           | n  260 $ -0.12 t -0.1 / n  298 $ -7.81 t -4.2 / n  312 $ -3.98 t -2.2 | 1.5x $-1.15 / $-9.80 / $-5.93 | wins 37%
+  1h   (blind learner 2y t>=1)       | n    0 $  +nan t +nan / n    0 $  +nan t +nan / n    0 $  +nan t +nan | 1.5x $+nan / $+nan / $+nan | wins nan%
+  1h 9 conditions 2y t>=2            | n    0 $  +nan t +nan / n    0 $  +nan t +nan / n    0 $  +nan t +nan | 1.5x $+nan / $+nan / $+nan | wins nan%
+  1h 27 conditions 2y t>=2           | n   27 $ +0.08 t +0.0 / n    0 $  +nan t +nan / n   15 $ -6.61 t -1.0 | 1.5x $-0.77 / $+nan / $-7.19 | wins 38%
+  1h   (blind learner 2y t>=2)       | n    0 $  +nan t +nan / n    0 $  +nan t +nan / n    0 $  +nan t +nan | 1.5x $+nan / $+nan / $+nan | wins nan%
+  1h 9 conditions ally t>=1          | n    0 $  +nan t +nan / n    0 $  +nan t +nan / n    0 $  +nan t +nan | 1.5x $+nan / $+nan / $+nan | wins nan%
+  1h 27 conditions ally t>=1         | n   31 $ -7.02 t -1.6 / n    0 $  +nan t +nan / n    0 $  +nan t +nan | 1.5x $-8.98 / $+nan / $+nan | wins 52%
+  1h   (blind learner ally t>=1)     | n    0 $  +nan t +nan / n    0 $  +nan t +nan / n    0 $  +nan t +nan | 1.5x $+nan / $+nan / $+nan | wins nan%
+  1h 9 conditions ally t>=2          | n    0 $  +nan t +nan / n    0 $  +nan t +nan / n    0 $  +nan t +nan | 1.5x $+nan / $+nan / $+nan | wins nan%
+  1h 27 conditions ally t>=2         | n    0 $  +nan t +nan / n    0 $  +nan t +nan / n    0 $  +nan t +nan | 1.5x $+nan / $+nan / $+nan | wins nan%
+  1h   (blind learner ally t>=2)     | n    0 $  +nan t +nan / n    0 $  +nan t +nan / n    0 $  +nan t +nan | 1.5x $+nan / $+nan / $+nan | wins nan%
+  4h TEXTBOOK                        | n 1757 $ -1.90 t -2.4 / n  915 $ -1.84 t -1.8 / n  892 $ -4.03 t -4.0 | 1.5x $-2.61 / $-2.58 / $-4.92 | wins 35%
+  4h 9 conditions 2y t>=1            | n  181 $ -7.80 t -4.0 / n  263 $ +0.16 t +0.1 / n  257 $ +1.69 t +0.8 | 1.5x $-8.67 / $-1.17 / $+0.88 | wins 49%
+  4h 27 conditions 2y t>=1           | n  415 $ -2.51 t -1.7 / n  291 $ -2.35 t -1.3 / n  192 $ -0.04 t -0.0 | 1.5x $-3.61 / $-3.80 / $-0.80 | wins 47%
+  4h   (blind learner 2y t>=1)       | n   71 $-10.44 t -3.9 / n  159 $ -4.75 t -2.0 / n    0 $  +nan t +nan | 1.5x $-10.76 / $-5.79 / $+nan | wins 43%
+  4h 9 conditions 2y t>=2            | n    0 $  +nan t +nan / n   52 $ +2.20 t +0.5 / n   28 $ -7.88 t -1.9 | 1.5x $+nan / $+0.20 / $-8.50 | wins 48%
+  4h 27 conditions 2y t>=2           | n    8 $ -0.23 t -0.0 / n   25 $ -3.52 t -0.5 / n   28 $ -0.75 t -0.1 | 1.5x $-6.44 / $-4.04 / $-1.47 | wins 51%
+  4h   (blind learner 2y t>=2)       | n    0 $  +nan t +nan / n   44 $ -8.13 t -1.8 / n    0 $  +nan t +nan | 1.5x $+nan / $-9.96 / $+nan | wins 43%
+  4h 9 conditions ally t>=1          | n    0 $  +nan t +nan / n    0 $  +nan t +nan / n    0 $  +nan t +nan | 1.5x $+nan / $+nan / $+nan | wins nan%
+  4h 27 conditions ally t>=1         | n  167 $ +0.46 t +0.2 / n  141 $ -2.03 t -0.8 / n   47 $ -5.43 t -1.3 | 1.5x $-0.64 / $-2.64 / $-6.04 | wins 55%
+  4h   (blind learner ally t>=1)     | n    0 $  +nan t +nan / n    0 $  +nan t +nan / n    0 $  +nan t +nan | 1.5x $+nan / $+nan / $+nan | wins nan%
+  4h 9 conditions ally t>=2          | n    0 $  +nan t +nan / n    0 $  +nan t +nan / n    0 $  +nan t +nan | 1.5x $+nan / $+nan / $+nan | wins nan%
+  4h 27 conditions ally t>=2         | n    0 $  +nan t +nan / n    0 $  +nan t +nan / n    0 $  +nan t +nan | 1.5x $+nan / $+nan / $+nan | wins nan%
+  4h   (blind learner ally t>=2)     | n    0 $  +nan t +nan / n    0 $  +nan t +nan / n    0 $  +nan t +nan | 1.5x $+nan / $+nan / $+nan | wins nan%
+=================== GOLD (n, $ a trade, t)
+  1h TEXTBOOK                        | n 1029 $ -0.19 t -0.1 / n  524 $ +2.13 t +1.1 / n  435 $ +4.07 t +2.0 | 1.5x $-0.65 / $+1.77 / $+3.88 | wins 34%
+  1h 9 conditions 2y t>=1            | n  308 $ -0.80 t -0.4 / n  193 $ +7.23 t +2.2 / n  220 $ +8.71 t +3.0 | 1.5x $-1.03 / $+6.89 / $+8.53 | wins 37%
+  1h 27 conditions 2y t>=1           | n  208 $ +3.05 t +1.0 / n  211 $ +3.23 t +1.1 / n  234 $ +6.21 t +2.3 | 1.5x $+2.82 / $+2.72 / $+6.04 | wins 41%
+  1h   (blind learner 2y t>=1)       | n  341 $ -2.01 t -1.0 / n  159 $ +4.16 t +1.0 / n  326 $ +3.54 t +1.7 | 1.5x $-2.23 / $+3.87 / $+3.38 | wins 34%
+  1h 9 conditions 2y t>=2            | n   12 $+12.51 t +1.2 / n   14 $+11.99 t +1.1 / n  188 $ +7.66 t +2.4 | 1.5x $+12.20 / $+11.74 / $+7.44 | wins 40%
+  1h 27 conditions 2y t>=2           | n   47 $ +4.57 t +0.6 / n   17 $-12.16 t -1.6 / n   87 $+11.40 t +2.2 | 1.5x $+4.36 / $-12.28 / $+11.20 | wins 37%
+  1h   (blind learner 2y t>=2)       | n   60 $ -4.57 t -1.2 / n   69 $ +6.68 t +1.3 / n  221 $ +7.89 t +2.8 | 1.5x $-4.77 / $+6.30 / $+7.71 | wins 35%
+  1h 9 conditions ally t>=1          | n  352 $ -0.91 t -0.5 / n  199 $ +7.72 t +2.0 / n  218 $ +7.64 t +2.6 | 1.5x $-1.15 / $+7.42 / $+7.42 | wins 34%
+  1h 27 conditions ally t>=1         | n  204 $ -0.29 t -0.1 / n  126 $ +5.07 t +1.1 / n  242 $ +4.42 t +1.7 | 1.5x $-0.52 / $+4.84 / $+4.25 | wins 37%
+  1h   (blind learner ally t>=1)     | n  356 $ -0.33 t -0.2 / n  204 $ +6.37 t +1.6 / n  216 $ +8.43 t +2.9 | 1.5x $-0.58 / $+6.08 / $+8.25 | wins 32%
+  1h 9 conditions ally t>=2          | n    0 $  +nan t +nan / n    0 $  +nan t +nan / n  139 $ +6.23 t +1.8 | 1.5x $+nan / $+nan / $+6.02 | wins 36%
+  1h 27 conditions ally t>=2         | n   41 $ -2.91 t -0.6 / n   65 $ +1.07 t +0.2 / n   67 $+18.01 t +2.6 | 1.5x $-3.11 / $+0.87 / $+17.78 | wins 36%
+  1h   (blind learner ally t>=2)     | n    0 $  +nan t +nan / n   75 $ +8.13 t +1.6 / n  195 $ +8.44 t +2.7 | 1.5x $+nan / $+7.76 / $+8.22 | wins 36%
+  4h TEXTBOOK                        | n  254 $ +2.02 t +0.8 / n  122 $ -1.19 t -0.3 / n   96 $ +9.60 t +2.0 | 1.5x $+1.87 / $-1.30 / $+9.51 | wins 35%
+  4h 9 conditions 2y t>=1            | n   39 $ -6.91 t -1.7 / n   41 $ +8.13 t +1.7 / n   62 $+11.11 t +1.6 | 1.5x $-7.05 / $+7.99 / $+11.03 | wins 39%
+  4h 27 conditions 2y t>=1           | n   22 $ +2.15 t +0.3 / n   12 $-14.77 t -1.8 / n   30 $+22.36 t +1.7 | 1.5x $+2.04 / $-14.88 / $+22.28 | wins 45%
+  4h   (blind learner 2y t>=1)       | n   69 $ -7.65 t -2.8 / n   43 $ +2.25 t +0.5 / n   88 $+11.41 t +2.2 | 1.5x $-7.77 / $+2.14 / $+11.32 | wins 41%
+  4h 9 conditions 2y t>=2            | n    0 $  +nan t +nan / n    2 $+17.81 t+35.7 / n   35 $ +0.90 t +0.1 | 1.5x $+nan / $+17.67 / $+0.84 | wins 38%
+  4h 27 conditions 2y t>=2           | n    2 $ -1.83 t -0.1 / n    0 $  +nan t +nan / n    5 $+15.27 t +1.9 | 1.5x $-1.94 / $+nan / $+15.18 | wins 71%
+  4h   (blind learner 2y t>=2)       | n    0 $  +nan t +nan / n   15 $ -0.67 t -0.1 / n   51 $+17.38 t +2.2 | 1.5x $+nan / $-0.77 / $+17.29 | wins 39%
+  4h 9 conditions ally t>=1          | n   32 $ -9.08 t -2.7 / n   39 $ +2.85 t +0.5 / n   67 $ +9.94 t +1.5 | 1.5x $-9.22 / $+2.72 / $+9.86 | wins 37%
+  4h 27 conditions ally t>=1         | n   48 $ +0.28 t +0.1 / n   41 $ -9.64 t -2.1 / n   48 $+16.56 t +1.9 | 1.5x $+0.15 / $-9.72 / $+16.48 | wins 45%
+  4h   (blind learner ally t>=1)     | n   40 $ -9.38 t -3.7 / n   20 $ -2.00 t -0.3 / n   53 $+17.01 t +2.2 | 1.5x $-9.50 / $-2.11 / $+16.92 | wins 35%
+  4h 9 conditions ally t>=2          | n    0 $  +nan t +nan / n    0 $  +nan t +nan / n   10 $-11.06 t -1.9 | 1.5x $+nan / $+nan / $-11.13 | wins 10%
+  4h 27 conditions ally t>=2         | n    2 $-32.82 t-178.4 / n    0 $  +nan t +nan / n    2 $+12.88 t +7.9 | 1.5x $-32.82 / $+nan / $+12.81 | wins 50%
+  4h   (blind learner ally t>=2)     | n    0 $  +nan t +nan / n    0 $  +nan t +nan / n   29 $ +4.18 t +0.6 | 1.5x $+nan / $+nan / $+4.10 | wins 28%
+=================== CRYPTO (n, $ a trade, t)
+  1h TEXTBOOK                        | n 2117 $ +0.45 t +0.4 / n 1480 $ -0.39 t -0.3 / n 1440 $ -1.62 t -1.2 | 1.5x $-0.58 / $-2.25 / $-3.53 | wins 33%
+  1h 9 conditions 2y t>=1            | n 1334 $ +4.24 t +2.6 / n  618 $ +0.03 t +0.0 / n  555 $ +0.25 t +0.1 | 1.5x $+3.38 / $-1.48 / $-1.02 | wins 29%
+  1h 27 conditions 2y t>=1           | n 1234 $ +4.97 t +3.0 / n  717 $ +2.88 t +1.5 / n  739 $ +0.04 t +0.0 | 1.5x $+4.12 / $+1.13 / $-1.43 | wins 33%
+  1h   (blind learner 2y t>=1)       | n 1593 $ +2.66 t +2.0 / n  557 $ +1.50 t +0.7 / n  362 $ -2.81 t -1.2 | 1.5x $+1.86 / $-0.05 / $-4.37 | wins 28%
+  1h 9 conditions 2y t>=2            | n  883 $ +4.34 t +2.2 / n    0 $  +nan t +nan / n   62 $ -1.62 t -0.3 | 1.5x $+3.50 / $+nan / $-2.84 | wins 31%
+  1h 27 conditions 2y t>=2           | n  484 $ +4.70 t +2.0 / n  260 $ -0.51 t -0.2 / n  119 $ -0.13 t -0.0 | 1.5x $+3.82 / $-1.86 / $-1.13 | wins 31%
+  1h   (blind learner 2y t>=2)       | n 1375 $ +3.94 t +2.5 / n  215 $ +3.01 t +0.8 / n  116 $ -4.04 t -1.2 | 1.5x $+3.16 / $+1.68 / $-4.99 | wins 30%
+  1h 9 conditions ally t>=1          | n 1633 $ +3.89 t +2.8 / n 1102 $ +1.43 t +0.9 / n  995 $ -0.44 t -0.2 | 1.5x $+3.04 / $-0.21 / $-1.71 | wins 28%
+  1h 27 conditions ally t>=1         | n 1521 $ +4.02 t +2.9 / n  974 $ +2.06 t +1.1 / n  872 $ -0.94 t -0.5 | 1.5x $+3.16 / $+0.35 / $-2.26 | wins 29%
+  1h   (blind learner ally t>=1)     | n 2015 $ +2.51 t +2.1 / n 1307 $ +0.06 t +0.0 / n 1194 $ -1.56 t -1.0 | 1.5x $+1.70 / $-1.50 / $-3.31 | wins 27%
+  1h 9 conditions ally t>=2          | n 1301 $ +3.78 t +2.5 / n  917 $ +1.94 t +1.0 / n  831 $ -0.08 t -0.0 | 1.5x $+2.89 / $+0.25 / $-1.33 | wins 28%
+  1h 27 conditions ally t>=2         | n  860 $ +4.28 t +2.5 / n  868 $ +2.92 t +1.5 / n  820 $ -0.61 t -0.3 | 1.5x $+3.44 / $+1.21 / $-2.12 | wins 28%
+  1h   (blind learner ally t>=2)     | n 1891 $ +2.88 t +2.3 / n 1056 $ +0.01 t +0.0 / n  698 $ -1.17 t -0.6 | 1.5x $+2.07 / $-1.68 / $-2.40 | wins 28%
+  4h TEXTBOOK                        | n  530 $ +4.98 t +2.0 / n  365 $ +2.48 t +0.7 / n  373 $ +1.26 t +0.4 | 1.5x $+4.45 / $+1.97 / $+0.48 | wins 34%
+  4h 9 conditions 2y t>=1            | n  347 $ +8.31 t +2.6 / n  160 $ +2.61 t +0.8 / n  110 $ -7.81 t -2.7 | 1.5x $+7.83 / $+2.12 / $-8.26 | wins 33%
+  4h 27 conditions 2y t>=1           | n  234 $+11.65 t +2.6 / n  134 $ +7.07 t +1.4 / n  105 $ -7.18 t -2.3 | 1.5x $+11.08 / $+6.56 / $-7.62 | wins 33%
+  4h   (blind learner 2y t>=1)       | n  404 $ +6.33 t +2.2 / n  180 $+11.55 t +1.8 / n  140 $ -1.75 t -0.4 | 1.5x $+5.96 / $+11.01 / $-2.28 | wins 29%
+  4h 9 conditions 2y t>=2            | n  183 $ +9.70 t +2.1 / n   13 $-21.29 t -4.5 / n    9 $+23.80 t +1.7 | 1.5x $+9.14 / $-21.78 / $+23.32 | wins 36%
+  4h 27 conditions 2y t>=2           | n   88 $+14.97 t +1.5 / n   15 $ +7.36 t +0.5 / n   27 $ +3.61 t +0.4 | 1.5x $+14.08 / $+6.83 / $+3.22 | wins 32%
+  4h   (blind learner 2y t>=2)       | n  348 $ +8.62 t +2.6 / n   63 $ +3.51 t +0.8 / n   75 $ +1.98 t +0.3 | 1.5x $+8.27 / $+2.85 / $+1.47 | wins 31%  GATE
+  4h 9 conditions ally t>=1          | n  447 $ +6.10 t +2.4 / n  296 $ +4.23 t +1.0 / n  249 $ +0.40 t +0.1 | 1.5x $+5.62 / $+3.68 / $-0.22 | wins 30%
+  4h 27 conditions ally t>=1         | n  346 $ +7.81 t +2.5 / n  258 $ +6.51 t +1.4 / n  208 $ +1.35 t +0.3 | 1.5x $+7.40 / $+5.94 / $+0.78 | wins 29%  GATE
+  4h   (blind learner ally t>=1)     | n  533 $ +4.94 t +2.1 / n  336 $ +4.58 t +1.2 / n  288 $ -2.12 t -0.6 | 1.5x $+4.57 / $+3.97 / $-2.67 | wins 29%
+  4h 9 conditions ally t>=2          | n  273 $ +5.46 t +1.6 / n  163 $+11.94 t +1.7 / n  153 $ +4.19 t +0.6 | 1.5x $+5.09 / $+11.46 / $+3.59 | wins 29%
+  4h 27 conditions ally t>=2         | n  153 $ +9.61 t +1.6 / n  149 $+14.88 t +1.9 / n  130 $ +6.34 t +0.9 | 1.5x $+8.98 / $+14.37 / $+5.72 | wins 29%
+  4h   (blind learner ally t>=2)     | n  457 $ +5.37 t +2.1 / n  211 $ +9.17 t +1.6 / n  200 $ +0.70 t +0.1 | 1.5x $+4.99 / $+8.58 / $+0.11 | wins 28%  GATE
+Tries 54, gate passes 1
+=================== does seeing the condition help? (vs the blind learner, and vs shuffled conditions)
+  CRYPTO 4h 27 ally t>=1        : R a trade +0.24 / +0.20 / +0.04 vs blind +0.15 / +0.14 / -0.06 (total R +82 / +51 / +9 vs +80 / +47 / -19); beats shuffled 97% / 78% -> fail
+=================== against the bots we have ($ a week from 2019, at that bot's own worst drop)
+  CRYPTO 4h 27 ally t>=1 (failed above): bot $+11.1 / $+17.8 / $+4.4 | alone $+2.8 / $+7.1 / $+2.0 | together $+6.3 / $+11.7 / $+3.0 | adds money: False, better alone: False
+     trades by type: BREAK buy 224 ($+12.4), BREAK sell 125 ($+0.5), FADE buy 25 ($-1.6), RIDE buy 289 ($+8.7), RIDE sell 149 ($-4.4)

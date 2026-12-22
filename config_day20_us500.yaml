@@ -1,0 +1,67 @@
+# ============================================================
+# $20-A-DAY set, bot 8 of 10: US500 breakout. DEMO ONLY.
+# Same rules as config_spx_vbo.yaml, but risks 3.5% of the WHOLE account balance per trade.
+# Do NOT run together with config_spx_vbo.yaml or any other version of this bot: that doubles the bet.
+# Plan + results: results/ROUND114_PLAN.md. Start all ten with run_20_a_day.bat.
+# ============================================================
+
+mt5:
+  login: 0
+  password: ""
+  server: ""
+  terminal_path: ""
+
+symbol: "US500Cash"
+magic: 620148            # unique - never share a magic between configs
+
+capital:
+  allocated: 1650.0
+  hard_max: 1650.0
+  compound: account     # size off the WHOLE account balance
+
+risk:
+  base_risk_pct: 3.5      # about $58 on $1,650 (round 114)
+  max_risk_pct: 3.5
+  step_up_pct: 0.0
+  step_up_after_wins: 3
+  drop_to_base_on_loss: true
+  daily_loss_limit: 165.0      # 10% of $1,650, this bot only
+  close_positions_on_limit: true
+  max_open_positions: 1
+  max_spread_points: 200      # normal ~60-70 points (0.6-0.7 index points); blocks blowouts
+  min_equity_stop: 100.0
+
+strategy:
+  name: "nq_vbo"
+  params:
+    k: 0.5                # levels = open +/- 0.5 x yesterday's session range
+    server_tz: "Europe/Athens"   # XM server time
+  timeframe: "M1"
+  ema_trend: 200          # unused (the strategy computes its own 1-hour EMA)
+  atr_period: 14          # unused
+  atr_sl_mult: 1.5        # unused: the strategy sets the stop
+  atr_tp_mult: 2.25       # unused
+  cooldown_bars: 0
+
+session:
+  trade_start: "00:00"
+  trade_end: "23:59"
+  friday_close: "22:45"
+  weekends: false
+  poll_seconds: 5
+
+tracking:
+  db_path: "data/trades_day20_us500.db"
+  csv_path: "data/trades_day20_us500.csv"
+
+backtest:
+  data_csv: "data/m1/us500cash_m1.csv"   # 2016-10 -> now (MT5 max bars raised 2026-11-27)
+  bars: 4000000
+  spread_points: 70
+  use_bar_spread: true
+  spread_ref_price: 7300.0
+  commission_per_lot: 0.0
+  swap_long_points: -4.48
+  swap_short_points: 0.65
+  swap_triple_weekday: 4
+  swap_ref_price: 7300.0
