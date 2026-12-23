@@ -1,0 +1,9 @@
+## NZDUSD 4h
+signals that change when later bars are removed: 0 of 6,708
+plain-loop check: 0 of 149 trades differ
+  block conf 3R : n 751 avg -0.18R win 21% (break-even needs 25%), stop 1.97 ATR, 1.5x cost -0.20R
+  block conf low: n 144 avg -0.08R win 30% (break-even needs 31%), stop 1.53 ATR, 1.5x cost -0.10R
+  block edge 3R : n 1194 avg -0.24R win 20% (break-even needs 25%), stop 1.23 ATR, 1.5x cost -0.27R
+  block edge low: n 604 avg -0.33R win 19% (break-even needs 27%), stop 1.05 ATR, 1.5x cost -0.35R
+  block mid  3R : n 1074 avg -0.25R win 19% (break-even needs 25%), stop 0.65 ATR, 1.5x cost -0.30R
+  block mid  low: n 1037 avg -0.32R win 15% (break-even needs 19%), stop 0.65 ATR, 1.5x cost -0.36R

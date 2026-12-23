@@ -1,0 +1,9 @@
+## GOLD 4h
+signals that change when later bars are removed: 0 of 6,662
+plain-loop check: 0 of 149 trades differ
+  block conf 3R : n 653 avg -0.10R win 24% (break-even needs 25%), stop 1.94 ATR, 1.5x cost -0.10R
+  block conf low: n 153 avg -0.30R win 21% (break-even needs 29%), stop 1.40 ATR, 1.5x cost -0.30R
+  block edge 3R : n 1121 avg -0.13R win 23% (break-even needs 25%), stop 1.24 ATR, 1.5x cost -0.14R
+  block edge low: n 568 avg -0.31R win 19% (break-even needs 26%), stop 1.03 ATR, 1.5x cost -0.31R
+  block mid  3R : n 1001 avg -0.20R win 20% (break-even needs 25%), stop 0.67 ATR, 1.5x cost -0.21R
+  block mid  low: n 957 avg -0.27R win 17% (break-even needs 18%), stop 0.65 ATR, 1.5x cost -0.28R

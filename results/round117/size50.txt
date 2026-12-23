@@ -1,0 +1,14 @@
+$100,000 no rounding 2017-22: pass 100% fail 0%, 8.1 months, paid $633 a month (middle $691), alive 100% | trades 5787 / 5787 of 5787
+$100,000 no rounding 2023-26: pass 100% fail 0%, 6.8 months, paid $446 a month (middle $499), alive 100% | trades 5787 / 5787 of 5787
+$100,000 no rounding STRESS 2017-22: pass 73% fail 26%, 10.4 months, paid $283 a month (middle $270), alive 100% | trades 5787 / 5787 of 5787
+$100,000 no rounding STRESS 2023-26: pass 93% fail 1%, 11.1 months, paid $267 a month (middle $261), alive 100% | trades 5787 / 5787 of 5787
+$100,000 real lots 2017-22: pass 100% fail 0%, 8.5 months, paid $543 a month (middle $598), alive 100% | trades 5787 / 5786 of 5787
+$100,000 real lots 2023-26: pass 100% fail 0%, 6.9 months, paid $386 a month (middle $426), alive 100% | trades 5787 / 5786 of 5787
+$100,000 real lots STRESS 2017-22: pass 73% fail 27%, 10.5 months, paid $202 a month (middle $252), alive 100% | trades 5787 / 5786 of 5787
+$100,000 real lots STRESS 2023-26: pass 93% fail 1%, 11.9 months, paid $200 a month (middle $214), alive 100% | trades 5787 / 5786 of 5787
+$50,000 real lots 2017-22: pass 100% fail 0%, 8.5 months, paid $273 a month (middle $298), alive 100% | trades 5787 / 5767 of 5787
+$50,000 real lots 2023-26: pass 100% fail 0%, 7.3 months, paid $190 a month (middle $213), alive 100% | trades 5787 / 5767 of 5787
+$50,000 real lots STRESS 2017-22: pass 74% fail 26%, 11.1 months, paid $103 a month (middle $116), alive 100% | trades 5787 / 5767 of 5787
+$50,000 real lots STRESS 2023-26: pass 94% fail 0%, 12.3 months, paid $77 a month (middle $91), alive 100% | trades 5787 / 5767 of 5787
+30 Nov - 22 Dec on $50,000, exam 0.25% = $125 a trade: $-297, worst dip $-1,215, worst day $-375 (limits: day $2,000, total $5,000)
+30 Nov - 22 Dec on $50,000, funded 0.1% = $50 a trade: $-119, worst dip $-486, worst day $-150 (limits: day $2,000, total $5,000)

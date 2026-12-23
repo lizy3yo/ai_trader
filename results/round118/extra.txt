@@ -1,0 +1,42 @@
+Random baseline (block trades, N2, no filters, 3R): $ a trade and win rate
+  CRYPTO 1h conf: chart setup $ -0.09 win 26% (n2180) | random $ -3.03 win 24%
+  CRYPTO 1h edge: chart setup $ -5.27 win 21% (n5010) | random $ -6.06 win 21%
+  CRYPTO 1h mid : chart setup $-10.04 win 17% (n7493) | random $-10.92 win 17%
+  CRYPTO 4h conf: chart setup $ +0.64 win 27% (n460) | random $ -0.58 win 26%
+  CRYPTO 4h edge: chart setup $ -5.34 win 22% (n1204) | random $ -5.15 win 22%
+  CRYPTO 4h mid : chart setup $ -6.56 win 21% (n1816) | random $ -8.39 win 19%
+  CRYPTO D  conf: chart setup $ -1.21 win 26% (n112) | random $ +2.61 win 30%
+  CRYPTO D  edge: chart setup $ -8.79 win 20% (n220) | random $ -4.11 win 24%
+  CRYPTO D  mid : chart setup $-17.53 win 13% (n279) | random $ -5.46 win 22%
+  FX     1h conf: chart setup $ -3.88 win 23% (n7107) | random $ -4.12 win 23%
+  FX     1h edge: chart setup $ -6.16 win 21% (n16983) | random $ -6.21 win 21%
+  FX     1h mid : chart setup $-11.65 win 16% (n25105) | random $-11.11 win 17%
+  FX     4h conf: chart setup $ -4.70 win 23% (n1853) | random $ -3.14 win 24%
+  FX     4h edge: chart setup $ -4.89 win 22% (n4128) | random $ -3.66 win 23%
+  FX     4h mid : chart setup $ -6.71 win 20% (n6229) | random $ -6.09 win 21%
+  FX     D  conf: chart setup $ -6.68 win 23% (n341) | random $ -3.44 win 25%
+  FX     D  edge: chart setup $ -3.01 win 25% (n704) | random $ -2.82 win 25%
+  FX     D  mid : chart setup $ -5.86 win 22% (n1044) | random $ -3.04 win 24%
+  GOLD   1h conf: chart setup $ -1.02 win 25% (n1085) | random $ -1.53 win 25%
+  GOLD   1h edge: chart setup $ -1.52 win 24% (n2306) | random $ -2.13 win 24%
+  GOLD   1h mid : chart setup $ -5.18 win 21% (n3280) | random $ -2.06 win 24%
+  GOLD   4h conf: chart setup $ -3.81 win 24% (n249) | random $ -0.09 win 26%
+  GOLD   4h edge: chart setup $ -4.55 win 22% (n570) | random $ -0.67 win 25%
+  GOLD   4h mid : chart setup $ -6.99 win 20% (n809) | random $ -2.55 win 24%
+  GOLD   D  conf: chart setup $ -3.34 win 24% (n50) | random $ +0.43 win 28%
+  GOLD   D  edge: chart setup $ -6.07 win 22% (n119) | random $ -3.61 win 24%
+  GOLD   D  mid : chart setup $ -2.59 win 24% (n150) | random $ -4.30 win 23%
+The opposite trade
+  CRYPTO 1h: all trades avg $-2.00 / -2.30 / -3.15, win 75%, settings positive in all periods 0
+  CRYPTO 4h: all trades avg $-1.52 / -2.24 / -1.99, win 75%, settings positive in all periods 0
+  GATE CRYPTO D   block N2 any mid low T0        | n  117 $ +3.51 t +2.9 / n   70 $ +1.87 t +1.0 / n   67 $ +1.79 t +1.1 | 1.5x $+3.51 / $+1.86 / $+1.78 | win 88%
+  GATE CRYPTO D   block N2 any mid 3R T0         | n  125 $ +3.34 t +2.3 / n   77 $ +3.60 t +2.0 / n   72 $ +4.43 t +2.7 | 1.5x $+3.34 / $+3.60 / $+4.43 | win 86%
+  CRYPTO D: all trades avg $+0.96 / +1.86 / +1.19, win 81%, settings positive in all periods 18
+  FX 1h: all trades avg $-2.24 / -2.55 / -2.07, win 76%, settings positive in all periods 0
+  FX 4h: all trades avg $-1.26 / -2.04 / -0.63, win 77%, settings positive in all periods 0
+  FX D: all trades avg $-1.19 / +0.62 / -1.10, win 77%, settings positive in all periods 1
+  GOLD 1h: all trades avg $-0.41 / -0.85 / -0.85, win 76%, settings positive in all periods 1
+  GATE GOLD 4h   block N5 any edge low T0       | n  156 $ +3.58 t +2.4 / n   48 $ +5.43 t +2.4 / n   52 $ +3.36 t +1.6 | 1.5x $+3.58 / $+5.43 / $+3.36 | win 84%
+  GOLD 4h: all trades avg $+0.39 / -0.02 / +0.69, win 79%, settings positive in all periods 8
+  GOLD D: all trades avg $-1.42 / -1.05 / +3.18, win 76%, settings positive in all periods 3
+  tries 503, gate passes 3

@@ -32,3 +32,10 @@ Tool `tools/round117.py` -> `results/round117/results.txt`.
 - Before any purchase: check the price and the symbol list (US100, US500, JP225, BTC, ETH, GOLD) in GFT's MT5; bots need GFT symbol names and 0.1% of $100K risk settings
   (not built yet); the PC must run them (no VPS). Not modelled: floating dips of trades that end as winners, give-back after 5 pm, GFT's own spreads, and the fact that these
   bots were chosen on the same history.
+
+## Follow-up (2026-12-23, user: "what if we have a prop firm of 50,000"): `results/round117/size50.py` -> `size50.txt`
+Same rules, bots and settings (exam 0.25%, funded 0.1%), now with real lot rounding (XM lot sizes, today's prices), which the main run left out:
+- **$50K: pass 100% / 100%, 8.5 / 7.3 months, paid $273 / $190 a month; stress $103 / $77** (pass 74% / 94%, 11-12 months).
+- **$100K corrected for rounding: $543 / $386 a month (was $633 / $446); stress $202 / $200 (was $283 / $267).** So four $100K accounts: about $1,540-2,170, stressed about $800.
+- 30 Nov - 22 Dec 2026 on $50K: exam -$297 (worst dip -$1,215), funded -$119 (worst dip -$486); limits $2,000 a day / $5,000 total.
+- Price: the $50K GOAT price is not clearly labelled on the homepage; a 50K row shows $308 / $154 (probably list / 50% off). Check at checkout. GFT's own lot sizes are unknown.

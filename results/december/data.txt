@@ -1,0 +1,6 @@
+US100Cash: overlap 3029 bars, scale 0.99996, typical gap to XM 0.005% (95%: 0.021%), Yahoo 2026-11-24 02:00:00 -> 2026-12-22 23:59:00, days since 30 Nov 17, XM ends 2026-11-27 13:12:00
+US500Cash: overlap 3029 bars, scale 0.99996, typical gap to XM 0.002% (95%: 0.008%), Yahoo 2026-11-24 02:00:00 -> 2026-12-22 23:59:00, days since 30 Nov 17, XM ends 2026-11-27 13:12:00
+GOLD: overlap 196 bars, scale 10.91592, typical gap to XM 0.020% (95%: 0.793%), Yahoo 2026-11-10 02:00:00 -> 2026-12-22 23:30:00, days since 30 Nov 17, XM ends 2026-11-27 13:09:00
+JP225Cash: overlap 98 bars, scale 0.99989, typical gap to XM 0.016% (95%: 0.076%), Yahoo 2026-11-10 02:00:00 -> 2026-12-22 23:00:00, days since 30 Nov 17, XM ends 2026-11-27 15:38:00
+BTCUSD: overlap 182 bars, scale 1.00107, typical gap to XM 0.018% (95%: 0.083%), Yahoo 2026-11-10 02:00:00 -> 2026-12-23 00:00:00, days since 30 Nov 24, XM ends 2026-11-27 13:10:00
+ETHUSD: overlap 182 bars, scale 1.00052, typical gap to XM 0.019% (95%: 0.084%), Yahoo 2026-11-10 02:00:00 -> 2026-12-23 00:00:00, days since 30 Nov 24, XM ends 2026-11-27 13:11:00

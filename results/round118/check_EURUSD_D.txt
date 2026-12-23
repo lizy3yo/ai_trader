@@ -1,0 +1,9 @@
+## EURUSD D
+signals that change when later bars are removed: 0 of 870
+plain-loop check: 1 of 145 trades differ
+  block conf 3R : n 120 avg -0.34R win 19% (break-even needs 25%), stop 1.83 ATR, 1.5x cost -0.34R
+  block conf low: n 26 avg -0.58R win 15% (break-even needs 31%), stop 1.52 ATR, 1.5x cost -0.58R
+  block edge 3R : n 191 avg -0.26R win 20% (break-even needs 25%), stop 1.19 ATR, 1.5x cost -0.26R
+  block edge low: n 90 avg -0.25R win 23% (break-even needs 27%), stop 1.09 ATR, 1.5x cost -0.25R
+  block mid  3R : n 171 avg -0.15R win 22% (break-even needs 25%), stop 0.64 ATR, 1.5x cost -0.15R
+  block mid  low: n 166 avg -0.14R win 20% (break-even needs 20%), stop 0.64 ATR, 1.5x cost -0.14R
