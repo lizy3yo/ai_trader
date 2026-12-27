@@ -1,0 +1,106 @@
+== 1h SMA 50, 4h trend
+  2R all  trend 4h   160 trades  43%    48,436 drop   9,566 per   4.5 [  45,088   -2,382    5,730] years up 7/10
+  2R all  trend any  322 trades  36%    28,674 drop  14,134 per   1.8 [  29,763   -4,483    3,394] years up 6/10
+  2R 3-10 trend 4h    58 trades  45%    15,665 drop   5,365 per   2.6 [  13,690   -2,416    4,391] years up 5/10
+  2R 3-10 trend any  128 trades  36%     7,146 drop  11,382 per   0.6 [   5,533   -5,628    7,240] years up 6/10
+  3R all  trend 4h   158 trades  38%    72,285 drop   7,855 per   8.2 [  56,555    1,923   13,807] years up 8/10
+  3R all  trend any  312 trades  29%    49,200 drop  10,276 per   4.3 [  36,598    1,165   11,437] years up 8/10
+  3R 3-10 trend 4h    58 trades  38%    21,902 drop   4,656 per   4.2 [  15,602      517    5,783] years up 7/10
+  3R 3-10 trend any  127 trades  28%     7,942 drop   9,224 per   0.8 [    -763   -1,272    9,977] years up 5/10
+  5R all  trend 4h   151 trades  30%    96,717 drop   6,305 per  13.7 [  61,672   13,409   21,636] years up 10/10
+  5R all  trend any  297 trades  23%    83,192 drop  15,186 per   4.9 [  49,891   18,082   15,219] years up 8/10
+  5R 3-10 trend 4h    57 trades  26%    23,294 drop   5,294 per   3.9 [  16,683    1,759    4,853] years up 7/10
+  5R 3-10 trend any  125 trades  18%     1,515 drop  19,198 per   0.1 [  -4,672   -1,612    7,798] years up 5/10
+   15m  664 trades  19%    58,670 drop  53,697 per   1.0 [  77,498  -21,093    2,265] years up 6/10
+   30m  338 trades  17%   -11,183 drop  46,696 per  -0.2 [ -23,131   -1,526   13,475] years up 5/10
+  by year {2017: 1477, 2018: 27409, 2019: 24494, 2020: 4992, 2021: 1387, 2022: 1913, 2023: 10204, 2024: 3206, 2025: 9634, 2026: 12003}
+  buys   76 trades  26%    31,351 drop   8,134 per   3.4 [  19,857   10,633      861] years up 7/10
+  sells   75 trades  33%    65,366 drop   9,974 per   5.9 [  41,814    2,777   20,775] years up 5/9
+  without its 3 best 71296 | only the candles, no line:  843 trades  21%   115,534 drop  27,682 per   3.7 [  73,801   13,230   28,503] years up 8/10
+== hold BTCUSD_0.25_nb
+   SMA 20    126 trades  17%    -5,081 drop  24,153 per  -0.2 [  -6,603   -7,647    9,168] years up 4/10
+   SMA 30    110 trades  19%    21,869 drop  17,030 per   1.1 [  22,720   11,639  -12,491] years up 7/10
+   SMA 35    106 trades  17%      -289 drop  19,603 per  -0.0 [   3,085   -3,855      481] years up 4/10
+   SMA 40     84 trades  20%    11,194 drop  17,797 per   0.6 [  16,892  -11,146    5,449] years up 5/10
+   SMA 45     87 trades  25%    30,824 drop  13,961 per   2.0 [  21,599       91    9,135] years up 7/10
+   SMA 50     76 trades  33%    63,111 drop   8,704 per   6.5 [  48,728   -2,073   16,457] years up 7/10
+   SMA 55     74 trades  24%    35,593 drop   9,644 per   3.3 [  20,301    2,110   13,182] years up 7/10
+   SMA 60     70 trades  20%    13,519 drop   7,910 per   1.5 [   9,192    3,368      959] years up 4/10
+   SMA 65     57 trades  19%     5,146 drop   9,331 per   0.5 [  -4,863    8,722    1,287] years up 4/10
+   SMA 70     70 trades  14%   -11,292 drop  23,708 per  -0.4 [  -3,681   -4,753   -2,857] years up 4/10
+   SMA 80     67 trades  10%   -21,327 drop  21,327 per  -0.9 [ -13,584   -3,938   -3,806] years up 4/10
+   SMA 100    55 trades  16%       -25 drop  12,274 per  -0.0 [   7,050    3,686  -10,761] years up 5/10
+   EMA 20    162 trades  15%    -7,295 drop  22,131 per  -0.3 [  -6,933   -8,201    7,839] years up 3/10
+   EMA 30    140 trades  22%    30,506 drop  11,941 per   2.3 [  17,584    3,853    9,069] years up 8/10
+   EMA 35    122 trades  20%    13,666 drop  13,017 per   0.9 [  12,562    8,818   -7,714] years up 6/10
+   EMA 40    103 trades  19%    10,232 drop  12,540 per   0.7 [   7,955   -3,126    5,404] years up 4/10
+   EMA 45    104 trades  17%    -1,165 drop  23,252 per  -0.0 [   5,194   -7,004      645] years up 6/10
+   EMA 50     91 trades  23%    23,352 drop  10,435 per   2.0 [  13,101   -1,737   11,988] years up 7/10
+   EMA 55     93 trades  22%    20,305 drop  11,941 per   1.5 [   9,595    2,880    7,829] years up 5/10
+   EMA 60     97 trades  20%     6,016 drop  11,754 per   0.5 [   1,465    7,514   -2,963] years up 5/10
+   EMA 65     84 trades  17%    -8,662 drop  23,370 per  -0.3 [   1,201   -4,644   -5,219] years up 4/9
+   EMA 70     76 trades  16%   -10,119 drop  23,222 per  -0.4 [   2,967   -2,187  -10,899] years up 4/10
+   EMA 80     65 trades  12%   -15,488 drop  20,266 per  -0.7 [ -10,005    1,628   -7,111] years up 2/9
+   EMA 100    54 trades  13%   -11,023 drop  15,639 per  -0.6 [  -7,050   -4,913      940] years up 4/10
+== hold BTCUSD_1.0_nb
+   SMA 20    435 trades  20%    54,459 drop  26,810 per   1.8 [  33,017   -2,093   23,535] years up 8/10
+   SMA 30    317 trades  22%    74,691 drop  24,813 per   2.7 [  58,523   -2,049   18,217] years up 8/10
+   SMA 35    308 trades  22%    67,289 drop  25,447 per   2.4 [  23,352    8,076   35,861] years up 8/10
+   SMA 40    283 trades  23%    75,950 drop  25,045 per   2.7 [  17,303   19,967   38,681] years up 7/10
+   SMA 45    277 trades  23%    73,766 drop  27,861 per   2.4 [  12,518   26,208   35,040] years up 5/10
+   SMA 50    254 trades  26%   106,248 drop  11,323 per   8.4 [  62,276   17,673   26,299] years up 9/10
+   SMA 55    240 trades  23%    70,365 drop  18,006 per   3.5 [  44,678    3,843   21,844] years up 8/10
+   SMA 60    224 trades  24%    69,393 drop  12,439 per   5.0 [  46,887   13,885    8,621] years up 10/10
+   SMA 65    199 trades  22%    53,292 drop  22,990 per   2.1 [  20,756   10,282   22,254] years up 7/10
+   SMA 70    202 trades  20%    30,989 drop  29,580 per   0.9 [  18,031   -3,302   16,260] years up 4/10
+   SMA 80    183 trades  13%   -29,656 drop  44,170 per  -0.6 [ -11,518   -1,888  -16,250] years up 4/10
+   SMA 100   163 trades  12%   -38,598 drop  42,282 per  -0.8 [ -16,080   -6,968  -15,551] years up 3/10
+   EMA 20    438 trades  22%    96,149 drop  14,915 per   5.8 [  58,860   10,640   26,650] years up 9/10
+   EMA 30    347 trades  24%   100,490 drop  18,035 per   5.0 [  44,877   13,949   41,664] years up 8/10
+   EMA 35    311 trades  23%    89,938 drop  18,566 per   4.3 [  50,135   15,012   24,791] years up 9/10
+   EMA 40    294 trades  24%    85,852 drop  15,156 per   5.1 [  50,526    9,198   26,128] years up 9/10
+   EMA 45    272 trades  24%    86,674 drop  15,609 per   5.0 [  49,819    9,456   27,400] years up 7/10
+   EMA 50    247 trades  23%    74,003 drop  15,869 per   4.2 [  45,210    7,015   21,778] years up 9/10
+   EMA 55    244 trades  21%    39,383 drop  22,265 per   1.6 [  28,310   -2,753   13,826] years up 7/10
+   EMA 60    241 trades  21%    34,845 drop  24,477 per   1.3 [  28,824    2,362    3,658] years up 7/10
+   EMA 65    225 trades  17%    -1,266 drop  42,318 per  -0.0 [  13,205   -7,810   -6,661] years up 6/10
+   EMA 70    215 trades  18%     6,905 drop  32,477 per   0.2 [   8,240    2,956   -4,291] years up 5/10
+   EMA 80    207 trades  15%   -19,332 drop  36,343 per  -0.5 [ -19,366   11,191  -11,156] years up 5/10
+   EMA 100   168 trades  15%   -15,248 drop  29,397 per  -0.5 [   1,268   -8,058   -8,458] years up 3/10
+== hold BTCUSD_nb
+   SMA 20    269 trades  18%     4,322 drop  30,022 per   0.1 [  -2,130  -14,706   21,158] years up 5/10
+   SMA 30    211 trades  19%    25,287 drop  18,855 per   1.2 [  19,130   -3,769    9,925] years up 6/10
+   SMA 35    205 trades  18%    -2,666 drop  33,052 per  -0.1 [  -1,221  -10,006    8,562] years up 4/10
+   SMA 40    170 trades  19%    15,353 drop  19,198 per   0.7 [  17,655   -2,379       77] years up 5/10
+   SMA 45    167 trades  25%    55,895 drop  10,491 per   4.8 [  33,977   13,084    8,835] years up 8/10
+   SMA 50    151 trades  30%    96,717 drop   6,305 per  13.7 [  61,672   13,409   21,636] years up 10/10
+   SMA 55    141 trades  26%    71,375 drop   8,383 per   7.6 [  43,008    9,078   19,288] years up 9/10
+   SMA 60    133 trades  22%    32,096 drop  12,587 per   2.3 [  23,621    8,113      362] years up 5/10
+   SMA 65    120 trades  20%    26,186 drop  11,605 per   2.0 [  21,808    4,827     -449] years up 6/10
+   SMA 70    125 trades  21%    28,474 drop  18,411 per   1.4 [  28,650   -4,540    4,364] years up 7/10
+   SMA 80    109 trades  13%   -25,146 drop  26,596 per  -0.8 [ -19,703    4,666  -10,109] years up 4/10
+   SMA 100    93 trades  14%   -10,955 drop  25,997 per  -0.4 [   7,186    1,014  -19,155] years up 4/10
+   EMA 20    302 trades  22%    67,684 drop  12,988 per   4.7 [  37,554   12,832   17,299] years up 7/10
+   EMA 30    245 trades  20%    31,392 drop  13,901 per   2.0 [  26,677    2,794    1,921] years up 6/10
+   EMA 35    203 trades  19%    26,894 drop  20,696 per   1.2 [  32,228    1,689   -7,023] years up 7/10
+   EMA 40    193 trades  19%    15,525 drop  19,377 per   0.7 [  13,992   -4,726    6,259] years up 6/10
+   EMA 45    179 trades  23%    47,225 drop  10,196 per   4.1 [  24,995    5,425   16,805] years up 8/10
+   EMA 50    165 trades  24%    53,826 drop   8,288 per   5.8 [  30,670   10,272   12,884] years up 9/10
+   EMA 55    170 trades  24%    42,586 drop  11,560 per   3.3 [  18,373    7,889   16,323] years up 6/10
+   EMA 60    171 trades  22%    22,724 drop  15,405 per   1.3 [  11,100   10,037    1,588] years up 6/10
+   EMA 65    152 trades  18%      -594 drop  33,556 per  -0.0 [   7,176   -1,349   -6,422] years up 4/10
+   EMA 70    140 trades  16%   -17,647 drop  26,623 per  -0.6 [ -11,120    4,087  -10,614] years up 3/10
+   EMA 80    131 trades  17%    -4,789 drop  20,208 per  -0.2 [  -7,579    8,467   -5,677] years up 6/10
+   EMA 100   101 trades  13%   -20,027 drop  27,440 per  -0.7 [  -8,292   -4,625   -7,110] years up 5/10
+== other markets, 1h SMA 50
+   AUDUSD      150 trades  12%   -33,270 drop  33,270 per  -0.7 [ -15,038      232  -18,465] years up 3/12
+   ETHUSD      163 trades  19%    14,987 drop  17,625 per   0.8 [  15,434     -661      215] years up 7/10
+   EURUSD      132 trades  14%   -20,831 drop  24,265 per  -0.6 [ -21,203    8,422   -8,050] years up 5/12
+   GBPUSD      120 trades  25%    35,646 drop  14,923 per   1.7 [  44,895  -10,680    1,431] years up 7/12
+   GOLD        117 trades  23%    24,127 drop  15,295 per   1.1 [  -1,027    1,279   23,876] years up 7/12
+   NZDUSD      152 trades  12%   -36,116 drop  41,991 per  -0.6 [ -29,109   -8,142    1,135] years up 2/12
+   US100Cash   104 trades  18%     2,530 drop  25,375 per   0.1 [  13,731  -15,559    4,358] years up 4/10
+   US500Cash   118 trades  28%    44,801 drop  13,538 per   3.0 [  43,691   -2,768    3,878] years up 8/10
+   USDCAD      140 trades  21%    19,507 drop  20,291 per   0.7 [  10,113   -1,313   10,707] years up 6/12
+   USDCHF      166 trades  16%   -18,156 drop  32,662 per  -0.4 [  -1,589    1,710  -18,277] years up 4/12
+   USDJPY      157 trades  15%   -26,359 drop  38,869 per  -0.5 [ -15,738   -1,331   -9,291] years up 3/12

@@ -1,0 +1,42 @@
+US500 breakout   lowest lot 0.1: risks $2.79, needs $7 margin at 1:100, last trade 2026-11-25
+ETH breakout     lowest lot 0.01: risks $0.77, needs $0 margin at 1:100, last trade 2026-11-04
+US100 breakout   lowest lot 0.1: risks $15.65, needs $25 margin at 1:100, last trade 2026-11-25
+BTC breakout     lowest lot 0.01: risks $18.23, needs $8 margin at 1:100, last trade 2026-11-04
+Gold breakout    lowest lot 0.01: risks $37.08, needs $41 margin at 1:100, last trade 2026-08-21
+US500 dip-buyer  lowest lot 0.1: risks $26.10, needs $7 margin at 1:100, last trade 2026-11-02
+First push       lowest lot 0.1: risks $8.77, needs $25 margin at 1:100, last trade 2026-11-25
+20/50 Gold       lowest lot 0.01: risks $15.08, needs $41 margin at 1:100, last trade 2026-11-12
+50 Line Bitcoin  lowest lot 0.01: risks $8.97, needs $8 margin at 1:100, last trade 2026-11-19
+Crossover Gold   lowest lot 0.01: risks $51.60, needs $41 margin at 1:100, last trade 2026-11-24
+US500 dip-buyer  worse 0    avg    54 middle    47 worst    23 best   109 | lost half or more at some point   0% | ended down   0% | trades 20 skipped 0
+US500 dip-buyer  worse 0.15 avg    36 middle    28 worst     3 best    94 | lost half or more at some point   0% | ended down   0% | trades 20 skipped 0
+Gold breakout    worse 0    avg   227 middle    60 worst   -96 best  1012 | lost half or more at some point  49% | ended down  49% | trades 14 skipped 11
+Gold breakout    worse 0.15 avg   185 middle   -69 worst   -96 best   923 | lost half or more at some point  51% | ended down  54% | trades 14 skipped 11
+BTC breakout     worse 0    avg   103 middle   -10 worst  -100 best   770 | lost half or more at some point  51% | ended down  51% | trades 21 skipped 7
+BTC breakout     worse 0.15 avg    63 middle   -83 worst   -98 best   718 | lost half or more at some point  69% | ended down  66% | trades 18 skipped 10
+Crossover Gold   worse 0    avg   172 middle   146 worst   -62 best   572 | lost half or more at some point  49% | ended down  49% | trades 10 skipped 9
+Crossover Gold   worse 0.15 avg   131 middle   -59 worst   -83 best   510 | lost half or more at some point  51% | ended down  51% | trades 10 skipped 9
+US100 breakout   worse 0    avg   327 middle   233 worst   -90 best   964 | lost half or more at some point  37% | ended down  26% | trades 150 skipped 42
+US100 breakout   worse 0.15 avg    81 middle   -76 worst   -92 best   741 | lost half or more at some point  77% | ended down  69% | trades 108 skipped 85
+US500 breakout   worse 0    avg    55 middle    40 worst    -7 best   144 | lost half or more at some point   0% | ended down   3% | trades 191 skipped 0
+US500 breakout   worse 0.15 avg    13 middle    -3 worst   -50 best   104 | lost half or more at some point   3% | ended down  54% | trades 191 skipped 0
+First push       worse 0    avg   120 middle   168 worst   -83 best   332 | lost half or more at some point  54% | ended down  34% | trades 151 skipped 61
+First push       worse 0.15 avg   -52 middle   -78 worst   -84 best   163 | lost half or more at some point  91% | ended down  83% | trades 89 skipped 123
+20/50 Gold       worse 0    avg   156 middle   180 worst   -74 best   364 | lost half or more at some point  23% | ended down  17% | trades 15 skipped 2
+20/50 Gold       worse 0.15 avg   127 middle   155 worst   -69 best   339 | lost half or more at some point  26% | ended down  26% | trades 14 skipped 3
+ETH breakout     worse 0    avg    10 middle    11 worst    -7 best    20 | lost half or more at some point   0% | ended down   6% | trades 23 skipped 0
+ETH breakout     worse 0.15 avg     8 middle     9 worst   -10 best    18 | lost half or more at some point   0% | ended down   6% | trades 23 skipped 0
+50 Line Bitcoin  worse 0    avg    61 middle    50 worst   -13 best   156 | lost half or more at some point   9% | ended down   6% | trades 19 skipped 0
+50 Line Bitcoin  worse 0.15 avg    41 middle    31 worst   -35 best   140 | lost half or more at some point  20% | ended down  31% | trades 19 skipped 0
+ALL TEN          worse 0    avg  1303 middle  1678 worst  -100 best  2583 | lost half or more at some point  54% | ended down  29% | trades 559 skipped 188
+ALL TEN          worse 0.15 avg   479 middle   -93 worst  -111 best  1859 | lost half or more at some point  71% | ended down  54% | trades 392 skipped 355
+2017 [[-93, -2, 16, -15, 7, -9, -1, 0, 0, -1, 7, -5, 0], [41, 4, 17, 14, 9, 13, 1, 5, 3, 2, 3, 8, 0], -94, 4] skipped 577
+2018 [[435, 32, 104, -44, -193, -18, 619, -58, 30, -12, 79, 364, 0], [69, 55, 50, 54, 60, 57, 54, 63, 57, 67, 55, 58, 0], 1338, 100] skipped 0
+2019 [[-105, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [16, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], -105, -5] skipped 675
+2020 [[-78, 232, -176, 274, 36, 250, 250, 551, -53, 264, 511, -27, 570], [47, 50, 60, 55, 55, 62, 63, 51, 61, 60, 57, 54, 4], 2604, 18] skipped 37
+2021 [[273, 116, 122, 233, 405, 131, -178, 12, 212, 134, -40, 111, -39], [53, 54, 63, 59, 57, 52, 61, 60, 66, 64, 60, 55, 1], 1493, 91] skipped 0
+2022 [[-36, -42, 44, -62, 0, -2, 3, 0, -1, 2, -1, -2, 0], [57, 21, 30, 25, 0, 2, 2, 3, 2, 2, 1, 3, 0], -96, 2] skipped 585
+2023 [[-40, -4, 82, 116, 243, 296, -88, 179, -19, 466, 125, 90, 0], [37, 34, 50, 62, 58, 63, 55, 67, 61, 72, 66, 57, 0], 1444, 10] skipped 58
+2024 [[67, 77, 244, 400, 257, -294, 158, -28, 919, 135, 114, 34, -5], [47, 55, 61, 66, 57, 55, 69, 62, 65, 65, 58, 55, 3], 2077, 13] skipped 17
+2025 [[-95, -2, -2, 1, 5, -3, 16, 21, -38, 0, -1, -2, 0], [40, 2, 3, 1, 9, 4, 8, 26, 12, 2, 1, 3, 0], -99, 1] skipped 655
+2026 [[316, 159, -103, -169, -38, 288, -300, 444, 50, 146, 478, 0, 0], [66, 51, 66, 59, 59, 59, 70, 54, 61, 63, 50, 0, 0], 1271, 84] skipped 2

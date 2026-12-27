@@ -1,0 +1,63 @@
+starts 157 95 17
+## best 15 on 2017-22
+ETH breakout + US100 breakout + US500 breakout + 20/50 Gold + First push + 50 Line Bitcoin + Gold playbook | 2.5% | 17-22: 2m 40 3m 68 fail 15 | 23-26: 2m 29 3m 44 fail 26 | 26: 3m 35 fail 59
+ETH breakout + US100 breakout + US500 breakout + First push + Crossover Gold | 2.5% | 17-22: 2m 43 3m 66 fail 13 | 23-26: 2m 28 3m 44 fail 16 | 26: 3m 24 fail 59
+ETH breakout + US100 breakout + First push | 2.5% | 17-22: 2m 39 3m 66 fail 12 | 23-26: 2m 16 3m 36 fail 15 | 26: 3m 29 fail 59
+Gold breakout + ETH breakout + US100 breakout + US500 breakout + First push + 50 Line Bitcoin | 2.5% | 17-22: 2m 39 3m 66 fail 18 | 23-26: 2m 32 3m 47 fail 38 | 26: 3m 18 fail 76
+Gold breakout + BTC breakout + ETH breakout + US100 breakout + US500 breakout + First push + 50 Line Bitcoin | 2.5% | 17-22: 2m 40 3m 66 fail 18 | 23-26: 2m 33 3m 49 fail 37 | 26: 3m 12 fail 76
+ETH breakout + US100 breakout + US500 breakout + S&P dip-buyer + 20/50 Gold + First push + 50 Line Bitcoin + Gold playbook | 2.5% | 17-22: 2m 36 3m 66 fail 11 | 23-26: 2m 25 3m 43 fail 24 | 26: 3m 35 fail 59
+Gold breakout + ETH breakout + US100 breakout + US500 breakout + S&P dip-buyer + 20/50 Gold + First push + 50 Line Bitcoin | 2.5% | 17-22: 2m 39 3m 65 fail 15 | 23-26: 2m 28 3m 51 fail 31 | 26: 3m 24 fail 71
+Gold breakout + ETH breakout + US100 breakout + US500 breakout + S&P dip-buyer + First push + 50 Line Bitcoin | 2.5% | 17-22: 2m 38 3m 64 fail 13 | 23-26: 2m 29 3m 46 fail 40 | 26: 3m 18 fail 76
+ETH breakout + US100 breakout + US500 breakout + First push | 2.5% | 17-22: 2m 39 3m 64 fail 17 | 23-26: 2m 21 3m 38 fail 16 | 26: 3m 24 fail 53
+ETH breakout + US100 breakout + US500 breakout + 20/50 Gold + First push + Crossover Gold | 2.5% | 17-22: 2m 42 3m 64 fail 15 | 23-26: 2m 25 3m 41 fail 14 | 26: 3m 18 fail 53
+ETH breakout + US100 breakout + US500 breakout + S&P dip-buyer + 20/50 Gold + First push + 50 Line Bitcoin | 2.5% | 17-22: 2m 39 3m 63 fail 17 | 23-26: 2m 26 3m 43 fail 32 | 26: 3m 24 fail 71
+Gold breakout + ETH breakout + US100 breakout + US500 breakout + First push + Crossover Gold | 2.5% | 17-22: 2m 45 3m 63 fail 12 | 23-26: 2m 37 3m 56 fail 17 | 26: 3m 29 fail 41
+Gold breakout + ETH breakout + US100 breakout + US500 breakout + 20/50 Gold + First push | 2.5% | 17-22: 2m 41 3m 62 fail 17 | 23-26: 2m 27 3m 43 fail 21 | 26: 3m 24 fail 29
+US100 breakout + US500 breakout + S&P dip-buyer + First push + 50 Line Bitcoin + ETH add-on | 2.5% | 17-22: 2m 33 3m 62 fail 19 | 23-26: 2m 17 3m 36 fail 25 | 26: 3m 18 fail 76
+Gold breakout + BTC breakout + ETH breakout + US100 breakout + US500 breakout + S&P dip-buyer + First push + 50 Line Bitcoin | 2.5% | 17-22: 2m 33 3m 62 fail 17 | 23-26: 2m 31 3m 51 fail 29 | 26: 3m 18 fail 76
+## share of the best 1% of mixes that hold each strategy, 2017-22 | and picked the same way on 2023-26
+Gold breakout     51% | 100%
+BTC breakout      20% |  49%
+ETH breakout      93% |  29%
+US100 breakout    93% |  98%
+US500 breakout    93% |  76%
+S&P dip-buyer     49% |  71%
+20/50 Gold        44% |  61%
+First push       100% |  78%
+50 Line Bitcoin   63% |  32%
+Crossover Gold    34% |  98%
+Gold playbook     24% |  54%
+ETH add-on        10% |   7%
+how the best 41 of 2017-22 did in 2023-26: 3m 44% fail 23%; all mixes at their own best size 3m 23% fail 9%
+## average effect of adding a strategy to a mix of 3 or more: 3m 17-22, 3m 23-26, failed 23-26
+Gold breakout    +1.7 +11.7 -0.4
+BTC breakout     -6.2 -7.6 -4.2
+ETH breakout     +0.2 -3.4 -0.4
+US100 breakout   +10.9 +11.5 +2.9
+US500 breakout   +8.1 +8.7 +1.4
+S&P dip-buyer    +0.5 +1.6 -1.7
+20/50 Gold       +2.7 +3.0 -3.0
+First push       +13.2 +6.0 +2.6
+50 Line Bitcoin  +1.1 -0.3 +7.7
+Crossover Gold   +4.0 +4.8 -5.5
+Gold playbook    +0.8 +2.9 -2.4
+ETH add-on       -8.8 -10.2 -4.0
+## pick, one out / one in
+ETH breakout + US100 breakout + US500 breakout + 20/50 Gold + First push + 50 Line Bitcoin + Gold playbook | 2.5% | 17-22: 2m 40 3m 68 fail 15 | 23-26: 2m 29 3m 44 fail 26 | 26: 3m 35 fail 59 | $ a trade: {'ETH breakout': 271, 'US100 breakout': 374, 'US500 breakout': 371, '20/50 Gold': 486, 'First push': 214, '50 Line Bitcoin': 580, 'Gold playbook': 152}
++ Gold breakout | 2.5% | 17-22: 2m 37 3m 62 fail 14 | 23-26: 2m 28 3m 47 fail 35 | 26: 3m 29 fail 59
++ BTC breakout | 2.5% | 17-22: 2m 37 3m 61 fail 19 | 23-26: 2m 28 3m 45 fail 23 | 26: 3m 29 fail 59
+- ETH breakout | 2.5% | 17-22: 2m 32 3m 56 fail 17 | 23-26: 2m 31 3m 45 fail 27 | 26: 3m 47 fail 47
+- US100 breakout | 2% | 17-22: 2m 22 3m 40 fail 2 | 23-26: 2m 9 3m 28 fail 17 | 26: 3m 18 fail 65
+- US500 breakout | 2% | 17-22: 2m 22 3m 40 fail 1 | 23-26: 2m 13 3m 28 fail 25 | 26: 3m 12 fail 76
++ S&P dip-buyer | 2.5% | 17-22: 2m 36 3m 66 fail 11 | 23-26: 2m 25 3m 43 fail 24 | 26: 3m 35 fail 59
+- 20/50 Gold | 2% | 17-22: 2m 20 3m 39 fail 3 | 23-26: 2m 12 3m 25 fail 14 | 26: 3m 24 fail 76
+- First push | 2% | 17-22: 2m 21 3m 46 fail 3 | 23-26: 2m 20 3m 38 fail 22 | 26: 3m 47 fail 47
+- 50 Line Bitcoin | 2.5% | 17-22: 2m 34 3m 55 fail 14 | 23-26: 2m 26 3m 41 fail 8 | 26: 3m 29 fail 24
++ Crossover Gold | 2.5% | 17-22: 2m 39 3m 62 fail 16 | 23-26: 2m 34 3m 48 fail 22 | 26: 3m 41 fail 47
+- Gold playbook | 2% | 17-22: 2m 27 3m 56 fail 5 | 23-26: 2m 17 3m 29 fail 14 | 26: 3m 18 fail 71
++ ETH add-on | 2% | 17-22: 2m 22 3m 42 fail 13 | 23-26: 2m 12 3m 28 fail 27 | 26: 3m 18 fail 76
+## known mixes
+Gold breakout + BTC breakout + ETH breakout + US100 breakout + US500 breakout + S&P dip-buyer | 2.5% | 17-22: 2m 26 3m 45 fail 20 | 23-26: 2m 26 3m 41 fail 35 | 26: 3m 18 fail 76
+Gold breakout + BTC breakout + ETH breakout + US100 breakout + US500 breakout + S&P dip-buyer + First push | 2.5% | 17-22: 2m 36 3m 61 fail 13 | 23-26: 2m 28 3m 42 fail 24 | 26: 3m 18 fail 76
+Gold breakout + BTC breakout + ETH breakout + US100 breakout + US500 breakout + S&P dip-buyer + 20/50 Gold + First push | 2.5% | 17-22: 2m 34 3m 52 fail 18 | 23-26: 2m 31 3m 44 fail 27 | 26: 3m 12 fail 76
+Gold breakout + BTC breakout + ETH breakout + US100 breakout + US500 breakout + S&P dip-buyer + 20/50 Gold | 2% | 17-22: 2m 18 3m 36 fail 16 | 23-26: 2m 21 3m 37 fail 12 | 26: 3m 29 fail 6

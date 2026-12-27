@@ -1,0 +1,1 @@
+60 random starts, sets and risks: exam different 0, funded different 0, setups alone against round 127 different 0; endings seen {'fail day': 7, 'total': 5, 'pass': 50, 'alive': 47, 'day': 7, 'open': 1, 'fail total': 2, 'guard': 1}

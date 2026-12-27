@@ -1,0 +1,27 @@
+  GOLD 1.5x spread 15m 20/50 PULL +checks 5R:  165 trades, wins 27%, $ a trade 20.2 / 13.8 / 18.8 (all 18.6, t 2.7), $ a month 27 / 20 / 27 (average 25.8), losses in a row 9, worst drop $344
+  GOLD 1.5x spread 15m 20/50/200 PULL +checks 5R:  141 trades, wins 29%, $ a trade 21.5 / 23.1 / 30.3 (all 23.6, t 3.1), $ a month 25 / 27 / 37 (average 28.0), losses in a row 9, worst drop $344
+  BTCUSD 15m 20/50 PULL +checks 5R:  241 trades, wins 15%, $ a trade -4.8 / -5.9 / 4.9 (all -2.3, t -0.5), $ a month -8 / -12 / 14 (average -4.7), losses in a row 27, worst drop $1,123
+  BTCUSD 15m 20/50/200 PULL +checks 5R:  211 trades, wins 16%, $ a trade -4.5 / -5.8 / 6.7 (all -1.6, t -0.3), $ a month -7 / -11 / 17 (average -2.9), losses in a row 25, worst drop $997
+  ETHUSD 15m 20/50 PULL +checks 5R:  246 trades, wins 19%, $ a trade 8.2 / -1.1 / -4.9 (all 2.6, t 0.5), $ a month 14 / -3 / -13 (average 5.3), losses in a row 20, worst drop $836
+  ETHUSD 15m 20/50/200 PULL +checks 5R:  213 trades, wins 20%, $ a trade 10.0 / 1.8 / -4.8 (all 4.5, t 0.8), $ a month 15 / 4 / -10 (average 8.0), losses in a row 18, worst drop $874
+  GOLD 1.5x spread 1h 5/100 PULL no checks 5R:  467 trades, wins 22%, $ a trade 1.6 / 8.8 / 33.4 (all 9.2, t 2.5), $ a month 7 / 32 / 134 (average 36.2), losses in a row 26, worst drop $1,201
+  GOLD 1.5x spread 1h 34/100 PULL no checks 5R:  127 trades, wins 27%, $ a trade 8.4 / 1.6 / 47.4 (all 16.6, t 2.2), $ a month 10 / 1 / 60 (average 17.8), losses in a row 20, worst drop $712
+  GOLD 1.5x spread 1h 5/8 CROSS no checks 5R:  942 trades, wins 18%, $ a trade -0.6 / -1.8 / 12.0 (all 1.6, t 0.7), $ a month -5 / -15 / 95 (average 12.5), losses in a row 31, worst drop $2,705
+  GOLD 1.5x spread 1h 8/89 PULL no checks 5R:  370 trades, wins 23%, $ a trade 1.0 / 10.4 / 32.7 (all 9.6, t 2.3), $ a month 3 / 33 / 111 (average 29.9), losses in a row 21, worst drop $1,051
+  GOLD 1.5x spread 1h 20/50/200 CROSS +checks 3R:  148 trades, wins 34%, $ a trade 12.9 / 8.0 / 7.0 (all 10.9, t 2.2), $ a month 17 / 9 / 8 (average 13.6), losses in a row 9, worst drop $383
+  GOLD 1.5x spread 1h 20/50 CROSS +checks 3R:  144 trades, wins 33%, $ a trade 11.5 / 3.5 / 13.3 (all 10.2, t 2.0), $ a month 14 / 4 / 15 (average 12.4), losses in a row 11, worst drop $479
+  GOLD 1.5x spread 1h 13/20 CROSS +checks 5R:  295 trades, wins 24%, $ a trade 11.2 / 10.3 / 15.8 (all 11.9, t 2.5), $ a month 27 / 25 / 41 (average 29.6), losses in a row 20, worst drop $655
+  BTCUSD 1h 5/100 PULL no checks 5R:  525 trades, wins 21%, $ a trade 5.4 / -0.3 / 12.4 (all 5.6, t 1.6), $ a month 21 / -2 / 63 (average 24.7), losses in a row 23, worst drop $977
+  BTCUSD 1h 34/100 PULL no checks 5R:  214 trades, wins 23%, $ a trade 12.9 / 2.3 / 10.9 (all 9.8, t 1.8), $ a month 18 / 5 / 29 (average 17.7), losses in a row 14, worst drop $626
+  BTCUSD 1h 5/8 CROSS no checks 5R:  939 trades, wins 19%, $ a trade 5.3 / -0.5 / -0.8 (all 2.4, t 0.9), $ a month 35 / -5 / -8 (average 18.6), losses in a row 23, worst drop $2,029
+  BTCUSD 1h 8/89 PULL no checks 5R:  456 trades, wins 23%, $ a trade 10.6 / 4.4 / 11.2 (all 9.3, t 2.4), $ a month 37 / 19 / 49 (average 35.7), losses in a row 20, worst drop $852
+  BTCUSD 1h 20/50/200 CROSS +checks 3R:  163 trades, wins 24%, $ a trade 1.6 / -1.5 / -10.4 (all -2.6, t -0.6), $ a month 2 / -3 / -20 (average -3.5), losses in a row 13, worst drop $1,070
+  BTCUSD 1h 20/50 CROSS +checks 3R:  158 trades, wins 22%, $ a trade -4.7 / -1.6 / -10.9 (all -5.7, t -1.3), $ a month -5 / -3 / -22 (average -7.6), losses in a row 13, worst drop $1,333
+  BTCUSD 1h 13/20 CROSS +checks 5R:  327 trades, wins 20%, $ a trade 9.6 / 1.0 / -1.3 (all 4.5, t 1.0), $ a month 20 / 4 / -4 (average 12.3), losses in a row 19, worst drop $1,262
+  ETHUSD 1h 5/100 PULL no checks 5R:  552 trades, wins 19%, $ a trade 3.6 / 0.3 / 5.3 (all 3.2, t 1.0), $ a month 14 / 2 / 31 (average 14.7), losses in a row 22, worst drop $1,109
+  ETHUSD 1h 34/100 PULL no checks 5R:  208 trades, wins 17%, $ a trade 9.0 / -11.2 / -1.4 (all 1.0, t 0.2), $ a month 12 / -25 / -3 (average 1.7), losses in a row 20, worst drop $1,540
+  ETHUSD 1h 5/8 CROSS no checks 5R: 1010 trades, wins 19%, $ a trade 7.0 / -10.9 / 3.6 (all 1.0, t 0.4), $ a month 48 / -133 / 34 (average 8.9), losses in a row 24, worst drop $4,387
+  ETHUSD 1h 8/89 PULL no checks 5R:  456 trades, wins 19%, $ a trade 3.3 / 4.5 / 8.3 (all 4.7, t 1.3), $ a month 11 / 19 / 39 (average 18.2), losses in a row 15, worst drop $710
+  ETHUSD 1h 20/50/200 CROSS +checks 3R:  167 trades, wins 23%, $ a trade 0.4 / -12.0 / -4.7 (all -4.1, t -0.9), $ a month 0 / -21 / -9 (average -5.7), losses in a row 18, worst drop $1,253
+  ETHUSD 1h 20/50 CROSS +checks 3R:  158 trades, wins 23%, $ a trade -0.7 / -12.0 / -2.5 (all -4.2, t -0.9), $ a month -1 / -22 / -4 (average -5.6), losses in a row 17, worst drop $1,038
+  ETHUSD 1h 13/20 CROSS +checks 5R:  318 trades, wins 17%, $ a trade 6.8 / -18.3 / 3.7 (all -1.1, t -0.3), $ a month 14 / -69 / 12 (average -3.0), losses in a row 42, worst drop $2,149

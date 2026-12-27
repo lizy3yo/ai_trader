@@ -1,0 +1,68 @@
+=== GOLD: random entries with the 4h trend, 5R: $2.1 a trade, wins 19%
+  8/50     330 trades, wins 21%, $ a trade -1.4 / 1.7 / 29.1 (all 5.8, t 1.4), $ a month -4 / 5 / 89 (average 16.1), losses in a row 25, worst drop $1,512 | random as good 18.1%
+  8/89     371 trades, wins 23%, $ a trade 1.8 / 10.5 / 32.7 (all 10.0, t 2.4), $ a month 5 / 33 / 111 (average 31.2), losses in a row 21, worst drop $1,052 | random as good 2.1%
+  8/100    366 trades, wins 22%, $ a trade 1.1 / 2.9 / 32.8 (all 8.2, t 2.0), $ a month 3 / 8 / 111 (average 25.1), losses in a row 20, worst drop $1,061 | random as good 7.0%
+  8/144    381 trades, wins 19%, $ a trade -1.5 / -4.0 / 19.5 (all 1.9, t 0.5), $ a month -5 / -12 / 60 (average 6.2), losses in a row 20, worst drop $1,198 | random as good 50.6%
+  9/50     318 trades, wins 21%, $ a trade -1.4 / 1.5 / 30.1 (all 6.1, t 1.4), $ a month -3 / 4 / 90 (average 16.2), losses in a row 23, worst drop $1,478 | random as good 16.4%
+  9/89     357 trades, wins 23%, $ a trade 2.9 / 8.2 / 31.8 (all 10.1, t 2.4), $ a month 8 / 24 / 105 (average 30.2), losses in a row 21, worst drop $854 | random as good 2.1%
+  9/100    347 trades, wins 23%, $ a trade 3.1 / 4.5 / 31.0 (all 9.3, t 2.2), $ a month 9 / 12 / 100 (average 27.2), losses in a row 19, worst drop $860 | random as good 3.9%
+  9/144    370 trades, wins 19%, $ a trade -0.5 / -3.2 / 21.0 (all 3.0, t 0.8), $ a month -2 / -9 / 63 (average 9.4), losses in a row 20, worst drop $1,097 | random as good 41.3%
+  10/50    303 trades, wins 21%, $ a trade 0.7 / 1.9 / 23.1 (all 5.9, t 1.3), $ a month 2 / 6 / 67 (average 15.1), losses in a row 23, worst drop $1,312 | random as good 19.5%
+  10/89    333 trades, wins 23%, $ a trade 4.3 / 7.2 / 31.8 (all 10.6, t 2.4), $ a month 12 / 20 / 97 (average 29.8), losses in a row 20, worst drop $847 | random as good 2.0%
+  10/100   327 trades, wins 23%, $ a trade 5.1 / 1.2 / 30.1 (all 9.9, t 2.3), $ a month 14 / 3 / 94 (average 27.2), losses in a row 20, worst drop $817 | random as good 3.6%
+  10/144   353 trades, wins 19%, $ a trade -0.6 / -2.3 / 18.9 (all 2.9, t 0.7), $ a month -2 / -6 / 56 (average 8.5), losses in a row 19, worst drop $901 | random as good 42.2%
+  13/50    260 trades, wins 21%, $ a trade 0.7 / 2.5 / 22.9 (all 6.0, t 1.3), $ a month 1 / 6 / 57 (average 13.1), losses in a row 19, worst drop $1,192 | random as good 20.5%
+  13/89    301 trades, wins 24%, $ a trade 3.8 / 7.0 / 31.9 (all 10.7, t 2.3), $ a month 9 / 18 / 93 (average 27.1), losses in a row 18, worst drop $808 | random as good 2.4%
+  13/100   294 trades, wins 22%, $ a trade 1.2 / -1.9 / 30.8 (all 7.2, t 1.6), $ a month 3 / -4 / 87 (average 17.8), losses in a row 20, worst drop $945 | random as good 12.7%
+  13/144   326 trades, wins 19%, $ a trade -3.6 / -1.5 / 23.4 (all 2.2, t 0.5), $ a month -10 / -4 / 67 (average 6.1), losses in a row 17, worst drop $1,376 | random as good 48.1%
+=== BTCUSD: random entries with the 4h trend, 5R: $2.6 a trade, wins 19%
+  8/50     429 trades, wins 20%, $ a trade 2.8 / 4.8 / 10.4 (all 5.2, t 1.4), $ a month 9 / 21 / 49 (average 18.7), losses in a row 35, worst drop $1,162 | random as good 24.6%
+  8/89     456 trades, wins 23%, $ a trade 10.6 / 4.4 / 11.2 (all 9.3, t 2.4), $ a month 37 / 19 / 49 (average 35.7), losses in a row 20, worst drop $852 | random as good 3.9%
+  8/100    485 trades, wins 21%, $ a trade 7.2 / 1.7 / 9.6 (all 6.5, t 1.8), $ a month 27 / 8 / 45 (average 26.4), losses in a row 22, worst drop $956 | random as good 13.6%
+  8/144    513 trades, wins 21%, $ a trade 8.1 / -3.8 / 9.4 (all 5.8, t 1.6), $ a month 31 / -18 / 53 (average 25.1), losses in a row 24, worst drop $2,039 | random as good 16.6%
+  9/50     399 trades, wins 20%, $ a trade 3.6 / 4.8 / 9.4 (all 5.4, t 1.4), $ a month 10 / 19 / 43 (average 18.2), losses in a row 31, worst drop $1,024 | random as good 23.1%
+  9/89     434 trades, wins 23%, $ a trade 11.4 / 5.5 / 11.2 (all 10.0, t 2.5), $ a month 37 / 23 / 49 (average 36.5), losses in a row 19, worst drop $695 | random as good 2.5%
+  9/100    459 trades, wins 22%, $ a trade 8.4 / 3.7 / 10.4 (all 7.8, t 2.1), $ a month 29 / 16 / 48 (average 30.0), losses in a row 21, worst drop $812 | random as good 8.5%
+  9/144    498 trades, wins 21%, $ a trade 9.7 / -3.3 / 8.2 (all 6.5, t 1.8), $ a month 35 / -15 / 47 (average 27.0), losses in a row 17, worst drop $1,536 | random as good 13.3%
+  10/50    369 trades, wins 20%, $ a trade 2.6 / 5.2 / 10.6 (all 5.3, t 1.3), $ a month 7 / 20 / 43 (average 16.3), losses in a row 27, worst drop $889 | random as good 25.6%
+  10/89    416 trades, wins 23%, $ a trade 11.3 / 6.4 / 8.3 (all 9.5, t 2.4), $ a month 35 / 25 / 35 (average 33.1), losses in a row 20, worst drop $674 | random as good 4.4%
+  10/100   450 trades, wins 21%, $ a trade 9.3 / -3.3 / 8.2 (all 6.3, t 1.7), $ a month 31 / -13 / 40 (average 23.9), losses in a row 20, worst drop $1,178 | random as good 16.7%
+  10/144   481 trades, wins 20%, $ a trade 8.9 / -3.7 / 6.1 (all 5.4, t 1.5), $ a month 30 / -16 / 34 (average 21.7), losses in a row 17, worst drop $1,633 | random as good 21.0%
+  13/50    308 trades, wins 20%, $ a trade 0.0 / 6.7 / 12.1 (all 4.6, t 1.0), $ a month 0 / 20 / 41 (average 12.0), losses in a row 20, worst drop $739 | random as good 32.2%
+  13/89    386 trades, wins 22%, $ a trade 9.5 / 2.5 / 11.6 (all 8.6, t 2.1), $ a month 28 / 9 / 48 (average 27.8), losses in a row 22, worst drop $1,171 | random as good 7.0%
+  13/100   405 trades, wins 22%, $ a trade 10.7 / 1.1 / 10.1 (all 8.4, t 2.1), $ a month 31 / 4 / 47 (average 28.6), losses in a row 26, worst drop $1,008 | random as good 7.1%
+  13/144   443 trades, wins 21%, $ a trade 9.8 / 1.4 / 7.6 (all 7.3, t 1.9), $ a month 30 / 6 / 40 (average 27.3), losses in a row 19, worst drop $1,436 | random as good 9.9%
+=== ETHUSD: random entries with the 4h trend, 5R: $-0.1 a trade, wins 17%
+  8/50     407 trades, wins 18%, $ a trade 2.7 / 2.3 / 0.9 (all 2.2, t 0.6), $ a month 8 / 9 / 4 (average 7.4), losses in a row 22, worst drop $964 | random as good 26.9%
+  8/89     456 trades, wins 19%, $ a trade 3.3 / 4.5 / 8.3 (all 4.7, t 1.3), $ a month 11 / 19 / 39 (average 18.2), losses in a row 15, worst drop $710 | random as good 8.6%
+  8/100    490 trades, wins 19%, $ a trade 3.4 / 4.4 / 3.7 (all 3.7, t 1.1), $ a month 12 / 22 / 19 (average 15.4), losses in a row 17, worst drop $824 | random as good 13.4%
+  8/144    493 trades, wins 19%, $ a trade 2.3 / 0.1 / 5.8 (all 2.5, t 0.7), $ a month 8 / 1 / 29 (average 10.3), losses in a row 23, worst drop $820 | random as good 20.8%
+  9/50     372 trades, wins 17%, $ a trade -1.3 / 4.6 / 0.7 (all 0.4, t 0.1), $ a month -4 / 15 / 3 (average 1.2), losses in a row 23, worst drop $1,237 | random as good 43.9%
+  9/89     447 trades, wins 19%, $ a trade 2.4 / 5.8 / 6.5 (all 4.2, t 1.1), $ a month 8 / 24 / 31 (average 15.7), losses in a row 16, worst drop $862 | random as good 12.6%
+  9/100    467 trades, wins 18%, $ a trade 1.6 / 5.3 / 0.1 (all 2.2, t 0.6), $ a month 5 / 26 / 1 (average 8.5), losses in a row 18, worst drop $1,244 | random as good 24.3%
+  9/144    468 trades, wins 19%, $ a trade 3.8 / -0.2 / 5.4 (all 3.1, t 0.9), $ a month 12 / -1 / 25 (average 12.1), losses in a row 25, worst drop $846 | random as good 18.2%
+  10/50    345 trades, wins 17%, $ a trade -1.6 / 0.1 / 2.1 (all -0.4, t -0.1), $ a month -4 / 0 / 7 (average -1.2), losses in a row 22, worst drop $1,399 | random as good 52.0%
+  10/89    425 trades, wins 19%, $ a trade 2.5 / 3.7 / 6.9 (all 3.9, t 1.0), $ a month 8 / 15 / 31 (average 13.8), losses in a row 17, worst drop $932 | random as good 13.8%
+  10/100   446 trades, wins 18%, $ a trade 2.0 / 3.9 / 0.7 (all 2.1, t 0.6), $ a month 6 / 18 / 4 (average 8.0), losses in a row 18, worst drop $1,232 | random as good 26.6%
+  10/144   444 trades, wins 19%, $ a trade 3.5 / -0.1 / 5.4 (all 2.9, t 0.8), $ a month 11 / -1 / 24 (average 10.9), losses in a row 25, worst drop $1,000 | random as good 19.9%
+  13/50    279 trades, wins 18%, $ a trade 0.7 / 0.8 / 2.0 (all 1.0, t 0.2), $ a month 1 / 2 / 6 (average 2.4), losses in a row 18, worst drop $1,017 | random as good 40.6%
+  13/89    376 trades, wins 18%, $ a trade 2.0 / 2.6 / 2.1 (all 2.2, t 0.6), $ a month 6 / 9 / 8 (average 6.9), losses in a row 19, worst drop $944 | random as good 27.4%
+  13/100   393 trades, wins 18%, $ a trade 2.0 / 2.0 / -1.5 (all 1.2, t 0.3), $ a month 6 / 9 / -6 (average 3.9), losses in a row 32, worst drop $1,272 | random as good 36.3%
+  13/144   405 trades, wins 19%, $ a trade 3.8 / 0.5 / 3.4 (all 2.8, t 0.7), $ a month 11 / 2 / 14 (average 9.6), losses in a row 27, worst drop $894 | random as good 22.0%
+=== the three markets together ($33 on each trade)
+  8/50    1166 trades, wins 20%, $ a trade 1.5 / 3.1 / 11.7 (all 4.3, t 1.9), $ a month 13 / 35 / 141 (average 42.2), losses in a row 26, worst drop $2,266 | months like the breakout's 0.22, with the breakout $177 a month, worst drop $2,177 (breakout alone $134, $670)
+  8/89    1283 trades, wins 22%, $ a trade 5.4 / 6.0 / 15.9 (all 7.9, t 3.5), $ a month 53 / 71 / 199 (average 85.1), losses in a row 33, worst drop $1,707 | months like the breakout's 0.24, with the breakout $219 a month, worst drop $1,793 (breakout alone $134, $670)
+  8/100   1341 trades, wins 21%, $ a trade 4.1 / 3.1 / 13.2 (all 5.9, t 2.8), $ a month 42 / 38 / 175 (average 66.9), losses in a row 33, worst drop $1,732 | months like the breakout's 0.28, with the breakout $201 a month, worst drop $1,907 (breakout alone $134, $670)
+  8/144   1387 trades, wins 19%, $ a trade 3.2 / -2.2 / 10.3 (all 3.6, t 1.7), $ a month 33 / -29 / 142 (average 41.6), losses in a row 36, worst drop $2,664 | months like the breakout's 0.29, with the breakout $176 a month, worst drop $2,176 (breakout alone $134, $670)
+  9/50    1089 trades, wins 19%, $ a trade 0.3 / 3.8 / 11.9 (all 3.9, t 1.7), $ a month 2 / 38 / 136 (average 35.6), losses in a row 32, worst drop $2,325 | months like the breakout's 0.21, with the breakout $170 a month, worst drop $2,235 (breakout alone $134, $670)
+  9/89    1238 trades, wins 22%, $ a trade 5.6 / 6.3 / 14.8 (all 7.9, t 3.5), $ a month 53 / 71 / 185 (average 82.4), losses in a row 33, worst drop $1,533 | months like the breakout's 0.25, with the breakout $217 a month, worst drop $1,620 (breakout alone $134, $670)
+  9/100   1273 trades, wins 21%, $ a trade 4.5 / 4.6 / 11.6 (all 6.1, t 2.8), $ a month 43 / 54 / 149 (average 65.7), losses in a row 32, worst drop $1,567 | months like the breakout's 0.27, with the breakout $200 a month, worst drop $1,741 (breakout alone $134, $670)
+  9/144   1336 trades, wins 20%, $ a trade 4.5 / -2.0 / 10.1 (all 4.3, t 2.0), $ a month 45 / -25 / 136 (average 48.6), losses in a row 32, worst drop $2,083 | months like the breakout's 0.29, with the breakout $183 a month, worst drop $1,696 (breakout alone $134, $670)
+  10/50   1017 trades, wins 19%, $ a trade 0.5 / 2.6 / 11.3 (all 3.5, t 1.5), $ a month 4 / 25 / 118 (average 30.3), losses in a row 29, worst drop $2,115 | months like the breakout's 0.24, with the breakout $165 a month, worst drop $1,983 (breakout alone $134, $670)
+  10/89   1174 trades, wins 22%, $ a trade 6.1 / 5.6 / 13.8 (all 7.8, t 3.3), $ a month 55 / 59 / 163 (average 76.7), losses in a row 31, worst drop $1,366 | months like the breakout's 0.28, with the breakout $211 a month, worst drop $1,602 (breakout alone $134, $670)
+  10/100  1223 trades, wins 21%, $ a trade 5.6 / 0.7 / 10.7 (all 5.8, t 2.6), $ a month 51 / 8 / 138 (average 59.1), losses in a row 31, worst drop $1,589 | months like the breakout's 0.25, with the breakout $194 a month, worst drop $1,770 (breakout alone $134, $670)
+  10/144  1278 trades, wins 20%, $ a trade 4.1 / -1.9 / 8.8 (all 3.8, t 1.8), $ a month 39 / -23 / 114 (average 41.1), losses in a row 29, worst drop $1,840 | months like the breakout's 0.26, with the breakout $176 a month, worst drop $1,592 (breakout alone $134, $670)
+  13/50    847 trades, wins 20%, $ a trade 0.5 / 3.6 / 11.8 (all 3.9, t 1.5), $ a month 3 / 29 / 103 (average 27.6), losses in a row 32, worst drop $1,743 | months like the breakout's 0.26, with the breakout $162 a month, worst drop $1,726 (breakout alone $134, $670)
+  13/89   1063 trades, wins 21%, $ a trade 5.3 / 3.8 / 13.6 (all 6.9, t 2.8), $ a month 43 / 36 / 149 (average 61.8), losses in a row 32, worst drop $1,697 | months like the breakout's 0.24, with the breakout $196 a month, worst drop $1,542 (breakout alone $134, $670)
+  13/100  1092 trades, wins 21%, $ a trade 4.9 / 0.8 / 11.1 (all 5.5, t 2.3), $ a month 39 / 8 / 128 (average 50.2), losses in a row 31, worst drop $1,657 | months like the breakout's 0.25, with the breakout $185 a month, worst drop $1,674 (breakout alone $134, $670)
+  13/144  1174 trades, wins 20%, $ a trade 3.6 / 0.4 / 10.0 (all 4.4, t 1.9), $ a month 31 / 4 / 121 (average 43.0), losses in a row 28, worst drop $1,759 | months like the breakout's 0.29, with the breakout $177 a month, worst drop $1,805 (breakout alone $134, $670)

@@ -1,0 +1,8 @@
+== BTCUSD: 3189 versions, 11% make money, average trade -99 | sweep better than the same inverse gap with no sweep in 64%, by +27 a trade | up in all 3 periods 21, of these 5+ per $100: 0
+   best 50 of 2015-22 made 97,282, then 2023-26 -59,319, still up 14%
+15m   H4    NOW SWEEP with all 5R 0 280 30.0 123.3 144.3 34512.5 11683.7 2.7 16701.7  6164.3 11646.5
+ 1h  ANY RETEST   ATR with all 5R 0 756 20.9 124.3  50.1 93963.6 32596.5 2.6 86655.8  1996.7  5311.2
+ 1h  ANY RETEST SWEEP with all 5R 0 692 23.1 126.2  50.6 87320.0 35002.6 2.2 79816.6  2332.0  5171.5
+15m   H4    NOW   ATR with all 5R 0 285 26.7 148.5 143.7 42319.3 17320.5 2.2 19240.5 10468.3 12610.4
+ 1h ASIA RETEST SWEEP with all 2R 0 503 37.0  62.5  56.6 31455.1 14043.7 2.0 27103.0  1724.4  2627.6
+15m   H4 RETEST   ATR with all 2R 0 233 38.6  87.3  95.6 20341.4 11718.0 1.6  6174.4 11850.2  2316.8

@@ -1,0 +1,17 @@
+entries: engine 269 own 269 same 269 | only engine [] | only own []
+1.5R: same winner or loser 269 of 269
+     0 minutes late: 239 trades 52% $52,000 drop 6,674 [30,468 10,347 11,184] (no overnight fee)
+     5 minutes late: 241 trades 51% $46,740 drop 8,549 [27,839 8,839 10,063] (no overnight fee)
+    15 minutes late: 242 trades 51% $49,737 drop 9,644 [29,714 8,839 11,184] (no overnight fee)
+    30 minutes late: 241 trades 50% $44,874 drop 11,141 [27,478 8,839 8,558] (no overnight fee)
+    60 minutes late: 238 trades 49% $39,635 drop 12,299 [21,485 9,592 8,558] (no overnight fee)
+   120 minutes late: 231 trades 52% $50,537 drop 12,299 [28,620 9,226 12,692] (no overnight fee)
+   240 minutes late: 233 trades 51% $47,137 drop 12,705 [27,094 7,351 12,692] (no overnight fee)
+2R: same winner or loser 268 of 269
+     0 minutes late: 231 trades 46% $64,046 drop 9,299 [35,010 13,347 15,688] (no overnight fee)
+     5 minutes late: 234 trades 46% $64,031 drop 9,299 [38,001 9,589 16,441] (no overnight fee)
+    15 minutes late: 235 trades 46% $65,528 drop 9,269 [40,251 9,589 15,688] (no overnight fee)
+    30 minutes late: 234 trades 44% $52,786 drop 9,299 [29,015 9,589 14,183] (no overnight fee)
+    60 minutes late: 230 trades 44% $53,556 drop 9,299 [29,772 9,601 14,183] (no overnight fee)
+   120 minutes late: 224 trades 44% $53,570 drop 12,331 [29,024 9,601 14,945] (no overnight fee)
+   240 minutes late: 227 trades 45% $58,040 drop 13,830 [32,742 7,351 17,947] (no overnight fee)

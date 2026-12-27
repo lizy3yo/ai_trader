@@ -1,0 +1,3 @@
+GOLD: trades vs the plain engine 1200, different 0 | signals vs a plain walk 33797, different 0 | agreed trade 2026-02-20 00:00 in the list: True | wrong trade 2026-02-18 23:00 in the list: False
+EURUSD: trades vs the plain engine 1200, different 0 | signals vs a plain walk 34134, different 0
+BTCUSD: trades vs the plain engine 1200, different 0 | signals vs a plain walk 37161, different 0

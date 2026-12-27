@@ -1,0 +1,86 @@
+Round 122: 4h 200 EMA trend filter + EMA crossover entries. $ = R x $33 a trade, today's XM costs. 2017-22 / 2023-24 / 2025-26
+Setting = chart, 4h trend, crossover, candle, stop, exit. 11,520 per group. HOLD = until a 4h close on the other side of the 200, FLIP = until the EMAs cross back
+=================== FX: 179,737,882 trades, positive in all periods 12 of 11,520 | gate 0 (random entries: 0)
+  all trades $ -11.58 / -12.19 / -13.02 | random entries in the same trend $ -12.38 / -13.53 / -14.22
+  4h trend: NONE -11.53 / -12.21 / -12.66 | P200 -11.64 / -12.14 / -13.20 | P200X -11.61 / -12.20 / -13.48
+  chart   : 5m -14.42 / -15.09 / -15.74 | 15m -8.39 / -9.31 / -10.24 | 30m -5.48 / -5.99 / -7.10 | 1h -3.59 / -3.56 / -4.83 | 4h -1.83 / -2.30 / -4.24
+  candle  : NONE -11.78 / -12.47 / -13.21 | COLOR -11.55 / -12.16 / -12.98 | CLOSE -11.39 / -11.94 / -12.83 | ENGULF -11.56 / -12.12 / -13.04
+  stop    : ATR2 -12.20 / -12.75 / -13.73 | LOW1 -10.88 / -11.55 / -12.21
+  exit    : 1R -11.36 / -12.00 / -12.53 | 2R -11.45 / -12.21 / -12.87 | 3R -11.58 / -12.31 / -13.09 | 5R -11.71 / -12.18 / -13.33 | HOLD -12.17 / -11.25 / -15.24 | FLIP -11.65 / -12.52 / -12.72
+  THE USER'S RULE, 20/50 crossover, no candle, average of both stops and all exits:
+    NONE : 5m -14.57 / -15.28 / -15.83 | 15m -7.82 / -9.78 / -10.06 | 30m -5.78 / -5.28 / -6.34 | 1h -3.00 / -4.26 / -5.13 | 4h -3.17 / -5.08 / -7.09
+    P200 : 5m -14.83 / -15.47 / -16.22 | 15m -7.91 / -8.59 / -11.05 | 30m -5.74 / -5.05 / -6.77 | 1h -3.29 / -1.69 / -5.20 | 4h -1.49 / -3.55 / -4.79
+    P200X: 5m -14.67 / -15.19 / -16.33 | 15m -7.36 / -9.26 / -10.89 | 30m -5.59 / -4.59 / -7.07 | 1h -2.30 / +0.72 / -4.75 | 4h -1.66 / -3.76 / -4.95
+    P200 5m : 1R -14.51 / -14.94 / -15.35 | 2R -14.48 / -15.41 / -15.67 | 3R -14.59 / -15.72 / -16.23 | 5R -14.69 / -16.03 / -16.72 | HOLD -18.21 / -12.83 / -19.57 | FLIP -14.58 / -16.19 / -15.94
+    P200 15m: 1R -7.59 / -9.53 / -10.89 | 2R -7.46 / -9.54 / -11.35 | 3R -7.71 / -9.04 / -11.23 | 5R -8.33 / -7.76 / -11.21 | HOLD -8.98 / -6.56 / -14.06 | FLIP -8.01 / -7.86 / -9.24
+    P200 30m: 1R -5.56 / -6.57 / -7.39 | 2R -5.61 / -6.02 / -7.10 | 3R -5.51 / -4.75 / -7.00 | 5R -5.36 / -3.29 / -5.64 | HOLD -7.06 / -3.40 / -9.33 | FLIP -5.79 / -5.10 / -5.22
+    P200 1h : 1R -3.94 / -2.12 / -4.95 | 2R -3.86 / -1.19 / -5.40 | 3R -3.83 / -0.92 / -4.01 | 5R -3.03 / -1.16 / -4.15 | HOLD -1.92 / -0.54 / -10.32 | FLIP -2.76 / -3.54 / -3.77
+    P200 4h : 1R -2.60 / -4.42 / -2.13 | 2R -1.44 / -3.16 / -2.08 | 3R -2.29 / -1.60 / -2.18 | 5R -1.04 / -1.24 / -6.80 | HOLD -0.49 / -5.72 / -7.75 | FLIP -1.04 / -5.08 / -8.08
+    P200 buys -10.02 / -10.29 / -11.86 | sells -13.26 / -13.86 / -15.28 | win 18% | positive in all periods 0 of 60, gate 0
+  gate 0 -> beat random 0 (luck alone would give 0) -> good neighbours 0
+    20/50 best (seen after): 4h  P200  20/50 CLOSE LOW1 2R | t -0.5 | random -2.89 / -1.77 / -5.05
+    20/50 best (seen after): 4h  P200  20/50 CLOSE LOW1 3R | t -1.1 | random -3.25 / -1.95 / -6.86
+    20/50 best (seen after): 4h  P200  20/50 CLOSE LOW1 1R | t -1.6 | random -2.59 / -2.68 / -3.96
+=================== GOLD: 22,558,385 trades, positive in all periods 1,353 of 11,070 | gate 2 (random entries: 44)
+  all trades $ -2.90 / -3.44 / +2.04 | random entries in the same trend $ -3.12 / -3.81 / +0.83
+  4h trend: NONE -3.27 / -3.31 / +0.67 | P200 -2.81 / -3.90 / +3.84 | P200X -2.31 / -3.10 / +2.46
+  chart   : 5m -4.31 / -3.95 / +0.36 | 15m -1.27 / -3.13 / +2.67 | 30m -0.21 / -2.61 / +5.65 | 1h +0.65 / -1.29 / +8.54 | 4h +1.47 / -1.07 / +16.75
+  candle  : NONE -2.89 / -3.40 / +1.66 | COLOR -2.96 / -3.31 / +1.90 | CLOSE -2.92 / -3.17 / +2.16 | ENGULF -2.72 / -4.29 / +3.16
+  stop    : ATR2 -2.78 / -3.37 / +2.14 | LOW1 -3.01 / -3.51 / +1.98
+  exit    : 1R -3.58 / -3.20 / -1.56 | 2R -3.55 / -3.25 / -0.39 | 3R -3.60 / -3.17 / +0.68 | 5R -3.05 / -3.35 / +3.01 | HOLD +1.18 / -8.41 / +19.87 | FLIP -2.10 / -2.83 / +4.12
+  THE USER'S RULE, 20/50 crossover, no candle, average of both stops and all exits:
+    NONE : 5m -3.96 / -4.47 / -0.35 | 15m -1.41 / -3.59 / +0.94 | 30m +0.51 / -3.03 / +4.29 | 1h +0.77 / -3.18 / +3.12 | 4h -6.73 / -6.07 / +1.23
+    P200 : 5m -4.54 / -4.09 / +1.43 | 15m +0.07 / -4.94 / +6.70 | 30m +0.87 / -4.00 / +12.43 | 1h +1.85 / -1.60 / +9.20 | 4h -1.55 / -3.78 / +24.17
+    P200X: 5m -3.42 / -3.73 / +0.27 | 15m +0.24 / -5.43 / +7.13 | 30m +2.19 / -2.49 / +7.79 | 1h +5.70 / +1.92 / +12.97 | 4h -1.14 / -2.67 / +21.45
+    P200 5m : 1R -4.39 / -4.00 / -1.96 | 2R -5.01 / -4.45 / -1.79 | 3R -5.06 / -3.65 / -1.23 | 5R -5.21 / -2.79 / -0.69 | HOLD -5.00 / -11.57 / +33.58 | FLIP -3.16 / -3.31 / +3.94
+    P200 15m: 1R -2.41 / -3.41 / -1.75 | 2R -1.67 / -3.82 / +0.78 | 3R -1.98 / -4.20 / +4.70 | 5R -0.46 / -4.07 / +7.92 | HOLD +4.72 / -13.34 / +29.74 | FLIP +4.27 / -5.45 / +13.03
+    P200 30m: 1R -1.78 / -0.43 / +2.22 | 2R -1.57 / -1.70 / +4.55 | 3R -1.16 / -5.40 / +6.23 | 5R +2.54 / -6.13 / +11.57 | HOLD +5.24 / -12.52 / +54.29 | FLIP +3.86 / -2.03 / +20.01
+    P200 1h : 1R +0.31 / -0.46 / -4.10 | 2R +0.35 / -0.20 / +3.97 | 3R +2.06 / +2.60 / +6.28 | 5R +2.48 / -5.50 / +11.32 | HOLD +2.40 / -8.92 / +33.97 | FLIP +3.64 / +0.32 / +12.55
+    P200 4h : 1R -2.73 / -1.37 / +8.57 | 2R -2.35 / +3.40 / +16.41 | 3R -2.41 / +1.48 / +27.71 | 5R -3.85 / -4.03 / +36.15 | HOLD +0.69 / -14.30 / +34.30 | FLIP +1.26 / -8.61 / +24.19
+    P200 buys -0.85 / -0.54 / +4.56 | sells -4.60 / -10.93 / +4.38 | win 26% | positive in all periods 3 of 60, gate 0
+  gate 2 -> beat random 0 (luck alone would give 1) -> good neighbours 0
+    20/50 best (seen after): 1h  P200  20/50 ENGULF LOW1 3R | t 0.8 | random -0.96 / -1.20 / +5.78
+    20/50 best (seen after): 1h  P200  20/50 ENGULF ATR2 3R | t 0.8 | random -0.81 / +0.00 / +8.82
+    20/50 best (seen after): 1h  P200  20/50 COLOR ATR2 FLIP | t 1.0 | random +1.53 / +1.55 / +11.07
+=================== CRYPTO: 59,263,021 trades, positive in all periods 1,206 of 11,520 | gate 507 (random entries: 257)
+  all trades $ -4.36 / -11.67 / -10.38 | random entries in the same trend $ -5.07 / -11.65 / -10.69
+  4h trend: NONE -5.73 / -11.52 / -10.87 | P200 -3.21 / -11.51 / -9.93 | P200X -3.23 / -12.13 / -10.01
+  chart   : 5m -7.84 / -14.65 / -13.80 | 15m -0.75 / -8.15 / -6.39 | 30m +3.27 / -5.57 / -2.73 | 1h +6.65 / -2.57 / -1.46 | 4h +14.15 / +1.12 / +0.64
+  candle  : NONE -4.61 / -11.95 / -10.63 | COLOR -4.48 / -11.75 / -10.47 | CLOSE -3.99 / -11.44 / -10.18 | ENGULF -4.31 / -11.34 / -10.02
+  stop    : ATR2 -4.93 / -12.86 / -11.55 | LOW1 -3.75 / -10.33 / -9.06
+  exit    : 1R -7.87 / -12.50 / -11.54 | 2R -7.25 / -12.47 / -11.19 | 3R -6.44 / -12.55 / -11.05 | 5R -5.17 / -12.74 / -10.72 | HOLD +23.51 / -4.59 / -2.30 | FLIP -3.25 / -10.84 / -9.90
+  THE USER'S RULE, 20/50 crossover, no candle, average of both stops and all exits:
+    NONE : 5m -9.02 / -14.33 / -14.40 | 15m -2.12 / -7.76 / -7.56 | 30m +0.51 / -6.44 / -3.00 | 1h +6.13 / -3.63 / -5.18 | 4h +19.15 / +0.67 / +3.55
+    P200 : 5m -7.32 / -14.58 / -13.98 | 15m +2.14 / -8.16 / -6.66 | 30m +6.00 / -5.99 / -0.63 | 1h +14.10 / -5.50 / -1.18 | 4h +29.79 / -1.58 / +7.16
+    P200X: 5m -6.63 / -14.96 / -14.09 | 15m +0.90 / -9.32 / -6.45 | 30m +2.98 / -6.26 / +0.17 | 1h +6.17 / -7.85 / -3.55 | 4h +29.06 / -1.29 / +7.79
+    P200 5m : 1R -10.52 / -15.64 / -14.91 | 2R -9.88 / -15.22 / -14.43 | 3R -9.16 / -15.07 / -14.87 | 5R -7.75 / -15.02 / -14.33 | HOLD +14.88 / -12.35 / -8.01 | FLIP -6.35 / -12.96 / -13.43
+    P200 15m: 1R -4.89 / -10.90 / -9.07 | 2R -4.76 / -9.40 / -9.09 | 3R -3.43 / -9.19 / -8.62 | 5R -0.83 / -9.31 / -9.07 | HOLD +46.03 / -2.06 / +6.13 | FLIP +5.15 / -5.21 / -3.47
+    P200 30m: 1R -2.47 / -7.51 / -5.09 | 2R -1.16 / -6.24 / -4.45 | 3R +1.25 / -6.94 / -3.02 | 5R +5.76 / -8.24 / -4.44 | HOLD +30.94 / -1.16 / +21.59 | FLIP +12.30 / -4.29 / +2.38
+    P200 1h : 1R +3.01 / -4.89 / -6.42 | 2R +3.43 / -7.15 / -3.62 | 3R +5.21 / -5.93 / -2.86 | 5R +8.77 / -6.31 / -2.34 | HOLD +54.51 / -5.34 / +16.94 | FLIP +22.50 / -3.53 / -1.61
+    P200 4h : 1R +3.73 / -1.03 / +4.37 | 2R +6.10 / -2.65 / +6.19 | 3R +11.37 / -4.07 / +7.23 | 5R +18.23 / -1.94 / +7.16 | HOLD +71.88 / +1.23 / +8.79 | FLIP +69.53 / -0.88 / +9.41
+    P200 buys +0.19 / -6.49 / -10.72 | sells -5.28 / -19.09 / -9.52 | win 20% | positive in all periods 4 of 60, gate 1
+  gate 507 -> beat random 5 (luck alone would give 4) -> good neighbours 5
+    1h  NONE  50/200 CLOSE ATR2 HOLD | n 234/108/116 $ +69.41 / +40.81 / +22.75 t 3.2 | 1.5x +69.20 / +38.23 / +22.69 | random +18.99 / +10.35 / +3.43 beats 100/90/90% | win 15% | neighbours 82%
+    4h  NONE  10/50 COLOR ATR2 HOLD | n 208/96/96 $ +34.21 / +29.96 / +18.71 t 2.7 | 1.5x +34.06 / +18.05 / +18.19 | random +11.82 / +7.48 / +5.33 beats 98/92/90% | win 20% | neighbours 70%
+    1h  P200  50/200 COLOR ATR2 3R | n 205/103/114 $ +11.30 / +7.37 / +7.50 t 2.5 | 1.5x +9.35 / +4.67 / +5.21 | random +4.02 / -4.06 / -0.42 beats 93/98/90% | win 32% | neighbours 73%
+    1h  P200  50/200 NONE ATR2 3R | n 205/103/117 $ +10.37 / +9.82 / +6.85 t 2.3 | 1.5x +10.22 / +7.06 / +4.59 | random +3.99 / -4.06 / -0.43 beats 92/98/96% | win 32% | neighbours 73%
+    4h  NONE  10/50 NONE ATR2 HOLD | n 208/95/97 $ +26.52 / +23.16 / +20.86 t 2.3 | 1.5x +26.38 / +20.49 / +20.70 | random +11.39 / +8.25 / +5.22 beats 96/90/94% | win 20% | neighbours 80%
+    20/50 best (seen after): 30m P200  20/50 ENGULF ATR2 HOLD | t 1.7 | random +36.71 / +7.67 / +4.45
+    20/50 best (seen after): 30m P200  20/50 ENGULF LOW1 HOLD | t 1.2 | random +35.65 / +11.75 / +3.34
+    20/50 best (seen after): 15m P200  20/50 ENGULF LOW1 HOLD | t 1.8 | random +32.71 / +5.45 / +1.47
+=================== by hand, and against the bots we have
+  FX 20/50 best: 4h  P200  20/50 CLOSE LOW1 2R | $ a trade -0.75 / +0.89 / -0.45 | total $-449, without best 5 $-869 | win 30%, 20 losses in a row, 9.7 trades a month, worst drop $-1,913, $ a month -7 / +8 / -5, worst month $-450, best $+429 -> by hand no
+  FX 20/50 best: 4h  P200  20/50 CLOSE LOW1 3R | $ a trade -2.15 / -0.06 / +1.54 | total $-1,155, without best 5 $-1,791 | win 23%, 20 losses in a row, 9.4 trades a month, worst drop $-3,143, $ a month -21 / -1 / +15, worst month $-417, best $+632 -> by hand no
+  FX 20/50 best: 4h  P200  20/50 CLOSE LOW1 1R | $ a trade -1.78 / -2.17 / -0.04 | total $-1,768, without best 5 $-1,954 | win 43%, 12 losses in a row, 9.9 trades a month, worst drop $-2,637, $ a month -18 / -20 / -0, worst month $-374, best $+241 -> by hand no
+  GOLD 20/50 best: 1h  P200  20/50 ENGULF LOW1 3R | $ a trade +4.37 / +6.06 / +24.07 | total $1,560, without best 5 $1,045 | win 32%, 10 losses in a row, 1.7 trades a month, worst drop $-338, $ a month +8 / +11 / +31, worst month $-189, best $+289 -> by hand no
+  GOLD 20/50 best: 1h  P200  20/50 ENGULF ATR2 3R | $ a trade +4.36 / +8.50 / +15.16 | total $1,429, without best 5 $921 | win 31%, 11 losses in a row, 1.8 trades a month, worst drop $-569, $ a month +8 / +17 / +20, worst month $-176, best $+295 -> by hand no
+  GOLD 20/50 best: 1h  P200  20/50 COLOR ATR2 FLIP | $ a trade +5.85 / +3.66 / +13.82 | total $3,622, without best 5 $149 | win 26%, 16 losses in a row, 4.4 trades a month, worst drop $-945, $ a month +26 / +15 / +60, worst month $-270, best $+1,218 -> by hand no
+  CRYPTO survivor: 1h  NONE  50/200 CLOSE ATR2 HOLD | $ a trade +69.41 / +40.81 / +22.75 | total $23,287, without best 5 $13,642 | win 15%, 35 losses in a row, 3.8 trades a month, worst drop $-1,357, $ a month +226 / +184 / +115, worst month $-379, best $+2,114 -> by hand no | bots $ a week +14.01 / +17.84 / +4.43 -> together +17.70 / +23.39 / +14.76 | adds money True
+  CRYPTO survivor: 4h  NONE  10/50 COLOR ATR2 HOLD | $ a trade +34.21 / +29.96 / +18.71 | total $11,788, without best 5 $6,484 | win 20%, 23 losses in a row, 3.4 trades a month, worst drop $-901, $ a month +99 / +120 / +78, worst month $-376, best $+1,796 -> by hand no | bots $ a week +14.01 / +17.84 / +4.43 -> together +9.68 / +19.78 / +9.31 | adds money False
+  CRYPTO survivor: 1h  P200  50/200 COLOR ATR2 3R | $ a trade +11.30 / +7.37 / +7.50 | total $3,931, without best 5 $3,263 | win 32%, 20 losses in a row, 3.5 trades a month, worst drop $-643, $ a month +32 / +32 / +37, worst month $-292, best $+357 -> by hand no | bots $ a week +14.01 / +17.84 / +4.43 -> together +7.78 / +25.29 / +6.05 | adds money False
+  CRYPTO survivor: 1h  P200  50/200 NONE ATR2 3R | $ a trade +10.37 / +9.82 / +6.85 | total $3,938, without best 5 $3,264 | win 32%, 21 losses in a row, 3.6 trades a month, worst drop $-647, $ a month +30 / +42 / +35, worst month $-292, best $+324 -> by hand no | bots $ a week +14.01 / +17.84 / +4.43 -> together +7.55 / +28.38 / +5.62 | adds money False
+  CRYPTO survivor: 4h  NONE  10/50 NONE ATR2 HOLD | $ a trade +26.52 / +23.16 / +20.86 | total $9,739, without best 5 $4,672 | win 20%, 23 losses in a row, 3.4 trades a month, worst drop $-954, $ a month +77 / +92 / +88, worst month $-376, best $+1,796 -> by hand no | bots $ a week +14.01 / +17.84 / +4.43 -> together +8.88 / +16.96 / +10.31 | adds money False
+  CRYPTO 20/50 best: 30m P200  20/50 ENGULF ATR2 HOLD | $ a trade +25.24 / +16.00 / +18.84 | total $15,040, without best 5 $3,497 | win 9%, 46 losses in a row, 5.9 trades a month, worst drop $-3,428, $ a month +128 / +118 / +130, worst month $-628, best $+3,930 -> by hand no
+  CRYPTO 20/50 best: 30m P200  20/50 ENGULF LOW1 HOLD | $ a trade +13.89 / +5.40 / +24.47 | total $9,985, without best 5 $258 | win 8%, 86 losses in a row, 6.0 trades a month, worst drop $-3,659, $ a month +72 / +41 / +165, worst month $-537, best $+2,706 -> by hand no
+  CRYPTO 20/50 best: 15m P200  20/50 ENGULF LOW1 HOLD | $ a trade +27.03 / +11.45 / +5.01 | total $22,752, without best 5 $3,636 | win 5%, 78 losses in a row, 10.6 trades a month, worst drop $-6,662, $ a month +245 / +153 / +64, worst month $-858, best $+8,549 -> by hand no
+(358s)

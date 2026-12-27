@@ -1,0 +1,7 @@
+== USDJPY: 3236 versions, 3% make money, average trade -137 | sweep better than the same inverse gap with no sweep in 54%, by -1 a trade | up in all 3 periods 5, of these 5+ per $100: 0
+   best 50 of 2015-22 made 16,202, then 2023-26 -10,090, still up 28%
+1h DAY RETEST   ATR any  all  5R 0 769 22.8 86.5 -29.6 66553.6 24876.1 1.9 47288.7  7106.0 12158.9
+1h DAY RETEST SWEEP any 3-10 BIG 0 420 35.0 84.3  39.8 35394.4 14147.5 1.8 14175.6 10453.3 10765.4
+1h DAY RETEST SWEEP any 3-10 BIG 1 378 31.7 88.0  51.6 33276.2 14626.7 1.6 13289.1 10152.0  9835.1
+1h DAY    NOW   ATR any  all  5R 0 743 25.6 87.4 -27.7 64952.1 33946.5 1.4 25658.3 24006.8 15287.0
+1h DAY RETEST SWEEP any 3-10 BIG 2 277 26.0 92.9  46.7 25732.3 13538.8 1.4 16160.3  4317.2  5254.8

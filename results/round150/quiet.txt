@@ -1,0 +1,28 @@
+quiet: 5 days, below 35%                    80 trades  39%    76,537 avg   957 drop   4,622 per $100  11.7 | [16788, 35929, 2778, 21042] losing years 0 | beats random skipping: total 99%, per drop 98%
+quiet: 5 days, below 50%                    80 trades  39%    76,537 avg   957 drop   4,622 per $100  11.7 | [16788, 35929, 2778, 21042] losing years 0 | beats random skipping: total 99%, per drop 98%
+quiet: 5 days, below 65%                   111 trades  37%    97,682 avg   880 drop   7,228 per $100   9.6 | [22373, 46002, 11277, 18028] losing years 1 | beats random skipping: total 100%, per drop 85%
+quiet: 10 days, below 35%                   71 trades  46%    92,564 avg  1304 drop   4,622 per $100  14.2 | [22079, 45213, 4228, 21044] losing years 1 | beats random skipping: total 100%, per drop 99%
+quiet: 10 days, below 50%                   87 trades  40%    89,249 avg  1026 drop   6,151 per $100  10.3 | [20571, 46446, 1940, 20292] losing years 1 | beats random skipping: total 100%, per drop 95%
+quiet: 10 days, below 65%                  106 trades  39%   101,320 avg   956 drop   6,189 per $100  11.6 | [26152, 44009, 11623, 19536] losing years 1 | beats random skipping: total 100%, per drop 97%
+quiet: 20 days, below 35%                   57 trades  40%    58,518 avg  1027 drop   5,403 per $100   7.7 | [14442, 33502, -3938, 14511] losing years 2 | beats random skipping: total 98%, per drop 92%
+quiet: 20 days, below 50%                   79 trades  42%    86,426 avg  1094 drop   6,151 per $100  10.0 | [21108, 49553, 2767, 12997] losing years 1 | beats random skipping: total 100%, per drop 95%
+quiet: 20 days, below 65%                  115 trades  36%    95,085 avg   827 drop   6,886 per $100   9.8 | [22596, 46189, 10094, 16206] losing years 1 | beats random skipping: total 99%, per drop 87%
+quiet: 40 days, below 35%                   56 trades  43%    63,948 avg  1142 drop   3,861 per $100  11.7 | [13670, 35682, 2086, 12510] losing years 1 | beats random skipping: total 99%, per drop 99%
+quiet: 40 days, below 50%                   80 trades  41%    85,654 avg  1071 drop   4,594 per $100  13.2 | [23332, 42799, 7282, 12241] losing years 1 | beats random skipping: total 100%, per drop 99%
+quiet: 40 days, below 65%                  115 trades  36%    95,169 avg   828 drop   6,205 per $100  10.9 | [26152, 45798, 10606, 12613] losing years 2 | beats random skipping: total 99%, per drop 93%
+quiet: 60 days, below 35%                   58 trades  41%    61,985 avg  1069 drop   3,118 per $100  14.1 | [13671, 34703, -899, 14510] losing years 2 | beats random skipping: total 99%, per drop 100%
+quiet: 60 days, below 50%                   84 trades  42%    91,522 avg  1090 drop   3,866 per $100  16.8 | [23332, 43445, 7245, 17499] losing years 1 | beats random skipping: total 100%, per drop 100%
+quiet: 60 days, below 65%                  115 trades  37%    99,663 avg   867 drop   6,205 per $100  11.4 | [25390, 50335, 10606, 13333] losing years 2 | beats random skipping: total 100%, per drop 95%
+quiet, buys                                 51 trades  39%    49,194 avg   965 drop   3,868 per $100   9.0 | [11422, 25767, 5050, 6955] losing years 4 | beats random skipping: total 94%, per drop 96%
+busy, buys                                  72 trades  22%    13,580 avg   189 drop   8,086 per $100   1.2 | [5478, -1976, 9950, 128] losing years 5 | beats random skipping: total 2%, per drop 5%
+quiet, sells                                28 trades  46%    37,232 avg  1330 drop   3,822 per $100   6.9 | [9687, 23786, -2283, 6042] losing years 2 | beats random skipping: total 99%, per drop 93%
+busy, sells                                 35 trades  17%       351 avg    10 drop   8,438 per $100   0.0 | [-807, -294, -786, 2238] losing years 6 | beats random skipping: total 5%, per drop 5%
+of the 182 real trades:  {False: {'size': 105, 'sum': 15558.13, 'mean': 148.17, '<lambda_0>': 0.21}, True: {'size': 77, 'sum': 87978.68, 'mean': 1142.58, '<lambda_0>': 0.43}}
+y      2015   2016   2017  2018  2019   2020  2021  2022  2023  2024  2025  2026
+q                                                                               
+False -1692   6363  -3590   660 -5097   5448 -3116  4299  2629  6535 -2824  5942
+True   6717  14391  15820  6581  7300  10253  7402  3751 -4633  7400  9215  3783
+difference a trade 994 by luck 0.00055
+10m 20/50 | after quiet 173 trades 23% $254 a trade | after busy 146 trades 16% $-68 a trade
+20m 20/50 | after quiet 55 trades 24% $273 a trade | after busy 105 trades 18% $65 a trade
+30m 20/50 | after quiet 39 trades 21% $46 a trade | after busy 105 trades 15% $-77 a trade

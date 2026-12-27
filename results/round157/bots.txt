@@ -1,0 +1,18 @@
+from 2017
+   {'push': (314791, 20157), 'config_team_us100': (159360, 15651), 'config_team_us500': (103806, 24456), 'config_nq_vbo': (159360, 15651)}
+   corr {'push': 1.0, 'config_team_us100': 0.55, 'config_team_us500': 0.44, 'config_nq_vbo': 0.55}
+   half/half with config_team_us100 237075 drop 14929
+   half/half with config_team_us500 209298 drop 12355
+   half/half with config_nq_vbo 237075 drop 14929
+from 2023
+   {'push': (72213, 20157), 'config_team_us100': (62440, 11613), 'config_team_us500': (56621, 11153), 'config_nq_vbo': (62440, 11613)}
+   corr {'push': 1.0, 'config_team_us100': 0.54, 'config_team_us500': 0.47, 'config_nq_vbo': 0.54}
+   half/half with config_team_us100 67327 drop 14083
+   half/half with config_team_us500 64417 drop 12295
+   half/half with config_nq_vbo 67327 drop 14083
+from 2025
+   {'push': (25445, 20157), 'config_team_us100': (16554, 11613), 'config_team_us500': (28377, 11153), 'config_nq_vbo': (16554, 11613)}
+   corr {'push': 1.0, 'config_team_us100': 0.6, 'config_team_us500': 0.51, 'config_nq_vbo': 0.6}
+   half/half with config_team_us100 21000 drop 14083
+   half/half with config_team_us500 26911 drop 12295
+   half/half with config_nq_vbo 21000 drop 14083

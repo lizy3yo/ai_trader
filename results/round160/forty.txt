@@ -1,0 +1,27 @@
+
+losers 0R worse, starts 2023 on, 76
+  prop: avg 959 middle 876 low 10% 534 high 10% 1500 | nothing back 1% | above zero 99%
+  own US500 + ETH breakout: avg 50 middle 51 low 10% 26 high 10% 72 | down to about $10 or less 0% | above zero 100%
+  own ETH breakout only: avg 5 middle 7 low 10% 0 high 10% 11 | down to about $10 or less 0% | above zero 92%
+  own US500, ETH, 50 Line Bitcoin: avg 62 middle 77 low 10% -34 high 10% 158 | down to about $10 or less 37% | above zero 67%
+  own First push only: avg 54 middle -34 low 10% -39 high 10% 275 | down to about $10 or less 71% | above zero 30%
+  own US500, ETH, 50 Line, First push, 20/50: avg 120 middle -32 low 10% -37 high 10% 594 | down to about $10 or less 72% | above zero 29%
+  own, if every size could be shrunk to fit (nine strategies at the $2,600 sizes, scaled): avg 30 middle 29 low 10% 24 high 10% 38
+
+losers 0.05R worse, starts 2023 on, 76
+  prop: avg 733 middle 686 low 10% 370 high 10% 1343 | nothing back 5% | above zero 95%
+  own US500 + ETH breakout: avg 36 middle 37 low 10% 12 high 10% 58 | down to about $10 or less 3% | above zero 96%
+  own ETH breakout only: avg 5 middle 7 low 10% -0 high 10% 10 | down to about $10 or less 0% | above zero 89%
+  own US500, ETH, 50 Line Bitcoin: avg 44 middle 52 low 10% -35 high 10% 138 | down to about $10 or less 42% | above zero 62%
+  own First push only: avg 16 middle -31 low 10% -38 high 10% 194 | down to about $10 or less 79% | above zero 21%
+  own US500, ETH, 50 Line, First push, 20/50: avg 69 middle -32 low 10% -38 high 10% 430 | down to about $10 or less 75% | above zero 24%
+  own, if every size could be shrunk to fit (nine strategies at the $2,600 sizes, scaled): avg 26 middle 25 low 10% 21 high 10% 34
+
+losers 0.15R worse, starts 2023 on, 76
+  prop: avg 253 middle 138 low 10% -39 high 10% 722 | nothing back 37% | above zero 63%
+  own US500 + ETH breakout: avg 2 middle 8 low 10% -32 high 10% 31 | down to about $10 or less 33% | above zero 57%
+  own ETH breakout only: avg 4 middle 6 low 10% -1 high 10% 9 | down to about $10 or less 0% | above zero 71%
+  own US500, ETH, 50 Line Bitcoin: avg 10 middle -30 low 10% -36 high 10% 96 | down to about $10 or less 53% | above zero 46%
+  own First push only: avg -20 middle -34 low 10% -39 high 10% -31 | down to about $10 or less 92% | above zero 8%
+  own US500, ETH, 50 Line, First push, 20/50: avg 14 middle -34 low 10% -40 high 10% 234 | down to about $10 or less 89% | above zero 12%
+  own, if every size could be shrunk to fit (nine strategies at the $2,600 sizes, scaled): avg 19 middle 18 low 10% 13 high 10% 27

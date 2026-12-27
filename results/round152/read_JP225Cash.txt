@@ -1,0 +1,8 @@
+== JP225Cash: 3207 versions, 29% make money, average trade -28 | sweep better than the same inverse gap with no sweep in 44%, by -2 a trade | up in all 3 periods 118, of these 5+ per $100: 0
+   best 50 of 2015-22 made 57,740, then 2023-26 899, still up 54%
+ 1h ANY    NOW   ATR  any 3-10  5R 0  556 24.1 171.1 142.2  95150.1 16632.6 4.8 67538.5 26241.8  1369.7
+15m OWN RETEST SWEEP with 3-10 BIG 0  958 23.1 104.9 117.7 100462.7 19130.8 4.4 60077.5  8615.6 31769.6
+15m OWN RETEST SWEEP with 3-10 BIG 1  949 22.3 101.6 114.4  96398.2 19130.8 4.3 57117.6  8025.0 31255.5
+15m OWN RETEST SWEEP with 3-10  5R 0 1010 21.6 111.5 114.5 112663.7 23361.4 4.1 71128.0 20411.2 21124.5
+15m ANY RETEST SWEEP with 3-10 BIG 0  970 22.8  94.9 107.2  92054.5 19130.8 4.1 54677.7  7107.2 30269.6
+ 1h OWN    NOW   ATR  any 3-10  5R 0  504 23.8 153.0 141.4  77132.7 16257.3 4.0 60001.2 16515.4   616.0

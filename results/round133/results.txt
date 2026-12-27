@@ -1,0 +1,133 @@
+=== Your rule GOLD 1h
+  BASE         71 trades, wins  32% (33 / 31 / 32), $ a month 17 / 9 / 24 (average 16.6), $ a trade 27.8, total $1,972, losses in a row 8, worst drop $235
+  0.5R         75 trades, wins  64% (67 / 64 / 58), $ a month -0 / -1 / -3 (average -0.8), $ a trade -1.3, total $-94, losses in a row 4, worst drop $264
+  0.75R        74 trades, wins  54% (56 / 57 / 47), $ a month -0 / -0 / -4 (average -1.1), $ a trade -1.7, total $-127, losses in a row 6, worst drop $251
+  1R           74 trades, wins  50% (51 / 50 / 47), $ a month 0 / -0 / -1 (average 0.0), $ a trade 0.0, total $3, losses in a row 6, worst drop $240 | random entries as good 50% (they win 49%, $0.1 a trade)
+  1.5R         72 trades, wins  44% (49 / 43 / 37), $ a month 4 / 1 / -1 (average 2.1), $ a trade 3.4, total $245, losses in a row 6, worst drop $201
+  2R           71 trades, wins  39% (46 / 31 / 32), $ a month 6 / -2 / -1 (average 3.4), $ a trade 5.7, total $403, losses in a row 8, worst drop $244
+  3R           71 trades, wins  34% (36 / 31 / 32), $ a month 7 / 4 / 8 (average 6.5), $ a trade 10.9, total $777, losses in a row 8, worst drop $235
+  HALF 0.5R    72 trades, wins  62% (64 / 64 / 58), $ a month 1 / -1 / 0 (average 0.3), $ a trade 0.6, total $41, losses in a row 4, worst drop $258 | random entries as good 56% (they win 64%, $1.1 a trade)
+  HALF 0.75R   72 trades, wins  53% (54 / 57 / 47), $ a month 1 / -1 / 2 (average 0.5), $ a trade 0.9, total $64, losses in a row 6, worst drop $284 | random entries as good 55% (they win 56%, $1.7 a trade)
+  HALF 1R      72 trades, wins  50% (51 / 50 / 47), $ a month 3 / -2 / 4 (average 2.4), $ a trade 4.0, total $285, losses in a row 6, worst drop $272 | random entries as good 34% (they win 49%, $2.1 a trade)
+  HALF 1.5R    72 trades, wins  44% (49 / 43 / 37), $ a month 6 / 2 / 2 (average 4.3), $ a trade 7.1, total $512, losses in a row 6, worst drop $201
+  HALF 2R      71 trades, wins  39% (46 / 31 / 32), $ a month 10 / 4 / 9 (average 8.6), $ a trade 14.3, total $1,018, losses in a row 8, worst drop $235
+  BE1          72 trades, wins  26% (31 / 21 / 21), $ a month 7 / -4 / 8 (average 4.8), $ a trade 7.9, total $568, losses in a row 10, worst drop $369
+=== Your rule GOLD 30m
+  BASE        105 trades, wins  20% (19 / 17 / 26), $ a month 3 / 0 / 11 (average 3.9), $ a trade 4.4, total $459, losses in a row 13, worst drop $441
+  0.5R        116 trades, wins  59% (51 / 58 / 78), $ a month -8 / -3 / 9 (average -3.5), $ a trade -3.6, total $-417, losses in a row 6, worst drop $708
+  0.75R       114 trades, wins  54% (44 / 58 / 74), $ a month -7 / 1 / 14 (average -1.4), $ a trade -1.5, total $-170, losses in a row 8, worst drop $606
+  1R          112 trades, wins  51% (42 / 58 / 69), $ a month -5 / 4 / 16 (average 1.0), $ a trade 1.0, total $115, losses in a row 8, worst drop $456 | random entries as good 21% (they win 48%, $-1.5 a trade)
+  1.5R        111 trades, wins  40% (34 / 37 / 56), $ a month -5 / -1 / 13 (average -0.3), $ a trade -0.3, total $-38, losses in a row 11, worst drop $531
+  2R          107 trades, wins  31% (29 / 28 / 38), $ a month -4 / -3 / 1 (average -2.9), $ a trade -3.2, total $-343, losses in a row 11, worst drop $620
+  3R          105 trades, wins  23% (22 / 17 / 30), $ a month -4 / -7 / 2 (average -3.6), $ a trade -4.1, total $-429, losses in a row 11, worst drop $581
+  HALF 0.5R   111 trades, wins  60% (53 / 58 / 81), $ a month -4 / 3 / 9 (average -0.0), $ a trade -0.0, total $-5, losses in a row 6, worst drop $526
+  HALF 0.75R  110 trades, wins  55% (45 / 61 / 77), $ a month -5 / 6 / 14 (average 1.1), $ a trade 1.2, total $127, losses in a row 8, worst drop $526 | random entries as good 38% (they win 55%, $0.0 a trade)
+  HALF 1R     109 trades, wins  52% (42 / 61 / 72), $ a month -2 / 8 / 14 (average 3.1), $ a trade 3.3, total $363, losses in a row 8, worst drop $360 | random entries as good 20% (they win 48%, $-0.0 a trade)
+  HALF 1.5R   107 trades, wins  40% (35 / 39 / 54), $ a month -1 / 3 / 12 (average 2.1), $ a trade 2.3, total $250, losses in a row 11, worst drop $372
+  HALF 2R     105 trades, wins  30% (30 / 28 / 35), $ a month -2 / -0 / 6 (average -0.1), $ a trade -0.2, total $-17, losses in a row 11, worst drop $458
+  BE1         109 trades, wins  21% (20 / 28 / 20), $ a month 0 / 10 / 10 (average 4.3), $ a trade 4.7, total $512, losses in a row 14, worst drop $375
+=== Your rule GOLD 15m
+  BASE        220 trades, wins  21% (22 / 28 / 15), $ a month 14 / 34 / -9 (average 13.7), $ a trade 7.4, total $1,634, losses in a row 17, worst drop $905
+  0.5R        242 trades, wins  65% (67 / 65 / 60), $ a month -0 / -2 / -7 (average -1.9), $ a trade -0.9, total $-228, losses in a row 4, worst drop $506
+  0.75R       240 trades, wins  56% (57 / 58 / 51), $ a month -1 / 0 / -8 (average -1.9), $ a trade -1.0, total $-231, losses in a row 5, worst drop $462
+  1R          236 trades, wins  51% (54 / 52 / 44), $ a month 4 / 2 / -10 (average 1.1), $ a trade 0.5, total $127, losses in a row 5, worst drop $441 | random entries as good 8% (they win 46%, $-2.7 a trade)
+  1.5R        232 trades, wins  42% (41 / 51 / 39), $ a month 0 / 15 / -5 (average 2.3), $ a trade 1.2, total $278, losses in a row 7, worst drop $496
+  2R          230 trades, wins  36% (36 / 45 / 30), $ a month 4 / 19 / -11 (average 3.8), $ a trade 2.0, total $449, losses in a row 11, worst drop $465
+  3R          225 trades, wins  29% (29 / 38 / 21), $ a month 9 / 27 / -14 (average 7.9), $ a trade 4.2, total $940, losses in a row 11, worst drop $698
+  HALF 0.5R   232 trades, wins  64% (66 / 61 / 60), $ a month -2 / 8 / -0 (average 0.3), $ a trade 0.2, total $35, losses in a row 4, worst drop $438 | random entries as good 21% (they win 62%, $-1.6 a trade)
+  HALF 0.75R  229 trades, wins  56% (57 / 55 / 53), $ a month -2 / 6 / 1 (average 0.2), $ a trade 0.1, total $24, losses in a row 5, worst drop $578 | random entries as good 23% (they win 53%, $-1.7 a trade)
+  HALF 1R     227 trades, wins  52% (54 / 51 / 45), $ a month 3 / 11 / 1 (average 4.0), $ a trade 2.1, total $478, losses in a row 5, worst drop $385 | random entries as good 11% (they win 46%, $-1.4 a trade)
+  HALF 1.5R   225 trades, wins  42% (40 / 49 / 40), $ a month 3 / 23 / 1 (average 6.5), $ a trade 3.4, total $772, losses in a row 7, worst drop $626
+  HALF 2R     222 trades, wins  35% (35 / 41 / 31), $ a month 6 / 21 / -3 (average 7.6), $ a trade 4.1, total $899, losses in a row 11, worst drop $562
+  BE1         227 trades, wins  19% (16 / 26 / 21), $ a month 1 / 19 / 8 (average 6.1), $ a trade 3.2, total $728, losses in a row 18, worst drop $515
+=== Your rule BTCUSD 1h
+  BASE         70 trades, wins  10% (10 / 8 / 12), $ a month 7 / 8 / 1 (average 6.0), $ a trade 10.3, total $719, losses in a row 18, worst drop $1,171
+  0.5R         78 trades, wins  69% (70 / 69 / 68), $ a month 2 / 1 / 0 (average 1.2), $ a trade 1.8, total $141, losses in a row 3, worst drop $184 | random entries as good 24% (they win 65%, $-0.2 a trade)
+  0.75R        77 trades, wins  58% (56 / 62 / 63), $ a month -0 / 1 / 2 (average 0.6), $ a trade 1.0, total $77, losses in a row 4, worst drop $325 | random entries as good 31% (they win 55%, $-0.7 a trade)
+  1R           76 trades, wins  53% (49 / 62 / 56), $ a month -0 / 4 / 2 (average 1.1), $ a trade 1.7, total $129, losses in a row 4, worst drop $286 | random entries as good 28% (they win 49%, $-0.7 a trade)
+  1.5R         76 trades, wins  42% (38 / 54 / 44), $ a month -1 / 6 / 2 (average 0.9), $ a trade 1.4, total $106, losses in a row 4, worst drop $308
+  2R           76 trades, wins  41% (38 / 46 / 44), $ a month 3 / 7 / 8 (average 4.4), $ a trade 6.9, total $524, losses in a row 4, worst drop $193
+  3R           75 trades, wins  31% (25 / 38 / 39), $ a month -0 / 9 / 13 (average 4.4), $ a trade 7.0, total $522, losses in a row 7, worst drop $318
+  HALF 0.5R    75 trades, wins  67% (68 / 62 / 67), $ a month -0 / -3 / -5 (average -1.8), $ a trade -2.9, total $-218, losses in a row 3, worst drop $465
+  HALF 0.75R   74 trades, wins  58% (55 / 67 / 61), $ a month -3 / 10 / -3 (average 0.0), $ a trade 0.0, total $1, losses in a row 5, worst drop $500 | random entries as good 82% (they win 55%, $11.3 a trade)
+  HALF 1R      74 trades, wins  53% (48 / 67 / 56), $ a month -3 / 12 / 6 (average 1.8), $ a trade 2.8, total $209, losses in a row 5, worst drop $419 | random entries as good 71% (they win 48%, $10.9 a trade)
+  HALF 1.5R    74 trades, wins  42% (36 / 58 / 44), $ a month 5 / 12 / 5 (average 6.5), $ a trade 10.4, total $772, losses in a row 5, worst drop $535
+  HALF 2R      74 trades, wins  41% (36 / 50 / 44), $ a month 7 / 12 / 8 (average 8.1), $ a trade 13.0, total $963, losses in a row 5, worst drop $469
+  BE1          74 trades, wins   7% (5 / 8 / 11), $ a month -6 / 18 / 11 (average 1.9), $ a trade 3.0, total $224, losses in a row 24, worst drop $848
+=== Your rule ETHUSD 1h
+  BASE         70 trades, wins  10% (11 / 10 / 9), $ a month -0 / 20 / -7 (average 2.6), $ a trade 4.4, total $307, losses in a row 17, worst drop $617
+  0.5R         79 trades, wins  63% (64 / 60 / 64), $ a month 0 / -1 / -1 (average -0.5), $ a trade -0.8, total $-61, losses in a row 5, worst drop $268
+  0.75R        79 trades, wins  58% (57 / 50 / 64), $ a month 1 / -2 / 4 (average 1.2), $ a trade 1.8, total $143, losses in a row 5, worst drop $225 | random entries as good 6% (they win 51%, $-3.3 a trade)
+  1R           79 trades, wins  47% (45 / 50 / 48), $ a month -2 / -0 / -2 (average -1.4), $ a trade -2.2, total $-171, losses in a row 6, worst drop $381
+  1.5R         79 trades, wins  38% (41 / 30 / 36), $ a month -0 / -3 / -4 (average -1.5), $ a trade -2.3, total $-179, losses in a row 6, worst drop $388
+  2R           79 trades, wins  34% (36 / 30 / 32), $ a month 1 / -1 / -2 (average -0.1), $ a trade -0.2, total $-13, losses in a row 6, worst drop $355
+  3R           77 trades, wins  26% (26 / 20 / 28), $ a month 0 / -3 / 4 (average 0.3), $ a trade 0.5, total $37, losses in a row 14, worst drop $522
+  HALF 0.5R    76 trades, wins  62% (61 / 60 / 64), $ a month -2 / 13 / -7 (average 0.1), $ a trade 0.1, total $6, losses in a row 4, worst drop $224 | random entries as good 51% (they win 58%, $1.6 a trade)
+  HALF 0.75R   75 trades, wins  57% (55 / 50 / 64), $ a month -2 / 12 / -4 (average 0.4), $ a trade 0.6, total $49, losses in a row 4, worst drop $258 | random entries as good 54% (they win 50%, $2.6 a trade)
+  HALF 1R      74 trades, wins  46% (45 / 50 / 46), $ a month -2 / 13 / -3 (average 1.0), $ a trade 1.6, total $116, losses in a row 5, worst drop $397
+  HALF 1.5R    73 trades, wins  38% (42 / 30 / 35), $ a month -1 / 10 / -5 (average 0.2), $ a trade 0.3, total $22, losses in a row 5, worst drop $356
+  HALF 2R      71 trades, wins  32% (37 / 30 / 26), $ a month 2 / 11 / -4 (average 2.8), $ a trade 4.7, total $334, losses in a row 6, worst drop $381
+  BE1          74 trades, wins   7% (8 / 10 / 4), $ a month -2 / 26 / -2 (average 3.3), $ a trade 5.3, total $393, losses in a row 23, worst drop $484
+=== Breakout GOLD 1h
+  BASE        186 trades, wins  43% (40 / 36 / 57), $ a month 16 / 11 / 60 (average 23.5), $ a trade 15.0, total $2,791, losses in a row 8, worst drop $385
+  0.5R        268 trades, wins  68% (66 / 64 / 76), $ a month -1 / -4 / 13 (average 1.2), $ a trade 0.5, total $137, losses in a row 4, worst drop $504 | random entries as good 10% (they win 65%, $-1.3 a trade)
+  0.75R       247 trades, wins  60% (60 / 47 / 72), $ a month 3 / -13 / 22 (average 3.2), $ a trade 1.6, total $387, losses in a row 5, worst drop $433 | random entries as good 3% (they win 55%, $-1.8 a trade)
+  1R          235 trades, wins  56% (55 / 48 / 66), $ a month 4 / -3 / 26 (average 7.1), $ a trade 3.6, total $843, losses in a row 5, worst drop $239 | random entries as good 1% (they win 49%, $-1.2 a trade)
+  1.5R        220 trades, wins  46% (43 / 40 / 60), $ a month 3 / -1 / 37 (average 8.7), $ a trade 4.7, total $1,040, losses in a row 7, worst drop $429
+  2R          205 trades, wins  44% (40 / 39 / 58), $ a month 9 / 9 / 49 (average 16.5), $ a trade 9.6, total $1,963, losses in a row 8, worst drop $464
+  3R          177 trades, wins  38% (34 / 32 / 54), $ a month 12 / 11 / 64 (average 22.2), $ a trade 14.9, total $2,644, losses in a row 8, worst drop $519
+  HALF 0.5R   230 trades, wins  69% (67 / 64 / 78), $ a month 3 / -3 / 26 (average 5.9), $ a trade 3.0, total $700, losses in a row 3, worst drop $353 | random entries as good 4% (they win 64%, $-0.3 a trade)
+  HALF 0.75R  212 trades, wins  62% (61 / 53 / 73), $ a month 4 / -1 / 35 (average 8.9), $ a trade 5.0, total $1,057, losses in a row 5, worst drop $280 | random entries as good 1% (they win 55%, $-0.6 a trade)
+  HALF 1R     199 trades, wins  58% (58 / 51 / 66), $ a month 8 / 3 / 35 (average 12.5), $ a trade 7.5, total $1,487, losses in a row 5, worst drop $248 | random entries as good 0% (they win 49%, $-0.0 a trade)
+  HALF 1.5R   191 trades, wins  51% (48 / 45 / 63), $ a month 11 / 6 / 44 (average 16.6), $ a trade 10.3, total $1,975, losses in a row 7, worst drop $331 | random entries as good 0% (they win 41%, $0.6 a trade)
+  HALF 2R     189 trades, wins  47% (43 / 40 / 60), $ a month 15 / 8 / 53 (average 21.0), $ a trade 13.2, total $2,500, losses in a row 8, worst drop $395
+  BE1         199 trades, wins  30% (26 / 24 / 45), $ a month 10 / 5 / 50 (average 16.7), $ a trade 10.0, total $1,988, losses in a row 10, worst drop $378
+=== Breakout BTCUSD 4h
+  BASE        199 trades, wins  39% (49 / 33 / 26), $ a month 55 / 75 / 15 (average 51.3), $ a trade 30.7, total $6,105, losses in a row 6, worst drop $286
+  0.5R        399 trades, wins  68% (70 / 70 / 61), $ a month 5 / 8 / -8 (average 3.2), $ a trade 1.0, total $383, losses in a row 4, worst drop $243 | random entries as good 13% (they win 56%, $-0.2 a trade)
+  0.75R       361 trades, wins  56% (60 / 54 / 49), $ a month 6 / -2 / -9 (average 1.4), $ a trade 0.5, total $167, losses in a row 4, worst drop $492 | random entries as good 54% (they win 47%, $0.6 a trade)
+  1R          334 trades, wins  49% (53 / 48 / 39), $ a month 10 / 6 / -10 (average 5.1), $ a trade 1.8, total $608, losses in a row 7, worst drop $328
+  1.5R        299 trades, wins  42% (49 / 41 / 25), $ a month 20 / 11 / -17 (average 10.9), $ a trade 4.3, total $1,293, losses in a row 7, worst drop $500
+  2R          281 trades, wins  40% (46 / 36 / 26), $ a month 26 / 14 / -10 (average 16.5), $ a trade 7.0, total $1,962, losses in a row 7, worst drop $293
+  3R          245 trades, wins  40% (50 / 33 / 26), $ a month 38 / 19 / -3 (average 26.1), $ a trade 12.7, total $3,101, losses in a row 7, worst drop $273
+  HALF 0.5R   248 trades, wins  67% (71 / 65 / 59), $ a month 28 / 28 / 4 (average 23.1), $ a trade 11.1, total $2,750, losses in a row 4, worst drop $268 | random entries as good 2% (they win 55%, $5.0 a trade)
+  HALF 0.75R  221 trades, wins  53% (55 / 57 / 45), $ a month 26 / 33 / 3 (average 22.7), $ a trade 12.2, total $2,705, losses in a row 4, worst drop $302 | random entries as good 3% (they win 47%, $5.7 a trade)
+  HALF 1R     211 trades, wins  47% (52 / 47 / 35), $ a month 28 / 35 / 3 (average 24.7), $ a trade 13.9, total $2,935, losses in a row 6, worst drop $279
+  HALF 1.5R   202 trades, wins  43% (51 / 43 / 26), $ a month 34 / 41 / 1 (average 29.4), $ a trade 17.3, total $3,493, losses in a row 6, worst drop $225
+  HALF 2R     202 trades, wins  40% (49 / 36 / 26), $ a month 37 / 39 / 4 (average 30.7), $ a trade 18.1, total $3,654, losses in a row 6, worst drop $275
+  BE1         211 trades, wins  33% (40 / 27 / 23), $ a month 51 / 67 / 17 (average 47.7), $ a trade 26.9, total $5,674, losses in a row 9, worst drop $396
+=== Breakout ETHUSD 4h
+  BASE        203 trades, wins  40% (47 / 38 / 22), $ a month 78 / 37 / 26 (average 59.6), $ a trade 35.0, total $7,097, losses in a row 11, worst drop $508
+  0.5R        380 trades, wins  65% (69 / 61 / 55), $ a month 11 / -8 / -14 (average 2.6), $ a trade 0.8, total $314, losses in a row 6, worst drop $663 | random entries as good 4% (they win 53%, $-1.1 a trade)
+  0.75R       352 trades, wins  56% (59 / 54 / 48), $ a month 11 / -0 / -12 (average 4.1), $ a trade 1.4, total $483, losses in a row 6, worst drop $624 | random entries as good 3% (they win 42%, $-1.1 a trade)
+  1R          334 trades, wins  51% (54 / 48 / 41), $ a month 15 / 4 / -12 (average 7.3), $ a trade 2.6, total $872, losses in a row 6, worst drop $490 | random entries as good 2% (they win 37%, $-0.8 a trade)
+  1.5R        303 trades, wins  45% (51 / 39 / 29), $ a month 27 / 4 / -16 (average 14.1), $ a trade 5.5, total $1,674, losses in a row 11, worst drop $532
+  2R          272 trades, wins  40% (47 / 37 / 25), $ a month 27 / 12 / -18 (average 15.4), $ a trade 6.7, total $1,832, losses in a row 12, worst drop $551
+  3R          251 trades, wins  39% (47 / 31 / 26), $ a month 42 / 17 / -13 (average 26.2), $ a trade 12.4, total $3,120, losses in a row 12, worst drop $541
+  HALF 0.5R   247 trades, wins  62% (67 / 60 / 51), $ a month 33 / 4 / 11 (average 23.1), $ a trade 11.1, total $2,747, losses in a row 6, worst drop $335 | random entries as good 7% (they win 53%, $6.6 a trade)
+  HALF 0.75R  230 trades, wins  54% (59 / 51 / 42), $ a month 34 / 14 / 7 (average 24.5), $ a trade 12.7, total $2,912, losses in a row 6, worst drop $389 | random entries as good 11% (they win 42%, $7.9 a trade)
+  HALF 1R     216 trades, wins  50% (54 / 48 / 38), $ a month 39 / 18 / 7 (average 28.9), $ a trade 15.9, total $3,440, losses in a row 6, worst drop $423
+  HALF 1.5R   207 trades, wins  44% (53 / 38 / 28), $ a month 49 / 15 / 6 (average 33.7), $ a trade 19.4, total $4,014, losses in a row 11, worst drop $472
+  HALF 2R     205 trades, wins  40% (47 / 38 / 22), $ a month 49 / 21 / 4 (average 34.5), $ a trade 20.0, total $4,108, losses in a row 11, worst drop $480
+  BE1         216 trades, wins  30% (37 / 24 / 17), $ a month 71 / 33 / 28 (average 55.0), $ a trade 30.3, total $6,549, losses in a row 18, worst drop $514
+=== Breakout gold + BTC + ETH together
+  BASE        588 trades, wins  41% (45 / 35 / 35), $ a month 149 / 124 / 100 (average 134.4), $ a trade 27.2, total $15,993, losses in a row 12, worst drop $670
+  0.5R       1047 trades, wins  67% (69 / 65 / 64), $ a month 16 / -4 / -10 (average 7.0), $ a trade 0.8, total $834, losses in a row 7, worst drop $781
+  0.75R       960 trades, wins  57% (60 / 53 / 56), $ a month 19 / -15 / 1 (average 8.7), $ a trade 1.1, total $1,037, losses in a row 7, worst drop $972
+  1R          903 trades, wins  51% (54 / 48 / 49), $ a month 29 / 7 / 4 (average 19.5), $ a trade 2.6, total $2,323, losses in a row 7, worst drop $765
+  1.5R        822 trades, wins  44% (48 / 40 / 38), $ a month 50 / 14 / 3 (average 33.7), $ a trade 4.9, total $4,007, losses in a row 11, worst drop $723
+  2R          758 trades, wins  41% (45 / 37 / 36), $ a month 62 / 35 / 20 (average 48.4), $ a trade 7.6, total $5,757, losses in a row 12, worst drop $627
+  3R          673 trades, wins  39% (45 / 32 / 34), $ a month 92 / 46 / 48 (average 74.5), $ a trade 13.2, total $8,865, losses in a row 12, worst drop $654
+  HALF 0.5R   725 trades, wins  66% (68 / 63 / 63), $ a month 64 / 29 / 40 (average 52.1), $ a trade 8.5, total $6,198, losses in a row 7, worst drop $526
+  HALF 0.75R  663 trades, wins  56% (59 / 54 / 54), $ a month 63 / 46 / 44 (average 56.1), $ a trade 10.1, total $6,674, losses in a row 7, worst drop $537
+  HALF 1R     626 trades, wins  51% (55 / 49 / 47), $ a month 76 / 56 / 45 (average 66.1), $ a trade 12.6, total $7,862, losses in a row 7, worst drop $525
+  HALF 1.5R   600 trades, wins  46% (50 / 42 / 39), $ a month 95 / 62 / 51 (average 79.7), $ a trade 15.8, total $9,482, losses in a row 11, worst drop $587
+  HALF 2R     596 trades, wins  42% (46 / 38 / 36), $ a month 100 / 68 / 61 (average 86.2), $ a trade 17.2, total $10,262, losses in a row 11, worst drop $597
+  BE1         626 trades, wins  31% (34 / 25 / 28), $ a month 132 / 105 / 95 (average 119.4), $ a trade 22.7, total $14,210, losses in a row 15, worst drop $689
+=== bots of the running team (backtest lists)
+  gold: 254 trades, wins 39%, average win / average loss 2.4
+  btc: 222 trades, wins 39%, average win / average loss 2.8
+  eth: 210 trades, wins 42%, average win / average loss 2.8
+  us100: 1911 trades, wins 47%, average win / average loss 1.4
+  us500: 1907 trades, wins 46%, average win / average loss 1.4
+  us500_dip: 292 trades, wins 73%, average win / average loss 0.7

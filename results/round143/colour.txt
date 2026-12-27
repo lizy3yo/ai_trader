@@ -1,0 +1,5 @@
+225 signals OLD    182 trades, wins  30%, $ 4,676, a month  33.2 (  53 /   31 /   23 /   31), drop   304, per $100 of drop 10.9, losses in a row 9, years up 11/12 | 232 927 558 337 115 701 192 358 -79 620 286 430
+225 signals ANYENTRY  182 trades, wins  30%, $ 4,676, a month  33.2 (  53 /   31 /   23 /   31), drop   304, per $100 of drop 10.9, losses in a row 9, years up 11/12 | 232 927 558 337 115 701 192 358 -79 620 286 430
+673 signals ANYPULL  370 trades, wins  24%, $ 4,773, a month  33.9 (  66 /   28 /    2 /   54), drop   700, per $100 of drop  4.8, losses in a row 14, years up 11/12 | 68 1388 453 373 278 397 355 183 -310 352 312 924
+673 signals ANYBOTH  370 trades, wins  24%, $ 4,773, a month  33.9 (  66 /   28 /    2 /   54), drop   700, per $100 of drop  4.8, losses in a row 14, years up 11/12 | 68 1388 453 373 278 397 355 183 -310 352 312 924
+extra signals after a pullback candle of the other colour: 448 wins 20% $5.6 a trade at 33

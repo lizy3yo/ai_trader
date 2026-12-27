@@ -1,0 +1,9 @@
+0.5R:  197 trades, wins 64%, $ a trade -3.8 / 2.7 / 3.1 (all -1.1, t -0.6), $ a month -6 / 4 / 6 (average -1.8), losses in a row 5, worst drop $662 | average win $17, loss $-33, years up 5/10
+1R:  188 trades, wins 48%, $ a trade -3.6 / 5.9 / 0.3 (all -1.0, t -0.4), $ a month -6 / 9 / 0 (average -1.6), losses in a row 10, worst drop $671 | average win $33, loss $-33, years up 6/10
+1.5R:  187 trades, wins 43%, $ a trade 0.4 / 8.8 / 0.5 (all 2.0, t 0.7), $ a month 1 / 13 / 1 (average 3.2), losses in a row 10, worst drop $623 | average win $49, loss $-33, years up 7/10
+2R:  184 trades, wins 40%, $ a trade 4.4 / 11.5 / 4.8 (all 5.9, t 1.6), $ a month 7 / 17 / 8 (average 9.1), losses in a row 10, worst drop $399 | average win $66, loss $-33, years up 8/10
+3R:  180 trades, wins 33%, $ a trade 9.7 / 11.6 / 11.8 (all 10.5, t 2.3), $ a month 14 / 17 / 19 (average 15.9), losses in a row 10, worst drop $330 | average win $98, loss $-33, years up 9/10
+4R:  176 trades, wins 30%, $ a trade 16.8 / 9.8 / 18.9 (all 15.8, t 2.8), $ a month 24 / 14 / 30 (average 23.4), losses in a row 10, worst drop $330 | average win $130, loss $-34, years up 9/10
+5R:  169 trades, wins 28%, $ a trade 20.5 / 18.1 / 24.6 (all 20.8, t 3.1), $ a month 29 / 26 / 35 (average 29.6), losses in a row 10, worst drop $377 | average win $163, loss $-34, years up 10/10
+6R:  168 trades, wins 23%, $ a trade 18.7 / 13.4 / 27.2 (all 19.3, t 2.6), $ a month 26 / 20 / 39 (average 27.2), losses in a row 11, worst drop $397 | average win $196, loss $-34, years up 9/10
+8R:  157 trades, wins 20%, $ a trade 15.6 / 29.8 / 28.8 (all 21.3, t 2.3), $ a month 20 / 41 / 40 (average 28.1), losses in a row 11, worst drop $385 | average win $248, loss $-34, years up 7/10

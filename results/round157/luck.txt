@@ -1,0 +1,8 @@
+US100Cash best t 5.1; luck alone reaches it in 0.0% (luck's 95% mark 3.6)
+US500Cash best t 3.0; luck alone reaches it in 26.3% (luck's 95% mark 3.5)
+US30Cash best t 2.5; luck alone reaches it in 54.1% (luck's 95% mark 3.5)
+GOLD best t 2.3; luck alone reaches it in 92.6% (luck's 95% mark 3.9)
+BTCUSD best t 2.7; luck alone reaches it in 75.5% (luck's 95% mark 3.9)
+EURUSD best t 0.6; luck alone reaches it in 100.0% (luck's 95% mark 3.9)
+GBPUSD best t 0.9; luck alone reaches it in 100.0% (luck's 95% mark 3.8)
+all markets: luck 95% mark 4.3, 99.9% mark 5.1

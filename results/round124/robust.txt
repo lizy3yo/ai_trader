@@ -1,0 +1,23 @@
+rebuilt: 402 trades here, 402 in the main run, same entries 402, total 400.07 R vs 400.07 R
+A stop  1.5 ATR: $ a month +165 / +123 / +55 | average $135, worst drop $917, per $100 of drop $14.7 | each period 26.8 / 30.9 / 6.0 | win 34%, 13 losses in a row, 3.7 trades a month
+A stop 1.75 ATR: $ a month +146 / +120 / +42 | average $120, worst drop $863, per $100 of drop $13.9 | each period 28.7 / 31.0 / 4.9 | win 37%, 13 losses in a row, 3.5 trades a month
+A stop  2.0 ATR: $ a month +133 / +112 / +40 | average $111, worst drop $747, per $100 of drop $14.8 | each period 31.9 / 29.2 / 5.4 | win 40%, 11 losses in a row, 3.4 trades a month
+A stop 2.25 ATR: $ a month +118 / +98 / +38 | average $98, worst drop $549, per $100 of drop $17.9 | each period 28.8 / 24.7 / 6.8 | win 40%, 11 losses in a row, 3.3 trades a month
+A stop  2.5 ATR: $ a month +106 / +91 / +31 | average $89, worst drop $528, per $100 of drop $16.8 | each period 32.0 / 23.8 / 6.0 | win 41%, 11 losses in a row, 3.3 trades a month
+A stop  3.0 ATR: $ a month +87 / +73 / +23 | average $72, worst drop $438, per $100 of drop $16.5 | each period 28.4 / 19.1 / 5.3 | win 42%, 11 losses in a row, 3.3 trades a month
+A stop  3.5 ATR: $ a month +75 / +62 / +17 | average $61, worst drop $394, per $100 of drop $15.5 | each period 25.5 / 19.3 / 4.4 | win 42%, 11 losses in a row, 3.2 trades a month
+B BTCUSD: 2 ATR +55 / +75 / +15 | 3 ATR +35 / +48 / +9
+B ETHUSD: 2 ATR +78 / +37 / +26 | 3 ATR +52 / +25 / +15
+C 2x spread +124 / +97 / +34 | one candle late +130 / +115 / +41
+D without the best 2 / 5 of each period: 2 ATR +110 / +63 / -6 | +86 / +26 / -45 ;  3 ATR +72 / +40 / -7 | +56 / +15 / -34
+E beats random 99.6% / 87.7% / 88.5%
+always awake (bots): 2 ATR +133 / +119 / +33 drop $825 | 3 ATR +89 / +78 / +19 drop $487
+together, all 3 ATR: win 46%, 11 losses in a row, 4.7 trades a month, worst drop $-565, $ a month +101 / +93 / +60, worst month $-191, best $+1,272 -> by hand no | average $92, per $100 of drop $16.2, each period 20.7 / 23.3 / 14.8
+together, crypto 2 ATR, gold 3 ATR: win 44%, 12 losses in a row, 4.8 trades a month, worst drop $-746, $ a month +147 / +133 / +76, worst month $-196, best $+1,908 -> by hand no | average $130, per $100 of drop $17.5, each period 22.5 / 32.9 / 10.7
+together, all 2 ATR: win 41%, 12 losses in a row, 4.9 trades a month, worst drop $-670, $ a month +149 / +124 / +100, worst month $-184, best $+1,871 -> by hand no | average $134, per $100 of drop $20.1, each period 27.3 / 32.2 / 16.1
+crypto 5m trigger 3 ATR: +400 / +333 / +109 | average $330, worst drop $3,046, per $100 of drop $10.8, each period 23.3 / 13.2 / 3.6 | without best 2 +314 / +174 / -34 | BTCUSD +241 / +158 / -20 ; ETHUSD +159 / +175 / +129
+crypto 15m trigger 3 ATR: +298 / +285 / +119 | average $261, worst drop $1,597, per $100 of drop $16.3, each period 31.7 / 28.2 / 7.5 | without best 2 +242 / +154 / +1 | BTCUSD +160 / +178 / +12 ; ETHUSD +138 / +107 / +108
+crypto 1h trigger 3 ATR: +181 / +130 / +66 | average $148, worst drop $993, per $100 of drop $14.9, each period 30.7 / 23.9 / 6.6 | without best 2 +148 / +57 / +9 | BTCUSD +75 / +82 / +26 ; ETHUSD +106 / +47 / +40
+crypto 5m trigger, lowest wick of 20: +204 / +120 / +62 | average $160, worst drop $942, per $100 of drop $17.0, each period 21.7 / 15.3 / 7.0 | without best 2 +175 / +53 / -19 | BTCUSD +104 / +65 / +13 ; ETHUSD +101 / +55 / +49
+crypto 15m trigger, lowest wick of 20: +168 / +119 / +46 | average $134, worst drop $885, per $100 of drop $15.2, each period 32.6 / 22.0 / 5.1 | without best 2 +147 / +59 / -16 | BTCUSD +75 / +69 / +8 ; ETHUSD +92 / +50 / +37
+crypto 1h trigger, lowest wick of 20: +90 / +67 / +42 | average $76, worst drop $504, per $100 of drop $15.1, each period 24.5 / 41.0 / 8.3 | without best 2 +73 / +32 / -3 | BTCUSD +37 / +39 / +19 ; ETHUSD +52 / +28 / +22

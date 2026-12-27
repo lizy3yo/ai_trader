@@ -10,6 +10,7 @@ daily-loss reset, so behavior matches what you see in the MT5 terminal.
 """
 from __future__ import annotations
 
+import subprocess
 from dataclasses import dataclass
 from datetime import datetime, timedelta, timezone
 
@@ -63,6 +64,8 @@ def connect(cfg: MT5Cfg) -> None:
     info = mt5.account_info()
     if info is None:
         raise MT5Error(f"Connected but no account info: {mt5.last_error()}")
+    if cfg.demo_only:
+        require_demo()
     mode = {
         mt5.ACCOUNT_TRADE_MODE_DEMO: "DEMO",
         mt5.ACCOUNT_TRADE_MODE_CONTEST: "CONTEST",
@@ -82,6 +85,36 @@ def connect(cfg: MT5Cfg) -> None:
 def shutdown() -> None:
     if mt5 is not None:
         mt5.shutdown()
+
+
+def require_demo() -> None:
+    """For mt5.demo_only configs: raise unless a DEMO account is logged in right now."""
+    info = mt5.account_info()
+    if info is None:
+        raise MT5Error(f"account_info failed: {mt5.last_error()}")
+    if info.trade_mode != mt5.ACCOUNT_TRADE_MODE_DEMO:
+        raise MT5Error("this bot is set to DEMO only, but MT5 is logged into a non-demo account - not trading")
+
+
+def terminal_running() -> bool:
+    out = subprocess.run(["tasklist", "/FI", "IMAGENAME eq terminal64.exe"],
+                         capture_output=True, text=True, timeout=20).stdout
+    return "terminal64.exe" in out.lower()
+
+
+def reconnect(cfg: MT5Cfg) -> bool:
+    """Attach again after a lost connection. initialize() would START a closed
+    terminal (and every EA on its charts), so a closed MT5 is left closed."""
+    try:
+        if not terminal_running():
+            print("[mt5] MetaTrader 5 is closed - waiting for you to open it")
+            return False
+        shutdown()
+        connect(cfg)
+        return True
+    except (MT5Error, OSError, subprocess.SubprocessError) as e:
+        print(f"[mt5] reconnect failed: {e}")
+        return False
 
 
 # ---------------- symbols ----------------

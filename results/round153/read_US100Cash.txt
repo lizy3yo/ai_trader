@@ -1,0 +1,11 @@
+== US100Cash: 70474 versions, 45% make money, average trade -5 (only the candles, any condition: 9); through the money limits 83, of these not mostly 20/50 trades 82
+   best 50 of 2015-22 made 87,475, then 2023-26 1,035, still up 52%
+ tf hours trend            line                cond  tp   n  win    total    drop  per      p1      p2      p3  own   t   avg
+15m  3-10   any       VWAP week           Above POC   5 117 29.1  65278.0  5267.4 10.4 28720.0 29847.8  6710.3 10.3 3.0 557.9
+30m  3-10   any        Day open  Above daily 50 EMA   2 107 52.3  45343.1  3770.5 10.1 28957.4 11885.7  4500.0 12.1 3.9 423.8
+30m  3-10   any        Day open  Above daily 50 EMA   5 106 34.9  81352.8  7299.3  9.4 55115.3 16319.0  9918.4 12.3 3.6 767.5
+30m   all   any Yesterday close  CCI was under -100   2 142 46.5  41315.3  3802.5  9.1 21567.0 13195.7  6552.6  4.9 3.1 291.0
+30m  3-10   any            NONE  CCI was under -100   5 685 23.1 185237.0 17159.6  9.1 96644.6 44624.3 43968.1  2.8 3.7 270.4
+ 1h   all   any Yesterday close Low volume pullback   2 540 39.6  75650.1  8280.8  7.7 42491.5 21768.3 11390.3  4.3 3.0 140.1
+15m  3-10   any       VWAP week Above daily 200 EMA   5 105 28.6  54869.4  6100.1  7.6 38007.2 11764.7  5097.6 10.5 2.6 522.6
+ 1h   all   any Yesterday close          Hot market   2 382 41.4  66989.3  7511.4  7.5 33904.4 20845.7 12239.3  5.8 3.1 175.4

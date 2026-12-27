@@ -1,0 +1,12 @@
+quiet flag, second calculation from the broker's daily candles: 182 of 182 the same
+daily candle smaller than ATR(14)          104 trades  41%   111,791 avg  1075 drop   6,189 per $100  12.8 | [26152, 47046, 15356, 23236] losing years 1 | beats random skipping: total 100%, per drop 98%
+... than the average of the last 20        102 trades  39%   100,045 avg   981 drop   6,122 per $100  11.6 | [26152, 47087, 10857, 15948] losing years 1 | beats random skipping: total 100%, per drop 97%
+... than the day before it                  93 trades  34%    70,872 avg   762 drop   5,699 per $100   8.8 | [9654, 35534, 6153, 19531] losing years 1 | beats random skipping: total 91%, per drop 90%
+... than 75% of ATR(14)                     51 trades  39%    49,275 avg   966 drop   6,150 per $100   5.7 | [10752, 29410, -6150, 15263] losing years 2 | beats random skipping: total 94%, per drop 81%
+plain 20/50                                182 trades  30%   103,537 avg   569 drop   7,241 per $100  10.1 | [25779, 49710, 11931, 16116] losing years 1 | beats random skipping: total 0%, per drop 0%
+after a quiet day                           79 trades  42%    86,426 avg  1094 drop   6,151 per $100  10.0 | [21108, 49553, 2767, 12997] losing years 1 | beats random skipping: total 100%, per drop 96%
+quiet longest losing run 8 | best trade 3881 | without its 3 best trades 74940
+plain longest losing run 9 | best trade 3881 | without its 3 best trades 92051
+best (7092, 2017, 11) worst (-1553, 2018, 1) best yr (15820, 2017) worst yr (-4633, 2023)
+[[[0,0,0,-760,0,0,0,0,0,0,3770,3706,6717],[6423,2841,0,3690,3744,0,0,-773,0,-771,0,-763,14391],[0,0,0,-772,2852,3711,0,0,0,-774,7092,3710,15820],[-1553,-775,3657,-774,-789,0,3810,3767,0,-768,-782,-765,5028],[-771,0,0,0,0,0,3731,3694,3734,-763,-1538,-788,7300],[3498,-772,0,2945,0,3121,-759,0,-761,0,2981,0,10253],[0,0,3725,3676,0,0,0,0,0,0,0,0,7402],[0,0,0,0,3751,0,0,0,0,0,0,0,3751],[0,-760,0,-1529,0,0,0,-775,0,-749,-821,0,-4633],[0,-763,-756,3713,3741,0,3740,0,-761,0,-1515,0,7400],[-760,3507,3678,-840,0,0,0,0,0,0,3629,0,9215],[-753,0,-1506,0,3757,0,-755,0,-754,3795,0,0,3783]],[[0,0,0,1,0,0,0,0,0,0,1,1,3],[3,2,0,1,1,0,0,1,0,1,0,1,10],[0,0,0,1,2,1,0,0,0,1,2,1,8],[2,1,1,1,1,0,1,1,0,1,1,1,11],[1,0,0,0,0,0,1,1,1,1,2,1,8],[1,1,0,2,0,2,1,0,1,0,2,0,10],[0,0,1,1,0,0,0,0,0,0,0,0,2],[0,0,0,0,1,0,0,0,0,0,0,0,1],[0,1,0,2,0,0,0,1,0,1,1,0,6],[0,1,1,1,1,0,1,0,1,0,2,0,8],[1,1,1,1,0,0,0,0,0,0,1,0,5],[1,0,2,0,1,0,1,0,1,1,0,0,7]]]
+last quiet/busy day in the data: 2026-11-27 range 127.5 middle of 20 110.9

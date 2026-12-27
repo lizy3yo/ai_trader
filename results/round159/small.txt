@@ -1,0 +1,19 @@
+Gold breakout    smallest trade risks $38 (big one $41, n 5) | month avg $26, since 2025 $68 | worst drop $448 | worst month $-193 | up 41% | trades 1.6 | 2% needs $1887
+BTC breakout     smallest trade risks $17 (big one $20, n 10) | month avg $26, since 2025 $6 | worst drop $155 | worst month $-54 | up 45% | trades 1.7 | 2% needs $855
+ETH breakout     smallest trade risks $1 (big one $1, n 9) | month avg $1, since 2025 $0 | worst drop $9 | worst month $-2 | up 50% | trades 1.7 | 2% needs $29
+US100 breakout   smallest trade risks $17 (big one $32, n 91) | month avg $30, since 2025 $24 | worst drop $257 | worst month $-137 | up 62% | trades 15.7 | 2% needs $847
+US500 breakout   smallest trade risks $3 (big one $5, n 96) | month avg $3, since 2025 $5 | worst drop $79 | worst month $-22 | up 58% | trades 15.7 | 2% needs $143
+S&P dip-buyer    smallest trade risks $25 (big one $28, n 12) | month avg $2, since 2025 $5 | worst drop $106 | worst month $-50 | up 61% | trades 1.5 | 2% needs $1234
+20/50 Gold       smallest trade risks $13 (big one $19, n 5) | month avg $11, since 2025 $15 | worst drop $128 | worst month $-66 | up 32% | trades 1.3 | 2% needs $636
+First push       smallest trade risks $10 (big one $15, n 108) | month avg $32, since 2025 $14 | worst drop $264 | worst month $-126 | up 68% | trades 17.3 | 2% needs $488
+50 Line Bitcoin  smallest trade risks $8 (big one $10, n 10) | month avg $5, since 2025 $9 | worst drop $71 | worst month $-30 | up 28% | trades 1.2 | 2% needs $394
+Crossover Gold   smallest trade risks $52 (big one $80, n 10) | month avg $26, since 2025 $32 | worst drop $498 | worst month $-160 | up 60% | trades 1.7 | 2% needs $2615
+team                             month avg $89, since 2025 $108 | drop $313 | worst month $-230 | up 75% | trades 37
+six                              month avg $118, since 2025 $143 | drop $520 | worst month $-277 | up 71% | trades 54
+seven                            month avg $124, since 2025 $152 | drop $431 | worst month $-264 | up 73% | trades 25
+nine                             month avg $160, since 2025 $172 | drop $522 | worst month $-308 | up 74% | trades 58
+indices + push                   month avg $65, since 2025 $43 | drop $456 | worst month $-198 | up 68% | trades 49
+US100, US500, ETH, BTC           month avg $60, since 2025 $35 | drop $286 | worst month $-161 | up 69% | trades 35
+US100, ETH, BTC                  month avg $57, since 2025 $31 | drop $263 | worst month $-138 | up 71% | trades 19
+US100, US500, push, ETH, BTC     month avg $92, since 2025 $50 | drop $359 | worst month $-215 | up 72% | trades 52
+BTC, ETH, US100, 50 line, push   month avg $93, since 2025 $53 | drop $359 | worst month $-208 | up 76% | trades 38

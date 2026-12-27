@@ -1,0 +1,3 @@
+GOLD: trades vs the plain engine 480, different 0 | signals vs a plain loop 14575, different 0 | POC levels 799, different 0
+EURUSD: trades vs the plain engine 480, different 0 | signals vs a plain loop 14225, different 0 | POC levels 785, different 0
+BTCUSD: trades vs the plain engine 480, different 0 | signals vs a plain loop 15022, different 0 | POC levels 879, different 0

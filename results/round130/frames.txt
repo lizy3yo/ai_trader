@@ -1,0 +1,12 @@
+=== 5m: 3636 trades (30.6 a month), wins 8%, losses in a row 84 | $750 / $250: total -24,627, average -207, middle -2,906, up 45 down 74, worst drop 251,662, best 3 months 185,877
+    $33 a trade, $ a month: all 374 / 320 / -228 | BTCUSD 259 / 405 / -89 (n 1099, wins 3%, total at risk 125,247) | ETHUSD 141 / 6 / -82 (n 1183, wins 3%, total at risk 8,058) | GOLD -25 / -91 / -58 (n 1354, wins 15%, total at risk -157,932)
+    exam at $750 / $250: passed 0 / 0%, failed 100 / 100% | best with failed <= 5% early: None passed none
+=== 15m: 1535 trades (12.9 a month), wins 10%, losses in a row 42 | $750 / $250: total 35,202, average 296, middle -1,428, up 52 down 67, worst drop 59,129, best 3 months 76,713
+    $33 a trade, $ a month: all 30 / -21 / 172 | BTCUSD -11 / -57 / 17 (n 532, wins 4%, total at risk -33,040) | ETHUSD 22 / 20 / 135 (n 458, wins 6%, total at risk 26,980) | GOLD 19 / 15 / 21 (n 545, wins 19%, total at risk 41,262)
+    exam at $750 / $250: passed 3 / 0%, failed 97 / 100% | best with failed <= 5% early: None passed none
+=== 30m: 825 trades (6.9 a month), wins 12%, losses in a row 47 | $750 / $250: total 121,958, average 1,025, middle -770, up 50 down 69, worst drop 54,610, best 3 months 95,245
+    $33 a trade, $ a month: all 111 / 251 / 242 | BTCUSD 124 / 89 / 104 (n 267, wins 11%, total at risk 94,912) | ETHUSD -1 / 176 / 122 (n 272, wins 8%, total at risk 48,032) | GOLD -11 / -14 / 16 (n 286, wins 16%, total at risk -20,985)
+    exam at $750 / $250: passed 8 / 0%, failed 92 / 100% | best with failed <= 5% early: None passed none
+=== 1h: 492 trades (4.1 a month), wins 15%, losses in a row 30 | $750 / $250: total 126,258, average 1,061, middle -767, up 47 down 70, worst drop 20,894, best 3 months 84,110
+    $33 a trade, $ a month: all 91 / 213 / 147 | BTCUSD 36 / 168 / 115 (n 163, wins 13%, total at risk 67,413) | ETHUSD 52 / 24 / 12 (n 165, wins 12%, total at risk 33,094) | GOLD 3 / 21 / 20 (n 164, wins 21%, total at risk 25,751)
+    exam at $750 / $250: passed 1 / 12%, failed 99 / 83% | best with failed <= 5% early: (0.005, 0.001) passed 33 / 4%, failed 1 / 0%

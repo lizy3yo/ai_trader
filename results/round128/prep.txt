@@ -1,0 +1,11 @@
+index breakout trades that differ from the stored list: 0
+  BTC Keltner            207 trades from 2017, sum   103.1R | price path at the exit minus recorded result: middle +0.10R, 5-95% +0.03 to +0.98R
+  BTCUSD add-on           86 trades from 2017, sum    77.5R | price path at the exit minus recorded result: middle +0.08R, 5-95% +0.03 to +0.30R
+  ETH Keltner            201 trades from 2017, sum   131.6R | price path at the exit minus recorded result: middle +0.06R, 5-95% +0.01 to +0.76R
+  ETHUSD add-on           86 trades from 2017, sum    55.3R | price path at the exit minus recorded result: middle +0.05R, 5-95% +0.02 to +0.14R
+  Gold bot               887 trades from 2017, sum   220.6R | price path at the exit minus recorded result: middle +0.20R, 5-95% +0.03 to +0.79R
+  Gold trend             187 trades from 2017, sum    72.9R | price path at the exit minus recorded result: middle +0.02R, 5-95% -0.85 to +0.93R
+  Japan 225 pullback      30 trades from 2017, sum     4.9R | price path at the exit minus recorded result: middle +0.01R, 5-95% +0.00 to +0.11R
+  S&P 500 dip-buyer      179 trades from 2017, sum    12.0R | price path at the exit minus recorded result: middle +0.02R, 5-95% +0.00 to +0.10R
+  US100 breakout        1874 trades from 2017, sum   209.7R | price path at the exit minus recorded result: middle +0.06R, 5-95% -0.13 to +0.30R
+  US500 breakout        1867 trades from 2017, sum   140.9R | price path at the exit minus recorded result: middle +0.06R, 5-95% -0.15 to +0.46R

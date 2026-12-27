@@ -1,0 +1,18 @@
+gold 5m: 220 versions make money in every period
+  of those on BTCUSD: 16 make money in total, 0 in every period
+     every period: 
+  of those on US100Cash: 183 make money in total, 109 in every period
+     every period: CROSS 9/36 CHECKS FLIP, CROSS 9/37 CHECKS FLIP, CROSS 9/38 CHECKS FLIP, CROSS 10/50 CHECKS FLIP, CROSS 11/32 CHECKS FLIP, CROSS 11/45 CHECKS FLIP, CROSS 12/32 CHECKS FLIP, CROSS 12/48 CHECKS FLIP, CROSS 13/29 CHECKS FLIP, CROSS 13/30 CHECKS FLIP, CROSS 13/42 CHECKS FLIP, CROSS 13/43 CHECKS FLIP, CROSS 13/44 CHECKS FLIP, CROSS 13/46 CHECKS FLIP, CROSS 13/47 CHECKS FLIP, CROSS 14/26 CHECKS FLIP, CRO
+  of those on EURUSD: 0 make money in total, 0 in every period
+     every period: 
+PULL 5/13 CHECKS 5m, $ a trade 3R | 5R: GOLD 758   1.4 |   1.9 ; BTCUSD 951  -6.8 |  -6.1 ; US100Cash 840  -0.5 |  -0.7 ; EURUSD 753  -9.1 |  -7.3
+PULL 8/10 CHECKS 5m, $ a trade 3R | 5R: GOLD 19 -19.3 | -23.7 ; BTCUSD 36  -3.8 | -16.7 ; US100Cash 19 -19.1 | -22.6 ; EURUSD 14 -23.6 | -18.9
+PULL 8/13 CHECKS 5m, $ a trade 3R | 5R: GOLD 215   9.7 |  11.5 ; BTCUSD 292  -4.6 |  -4.5 ; US100Cash 254   0.7 |   1.9 ; EURUSD 215  -5.1 |  -5.3
+PULL 8/15 CHECKS 5m, $ a trade 3R | 5R: GOLD 406   2.6 |   4.0 ; BTCUSD 540  -5.5 |  -2.8 ; US100Cash 444  -1.0 |   1.6 ; EURUSD 354  -3.0 |  -3.2
+PULL 10/13 CHECKS 5m, $ a trade 3R | 5R: GOLD 48  10.9 |  15.6 ; BTCUSD 79   5.0 |   2.9 ; US100Cash 63   1.3 |   2.7 ; EURUSD 47  -3.1 | -13.0
+PULL 10/15 CHECKS 5m, $ a trade 3R | 5R: GOLD 177  -3.5 |  -1.7 ; BTCUSD 264  -4.3 |  -1.0 ; US100Cash 197   0.6 |   4.4 ; EURUSD 151   1.9 |  -0.4
+PULL 13/15 CHECKS 5m, $ a trade 3R | 5R: GOLD 10 -20.6 | -14.0 ; BTCUSD 32  -8.5 |  -4.4 ; US100Cash 28  -4.7 | -11.9 ; EURUSD 16  -8.8 |  -9.3
+PULL 8/20 CHECKS 5m, $ a trade 3R | 5R: GOLD 801   0.4 |   5.0 ; BTCUSD 1004  -4.7 |  -1.5 ; US100Cash 863  -0.5 |   2.3 ; EURUSD 749  -1.9 |  -0.9
+PULL 8/21 CHECKS 5m, $ a trade 3R | 5R: GOLD 871  -0.3 |   3.3 ; BTCUSD 1064  -4.3 |  -1.9 ; US100Cash 942  -0.4 |   1.8 ; EURUSD 835  -3.4 |  -2.1
+8/13 pullback gold 5m 3R, one at a time: 201 trades, wins 32%, $14.9 a month, drop $742, years up 7/10 [848, 259, -433, -139, 311, 453, 325, -32, 58, 126]
+8/13 pullback gold 5m 5R, one at a time: 199 trades, wins 23%, $20.4 a month, drop $666, years up 6/10 [1152, 216, -433, -7, 115, 782, 550, -230, -20, 297]

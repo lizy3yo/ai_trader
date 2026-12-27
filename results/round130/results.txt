@@ -1,0 +1,100 @@
+=== 20/50 pullback: 492 trades, at $33: total $15,080 (BTCUSD $9,275, ETHUSD $4,623, GOLD $1,182), $ a month 91 / 213 / 147, wins 15%, losses in a row 30, worst drop $2,043, best 5 trades 72% of it | buys $11,586, sells $3,493
+=== 20/50 pullback, awake only: 439 trades, at $33: total $13,315 (BTCUSD $8,773, ETHUSD $3,288, GOLD $1,254), $ a month 82 / 181 / 135, wins 15%, losses in a row 31, worst drop $2,084, best 5 trades 81% of it | buys $9,223, sells $4,092
+=== 20/50 pullback, 2R target: 605 trades, at $33: total $1,836 (BTCUSD $1,311, ETHUSD $137, GOLD $389), $ a month 28 / -6 / -1, wins 36%, losses in a row 17, worst drop $1,379, best 5 trades 45% of it | buys $405, sells $1,431
+=== 20/50 pullback, 2R target, awake only: 516 trades, at $33: total $1,576 (BTCUSD $1,061, ETHUSD $199, GOLD $316), $ a month 25 / -13 / 5, wins 36%, losses in a row 24, worst drop $1,305, best 5 trades 49% of it | buys $-211, sells $1,787
+=== 50/200 crossover: 458 trades, at $33: total $23,287 (BTCUSD $12,647, ETHUSD $10,640), $ a month 226 / 184 / 115, wins 15%, losses in a row 35, worst drop $1,357, best 5 trades 41% of it | buys $17,657, sells $5,630
+=== 50/200 crossover, awake only: 376 trades, at $33: total $16,957 (BTCUSD $8,414, ETHUSD $8,543), $ a month 171 / 124 / 73, wins 14%, losses in a row 40, worst drop $1,452, best 5 trades 56% of it | buys $15,285, sells $1,672
+--- $100K 2 Step, 20/50 pullback: 4 of 15 risks within the limits in 2017-22
+  gold $250 crypto $50: 24 months $0 / $0 (nothing 100 / 100%), passed 0 / 0%, failed 0 / 0%, nan / nan months | funded $136 / $159 a month, lost 0 / 0%
+  gold $250 crypto $100: 24 months $0 / $0 (nothing 100 / 100%), passed 17 / 0%, failed 0 / 0%, 21.2 / nan months | funded $171 / $161 a month, lost 0 / 0%
+  gold $250 crypto $150: 24 months $22 / $0 (nothing 99 / 100%), passed 32 / 0%, failed 32 / 4%, 20.4 / nan months | funded $178 / $152 a month, lost 15 / 4%
+  gold $250 crypto $200: 24 months $0 / $0 (nothing 100 / 100%), passed 0 / 4%, failed 99 / 4%, nan / 23.9 months | funded $54 / $182 a month, lost 58 / 4%
+  gold $250 crypto $250: 24 months $0 / $0 (nothing 100 / 100%), passed 0 / 0%, failed 100 / 92%, nan / nan months | funded $54 / $139 a month, lost 67 / 42%
+  gold $500 crypto $50: 24 months $131 / $0 (nothing 93 / 100%), passed 22 / 0%, failed 0 / 0%, 18.5 / nan months | funded $181 / $287 a month, lost 0 / 0%
+  PICK gold $500 crypto $100: 24 months $702 / $0 (nothing 82 / 100%), passed 33 / 4%, failed 1 / 0%, 17.6 / 23.9 months | funded $216 / $288 a month, lost 0 / 0%
+  gold $500 crypto $150: 24 months $755 / $0 (nothing 82 / 100%), passed 35 / 8%, failed 33 / 4%, 15.9 / 23.7 months | funded $226 / $269 a month, lost 15 / 4%
+  gold $500 crypto $200: 24 months $0 / $0 (nothing 100 / 100%), passed 0 / 12%, failed 100 / 4%, nan / 23.6 months | funded $75 / $323 a month, lost 61 / 4%
+  gold $500 crypto $250: 24 months $0 / $0 (nothing 100 / 100%), passed 0 / 0%, failed 100 / 92%, nan / nan months | funded $74 / $261 a month, lost 67 / 42%
+  gold $750 crypto $50: 24 months $677 / $477 (nothing 83 / 79%), passed 29 / 38%, failed 7 / 0%, 16.7 / 10.8 months | funded $180 / $313 a month, lost 0 / 0%
+  gold $750 crypto $100: 24 months $1,158 / $313 (nothing 75 / 79%), passed 33 / 50%, failed 12 / 0%, 15.1 / 14.7 months | funded $227 / $320 a month, lost 1 / 0%
+  gold $750 crypto $150: 24 months $1,418 / $250 (nothing 74 / 83%), passed 35 / 58%, failed 33 / 4%, 14.7 / 16.6 months | funded $247 / $310 a month, lost 17 / 4%
+  gold $750 crypto $200: 24 months $0 / $457 (nothing 100 / 83%), passed 4 / 62%, failed 96 / 8%, 13.5 / 16.7 months | funded $80 / $399 a month, lost 65 / 8%
+  gold $750 crypto $250: 24 months $0 / $0 (nothing 100 / 100%), passed 1 / 12%, failed 99 / 83%, 7.3 / 10.6 months | funded $43 / $320 a month, lost 72 / 50%
+    months Y: average 482, middle -311, up 44 down 73 | best 2023-02 14,811, 2018-12 11,548, 2026-11 9,824 | worst 2019-08 -1,937, 2026-04 -1,932, 2022-06 -1,932 | years 2017 -552, 2018 9,851, 2019 -141, 2020 18,548, 2021 241, 2022 -6,761, 2023 12,484, 2024 8,500, 2025 -674, 2026 15,874
+    months B: average 227, middle -106, up 18 down 71 | best 2023-02 12,875, 2018-12 7,064, 2026-09 3,596 | worst 2021-04 -677, 2019-12 -427, 2023-09 -389 | years 2017 -608, 2018 5,762, 2019 1,140, 2020 3,355, 2021 -627, 2022 -1,602, 2023 11,380, 2024 496, 2025 -297, 2026 7,967
+    months E: average 111, middle -106, up 18 down 71 | best 2018-12 5,024, 2021-05 4,283, 2026-11 2,557 | worst 2025-03 -524, 2022-03 -425, 2023-09 -356 | years 2017 -525, 2018 5,380, 2019 933, 2020 2,380, 2021 5,100, 2022 -2,145, 2023 237, 2024 1,316, 2025 -1,968, 2026 2,529
+    months G: average 144, middle 0, up 31 down 59 | best 2026-11 4,843, 2020-07 4,587, 2024-07 3,965 | worst 2022-06 -1,879, 2019-08 -1,614, 2019-07 -1,582 | years 2017 581, 2018 -1,291, 2019 -2,214, 2020 12,812, 2021 -4,232, 2022 -3,014, 2023 867, 2024 6,688, 2025 1,591, 2026 5,378
+    whole history: worst day 2.75%, worst drop $10,250, days with 1% open loss 0
+--- $100K 2 Step, 20/50 pullback, awake only: 5 of 15 risks within the limits in 2017-22
+  gold $250 crypto $50: 24 months $0 / $0 (nothing 100 / 100%), passed 0 / 0%, failed 0 / 0%, nan / nan months | funded $125 / $86 a month, lost 0 / 0%
+  gold $250 crypto $100: 24 months $0 / $0 (nothing 100 / 100%), passed 18 / 0%, failed 0 / 0%, 18.0 / nan months | funded $160 / $79 a month, lost 0 / 0%
+  gold $250 crypto $150: 24 months $0 / $0 (nothing 100 / 100%), passed 24 / 0%, failed 33 / 4%, 20.3 / nan months | funded $163 / $64 a month, lost 15 / 4%
+  gold $250 crypto $200: 24 months $0 / $0 (nothing 100 / 100%), passed 0 / 0%, failed 90 / 4%, nan / nan months | funded $65 / $43 a month, lost 47 / 4%
+  gold $250 crypto $250: 24 months $0 / $0 (nothing 100 / 100%), passed 0 / 0%, failed 100 / 92%, nan / nan months | funded $41 / $22 a month, lost 58 / 42%
+  gold $500 crypto $50: 24 months $130 / $0 (nothing 94 / 100%), passed 26 / 0%, failed 0 / 0%, 17.8 / nan months | funded $169 / $161 a month, lost 0 / 0%
+  gold $500 crypto $100: 24 months $453 / $0 (nothing 90 / 100%), passed 32 / 4%, failed 4 / 0%, 17.8 / 23.9 months | funded $203 / $158 a month, lost 0 / 0%
+  gold $500 crypto $150: 24 months $453 / $0 (nothing 90 / 100%), passed 32 / 4%, failed 36 / 4%, 17.4 / 23.9 months | funded $208 / $155 a month, lost 15 / 4%
+  gold $500 crypto $200: 24 months $0 / $0 (nothing 100 / 100%), passed 0 / 4%, failed 90 / 4%, nan / 23.9 months | funded $79 / $149 a month, lost 49 / 4%
+  gold $500 crypto $250: 24 months $0 / $0 (nothing 100 / 100%), passed 0 / 0%, failed 100 / 92%, nan / nan months | funded $58 / $88 a month, lost 64 / 46%
+  PICK gold $750 crypto $50: 24 months $689 / $186 (nothing 83 / 92%), passed 32 / 33%, failed 4 / 0%, 16.7 / 20.2 months | funded $172 / $187 a month, lost 0 / 0%
+  gold $750 crypto $100: 24 months $1,047 / $149 (nothing 78 / 96%), passed 35 / 33%, failed 17 / 8%, 16.7 / 22.1 months | funded $218 / $188 a month, lost 1 / 0%
+  gold $750 crypto $150: 24 months $1,331 / $159 (nothing 74 / 96%), passed 35 / 25%, failed 40 / 12%, 14.5 / 21.5 months | funded $237 / $202 a month, lost 19 / 12%
+  gold $750 crypto $200: 24 months $0 / $0 (nothing 100 / 100%), passed 1 / 21%, failed 93 / 12%, 7.3 / 21.6 months | funded $86 / $248 a month, lost 53 / 17%
+  gold $750 crypto $250: 24 months $0 / $0 (nothing 100 / 100%), passed 1 / 0%, failed 99 / 96%, 7.3 / nan months | funded $23 / $141 a month, lost 72 / 54%
+    months Y: average 377, middle -183, up 38 down 78 | best 2026-11 10,019, 2023-02 9,450, 2020-07 6,714 | worst 2019-08 -2,513, 2026-04 -2,467, 2021-03 -2,420 | years 2017 -3,503, 2018 5,268, 2019 -2,297, 2020 23,077, 2021 -4,715, 2022 -5,207, 2023 6,805, 2024 11,074, 2025 -412, 2026 14,739
+    months B: average 107, middle -52, up 16 down 69 | best 2023-02 6,438, 2018-12 3,532, 2026-09 1,798 | worst 2021-04 -310, 2019-12 -214, 2021-07 -207 | years 2017 -304, 2018 2,952, 2019 674, 2020 1,918, 2021 -616, 2022 -736, 2023 5,926, 2024 -392, 2025 -936, 2026 4,277
+    months E: average 39, middle -52, up 15 down 68 | best 2018-12 2,512, 2021-01 2,018, 2026-11 1,279 | worst 2022-03 -213, 2023-09 -184, 2025-12 -167 | years 2017 -262, 2018 2,755, 2019 -125, 2020 1,297, 2021 1,362, 2022 -699, 2023 -399, 2024 339, 2025 -1,010, 2026 1,368
+    months G: average 231, middle 0, up 29 down 56 | best 2026-11 7,528, 2020-07 6,881, 2024-07 5,947 | worst 2019-08 -2,408, 2017-04 -2,295, 2019-07 -2,282 | years 2017 -2,937, 2018 -439, 2019 -2,846, 2020 19,861, 2021 -5,461, 2022 -3,771, 2023 1,279, 2024 11,127, 2025 1,534, 2026 9,094
+    whole history: worst day 2.99%, worst drop $11,904, days with 1% open loss 2
+--- $100K 2 Step, 20/50 pullback, 2R target: 6 of 9 risks within the limits in 2017-22
+  PICK gold $250 crypto $100: 24 months $0 / $0 (nothing 100 / 100%), passed 0 / 0%, failed 0 / 0%, nan / nan months | funded $29 / $0 a month, lost 0 / 0%
+  gold $250 crypto $200: 24 months $0 / $0 (nothing 100 / 100%), passed 0 / 0%, failed 0 / 0%, nan / nan months | funded $94 / $0 a month, lost 0 / 0%
+  gold $250 crypto $250: 24 months $0 / $0 (nothing 100 / 100%), passed 0 / 0%, failed 0 / 0%, nan / nan months | funded $111 / $0 a month, lost 0 / 0%
+  gold $500 crypto $100: 24 months $0 / $0 (nothing 100 / 100%), passed 0 / 0%, failed 0 / 0%, nan / nan months | funded $164 / $45 a month, lost 0 / 0%
+  gold $500 crypto $200: 24 months $0 / $0 (nothing 100 / 100%), passed 7 / 0%, failed 0 / 0%, 23.0 / nan months | funded $229 / $71 a month, lost 0 / 0%
+  gold $500 crypto $250: 24 months $0 / $0 (nothing 100 / 100%), passed 15 / 0%, failed 0 / 0%, 21.9 / nan months | funded $250 / $65 a month, lost 0 / 0%
+  gold $750 crypto $100: 24 months $48 / $0 (nothing 97 / 100%), passed 22 / 0%, failed 6 / 0%, 18.6 / nan months | funded $228 / $73 a month, lost 0 / 0%
+  gold $750 crypto $200: 24 months $467 / $0 (nothing 81 / 100%), passed 33 / 0%, failed 11 / 0%, 16.9 / nan months | funded $306 / $107 a month, lost 0 / 8%
+  gold $750 crypto $250: 24 months $556 / $0 (nothing 79 / 100%), passed 46 / 0%, failed 14 / 12%, 15.5 / nan months | funded $324 / $103 a month, lost 0 / 12%
+    months Y: average 38, middle 0, up 58 down 59 | best 2026-11 1,682, 2020-04 1,632, 2018-07 1,377 | worst 2026-04 -996, 2025-05 -973, 2021-03 -972 | years 2017 -464, 2018 5,365, 2019 434, 2020 4,336, 2021 -1,124, 2022 -1,896, 2023 -265, 2024 -483, 2025 -1,990, 2026 596
+    months B: average 21, middle 0, up 45 down 48 | best 2025-02 764, 2018-11 573, 2024-11 571 | worst 2026-07 -348, 2023-07 -338, 2023-05 -332 | years 2017 -135, 2018 1,147, 2019 -360, 2020 403, 2021 5, 2022 93, 2023 334, 2024 -163, 2025 424, 2026 749
+    months E: average -4, middle 0, up 38 down 59 | best 2021-01 876, 2018-03 592, 2020-04 570 | worst 2023-09 -356, 2021-06 -324, 2025-03 -324 | years 2017 -222, 2018 796, 2019 756, 2020 1,093, 2021 717, 2022 -238, 2023 -980, 2024 -703, 2025 -855, 2026 -868
+    months G: average 21, middle 0, up 41 down 49 | best 2026-11 1,414, 2023-08 1,237, 2017-07 991 | worst 2019-08 -807, 2019-07 -791, 2017-04 -765 | years 2017 -107, 2018 3,423, 2019 38, 2020 2,840, 2021 -1,845, 2022 -1,751, 2023 380, 2024 382, 2025 -1,559, 2026 715
+    whole history: worst day 0.60%, worst drop $8,900, days with 1% open loss 0
+--- $100K 2 Step, 20/50 pullback, 2R target, awake only: 6 of 9 risks within the limits in 2017-22
+  PICK gold $250 crypto $100: 24 months $0 / $0 (nothing 100 / 100%), passed 0 / 0%, failed 0 / 0%, nan / nan months | funded $0 / $0 a month, lost 0 / 0%
+  gold $250 crypto $200: 24 months $0 / $0 (nothing 100 / 100%), passed 0 / 0%, failed 0 / 0%, nan / nan months | funded $50 / $0 a month, lost 0 / 0%
+  gold $250 crypto $250: 24 months $0 / $0 (nothing 100 / 100%), passed 0 / 0%, failed 0 / 0%, nan / nan months | funded $60 / $0 a month, lost 0 / 0%
+  gold $500 crypto $100: 24 months $0 / $0 (nothing 100 / 100%), passed 0 / 0%, failed 0 / 0%, nan / nan months | funded $146 / $15 a month, lost 0 / 0%
+  gold $500 crypto $200: 24 months $0 / $0 (nothing 100 / 100%), passed 0 / 0%, failed 0 / 0%, nan / nan months | funded $190 / $33 a month, lost 0 / 0%
+  gold $500 crypto $250: 24 months $0 / $0 (nothing 100 / 100%), passed 0 / 0%, failed 0 / 0%, nan / nan months | funded $208 / $37 a month, lost 0 / 0%
+  gold $750 crypto $100: 24 months $0 / $0 (nothing 100 / 100%), passed 10 / 0%, failed 10 / 0%, 18.7 / nan months | funded $203 / $25 a month, lost 0 / 0%
+  gold $750 crypto $200: 24 months $52 / $0 (nothing 96 / 100%), passed 19 / 0%, failed 14 / 0%, 16.4 / nan months | funded $243 / $53 a month, lost 0 / 0%
+  gold $750 crypto $250: 24 months $91 / $0 (nothing 92 / 100%), passed 28 / 0%, failed 14 / 0%, 14.7 / nan months | funded $260 / $52 a month, lost 0 / 0%
+    months Y: average 31, middle -18, up 55 down 61 | best 2026-11 1,770, 2023-08 1,301, 2021-01 1,262 | worst 2026-04 -996, 2025-06 -890, 2021-03 -870 | years 2017 -695, 2018 5,187, 2019 -273, 2020 4,231, 2021 -796, 2022 -2,100, 2023 -1,043, 2024 -294, 2025 -1,738, 2026 1,201
+    months B: average 16, middle 0, up 44 down 46 | best 2025-02 764, 2018-11 571, 2026-06 569 | worst 2026-07 -347, 2025-05 -329, 2025-06 -322 | years 2017 -135, 2018 1,090, 2019 56, 2020 389, 2021 -334, 2022 -166, 2023 291, 2024 -360, 2025 380, 2026 681
+    months E: average -2, middle 0, up 35 down 54 | best 2021-01 1,364, 2018-03 591, 2021-05 563 | worst 2023-09 -367, 2021-06 -324, 2026-04 -323 | years 2017 -222, 2018 925, 2019 -203, 2020 1,018, 2021 1,087, 2022 317, 2023 -961, 2024 -703, 2025 -914, 2026 -553
+    months G: average 17, middle 0, up 38 down 48 | best 2026-11 1,502, 2023-08 1,237, 2017-07 991 | worst 2019-08 -803, 2017-04 -765, 2019-07 -761 | years 2017 -338, 2018 3,173, 2019 -125, 2020 2,825, 2021 -1,549, 2022 -2,251, 2023 -373, 2024 768, 2025 -1,204, 2026 1,074
+    whole history: worst day 0.60%, worst drop $8,443, days with 1% open loss 0
+--- $100K 2 Step, 50/200 crossover: 1 of 6 risks within the limits in 2017-22
+  PICK gold $0 crypto $50: 24 months $0 / $0 (nothing 100 / 100%), passed 3 / 0%, failed 0 / 0%, 22.9 / nan months | funded $110 / $142 a month, lost 0 / 0%
+  gold $0 crypto $100: 24 months $0 / $0 (nothing 100 / 100%), passed 24 / 0%, failed 26 / 0%, 19.8 / nan months | funded $184 / $280 a month, lost 15 / 0%
+  gold $0 crypto $150: 24 months $367 / $0 (nothing 90 / 100%), passed 40 / 4%, failed 49 / 33%, 17.4 / 23.0 months | funded $256 / $185 a month, lost 21 / 33%
+  gold $0 crypto $200: 24 months $0 / $0 (nothing 100 / 100%), passed 22 / 0%, failed 67 / 100%, 15.9 / nan months | funded $228 / $79 a month, lost 39 / 71%
+  gold $0 crypto $250: 24 months $0 / $0 (nothing 100 / 100%), passed 26 / 0%, failed 62 / 100%, 14.3 / nan months | funded $233 / $0 a month, lost 40 / 96%
+  gold $0 crypto $300: 24 months $0 / $0 (nothing 100 / 100%), passed 33 / 0%, failed 67 / 100%, 12.5 / nan months | funded $179 / $0 a month, lost 60 / 100%
+    months Y: average 286, middle 0, up 50 down 57 | best 2021-01 3,199, 2020-08 3,088, 2024-03 2,912 | worst 2024-04 -598, 2022-10 -567, 2025-01 -536 | years 2017 5,113, 2018 4,658, 2019 4,425, 2020 4,644, 2021 4,107, 2022 1,127, 2023 2,594, 2024 3,858, 2025 1,364, 2026 2,146
+    months B: average 155, middle -54, up 34 down 64 | best 2019-06 2,962, 2017-12 2,733, 2017-10 2,637 | worst 2018-10 -363, 2024-04 -333, 2018-09 -299 | years 2017 5,319, 2018 -1,128, 2019 4,790, 2020 -98, 2021 3,393, 2022 213, 2023 2,177, 2024 637, 2025 69, 2026 3,090
+    months E: average 131, middle -18, up 33 down 60 | best 2020-08 3,088, 2024-03 2,966, 2018-01 1,996 | worst 2025-01 -422, 2020-12 -363, 2026-09 -318 | years 2017 -206, 2018 5,786, 2019 -365, 2020 4,742, 2021 714, 2022 914, 2023 417, 2024 3,221, 2025 1,296, 2026 -944
+    whole history: worst day 2.00%, worst drop $2,269, days with 1% open loss 0
+--- $100K 2 Step, 50/200 crossover, awake only: 1 of 6 risks within the limits in 2017-22
+  PICK gold $0 crypto $50: 24 months $0 / $0 (nothing 100 / 100%), passed 0 / 0%, failed 0 / 0%, nan / nan months | funded $31 / $156 a month, lost 0 / 0%
+  gold $0 crypto $100: 24 months $0 / $0 (nothing 100 / 100%), passed 18 / 0%, failed 26 / 0%, 21.1 / nan months | funded $155 / $247 a month, lost 15 / 0%
+  gold $0 crypto $150: 24 months $0 / $0 (nothing 100 / 100%), passed 31 / 0%, failed 26 / 0%, 19.7 / nan months | funded $194 / $264 a month, lost 15 / 0%
+  gold $0 crypto $200: 24 months $0 / $0 (nothing 100 / 100%), passed 18 / 0%, failed 50 / 88%, 17.2 / nan months | funded $148 / $178 a month, lost 35 / 38%
+  gold $0 crypto $250: 24 months $0 / $0 (nothing 100 / 100%), passed 26 / 0%, failed 54 / 88%, 15.2 / nan months | funded $149 / $68 a month, lost 38 / 83%
+  gold $0 crypto $300: 24 months $0 / $0 (nothing 100 / 100%), passed 10 / 0%, failed 69 / 88%, 12.2 / nan months | funded $128 / $57 a month, lost 54 / 83%
+    months Y: average 208, middle -53, up 42 down 65 | best 2021-01 3,199, 2020-08 3,088, 2024-03 2,912 | worst 2024-04 -598, 2023-05 -448, 2022-12 -412 | years 2017 2,380, 2018 2,912, 2019 4,711, 2020 4,266, 2021 3,552, 2022 396, 2023 662, 2024 3,610, 2025 2,082, 2026 130
+    months B: average 102, middle -54, up 25 down 70 | best 2019-06 2,962, 2017-10 2,637, 2021-01 2,474 | worst 2018-10 -363, 2024-04 -333, 2026-01 -239 | years 2017 2,535, 2018 -567, 2019 5,020, 2020 -44, 2021 2,619, 2022 609, 2023 128, 2024 855, 2025 455, 2026 583
+    months E: average 105, middle -51, up 29 down 62 | best 2020-08 3,088, 2024-03 2,966, 2018-01 1,996 | worst 2022-12 -331, 2025-01 -310, 2020-12 -299 | years 2017 -154, 2018 3,480, 2019 -309, 2020 4,310, 2021 934, 2022 -213, 2023 534, 2024 2,755, 2025 1,627, 2026 -453
+    whole history: worst day 2.00%, worst drop $2,373, days with 1% open loss 0

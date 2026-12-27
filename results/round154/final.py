@@ -1,0 +1,14 @@
+"""Round 154: the 1h cross with the 20/50 pullback, months, hours, luck on the strength. python results/round154/final.py"""
+from pathlib import Path; import sys, json; import numpy as np, pandas as pd
+H = Path(__file__).resolve().parent; sys.path.insert(0, str(H)); import cross as X, read as R
+G = pd.read_pickle(H / "x_GOLD.pkl"); O = R.own(); V = pd.read_pickle(H / "ver.pkl"); br = lambda t: t + pd.Timedelta(hours=7)  # noqa: E731
+own = pd.read_pickle(H.parent / "round153/GOLD.pkl"); own = own.loc[O.index]; PM = pd.period_range("2015-03", "2026-11", freq="M"); W = lambda z: z.groupby(br(z.t).dt.to_period("M")).u.sum().reindex(PM, fill_value=0)  # noqa: E731
+print("20/50 alone", len(O), round(O.u.sum()), "drop", round(X.dd(O.u.to_numpy())), "per", round(100 * O.u.sum() / 141 / X.dd(O.u.to_numpy()), 1))
+for g in (1.5, 2):
+    q = X.run(G, g=g); u = X.usd(q, g=g); D = pd.DataFrame(dict(t=q.t, u=u)); c = pd.concat([D, O]).sort_values("t"); s = c.u.to_numpy(); m = W(D); mc = W(c); x = q[f"x3 {g}"].to_numpy(); j = q.j.to_numpy()
+    ov = [(sum((oj < b) & (ox > a) & (od == d) for oj, ox, od in zip(own.j, own.x5, own.d)), sum((oj < b) & (ox > a) & (od != d) for oj, ox, od in zip(own.j, own.x5, own.d))) for a, b, d in zip(j, x, q.d)]; T = G.t.min()
+    held = (x - j) / 60; print(f"== {g}R: {len(q)} trades ${u.sum():,.0f}, a month ${u.sum() / 141:,.0f}, drop {X.dd(u):,.0f} | with the 20/50: {len(c)} trades ${s.sum():,.0f}, ${s.sum() / 141:,.0f} a month, drop {X.dd(s):,.0f}, per {100 * s.sum() / 141 / X.dd(s):.1f}, months up {(mc > 0).sum()} down {(mc < 0).sum()} | correlation {m.corr(W(O)):.2f} | open together, same side {sum(a > 0 for a, _ in ov)}, opposite {sum(b > 0 for _, b in ov)} | trading hours held, middle {np.median(held):.0f}, longest {held.max():.0f}")
+    print("   Manila hour of entry", (q.t + pd.Timedelta(hours=13)).dt.hour.value_counts().sort_index().to_dict()); print("   both by year", c.groupby(br(c.t).dt.year).u.sum().round().astype(int).to_dict())
+    h = pd.DataFrame(dict(y=br(D.t).dt.year, m=br(D.t).dt.month, u=u)); M, C = (h.pivot_table(index="y", columns="m", values="u", aggfunc=f).reindex(index=range(2015, 2027), columns=range(1, 13)).fillna(0).to_numpy() for f in ("sum", "count")); M = [[int(round(v)) for v in r] + [int(round(r.sum()))] for r in M]; C = [[int(v) for v in r] + [int(r.sum())] for r in C]
+    z = [(M[a][b], 2015 + a, b + 1) for a in range(12) for b in range(12) if C[a][b]]; Y = [(r[12], 2015 + a) for a, r in enumerate(M)]; print("   best", max(z), "worst", min(z), "best yr", max(Y), "worst yr", min(Y), "up", sum(v[0] > 0 for v in z), "down", sum(v[0] < 0 for v in z)); print(json.dumps([M, C], separators=(",", ":")))
+print("strongest t of the whole round", round(V[V.n >= 100].t.max(), 2), "| cross 1.5R / 2R", V[(V.tf == "1h") & (V.sig == "20/50 cross") & (V.hours == "awake") & (V.trend == "4h") & (V.side == "both") & (V.stop == "3ATR")][["tp", "t"]].round(2).to_dict("records"))

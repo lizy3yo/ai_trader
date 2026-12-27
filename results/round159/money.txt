@@ -1,0 +1,31 @@
+exam sizes {'Gold breakout': 700, 'ETH breakout': 225, 'US100 breakout': 325, 'US500 breakout': 325, 'First push': 175, 'Crossover Gold': 800}
+losers 0R worse, starts 17-22, n 313: passed 95% failed 5%, middle months to pass 2.8, first payout 5.1, funded lost 0%
+   by month 6: average 1,907 middle 843 low 10% -287 high 10% 5,784 still down 38% (n 313)
+   by month 12: average 7,951 middle 6,849 low 10% 2,092 high 10% 15,932 still down 5% (n 313)
+   by month 18: average 13,797 middle 13,038 low 10% 6,540 high 10% 23,315 still down 5% (n 313)
+   by month 24: average 20,159 middle 20,987 low 10% 10,514 high 10% 30,328 still down 5% (n 313)
+losers 0R worse, starts 23-25, n 152: passed 100% failed 0%, middle months to pass 3.3, first payout 5.0, funded lost 0%
+   by month 6: average 2,333 middle 2,010 low 10% -287 high 10% 5,568 still down 29% (n 152)
+   by month 12: average 9,410 middle 8,893 low 10% 5,002 high 10% 14,937 still down 0% (n 152)
+   by month 18: average 16,798 middle 16,280 low 10% 13,228 high 10% 20,633 still down 0% (n 126)
+   by month 24: average 23,661 middle 23,252 low 10% 18,981 high 10% 29,243 still down 0% (n 100)
+losers 0.05R worse, starts 17-22, n 313: passed 91% failed 9%, middle months to pass 3.1, first payout 5.7, funded lost 0%
+   by month 6: average 1,260 middle -157 low 10% -287 high 10% 4,369 still down 53% (n 313)
+   by month 12: average 6,123 middle 5,088 low 10% -287 high 10% 14,723 still down 13% (n 313)
+   by month 18: average 11,000 middle 10,908 low 10% 4,138 high 10% 21,033 still down 9% (n 313)
+   by month 24: average 16,375 middle 17,135 low 10% 6,662 high 10% 26,777 still down 9% (n 313)
+losers 0.05R worse, starts 23-25, n 152: passed 99% failed 1%, middle months to pass 3.8, first payout 5.8, funded lost 0%
+   by month 6: average 1,655 middle 353 low 10% -287 high 10% 5,162 still down 49% (n 152)
+   by month 12: average 8,043 middle 7,310 low 10% 4,458 high 10% 13,793 still down 1% (n 152)
+   by month 18: average 14,576 middle 14,658 low 10% 10,595 high 10% 19,042 still down 1% (n 126)
+   by month 24: average 20,506 middle 21,242 low 10% 15,869 high 10% 24,708 still down 1% (n 100)
+losers 0.15R worse, starts 17-22, n 313: passed 76% failed 24%, middle months to pass 3.7, first payout 6.9, funded lost 0%
+   by month 6: average 521 middle -287 low 10% -287 high 10% 3,206 still down 71% (n 313)
+   by month 12: average 3,289 middle 905 low 10% -287 high 10% 10,833 still down 42% (n 313)
+   by month 18: average 5,740 middle 4,652 low 10% -287 high 10% 15,016 still down 26% (n 313)
+   by month 24: average 8,716 middle 8,895 low 10% -287 high 10% 17,303 still down 24% (n 313)
+losers 0.15R worse, starts 23-25, n 152: passed 84% failed 15%, middle months to pass 5.1, first payout 7.4, funded lost 1%
+   by month 6: average 566 middle -287 low 10% -287 high 10% 3,881 still down 75% (n 152)
+   by month 12: average 4,116 middle 3,729 low 10% -287 high 10% 9,845 still down 22% (n 152)
+   by month 18: average 8,500 middle 8,354 low 10% -287 high 10% 14,466 still down 15% (n 126)
+   by month 24: average 12,566 middle 13,385 low 10% -287 high 10% 17,838 still down 13% (n 100)

@@ -1,0 +1,60 @@
+exam six (exam mix) 0.015  17-22 2m 10 3m 24 6m 78 fail 3
+exam six (exam mix) 0.015  23-26 2m 10 3m 18 6m 75 fail 1
+exam six (exam mix) 0.015 worse 17-22 2m 5 3m 14 6m 45 fail 11
+exam six (exam mix) 0.015 worse 23-26 2m 5 3m 12 6m 31 fail 10
+exam six (exam mix) 0.02  17-22 2m 27 3m 50 6m 90 fail 5
+exam six (exam mix) 0.02  23-26 2m 21 3m 36 6m 90 fail 4
+exam six (exam mix) 0.02 worse 17-22 2m 16 3m 27 6m 55 fail 22
+exam six (exam mix) 0.02 worse 23-26 2m 13 3m 19 6m 45 fail 23
+exam six (exam mix) 0.025  17-22 2m 46 3m 65 6m 87 fail 11
+exam six (exam mix) 0.025  23-26 2m 35 3m 55 6m 82 fail 15
+exam six (exam mix) 0.025 worse 17-22 2m 29 3m 44 6m 61 fail 29
+exam six (exam mix) 0.025 worse 23-26 2m 18 3m 27 6m 52 fail 41
+exam seven 0.015  17-22 2m 13 3m 28 6m 58 fail 10
+exam seven 0.015  23-26 2m 12 3m 32 6m 80 fail 5
+exam seven 0.015 worse 17-22 2m 11 3m 22 6m 46 fail 27
+exam seven 0.015 worse 23-26 2m 7 3m 19 6m 56 fail 7
+exam seven 0.02  17-22 2m 23 3m 39 6m 59 fail 28
+exam seven 0.02  23-26 2m 27 3m 44 6m 75 fail 21
+exam seven 0.02 worse 17-22 2m 17 3m 30 6m 47 fail 38
+exam seven 0.02 worse 23-26 2m 20 3m 35 6m 53 fail 46
+exam seven 0.025  17-22 2m 30 3m 44 6m 60 fail 36
+exam seven 0.025  23-26 2m 27 3m 38 6m 52 fail 48
+exam seven 0.025 worse 17-22 2m 25 3m 37 6m 45 fail 47
+exam seven 0.025 worse 23-26 2m 25 3m 35 6m 43 fail 57
+exam all nine 0.015  17-22 2m 15 3m 35 6m 86 fail 1
+exam all nine 0.015  23-26 2m 9 3m 26 6m 84 fail 1
+exam all nine 0.015 worse 17-22 2m 8 3m 19 6m 59 fail 5
+exam all nine 0.015 worse 23-26 2m 5 3m 11 6m 39 fail 11
+exam all nine 0.02  17-22 2m 28 3m 50 6m 77 fail 22
+exam all nine 0.02  23-26 2m 22 3m 44 6m 82 fail 14
+exam all nine 0.02 worse 17-22 2m 20 3m 34 6m 59 fail 33
+exam all nine 0.02 worse 23-26 2m 14 3m 27 6m 54 fail 21
+exam all nine 0.025  17-22 2m 42 3m 58 6m 71 fail 29
+exam all nine 0.025  23-26 2m 38 3m 52 6m 68 fail 31
+exam all nine 0.025 worse 17-22 2m 27 3m 42 6m 56 fail 42
+exam all nine 0.025 worse 23-26 2m 24 3m 36 6m 46 fail 54
+funded six (exam mix) 0.01  17-22 $1101 lost 3
+funded six (exam mix) 0.01  23-26 $1105 lost 0
+funded six (exam mix) 0.01 worse 17-22 $671 lost 15
+funded six (exam mix) 0.01 worse 23-26 $655 lost 0
+funded six (exam mix) 0.0125  17-22 $1340 lost 4
+funded six (exam mix) 0.0125  23-26 $1367 lost 0
+funded six (exam mix) 0.0125 worse 17-22 $747 lost 39
+funded six (exam mix) 0.0125 worse 23-26 $804 lost 18
+funded seven 0.01  17-22 $1092 lost 0
+funded seven 0.01  23-26 $1174 lost 0
+funded seven 0.01 worse 17-22 $813 lost 0
+funded seven 0.01 worse 23-26 $852 lost 0
+funded seven 0.0125  17-22 $1308 lost 0
+funded seven 0.0125  23-26 $1424 lost 3
+funded seven 0.0125 worse 17-22 $930 lost 0
+funded seven 0.0125 worse 23-26 $1035 lost 18
+funded all nine 0.01  17-22 $1243 lost 0
+funded all nine 0.01  23-26 $1177 lost 0
+funded all nine 0.01 worse 17-22 $844 lost 1
+funded all nine 0.01 worse 23-26 $736 lost 0
+funded all nine 0.0125  17-22 $1551 lost 13
+funded all nine 0.0125  23-26 $1474 lost 0
+funded all nine 0.0125 worse 17-22 $1041 lost 15
+funded all nine 0.0125 worse 23-26 $858 lost 18

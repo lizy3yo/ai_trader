@@ -1,0 +1,51 @@
+GOLD == up in all three periods, 100+ trades, best per $100 of drop
+30m hours all  ema 0 SD_any   first 1 2R:  536 trades  38%    55,615 drop  13,691 per  2.9 |   36,407    1,670   17,538 | beats random picks: total 99% per drop 100% | part from 20/50 trades: 40 trades $1,417
+30m hours all  ema 0 all SD   first 1 2R:  536 trades  38%    55,615 drop  13,691 per  2.9 |   36,407    1,670   17,538 | beats random picks: total 100% per drop 100% | part from 20/50 trades: 40 trades $1,417
+30m hours all  ema 0 F38_4h   first 1 5R:  143 trades  26%    55,022 drop  14,332 per  2.7 |   18,617   20,331   16,073 | beats random picks: total 98% per drop 98% | part from 20/50 trades: 7 trades $-579
+30m hours all  ema 0 SDb_any  first 1 2R:  359 trades  40%    47,563 drop  12,789 per  2.6 |   32,210    2,591   12,762 | beats random picks: total 100% per drop 100% | part from 20/50 trades: 29 trades $1,067
+1h  hours all  ema 0 F38_4h   first 1 3R:  107 trades  36%    31,056 drop   8,365 per  2.6 |   10,801    7,808   12,447 | beats random picks: total 97% per drop 96% | part from 20/50 trades: 14 trades $-1,900
+1h  hours all  ema 0 SR3_4h   first 1 5R:  108 trades  24%    29,575 drop   8,051 per  2.6 |   16,150   11,895    1,530 | beats random picks: total 86% per drop 94% | part from 20/50 trades: 10 trades $10,487
+30m hours all  ema 1 SRf_4h   first 1 5R:  251 trades  21%    41,074 drop  11,475 per  2.5 |   12,989   23,299    4,786 | beats random picks: total 93% per drop 98% | part from 20/50 trades: 41 trades $-270
+15m hours 3-10 ema 1 F38_any  first 0 5R:  142 trades  24%    42,552 drop  12,069 per  2.5 |   26,996    7,973    7,583 | beats random picks: total 93% per drop 95% | part from 20/50 trades: 19 trades $15,733
+15m hours all  ema 0 SRf_1h   first 1 5R:  580 trades  20%    65,644 drop  18,940 per  2.5 |   28,300   35,775    1,569 | beats random picks: total 98% per drop 100% | part from 20/50 trades: 69 trades $17,765
+30m hours all  ema 0 SD_any   first 1 3R:  505 trades  29%    56,887 drop  16,424 per  2.5 |   30,965    8,183   17,739 | beats random picks: total 99% per drop 99% | part from 20/50 trades: 37 trades $2,110
+== chosen on 2015-22 only (60+ trades), best money, one per kind
+15m hours all  ema 1 FVG_any  first 1 5R: 1072 trades  20%    88,340 drop  53,062 per  1.2 |   75,661   -4,512   17,190 | beats random picks: total 93% per drop 88% | part from 20/50 trades: 124 trades $42,430
+15m hours all  ema 1 FVG_15m  first 0 5R: 1081 trades  19%    76,954 drop  41,170 per  1.3 |   61,522  -17,811   33,242 | beats random picks: total 86% per drop 89% | part from 20/50 trades: 134 trades $26,397
+15m hours all  ema 1 FVG_1h   first 1 5R:  450 trades  21%    73,911 drop  33,061 per  1.6 |   48,765   14,099   11,046 | beats random picks: total 97% per drop 93% | part from 20/50 trades: 80 trades $23,441
+30m hours all  ema 1 SRf_15m  first 1 5R:  540 trades  19%    36,500 drop  27,749 per  0.9 |   44,340   -5,746   -2,094 | beats random picks: total 72% per drop 78% | part from 20/50 trades: 54 trades $6,762
+30m hours all  ema 1 SRf_1h   first 1 5R:  351 trades  21%    48,767 drop  18,262 per  1.9 |   41,343   16,157   -8,733 | beats random picks: total 92% per drop 96% | part from 20/50 trades: 40 trades $8,499
+30m hours all  ema 0 SD_any   first 0 5R:  616 trades  21%    89,692 drop  32,252 per  2.0 |   38,773   26,804   24,115 | beats random picks: total 98% per drop 95% | part from 20/50 trades: 42 trades $4,050
+30m hours all  ema 0 all SD   first 0 5R:  616 trades  21%    89,692 drop  32,252 per  2.0 |   38,773   26,804   24,115 | beats random picks: total 97% per drop 92% | part from 20/50 trades: 42 trades $4,050
+30m hours all  ema 1 SR3_1h   first 1 5R:  129 trades  25%    36,869 drop   8,473 per  3.1 |   36,732   -2,476    2,613 | beats random picks: total 95% per drop 99% | part from 20/50 trades: 13 trades $3,208
+== the 20/50 trades themselves, inside a zone or not: 182 103537
+ANY      in 164 trades  29% $  86,283 $   526 each | out  18 trades  39% $  17,253 $   959 each
+TWO      in  95 trades  27% $  41,598 $   438 each | out  87 trades  33% $  61,938 $   712 each
+THREE    in  30 trades  30% $  16,744 $   558 each | out 152 trades  30% $  86,793 $   571 each
+all SR   in 105 trades  29% $  51,103 $   487 each | out  77 trades  32% $  52,434 $   681 each
+all SD   in  27 trades  41% $  28,151 $ 1,043 each | out 155 trades  28% $  75,385 $   486 each
+all FIB  in  26 trades  35% $  19,984 $   769 each | out 156 trades  29% $  83,553 $   536 each
+FVG_any  in  84 trades  26% $  31,774 $   378 each | out  98 trades  34% $  71,763 $   732 each
+DAY      in  16 trades  19% $   1,200 $    75 each | out 166 trades  31% $ 102,336 $   616 each
+WEEK     in   8 trades  25% $   2,467 $   308 each | out 174 trades  30% $ 101,070 $   581 each
+ASIA     in  19 trades  32% $  12,315 $   648 each | out 163 trades  30% $  91,222 $   560 each
+ROUND    in  12 trades  17% $     270 $    23 each | out 170 trades  31% $ 103,267 $   607 each
+F50_any  in   7 trades  14% $    -906 $  -129 each | out 175 trades  31% $ 104,443 $   597 each
+F62_any  in   2 trades  50% $   2,958 $ 1,479 each | out 180 trades  30% $ 100,579 $   559 each
+== simplest form, exactly the 20/50 settings (15m, 3-10, 5R), zone in place of the 20/50 line
+15m hours 3-10 ema 0 all SR   first 0 5R: 1280 trades  17%   -28,901 drop 108,552 per -0.2 |  -48,155   10,512    8,741 | beats random picks: total 24% per drop 28% | part from 20/50 trades: 80 trades $40,773
+15m hours 3-10 ema 0 all SD   first 0 5R:  495 trades  19%    33,305 drop  25,730 per  0.9 |   30,049    9,059   -5,802 | beats random picks: total 76% per drop 84% | part from 20/50 trades: 26 trades $19,794
+15m hours 3-10 ema 0 all FIB  first 0 5R:  716 trades  19%    47,619 drop  57,920 per  0.6 |  -13,643   42,462   18,800 | beats random picks: total 87% per drop 83% | part from 20/50 trades: 21 trades $18,654
+15m hours 3-10 ema 0 FVG_any  first 0 5R: 1126 trades  17%   -17,664 drop  88,036 per -0.1 |  -15,807  -37,523   35,665 | beats random picks: total 32% per drop 32% | part from 20/50 trades: 61 trades $18,331
+15m hours 3-10 ema 0 DAY      first 0 5R:  231 trades  18%     6,204 drop  20,512 per  0.2 |    8,469   -1,922     -343 | beats random picks: total 44% per drop 48% | part from 20/50 trades: 17 trades $447
+15m hours 3-10 ema 0 ANY      first 0 5R: 1747 trades  17%    -8,464 drop  94,918 per -0.1 |  -26,166   -2,396   20,098 | beats random picks: total 44% per drop 44% | part from 20/50 trades: 98 trades $35,846
+15m hours 3-10 ema 0 TWO      first 0 5R: 1277 trades  18%    27,931 drop  86,326 per  0.2 |  -29,528   23,601   33,858 | beats random picks: total 74% per drop 70% | part from 20/50 trades: 79 trades $18,650
+30m hours all  ema 0 SD_any   first 1 2R:  536 trades  38%    55,615 drop  13,691 per  2.9 |   36,407    1,670   17,538 | beats random picks: total 100% per drop 100% | part from 20/50 trades: 40 trades $1,417
+all SR best (16415, 2015, 11) worst (-11760, 2018, 10) best yr (24185, 2022) worst yr (-46773, 2018)
+all SD best (11429, 2016, 2) worst (-6267, 2019, 2) best yr (16943, 2024) worst yr (-7884, 2023)
+all FIB best (20827, 2015, 7) worst (-7512, 2020, 10) best yr (36902, 2024) worst yr (-17426, 2018)
+FVG_any best (13967, 2018, 12) worst (-9167, 2016, 3) best yr (29892, 2025) worst yr (-27675, 2024)
+DAY best (7649, 2017, 5) worst (-3789, 2026, 8) best yr (17281, 2017) worst yr (-6987, 2021)
+ANY best (16155, 2015, 7) worst (-11207, 2024, 6) best yr (24934, 2022) worst yr (-35988, 2018)
+TWO best (15002, 2024, 3) worst (-10597, 2016, 12) best yr (17834, 2022) worst yr (-28213, 2018)
+best best (6645, 2025, 9) worst (-4537, 2018, 5) best yr (17184, 2016) worst yr (-4234, 2020)

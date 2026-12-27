@@ -1,0 +1,71 @@
+Round 121: 4h trend, EMA crossover, pullback into each EMA line, candle, POC. $ = R x $33 a trade, today's XM costs. 2017-22 / 2023-24 / 2025-26
+Setting = chart, 4h trend, crossover -> line touched, candle, POC, stop, take profit. 85,440 per group. A trade also closes when invalidated
+=================== FX: 321,263,861 trades, 85,440 settings with enough trades, positive in all periods 2 | gate 0 (random entries: 0)
+  all trades $ -7.49 / -8.17 / -9.17 | random entries in the same trend $ -7.95 / -9.81 / -10.07 | win 24%
+  4h trend: T20 -7.49 / -8.20 / -9.45 | T8 -7.50 / -8.15 / -8.76 | TB -7.49 / -8.15 / -9.39
+  candle  : NONE -7.61 / -8.37 / -9.06 | COLOR -7.48 / -7.99 / -8.90 | CLOSE -7.55 / -8.22 / -9.04 | ENGULF -7.20 / -8.01 / -10.09
+  POC     : ANY -7.42 / -8.52 / -9.21 | POC -7.89 / -6.28 / -8.97
+  stop    : ATR2 -7.59 / -8.38 / -9.32 | LOW1 -7.38 / -7.94 / -9.01
+  profit  : 1R -7.09 / -8.53 / -8.96 | 2R -7.28 / -8.04 / -9.10 | 3R -7.55 / -7.82 / -9.17 | 5R -7.60 / -7.74 / -9.18 | HOLD -8.32 / -8.71 / -9.64
+  chart   : 15m -8.70 / -10.10 / -10.62 | 1h -4.32 / -3.07 / -5.37
+  the user's lines (T20 + TB, all candles, stops, exits):
+    8/13/21      : into the 8 -7.37 / -8.53 / -9.62 | into the 13 -7.64 / -8.60 / -9.60 | into the 21 -7.27 / -8.37 / -9.77
+    20/50        : into the 20 -7.15 / -7.90 / -9.44 | into the 50 -7.52 / -7.12 / -8.43
+    8/13/20/21/50: into the 8 -7.20 / -8.40 / -9.20 | into the 13 -7.56 / -8.27 / -9.09 | into the 20 -7.15 / -7.92 / -9.38 | into the 21 -7.12 / -7.84 / -9.52 | into the 50 -7.48 / -7.19 / -8.40
+    of 2,400 settings with enough trades: positive in all periods 0, gate 0; exits: 1R -6.93 / -8.62 / -8.96 | 2R -7.17 / -7.97 / -9.26 | 3R -7.52 / -7.58 / -9.42 | 5R -7.48 / -7.45 / -9.40 | HOLD -7.95 / -8.59 / -9.55
+  gate 0 -> beat random 0 (luck alone would give 0) -> good neighbours 0
+=================== GOLD: 42,704,696 trades, 81,188 settings with enough trades, positive in all periods 11,702 | gate 0 (random entries: 461)
+  all trades $ -1.64 / +3.26 / +3.15 | random entries in the same trend $ -0.31 / +0.58 / +1.62 | win 31%
+  4h trend: T20 -1.60 / +3.19 / +3.08 | T8 -1.56 / +3.20 / +3.41 | TB -1.79 / +3.40 / +2.93
+  candle  : NONE -1.78 / +3.69 / +2.36 | COLOR -1.76 / +3.70 / +2.65 | CLOSE -1.30 / +2.58 / +3.38 | ENGULF -1.68 / +2.67 / +5.46
+  POC     : ANY -0.61 / +3.30 / +2.79 | POC -6.92 / +3.01 / +4.99
+  stop    : ATR2 -1.53 / +3.14 / +3.25 | LOW1 -1.76 / +3.37 / +3.06
+  profit  : 1R -2.33 / +0.12 / +0.10 | 2R -1.96 / +1.85 / +1.77 | 3R -1.58 / +1.93 / +3.21 | 5R -1.56 / +2.75 / +5.64 | HOLD -0.02 / +14.57 / +8.53
+  chart   : 15m -1.79 / +2.37 / +2.70 | 1h -1.29 / +5.41 / +4.31
+  the user's lines (T20 + TB, all candles, stops, exits):
+    8/13/21      : into the 8 +0.05 / +1.61 / +2.82 | into the 13 -1.43 / +2.77 / +5.25 | into the 21 -2.61 / +2.37 / +5.88
+    20/50        : into the 20 -2.37 / +3.02 / +4.57 | into the 50 -3.77 / +5.07 / +2.55
+    8/13/20/21/50: into the 8 -0.30 / +2.99 / +2.00 | into the 13 -1.27 / +3.31 / +3.69 | into the 20 -2.34 / +2.95 / +4.33 | into the 21 -2.63 / +2.75 / +4.89 | into the 50 -3.72 / +5.00 / +2.09
+    of 2,310 settings with enough trades: positive in all periods 331, gate 0; exits: 1R -2.29 / -0.09 / +0.54 | 2R -1.93 / +1.27 / +2.71 | 3R -1.56 / +1.59 / +4.31 | 5R -1.31 / +1.99 / +7.32 | HOLD -2.27 / +16.02 / +7.22
+  gate 0 -> beat random 0 (luck alone would give 14) -> good neighbours 0
+=================== CRYPTO: 98,324,832 trades, 84,810 settings with enough trades, positive in all periods 5,006 | gate 1,146 (random entries: 709)
+  all trades $ +2.95 / -6.67 / -3.89 | random entries in the same trend $ +1.69 / -6.29 / -5.15 | win 28%
+  4h trend: T20 +3.22 / -6.38 / -3.91 | T8 +2.07 / -6.98 / -4.43 | TB +3.73 / -6.60 / -3.21
+  candle  : NONE +2.18 / -7.16 / -4.50 | COLOR +2.63 / -6.65 / -4.22 | CLOSE +3.47 / -6.53 / -3.45 | ENGULF +4.08 / -5.95 / -2.74
+  POC     : ANY +2.02 / -5.76 / -4.05 | POC +8.01 / -11.09 / -3.22
+  stop    : ATR2 +3.16 / -6.89 / -3.98 | LOW1 +2.73 / -6.44 / -3.81
+  profit  : 1R -3.32 / -7.76 / -5.22 | 2R -1.68 / -8.21 / -4.37 | 3R -0.14 / -7.91 / -4.34 | 5R +2.63 / -7.60 / -3.20 | HOLD +28.24 / +0.22 / -1.11
+  chart   : 15m +1.80 / -8.37 / -4.90 | 1h +6.02 / -2.01 / -1.21
+  the user's lines (T20 + TB, all candles, stops, exits):
+    8/13/21      : into the 8 +3.46 / -5.90 / -3.18 | into the 13 +4.24 / -6.56 / -1.30 | into the 21 +5.88 / -6.39 / -2.16
+    20/50        : into the 20 +6.51 / -4.34 / -3.16 | into the 50 +4.21 / -7.44 / -4.47
+    8/13/20/21/50: into the 8 +4.30 / -4.02 / -2.50 | into the 13 +5.24 / -4.12 / -1.94 | into the 20 +6.60 / -4.19 / -3.16 | into the 21 +6.92 / -4.27 / -3.30 | into the 50 +4.26 / -7.35 / -4.59
+    of 2,400 settings with enough trades: positive in all periods 147, gate 35; exits: 1R -2.28 / -7.36 / -4.05 | 2R -0.19 / -7.64 / -3.12 | 3R +1.56 / -6.54 / -3.33 | 5R +4.92 / -6.12 / -1.50 | HOLD +34.70 / +3.50 / -1.65
+  gate 1,146 -> beat random 18 (luck alone would give 24) -> good neighbours 4
+    1h  T20 9/21 -> 9 COLOR POC ATR2 3R | n 143/69/69 $ +12.96 / +6.38 / +5.61 t 2.5 | 1.5x +10.89 / +4.31 / +3.58 | random +3.02 / -2.64 / -2.15 beats 97/92/93% | win 34% | neighbours 60%
+    1h  TB  9/21 -> 9 COLOR POC ATR2 3R | n 138/69/67 $ +12.50 / +6.38 / +6.84 t 2.4 | 1.5x +10.40 / +4.31 / +4.74 | random +3.60 / -2.76 / -1.42 beats 98/92/92% | win 34% | neighbours 60%
+    1h  T8  9/20 -> 9 COLOR POC ATR2 3R | n 163/83/88 $ +10.10 / +5.20 / +5.83 t 2.1 | 1.5x +7.54 / +3.25 / +1.19 | random +2.54 / -3.70 / -2.04 beats 93/93/94% | win 33% | neighbours 60%
+    1h  T8  9/21 -> 9 COLOR POC ATR2 3R | n 163/84/88 $ +10.10 / +6.30 / +5.83 t 2.1 | 1.5x +8.35 / +4.37 / +2.69 | random +2.54 / -3.65 / -2.04 beats 96/96/91% | win 33% | neighbours 60%
+    1h  T8  8/20 -> 8 COLOR POC ATR2 3R | n 152/78/81 $ +13.41 / +6.44 / +5.28 t 2.7 | 1.5x +9.52 / +4.18 / +1.88 | random +2.52 / -3.57 / -2.09 beats 98/96/92% | win 34% | neighbours 53%
+    1h  T20 9/200 -> 9 COLOR POC ATR2 2R | n 170/85/89 $ +9.66 / +2.31 / +6.80 t 2.6 | 1.5x +7.46 / +1.03 / +4.53 | random +1.17 / -3.57 / -1.91 beats 98/91/95% | win 41% | neighbours 43%
+    1h  T8  9/200 -> 9 COLOR POC ATR2 3R | n 169/92/103 $ +12.06 / +4.35 / +6.10 t 2.5 | 1.5x +10.10 / +1.16 / +3.45 | random +2.51 / -3.78 / -1.94 beats 96/94/94% | win 34% | neighbours 50%
+    1h  T8  9/200 -> 9 COLOR POC ATR2 2R | n 177/93/105 $ +8.99 / +2.67 / +4.81 t 2.4 | 1.5x +6.80 / +1.35 / +2.85 | random +0.73 / -4.13 / -1.59 beats 99/93/96% | win 40% | neighbours 36%
+    1h  T8  9/144 -> 9 COLOR POC ATR2 3R | n 178/98/104 $ +11.10 / +3.39 / +5.72 t 2.4 | 1.5x +9.22 / +0.40 / +3.10 | random +2.49 / -3.87 / -1.99 beats 96/91/90% | win 33% | neighbours 53%
+    1h  T8  9/100 -> 9 COLOR POC ATR2 3R | n 182/100/103 $ +10.83 / +3.07 / +6.60 t 2.4 | 1.5x +9.00 / +0.11 / +3.94 | random +2.48 / -3.89 / -2.01 beats 100/92/94% | win 33% | neighbours 47%
+    1h  T20 9/89 -> 9 COLOR POC ATR2 2R | n 165/83/87 $ +9.02 / +1.97 / +6.57 t 2.3 | 1.5x +6.76 / +0.65 / +4.26 | random +1.17 / -3.57 / -1.96 beats 100/90/96% | win 41% | neighbours 40%
+    1h  T8  9/89 -> 9 COLOR POC ATR2 3R | n 183/100/103 $ +10.59 / +3.07 / +6.60 t 2.3 | 1.5x +8.76 / +0.11 / +3.94 | random +2.47 / -3.89 / -2.01 beats 96/92/97% | win 33% | neighbours 47%
+=================== by hand, and against the bots we have
+  FX user's best: 1h  TB  8/13/20/21/50 -> 50 ENGULF ANY ATR2 2R | $ a trade -2.37 / -2.52 / -2.32 | win 31%, 17 losses in a row, 14.6 trades a month, worst drop $-4,644, $ a month -35 / -38 / -32, worst month $-343, best $+529 -> by hand no
+  FX user's best: 1h  TB  20/50 -> 50 ENGULF ANY ATR2 2R | $ a trade -2.33 / -2.60 / -2.32 | win 31%, 15 losses in a row, 14.6 trades a month, worst drop $-4,742, $ a month -34 / -39 / -32, worst month $-343, best $+529 -> by hand no
+  FX user's best: 1h  TB  8/13/21 -> 21 ENGULF ANY LOW1 5R | $ a trade -2.75 / -2.04 / -2.68 | win 21%, 27 losses in a row, 17.5 trades a month, worst drop $-6,786, $ a month -50 / -33 / -46, worst month $-621, best $+1,291 -> by hand no
+  GOLD user's best: 1h  T20 8/13/21 -> 8 COLOR ANY LOW1 HOLD | $ a trade +11.49 / +12.08 / +19.44 | win 23%, 15 losses in a row, 3.7 trades a month, worst drop $-628, $ a month +42 / +50 / +67, worst month $-233, best $+1,235 -> by hand no
+  GOLD user's best: 1h  TB  8/13/21 -> 8 COLOR ANY LOW1 HOLD | $ a trade +10.88 / +11.97 / +15.25 | win 22%, 23 losses in a row, 3.7 trades a month, worst drop $-744, $ a month +40 / +48 / +52, worst month $-233, best $+1,235 -> by hand no
+  GOLD user's best: 15m TB  8/13/21 -> 8 CLOSE ANY LOW1 HOLD | $ a trade +9.85 / +13.14 / +9.14 | win 13%, 33 losses in a row, 6.4 trades a month, worst drop $-2,420, $ a month +62 / +90 / +58, worst month $-403, best $+2,828 -> by hand no
+  CRYPTO survivor: 1h  T20 9/21 -> 9 COLOR POC ATR2 3R | $ a trade +12.96 / +6.38 / +5.61 | win 34%, 9 losses in a row, 2.4 trades a month, worst drop $-419, $ a month +26 / +18 / +17, worst month $-169, best $+321 -> by hand no | bots $ a week +14.01 / +17.84 / +4.43 -> together +18.14 / +13.56 / +7.34 | adds money False
+  CRYPTO survivor: 1h  TB  9/21 -> 9 COLOR POC ATR2 3R | $ a trade +12.50 / +6.38 / +6.84 | win 34%, 9 losses in a row, 2.3 trades a month, worst drop $-445, $ a month +24 / +18 / +20, worst month $-169, best $+321 -> by hand no | bots $ a week +14.01 / +17.84 / +4.43 -> together +15.50 / +13.56 / +8.53 | adds money False
+  CRYPTO survivor: 1h  T8  9/20 -> 9 COLOR POC ATR2 3R | $ a trade +10.10 / +5.20 / +5.83 | win 33%, 10 losses in a row, 2.8 trades a month, worst drop $-459, $ a month +23 / +18 / +22, worst month $-202, best $+321 -> by hand no | bots $ a week +14.01 / +17.84 / +4.43 -> together +13.54 / +18.05 / +12.47 | adds money False
+  CRYPTO survivor: 1h  T8  9/21 -> 9 COLOR POC ATR2 3R | $ a trade +10.10 / +6.30 / +5.83 | win 33%, 10 losses in a row, 2.8 trades a month, worst drop $-459, $ a month +23 / +22 / +22, worst month $-202, best $+321 -> by hand no | bots $ a week +14.01 / +17.84 / +4.43 -> together +13.54 / +18.82 / +12.47 | adds money False
+  CRYPTO user's best: 1h  TB  8/13/20/21/50 -> 8 CLOSE ANY ATR2 HOLD | $ a trade +36.41 / +15.75 / +7.58 | win 23%, 20 losses in a row, 7.4 trades a month, worst drop $-2,419, $ a month +222 / +147 / +72, worst month $-414, best $+2,477 -> by hand no
+  CRYPTO user's best: 1h  T20 8/13/20/21/50 -> 8 CLOSE ANY ATR2 HOLD | $ a trade +36.41 / +16.13 / +7.18 | win 23%, 21 losses in a row, 7.5 trades a month, worst drop $-2,552, $ a month +226 / +151 / +69, worst month $-414, best $+2,477 -> by hand no
+  CRYPTO user's best: 1h  TB  8/13/20/21/50 -> 13 CLOSE ANY ATR2 HOLD | $ a trade +33.00 / +12.96 / +7.01 | win 22%, 23 losses in a row, 7.5 trades a month, worst drop $-2,342, $ a month +208 / +127 / +61, worst month $-431, best $+2,476 -> by hand no
+(78s)

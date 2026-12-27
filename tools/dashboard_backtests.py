@@ -17,7 +17,7 @@ import yaml
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
-from dashboard.registry import STRATEGIES  # noqa: E402
+from dashboard.registry import INCOME as STRATEGIES  # noqa: E402  (the other sets: tools/dashboard_set_backtests.py)
 
 OUT = ROOT / "data" / "backtests"
 

@@ -1,0 +1,89 @@
+# ============================================================
+# 50 LINE BITCOIN: the user's entry (close past the pullback candle's wick) on the 1-hour 50 simple moving average. DEMO ONLY, a test.
+# Not proven: it was picked from very many tested versions (results/ROUND153_PLAN.md) and the same rule was weak on Ethereum.
+# Its own set on the dashboard ("50 Line Bitcoin"); it may run beside the Breakout team and the 20/50 Gold.
+# Risks 2% of the WHOLE account balance per trade. Breakout Bitcoin can hold a buy at the same time: both together risk 4% on Bitcoin.
+# ============================================================
+
+mt5:
+  # Leave login/password/server empty to attach to an MT5 terminal
+  # that is already running and logged in (recommended).
+  # Otherwise fill in your DEMO account credentials.
+  login: 0            # 0 = use the account already logged into the terminal
+  password: ""
+  server: ""
+  # Optional: full path to terminal64.exe if you have several terminals.
+  terminal_path: ""
+  reconnect: true       # attach again by itself after a lost connection (never opens MT5)
+  demo_only: true       # refuses to trade on a real-money account
+
+symbol: "BTCUSD"
+
+magic: 620168            # unique - never share a magic between configs
+
+capital:
+  allocated: 1650.0
+                       # (plus its own accumulated profit = compounding),
+                       # never off the full account balance; with compound: account it sizes off the whole balance.
+  hard_max: 1650.0
+  compound: account     # size off the WHOLE account balance
+
+risk:
+  # --- per-trade risk (adaptive, compounding) ---
+  base_risk_pct: 2.0      # about $33 on $1,650
+  max_risk_pct: 2.0
+  step_up_pct: 0.0        # step-up disabled
+  step_up_after_wins: 3    # consecutive wins needed before risk steps up
+  drop_to_base_on_loss: true   # one loss -> back to base_risk_pct (safest)
+
+  # --- daily circuit breaker ---
+  daily_loss_limit: 100.0      # 6% of $1,650, this bot only
+  close_positions_on_limit: true   # flatten everything when the breaker trips
+
+  # --- account protection ---
+  max_open_positions: 1    # one trade at a time
+  max_spread_points: 8000  # $80; the normal BTCUSD spread is about $40
+  min_equity_stop: 100.0   # bot refuses to trade if its equity falls below this
+
+strategy:
+  name: "ema_zone"         # rules: bot/strategies/ema_zone.py
+  params:
+    line_sma: 50           # one line: the 50 simple moving average of the 1-hour chart
+    line_slack_atr: 0.5    # no candle body may go more than half an ATR past the line
+    ny_from: 0             # all day, every day
+    ny_to: 24
+    stop_atr: 1.0          # stop 1 ATR beyond the signal candle
+    target_r: 5.0          # target 5 x the risk
+    server_tz: "Europe/Athens"
+  timeframe: "H1"
+  atr_period: 14
+  atr_sl_mult: 1.0         # unused: the strategy sets the stop
+  atr_tp_mult: 5.0         # unused: the strategy sets the target
+  cooldown_bars: 0
+  max_hold_bars: 720       # 30 days
+
+session:
+  keep_awake: true        # Windows does not go to sleep by itself while the bot runs
+  log_checks: true        # the log shows how fast each closed candle was checked
+  trade_start: "00:00"
+  trade_end: "23:59"
+  friday_close: "23:59"
+  weekends: true          # crypto trades 7 days a week
+  poll_seconds: 10         # main-loop sleep between checks
+
+tracking:
+  db_path: "data/trades_zone_btc.db"
+  csv_path: "data/trades_zone_btc.csv"
+
+backtest:
+  data_csv: "data/btc_long_h1.csv"   # 2017-2026, made by tools/line_check.py from the 1-minute history
+  bars: 20000
+  spread_points: 4000      # $40, scaled to the price at the time
+  use_bar_spread: true
+  spread_ref_price: 75930.0
+  commission_per_lot: 0.0
+  swap_long_points: -3220.34   # overnight fees in points per lot, charged every day
+  swap_short_points: -2146.89
+  swap_triple_weekday: -1
+  swap_ref_price: 75930.0
+  swap_every_day: true

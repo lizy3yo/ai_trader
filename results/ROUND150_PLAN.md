@@ -1,0 +1,24 @@
+# Round 150 plan (written 2026-12-25, before any result of this round): rules for when NOT to trade
+
+User, about TJR skipping days he does not like: "maybe something like a confluence a news a discipline of like for example when i hit this threshold on that day i wont trade and etc".
+**Bases:** TJR2 readings A-F (round 149) on US100, US500 and gold, now with up to 5 setups a day, one trade at a time, so that a daily limit has something to stop; exits: his (draws), 1.33R, 2R = 54 bases. And the 20/50 gold rule (182 trades). $750 a trade, today's spread. 2015/16 to November 2026.
+**Skip rules (all known before the entry):**
+- Discipline: one trade a day; done after 1 loss / 2 losses / 1 win / a win or 2 losses today; done after 3R lost / won this week; done after 6R lost this month; skip the day after a losing day; after 3 losses in a row no trade until next week.
+- News (official jobs, CPI and Fed dates): skip those days; trade only those days; also skip the day before; skip weeks with a Fed day.
+- Confluence: the user's 4h trend; price on the right side of the 20-day average; a big level swept (Asia, London or yesterday, not just a 1h / 4h candle); pullback in the zone; entry before 10:00; before 10:30; 2R or more of room to the next draw; bought in the lower half / sold in the upper half of the day so far; quiet or busy morning (range 18:00-9:30 below / above its 20-day middle); not after a big day (yesterday over 1.5 x the usual range); no Monday; no Friday; only Tuesday to Thursday.
+Every single rule, every pair of news / confluence rules, and those with each discipline rule.
+**Honest test:** choose on 2015-2022 only (at least 100 trades; most profit per $ of worst drop), then look at 2023-2026. **Works if** the chosen mix also makes money in 2023-24 and in 2025-26, makes at least $5 a month per $100 of drop over all years, and beats skipping the same number of trades at random in 95% of 1,000 tries.
+For the 20/50 each rule alone: better only if it beats the plain rule in total and in profit per $ of drop, and random skipping (95%). It has 1-2 trades a month, so a daily limit hardly matters there.
+Tool `tools/round150.py`.
+
+## Result (2026-12-25; `results/round150/read.txt`, `own.txt`, `quiet.txt`, `quiet2.txt`, `others.txt`)
+**TJR: skip rules do not save it.** 85,140 mixes on US100, US500 and gold; 9% make money over all years. No rule: 54 bases, average -$68 a trade.
+- **Discipline** (stop after a loss, a win, two losses, week / month limits, pause after three losses, not after a losing day): between -$6 and +$3 a trade. A limit cuts the size of the loss, not the odds.
+- **News:** skipping news days makes it worse (-$5 a trade), trading only news days is better (+$43) but still loses on average.
+- **Chosen on 2015-22, then 2023-26:** the best 100 mixes on US100 made $58,444 on average, then lost $15,528; gold $18,343, then -$5,773; US500 $24,337, then +$4,526 (its best mixes lose in 2025-26). Best on US100 (busy morning + no Fed week + not after a losing day): $80,724, then -$36,968. Best on gold (big level + before 10:30 + not after a losing day, 2R): $23,314, then $7,406; 176 trades, drop $6,750, 3.2 per $100 of drop: too small, limit is 5.
+- 11 mixes pass the money limits over all years (none was the choice of 2015-22). All 11 live from one trade: Jan 6, 2023, Nasdaq, stop 2.8 points, 82R (about $61,700). Without it none passes.
+**20/50 gold (182 trades, $103,537, drop $7,241):**
+- Skip jobs / CPI / Fed days: 159 trades, $98,752, drop $6,463. Skip Fed weeks: 148, $99,250, $5,553. Done for the month after 2 losses: 174, $105,166, $5,776. 3 losses in a row, wait for next month: 180, $105,087, $5,776. All within what random skipping gives (total under 95%): harmless, no proven gain. Done after 1 loss a month: $49,351, drop $10,397, bad. Skipping the next one after 2 or 3 losses: bad.
+- **LEAD, not a rule: after a quiet day** (yesterday's daily candle smaller than the middle of the last 20): 79 trades, 42% wins, $86,426, drop $6,151; after a busy day 21-22% wins, $15,558 from 105 of the 182. Chance alone 0.06% for one test, about 1% for the 19 rules of this round, more counting all earlier rounds on the same trades. All 15 other settings, buys and sells, and 10 / 20 / 30 / 60 minutes point the same way on gold (30m loses both ways), but 2023-24 is the other way round ($2,767 against $9,164) and **on 8 other markets quiet is better in only 10 of 24 tests.** By hand: yesterday's daily candle smaller than ATR(14): 104 trades, 41%, $111,791, drop $6,189 (found after looking).
+- Decision: rule and bot stay. Note quiet / busy for every demo trade and compare.
+- Checks: first build let "big level" see sweeps after the entry, fixed and rebuilt before any result was read. Quiet flag recalculated from the broker's daily candles: 182 of 182. The first run on other markets had loaded gold prices for all of them (same 77 and 105 trades), thrown away. Next is round 151.

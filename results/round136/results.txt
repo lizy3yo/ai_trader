@@ -1,0 +1,100 @@
+=== GOLD 15m with the two checks 5R
+  GREEN  470 trades, wins 21%, $ a trade 6.7 / -4.2 / 17.1 (all 6.5, t 1.8), $ a month 26 / -17 / 67 (average 25.6), losses in a row 18, worst drop $1,156 | years up 8/10 | 317 185 559 484 -26 386 -508 112 812 728
+  LINE   345 trades, wins 22%, $ a trade 9.4 / 2.2 / 18.7 (all 10.1, t 2.3), $ a month 28 / 6 / 59 (average 29.2), losses in a row 14, worst drop $697 | years up 8/10 | 451 368 737 684 -282 29 -246 385 520 827
+  CLOSE  169 trades, wins 28%, $ a trade 20.5 / 18.1 / 24.6 (all 20.8, t 3.1), $ a month 29 / 26 / 35 (average 29.6), losses in a row 10, worst drop $377 | years up 10/10 | 458 431 82 668 179 257 14 620 249 562
+  ENG    244 trades, wins 23%, $ a trade 15.8 / 3.0 / 8.4 (all 11.6, t 2.2), $ a month 31 / 7 / 17 (average 23.7), losses in a row 12, worst drop $516 | years up 7/10 | 677 565 307 603 122 -9 -119 287 -111 498
+  BOTH   165 trades, wins 28%, $ a trade 22.3 / 19.6 / 18.8 (all 21.0, t 3.1), $ a month 30 / 28 / 27 (average 29.2), losses in a row 9, worst drop $344 | years up 10/10 | 502 464 115 668 179 257 14 653 58 562
+=== GOLD 15m with the two checks 3R
+  GREEN  500 trades, wins 28%, $ a trade 2.6 / -1.3 / 11.9 (all 3.5, t 1.3), $ a month 11 / -5 / 47 (average 14.8), losses in a row 15, worst drop $795 | years up 7/10 | 472 -12 304 118 -161 84 141 -272 718 364
+  LINE   364 trades, wins 30%, $ a trade 4.1 / 0.7 / 14.3 (all 5.6, t 1.8), $ a month 13 / 2 / 47 (average 17.2), losses in a row 12, worst drop $610 | years up 8/10 | 639 137 318 21 -158 -37 20 30 545 530
+  CLOSE  180 trades, wins 33%, $ a trade 9.7 / 11.6 / 11.8 (all 10.5, t 2.3), $ a month 14 / 17 / 19 (average 15.9), losses in a row 10, worst drop $330 | years up 9/10 | 323 198 -36 338 155 62 187 229 173 263
+  ENG    256 trades, wins 31%, $ a trade 7.7 / -4.5 / 19.7 (all 7.3, t 1.9), $ a month 16 / -10 / 42 (average 15.7), losses in a row 10, worst drop $577 | years up 7/10 | 515 202 192 206 116 -71 -146 -104 436 528
+  BOTH   175 trades, wins 33%, $ a trade 9.7 / 12.8 / 9.4 (all 10.3, t 2.2), $ a month 14 / 19 / 15 (average 15.1), losses in a row 9, worst drop $297 | years up 9/10 | 224 231 -3 338 155 62 187 262 76 263
+=== GOLD 15m no checks 5R
+  GREEN 1264 trades, wins 18%, $ a trade 1.2 / -4.5 / 11.9 (all 2.3, t 1.1), $ a month 13 / -47 / 134 (average 24.3), losses in a row 28, worst drop $2,108 | years up 6/10 | 82 326 -405 98 -364 1190 -613 -513 1690 1398
+  LINE   943 trades, wins 19%, $ a trade -0.8 / 2.9 / 13.4 (all 2.8, t 1.1), $ a month -6 / 23 / 111 (average 22.5), losses in a row 30, worst drop $1,710 | years up 7/10 | -24 -145 199 46 -646 144 83 462 1486 1073
+  CLOSE  571 trades, wins 19%, $ a trade 3.3 / 3.4 / 7.7 (all 4.1, t 1.3), $ a month 16 / 15 / 37 (average 19.9), losses in a row 20, worst drop $1,284 | years up 7/10 | 359 -484 198 -151 736 483 -179 546 577 280
+  ENG    765 trades, wins 19%, $ a trade 3.1 / 1.3 / 5.3 (all 3.1, t 1.1), $ a month 20 / 9 / 34 (average 20.2), losses in a row 23, worst drop $1,247 | years up 8/10 | 450 -54 316 130 479 86 -248 453 53 734
+  BOTH   545 trades, wins 19%, $ a trade 4.3 / 3.4 / 4.3 (all 4.1, t 1.2), $ a month 19 / 15 / 21 (average 18.8), losses in a row 20, worst drop $1,251 | years up 7/10 | 491 -517 198 -106 802 524 -179 546 191 283
+=== GOLD 15m no checks 3R
+  GREEN 1409 trades, wins 27%, $ a trade 1.4 / -3.2 / 7.0 (all 1.6, t 1.0), $ a month 16 / -38 / 85 (average 18.5), losses in a row 22, worst drop $1,589 | years up 6/10 | 333 623 -291 133 -649 998 -353 -550 1138 818
+  LINE  1027 trades, wins 27%, $ a trade 0.7 / -0.3 / 8.8 (all 2.1, t 1.2), $ a month 6 / -3 / 78 (average 18.4), losses in a row 23, worst drop $1,941 | years up 7/10 | 294 646 -52 122 -750 192 -596 526 971 834
+  CLOSE  605 trades, wins 28%, $ a trade 4.5 / -0.9 / 1.1 (all 2.8, t 1.2), $ a month 23 / -4 / 6 (average 14.2), losses in a row 20, worst drop $974 | years up 9/10 | 153 325 152 19 456 563 -467 364 27 101
+  ENG    817 trades, wins 27%, $ a trade 3.2 / -4.7 / 3.3 (all 1.7, t 0.8), $ a month 22 / -32 / 24 (average 11.4), losses in a row 17, worst drop $1,322 | years up 7/10 | 268 364 444 -4 118 391 -764 0 -149 694
+  BOTH   575 trades, wins 28%, $ a trade 5.2 / -0.6 / -0.8 (all 2.8, t 1.1), $ a month 25 / -3 / -4 (average 13.6), losses in a row 17, worst drop $893 | years up 8/10 | 153 358 251 31 522 464 -467 397 -199 105
+=== GOLD 1h with the two checks 5R
+  GREEN  231 trades, wins 17%, $ a trade -1.7 / -12.9 / 15.3 (all -0.6, t -0.1), $ a month -3 / -27 / 32 (average -1.2), losses in a row 23, worst drop $1,324 | years up 3/10 | -422 -251 -212 936 -124 -154 -497 -150 644 92
+  LINE   157 trades, wins 17%, $ a trade -5.1 / -15.4 / 29.7 (all -0.6, t -0.1), $ a month -6 / -23 / 40 (average -0.7), losses in a row 27, worst drop $1,292 | years up 4/10 | -382 -77 -433 482 -156 112 -436 -118 724 196
+  CLOSE   86 trades, wins 19%, $ a trade -3.5 / -1.2 / 23.9 (all 2.4, t 0.3), $ a month -2 / -1 / 18 (average 1.8), losses in a row 25, worst drop $873 | years up 5/10 | -344 -133 -230 466 -36 102 -99 77 176 231
+  ENG    125 trades, wins 18%, $ a trade -4.4 / -6.5 / 31.8 (all 1.2, t 0.2), $ a month -4 / -8 / 29 (average 1.2), losses in a row 23, worst drop $1,119 | years up 5/10 | -575 -243 -136 647 -82 69 -369 166 468 199
+  BOTH    85 trades, wins 19%, $ a trade -2.9 / -1.2 / 23.9 (all 2.9, t 0.3), $ a month -2 / -1 / 18 (average 2.1), losses in a row 24, worst drop $837 | years up 5/10 | -344 -133 -194 466 -36 102 -99 77 176 231
+=== GOLD 1h with the two checks 3R
+  GREEN  251 trades, wins 25%, $ a trade 1.0 / -7.8 / 0.2 (all -1.0, t -0.3), $ a month 2 / -17 / 1 (average -2.2), losses in a row 10, worst drop $999 | years up 4/10 | -80 -209 30 655 -130 -124 -435 21 107 -96
+  LINE   166 trades, wins 25%, $ a trade -3.8 / -1.2 / 5.3 (all -1.3, t -0.3), $ a month -5 / -2 / 8 (average -1.8), losses in a row 14, worst drop $740 | years up 4/10 | -205 -211 -219 397 -126 10 -303 258 211 -32
+  CLOSE   89 trades, wins 26%, $ a trade 1.2 / -4.8 / 3.0 (all 0.3, t 0.0), $ a month 1 / -4 / 2 (average 0.2), losses in a row 9, worst drop $459 | years up 4/10 | -66 -133 -17 313 -6 -29 -235 143 19 36
+  ENG    132 trades, wins 24%, $ a trade -1.5 / -7.4 / 6.7 (all -1.5, t -0.3), $ a month -2 / -10 / 7 (average -1.6), losses in a row 12, worst drop $639 | years up 3/10 | -67 -178 -56 297 -52 -62 -333 104 182 -29
+  BOTH    88 trades, wins 26%, $ a trade 1.9 / -4.8 / 3.0 (all 0.7, t 0.1), $ a month 1 / -4 / 2 (average 0.5), losses in a row 9, worst drop $459 | years up 5/10 | -66 -133 20 313 -6 -29 -235 143 19 36
+=== GOLD 1h no checks 5R
+  GREEN  370 trades, wins 23%, $ a trade 4.3 / 0.5 / 26.6 (all 8.2, t 2.0), $ a month 13 / 2 / 89 (average 25.5), losses in a row 18, worst drop $1,477 | years up 7/10 | 334 39 451 630 -146 -366 -33 71 1139 912
+  LINE   271 trades, wins 23%, $ a trade 3.8 / 7.1 / 32.0 (all 10.6, t 2.1), $ a month 8 / 18 / 81 (average 24.1), losses in a row 19, worst drop $740 | years up 6/10 | -96 -71 278 630 -156 -1 1 424 1032 826
+  CLOSE  166 trades, wins 21%, $ a trade 2.3 / 14.2 / 15.2 (all 7.9, t 1.3), $ a month 3 / 20 / 27 (average 11.1), losses in a row 13, worst drop $724 | years up 6/10 | 48 -77 -139 849 -275 -194 38 445 265 357
+  ENG    228 trades, wins 21%, $ a trade 2.3 / 7.7 / 21.7 (all 7.4, t 1.4), $ a month 4 / 16 / 44 (average 14.2), losses in a row 15, worst drop $1,015 | years up 6/10 | -12 40 -149 829 -86 -326 96 282 363 656
+  BOTH   164 trades, wins 21%, $ a trade 2.3 / 15.4 / 11.6 (all 7.2, t 1.2), $ a month 3 / 21 / 20 (average 9.9), losses in a row 13, worst drop $701 | years up 6/10 | 48 -77 -140 849 -275 -194 62 445 107 357
+=== GOLD 1h no checks 3R
+  GREEN  418 trades, wins 28%, $ a trade 0.6 / -1.2 / 8.8 (all 2.0, t 0.7), $ a month 2 / -4 / 35 (average 7.1), losses in a row 16, worst drop $1,294 | years up 6/10 | 190 53 263 316 -284 -395 -37 -60 246 550
+  LINE   293 trades, wins 28%, $ a trade 1.4 / 4.8 / 10.8 (all 4.2, t 1.2), $ a month 3 / 13 / 30 (average 10.3), losses in a row 11, worst drop $772 | years up 7/10 | 36 -281 375 482 -259 -129 62 242 261 430
+  CLOSE  174 trades, wins 27%, $ a trade 0.1 / 5.2 / 5.1 (all 2.3, t 0.5), $ a month 0 / 8 / 9 (average 3.4), losses in a row 11, worst drop $778 | years up 5/10 | 97 -63 79 468 -245 -326 -65 246 -11 227
+  ENG    242 trades, wins 24%, $ a trade -2.7 / -1.1 / 4.3 (all -1.0, t -0.3), $ a month -5 / -2 / 9 (average -1.9), losses in a row 13, worst drop $1,159 | years up 5/10 | 57 -12 -72 284 -189 -457 -71 15 16 197
+  BOTH   171 trades, wins 27%, $ a trade 0.4 / 6.0 / 2.9 (all 2.1, t 0.5), $ a month 1 / 9 / 5 (average 3.1), losses in a row 11, worst drop $778 | years up 5/10 | 97 -63 111 468 -245 -326 -41 246 -107 227
+=== GOLD 5m with the two checks 5R
+  GREEN 1100 trades, wins 16%, $ a trade 0.4 / -11.0 / 3.0 (all -1.4, t -0.6), $ a month 4 / -100 / 27 (average -12.7), losses in a row 30, worst drop $3,047 | years up 5/10 | -397 98 -566 28 181 931 -2050 -352 -173 785
+  LINE   825 trades, wins 15%, $ a trade -3.5 / -11.5 / 3.5 (all -3.7, t -1.5), $ a month -25 / -73 / 22 (average -25.6), losses in a row 39, worst drop $4,623 | years up 2/10 | -571 -130 -466 -618 -470 433 -1050 -694 -336 852
+  CLOSE  455 trades, wins 14%, $ a trade -8.4 / -8.1 / 1.0 (all -6.6, t -2.1), $ a month -34 / -29 / 4 (average -25.4), losses in a row 26, worst drop $3,717 | years up 1/10 | -687 -361 -366 -247 -665 -89 -392 -298 -341 424
+  ENG    607 trades, wins 15%, $ a trade -2.4 / -7.3 / 0.0 (all -2.9, t -1.0), $ a month -13 / -34 / 0 (average -14.6), losses in a row 22, worst drop $2,507 | years up 2/10 | -563 727 -369 -359 -191 -158 -659 -166 -292 293
+  BOTH   432 trades, wins 14%, $ a trade -8.3 / -6.9 / 1.8 (all -6.1, t -1.9), $ a month -31 / -23 / 6 (average -22.3), losses in a row 25, worst drop $3,411 | years up 2/10 | -621 -229 -463 -405 -533 10 -326 -232 -275 424
+=== GOLD 5m with the two checks 3R
+  GREEN 1171 trades, wins 24%, $ a trade -0.4 / -7.0 / -1.9 (all -2.0, t -1.2), $ a month -4 / -67 / -18 (average -19.3), losses in a row 20, worst drop $3,202 | years up 3/10 | -199 -425 -82 64 684 -314 -889 -712 -584 162
+  LINE   863 trades, wins 22%, $ a trade -3.8 / -7.6 / -0.8 (all -4.0, t -2.1), $ a month -29 / -50 / -6 (average -28.7), losses in a row 35, worst drop $4,057 | years up 1/10 | -363 -492 -386 -176 -358 -310 -614 -589 -324 197
+  CLOSE  468 trades, wins 21%, $ a trade -8.4 / -4.3 / -1.5 (all -6.3, t -2.6), $ a month -34 / -16 / -6 (average -24.9), losses in a row 17, worst drop $3,350 | years up 1/10 | -573 -329 -342 -284 -577 -344 -224 -160 -196 65
+  ENG    631 trades, wins 22%, $ a trade -4.3 / -5.5 / -0.6 (all -3.9, t -1.8), $ a month -24 / -27 / -3 (average -20.4), losses in a row 22, worst drop $2,692 | years up 2/10 | -516 334 -330 -428 -224 -544 -289 -361 59 -132
+  BOTH   444 trades, wins 21%, $ a trade -7.7 / -2.9 / -0.8 (all -5.5, t -2.1), $ a month -29 / -11 / -3 (average -20.4), losses in a row 18, worst drop $2,912 | years up 1/10 | -507 -197 -340 -376 -445 -245 -158 -94 -130 65
+=== GOLD 5m no checks 5R
+  GREEN 3142 trades, wins 16%, $ a trade -2.6 / -9.0 / 0.2 (all -3.4, t -2.6), $ a month -67 / -245 / 6 (average -88.5), losses in a row 67, worst drop $11,700 | years up 2/10 | -1771 -18 -1182 -318 -1623 101 -4158 -1710 216 -71
+  LINE  2375 trades, wins 15%, $ a trade -3.9 / -8.8 / -0.4 (all -4.2, t -2.9), $ a month -79 / -171 / -7 (average -83.8), losses in a row 48, worst drop $11,309 | years up 2/10 | -1509 -910 -1004 -140 -2938 801 -3140 -960 -382 210
+  CLOSE 1452 trades, wins 15%, $ a trade -3.2 / -8.1 / -5.4 (all -4.6, t -2.5), $ a month -39 / -97 / -66 (average -56.0), losses in a row 32, worst drop $7,355 | years up 1/10 | -253 -220 -76 583 -1979 -854 -2084 -247 -1366 -163
+  ENG   1871 trades, wins 16%, $ a trade -0.9 / -6.3 / -3.4 (all -2.5, t -1.5), $ a month -14 / -98 / -54 (average -38.9), losses in a row 41, worst drop $5,900 | years up 3/10 | -644 635 491 -52 -1599 135 -1973 -370 -647 -601
+  BOTH  1354 trades, wins 15%, $ a trade -2.3 / -8.0 / -4.8 (all -3.9, t -2.0), $ a month -25 / -91 / -58 (average -44.7), losses in a row 32, worst drop $6,246 | years up 2/10 | -157 275 -302 323 -1579 -379 -2008 -169 -1226 -97
+=== GOLD 5m no checks 3R
+  GREEN 3443 trades, wins 23%, $ a trade -3.4 / -6.6 / -2.1 (all -3.8, t -4.0), $ a month -96 / -199 / -59 (average -109.7), losses in a row 26, worst drop $13,614 | years up 0/10 | -1602 -1363 -1653 -1011 -417 -885 -2669 -2104 -573 -776
+  LINE  2535 trades, wins 22%, $ a trade -4.6 / -6.6 / -2.9 (all -4.7, t -4.3), $ a month -99 / -139 / -60 (average -99.8), losses in a row 25, worst drop $12,386 | years up 0/10 | -1333 -1044 -2035 -542 -1934 -265 -2374 -964 -814 -567
+  CLOSE 1525 trades, wins 22%, $ a trade -5.0 / -6.6 / -5.4 (all -5.4, t -3.8), $ a month -64 / -86 / -68 (average -69.2), losses in a row 21, worst drop $8,780 | years up 0/10 | -827 -222 -851 -155 -1936 -606 -1651 -416 -1180 -387
+  ENG   1980 trades, wins 23%, $ a trade -2.6 / -5.3 / -4.9 (all -3.6, t -2.9), $ a month -43 / -91 / -81 (average -59.9), losses in a row 27, worst drop $7,389 | years up 1/10 | -1187 1206 -550 -457 -1523 -570 -1434 -739 -882 -988
+  BOTH  1418 trades, wins 22%, $ a trade -3.8 / -6.2 / -5.6 (all -4.7, t -3.2), $ a month -45 / -76 / -68 (average -55.5), losses in a row 21, worst drop $7,083 | years up 1/10 | -772 405 -742 -123 -1537 -457 -1608 -206 -1239 -321
+=== BTCUSD 15m with the two checks 5R
+  GREEN  610 trades, wins 18%, $ a trade 0.6 / -1.2 / 6.3 (all 1.7, t 0.5), $ a month 3 / -6 / 45 (average 8.9), losses in a row 21, worst drop $2,003 | years up 7/10 | 427 248 -427 -748 357 329 200 -355 339 693
+  LINE   425 trades, wins 18%, $ a trade -0.2 / 5.1 / 0.7 (all 1.3, t 0.3), $ a month -1 / 21 / 3 (average 4.6), losses in a row 26, worst drop $1,099 | years up 6/10 | 216 174 -24 -509 255 -149 435 66 235 -157
+  CLOSE  248 trades, wins 16%, $ a trade -2.4 / -4.2 / 4.9 (all -0.8, t -0.2), $ a month -4 / -10 / 14 (average -1.7), losses in a row 27, worst drop $991 | years up 6/10 | 183 -420 192 -462 155 56 78 -310 885 -557
+  ENG    344 trades, wins 16%, $ a trade -4.5 / -3.7 / 3.7 (all -1.9, t -0.5), $ a month -10 / -12 / 16 (average -5.5), losses in a row 26, worst drop $1,400 | years up 4/10 | 150 39 -383 -506 -140 86 -85 -191 675 -302
+  BOTH   241 trades, wins 15%, $ a trade -4.8 / -5.9 / 4.9 (all -2.3, t -0.5), $ a month -8 / -12 / 14 (average -4.7), losses in a row 27, worst drop $1,123 | years up 6/10 | 18 -387 27 -462 155 56 111 -409 885 -557
+=== BTCUSD 15m no checks 5R
+  GREEN 1435 trades, wins 16%, $ a trade -4.0 / -9.7 / 2.9 (all -3.7, t -1.9), $ a month -40 / -145 / 45 (average -44.6), losses in a row 24, worst drop $7,106 | years up 2/10 | 47 -85 -169 -621 -1258 -779 -2199 -1270 -345 1369
+  LINE  1078 trades, wins 15%, $ a trade -3.8 / -9.5 / -0.2 (all -4.3, t -2.0), $ a month -28 / -108 / -2 (average -39.0), losses in a row 21, worst drop $5,857 | years up 2/10 | -62 -678 400 -607 -762 -311 -1679 -902 -314 268
+  CLOSE  676 trades, wins 15%, $ a trade -3.9 / -13.0 / 1.9 (all -4.6, t -1.6), $ a month -18 / -90 / 15 (average -25.9), losses in a row 21, worst drop $4,123 | years up 5/10 | 213 -1163 36 -624 225 34 -1098 -1052 899 -552
+  ENG    888 trades, wins 14%, $ a trade -4.8 / -14.2 / 0.7 (all -5.8, t -2.4), $ a month -29 / -136 / 7 (average -43.4), losses in a row 33, worst drop $5,757 | years up 1/10 | -286 -681 -175 -880 -19 -13 -2168 -1099 501 -345
+  BOTH   661 trades, wins 14%, $ a trade -6.5 / -13.7 / 2.0 (all -5.8, t -2.1), $ a month -28 / -92 / 17 (average -32.5), losses in a row 32, worst drop $4,569 | years up 3/10 | -157 -1097 -118 -756 61 34 -1194 -1019 899 -519
+=== ETHUSD 15m with the two checks 5R
+  GREEN  649 trades, wins 16%, $ a trade -1.3 / -6.6 / 3.2 (all -1.7, t -0.6), $ a month -6 / -49 / 21 (average -9.3), losses in a row 33, worst drop $2,807 | years up 7/10 | 85 205 -963 0 38 219 -1641 473 -323 804
+  LINE   457 trades, wins 17%, $ a trade 0.3 / -2.8 / 0.3 (all -0.6, t -0.2), $ a month 1 / -15 / 1 (average -2.2), losses in a row 25, worst drop $1,638 | years up 7/10 | 19 356 -567 163 53 46 -1039 677 -517 549
+  CLOSE  251 trades, wins 18%, $ a trade 8.2 / -3.6 / -4.9 (all 1.8, t 0.4), $ a month 14 / -10 / -13 (average 3.9), losses in a row 22, worst drop $926 | years up 5/10 | 57 -341 -245 686 268 580 -638 399 -174 -130
+  ENG    363 trades, wins 17%, $ a trade 2.7 / -2.3 / -6.8 (all -1.1, t -0.3), $ a month 7 / -9 / -28 (average -3.2), losses in a row 25, worst drop $1,564 | years up 5/10 | 24 -296 -533 452 514 313 -836 628 -181 -469
+  BOTH   246 trades, wins 19%, $ a trade 8.2 / -1.1 / -4.9 (all 2.6, t 0.5), $ a month 14 / -3 / -13 (average 5.3), losses in a row 20, worst drop $836 | years up 5/10 | 57 -341 -245 686 268 580 -572 504 -207 -97
+=== ETHUSD 15m no checks 5R
+  GREEN 1550 trades, wins 15%, $ a trade -3.8 / -10.8 / -2.3 (all -5.4, t -2.8), $ a month -39 / -192 / -37 (average -69.7), losses in a row 33, worst drop $10,895 | years up 3/10 | 788 591 -2462 -851 -853 -49 -4154 -466 -1558 714
+  LINE  1108 trades, wins 15%, $ a trade -7.4 / -8.7 / 0.2 (all -5.9, t -2.6), $ a month -56 / -109 / 2 (average -55.1), losses in a row 38, worst drop $8,541 | years up 3/10 | 164 313 -1904 -731 -1227 -615 -2548 -59 -1276 1332
+  CLOSE  681 trades, wins 16%, $ a trade -2.1 / -8.9 / 5.1 (all -1.9, t -0.7), $ a month -10 / -63 / 39 (average -11.1), losses in a row 21, worst drop $3,621 | years up 4/10 | 572 -441 -633 169 -470 95 -1194 -311 -79 968
+  ENG    910 trades, wins 16%, $ a trade -3.4 / -8.5 / 1.0 (all -3.6, t -1.4), $ a month -21 / -85 / 10 (average -27.9), losses in a row 24, worst drop $4,808 | years up 3/10 | 432 -204 -1602 -133 -367 352 -1952 -82 -315 555
+  BOTH   655 trades, wins 16%, $ a trade -1.7 / -7.7 / 5.6 (all -1.3, t -0.4), $ a month -8 / -52 / 42 (average -7.0), losses in a row 21, worst drop $3,235 | years up 3/10 | 606 -472 -567 285 -371 -37 -1029 -208 -46 1001
+15m signals with checks that are GREEN but not BOTH: 655, wins 18%, $0.8 a trade
+15m signals with checks that are LINE but not BOTH: 333, wins 21%, $7.0 a trade
+15m signals with checks that are CLOSE but not BOTH: 7, wins 14%, $-8.9 a trade
+15m signals with checks that are ENG but not BOTH: 140, wins 16%, $-0.9 a trade

@@ -1,0 +1,94 @@
+=== entries 03-12 New York: 169 trades, 47 winners; most winners in any 28 days 3; gaps over 30 days without a new trade 36, longest 155 days; stop of 0.01 lot middle $14, biggest $79
+2 Step GOAT $22: best risk on 2017-22 exam $50, funded $40
+   starts 17-22 (72): passed 49% in 15.9 months, failed 8%, open 43% | paid in 24 months $18 (after the fee $-4), payouts 0.1, never paid 86%, best $152, funded lost 0%
+   starts 23-24 (24): passed 92% in 17.7 months, failed 0%, open 8% | paid in 24 months $31 (after the fee $9), payouts 0.2, never paid 79%, best $155, funded lost 0%
+      exam $25: passed 4%, failed 0%, 22.4 months, paid $0, never paid 100%
+      exam $37.5: passed 41%, failed 0%, 18.4 months, paid $7, never paid 95%
+      exam $50: passed 59%, failed 6%, 16.4 months, paid $21, never paid 84%
+      exam $75: passed 28%, failed 72%, 11.8 months, paid $29, never paid 81%
+      exam $100: passed 14%, failed 86%, 12.6 months, paid $16, never paid 90%
+2 Step GOAT, 1% floating $14: best risk on 2017-22 exam $20, funded $20
+   starts 17-22 (72): passed 0% in nan months, failed 33%, open 67% | paid in 24 months $0 (after the fee $-14), payouts 0.0, never paid 100%, best $0, funded lost 0%
+   starts 23-24 (24): passed 0% in nan months, failed 0%, open 100% | paid in 24 months $0 (after the fee $-14), payouts 0.0, never paid 100%, best $0, funded lost 0%
+      exam $20: passed 0%, failed 25%, nan months, paid $0, never paid 100%
+      exam $30: passed 2%, failed 25%, 22.9 months, paid $0, never paid 100%
+      exam $40: passed 18%, failed 34%, 20.7 months, paid $0, never paid 100%
+2 Step Premium 3% $16: best risk on 2017-22 exam $50, funded $20
+   starts 17-22 (72): passed 29% in 11.5 months, failed 50%, open 21% | paid in 24 months $5 (after the fee $-11), payouts 0.0, never paid 97%, best $175, funded lost 0%
+   starts 23-24 (24): passed 92% in 16.9 months, failed 0%, open 8% | paid in 24 months $0 (after the fee $-16), payouts 0.0, never paid 100%, best $0, funded lost 0%
+      exam $25: passed 2%, failed 0%, 23.1 months, paid $0, never paid 100%
+      exam $37.5: passed 35%, failed 0%, 18.9 months, paid $0, never paid 100%
+      exam $50: passed 45%, failed 38%, 15.9 months, paid $4, never paid 98%
+      exam $75: passed 9%, failed 91%, 11.9 months, paid $0, never paid 100%
+      exam $100: passed 2%, failed 98%, 13.1 months, paid $0, never paid 100%
+1 Step 3% $48: best risk on 2017-22 exam $50, funded $30
+   starts 17-22 (72): passed 53% in 6.4 months, failed 39%, open 8% | paid in 24 months $54 (after the fee $6), payouts 0.4, never paid 67%, best $322, funded lost 0%
+   starts 23-24 (24): passed 88% in 9.6 months, failed 12%, open 0% | paid in 24 months $98 (after the fee $50), payouts 0.7, never paid 33%, best $339, funded lost 0%
+      exam $25: passed 53%, failed 0%, 18.6 months, paid $8, never paid 94%
+      exam $37.5: passed 74%, failed 4%, 12.8 months, paid $44, never paid 68%
+      exam $50: passed 61%, failed 32%, 7.6 months, paid $65, never paid 58%
+      exam $75: passed 42%, failed 58%, 4.9 months, paid $76, never paid 67%
+      exam $100: passed 22%, failed 78%, 4.9 months, paid $41, never paid 82%
+1 Step 2% $34: best risk on 2017-22 exam $37.5, funded $40
+   starts 17-22 (72): passed 47% in 11.7 months, failed 50%, open 3% | paid in 24 months $33 (after the fee $-1), payouts 0.2, never paid 81%, best $319, funded lost 3%
+   starts 23-24 (24): passed 75% in 12.6 months, failed 25%, open 0% | paid in 24 months $57 (after the fee $23), payouts 0.3, never paid 67%, best $227, funded lost 33%
+      exam $25: passed 40%, failed 15%, 17.0 months, paid $12, never paid 94%
+      exam $37.5: passed 54%, failed 44%, 11.9 months, paid $39, never paid 77%
+      exam $50: passed 38%, failed 62%, 7.0 months, paid $40, never paid 78%
+      exam $75: passed 25%, failed 75%, 4.9 months, paid $22, never paid 91%
+      exam $100: passed 7%, failed 93%, 5.9 months, paid $7, never paid 97%
+Pay Later $5 + $78: best risk on 2017-22 exam $100, funded $40
+   starts 17-22 (72): passed 68% in 1.1 months, failed 32%, open 0% | paid in 24 months $36 (after the fee $-23), payouts 0.2, never paid 85%, best $233, funded lost 22%
+   starts 23-24 (24): passed 71% in 1.3 months, failed 29%, open 0% | paid in 24 months $107 (after the fee $46), payouts 0.5, never paid 54%, best $233, funded lost 0%
+      exam $25: passed 94%, failed 0%, 5.6 months, paid $24, never paid 90%
+      exam $37.5: passed 98%, failed 2%, 4.5 months, paid $36, never paid 84%
+      exam $50: passed 86%, failed 14%, 2.3 months, paid $58, never paid 75%
+      exam $75: passed 78%, failed 22%, 1.6 months, paid $63, never paid 73%
+      exam $100: passed 69%, failed 31%, 1.1 months, paid $53, never paid 77%
+=== entries 03-10 New York: 152 trades, 44 winners; most winners in any 28 days 3; gaps over 30 days without a new trade 40, longest 183 days; stop of 0.01 lot middle $13, biggest $79
+2 Step GOAT $22: best risk on 2017-22 exam $50, funded $40
+   starts 17-22 (72): passed 58% in 14.4 months, failed 0%, open 42% | paid in 24 months $26 (after the fee $4), payouts 0.2, never paid 78%, best $155, funded lost 0%
+   starts 23-24 (24): passed 83% in 17.1 months, failed 0%, open 17% | paid in 24 months $39 (after the fee $17), payouts 0.2, never paid 75%, best $155, funded lost 0%
+      exam $25: passed 5%, failed 0%, 21.9 months, paid $0, never paid 100%
+      exam $37.5: passed 43%, failed 0%, 18.5 months, paid $7, never paid 95%
+      exam $50: passed 65%, failed 0%, 15.3 months, paid $29, never paid 77%
+      exam $75: passed 29%, failed 70%, 12.7 months, paid $23, never paid 85%
+      exam $100: passed 15%, failed 85%, 12.7 months, paid $6, never paid 96%
+2 Step GOAT, 1% floating $14: best risk on 2017-22 exam $20, funded $20
+   starts 17-22 (72): passed 0% in nan months, failed 33%, open 67% | paid in 24 months $0 (after the fee $-14), payouts 0.0, never paid 100%, best $0, funded lost 0%
+   starts 23-24 (24): passed 0% in nan months, failed 0%, open 100% | paid in 24 months $0 (after the fee $-14), payouts 0.0, never paid 100%, best $0, funded lost 0%
+      exam $20: passed 0%, failed 25%, nan months, paid $0, never paid 100%
+      exam $30: passed 3%, failed 25%, 21.4 months, paid $0, never paid 100%
+      exam $40: passed 18%, failed 36%, 19.9 months, paid $0, never paid 100%
+2 Step Premium 3% $16: best risk on 2017-22 exam $50, funded $20
+   starts 17-22 (72): passed 39% in 16.7 months, failed 40%, open 21% | paid in 24 months $5 (after the fee $-11), payouts 0.0, never paid 97%, best $175, funded lost 0%
+   starts 23-24 (24): passed 83% in 17.3 months, failed 0%, open 17% | paid in 24 months $0 (after the fee $-16), payouts 0.0, never paid 100%, best $0, funded lost 0%
+      exam $25: passed 4%, failed 0%, 22.5 months, paid $0, never paid 100%
+      exam $37.5: passed 35%, failed 0%, 18.8 months, paid $0, never paid 100%
+      exam $50: passed 50%, failed 30%, 16.9 months, paid $4, never paid 98%
+      exam $75: passed 7%, failed 93%, 13.9 months, paid $0, never paid 100%
+      exam $100: passed 3%, failed 97%, 13.6 months, paid $0, never paid 100%
+1 Step 3% $48: best risk on 2017-22 exam $50, funded $40
+   starts 17-22 (72): passed 65% in 8.5 months, failed 24%, open 11% | paid in 24 months $90 (after the fee $42), payouts 0.5, never paid 62%, best $405, funded lost 6%
+   starts 23-24 (24): passed 96% in 11.4 months, failed 4%, open 0% | paid in 24 months $98 (after the fee $50), payouts 0.5, never paid 46%, best $233, funded lost 0%
+      exam $25: passed 47%, failed 0%, 17.4 months, paid $15, never paid 90%
+      exam $37.5: passed 79%, failed 1%, 13.2 months, paid $54, never paid 69%
+      exam $50: passed 73%, failed 19%, 9.1 months, paid $92, never paid 58%
+      exam $75: passed 45%, failed 55%, 5.5 months, paid $95, never paid 66%
+      exam $100: passed 22%, failed 78%, 4.9 months, paid $49, never paid 82%
+1 Step 2% $34: best risk on 2017-22 exam $75, funded $40
+   starts 17-22 (72): passed 32% in 5.0 months, failed 68%, open 0% | paid in 24 months $38 (after the fee $4), payouts 0.2, never paid 88%, best $405, funded lost 24%
+   starts 23-24 (24): passed 12% in 4.9 months, failed 88%, open 0% | paid in 24 months $6 (after the fee $-28), payouts 0.0, never paid 96%, best $149, funded lost 12%
+      exam $25: passed 39%, failed 11%, 15.9 months, paid $13, never paid 91%
+      exam $37.5: passed 56%, failed 44%, 11.8 months, paid $33, never paid 80%
+      exam $50: passed 45%, failed 55%, 7.5 months, paid $39, never paid 80%
+      exam $75: passed 27%, failed 73%, 5.0 months, paid $30, never paid 90%
+      exam $100: passed 7%, failed 93%, 5.9 months, paid $0, never paid 100%
+Pay Later $5 + $78: best risk on 2017-22 exam $100, funded $40
+   starts 17-22 (72): passed 69% in 1.2 months, failed 31%, open 0% | paid in 24 months $42 (after the fee $-17), payouts 0.2, never paid 82%, best $233, funded lost 25%
+   starts 23-24 (24): passed 79% in 1.3 months, failed 21%, open 0% | paid in 24 months $126 (after the fee $59), payouts 0.5, never paid 46%, best $233, funded lost 0%
+      exam $25: passed 100%, failed 0%, 6.3 months, paid $41, never paid 82%
+      exam $37.5: passed 100%, failed 0%, 4.6 months, paid $46, never paid 80%
+      exam $50: passed 94%, failed 6%, 2.8 months, paid $58, never paid 75%
+      exam $75: passed 86%, failed 14%, 1.8 months, paid $68, never paid 71%
+      exam $100: passed 72%, failed 28%, 1.3 months, paid $63, never paid 73%

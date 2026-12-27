@@ -1,0 +1,8 @@
+== US100Cash: 3235 versions, 40% make money, average trade -8 | sweep better than the same inverse gap with no sweep in 75%, by +38 a trade | up in all 3 periods 264, of these 5+ per $100: 3
+   best 50 of 2015-22 made 110,419, then 2023-26 8,822, still up 60%
+ 1h  H4    NOW SWEEP with all SWING 1  104 45.2 339.2 345.9  35272.0  4550.4 6.5  27980.1  7155.4   136.5
+ 1h  H4 RETEST   ATR with all    5R 0  219 27.9 317.7 287.1  69580.5 10715.2 5.5  57150.0  1985.6 10444.9
+15m ANY    NOW SWEEP with all   BIG 1 2484 26.4  70.9  60.1 176218.2 28524.5 5.2 131121.3 27137.5 17959.5
+15m ANY    NOW SWEEP with all   BIG 0 2657 29.3  63.1  50.5 167689.7 28773.5 4.9 124835.3 26681.9 16172.6
+15m ANY    NOW SWEEP with all   BIG 2 2200 22.5  72.2  58.9 158869.2 28675.1 4.7 115181.1 33211.6 10476.5
+ 1h  H4 RETEST SWEEP with all SWING 0  221 54.8 171.3 169.8  37862.6  7323.1 4.3  29536.1  8213.5   113.1

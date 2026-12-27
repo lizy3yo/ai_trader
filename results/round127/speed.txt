@@ -1,0 +1,8 @@
+588 trades in 119 months = 4.9 a month
+1 Step gold $600 crypto $150 (96 starts): passed within 3 / 6 / 12 / 24 months 3 / 12 / 48 / 84%, failed 0%, middle 10.2, fastest 1.4, slowest 23.9 months
+1 Step gold $750 crypto $200 (96 starts): passed within 3 / 6 / 12 / 24 months 5 / 21 / 45 / 60%, failed 31%, middle 7.5, fastest 1.4, slowest 23.3 months
+1 Step gold $1,000 crypto $300 (96 starts): passed within 3 / 6 / 12 / 24 months 9 / 33 / 48 / 56%, failed 41%, middle 5.4, fastest 1.2, slowest 23.7 months
+1 Step gold $1,500 crypto $500 (96 starts): passed within 3 / 6 / 12 / 24 months 19 / 30 / 33 / 33%, failed 67%, middle 2.9, fastest 0.9, slowest 8.1 months
+2 Step gold $750 crypto $200 (96 starts): passed within 3 / 6 / 12 / 24 months 0 / 4 / 32 / 82%, failed 0%, middle 13.2, fastest 3.4, slowest 23.2 months
+2 Step gold $1,000 crypto $300 (96 starts): passed within 3 / 6 / 12 / 24 months 1 / 10 / 40 / 53%, failed 33%, middle 8.2, fastest 2.2, slowest 23.2 months
+2 Step gold $1,500 crypto $500 (96 starts): passed within 3 / 6 / 12 / 24 months 4 / 24 / 38 / 38%, failed 61%, middle 5.1, fastest 1.8, slowest 10.6 months

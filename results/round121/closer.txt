@@ -1,0 +1,24 @@
+GOLD 1h  T20 8/13/21 -> 8 COLOR ANY LOW1 HOLD
+   $ a trade +11.49 / +12.08 / +19.44 | t 2017-22 1.4 | random +0.60 / +10.74 / +7.13, beats 94% / 56% / 80% | neighbours positive 82%
+   buys +11.63 / +18.39 / +24.41 | sells +11.33 / +4.06 / +13.80 | total $5,799, without best 5 $1,164
+   win 23%, 15 losses in a row, 3.7 trades a month, worst drop $-628, $ a month +42 / +50 / +67, worst month $-233, best $+1,235 -> by hand no
+GOLD 1h  T20 20/50 -> 20 COLOR ANY LOW1 HOLD
+   $ a trade +0.16 / +5.80 / +3.83 | t 2017-22 0.0 | random +0.09 / +9.59 / +7.69, beats 54% / 44% / 44% | neighbours positive 21%
+   buys -4.19 / +11.67 / -0.01 | sells +5.15 / -1.84 / +9.23 | total $919, without best 5 $-1,450
+   win 22%, 16 losses in a row, 3.9 trades a month, worst drop $-1,203, $ a month +1 / +22 / +15, worst month $-208, best $+480 -> by hand no
+GOLD 1h  T20 20/50 -> 50 COLOR ANY LOW1 HOLD
+   $ a trade +0.20 / +23.32 / -2.16 | t 2017-22 0.0 | random +0.64 / +11.04 / +7.21, beats 48% / 79% / 29% | neighbours positive 14%
+   buys -5.65 / +33.18 / +3.39 | sells +8.20 / +7.62 / -10.38 | total $1,533, without best 5 $-1,309
+   win 22%, 16 losses in a row, 3.0 trades a month, worst drop $-1,537, $ a month +1 / +68 / -6, worst month $-190, best $+917 -> by hand no
+CRYPTO 1h  T8  9/21 -> 9 COLOR POC ATR2 3R
+   $ a trade +10.10 / +6.30 / +5.83 | t 2017-22 2.1 | random +2.49 / -3.83 / -2.14, beats 94% / 97% / 92% | neighbours positive 60%
+   buys +3.13 / +0.53 / -2.52 | sells +17.51 / +12.96 / +12.79 | total $2,689, without best 5 $2,111
+   win 33%, 10 losses in a row, 2.8 trades a month, worst drop $-459, $ a month +23 / +22 / +22, worst month $-202, best $+321 -> by hand no
+CRYPTO 1h  T20 8/13/20/21/50 -> 8 CLOSE ANY ATR2 HOLD
+   $ a trade +36.41 / +16.13 / +7.18 | t 2017-22 3.6 | random +22.61 / +8.62 / -4.26, beats 95% / 79% / 97% | neighbours positive 62%
+   buys +52.73 / +30.37 / +8.43 | sells +19.57 / +0.27 / +5.79 | total $21,476, without best 5 $13,255
+   win 23%, 21 losses in a row, 7.5 trades a month, worst drop $-2,552, $ a month +226 / +151 / +69, worst month $-414, best $+2,477 -> by hand no
+CRYPTO 1h  T20 20/50 -> 20 COLOR ANY ATR2 HOLD
+   $ a trade +30.86 / +13.30 / -7.77 | t 2017-22 3.3 | random +22.69 / +8.63 / -4.19, beats 87% / 73% / 31% | neighbours positive 14%
+   buys +36.24 / +29.29 / -8.23 | sells +24.61 / -5.19 / -7.27 | total $16,748, without best 5 $7,418
+   win 20%, 25 losses in a row, 8.4 trades a month, worst drop $-3,688, $ a month +210 / +146 / -83, worst month $-459, best $+3,440 -> by hand no

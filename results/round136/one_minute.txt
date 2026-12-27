@@ -1,0 +1,20 @@
+1m with checks 5R CLOSE: 2357 trades, wins 14%, $ a trade -4.0 / -3.5 / -9.0 (all -4.9, t -3.4), $ a month -81 / -68 / -176 (average -96.7), losses in a row 45, worst drop $11,866 | 19.8 a month, years up 2/10
+1m with checks 5R GREEN: 5229 trades, wins 14%, $ a trade -3.9 / -8.6 / -7.0 (all -5.4, t -5.7), $ a month -174 / -368 / -308 (average -238.8), losses in a row 45, worst drop $29,107 | 43.9 a month, years up 1/10
+1m with checks 3R CLOSE: 2483 trades, wins 22%, $ a trade -5.0 / -2.5 / -6.1 (all -4.7, t -4.4), $ a month -107 / -51 / -125 (average -99.0), losses in a row 35, worst drop $12,077 | 20.9 a month, years up 1/10
+1m with checks 3R GREEN: 5705 trades, wins 21%, $ a trade -4.8 / -7.3 / -5.6 (all -5.4, t -7.6), $ a month -232 / -337 / -263 (average -259.5), losses in a row 32, worst drop $31,221 | 47.9 a month, years up 0/10
+1m no checks 5R CLOSE: 6620 trades, wins 13%, $ a trade -9.7 / -7.0 / -5.6 (all -8.3, t -10.2), $ a month -526 / -388 / -335 (average -461.4), losses in a row 51, worst drop $55,306 | 55.6 a month, years up 0/10
+1m no checks 5R GREEN: 14917 trades, wins 13%, $ a trade -9.7 / -10.9 / -3.9 (all -8.8, t -16.4), $ a month -1217 / -1343 / -495 (average -1102.8), losses in a row 71, worst drop $131,699 | 125.4 a month, years up 0/10
+1m no checks 3R CLOSE: 7107 trades, wins 19%, $ a trade -9.2 / -7.8 / -4.7 (all -8.0, t -12.8), $ a month -538 / -463 / -302 (average -477.3), losses in a row 41, worst drop $57,215 | 59.7 a month, years up 0/10
+1m no checks 3R GREEN: 16618 trades, wins 19%, $ a trade -9.5 / -9.5 / -4.5 (all -8.6, t -21.3), $ a month -1337 / -1300 / -638 (average -1194.6), losses in a row 45, worst drop $142,362 | 139.6 a month, years up 0/10
+1m NO SPREAD with checks 5R CLOSE: 2354 trades, wins 17%, $ a trade 1.1 / 4.3 / -7.8 (all 0.0, t 0.0), $ a month 22 / 82 / -153 (average 0.6), losses in a row 42, worst drop $4,316 | 19.8 a month, years up 5/10
+1m NO SPREAD with checks 5R GREEN: 5182 trades, wins 18%, $ a trade 4.3 / -2.6 / -2.6 (all 1.6, t 1.5), $ a month 189 / -110 / -113 (average 70.2), losses in a row 34, worst drop $6,176 | 43.5 a month, years up 6/10
+1m NO SPREAD with checks 3R CLOSE: 2495 trades, wins 26%, $ a trade 1.3 / 5.1 / -1.5 (all 1.5, t 1.3), $ a month 27 / 104 / -30 (average 31.7), losses in a row 18, worst drop $1,797 | 21.0 a month, years up 7/10
+1m NO SPREAD with checks 3R GREEN: 5717 trades, wins 26%, $ a trade 2.7 / -0.3 / 0.2 (all 1.6, t 2.1), $ a month 130 / -14 / 9 (average 77.9), losses in a row 28, worst drop $3,705 | 48.0 a month, years up 7/10
+1m NO SPREAD no checks 5R CLOSE: 6578 trades, wins 16%, $ a trade -2.0 / 1.2 / -1.7 (all -1.3, t -1.4), $ a month -109 / 65 / -101 (average -72.2), losses in a row 30, worst drop $12,654 | 55.3 a month, years up 3/10
+1m NO SPREAD no checks 5R GREEN: 14589 trades, wins 17%, $ a trade 0.1 / -2.0 / 1.6 (all -0.1, t -0.1), $ a month 7 / -245 / 202 (average -6.4), losses in a row 52, worst drop $11,924 | 122.6 a month, years up 4/10
+1m NO SPREAD no checks 3R CLOSE: 7082 trades, wins 25%, $ a trade -0.9 / 0.8 / 0.2 (all -0.3, t -0.4), $ a month -50 / 49 / 11 (average -18.1), losses in a row 24, worst drop $9,916 | 59.5 a month, years up 4/10
+1m NO SPREAD no checks 3R GREEN: 16445 trades, wins 25%, $ a trade 0.0 / -0.6 / 1.4 (all 0.2, t 0.4), $ a month 3 / -84 / 205 (average 24.4), losses in a row 30, worst drop $9,837 | 138.2 a month, years up 5/10
+1m: stop middle $1.16, spread 18% of the stop; 2025-26 stop $3.20
+5m: stop middle $2.34, spread 9% of the stop; 2025-26 stop $6.66
+15m: stop middle $3.82, spread 5% of the stop; 2025-26 stop $12.12
+1h: stop middle $7.57, spread 3% of the stop; 2025-26 stop $23.47

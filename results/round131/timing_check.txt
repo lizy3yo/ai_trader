@@ -1,0 +1,8 @@
+gold: seconds from candle close to order, four start moments: [0, 3, 7, 9]
+btc: seconds from candle close to order, four start moments: [0, 3, 7, 9]
+eth: seconds from candle close to order, four start moments: [0, 3, 7, 9]
+btc, link lost from -90min to -30min around the close: order after [3.0] s | []
+btc, link lost from -60s to 40s around the close: order after [43.0] s | []
+btc, link lost from -60min to 5h around the close: order after [] s | ['[check] WARNING: 1 candle(s) closed while the bot was not connected; their signals are skipped']
+[check] H4 candle closed Wed 04 Nov 16:00 server time, checked 3s later
+[check] H4 candle closed Wed 04 Nov 20:00 server time, checked 3s later

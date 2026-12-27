@@ -1,0 +1,1 @@
+150 random starts: 2-step against round 126 different 0; 1-step against the plain account: exam different 0, funded different 0; endings seen {'open': 40, 'alive': 109, 'pass': 86, 'guard': 23, 'fail total': 5, 'fail day': 19, 'day': 17, 'total': 1}

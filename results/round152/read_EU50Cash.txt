@@ -1,0 +1,8 @@
+== EU50Cash: 3219 versions, 8% make money, average trade -123 | sweep better than the same inverse gap with no sweep in 64%, by +21 a trade | up in all 3 periods 8, of these 5+ per $100: 0
+   best 50 of 2015-22 made 15,854, then 2023-26 -27,169, still up 4%
+1h  H4    NOW   ATR    with  all SWING 1 105 44.8 131.9 115.1 13852.6  7288.2 1.6  528.0 3336.2  9988.4
+1h DAY    NOW   ATR against 3-10    5R 0 259 25.5 121.7 130.8 31522.2 18046.7 1.5 8234.1 8590.3 14697.7
+1h OWN    NOW SWEEP    with 3-10 SWING 1 110 43.6  64.7  57.8  7115.5  5424.6 1.1 3493.9 2911.9   709.8
+1h OWN    NOW SWEEP    with  all SWING 1 227 39.6  29.3  43.9  6660.5  9940.7 0.6 2031.2 3514.6  1114.7
+1h DAY    NOW   ATR     any  all SWING 2 133 27.1  52.9  38.6  7029.6 12223.2 0.5 2329.5 4572.9   127.2
+1h DAY RETEST   ATR against  all    5R 0 383 20.6  39.3  -4.9 15063.5 26255.7 0.5 4928.6 5451.0  4683.9

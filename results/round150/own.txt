@@ -1,0 +1,20 @@
+plain 20/50                                182 trades  30%   103,537 avg   569 drop   7,241 per $100  10.1 | [25779, 49710, 11931, 16116] losing years 1 | beats random skipping: total 0%, per drop 0%
+skip news days                             159 trades  31%    98,752 avg   621 drop   6,463 per $100  10.8 | [25891, 52894, 3099, 16868] losing years 1 | beats random skipping: total 79%, per drop 77%
+only news days                              24 trades  21%     3,993 avg   166 drop   8,524 per $100   0.3 | [-112, -3975, 8832, -752] losing years 8 | beats random skipping: total 16%, per drop 11%
+skip news days and the day before          141 trades  32%    90,567 avg   642 drop   5,776 per $100  11.1 | [27419, 37874, 6897, 18378] losing years 0 | beats random skipping: total 80%, per drop 86%
+skip Fed weeks                             148 trades  32%    99,250 avg   671 drop   5,553 per $100  12.7 | [18671, 48471, 12388, 19719] losing years 1 | beats random skipping: total 93%, per drop 95%
+with the 20-day average                    172 trades  30%    98,345 avg   572 drop   7,241 per $100   9.6 | [22223, 47513, 9332, 19278] losing years 1 | beats random skipping: total 59%, per drop 41%
+not after a big day                        153 trades  32%    99,241 avg   649 drop   6,483 per $100  10.9 | [21566, 51688, 11229, 14758] losing years 1 | beats random skipping: total 89%, per drop 82%
+after a quiet day                           79 trades  42%    86,426 avg  1094 drop   6,151 per $100  10.0 | [21108, 49553, 2767, 12997] losing years 1 | beats random skipping: total 100%, per drop 94%
+after a busy day                           107 trades  21%    13,931 avg   130 drop  12,164 per $100   0.8 | [4670, -2270, 9164, 2366] losing years 6 | beats random skipping: total 0%, per drop 0%
+no Monday                                  141 trades  30%    77,319 avg   548 drop   5,708 per $100   9.6 | [14127, 43748, 8310, 11133] losing years 2 | beats random skipping: total 41%, per drop 72%
+no Friday                                  149 trades  30%    81,072 avg   544 drop   7,855 per $100   7.3 | [21727, 34680, 4153, 20513] losing years 1 | beats random skipping: total 38%, per drop 31%
+Tuesday to Thursday                        107 trades  29%    55,729 avg   521 drop   5,407 per $100   7.3 | [10075, 29593, 531, 15530] losing years 1 | beats random skipping: total 38%, per drop 68%
+entry before 8:00 New York                 130 trades  28%    59,560 avg   458 drop   5,351 per $100   7.9 | [12062, 31604, 6198, 9695] losing years 3 | beats random skipping: total 14%, per drop 61%
+entry from 8:00 New York                    69 trades  33%    47,901 avg   694 drop   7,020 per $100   4.8 | [12188, 17837, 3341, 14536] losing years 3 | beats random skipping: total 71%, per drop 61%
+done for the month after 1 loss            120 trades  27%    49,351 avg   411 drop  10,397 per $100   3.4 | [6813, 20528, 14302, 7708] losing years 1 | beats random skipping: total 7%, per drop 5%
+done for the month after 2 losses          174 trades  31%   105,166 avg   604 drop   5,776 per $100  12.9 | [22760, 53569, 11931, 16906] losing years 1 | beats random skipping: total 80%, per drop 98%
+done for the month after a win             151 trades  30%    83,753 avg   555 drop   7,241 per $100   8.2 | [14018, 40099, 11262, 18374] losing years 1 | beats random skipping: total 48%, per drop 44%
+3 losses in a row: wait for next month     180 trades  31%   105,087 avg   584 drop   5,776 per $100  12.9 | [25779, 51261, 11931, 16116] losing years 1 | beats random skipping: total 84%, per drop 100%
+after 2 losses skip the next one           147 trades  29%    76,428 avg   520 drop  11,039 per $100   4.9 | [25042, 20238, 11279, 19870] losing years 1 | beats random skipping: total 21%, per drop 3%
+after 3 losses skip the next one           161 trades  29%    82,822 avg   514 drop   8,853 per $100   6.6 | [19091, 49203, 1409, 13120] losing years 1 | beats random skipping: total 14%, per drop 11%

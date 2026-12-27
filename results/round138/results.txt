@@ -1,0 +1,113 @@
+check $5K: 12 random exams, different 0, endings {'pass': 10, 'open': 2}
+check $10K: 12 random exams, different 0, endings {'pass': 11, 'fail': 1}
+check $25K: 12 random exams, different 0, endings {'pass': 12}
+check $50K: 12 random exams, different 0, endings {'pass': 12}
+check $100K: 12 random exams, different 0, endings {'pass': 10, 'fail': 2}
+=== $5K | skipped because the smallest lot is too big, % of trades: g0.4%:8 g0.6%:0 g0.75%:0 c0.15%:35 c0.2%:23 c0.25%:14 c0.3%:8 b0.1%:54 b0.2%:32 b0.3%:17 b0.4%:8
+2 Step $5K, $22: gold $30, crypto $10, index bots $20 (22 of 48 risks safe)
+  2017-22: passed 100%, failed 0%, 7.5 months, paid $968 (middle $945, 8.3 payouts, never 0%), lost 0% | 2023-24: passed 100%, failed 0%, 7.6 months, paid $1,273 (middle $1,215, 9.5 payouts, never 0%), lost 0%
+  WORSE FILLS 2017-22: passed 89%, failed 3%, 11.1 months, paid $305 (middle $267, 3.1 payouts, never 25%), lost 31% | 2023-24: passed 100%, failed 0%, 11.8 months, paid $336 (middle $314, 4.2 payouts, never 0%), lost 21%
+1 Step $5K, $48: gold $37.5, crypto $7.5, index bots $15 (9 of 48 risks safe)
+  2017-22: passed 100%, failed 0%, 5.8 months, paid $1,022 (middle $947, 8.2 payouts, never 0%), lost 0% | 2023-24: passed 100%, failed 0%, 5.7 months, paid $1,326 (middle $1,322, 10.9 payouts, never 0%), lost 0%
+  WORSE FILLS 2017-22: passed 96%, failed 4%, 9.4 months, paid $453 (middle $440, 3.6 payouts, never 10%), lost 15% | 2023-24: passed 100%, failed 0%, 8.4 months, paid $587 (middle $578, 5.3 payouts, never 0%), lost 21%
+=== $10K | skipped because the smallest lot is too big, % of trades: g0.4%:0 g0.6%:0 g0.75%:0 c0.15%:8 c0.2%:3 c0.25%:1 c0.3%:0 b0.1%:32 b0.2%:8 b0.3%:2 b0.4%:1
+2 Step $10K, $39: gold $60, crypto $20, index bots $40 (28 of 48 risks safe)
+  2017-22: passed 100%, failed 0%, 7.0 months, paid $2,439 (middle $2,444, 10.9 payouts, never 0%), lost 0% | 2023-24: passed 100%, failed 0%, 7.8 months, paid $2,527 (middle $2,512, 12.0 payouts, never 0%), lost 0%
+  WORSE FILLS 2017-22: passed 89%, failed 3%, 11.4 months, paid $726 (middle $759, 4.2 payouts, never 14%), lost 15% | 2023-24: passed 100%, failed 0%, 12.8 months, paid $698 (middle $658, 4.2 payouts, never 0%), lost 0%
+1 Step $10K, $70: gold $75, crypto $20, index bots $30 (18 of 48 risks safe)
+  2017-22: passed 99%, failed 1%, 5.6 months, paid $2,185 (middle $2,158, 10.3 payouts, never 4%), lost 3% | 2023-24: passed 100%, failed 0%, 5.7 months, paid $2,182 (middle $1,997, 11.3 payouts, never 0%), lost 0%
+  WORSE FILLS 2017-22: passed 79%, failed 21%, 7.3 months, paid $853 (middle $677, 4.2 payouts, never 25%), lost 21% | 2023-24: passed 100%, failed 0%, 8.7 months, paid $562 (middle $564, 3.8 payouts, never 4%), lost 67%
+=== $25K | skipped because the smallest lot is too big, % of trades: g0.4%:0 g0.6%:0 g0.75%:0 c0.15%:0 c0.2%:0 c0.25%:0 c0.3%:0 b0.1%:4 b0.2%:0 b0.3%:0 b0.4%:0
+2 Step $25K, $88: gold $100, crypto $62.5, index bots $100 (30 of 48 risks safe)
+  2017-22: passed 100%, failed 0%, 6.6 months, paid $6,755 (middle $6,869, 12.4 payouts, never 0%), lost 0% | 2023-24: passed 100%, failed 0%, 6.1 months, paid $7,099 (middle $7,161, 14.8 payouts, never 0%), lost 0%
+  WORSE FILLS 2017-22: passed 79%, failed 21%, 9.1 months, paid $2,240 (middle $2,095, 5.3 payouts, never 21%), lost 17% | 2023-24: passed 100%, failed 0%, 11.0 months, paid $1,708 (middle $1,998, 6.0 payouts, never 0%), lost 42%
+1 Step $25K, $120: gold $150, crypto $37.5, index bots $75 (8 of 48 risks safe)
+  2017-22: passed 99%, failed 1%, 6.0 months, paid $5,258 (middle $5,163, 11.2 payouts, never 3%), lost 1% | 2023-24: passed 100%, failed 0%, 5.7 months, paid $6,806 (middle $6,812, 14.0 payouts, never 0%), lost 0%
+  WORSE FILLS 2017-22: passed 93%, failed 4%, 9.3 months, paid $2,137 (middle $1,818, 4.6 payouts, never 14%), lost 21% | 2023-24: passed 100%, failed 0%, 8.5 months, paid $1,556 (middle $1,811, 3.6 payouts, never 0%), lost 71%
+=== $50K | skipped because the smallest lot is too big, % of trades: g0.4%:0 g0.6%:0 g0.75%:0 c0.15%:0 c0.2%:0 c0.25%:0 c0.3%:0 b0.1%:0 b0.2%:0 b0.3%:0 b0.4%:0
+2 Step $50K, $173: gold $200, crypto $100, index bots $200 (26 of 48 risks safe)
+  2017-22: passed 100%, failed 0%, 6.6 months, paid $13,312 (middle $13,709, 12.1 payouts, never 0%), lost 0% | 2023-24: passed 100%, failed 0%, 6.3 months, paid $13,885 (middle $14,361, 14.4 payouts, never 0%), lost 0%
+  WORSE FILLS 2017-22: passed 90%, failed 7%, 10.8 months, paid $3,920 (middle $3,440, 5.6 payouts, never 12%), lost 26% | 2023-24: passed 100%, failed 0%, 11.3 months, paid $2,111 (middle $1,966, 5.5 payouts, never 0%), lost 67%
+1 Step $50K, $170: gold $300, crypto $75, index bots $150 (8 of 48 risks safe)
+  2017-22: passed 99%, failed 1%, 5.7 months, paid $11,122 (middle $10,920, 11.5 payouts, never 3%), lost 1% | 2023-24: passed 100%, failed 0%, 5.6 months, paid $14,185 (middle $14,202, 15.0 payouts, never 0%), lost 0%
+  WORSE FILLS 2017-22: passed 93%, failed 4%, 9.1 months, paid $4,282 (middle $3,532, 5.2 payouts, never 17%), lost 25% | 2023-24: passed 100%, failed 0%, 8.5 months, paid $3,299 (middle $3,797, 5.2 payouts, never 0%), lost 71%
+=== $100K | skipped because the smallest lot is too big, % of trades: g0.4%:0 g0.6%:0 g0.75%:0 c0.15%:0 c0.2%:0 c0.25%:0 c0.3%:0 b0.1%:0 b0.2%:0 b0.3%:0 b0.4%:0
+2 Step $100K, $261: gold $400, crypto $200, index bots $400 (25 of 48 risks safe)
+  2017-22: passed 100%, failed 0%, 6.6 months, paid $25,203 (middle $25,459, 12.7 payouts, never 0%), lost 0% | 2023-24: passed 100%, failed 0%, 6.1 months, paid $27,528 (middle $28,410, 14.8 payouts, never 0%), lost 0%
+  WORSE FILLS 2017-22: passed 90%, failed 7%, 10.0 months, paid $7,437 (middle $5,556, 5.4 payouts, never 12%), lost 31% | 2023-24: passed 100%, failed 0%, 11.4 months, paid $3,983 (middle $3,551, 5.5 payouts, never 0%), lost 75%
+1 Step $100K, $287: gold $600, crypto $150, index bots $200 (6 of 48 risks safe)
+  2017-22: passed 100%, failed 0%, 7.2 months, paid $16,733 (middle $16,075, 8.1 payouts, never 0%), lost 0% | 2023-24: passed 100%, failed 0%, 6.5 months, paid $21,535 (middle $22,196, 9.3 payouts, never 0%), lost 0%
+  WORSE FILLS 2017-22: passed 92%, failed 1%, 12.0 months, paid $6,912 (middle $5,599, 4.4 payouts, never 8%), lost 1% | 2023-24: passed 100%, failed 0%, 9.5 months, paid $11,543 (middle $12,155, 6.2 payouts, never 0%), lost 0%
+Promo $100K, $99: gold $600, crypto $150, index bots $300, leaves 4% (10 of 144 risks safe)
+  2017-22: passed 100%, failed 0%, 9.1 months, paid $10,724 (middle $10,864, 7.3 payouts, never 0%), lost 4% | 2023-24: passed 100%, failed 0%, 8.1 months, paid $15,261 (middle $15,520, 9.8 payouts, never 0%), lost 0%
+  WORSE FILLS 2017-22: passed 83%, failed 4%, 14.5 months, paid $2,549 (middle $0, 1.8 payouts, never 57%), lost 14% | 2023-24: passed 100%, failed 0%, 13.5 months, paid $2,441 (middle $2,328, 2.2 payouts, never 17%), lost 42%
+=== growing, 24 months from the first fee, every monthly start (all years)
+2 Step $5K > 2 Step $25K > 2 Step $100K: in $22, kept after all fees average $3,116, middle $2,445, worst 10% $276, lost money 1%, first payout after 9.2 months, reached the last account 89%, after 18.0 months
+WORSE FILLS 2 Step $5K > 2 Step $25K > 2 Step $100K: in $22, kept after all fees average $210, middle $96, worst 10% $-22, lost money 21%, first payout after 15.6 months, reached the last account 13%, after 19.0 months
+1 Step $5K > 1 Step $25K > 1 Step $100K: in $48, kept after all fees average $3,409, middle $2,394, worst 10% $325, lost money 1%, first payout after 8.0 months, reached the last account 85%, after 17.3 months
+WORSE FILLS 1 Step $5K > 1 Step $25K > 1 Step $100K: in $48, kept after all fees average $261, middle $171, worst 10% $-45, lost money 18%, first payout after 12.4 months, reached the last account 24%, after 21.7 months
+2 Step $10K > 2 Step $100K: in $39, kept after all fees average $8,963, middle $8,494, worst 10% $2,029, lost money 0%, first payout after 8.8 months, reached the last account 100%, after 11.9 months
+WORSE FILLS 2 Step $10K > 2 Step $100K: in $39, kept after all fees average $421, middle $359, worst 10% $-30, lost money 12%, first payout after 13.7 months, reached the last account 62%, after 18.4 months
+1 Step $10K > 1 Step $100K: in $70, kept after all fees average $6,734, middle $6,066, worst 10% $915, lost money 3%, first payout after 7.2 months, reached the last account 97%, after 11.4 months
+WORSE FILLS 1 Step $10K > 1 Step $100K: in $70, kept after all fees average $828, middle $369, worst 10% $-70, lost money 21%, first payout after 12.0 months, reached the last account 53%, after 15.2 months
+2 Step $25K > 2 Step $100K: in $88, kept after all fees average $17,657, middle $18,127, worst 10% $9,443, lost money 0%, first payout after 8.0 months, reached the last account 100%, after 8.9 months
+WORSE FILLS 2 Step $25K > 2 Step $100K: in $88, kept after all fees average $2,436, middle $1,442, worst 10% $-88, lost money 16%, first payout after 12.7 months, reached the last account 83%, after 13.4 months
+1 Step $25K > 1 Step $100K: in $120, kept after all fees average $12,623, middle $11,784, worst 10% $4,699, lost money 2%, first payout after 7.7 months, reached the last account 98%, after 8.6 months
+WORSE FILLS 1 Step $25K > 1 Step $100K: in $120, kept after all fees average $2,528, middle $1,343, worst 10% $-39, lost money 11%, first payout after 11.9 months, reached the last account 81%, after 13.9 months
+2 Step $5K > Promo $100K: in $22, kept after all fees average $3,339, middle $2,246, worst 10% $397, lost money 0%, first payout after 9.2 months, reached the last account 100%, after 9.8 months
+WORSE FILLS 2 Step $5K > Promo $100K: in $22, kept after all fees average $216, middle $155, worst 10% $-22, lost money 21%, first payout after 15.6 months, reached the last account 76%, after 15.5 months
+2 Step $10K > Promo $100K: in $39, kept after all fees average $5,173, middle $4,200, worst 10% $1,740, lost money 0%, first payout after 8.8 months, reached the last account 100%, after 9.3 months
+WORSE FILLS 2 Step $10K > Promo $100K: in $39, kept after all fees average $592, middle $520, worst 10% $-24, lost money 12%, first payout after 13.7 months, reached the last account 88%, after 13.3 months
+1 Step $5K > Promo $100K: in $48, kept after all fees average $4,091, middle $2,818, worst 10% $532, lost money 0%, first payout after 8.0 months, reached the last account 100%, after 8.7 months
+WORSE FILLS 1 Step $5K > Promo $100K: in $48, kept after all fees average $391, middle $393, worst 10% $-39, lost money 12%, first payout after 12.4 months, reached the last account 89%, after 13.4 months
+1 Step $10K > Promo $100K: in $70, kept after all fees average $6,345, middle $5,682, worst 10% $1,453, lost money 3%, first payout after 7.2 months, reached the last account 97%, after 7.4 months
+WORSE FILLS 1 Step $10K > Promo $100K: in $70, kept after all fees average $737, middle $437, worst 10% $-70, lost money 19%, first payout after 12.0 months, reached the last account 80%, after 11.3 months
+Promo $100K: in $99, kept after all fees average $11,721, middle $12,317, worst 10% $6,109, lost money 0%, first payout after 13.5 months, reached the last account 100%
+WORSE FILLS Promo $100K: in $99, kept after all fees average $2,425, middle $1,453, worst 10% $-99, lost money 47%, first payout after 23.3 months, reached the last account 100%
+2 Step $100K: in $261, kept after all fees average $25,529, middle $25,440, worst 10% $17,393, lost money 0%, first payout after 7.9 months, reached the last account 100%
+WORSE FILLS 2 Step $100K: in $261, kept after all fees average $6,354, middle $4,361, worst 10% $390, lost money 11%, first payout after 12.6 months, reached the last account 100%
+1 Step $100K: in $287, kept after all fees average $17,591, middle $16,471, worst 10% $10,083, lost money 0%, first payout after 8.7 months, reached the last account 100%
+WORSE FILLS 1 Step $100K: in $287, kept after all fees average $7,730, middle $7,137, worst 10% $502, lost money 6%, first payout after 13.9 months, reached the last account 100%
+2 Step $5K: in $22, kept after all fees average $1,020, middle $1,032, worst 10% $496, lost money 0%, first payout after 9.2 months, reached the last account 100%
+WORSE FILLS 2 Step $5K: in $22, kept after all fees average $291, middle $254, worst 10% $-22, lost money 19%, first payout after 15.6 months, reached the last account 100%
+1 Step $5K: in $48, kept after all fees average $1,049, middle $1,121, worst 10% $631, lost money 0%, first payout after 8.0 months, reached the last account 100%
+WORSE FILLS 1 Step $5K: in $48, kept after all fees average $439, middle $492, worst 10% $46, lost money 7%, first payout after 12.4 months, reached the last account 100%
+2 Step $10K: in $39, kept after all fees average $2,421, middle $2,406, worst 10% $1,839, lost money 0%, first payout after 8.8 months, reached the last account 100%
+WORSE FILLS 2 Step $10K: in $39, kept after all fees average $679, middle $619, worst 10% $-6, lost money 11%, first payout after 13.7 months, reached the last account 100%
+1 Step $10K: in $70, kept after all fees average $2,107, middle $2,042, worst 10% $1,375, lost money 3%, first payout after 7.2 months, reached the last account 100%
+WORSE FILLS 1 Step $10K: in $70, kept after all fees average $718, middle $536, worst 10% $-70, lost money 19%, first payout after 12.0 months, reached the last account 100%
+=== growing, 36 months from the first fee, every monthly start (all years)
+2 Step $5K > 2 Step $25K > 2 Step $100K: in $22, kept after all fees average $22,516, middle $23,435, worst 10% $10,255, lost money 0%, first payout after 9.4 months, reached the last account 100%, after 18.9 months
+WORSE FILLS 2 Step $5K > 2 Step $25K > 2 Step $100K: in $22, kept after all fees average $931, middle $328, worst 10% $-22, lost money 17%, first payout after 16.0 months, reached the last account 55%, after 29.4 months
+1 Step $5K > 1 Step $25K > 1 Step $100K: in $48, kept after all fees average $16,918, middle $17,184, worst 10% $7,830, lost money 0%, first payout after 8.0 months, reached the last account 100%, after 19.3 months
+WORSE FILLS 1 Step $5K > 1 Step $25K > 1 Step $100K: in $48, kept after all fees average $1,939, middle $1,452, worst 10% $23, lost money 10%, first payout after 12.8 months, reached the last account 75%, after 26.0 months
+2 Step $10K > 2 Step $100K: in $39, kept after all fees average $29,419, middle $30,115, worst 10% $18,389, lost money 0%, first payout after 8.8 months, reached the last account 100%, after 11.9 months
+WORSE FILLS 2 Step $10K > 2 Step $100K: in $39, kept after all fees average $1,922, middle $996, worst 10% $105, lost money 5%, first payout after 14.1 months, reached the last account 83%, after 20.4 months
+1 Step $10K > 1 Step $100K: in $70, kept after all fees average $20,387, middle $20,550, worst 10% $15,192, lost money 4%, first payout after 7.4 months, reached the last account 96%, after 11.4 months
+WORSE FILLS 1 Step $10K > 1 Step $100K: in $70, kept after all fees average $2,844, middle $964, worst 10% $-70, lost money 21%, first payout after 12.2 months, reached the last account 65%, after 17.5 months
+2 Step $25K > 2 Step $100K: in $88, kept after all fees average $40,988, middle $42,254, worst 10% $29,348, lost money 0%, first payout after 8.1 months, reached the last account 100%, after 9.0 months
+WORSE FILLS 2 Step $25K > 2 Step $100K: in $88, kept after all fees average $6,334, middle $5,786, worst 10% $-88, lost money 18%, first payout after 12.8 months, reached the last account 82%, after 13.2 months
+1 Step $25K > 1 Step $100K: in $120, kept after all fees average $29,110, middle $29,713, worst 10% $22,386, lost money 2%, first payout after 7.7 months, reached the last account 98%, after 9.1 months
+WORSE FILLS 1 Step $25K > 1 Step $100K: in $120, kept after all fees average $7,445, middle $7,906, worst 10% $395, lost money 8%, first payout after 12.3 months, reached the last account 88%, after 15.2 months
+2 Step $5K > Promo $100K: in $22, kept after all fees average $15,687, middle $15,717, worst 10% $8,723, lost money 0%, first payout after 9.4 months, reached the last account 100%, after 10.0 months
+WORSE FILLS 2 Step $5K > Promo $100K: in $22, kept after all fees average $996, middle $411, worst 10% $-22, lost money 15%, first payout after 16.0 months, reached the last account 81%, after 16.7 months
+2 Step $10K > Promo $100K: in $39, kept after all fees average $19,332, middle $19,787, worst 10% $12,658, lost money 0%, first payout after 8.8 months, reached the last account 100%, after 9.5 months
+WORSE FILLS 2 Step $10K > Promo $100K: in $39, kept after all fees average $1,426, middle $1,361, worst 10% $323, lost money 2%, first payout after 14.1 months, reached the last account 98%, after 14.2 months
+1 Step $5K > Promo $100K: in $48, kept after all fees average $16,767, middle $16,895, worst 10% $9,499, lost money 0%, first payout after 8.0 months, reached the last account 100%, after 8.8 months
+WORSE FILLS 1 Step $5K > Promo $100K: in $48, kept after all fees average $2,759, middle $2,454, worst 10% $11, lost money 10%, first payout after 12.8 months, reached the last account 88%, after 13.7 months
+1 Step $10K > Promo $100K: in $70, kept after all fees average $19,761, middle $20,440, worst 10% $13,335, lost money 4%, first payout after 7.4 months, reached the last account 96%, after 7.5 months
+WORSE FILLS 1 Step $10K > Promo $100K: in $70, kept after all fees average $2,282, middle $1,288, worst 10% $-70, lost money 21%, first payout after 12.2 months, reached the last account 77%, after 11.1 months
+Promo $100K: in $99, kept after all fees average $24,230, middle $27,061, worst 10% $16,197, lost money 0%, first payout after 13.6 months, reached the last account 100%
+WORSE FILLS Promo $100K: in $99, kept after all fees average $6,483, middle $6,109, worst 10% $-99, lost money 12%, first payout after 24.4 months, reached the last account 100%
+2 Step $100K: in $261, kept after all fees average $42,753, middle $44,326, worst 10% $30,695, lost money 0%, first payout after 7.9 months, reached the last account 100%
+WORSE FILLS 2 Step $100K: in $261, kept after all fees average $9,650, middle $7,395, worst 10% $2,148, lost money 7%, first payout after 12.7 months, reached the last account 100%
+1 Step $100K: in $287, kept after all fees average $31,025, middle $32,034, worst 10% $24,254, lost money 0%, first payout after 8.9 months, reached the last account 100%
+WORSE FILLS 1 Step $100K: in $287, kept after all fees average $15,239, middle $15,717, worst 10% $9,068, lost money 1%, first payout after 14.2 months, reached the last account 100%
+2 Step $5K: in $22, kept after all fees average $1,628, middle $1,624, worst 10% $789, lost money 0%, first payout after 9.4 months, reached the last account 100%
+WORSE FILLS 2 Step $5K: in $22, kept after all fees average $480, middle $510, worst 10% $-22, lost money 14%, first payout after 16.0 months, reached the last account 100%
+1 Step $5K: in $48, kept after all fees average $1,817, middle $1,847, worst 10% $1,384, lost money 0%, first payout after 8.0 months, reached the last account 100%
+WORSE FILLS 1 Step $5K: in $48, kept after all fees average $810, middle $938, worst 10% $29, lost money 8%, first payout after 12.8 months, reached the last account 100%
+2 Step $10K: in $39, kept after all fees average $4,216, middle $4,193, worst 10% $3,489, lost money 0%, first payout after 8.8 months, reached the last account 100%
+WORSE FILLS 2 Step $10K: in $39, kept after all fees average $1,157, middle $1,378, worst 10% $422, lost money 2%, first payout after 14.1 months, reached the last account 100%
+1 Step $10K: in $70, kept after all fees average $3,205, middle $3,268, worst 10% $2,346, lost money 4%, first payout after 7.4 months, reached the last account 100%
+WORSE FILLS 1 Step $10K: in $70, kept after all fees average $1,047, middle $1,106, worst 10% $-70, lost money 21%, first payout after 12.2 months, reached the last account 100%

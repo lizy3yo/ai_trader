@@ -1,0 +1,16 @@
+BTCUSD == up in all three periods, 100+ trades, best per $100 of drop
+1h  hours all  ema 1 ANY      first 0 5R:  672 trades  23%   152,184 drop  21,580 per  6.3 |  108,489   19,126   24,568 | beats random picks: total 86% per drop 87%
+1h  hours all  ema 1 ANY      first 1 5R:  648 trades  23%   139,022 drop  20,052 per  6.2 |  110,478   14,091   14,453 | beats random picks: total 76% per drop 88%
+1h  hours all  ema 0 SRs_15m  first 1 5R:  520 trades  22%    97,225 drop  14,848 per  5.9 |   74,492   11,550   11,183 | beats random picks: total 88% per drop 97%
+1h  hours all  ema 1 ANY      first 0 3R:  837 trades  29%   104,128 drop  16,300 per  5.7 |   73,681   12,185   18,262 | beats random picks: total 86% per drop 93%
+1h  hours 3-10 ema 0 SRs_1h   first 0 2R:  182 trades  42%    34,849 drop   5,513 per  5.7 |   18,381    7,836    8,632 | beats random picks: total 95% per drop 99%
+1h  hours all  ema 1 SRs_any  first 0 5R:  466 trades  23%   114,891 drop  18,193 per  5.7 |   77,075   12,497   25,319 | beats random picks: total 92% per drop 89%
+1h  hours all  ema 1 SD_15m   first 0 5R:  207 trades  25%    81,881 drop  13,051 per  5.6 |   68,637    5,492    7,752 | beats random picks: total 96% per drop 94%
+1h  hours all  ema 1 SRs_any  first 1 5R:  437 trades  23%   105,849 drop  17,041 per  5.6 |   79,037    8,098   18,714 | beats random picks: total 86% per drop 90%
+1h  hours all  ema 0 SRs_15m  first 0 5R:  546 trades  23%   106,549 drop  17,839 per  5.4 |   77,023   10,743   18,782 | beats random picks: total 89% per drop 93%
+1h  hours 3-10 ema 0 SRs_1h   first 1 2R:  139 trades  44%    31,740 drop   5,384 per  5.3 |   14,773    8,839    8,129 | beats random picks: total 97% per drop 98%
+1h  hours 3-10 ema 1 SRs_1h   first 0 5R:  102 trades  26%    44,847 drop   7,808 per  5.2 |   22,993   13,343    8,511 | beats random picks: total 94% per drop 96%
+1h  hours all  ema 1 SDb_any  first 0 2R:  193 trades  38%    37,218 drop   6,513 per  5.1 |   32,157    4,760      301 | beats random picks: total 96% per drop 99%
+1h  hours all  ema 1 SD_15m   first 0 3R:  213 trades  33%    69,919 drop  12,444 per  5.0 |   63,545    3,399    2,976 | beats random picks: total 98% per drop 97%
+1h  hours all  ema 1 TWO      first 0 5R:  611 trades  22%   136,399 drop  24,316 per  5.0 |  115,916   16,297    4,187 | beats random picks: total 89% per drop 73%
+1h  hours 3-10 ema 0 SRs_15m  first 0 5R:  274 trades  24%    73,057 drop  13,039 per  5.0 |   44,597   16,827   11,633 | beats random picks: total 88% per drop 91%

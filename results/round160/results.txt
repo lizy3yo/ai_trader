@@ -1,0 +1,48 @@
+
+## 2 Step GOAT $10K $39 PICK ('six', 0.03, 'nine', 0.0125)
+  17-22  3m 22 6m 76 12m 97 fail 3 mid 4.4 | lost after 0 | kept 6m 143 12m avg 952 mid 872 24m avg 2650 mid 2580 | $287 paid by month 7 in 97% | nothing at 12m 3%
+  23-    3m 22 6m 78 12m 100 fail 0 mid 4.7 | lost after 0 | kept 6m 140 12m avg 959 mid 876 24m avg 2697 mid 2673 | $287 paid by month 7 in 100% | nothing at 12m 1%
+  worse05 3m 18 6m 64 12m 97 fail 0 mid 5.3 | lost after 0 | kept 6m 60 12m avg 733 mid 686 24m avg 2236 mid 2250 | $287 paid by month 8 in 100% | nothing at 12m 5%
+  worse15 3m 16 6m 39 12m 74 fail 5 mid 7.0 | lost after 0 | kept 6m 3 12m avg 253 mid 138 24m avg 1008 mid 1034 | $287 paid by month 13 in 87% | nothing at 12m 37%
+
+## 2 Step GOAT $5K $22 PICK ('six', 0.03, 'nine', 0.0125)
+  17-22  3m 29 6m 78 12m 96 fail 4 mid 4.0 | lost after 0 | kept 6m -5 12m avg 104 mid 101 24m avg 366 mid 379 | $287 paid by month 19 in 76% | nothing at 12m 27%
+  23-    3m 28 6m 88 12m 100 fail 0 mid 4.3 | lost after 0 | kept 6m -3 12m avg 121 mid 101 24m avg 405 mid 378 | $287 paid by month 17 in 95% | nothing at 12m 7%
+  worse05 3m 21 6m 75 12m 97 fail 0 mid 4.9 | lost after 0 | kept 6m -8 12m avg 85 mid 81 24m avg 330 mid 339 | $287 paid by month 20 in 79% | nothing at 12m 16%
+  worse15 3m 17 6m 46 12m 86 fail 11 mid 5.8 | lost after 0 | kept 6m -18 12m avg 32 mid 58 24m avg 181 mid 180 | $287 paid by month 22 in 21% | nothing at 12m 46%
+
+## GOAT 1% open loss $10K $25 PICK ('nine', 0.02, 'nine', 0.0125)
+  17-22  3m 8 6m 45 12m 64 fail 36 mid 4.6 | lost after 27 | kept 6m 72 12m avg 608 mid 477 24m avg 1463 mid 1935 | $287 paid by month 8 in 62% | nothing at 12m 36%
+  23-    3m 0 6m 22 12m 75 fail 25 mid 6.8 | lost after 0 | kept 6m -17 12m avg 471 mid 488 24m avg 2300 mid 2338 | $287 paid by month 10 in 75% | nothing at 12m 28%
+  worse05 3m 0 6m 7 12m 72 fail 28 mid 7.9 | lost after 0 | kept 6m -23 12m avg 303 mid 332 24m avg 1909 mid 1936 | $287 paid by month 11 in 72% | nothing at 12m 33%
+  worse15 3m 0 6m 0 12m 36 fail 34 mid 11.7 | lost after 66 | kept 6m -25 12m avg -7 mid -25 24m avg 440 mid 450 | $287 paid by month 17 in 46% | nothing at 12m 88%
+
+## Premium $10K $37 PICK ('six', 0.03, 'nine', 0.0125)
+  17-22  3m 17 6m 69 12m 97 fail 3 mid 5.0 | lost after 0 | kept 6m 81 12m avg 877 mid 818 24m avg 2655 mid 2630 | $287 paid by month 8 in 97% | nothing at 12m 4%
+  23-    3m 17 6m 66 12m 86 fail 14 mid 4.5 | lost after 0 | kept 6m 90 12m avg 744 mid 730 24m avg 2091 mid 2466 | $287 paid by month 8 in 86% | nothing at 12m 16%
+  worse05 3m 14 6m 54 12m 82 fail 17 mid 5.1 | lost after 0 | kept 6m 34 12m avg 526 mid 477 24m avg 1699 mid 2022 | $287 paid by month 9 in 79% | nothing at 12m 25%
+  worse15 3m 5 6m 24 12m 42 fail 43 mid 6.2 | lost after 0 | kept 6m -14 12m avg 120 mid -37 24m avg 265 mid -37 | $287 paid by month 10 in 46% | nothing at 12m 70%
+
+## Premium $10K $25 PICK ('six', 0.03, 'nine', 0.0125)
+  17-22  3m 13 6m 66 12m 96 fail 3 mid 5.1 | lost after 0 | kept 6m 81 12m avg 839 mid 779 24m avg 2610 mid 2561 | $287 paid by month 8 in 97% | nothing at 12m 5%
+  23-    3m 17 6m 61 12m 83 fail 16 mid 4.7 | lost after 0 | kept 6m 80 12m avg 694 mid 683 24m avg 2018 mid 2371 | $287 paid by month 8 in 83% | nothing at 12m 21%
+  worse05 3m 14 6m 54 12m 82 fail 17 mid 5.2 | lost after 0 | kept 6m 35 12m avg 514 mid 486 24m avg 1684 mid 1981 | $287 paid by month 9 in 79% | nothing at 12m 25%
+  worse15 3m 5 6m 21 12m 42 fail 43 mid 6.2 | lost after 0 | kept 6m -5 12m avg 129 mid -25 24m avg 255 mid -25 | $287 paid by month 10 in 45% | nothing at 12m 70%
+
+## Premium $5K 5% day $33 PICK ('nine', 0.03, 'nine', 0.0125)
+  17-22  3m 34 6m 81 12m 97 fail 3 mid 3.5 | lost after 0 | kept 6m -30 12m avg 84 mid 118 24m avg 363 mid 392 | $287 paid by month 18 in 70% | nothing at 12m 44%
+  23-    3m 36 6m 96 12m 100 fail 0 mid 3.6 | lost after 0 | kept 6m -31 12m avg 92 mid 117 24m avg 381 mid 349 | $287 paid by month 17 in 86% | nothing at 12m 26%
+  worse05 3m 24 6m 80 12m 100 fail 0 mid 4.4 | lost after 0 | kept 6m -33 12m avg 72 mid 104 24m avg 321 mid 316 | $287 paid by month 19 in 78% | nothing at 12m 37%
+  worse15 3m 14 6m 45 12m 84 fail 14 mid 5.8 | lost after 0 | kept 6m -33 12m avg 6 mid -33 24m avg 181 mid 180 | $287 paid by month 23 in 14% | nothing at 12m 66%
+
+## 1 Step $5K 2% day $34 PICK ('six', 0.02, 'seven', 0.0125)
+  17-22  3m 49 6m 71 12m 77 fail 23 mid 2.5 | lost after 0 | kept 6m 0 12m avg 123 mid 99 24m avg 343 mid 330 | $287 paid by month 13 in 54% | nothing at 12m 29%
+  23-    3m 43 6m 68 12m 68 fail 32 mid 2.5 | lost after 0 | kept 6m -1 12m avg 83 mid 46 24m avg 231 mid 267 | $287 paid by month 17 in 55% | nothing at 12m 41%
+  worse05 3m 37 6m 63 12m 64 fail 36 mid 2.7 | lost after 0 | kept 6m -4 12m avg 71 mid 47 24m avg 188 mid 183 | $287 paid by month 18 in 46% | nothing at 12m 49%
+  worse15 3m 14 6m 28 12m 28 fail 72 mid 3.0 | lost after 0 | kept 6m -21 12m avg 6 mid -34 24m avg 37 mid -34 | $287 paid by month 19 in 24% | nothing at 12m 74%
+
+## FundedNext $5K $33 (exam only) PICK ('six', 0.025, '-', 0.0)
+  17-22  3m 33 6m 80 12m 96 fail 4 mid 3.8 | lost after 0 | kept 6m -33 12m avg -33 mid -33 24m avg -33 mid -33 | $287 paid by month nan in 0% | nothing at 12m 100%
+  23-    3m 32 6m 93 12m 100 fail 0 mid 3.8 | lost after 0 | kept 6m -33 12m avg -33 mid -33 24m avg -33 mid -33 | $287 paid by month nan in 0% | nothing at 12m 100%
+  worse05 3m 25 6m 79 12m 95 fail 5 mid 4.5 | lost after 0 | kept 6m -33 12m avg -33 mid -33 24m avg -33 mid -33 | $287 paid by month nan in 0% | nothing at 12m 100%
+  worse15 3m 21 6m 51 12m 83 fail 17 mid 5.3 | lost after 0 | kept 6m -33 12m avg -33 mid -33 24m avg -33 mid -33 | $287 paid by month nan in 0% | nothing at 12m 100%

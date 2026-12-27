@@ -1,0 +1,8 @@
+== US2000Cash: 3230 versions, 7% make money, average trade -114 | sweep better than the same inverse gap with no sweep in 70%, by +28 a trade | up in all 3 periods 16, of these 5+ per $100: 0
+   best 50 of 2015-22 made 29,739, then 2023-26 -27,526, still up 6%
+ 1h ANY NOW SWEEP against 3-10 BIG 0 487 29.2  65.6  57.1 31971.1 13939.6 2.1   460.7 7810.0 23700.4
+15m  H4 NOW   ATR against 3-10  5R 0 172 24.4 115.2 100.4 19812.0  9403.3 1.9  4298.6 8313.8  7199.6
+15m DAY NOW   ATR against 3-10 BIG 0 150 28.0 140.8 140.8 21126.7 10204.7 1.9  3896.9 6295.4 10934.5
+15m DAY NOW SWEEP against 3-10 BIG 2 127 25.2 144.3 144.3 18329.0 10117.5 1.7 10665.4 3782.8  3880.9
+15m DAY NOW   ATR against 3-10 BIG 1 139 23.7 134.7 134.7 18726.9 11343.6 1.5  2415.6 7222.6  9088.8
+15m DAY NOW   ATR against 3-10 BIG 2 129 23.3 163.5 163.5 21093.7 13372.0 1.5  2635.4 7980.4 10477.9

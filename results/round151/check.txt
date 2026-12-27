@@ -1,0 +1,3 @@
+entries checked 690 same answer: {'FVG_1h': 690, 'DAY': 690, 'F50_1h': 690}
+{'FVG_1h': (0, 0, []), 'DAY': (0, 0, []), 'F50_1h': (0, 0, [])}
+zone entries in the sample {'FVG_1h': 98, 'DAY': 32, 'F50_1h': 18}

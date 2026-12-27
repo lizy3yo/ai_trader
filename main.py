@@ -36,6 +36,17 @@ def _server_naive(epoch_seconds: float) -> datetime:
     return datetime.fromtimestamp(epoch_seconds, tz=timezone.utc).replace(tzinfo=None)
 
 
+def keep_awake() -> None:
+    """Ask Windows not to sleep by itself while this process runs (the screen may still turn off).
+    Ends when the bot stops. It can't prevent a closed lid, a manual sleep, a restart or a power cut."""
+    try:
+        import ctypes
+        ok = ctypes.windll.kernel32.SetThreadExecutionState(0x80000000 | 0x00000001)   # CONTINUOUS | SYSTEM_REQUIRED
+    except (AttributeError, OSError):
+        ok = 0
+    print("[live] keeping the PC awake while this bot runs" if ok else "[live] could not keep the PC awake - switch sleep off in Windows")
+
+
 def _bar_floor(dt: datetime, tf_min: int) -> datetime:
     """Floor a timestamp to its bar's open on the tf_min grid."""
     minutes_into_day = dt.hour * 60 + dt.minute
@@ -203,13 +214,19 @@ def cmd_live(cfg: Config) -> None:
               f"max {cfg.risk.max_risk_pct}%) | daily stop ${cfg.risk.daily_loss_limit:.0f} | "
               f"allocated ${cfg.capital.allocated:.0f}")
         print("[live] Ctrl+C to stop.\n")
+        if cfg.session.keep_awake:
+            keep_awake()
 
         while True:
             try:
+                if cfg.mt5.demo_only:
+                    mc.require_demo()
                 _live_tick(cfg, econ, tracker, risk, tf_min, need, state, strat)
             except mc.MT5Error as e:
-                print(f"[live] MT5 hiccup: {e} — retrying in 30s")
-                time.sleep(30)
+                print(f"[live] MT5 hiccup: {e} — retrying in {5 if cfg.mt5.reconnect else 30}s")
+                time.sleep(5 if cfg.mt5.reconnect else 30)
+                if cfg.mt5.reconnect:
+                    mc.reconnect(cfg.mt5)
                 continue
             except Exception:
                 # never let a single bad tick kill the supervisor while a
@@ -336,6 +353,14 @@ def _live_tick(cfg, econ, tracker, risk, tf_min, need, state, strat) -> None:
         return
     if newest <= state["last_bar"]:
         return
+    if cfg.session.log_checks and state.get("logged") != newest:
+        state["logged"] = newest
+        closed = newest + timedelta(minutes=TF_MINUTES[cfg.strategy.timeframe])
+        late = (now - closed).total_seconds()
+        print(f"[check] {cfg.strategy.timeframe} candle closed {closed:%a %d %b %H:%M} server time, checked {max(late, 0):.0f}s later")
+        missed = (newest - state["last_bar"]) / timedelta(minutes=TF_MINUTES[cfg.strategy.timeframe]) - 1
+        if missed >= 1 and cfg.session.weekends:
+            print(f"[check] WARNING: {missed:.0f} candle(s) closed while the bot was not connected; their signals are skipped")
 
     # 5) cooldown after a closed trade / position limit (these consume the bar)
     open_now = mc.bot_positions(cfg.symbol, cfg.magic)

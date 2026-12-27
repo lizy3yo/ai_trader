@@ -1,0 +1,18 @@
+GOLD tested, nights skipped   186 trades | $ a month 16 / 11 / 62, average 24 | win 43% | worst drop $385
+GOLD tested, day and night    217 trades | $ a month 14 / 10 / 59, average 22 | win 41% | worst drop $343
+GOLD the bot                  202 trades | $ a month 18 / 15 / 41, average 21 | win 41% | worst drop $417
+    bot trades within 4 hours of a night-skipping test trade: 79%, and the other way 86%
+    bot trades within 4 hours of a day-and-night test trade: 97%, and the other way 90%
+BTCUSD tested, nights skipped  199 trades | $ a month 55 / 75 / 15, average 52 | win 39% | worst drop $286
+BTCUSD tested, day and night  208 trades | $ a month 57 / 76 / 8, average 52 | win 38% | worst drop $332
+BTCUSD the bot                213 trades | $ a month 57 / 76 / 8, average 52 | win 38% | worst drop $337
+    bot trades within 4 hours of a night-skipping test trade: 78%, and the other way 83%
+    bot trades within 4 hours of a day-and-night test trade: 98%, and the other way 100%
+ETHUSD tested, nights skipped  203 trades | $ a month 78 / 37 / 26, average 60 | win 40% | worst drop $508
+ETHUSD tested, day and night  205 trades | $ a month 76 / 43 / 26, average 60 | win 42% | worst drop $509
+ETHUSD the bot                210 trades | $ a month 77 / 45 / 29, average 62 | win 42% | worst drop $441
+    bot trades within 4 hours of a night-skipping test trade: 80%, and the other way 83%
+    bot trades within 4 hours of a day-and-night test trade: 95%, and the other way 98%
+ALL tested, nights skipped    588 trades | $ a month 149 / 124 / 103, average 135 | win 41% | worst drop $670
+ALL tested, day and night     630 trades | $ a month 147 / 130 / 93, average 133 | win 40% | worst drop $691
+ALL the bot                   625 trades | $ a month 152 / 135 / 78, average 135 | win 40% | worst drop $646

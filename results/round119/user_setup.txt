@@ -1,0 +1,36 @@
+=== GOLD | 4h 20/50 + structure | 15m 20/50 cross | ride
+  $ a trade +16.49 / +4.38 / +17.04 | random entries in the same trend +0.47 / -2.03 / +16.27 | beats 100% / 60% / 50%
+  $ a month at $33 a trade +46 / +59 / +60 | months up 32% | worst month -263
+  worst drop $-2,104 | win 12% | longest losing run 25 trades | average win $374, loss $-34 | total $6,110, without the best 5 trades $276
+  years: 2017:+2798 2018:+669 2019:+539 2020:-390 2021:-1262 2022:+2016 2023:+57 2024:+284 2025:+1065 2026:+332 | buys $+33.17 (n224) sells $-6.57 (n201)
+  $ a week at our bots' own worst drop: bots +12.1 / +11.7 / +40.3 | with this added +14.9 / +11.3 / +25.6
+=== GOLD | 4h 20/50 + structure | 30m 20/50 cross | ride
+  $ a trade +9.37 / +24.02 / +14.89 | random entries in the same trend -3.50 / -9.28 / +18.22 | beats 100% / 100% / 45%
+  $ a month at $33 a trade +17 / +37 / +28 | months up 24% | worst month -138
+  worst drop $-1,142 | win 16% | longest losing run 21 trades | average win $260, loss $-33 | total $2,734, without the best 5 trades $-1,724
+  years: 2017:+963 2018:-205 2019:+494 2020:+242 2021:-695 2022:+393 2023:+209 2024:+680 2025:+768 2026:-113 | buys $+26.55 (n117) sells $-4.09 (n91)
+  $ a week at our bots' own worst drop: bots +12.1 / +11.7 / +40.3 | with this added +11.5 / +16.5 / +32.0
+=== GOLD | 4h 8/13/21 + structure | 30m 8/13/21 cross | ride
+  $ a trade +5.56 / +6.48 / +5.35 | random entries in the same trend +1.17 / +0.69 / +9.65 | beats 75% / 80% / 30%
+  $ a month at $33 a trade +26 / +37 / +27 | months up 39% | worst month -397
+  worst drop $-1,532 | win 19% | longest losing run 23 trades | average win $170, loss $-32 | total $3,396, without the best 5 trades $-995
+  years: 2017:+1112 2018:-856 2019:+872 2020:+1118 2021:-930 2022:+732 2023:+248 2024:+485 2025:-398 2026:+1013 | buys $+10.20 (n313) sells $+0.71 (n283)
+  $ a week at our bots' own worst drop: bots +12.1 / +11.7 / +40.3 | with this added +12.5 / +13.3 / +21.7
+=== CRYPTO | 4h 20/50 + structure | 15m 20/50 cross | ride
+  $ a trade +41.76 / +22.46 / +11.76 | random entries in the same trend +18.85 / +7.02 / +3.16 | beats 100% / 90% / 80%
+  $ a month at $33 a trade +262 / +248 / +118 | months up 37% | worst month -602
+  worst drop $-3,865 | win 11% | longest losing run 46 trades | average win $566, loss $-35 | total $27,493, without the best 5 trades $10,281
+  years: 2017:+1040 2018:+3883 2019:+1882 2020:+8227 2021:+785 2022:+2974 2023:+3192 2024:+2804 2025:-228 2026:+2933 | buys $+57.83 (n460) sells $+1.83 (n487)
+  $ a week at our bots' own worst drop: bots +14.0 / +17.8 / +4.4 | with this added +15.2 / +7.8 / +6.1
+=== CRYPTO | 4h 20/50 + structure | 30m 20/50 cross | ride
+  $ a trade +6.83 / -9.64 / +23.68 | random entries in the same trend +12.90 / +8.51 / +2.76 | beats 30% / 10% / 95%
+  $ a month at $33 a trade +22 / -47 / +100 | months up 30% | worst month -407
+  worst drop $-3,325 | win 14% | longest losing run 40 trades | average win $257, loss $-35 | total $2,786, without the best 5 trades $-3,030
+  years: 2017:-134 2018:+1281 2019:+795 2020:-679 2021:+1403 2022:-1089 2023:-909 2024:-180 2025:+785 2026:+1512 | buys $+14.83 (n216) sells $-1.85 (n225)
+  $ a week at our bots' own worst drop: bots +14.0 / +17.8 / +4.4 | with this added +2.8 / +1.9 / +11.0
+=== CRYPTO | 4h 8/13/21 + structure | 30m 8/13/21 cross | ride
+  $ a trade +27.67 / +8.02 / +7.20 | random entries in the same trend +14.11 / +5.72 / +4.44 | beats 100% / 70% / 65%
+  $ a month at $33 a trade +246 / +119 / +98 | months up 46% | worst month -723
+  worst drop $-2,288 | win 18% | longest losing run 33 trades | average win $241, loss $-33 | total $22,783, without the best 5 trades $12,234
+  years: 2017:+1055 2018:+5599 2019:+3918 2020:+5919 2021:+1079 2022:+81 2023:+3290 2024:-411 2025:+438 2026:+1817 | buys $+33.19 (n632) sells $+2.67 (n678)
+  $ a week at our bots' own worst drop: bots +14.0 / +17.8 / +4.4 | with this added +10.3 / +7.6 / +6.6

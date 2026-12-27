@@ -1,0 +1,79 @@
+GER40Cash 15m, $33 a trade
+base: FRESH BODY 1   5R      3-10       135 trades ( 1.1 a month)  25% | $ a month   -2 /   53 /   38 avg  17.1 | drop    690 | $ per $100 drop  2.5 | t  2.1 | other charts    2 /    5 /   -7 avg   0.9
+make money in every period: 46 of 96, on the other charts too: 17
+--- more money a month than the base, all periods up, money per drop at least the base's
+AGAIN WICK 1   5R      3-10       396 trades ( 3.3 a month)  22% | $ a month   15 /   74 /   42 avg  31.7 | drop    696 | $ per $100 drop  4.6 | t  2.3 | other charts    2 /   33 /   16 avg  10.7
+FRESH WICK 3   5R      3-12       396 trades ( 3.3 a month)  22% | $ a month   16 /   62 /   44 avg  30.5 | drop    710 | $ per $100 drop  4.3 | t  2.2 | other charts   -2 /   31 /  -12 avg   2.4
+FRESH WICK 3   5R      3-10       335 trades ( 2.8 a month)  22% | $ a month   15 /   61 /   38 avg  28.8 | drop    855 | $ per $100 drop  3.4 | t  2.3 | other charts    7 /   25 /  -10 avg   6.9
+AGAIN WICK 1   5R      3-12       466 trades ( 3.9 a month)  21% | $ a month    3 /   94 /   31 avg  27.1 | drop    840 | $ per $100 drop  3.2 | t  1.8 | other charts    7 /   27 /    6 avg  10.9
+FRESH WICK 1   5R      3-10       220 trades ( 1.8 a month)  25% | $ a month    9 /   66 /   39 avg  26.2 | drop    903 | $ per $100 drop  2.9 | t  2.5 | other charts    2 /   20 /   -3 avg   4.7
+AGAIN WICK 1   3R      3-10       430 trades ( 3.6 a month)  31% | $ a month   12 /   55 /   35 avg  25.0 | drop    476 | $ per $100 drop  5.3 | t  2.3 | other charts   -1 /   24 /   40 avg  11.9
+AGAIN WICK 1   HALF2   3-10       405 trades ( 3.4 a month)  38% | $ a month   12 /   47 /   38 avg  24.2 | drop    662 | $ per $100 drop  3.7 | t  2.5 | other charts   -4 /   17 /   30 avg   6.7
+AGAIN WICK 3   RIDE50  3-12       825 trades ( 6.9 a month)  32% | $ a month   20 /   33 /   29 avg  24.1 | drop    737 | $ per $100 drop  3.3 | t  1.8 | other charts   12 /   40 /   30 avg  21.1
+AGAIN WICK 1   HALF2   3-12       485 trades ( 4.1 a month)  38% | $ a month   10 /   63 /   27 avg  24.0 | drop    614 | $ per $100 drop  3.9 | t  2.3 | other charts   -0 /   10 /   26 avg   6.8
+AGAIN WICK 1   3R      3-12       515 trades ( 4.3 a month)  30% | $ a month    9 /   69 /   22 avg  23.4 | drop    632 | $ per $100 drop  3.7 | t  2.0 | other charts   -4 /   18 /   34 avg   7.7
+FRESH WICK 1   5R      3-12       261 trades ( 2.2 a month)  23% | $ a month    7 /   60 /   31 avg  22.2 | drop    871 | $ per $100 drop  2.6 | t  2.0 | other charts    2 /   20 /   -5 avg   4.4
+AGAIN BODY 3   HALF2   3-10       406 trades ( 3.4 a month)  39% | $ a month    4 /   45 /   51 avg  21.5 | drop    755 | $ per $100 drop  2.9 | t  2.3 | other charts    0 /   24 /   26 avg  10.0
+AGAIN BODY 1   5R      3-10       247 trades ( 2.1 a month)  23% | $ a month    5 /   39 /   51 avg  20.5 | drop    624 | $ per $100 drop  3.3 | t  1.9 | other charts    2 /   23 /   17 avg   9.0
+AGAIN WICK 3   HALF2   3-12       719 trades ( 6.0 a month)  36% | $ a month    3 /   52 /   40 avg  20.2 | drop    754 | $ per $100 drop  2.7 | t  1.6 | other charts   -3 /   19 /   32 avg   8.2
+AGAIN WICK 3   RIDE50  3-10       688 trades ( 5.8 a month)  32% | $ a month   14 /   38 /   19 avg  20.0 | drop    733 | $ per $100 drop  2.7 | t  1.7 | other charts   13 /   39 /   29 avg  21.1
+FRESH WICK 3   HALF2   3-12       409 trades ( 3.4 a month)  37% | $ a month   11 /   42 /   25 avg  19.9 | drop    637 | $ per $100 drop  3.1 | t  2.0 | other charts   -4 /   16 /   -2 avg   0.6
+FRESH BODY 3   5R      3-10       220 trades ( 1.8 a month)  23% | $ a month    4 /   49 /   38 avg  19.7 | drop    708 | $ per $100 drop  2.8 | t  1.9 | other charts    2 /   17 /  -12 avg   2.2
+AGAIN BODY 1   HALF2   3-10       251 trades ( 2.1 a month)  41% | $ a month   10 /   25 /   42 avg  19.4 | drop    486 | $ per $100 drop  4.0 | t  2.5 | other charts   -1 /   16 /   16 avg   5.9
+AGAIN BODY 1   HALF2   3-12       311 trades ( 2.6 a month)  40% | $ a month   12 /   32 /   25 avg  18.7 | drop    713 | $ per $100 drop  2.6 | t  2.2 | other charts   -2 /   16 /    9 avg   3.7
+FRESH WICK 3   HALF2   3-10       344 trades ( 2.9 a month)  36% | $ a month    9 /   46 /   20 avg  18.4 | drop    645 | $ per $100 drop  2.9 | t  2.0 | other charts    2 /   15 /   -2 avg   3.6
+--- all versions that make money in every period, by money per drop
+AGAIN WICK 1   3R      3-10       430 trades ( 3.6 a month)  31% | $ a month   12 /   55 /   35 avg  25.0 | drop    476 | $ per $100 drop  5.3 | t  2.3 | other charts   -1 /   24 /   40 avg  11.9
+AGAIN WICK 1   5R      3-10       396 trades ( 3.3 a month)  22% | $ a month   15 /   74 /   42 avg  31.7 | drop    696 | $ per $100 drop  4.6 | t  2.3 | other charts    2 /   33 /   16 avg  10.7
+FRESH WICK 3   5R      3-12       396 trades ( 3.3 a month)  22% | $ a month   16 /   62 /   44 avg  30.5 | drop    710 | $ per $100 drop  4.3 | t  2.2 | other charts   -2 /   31 /  -12 avg   2.4
+AGAIN BODY 1   HALF2   3-10       251 trades ( 2.1 a month)  41% | $ a month   10 /   25 /   42 avg  19.4 | drop    486 | $ per $100 drop  4.0 | t  2.5 | other charts   -1 /   16 /   16 avg   5.9
+AGAIN WICK 1   HALF2   3-12       485 trades ( 4.1 a month)  38% | $ a month   10 /   63 /   27 avg  24.0 | drop    614 | $ per $100 drop  3.9 | t  2.3 | other charts   -0 /   10 /   26 avg   6.8
+AGAIN WICK 1   3R      3-12       515 trades ( 4.3 a month)  30% | $ a month    9 /   69 /   22 avg  23.4 | drop    632 | $ per $100 drop  3.7 | t  2.0 | other charts   -4 /   18 /   34 avg   7.7
+AGAIN WICK 1   RIDE50  3-10       437 trades ( 3.7 a month)  34% | $ a month   13 /   26 /   12 avg  15.8 | drop    429 | $ per $100 drop  3.7 | t  1.8 | other charts    3 /   31 /   13 avg  10.3
+AGAIN WICK 1   HALF2   3-10       405 trades ( 3.4 a month)  38% | $ a month   12 /   47 /   38 avg  24.2 | drop    662 | $ per $100 drop  3.7 | t  2.5 | other charts   -4 /   17 /   30 avg   6.7
+AGAIN BODY 1   3R      3-10       261 trades ( 2.2 a month)  31% | $ a month    6 /   29 /   33 avg  15.9 | drop    458 | $ per $100 drop  3.5 | t  1.9 | other charts    2 /   22 /   28 avg  11.2
+FRESH WICK 3   5R      3-10       335 trades ( 2.8 a month)  22% | $ a month   15 /   61 /   38 avg  28.8 | drop    855 | $ per $100 drop  3.4 | t  2.3 | other charts    7 /   25 /  -10 avg   6.9
+AGAIN BODY 1   5R      3-10       247 trades ( 2.1 a month)  23% | $ a month    5 /   39 /   51 avg  20.5 | drop    624 | $ per $100 drop  3.3 | t  1.9 | other charts    2 /   23 /   17 avg   9.0
+AGAIN WICK 3   RIDE50  3-12       825 trades ( 6.9 a month)  32% | $ a month   20 /   33 /   29 avg  24.1 | drop    737 | $ per $100 drop  3.3 | t  1.8 | other charts   12 /   40 /   30 avg  21.1
+AGAIN WICK 1   5R      3-12       466 trades ( 3.9 a month)  21% | $ a month    3 /   94 /   31 avg  27.1 | drop    840 | $ per $100 drop  3.2 | t  1.8 | other charts    7 /   27 /    6 avg  10.9
+FRESH WICK 3   HALF2   3-12       409 trades ( 3.4 a month)  37% | $ a month   11 /   42 /   25 avg  19.9 | drop    637 | $ per $100 drop  3.1 | t  2.0 | other charts   -4 /   16 /   -2 avg   0.6
+FRESH WICK 1   5R      3-10       220 trades ( 1.8 a month)  25% | $ a month    9 /   66 /   39 avg  26.2 | drop    903 | $ per $100 drop  2.9 | t  2.5 | other charts    2 /   20 /   -3 avg   4.7
+AGAIN BODY 3   HALF2   3-10       406 trades ( 3.4 a month)  39% | $ a month    4 /   45 /   51 avg  21.5 | drop    755 | $ per $100 drop  2.9 | t  2.3 | other charts    0 /   24 /   26 avg  10.0
+FRESH WICK 3   HALF2   3-10       344 trades ( 2.9 a month)  36% | $ a month    9 /   46 /   20 avg  18.4 | drop    645 | $ per $100 drop  2.9 | t  2.0 | other charts    2 /   15 /   -2 avg   3.6
+FRESH BODY 3   5R      3-10       220 trades ( 1.8 a month)  23% | $ a month    4 /   49 /   38 avg  19.7 | drop    708 | $ per $100 drop  2.8 | t  1.9 | other charts    2 /   17 /  -12 avg   2.2
+AGAIN WICK 3   RIDE50  3-10       688 trades ( 5.8 a month)  32% | $ a month   14 /   38 /   19 avg  20.0 | drop    733 | $ per $100 drop  2.7 | t  1.7 | other charts   13 /   39 /   29 avg  21.1
+AGAIN WICK 3   HALF2   3-12       719 trades ( 6.0 a month)  36% | $ a month    3 /   52 /   40 avg  20.2 | drop    754 | $ per $100 drop  2.7 | t  1.6 | other charts   -3 /   19 /   32 avg   8.2
+AGAIN BODY 1   HALF2   3-12       311 trades ( 2.6 a month)  40% | $ a month   12 /   32 /   25 avg  18.7 | drop    713 | $ per $100 drop  2.6 | t  2.2 | other charts   -2 /   16 /    9 avg   3.7
+FRESH WICK 1   HALF2   3-10       224 trades ( 1.9 a month)  38% | $ a month    5 /   46 /   22 avg  16.3 | drop    629 | $ per $100 drop  2.6 | t  2.1 | other charts   -1 /   11 /    3 avg   2.1
+FRESH WICK 1   5R      3-12       261 trades ( 2.2 a month)  23% | $ a month    7 /   60 /   31 avg  22.2 | drop    871 | $ per $100 drop  2.6 | t  2.0 | other charts    2 /   20 /   -5 avg   4.4
+FRESH WICK 1   HALF2   3-12       268 trades ( 2.3 a month)  38% | $ a month    5 /   43 /   16 avg  14.7 | drop    592 | $ per $100 drop  2.5 | t  1.8 | other charts   -0 /    7 /    3 avg   1.8
+FRESH BODY 1   HALF2   3-10       137 trades ( 1.2 a month)  39% | $ a month    0 /   34 /   24 avg  11.6 | drop    468 | $ per $100 drop  2.5 | t  2.0 | other charts    0 /    2 /   -3 avg  -0.1
+--- most money a month
+AGAIN WICK 1   5R      3-10       396 trades ( 3.3 a month)  22% | $ a month   15 /   74 /   42 avg  31.7 | drop    696 | $ per $100 drop  4.6 | t  2.3 | other charts    2 /   33 /   16 avg  10.7
+FRESH WICK 3   5R      3-12       396 trades ( 3.3 a month)  22% | $ a month   16 /   62 /   44 avg  30.5 | drop    710 | $ per $100 drop  4.3 | t  2.2 | other charts   -2 /   31 /  -12 avg   2.4
+FRESH WICK 3   5R      3-10       335 trades ( 2.8 a month)  22% | $ a month   15 /   61 /   38 avg  28.8 | drop    855 | $ per $100 drop  3.4 | t  2.3 | other charts    7 /   25 /  -10 avg   6.9
+AGAIN WICK 1   5R      3-12       466 trades ( 3.9 a month)  21% | $ a month    3 /   94 /   31 avg  27.1 | drop    840 | $ per $100 drop  3.2 | t  1.8 | other charts    7 /   27 /    6 avg  10.9
+FRESH WICK 1   5R      3-10       220 trades ( 1.8 a month)  25% | $ a month    9 /   66 /   39 avg  26.2 | drop    903 | $ per $100 drop  2.9 | t  2.5 | other charts    2 /   20 /   -3 avg   4.7
+AGAIN WICK 1   3R      3-10       430 trades ( 3.6 a month)  31% | $ a month   12 /   55 /   35 avg  25.0 | drop    476 | $ per $100 drop  5.3 | t  2.3 | other charts   -1 /   24 /   40 avg  11.9
+AGAIN WICK 1   HALF2   3-10       405 trades ( 3.4 a month)  38% | $ a month   12 /   47 /   38 avg  24.2 | drop    662 | $ per $100 drop  3.7 | t  2.5 | other charts   -4 /   17 /   30 avg   6.7
+AGAIN WICK 3   RIDE50  3-12       825 trades ( 6.9 a month)  32% | $ a month   20 /   33 /   29 avg  24.1 | drop    737 | $ per $100 drop  3.3 | t  1.8 | other charts   12 /   40 /   30 avg  21.1
+AGAIN WICK 1   HALF2   3-12       485 trades ( 4.1 a month)  38% | $ a month   10 /   63 /   27 avg  24.0 | drop    614 | $ per $100 drop  3.9 | t  2.3 | other charts   -0 /   10 /   26 avg   6.8
+AGAIN WICK 1   3R      3-12       515 trades ( 4.3 a month)  30% | $ a month    9 /   69 /   22 avg  23.4 | drop    632 | $ per $100 drop  3.7 | t  2.0 | other charts   -4 /   18 /   34 avg   7.7
+AGAIN WICK 3   5R      3-10       600 trades ( 5.0 a month)  20% | $ a month   -1 /   71 /   48 avg  23.2 | drop  1,140 | $ per $100 drop  2.0 | t  1.4 | other charts    6 /   50 /   20 avg  17.8
+AGAIN WICK 3   5R      3-12       691 trades ( 5.8 a month)  19% | $ a month   -5 /   84 /   46 avg  22.6 | drop  1,468 | $ per $100 drop  1.5 | t  1.3 | other charts   -0 /   44 /    4 avg   9.5
+--- 5R, 3-10, the 8 entry versions
+FRESH BODY 1   5R      3-10       135 trades ( 1.1 a month)  25% | $ a month   -2 /   53 /   38 avg  17.1 | drop    690 | $ per $100 drop  2.5 | t  2.1 | other charts    2 /    5 /   -7 avg   0.9
+FRESH BODY 3   5R      3-10       220 trades ( 1.8 a month)  23% | $ a month    4 /   49 /   38 avg  19.7 | drop    708 | $ per $100 drop  2.8 | t  1.9 | other charts    2 /   17 /  -12 avg   2.2
+FRESH WICK 1   5R      3-10       220 trades ( 1.8 a month)  25% | $ a month    9 /   66 /   39 avg  26.2 | drop    903 | $ per $100 drop  2.9 | t  2.5 | other charts    2 /   20 /   -3 avg   4.7
+FRESH WICK 3   5R      3-10       335 trades ( 2.8 a month)  22% | $ a month   15 /   61 /   38 avg  28.8 | drop    855 | $ per $100 drop  3.4 | t  2.3 | other charts    7 /   25 /  -10 avg   6.9
+AGAIN BODY 1   5R      3-10       247 trades ( 2.1 a month)  23% | $ a month    5 /   39 /   51 avg  20.5 | drop    624 | $ per $100 drop  3.3 | t  1.9 | other charts    2 /   23 /   17 avg   9.0
+AGAIN BODY 3   5R      3-10       400 trades ( 3.4 a month)  20% | $ a month   -2 /   45 /   48 avg  16.9 | drop    932 | $ per $100 drop  1.8 | t  1.3 | other charts    3 /   36 /   20 avg  12.8
+AGAIN WICK 1   5R      3-10       396 trades ( 3.3 a month)  22% | $ a month   15 /   74 /   42 avg  31.7 | drop    696 | $ per $100 drop  4.6 | t  2.3 | other charts    2 /   33 /   16 avg  10.7
+AGAIN WICK 3   5R      3-10       600 trades ( 5.0 a month)  20% | $ a month   -1 /   71 /   48 avg  23.2 | drop  1,140 | $ per $100 drop  2.0 | t  1.4 | other charts    6 /   50 /   20 avg  17.8
+--- base entry, 3-10, the 4 exits
+FRESH BODY 1   5R      3-10       135 trades ( 1.1 a month)  25% | $ a month   -2 /   53 /   38 avg  17.1 | drop    690 | $ per $100 drop  2.5 | t  2.1 | other charts    2 /    5 /   -7 avg   0.9
+FRESH BODY 1   3R      3-10       140 trades ( 1.2 a month)  29% | $ a month   -7 /   26 /   24 avg   5.9 | drop    824 | $ per $100 drop  0.7 | t  1.0 | other charts    3 /    5 /    5 avg   3.6
+FRESH BODY 1   HALF2   3-10       137 trades ( 1.2 a month)  39% | $ a month    0 /   34 /   24 avg  11.6 | drop    468 | $ per $100 drop  2.5 | t  2.0 | other charts    0 /    2 /   -3 avg  -0.1
+FRESH BODY 1   RIDE50  3-10       139 trades ( 1.2 a month)  28% | $ a month   -6 /   14 /   -1 avg  -1.3 | drop    693 | $ per $100 drop -0.2 | t -0.3 | other charts    1 /   -3 /  -10 avg  -1.9
+--- honest pick, best t on 2017-22 alone: AGAIN BODY 1   HALF2   3-12       311 trades ( 2.6 a month)  40% | $ a month   12 /   32 /   25 avg  18.7 | drop    713 | $ per $100 drop  2.6 | t  2.2 | other charts   -2 /   16 /    9 avg   3.7
+average of all 96: $9.1 a month, other charts $3.0

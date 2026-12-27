@@ -1,0 +1,69 @@
+HERO $5K, $17: gold $30, crypto $5, index bots $15
+  2017-22: paid $150, after the fee $133, 0.9 payouts, never 14%, less than the fee 14%, account lost 12% (lasts 22.1 months) | 2023-24: paid $460, after the fee $443, 2.2 payouts, never 0%, less than the fee 0%, account lost 8% (lasts 23.9 months)
+  WORSE FILLS 2017-22: paid $2, after the fee $-15, 0.0 payouts, never 99%, less than the fee 99%, account lost 49% (lasts 14.7 months) | 2023-24: paid $102, after the fee $85, 0.6 payouts, never 42%, less than the fee 42%, account lost 88% (lasts 13.2 months)
+HERO $10K, $48: gold $40, crypto $10, index bots $20
+  2017-22: paid $524, after the fee $476, 1.0 payouts, never 6%, less than the fee 6%, account lost 0% (lasts 24.0 months) | 2023-24: paid $1,029, after the fee $981, 2.0 payouts, never 0%, less than the fee 0%, account lost 0% (lasts 24.0 months)
+  WORSE FILLS 2017-22: paid $44, after the fee $-4, 0.1 payouts, never 92%, less than the fee 92%, account lost 19% (lasts 20.5 months) | 2023-24: paid $436, after the fee $388, 0.8 payouts, never 17%, less than the fee 17%, account lost 0% (lasts 24.0 months)
+HERO $25K, $108: gold $75, crypto $25, index bots $50
+  2017-22: paid $1,437, after the fee $1,329, 1.1 payouts, never 7%, less than the fee 7%, account lost 0% (lasts 24.0 months) | 2023-24: paid $2,128, after the fee $2,020, 1.6 payouts, never 0%, less than the fee 0%, account lost 0% (lasts 24.0 months)
+  WORSE FILLS 2017-22: paid $200, after the fee $92, 0.2 payouts, never 85%, less than the fee 85%, account lost 17% (lasts 21.3 months) | 2023-24: paid $1,091, after the fee $983, 0.8 payouts, never 17%, less than the fee 17%, account lost 0% (lasts 24.0 months)
+HERO $50K, $161: gold $200, crypto $50, index bots $100
+  2017-22: paid $2,882, after the fee $2,721, 1.1 payouts, never 0%, less than the fee 0%, account lost 0% (lasts 24.0 months) | 2023-24: paid $5,155, after the fee $4,994, 2.0 payouts, never 0%, less than the fee 0%, account lost 0% (lasts 24.0 months)
+  WORSE FILLS 2017-22: paid $218, after the fee $57, 0.1 payouts, never 92%, less than the fee 92%, account lost 14% (lasts 21.3 months) | 2023-24: paid $2,401, after the fee $2,240, 0.9 payouts, never 8%, less than the fee 8%, account lost 0% (lasts 24.0 months)
+HERO $100K, $296: gold $200, crypto $150, index bots $300
+  2017-22: paid $6,256, after the fee $5,960, 1.2 payouts, never 12%, less than the fee 12%, account lost 24% (lasts 20.2 months) | 2023-24: paid $8,512, after the fee $8,216, 1.6 payouts, never 0%, less than the fee 0%, account lost 0% (lasts 24.0 months)
+  WORSE FILLS 2017-22: paid $1,091, after the fee $795, 0.2 payouts, never 79%, less than the fee 79%, account lost 58% (lasts 13.4 months) | 2023-24: paid $2,182, after the fee $1,886, 0.4 payouts, never 58%, less than the fee 58%, account lost 67% (lasts 15.3 months)
+GOAT $5K, $49: gold $30, crypto $7.5, index bots $15
+  2017-22: paid $210, after the fee $161, 0.9 payouts, never 10%, less than the fee 10%, account lost 0% (lasts 24.0 months) | 2023-24: paid $525, after the fee $476, 2.1 payouts, never 0%, less than the fee 0%, account lost 21% (lasts 23.6 months)
+  WORSE FILLS 2017-22: paid $13, after the fee $-36, 0.1 payouts, never 94%, less than the fee 94%, account lost 31% (lasts 19.5 months) | 2023-24: paid $242, after the fee $194, 1.0 payouts, never 0%, less than the fee 0%, account lost 33% (lasts 21.2 months)
+GOAT $10K, $76: gold $40, crypto $10, index bots $30
+  2017-22: paid $491, after the fee $415, 1.1 payouts, never 1%, less than the fee 1%, account lost 0% (lasts 24.0 months) | 2023-24: paid $795, after the fee $719, 1.7 payouts, never 0%, less than the fee 0%, account lost 0% (lasts 24.0 months)
+  WORSE FILLS 2017-22: paid $45, after the fee $-31, 0.1 payouts, never 90%, less than the fee 90%, account lost 42% (lasts 16.2 months) | 2023-24: paid $388, after the fee $312, 0.8 payouts, never 17%, less than the fee 17%, account lost 50% (lasts 21.2 months)
+GOAT $25K, $154: gold $100, crypto $25, index bots $75
+  2017-22: paid $1,293, after the fee $1,139, 1.1 payouts, never 7%, less than the fee 7%, account lost 17% (lasts 21.2 months) | 2023-24: paid $2,072, after the fee $1,918, 1.8 payouts, never 0%, less than the fee 0%, account lost 0% (lasts 24.0 months)
+  WORSE FILLS 2017-22: paid $162, after the fee $8, 0.1 payouts, never 86%, less than the fee 86%, account lost 42% (lasts 15.9 months) | 2023-24: paid $1,067, after the fee $913, 0.9 payouts, never 8%, less than the fee 8%, account lost 29% (lasts 21.8 months)
+GOAT $50K, $237: gold $200, crypto $50, index bots $100
+  2017-22: paid $2,562, after the fee $2,325, 1.1 payouts, never 0%, less than the fee 0%, account lost 0% (lasts 24.0 months) | 2023-24: paid $4,582, after the fee $4,345, 2.0 payouts, never 0%, less than the fee 0%, account lost 0% (lasts 24.0 months)
+  WORSE FILLS 2017-22: paid $194, after the fee $-43, 0.1 payouts, never 92%, less than the fee 92%, account lost 12% (lasts 22.0 months) | 2023-24: paid $2,134, after the fee $1,897, 0.9 payouts, never 8%, less than the fee 8%, account lost 0% (lasts 24.0 months)
+GOAT $100K, $396: gold $200, crypto $150, index bots $300
+  2017-22: paid $5,885, after the fee $5,489, 1.3 payouts, never 6%, less than the fee 6%, account lost 14% (lasts 21.8 months) | 2023-24: paid $7,566, after the fee $7,170, 1.6 payouts, never 0%, less than the fee 0%, account lost 0% (lasts 24.0 months)
+  WORSE FILLS 2017-22: paid $1,229, after the fee $833, 0.3 payouts, never 74%, less than the fee 74%, account lost 43% (lasts 16.1 months) | 2023-24: paid $2,716, after the fee $2,320, 0.6 payouts, never 42%, less than the fee 42%, account lost 54% (lasts 19.4 months)
+Premium $5K, $67: gold $30, crypto $7.5, index bots $15
+  2017-22: paid $1,433, after the fee $1,366, 10.2 payouts, never 0%, less than the fee 0%, account lost 0% (lasts 24.0 months) | 2023-24: paid $1,647, after the fee $1,580, 11.6 payouts, never 0%, less than the fee 0%, account lost 21% (lasts 23.6 months)
+  WORSE FILLS 2017-22: paid $773, after the fee $706, 6.0 payouts, never 8%, less than the fee 8%, account lost 31% (lasts 18.8 months) | 2023-24: paid $1,006, after the fee $939, 8.5 payouts, never 0%, less than the fee 0%, account lost 21% (lasts 22.5 months)
+Premium $10K, $148: gold $40, crypto $20, index bots $30
+  2017-22: paid $2,702, after the fee $2,554, 10.4 payouts, never 3%, less than the fee 3%, account lost 28% (lasts 20.0 months) | 2023-24: paid $2,864, after the fee $2,716, 13.6 payouts, never 0%, less than the fee 0%, account lost 0% (lasts 24.0 months)
+  WORSE FILLS 2017-22: paid $1,122, after the fee $974, 5.7 payouts, never 14%, less than the fee 19%, account lost 53% (lasts 14.1 months) | 2023-24: paid $1,616, after the fee $1,468, 9.1 payouts, never 0%, less than the fee 0%, account lost 46% (lasts 22.1 months)
+Premium $25K, $298: gold $100, crypto $37.5, index bots $75
+  2017-22: paid $6,462, after the fee $6,164, 10.8 payouts, never 4%, less than the fee 4%, account lost 28% (lasts 19.9 months) | 2023-24: paid $7,562, after the fee $7,264, 14.8 payouts, never 0%, less than the fee 0%, account lost 21% (lasts 23.6 months)
+  WORSE FILLS 2017-22: paid $2,801, after the fee $2,503, 6.6 payouts, never 10%, less than the fee 12%, account lost 53% (lasts 14.9 months) | 2023-24: paid $3,424, after the fee $3,126, 8.2 payouts, never 0%, less than the fee 0%, account lost 71% (lasts 17.7 months)
+Premium $50K, $418: gold $150, crypto $75, index bots $150
+  2017-22: paid $13,132, after the fee $12,714, 10.8 payouts, never 3%, less than the fee 3%, account lost 28% (lasts 19.8 months) | 2023-24: paid $14,651, after the fee $14,233, 14.9 payouts, never 0%, less than the fee 0%, account lost 21% (lasts 23.6 months)
+  WORSE FILLS 2017-22: paid $5,778, after the fee $5,360, 6.8 payouts, never 10%, less than the fee 12%, account lost 53% (lasts 14.6 months) | 2023-24: paid $6,360, after the fee $5,942, 8.7 payouts, never 0%, less than the fee 0%, account lost 71% (lasts 17.7 months)
+Premium $100K, $666: gold $300, crypto $150, index bots $300
+  2017-22: paid $25,912, after the fee $25,246, 11.3 payouts, never 3%, less than the fee 3%, account lost 28% (lasts 19.8 months) | 2023-24: paid $29,353, after the fee $28,687, 15.3 payouts, never 0%, less than the fee 0%, account lost 21% (lasts 23.6 months)
+  WORSE FILLS 2017-22: paid $11,227, after the fee $10,561, 7.1 payouts, never 10%, less than the fee 12%, account lost 53% (lasts 14.5 months) | 2023-24: paid $13,000, after the fee $12,334, 9.0 payouts, never 0%, less than the fee 0%, account lost 71% (lasts 17.6 months)
+Daily trailing $5K, $58: gold $30, crypto $10, index bots $15
+  2017-22: paid $36, after the fee $-22, 0.7 payouts, never 32%, less than the fee 82%, account lost 78% (lasts 0.6 months) | 2023-24: paid $40, after the fee $-18, 0.8 payouts, never 33%, less than the fee 83%, account lost 67% (lasts 0.6 months)
+  WORSE FILLS 2017-22: paid $32, after the fee $-26, 0.7 payouts, never 38%, less than the fee 86%, account lost 82% (lasts 0.5 months) | 2023-24: paid $36, after the fee $-22, 0.7 payouts, never 38%, less than the fee 88%, account lost 75% (lasts 0.6 months)
+Daily trailing $10K, $103: gold $60, crypto $20, index bots $30
+  2017-22: paid $70, after the fee $-33, 0.7 payouts, never 33%, less than the fee 72%, account lost 88% (lasts 0.5 months) | 2023-24: paid $63, after the fee $-40, 0.7 payouts, never 33%, less than the fee 79%, account lost 67% (lasts 0.6 months)
+  WORSE FILLS 2017-22: paid $63, after the fee $-40, 0.6 payouts, never 36%, less than the fee 78%, account lost 86% (lasts 0.5 months) | 2023-24: paid $60, after the fee $-43, 0.6 payouts, never 38%, less than the fee 79%, account lost 71% (lasts 0.6 months)
+Daily trailing $25K, $238: gold $150, crypto $50, index bots $75
+  2017-22: paid $189, after the fee $-49, 0.7 payouts, never 32%, less than the fee 64%, account lost 89% (lasts 0.5 months) | 2023-24: paid $174, after the fee $-64, 0.7 payouts, never 38%, less than the fee 71%, account lost 67% (lasts 0.6 months)
+  WORSE FILLS 2017-22: paid $168, after the fee $-70, 0.6 payouts, never 38%, less than the fee 68%, account lost 88% (lasts 0.5 months) | 2023-24: paid $146, after the fee $-92, 0.6 payouts, never 42%, less than the fee 75%, account lost 67% (lasts 0.6 months)
+Daily trailing $50K, $412: gold $300, crypto $50, index bots $150
+  2017-22: paid $369, after the fee $-43, 0.7 payouts, never 31%, less than the fee 53%, account lost 83% (lasts 0.5 months) | 2023-24: paid $315, after the fee $-97, 0.7 payouts, never 29%, less than the fee 62%, account lost 79% (lasts 0.6 months)
+  WORSE FILLS 2017-22: paid $319, after the fee $-93, 0.6 payouts, never 38%, less than the fee 62%, account lost 88% (lasts 0.5 months) | 2023-24: paid $228, after the fee $-184, 0.5 payouts, never 50%, less than the fee 75%, account lost 67% (lasts 0.6 months)
+Daily static $5K, $88: gold $30, crypto $7.5, index bots $15
+  2017-22: paid $48, after the fee $-40, 1.1 payouts, never 32%, less than the fee 82%, account lost 7% (lasts 1.0 months) | 2023-24: paid $50, after the fee $-38, 1.0 payouts, never 33%, less than the fee 71%, account lost 0% (lasts 1.0 months)
+  WORSE FILLS 2017-22: paid $39, after the fee $-49, 0.9 payouts, never 38%, less than the fee 88%, account lost 14% (lasts 0.9 months) | 2023-24: paid $43, after the fee $-45, 0.9 payouts, never 42%, less than the fee 79%, account lost 8% (lasts 1.0 months)
+Daily static $10K, $160: gold $60, crypto $20, index bots $30
+  2017-22: paid $99, after the fee $-61, 1.1 payouts, never 32%, less than the fee 75%, account lost 12% (lasts 0.9 months) | 2023-24: paid $85, after the fee $-75, 1.0 payouts, never 33%, less than the fee 79%, account lost 0% (lasts 1.0 months)
+  WORSE FILLS 2017-22: paid $81, after the fee $-79, 0.9 payouts, never 36%, less than the fee 83%, account lost 21% (lasts 0.9 months) | 2023-24: paid $70, after the fee $-90, 0.8 payouts, never 38%, less than the fee 83%, account lost 8% (lasts 1.0 months)
+Daily static $25K, $387: gold $150, crypto $50, index bots $75
+  2017-22: paid $265, after the fee $-122, 1.2 payouts, never 31%, less than the fee 69%, account lost 12% (lasts 0.9 months) | 2023-24: paid $234, after the fee $-153, 1.0 payouts, never 38%, less than the fee 67%, account lost 0% (lasts 1.0 months)
+  WORSE FILLS 2017-22: paid $207, after the fee $-180, 0.9 payouts, never 36%, less than the fee 83%, account lost 24% (lasts 0.9 months) | 2023-24: paid $190, after the fee $-197, 0.8 payouts, never 42%, less than the fee 79%, account lost 12% (lasts 0.9 months)
+Daily static $50K, $581: gold $300, crypto $100, index bots $150
+  2017-22: paid $555, after the fee $-26, 1.2 payouts, never 29%, less than the fee 51%, account lost 14% (lasts 0.9 months) | 2023-24: paid $535, after the fee $-46, 1.2 payouts, never 29%, less than the fee 54%, account lost 0% (lasts 1.0 months)
+  WORSE FILLS 2017-22: paid $407, after the fee $-174, 0.9 payouts, never 38%, less than the fee 68%, account lost 28% (lasts 0.8 months) | 2023-24: paid $375, after the fee $-206, 0.8 payouts, never 42%, less than the fee 62%, account lost 12% (lasts 0.9 months)

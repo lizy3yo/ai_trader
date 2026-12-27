@@ -1,0 +1,80 @@
+=== 1h, gold 5R, crypto no target
+  NOW       492 trades, wins  15%, $ a month 91 / 213 / 147 (average 127), $ a trade 24.58 / 52.19 / 26.81, losses in a row 30, worst drop $2,043 | buys $11,586, sells $3,493
+          BTCUSD 36 / 168 / 115 (n 163, wins 13%) | ETHUSD 52 / 24 / 12 (n 165, wins 12%) | GOLD 3 / 21 / 20 (n 164, wins 21%)
+  ONE       211 trades, wins  18%, $ a month 23 / 37 / 19 (average 25), $ a trade 14.04 / 25.67 / 7.51, losses in a row 16, worst drop $1,331 | buys $2,963, sells $35 | random pick as good 86%
+          BTCUSD 7 / 8 / 1 (n 70, wins 10%) | ETHUSD -0 / 20 / -7 (n 70, wins 10%) | GOLD 17 / 9 / 24 (n 71, wins 32%)
+  ZERO      369 trades, wins  17%, $ a month 62 / -51 / 133 (average 53), $ a trade 21.72 / -15.96 / 34.69, losses in a row 25, worst drop $1,793 | buys $3,732, sells $2,523 | random pick as good 95%
+          BTCUSD 67 / -31 / 28 (n 127, wins 13%) | ETHUSD -3 / -13 / 37 (n 118, wins 12%) | GOLD -3 / -7 / 68 (n 124, wins 24%)
+  TWO       298 trades, wins  16%, $ a month 59 / 107 / 47 (average 67), $ a trade 26.25 / 49.32 / 13.05, losses in a row 22, worst drop $1,105 | buys $8,508, sells $-582
+  THREE     358 trades, wins  15%, $ a month 80 / 104 / 28 (average 75), $ a trade 29.40 / 37.73 / 6.64, losses in a row 26, worst drop $1,432 | buys $7,999, sells $890
+  SKIPPED   380 trades, wins  15%, $ a month 91 / 174 / 132 (average 116), $ a trade 32.93 / 51.01 / 30.67, losses in a row 26, worst drop $1,395 | buys $9,593, sells $4,180
+=== 1h, 2R target on all
+  NOW       605 trades, wins  36%, $ a month 28 / -6 / -1 (average 15), $ a trade 6.18 / -1.31 / -0.08, losses in a row 17, worst drop $1,379 | buys $405, sells $1,431
+          BTCUSD 8 / 8 / 25 (n 215, wins 40%) | ETHUSD 15 / -19 / -20 (n 208, wins 33%) | GOLD 5 / 5 / -5 (n 182, wins 36%)
+  ONE       226 trades, wins  38%, $ a month 10 / 4 / 5 (average 8), $ a trade 5.54 / 2.48 / 1.86, losses in a row 12, worst drop $431 | buys $227, sells $688 | random pick as good 36%
+          BTCUSD 3 / 7 / 8 (n 76, wins 41%) | ETHUSD 1 / -1 / -2 (n 79, wins 34%) | GOLD 6 / -2 / -1 (n 71, wins 39%)
+  ZERO      425 trades, wins  34%, $ a month 9 / -28 / 13 (average 2), $ a trade 2.64 / -7.93 / 2.87, losses in a row 14, worst drop $1,057 | buys $-173, sells $409 | random pick as good 97%
+          BTCUSD 7 / -5 / -11 (n 149, wins 34%) | ETHUSD 2 / -15 / -3 (n 139, wins 32%) | GOLD -1 / -8 / 27 (n 137, wins 36%)
+  TWO       344 trades, wins  35%, $ a month 11 / 9 / -8 (average 7), $ a trade 4.36 / 3.56 / -1.86, losses in a row 18, worst drop $697 | buys $-20, sells $863
+  THREE     415 trades, wins  35%, $ a month 19 / 8 / -24 (average 9), $ a trade 6.09 / 2.55 / -5.02, losses in a row 13, worst drop $944 | buys $515, sells $497
+  SKIPPED   448 trades, wins  35%, $ a month 21 / -16 / -6 (average 8), $ a trade 6.60 / -4.22 / -1.13, losses in a row 15, worst drop $1,524 | buys $-55, sells $1,053
+=== 30m, gold 5R, crypto no target
+  NOW       825 trades, wins  12%, $ a month 111 / 251 / 242 (average 165), $ a trade 17.36 / 33.49 / 30.38, losses in a row 47, worst drop $3,899 | buys $16,975, sells $2,634
+          BTCUSD 124 / 89 / 104 (n 267, wins 11%) | ETHUSD -1 / 176 / 122 (n 272, wins 8%) | GOLD -11 / -14 / 16 (n 286, wins 16%)
+  ONE       351 trades, wins  14%, $ a month 79 / 167 / 85 (average 98), $ a trade 31.25 / 50.66 / 21.98, losses in a row 25, worst drop $1,569 | buys $9,578, sells $2,099 | random pick as good 22%
+          BTCUSD 82 / 121 / 1 (n 124, wins 14%) | ETHUSD -5 / 45 / 73 (n 122, wins 8%) | GOLD 3 / 0 / 11 (n 105, wins 20%)
+  ZERO      699 trades, wins  12%, $ a month 205 / 23 / 140 (average 156), $ a trade 39.03 / 3.27 / 21.04, losses in a row 47, worst drop $1,583 | buys $16,347, sells $2,175 | random pick as good 29%
+          BTCUSD 198 / -19 / 90 (n 221, wins 12%) | ETHUSD 2 / 43 / 28 (n 252, wins 6%) | GOLD 5 / -2 / 22 (n 226, wins 20%)
+  TWO       521 trades, wins  13%, $ a month 138 / 125 / 61 (average 121), $ a trade 35.64 / 25.27 / 11.35, losses in a row 32, worst drop $2,217 | buys $11,639, sells $2,709
+  THREE     594 trades, wins  13%, $ a month 129 / 147 / 143 (average 135), $ a trade 28.95 / 26.79 / 23.32, losses in a row 33, worst drop $2,280 | buys $11,532, sells $4,586
+  SKIPPED   633 trades, wins  11%, $ a month 117 / 193 / 277 (average 163), $ a trade 23.20 / 34.01 / 47.49, losses in a row 38, worst drop $3,030 | buys $15,567, sells $3,843
+=== 30m, 2R target on all
+  NOW      1075 trades, wins  32%, $ a month -2 / -39 / -32 (average -15), $ a trade -0.29 / -3.97 / -2.81, losses in a row 16, worst drop $3,351 | buys $232, sells $-2,074
+          BTCUSD 13 / -11 / -5 (n 385, wins 35%) | ETHUSD -11 / -19 / -17 (n 372, wins 29%) | GOLD -4 / -9 / -10 (n 318, wins 31%)
+  ONE       398 trades, wins  30%, $ a month -9 / -19 / -23 (average -14), $ a trade -3.11 / -5.08 / -4.97, losses in a row 16, worst drop $1,962 | buys $-805, sells $-805 | random pick as good 90%
+          BTCUSD 0 / -0 / -8 (n 151, wins 32%) | ETHUSD -5 / -15 / -16 (n 140, wins 26%) | GOLD -4 / -3 / 1 (n 107, wins 31%)
+  ZERO      859 trades, wins  33%, $ a month -4 / -61 / 46 (average -6), $ a trade -0.55 / -7.64 / 5.72, losses in a row 18, worst drop $2,252 | buys $171, sells $-859 | random pick as good 10%
+          BTCUSD 8 / -12 / 21 (n 307, wins 37%) | ETHUSD -10 / -41 / 17 (n 313, wins 28%) | GOLD -2 / -9 / 8 (n 239, wins 33%)
+  TWO       618 trades, wins  30%, $ a month -6 / -30 / -50 (average -19), $ a trade -1.25 / -5.23 / -7.22, losses in a row 16, worst drop $2,773 | buys $-382, sells $-1,887
+  THREE     731 trades, wins  30%, $ a month -9 / -38 / -57 (average -24), $ a trade -1.71 / -5.51 / -7.11, losses in a row 16, worst drop $3,547 | buys $-499, sells $-2,383
+  SKIPPED   789 trades, wins  33%, $ a month 6 / -41 / -1 (average -5), $ a trade 0.99 / -5.75 / -0.07, losses in a row 17, worst drop $2,961 | buys $1,332, sells $-1,900
+=== 15m, gold 5R, crypto no target
+  NOW      1535 trades, wins  10%, $ a month 30 / -21 / 172 (average 47), $ a trade 2.63 / -1.43 / 11.56, losses in a row 42, worst drop $5,845 | buys $1,676, sells $3,968
+          BTCUSD -11 / -57 / 17 (n 532, wins 4%) | ETHUSD 22 / 20 / 135 (n 458, wins 6%) | GOLD 19 / 15 / 21 (n 545, wins 19%)
+  ONE       689 trades, wins  11%, $ a month 59 / 46 / 19 (average 49), $ a trade 12.46 / 6.71 / 2.45, losses in a row 41, worst drop $2,909 | buys $3,574, sells $2,244 | random pick as good 20%
+          BTCUSD 58 / 25 / 69 (n 233, wins 6%) | ETHUSD -14 / -13 / -41 (n 236, wins 5%) | GOLD 14 / 34 / -9 (n 220, wins 21%)
+  ZERO     1161 trades, wins  11%, $ a month 229 / 83 / 51 (average 165), $ a trade 26.74 / 7.41 / 4.29, losses in a row 40, worst drop $5,054 | buys $21,453, sells $-1,797 | random pick as good 0%
+          BTCUSD 220 / 67 / -19 (n 377, wins 6%) | ETHUSD 4 / 4 / 3 (n 387, wins 5%) | GOLD 5 / 12 / 67 (n 397, wins 20%)
+  TWO      1011 trades, wins  11%, $ a month 65 / 40 / 156 (average 77), $ a trade 8.83 / 3.89 / 15.06, losses in a row 46, worst drop $3,545 | buys $4,429, sells $4,773
+  THREE    1153 trades, wins  10%, $ a month 43 / 24 / 132 (average 57), $ a trade 5.04 / 2.12 / 11.59, losses in a row 53, worst drop $4,164 | buys $3,416, sells $3,317
+  SKIPPED  1195 trades, wins   9%, $ a month -67 / 59 / 76 (average -14), $ a trade -7.53 / 5.17 / 6.22, losses in a row 48, worst drop $9,151 | buys $-2,031, sells $413
+=== 15m, 2R target on all
+  NOW      2031 trades, wins  30%, $ a month -28 / -120 / -79 (average -57), $ a trade -1.95 / -6.22 / -3.51, losses in a row 25, worst drop $7,376 | buys $-3,269, sells $-3,477
+          BTCUSD -26 / -61 / -19 (n 715, wins 29%) | ETHUSD -14 / -56 / -42 (n 720, wins 29%) | GOLD 12 / -3 / -18 (n 596, wins 34%)
+  ONE       788 trades, wins  30%, $ a month -13 / -47 / -50 (average -27), $ a trade -2.48 / -6.12 / -5.40, losses in a row 17, worst drop $3,742 | buys $-1,880, sells $-1,375 | random pick as good 73%
+          BTCUSD -15 / -31 / -7 (n 279, wins 28%) | ETHUSD -2 / -35 / -32 (n 279, wins 27%) | GOLD 4 / 19 / -11 (n 230, wins 36%)
+  ZERO     1440 trades, wins  32%, $ a month -27 / -56 / 5 (average -27), $ a trade -2.60 / -4.09 / 0.29, losses in a row 19, worst drop $4,960 | buys $-536, sells $-2,628 | random pick as good 5%
+          BTCUSD -6 / -22 / 26 (n 494, wins 34%) | ETHUSD -30 / -37 / -53 (n 517, wins 25%) | GOLD 10 / 3 / 32 (n 429, wins 38%)
+  TWO      1226 trades, wins  31%, $ a month -16 / -69 / -18 (average -27), $ a trade -1.86 / -5.77 / -1.33, losses in a row 16, worst drop $4,045 | buys $-1,928, sells $-1,312
+  THREE    1417 trades, wins  30%, $ a month -31 / -66 / -46 (average -41), $ a trade -3.03 / -4.82 / -3.01, losses in a row 19, worst drop $5,650 | buys $-1,874, sells $-3,005
+  SKIPPED  1464 trades, wins  30%, $ a month -29 / -90 / -34 (average -42), $ a trade -2.76 / -6.59 / -2.08, losses in a row 27, worst drop $5,189 | buys $-2,189, sells $-2,839
+=== 5m, gold 5R, crypto no target
+  NOW      3636 trades, wins   8%, $ a month 374 / 320 / -228 (average 247), $ a trade 14.17 / 9.06 / -5.91, losses in a row 84, worst drop $13,866 | buys $36,502, sells $-7,130
+          BTCUSD 259 / 405 / -89 (n 1099, wins 3%) | ETHUSD 141 / 6 / -82 (n 1183, wins 3%) | GOLD -25 / -91 / -58 (n 1354, wins 15%)
+  ONE      1835 trades, wins   7%, $ a month 49 / 167 / -127 (average 39), $ a trade 3.66 / 9.20 / -6.68, losses in a row 98, worst drop $10,248 | buys $15,695, sells $-11,085 | random pick as good 85%
+          BTCUSD 66 / 61 / -97 (n 659, wins 2%) | ETHUSD -22 / 205 / -13 (n 589, wins 3%) | GOLD 5 / -99 / -17 (n 587, wins 15%)
+  ZERO     2829 trades, wins   7%, $ a month 407 / 296 / -63 (average 293), $ a trade 20.11 / 10.59 / -2.07, losses in a row 70, worst drop $10,182 | buys $32,118, sells $2,798 | random pick as good 5%
+          BTCUSD 209 / 408 / 78 (n 910, wins 3%) | ETHUSD 221 / -18 / -134 (n 930, wins 3%) | GOLD -23 / -94 / -7 (n 989, wins 15%)
+  TWO      2543 trades, wins   7%, $ a month 19 / 293 / -113 (average 49), $ a trade 0.98 / 11.97 / -4.33, losses in a row 98, worst drop $11,163 | buys $16,605, sells $-10,824
+  THREE    2845 trades, wins   7%, $ a month 87 / 211 / -204 (average 56), $ a trade 4.24 / 7.56 / -6.82, losses in a row 107, worst drop $11,421 | buys $19,491, sells $-12,827
+  SKIPPED  2767 trades, wins   8%, $ a month 409 / 515 / -59 (average 340), $ a trade 20.36 / 19.28 / -1.98, losses in a row 78, worst drop $10,869 | buys $39,599, sells $838
+=== 5m, 2R target on all
+  NOW      5436 trades, wins  26%, $ a month -224 / -532 / -609 (average -361), $ a trade -5.70 / -9.57 / -11.03, losses in a row 22, worst drop $43,064 | buys $-15,666, sells $-27,242
+          BTCUSD -57 / -114 / -208 (n 1976, wins 28%) | ETHUSD -124 / -389 / -315 (n 1983, wins 20%) | GOLD -44 / -28 / -85 (n 1477, wins 30%)
+  ONE      2184 trades, wins  26%, $ a month -61 / -254 / -270 (average -140), $ a trade -3.85 / -11.42 / -12.08, losses in a row 22, worst drop $17,263 | buys $-5,587, sells $-11,095 | random pick as good 37%
+          BTCUSD -28 / -74 / -132 (n 815, wins 26%) | ETHUSD -27 / -145 / -111 (n 764, wins 22%) | GOLD -6 / -35 / -27 (n 605, wins 31%)
+  ZERO     3802 trades, wins  26%, $ a month -173 / -391 / -327 (average -247), $ a trade -6.38 / -9.99 / -8.24, losses in a row 28, worst drop $29,494 | buys $-11,040, sells $-18,300 | random pick as good 33%
+          BTCUSD -59 / -107 / -113 (n 1403, wins 27%) | ETHUSD -84 / -226 / -210 (n 1351, wins 21%) | GOLD -30 / -57 / -3 (n 1048, wins 30%)
+  TWO      3332 trades, wins  26%, $ a month -127 / -318 / -358 (average -210), $ a trade -5.28 / -9.36 / -10.56, losses in a row 22, worst drop $25,380 | buys $-9,847, sells $-15,196
+  THREE    3864 trades, wins  26%, $ a month -141 / -403 / -426 (average -249), $ a trade -5.10 / -10.28 / -10.56, losses in a row 23, worst drop $29,930 | buys $-11,491, sells $-18,168
+  SKIPPED  3824 trades, wins  26%, $ a month -170 / -330 / -415 (average -250), $ a trade -6.19 / -8.39 / -10.64, losses in a row 30, worst drop $29,741 | buys $-11,960, sells $-17,781

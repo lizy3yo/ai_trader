@@ -1,0 +1,14 @@
+# Round 137 plan (written 2026-12-25, before any result): the gold 15m 20/50 on a cheap GFT $5K account
+
+User (Christmas sale screenshot): "a two step or 1 step for it? what about it / under 10 dollars or so like this?". Prices and rules read 2026-12-25 from goatfundedtrader.com/model and help.goatfundedtrader.com. $5K, sale price:
+2 Step GOAT $22; the same with a 1% floating limit $14 (first touch closes the account, exam too); 2-Step Premium 3% day $16 (10% + 5%, 7 profitable days a payout, 85%); 1 Step 3% day $48, 2% day $34. Under $10 only: Pay Later $5 (3% target, 8% trailing; then $78 for the funded $5K: 3% day, 6% trailing, 2% floating, 30% consistency, 5 days) and GOAT $1 ($1,000, 28 days, 15% consistency, $100 lifetime).
+Common: funded payouts every 14 days (Premium any time), 4 days of +0.5% each, best trade >= worst trade, 3% fee, $100 smallest payout, first two payouts capped at 4% (2 Step $5K) / 6%, the rest is deducted; Goat Guard 1% floating funded; gold 1:20 exam, 1:10 funded; $7 a lot; 30 days without a trade = closed.
+Test: CLOSE entry with both checks, 5R, windows 03-12 and 03-10 New York. Real lot rounding (0.01 = 1 oz) at today's stop sizes. Exam risk $25 / 37.5 / 50 / 75 / 100, funded $20 / 30 / 40 (under the 1% guard; the 1% floating account uses these in the exam too). Starts every month 2017-01 on, at most 24 months from buying.
+Shown: passed / failed / still open, months, paid to the user in 24 months, share of starts that were never paid. The risk is picked on 2017-22 starts and shown on 2023-24 starts. GOAT $1: the most winning days in any 28 days. The 30-day rule: gaps over 30 days are counted, assumed bridged by a tiny trade.
+
+## Result
+At $50 a trade in the exam, $40 funded, entries 4-11pm Manila (24 months from buying, all starts), passed / failed / months / average paid / never paid: 1 Step 3% ($48) 73 / 19% / 9.1 / $92 / 58%; 1 Step 2% ($34) 45 / 55% / 7.5 / $39 / 80%; 2 Step GOAT ($22) 65 / 0% / 15.3 / $29 / 77%; Premium 3% ($16) 50 / 30% / 16.9 / $4 / 98%; GOAT 1% floating ($14, $40 a trade) 18 / 36% / 19.9 / $0 / 100%; Pay Later ($5 + $78) 94 / 6% / 2.8 / $58 / 75%.
+- **Verdict: none is worth it for this setup alone.** It is too slow: 1-2 trades a month, about 0.4 winners, while a payout needs 4-7 winning days. Best fit is the 1 Step 3%, still never paid in 58% of the starts and only a few dollars a month after the fee.
+- $1 accounts: GOAT $1 needs at least 7 winning days in 28 days (15% consistency), the setup never had more than 3. Perps Starter $1 is a crypto perps account, lifetime cap $30.
+- 30-day rule: 36-40 gaps over 30 days without a trade (longest 155-183 days); each would close the account without a small extra trade.
+- Limits: 0.01 lot is forced when the stop is wider than the risk (hurts the 1% floating version); GFT's own spreads not used; risk shown was compared after seeing the results.

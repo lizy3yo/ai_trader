@@ -238,6 +238,9 @@ input[aria-invalid="true"] { border-color: var(--down); }
 .seg button:hover { color: var(--ink); }
 .seg button[aria-pressed="true"] { background: var(--overlay); color: var(--ink); box-shadow: inset 0 -2px 0 var(--pop); }
 .seg button.na { color: color-mix(in srgb, var(--subtle) 70%, transparent); }
+.set-tabs { align-self: flex-start; width: fit-content; max-width: 100%; }
+.set-tabs .dot { margin-left: 6px; }
+.set-note { margin: 12px 0; font-size: var(--fs-sm); color: var(--subtle); max-width: 80ch; }
 .sim { display: flex; align-items: center; gap: 8px; }
 .input-prefix {
   display: flex; align-items: center; background: var(--raised); border: 1px solid var(--field);

@@ -1,0 +1,5 @@
+since 2018-06: new bot 143 trades, 48 of them while Breakout Bitcoin was open: 48 also a buy, 0 the opposite side
+new bot            143 trades $  2,980, $   29 a month, drop $  274
+breakout bitcoin   187 trades $  4,972, $   49 a month, drop $  337
+both               330 trades $  7,953, $   78 a month, drop $  424
+monthly correlation 0.21 | middle hours held 23.0

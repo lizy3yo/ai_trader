@@ -1,0 +1,98 @@
+# ============================================================
+# CROSSOVER GOLD: the 1-hour 20/50 EMA crossover with the user's 4-hour trend, no pullback. DEMO ONLY, a test.
+# Not proven: it was picked from about 19,000 tested versions (results/ROUND154_PLAN.md).
+# Its own set on the dashboard ("Crossover Gold"); it may run beside the Breakout team, the 20/50 Gold and the 50 Line Bitcoin.
+# Risks 2% of the WHOLE account balance per trade. Breakout Gold and 20/50 Gold can hold a gold trade at the same time.
+# ============================================================
+
+mt5:
+  # Leave login/password/server empty to attach to an MT5 terminal
+  # that is already running and logged in (recommended).
+  # Otherwise fill in your DEMO account credentials.
+  login: 0            # 0 = use the account already logged into the terminal
+  password: ""
+  server: ""
+  # Optional: full path to terminal64.exe if you have several terminals.
+  terminal_path: ""
+  reconnect: true       # attach again by itself after a lost connection (never opens MT5)
+  demo_only: true       # refuses to trade on a real-money account
+
+symbol: "GOLD"         # This broker's spot gold vs USD (auto-detected).
+                       # Run:  python main.py find-symbol   to re-detect it.
+
+magic: 620169            # unique - never share a magic between configs
+
+capital:
+  allocated: 1650.0
+                       # (plus its own accumulated profit = compounding),
+                       # never off the full account balance; with compound: account it sizes off the whole balance.
+  hard_max: 1650.0
+  compound: account     # size off the WHOLE account balance
+
+risk:
+  # --- per-trade risk (adaptive, compounding) ---
+  base_risk_pct: 2.0      # about $33 on $1,650
+  max_risk_pct: 2.0
+  step_up_pct: 0.0        # step-up disabled
+  step_up_after_wins: 3    # consecutive wins needed before risk steps up
+  drop_to_base_on_loss: true   # one loss -> back to base_risk_pct (safest)
+
+  # --- daily circuit breaker ---
+  daily_loss_limit: 100.0      # 6% of $1,650, this bot only
+                           # hits -this. NOTE: $200 on a $500 account is 40%/day.
+                           # 25-50 is the sane range. You asked for 200; it's set,
+                           # but you have been warned.
+  close_positions_on_limit: true   # flatten everything when the breaker trips
+
+  # --- account protection ---
+  max_open_positions: 1    # one trade at a time
+  max_spread_points: 90    # skip entries when spread is wider than this (points).
+                           # This broker's normal GOLD spread is ~53pts, so 90
+                           # tolerates a mild spike but blocks news blowouts.
+  min_equity_stop: 100.0   # bot refuses to trade if its equity falls below this
+
+strategy:
+  name: "ema_zone"         # rules: bot/strategies/ema_zone.py
+  params:
+    entry: "cross"         # enter when the crossover candle has closed
+    fast: 20
+    slow: 50
+    ny_from: 17            # the crossover candle closes 17:00 to before 11:00 New York
+    ny_to: 11              #   = 6am to 11pm Manila, 5am to 10pm in the US summer
+    stop_atr: 3.0          # stop 3 ATR from the entry
+    target_r: 1.5          # target 1.5 x the risk
+    use_trend_exit: false  # only the stop, the target and the 30-day cap
+    server_tz: "Europe/Athens"
+  timeframe: "H1"
+  atr_period: 14
+  atr_sl_mult: 1.0         # unused: the strategy sets the stop
+  atr_tp_mult: 5.0         # unused: the strategy sets the target
+  cooldown_bars: 0
+  max_hold_bars: 500       # 30 days
+
+session:
+  keep_awake: true        # Windows does not go to sleep by itself while the bot runs
+  log_checks: true        # the log shows how fast each closed candle was checked
+  trade_start: "00:00"    # the hours are in the rules above
+  trade_end: "23:59"
+  friday_close: "23:59"
+  poll_seconds: 10         # main-loop sleep between checks
+
+tracking:
+  db_path: "data/trades_cross_gold.db"
+  csv_path: "data/trades_cross_gold.csv"
+
+backtest:
+  data_csv: "data/gold_long_h1.csv"   # 2015-2026, made by tools/cross_check.py from the 1-minute history
+                                 # (clear this to pull fresh bars from MT5)
+  bars: 20000              # bars of history to pull from MT5 when data_csv is empty
+  spread_points: 55        # simulated spread (points): matches this broker's
+                           # real ~53pt GOLD spread (do not lower it to flatter
+                           # the backtest — costs are where edges die)
+  commission_per_lot: 0.0  # round-turn $ commission per 1.0 lot, if your broker charges it
+  use_bar_spread: true     # also charge the wider spread MT5 recorded on each bar
+  spread_ref_price: 4070.0   # spread floor measured at this price; scaled to the price at the time
+  swap_long_points: -78.59 # real overnight fee: -$78.59 per lot per night held long (2026-11-08)
+  swap_short_points: 16.81 # shorts are paid
+  swap_triple_weekday: 2   # Wednesday rollover charged x3
+  swap_ref_price: 4070.0   # swap quoted at this gold price; scaled to the price at the time

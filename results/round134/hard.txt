@@ -1,0 +1,57 @@
+=== F1: 20/50 gold 15m, 5R, 4h 20 over 50 + London or NY
+  target 2R         179 trades, wins 40%, $ a trade 4.5 / 12.8 / 3.2 (all 5.9, t 1.6), $ a month 7 / 19 / 5 (average 8.8), losses in a row 9, worst drop $366
+  target 3R         175 trades, wins 33%, $ a trade 9.7 / 12.8 / 9.4 (all 10.3, t 2.2), $ a month 14 / 19 / 15 (average 15.1), losses in a row 9, worst drop $297
+  target 4R         171 trades, wins 30%, $ a trade 16.6 / 11.1 / 15.8 (all 15.3, t 2.7), $ a month 23 / 16 / 25 (average 22.1), losses in a row 9, worst drop $297
+  target 5R         165 trades, wins 28%, $ a trade 22.3 / 19.6 / 18.8 (all 21.0, t 3.1), $ a month 30 / 28 / 27 (average 29.2), losses in a row 9, worst drop $344
+  target 6R         164 trades, wins 23%, $ a trade 20.4 / 14.7 / 20.4 (all 19.3, t 2.5), $ a month 28 / 21 / 29 (average 26.5), losses in a row 11, worst drop $397
+  target 8R         154 trades, wins 19%, $ a trade 16.8 / 31.8 / 19.8 (all 20.5, t 2.2), $ a month 21 / 42 / 28 (average 26.6), losses in a row 13, worst drop $625
+  target no target  140 trades, wins 11%, $ a trade 4.0 / -21.1 / -0.3 (all -1.7, t -0.2), $ a month 5 / -24 / -0 (average -2.0), losses in a row 38, worst drop $1,949
+  hours  2-11 New York  183 trades, wins 25%, $ a trade 18.1 / 9.1 / 15.8 (all 15.8, t 2.5), $ a month 28 / 14 / 24 (average 24.2), losses in a row 9, worst drop $436
+  hours  4-13 New York  160 trades, wins 24%, $ a trade 13.2 / 14.1 / 16.0 (all 13.9, t 2.1), $ a month 18 / 19 / 22 (average 18.7), losses in a row 10, worst drop $377
+  hours  3-10 New York  148 trades, wins 29%, $ a trade 27.3 / 18.5 / 17.5 (all 23.4, t 3.2), $ a month 33 / 24 / 23 (average 29.2), losses in a row 8, worst drop $271
+  hours  3- 8 New York  109 trades, wins 28%, $ a trade 25.4 / 13.0 / 16.0 (all 20.6, t 2.4), $ a month 21 / 12 / 19 (average 18.8), losses in a row 6, worst drop $233
+  hours  8-12 New York   77 trades, wins 29%, $ a trade 13.8 / 19.8 / 50.6 (all 21.6, t 2.1), $ a month 9 / 12 / 31 (average 14.0), losses in a row 11, worst drop $419
+  hours  7-12 New York  100 trades, wins 24%, $ a trade 10.3 / 25.6 / 8.2 (all 12.3, t 1.5), $ a month 9 / 17 / 8 (average 10.4), losses in a row 11, worst drop $419
+  hours  2-14 New York  204 trades, wins 24%, $ a trade 14.1 / 15.5 / 9.6 (all 13.5, t 2.3), $ a month 24 / 26 / 17 (average 23.2), losses in a row 10, worst drop $443
+  hours 12-24 New York  257 trades, wins 16%, $ a trade -1.1 / 9.9 / -16.3 (all -1.8, t -0.4), $ a month -2 / 21 / -34 (average -3.9), losses in a row 18, worst drop $1,170
+  hours  0- 3 New York   83 trades, wins 19%, $ a trade 10.8 / -21.3 / 16.2 (all 5.0, t 0.6), $ a month 8 / -15 / 8 (average 3.5), losses in a row 19, worst drop $627
+  years: 2017 502, 2018 464, 2019 115, 2020 668, 2021 179, 2022 257, 2023 14, 2024 653, 2025 58, 2026 562 | 10 of 10 up | total $3,472, without the best 5 $2,632 | buys 18.7 a trade (n 107), sells 25.3 (n 58)
+  random entries with the same confluences: 2.5 a trade, wins 19%, as good 0.2%
+=== F2: 8/13/21 gold 15m, 5R, first pullback + strong candle
+  target 2R         258 trades, wins 36%, $ a trade 4.4 / 3.8 / -4.6 (all 2.5, t 0.8), $ a month 9 / 8 / -10 (average 5.4), losses in a row 11, worst drop $597
+  target 3R         256 trades, wins 30%, $ a trade 6.4 / 12.2 / -2.2 (all 5.9, t 1.6), $ a month 14 / 27 / -5 (average 12.7), losses in a row 12, worst drop $595
+  target 4R         251 trades, wins 27%, $ a trade 13.8 / 15.7 / -0.9 (all 11.2, t 2.4), $ a month 29 / 33 / -2 (average 23.6), losses in a row 12, worst drop $494
+  target 5R         247 trades, wins 24%, $ a trade 14.7 / 22.6 / 5.3 (all 14.3, t 2.7), $ a month 30 / 46 / 12 (average 29.7), losses in a row 13, worst drop $691
+  target 6R         242 trades, wins 23%, $ a trade 18.8 / 23.2 / 13.6 (all 18.6, t 3.0), $ a month 38 / 46 / 29 (average 37.8), losses in a row 13, worst drop $625
+  target 8R         235 trades, wins 20%, $ a trade 24.4 / 25.1 / 22.5 (all 24.1, t 3.2), $ a month 48 / 49 / 46 (average 47.7), losses in a row 14, worst drop $523
+  target no target  200 trades, wins 10%, $ a trade 1.2 / 15.0 / 21.4 (all 7.9, t 0.7), $ a month 2 / 25 / 36 (average 13.3), losses in a row 25, worst drop $1,319
+  candle body 0.00+  327 trades, wins 20%, $ a trade 8.1 / 10.4 / -5.2 (all 5.7, t 1.3), $ a month 21 / 29 / -16 (average 15.7), losses in a row 17, worst drop $925
+  candle body 0.50+  284 trades, wins 22%, $ a trade 11.0 / 15.4 / -0.5 (all 9.4, t 2.0), $ a month 26 / 36 / -1 (average 22.5), losses in a row 15, worst drop $755
+  candle body 0.55+  265 trades, wins 23%, $ a trade 14.2 / 19.2 / 1.8 (all 12.5, t 2.5), $ a month 31 / 42 / 4 (average 27.9), losses in a row 14, worst drop $654
+  candle body 0.65+  224 trades, wins 25%, $ a trade 16.5 / 19.9 / 6.1 (all 14.8, t 2.6), $ a month 30 / 37 / 13 (average 27.9), losses in a row 13, worst drop $691
+  candle body 0.70+  191 trades, wins 26%, $ a trade 18.2 / 28.1 / 8.8 (all 18.0, t 2.9), $ a month 29 / 41 / 16 (average 28.8), losses in a row 12, worst drop $651
+  candle body 0.80+  119 trades, wins 24%, $ a trade 14.8 / 21.5 / 8.7 (all 14.4, t 1.9), $ a month 15 / 16 / 11 (average 14.4), losses in a row 10, worst drop $385
+  years: 2017 97, 2018 660, 2019 378, 2020 1332, 2021 -557, 2022 251, 2023 958, 2024 147, 2025 364, 2026 -94 | 8 of 10 up | total $3,537, without the best 5 $2,696 | buys 22.7 a trade (n 134), sells 4.4 (n 113)
+  random entries with the same confluences: 3.7 a trade, wins 19%, as good 1.6%
+=== F3: 20/50 gold 15m, 3R, Fibonacci 38-62% + London or NY
+  target 2R          83 trades, wins 45%, $ a trade 11.5 / 17.3 / 1.3 (all 10.9, t 2.1), $ a month 8 / 12 / 1 (average 7.6), losses in a row 5, worst drop $211
+  target 3R          82 trades, wins 39%, $ a trade 18.6 / 25.1 / 6.2 (all 17.8, t 2.6), $ a month 13 / 18 / 4 (average 12.3), losses in a row 5, worst drop $178
+  target 4R          82 trades, wins 32%, $ a trade 15.1 / 28.9 / 15.6 (all 18.0, t 2.2), $ a month 11 / 20 / 10 (average 12.4), losses in a row 8, worst drop $291
+  target 5R          80 trades, wins 30%, $ a trade 17.6 / 40.2 / 29.4 (all 24.3, t 2.4), $ a month 12 / 29 / 17 (average 16.4), losses in a row 8, worst drop $262
+  target 6R          79 trades, wins 27%, $ a trade 18.2 / 38.2 / 39.6 (all 26.0, t 2.3), $ a month 12 / 27 / 22 (average 17.3), losses in a row 8, worst drop $268
+  target 8R          78 trades, wins 26%, $ a trade 23.9 / 56.8 / 59.9 (all 37.1, t 2.6), $ a month 16 / 40 / 34 (average 24.3), losses in a row 8, worst drop $268
+  target no target   76 trades, wins 13%, $ a trade -2.6 / -8.1 / 5.2 (all -2.5, t -0.2), $ a month -2 / -5 / 3 (average -1.6), losses in a row 18, worst drop $772
+  hours  2-11 New York   88 trades, wins 38%, $ a trade 19.3 / 9.7 / 9.5 (all 15.6, t 2.3), $ a month 15 / 7 / 7 (average 11.6), losses in a row 6, worst drop $211
+  hours  4-13 New York   84 trades, wins 38%, $ a trade 18.0 / 21.9 / 1.7 (all 16.5, t 2.4), $ a month 14 / 16 / 1 (average 11.7), losses in a row 8, worst drop $244
+  hours  3-10 New York   68 trades, wins 41%, $ a trade 27.7 / 18.8 / -1.0 (all 20.4, t 2.6), $ a month 16 / 11 / -1 (average 11.6), losses in a row 5, worst drop $178
+  hours  3- 8 New York   46 trades, wins 41%, $ a trade 30.3 / 24.7 / -7.2 (all 20.4, t 2.2), $ a month 11 / 8 / -3 (average 7.9), losses in a row 5, worst drop $165
+  hours  8-12 New York   38 trades, wins 37%, $ a trade 5.3 / 25.5 / 46.4 (all 15.5, t 1.5), $ a month 2 / 10 / 10 (average 5.0), losses in a row 6, worst drop $200
+  hours  7-12 New York   52 trades, wins 37%, $ a trade 5.7 / 26.0 / 33.1 (all 13.5, t 1.6), $ a month 3 / 13 / 9 (average 5.9), losses in a row 6, worst drop $200
+  hours  2-14 New York  102 trades, wins 36%, $ a trade 15.7 / 16.4 / 7.6 (all 14.2, t 2.3), $ a month 13 / 14 / 7 (average 12.2), losses in a row 7, worst drop $310
+  hours 12-24 New York   63 trades, wins 30%, $ a trade 9.6 / 4.8 / -3.6 (all 5.4, t 0.7), $ a month 5 / 2 / -3 (average 2.9), losses in a row 7, worst drop $230
+  hours  0- 3 New York   27 trades, wins 30%, $ a trade 2.2 / -10.9 / 33.0 (all 6.1, t 0.5), $ a month 0 / -3 / 9 (average 1.4), losses in a row 6, worst drop $198
+  years: 2017 263, 2018 68, 2019 31, 2020 211, 2021 211, 2022 163, 2023 64, 2024 363, 2025 -79, 2026 166 | 9 of 10 up | total $1,460, without the best 5 $962 | buys 20.2 a trade (n 48), sells 14.4 (n 34)
+  random entries with the same confluences: -0.5 a trade, wins 25%, as good 0.3%
+family luck F1: t 2.81, a shuffled family does as well 4.7% of the time
+family luck F3: t 2.75, a shuffled family does as well 6.1% of the time
+family luck F2: t 2.58, a shuffled family does as well 22.9% of the time

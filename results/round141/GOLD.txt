@@ -1,0 +1,81 @@
+=== GOLD 1m: 19,299 versions with enough trades | make money after the spread 0.0% | before the spread 71.3% | in every period 0 | average $-8.71 a trade, before the spread $0.05
+   CROSS ALL   :  6125, make money   0.0%, every period    0, average $ -9.98, before spread $ -0.05 | random candle: 1R $-10.39 / 2R $-10.27 / 3R $-10.25 / 5R $-10.21
+   CROSS TREND :  6125, make money   0.0%, every period    0, average $ -9.49, before spread $  0.18 | random candle: 1R $-9.99 / 2R $-9.79 / 3R $-9.71 / 5R $-9.58
+   CROSS CHECKS:  6125, make money   0.0%, every period    0, average $ -6.91, before spread $  0.02 | random candle: 1R $-7.28 / 2R $-7.04 / 3R $-6.96 / 5R $-6.74
+   PULL  ALL   :   312, make money   0.0%, every period    0, average $ -7.97, before spread $ -0.05 | random candle: 1R $-10.39 / 2R $-10.27 / 3R $-10.25 / 5R $-10.21
+   PULL  TREND :   308, make money   0.0%, every period    0, average $ -7.64, before spread $  0.05 | random candle: 1R $-9.99 / 2R $-9.79 / 3R $-9.71 / 5R $-9.58
+   PULL  CHECKS:   304, make money   1.3%, every period    0, average $ -5.46, before spread $  0.23 | random candle: 1R $-7.28 / 2R $-7.04 / 3R $-6.96 / 5R $-6.74
+   best: PULL 8/10 CHECKS 5: 130 signals, wins 24%, $ a trade -0.5 / 11.7 / 54.5, all 13.8 (before spread 20.0), t 1.9
+   best: PULL 8/10 CHECKS 3: 130 signals, wins 28%, $ a trade -7.3 / 1.1 / 35.4, all 3.5 (before spread 9.7), t 0.7
+   best: PULL 13/15 CHECKS 5: 144 signals, wins 17%, $ a trade -2.8 / 5.1 / 16.5, all 1.3 (before spread 7.9), t 0.2
+   best: PULL 8/10 CHECKS 2: 130 signals, wins 34%, $ a trade -9.6 / -1.1 / 29.3, all 0.5 (before spread 6.6), t 0.1
+=== GOLD 2m: 19,279 versions with enough trades | make money after the spread 0.0% | before the spread 48.5% | in every period 0 | average $-5.95 a trade, before the spread $0.15
+   CROSS ALL   :  6125, make money   0.0%, every period    0, average $ -7.12, before spread $ -0.27 | random candle: 1R $-7.55 / 2R $-7.52 / 3R $-7.54 / 5R $-7.53
+   CROSS TREND :  6125, make money   0.0%, every period    0, average $ -6.62, before spread $  0.13 | random candle: 1R $-7.26 / 2R $-7.12 / 3R $-7.08 / 5R $-6.88
+   CROSS CHECKS:  6125, make money   0.1%, every period    0, average $ -4.26, before spread $  0.59 | random candle: 1R $-5.15 / 2R $-4.97 / 3R $-4.86 / 5R $-4.42
+   PULL  ALL   :   308, make money   0.0%, every period    0, average $ -6.16, before spread $ -0.57 | random candle: 1R $-7.55 / 2R $-7.52 / 3R $-7.54 / 5R $-7.53
+   PULL  TREND :   304, make money   0.3%, every period    0, average $ -5.36, before spread $  0.07 | random candle: 1R $-7.26 / 2R $-7.12 / 3R $-7.08 / 5R $-6.88
+   PULL  CHECKS:   292, make money   0.3%, every period    0, average $ -3.23, before spread $  0.74 | random candle: 1R $-5.15 / 2R $-4.97 / 3R $-4.86 / 5R $-4.42
+   best: PULL 10/13 CHECKS 5: 139 signals, wins 19%, $ a trade 9.1 / -8.3 / -1.8, all 5.2 (before spread 9.1), t 0.8
+   best: PULL 25/30 TREND 5: 525 signals, wins 18%, $ a trade -2.8 / 4.2 / 11.1, all 1.9 (before spread 7.4), t 0.6
+   best: CROSS 49/50 CHECKS FLIP: 3749 signals, wins 28%, $ a trade 1.0 / -0.0 / 2.9, all 1.1 (before spread 6.2), t 0.4
+   best: CROSS 48/50 CHECKS FLIP: 3780 signals, wins 28%, $ a trade 0.5 / -0.1 / 3.5, all 1.0 (before spread 6.0), t 0.4
+=== GOLD 3m: 19,263 versions with enough trades | make money after the spread 1.4% | before the spread 59.4% | in every period 123 | average $-4.46 a trade, before the spread $0.44
+   CROSS ALL   :  6125, make money   0.0%, every period    0, average $ -5.64, before spread $ -0.16 | random candle: 1R $-6.22 / 2R $-6.21 / 3R $-6.23 / 5R $-6.23
+   CROSS TREND :  6125, make money   0.0%, every period    0, average $ -5.06, before spread $  0.36 | random candle: 1R $-5.97 / 2R $-5.84 / 3R $-5.74 / 5R $-5.50
+   CROSS CHECKS:  6125, make money   4.1%, every period  116, average $ -2.75, before spread $  1.15 | random candle: 1R $-4.20 / 2R $-4.00 / 3R $-3.71 / 5R $-3.18
+   PULL  ALL   :   304, make money   0.0%, every period    0, average $ -5.02, before spread $ -0.46 | random candle: 1R $-6.22 / 2R $-6.21 / 3R $-6.23 / 5R $-6.23
+   PULL  TREND :   304, make money   1.3%, every period    1, average $ -4.22, before spread $  0.24 | random candle: 1R $-5.97 / 2R $-5.84 / 3R $-5.74 / 5R $-5.50
+   PULL  CHECKS:   280, make money   7.9%, every period    6, average $ -2.84, before spread $  0.49 | random candle: 1R $-4.20 / 2R $-4.00 / 3R $-3.71 / 5R $-3.18
+   best: PULL 8/15 CHECKS 5: 678 signals, wins 18%, $ a trade 3.0 / 2.4 / 2.1, all 2.7 (before spread 6.0), t 0.9
+   best: PULL 10/25 CHECKS 5: 1289 signals, wins 18%, $ a trade 3.8 / 4.3 / -4.9, all 1.8 (before spread 5.1), t 0.9
+   best: CROSS 39/40 CHECKS FLIP: 3190 signals, wins 28%, $ a trade 2.1 / 0.0 / 4.0, all 2.1 (before spread 6.1), t 0.8
+   best: CROSS 37/43 CHECKS FLIP: 3159 signals, wins 28%, $ a trade 0.7 / 1.9 / 6.4, all 2.1 (before spread 6.1), t 0.8
+=== GOLD 4m: 19,243 versions with enough trades | make money after the spread 3.4% | before the spread 65.4% | in every period 124 | average $-3.62 a trade, before the spread $0.58
+   CROSS ALL   :  6125, make money   0.0%, every period    0, average $ -4.65, before spread $  0.02 | random candle: 1R $-5.41 / 2R $-5.44 / 3R $-5.46 / 5R $-5.43
+   CROSS TREND :  6125, make money   0.9%, every period    0, average $ -4.10, before spread $  0.53 | random candle: 1R $-5.16 / 2R $-5.06 / 3R $-4.92 / 5R $-4.60
+   CROSS CHECKS:  6125, make money   9.5%, every period  122, average $ -2.00, before spread $  1.35 | random candle: 1R $-3.60 / 2R $-3.43 / 3R $-3.03 / 5R $-2.45
+   PULL  ALL   :   304, make money   1.3%, every period    0, average $ -4.63, before spread $ -0.68 | random candle: 1R $-5.41 / 2R $-5.44 / 3R $-5.46 / 5R $-5.43
+   PULL  TREND :   296, make money   3.4%, every period    1, average $ -4.21, before spread $ -0.31 | random candle: 1R $-5.16 / 2R $-5.06 / 3R $-4.92 / 5R $-4.60
+   PULL  CHECKS:   268, make money   3.4%, every period    1, average $ -3.91, before spread $ -1.02 | random candle: 1R $-3.60 / 2R $-3.43 / 3R $-3.03 / 5R $-2.45
+   best: CROSS 3/34 CHECKS 5: 9025 signals, wins 17%, $ a trade 1.3 / -1.4 / 2.8, all 1.1 (before spread 4.2), t 1.3
+   best: PULL 30/34 TREND 5: 151 signals, wins 21%, $ a trade 7.3 / 1.2 / 22.6, all 8.5 (before spread 12.8), t 1.3
+   best: PULL 25/34 TREND 5: 613 signals, wins 19%, $ a trade 5.2 / -2.2 / 4.6, all 3.7 (before spread 7.8), t 1.2
+   best: CROSS 43/44 CHECKS FLIP: 2141 signals, wins 29%, $ a trade 5.2 / -3.3 / 7.3, all 3.9 (before spread 7.3), t 1.2
+=== GOLD 5m: 19,239 versions with enough trades | make money after the spread 5.9% | before the spread 72.9% | in every period 220 | average $-2.89 a trade, before the spread $0.80
+   CROSS ALL   :  6125, make money   0.0%, every period    0, average $ -3.90, before spread $  0.20 | random candle: 1R $-4.84 / 2R $-4.90 / 3R $-4.92 / 5R $-4.79
+   CROSS TREND :  6125, make money   2.5%, every period    0, average $ -3.32, before spread $  0.75 | random candle: 1R $-4.58 / 2R $-4.52 / 3R $-4.35 / 5R $-3.90
+   CROSS CHECKS:  6125, make money  15.2%, every period  205, average $ -1.33, before spread $  1.64 | random candle: 1R $-3.21 / 2R $-2.96 / 3R $-2.57 / 5R $-1.83
+   PULL  ALL   :   304, make money   0.7%, every period    0, average $ -4.69, before spread $ -1.16 | random candle: 1R $-4.84 / 2R $-4.90 / 3R $-4.92 / 5R $-4.79
+   PULL  TREND :   296, make money   5.4%, every period    4, average $ -3.98, before spread $ -0.52 | random candle: 1R $-4.58 / 2R $-4.52 / 3R $-4.35 / 5R $-3.90
+   PULL  CHECKS:   264, make money  12.9%, every period   11, average $ -2.54, before spread $  0.07 | random candle: 1R $-3.21 / 2R $-2.96 / 3R $-2.57 / 5R $-1.83
+   best: PULL 8/13 CHECKS 3: 215 signals, wins 33%, $ a trade 12.9 / 6.5 / 4.7, all 9.7 (before spread 12.3), t 2.3
+   best: PULL 8/13 CHECKS 5: 215 signals, wins 23%, $ a trade 14.8 / 6.3 / 7.7, all 11.5 (before spread 14.1), t 2.0
+   best: PULL 8/20 CHECKS 5: 801 signals, wins 20%, $ a trade 7.1 / -0.3 / 2.9, all 5.0 (before spread 7.6), t 1.8
+   best: PULL 30/34 TREND 5: 124 signals, wins 23%, $ a trade 17.0 / 9.7 / -2.6, all 11.5 (before spread 15.3), t 1.5
+TOTAL 96,555 versions, 467 make money in every period
+   5m PULL 8/13 CHECKS 3: 215 signals, wins 33%, 12.9 / 6.5 / 4.7, all 9.7, t 2.3
+   5m PULL 8/13 CHECKS 5: 215 signals, wins 23%, 14.8 / 6.3 / 7.7, all 11.5, t 2.0
+   5m PULL 8/13 TREND 5: 696 signals, wins 19%, 1.7 / 7.0 / 8.5, all 4.4, t 1.5
+   5m CROSS 26/44 CHECKS FLIP: 2179 signals, wins 29%, 3.9 / 0.1 / 7.4, all 3.8, t 1.3
+   4m PULL 30/34 TREND 5: 151 signals, wins 21%, 7.3 / 1.2 / 22.6, all 8.5, t 1.3
+   5m CROSS 33/37 CHECKS FLIP: 2127 signals, wins 29%, 2.7 / 1.7 / 9.3, all 3.8, t 1.3
+   5m CROSS 27/43 CHECKS FLIP: 2167 signals, wins 29%, 3.5 / 0.4 / 7.6, all 3.7, t 1.3
+   5m PULL 8/21 CHECKS 5: 871 signals, wins 19%, 4.4 / 1.0 / 1.9, all 3.3, t 1.3
+   5m CROSS 34/36 CHECKS FLIP: 2124 signals, wins 29%, 2.7 / 1.7 / 8.4, all 3.6, t 1.2
+   5m CROSS 23/50 CHECKS FLIP: 2200 signals, wins 29%, 3.2 / 0.2 / 7.8, all 3.5, t 1.2
+   5m PULL 5/21 CHECKS 5: 1591 signals, wins 18%, 3.4 / 0.8 / 0.3, all 2.3, t 1.2
+   5m CROSS 18/33 CHECKS FLIP: 3099 signals, wins 28%, 1.2 / 3.3 / 5.2, all 2.4, t 1.2
+   5m CROSS 19/31 CHECKS FLIP: 3109 signals, wins 28%, 1.4 / 3.9 / 3.7, all 2.4, t 1.2
+   5m CROSS 31/38 CHECKS FLIP: 2159 signals, wins 29%, 2.9 / 0.4 / 8.2, all 3.5, t 1.2
+   5m CROSS 33/36 CHECKS FLIP: 2145 signals, wins 29%, 2.8 / 0.6 / 8.1, all 3.4, t 1.2
+   5m CROSS 30/40 CHECKS FLIP: 2137 signals, wins 29%, 2.6 / 0.5 / 8.9, all 3.4, t 1.2
+   5m CROSS 30/39 CHECKS FLIP: 2163 signals, wins 29%, 2.7 / 0.6 / 8.3, all 3.4, t 1.2
+   5m CROSS 29/40 CHECKS FLIP: 2170 signals, wins 29%, 2.9 / 0.8 / 7.2, all 3.3, t 1.2
+   5m CROSS 24/48 CHECKS FLIP: 2193 signals, wins 29%, 2.5 / 0.5 / 8.6, all 3.3, t 1.2
+   5m CROSS 17/36 CHECKS FLIP: 3039 signals, wins 28%, 1.1 / 3.6 / 4.7, all 2.4, t 1.2
+   5m CROSS 32/37 CHECKS FLIP: 2149 signals, wins 29%, 2.6 / 0.4 / 8.5, all 3.3, t 1.2
+   5m PULL 5/20 CHECKS 5: 1502 signals, wins 18%, 3.2 / 0.4 / 0.7, all 2.2, t 1.1
+   5m CROSS 32/38 CHECKS FLIP: 2131 signals, wins 29%, 2.2 / 1.1 / 9.1, all 3.3, t 1.1
+   5m CROSS 23/26 CHECKS FLIP: 3076 signals, wins 28%, 1.2 / 3.6 / 3.9, all 2.2, t 1.1
+   5m PULL 15/20 CHECKS 5: 110 signals, wins 22%, 9.8 / 0.9 / 16.0, all 8.6, t 1.1

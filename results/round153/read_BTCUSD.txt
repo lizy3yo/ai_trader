@@ -1,0 +1,11 @@
+== BTCUSD: 73688 versions, 45% make money, average trade 2 (only the candles, any condition: 3); through the money limits 405, of these not mostly 20/50 trades 372
+   best 50 of 2015-22 made 123,034, then 2023-26 -16,969, still up 44%
+tf hours trend           line                 cond  tp   n  win    total   drop  per      p1      p2      p3  own   t   avg
+1h   all    4h         SMA 50 Heikin Ashi with you   5 104 32.7  71211.3 4465.2 14.3 38638.7 11448.9 21123.8  5.8 3.3 684.7
+1h   all    4h         SMA 50         RSI above 50   5 119 31.1  73509.5 4655.9 14.2 40396.4  9002.6 24110.5  7.6 3.2 617.7
+1h   all    4h         SMA 50           Above VWAP   5 115 32.2  77064.2 4902.9 14.1 46659.8  5547.6 24856.8  7.8 3.4 670.1
+1h   all    4h         SMA 50                 none   5 151 29.8  96717.4 6305.1 13.8 61671.6 13409.5 21636.3  7.3 3.3 640.5
+1h   all    4h Ichimoku cloud  London range broken   2 100 52.0  41762.9 2769.2 13.5 27507.4  6418.4  7837.1  7.0 3.8 417.6
+1h   all   any         SMA 50   Above daily 50 EMA   5 172 29.1 102004.8 7046.7 13.0 70485.6 21242.0 10277.2  5.8 3.3 593.1
+1h   all    4h         SMA 50       Above day open   5 101 29.7  68523.9 4777.6 12.9 50099.5  8601.3  9823.1  5.0 2.7 678.5
+1h   all    4h         SMA 50  Above daily 200 EMA   5 115 29.6  76697.8 5530.0 12.5 52341.8  6206.8 18149.2  7.0 2.9 666.9

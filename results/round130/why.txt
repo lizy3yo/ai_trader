@@ -1,0 +1,12 @@
+GOLD 5m: 1354 trades, average result per $750 risked: with spread $-89, without $-25 | middle stop 2.22, spread 8.8% of the stop
+GOLD 15m: 545 trades, average result per $750 risked: with spread $+93, without $+136 | middle stop 3.71, spread 5.5% of the stop
+GOLD 30m: 286 trades, average result per $750 risked: with spread $-62, without $-30 | middle stop 4.93, spread 3.7% of the stop
+GOLD 1h: 164 trades, average result per $750 risked: with spread $+164, without $+193 | middle stop 9.04, spread 2.4% of the stop
+BTCUSD 5m: 1099 trades, average result per $750 risked: with spread $+544, without $+1002 | middle stop 119.93, spread 18.2% of the stop
+BTCUSD 15m: 532 trades, average result per $750 risked: with spread $-74, without $+333 | middle stop 203.46, spread 11.0% of the stop
+BTCUSD 30m: 267 trades, average result per $750 risked: with spread $+1143, without $+1315 | middle stop 306.99, spread 7.5% of the stop
+BTCUSD 1h: 163 trades, average result per $750 risked: with spread $+1293, without $+1688 | middle stop 433.26, spread 4.9% of the stop
+ETHUSD 5m: 1183 trades, average result per $750 risked: with spread $+161, without $+1299 | middle stop 6.55, spread 40.7% of the stop
+ETHUSD 15m: 458 trades, average result per $750 risked: with spread $+255, without $+847 | middle stop 11.87, spread 23.8% of the stop
+ETHUSD 30m: 272 trades, average result per $750 risked: with spread $+582, without $+1081 | middle stop 19.35, spread 17.1% of the stop
+ETHUSD 1h: 165 trades, average result per $750 risked: with spread $+637, without $+731 | middle stop 28.40, spread 11.7% of the stop

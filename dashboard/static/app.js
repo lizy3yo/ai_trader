@@ -143,7 +143,44 @@ function syncCharts(a, b) {
 }
 
 /* ------------------------------------------------------------------ state */
-const S = { state: null, accounts: [], backtest: null, btCapital: null, results: null, stratKey: "portfolio", view: "overview" };
+const S = { state: null, accounts: [], backtest: null, btCapital: null, results: null, stratKey: "portfolio", view: "overview", set: null, btSet: null };
+
+/* ------------------------------------------------------------------ bot sets */
+const setBots = () => (S.state?.bots || []).filter((b) => b.set === S.set);
+const curSet = () => (S.state?.sets || []).find((x) => x.key === S.set);
+const isBeside = (key) => !!(S.state?.sets || []).find((x) => x.key === key)?.beside;      /* may run next to another set */
+const runningSet = (skipBeside = false) => { const b = (S.state?.bots || []).find((x) => x.running && !(skipBeside && isBeside(x.set))); return b && S.state.sets.find((x) => x.key === b.set); };
+/* First load: the set that is running, else the one picked last time, else the first. */
+function pickSet() {
+  if (S.set || !S.state?.sets) return;
+  let saved = null;
+  try { saved = localStorage.getItem("botSet"); } catch (_) { /* storage off */ }
+  S.set = runningSet()?.key || (S.state.sets.some((x) => x.key === saved) ? saved : S.state.sets[0].key);
+}
+function renderSetTabs() {
+  if (!S.state?.sets) return;
+  const html = S.state.sets.map((x) => {
+    const on = S.state.bots.some((b) => b.set === x.key && b.running);
+    return `<button type="button" data-set="${x.key}" aria-pressed="${x.key === S.set}">${esc(x.name)}${on ? '<span class="dot on"></span><span class="sr-only"> running</span>' : ""}</button>`;
+  }).join("");
+  for (const id of ["#setTabs", "#stratSets"]) { const el = $(id); if (el.dataset.sig !== html) { el.innerHTML = html; el.dataset.sig = html; } }
+}
+/* Why the selected set can't be started now, or "" when it can. */
+function setBlock() {
+  const m = S.state?.mt5 || {}, other = isBeside(S.set) ? null : runningSet(true);
+  if (!m.connected) return "Connect MetaTrader 5 first";
+  if (other && other.key !== S.set) return `Stop ${other.name} first: two sets together would double the same bets`;
+  if (curSet()?.demo_only && m.type !== "DEMO") return "This set is for demo accounts only";
+  return "";
+}
+async function chooseSet(key) {
+  S.set = key; S.stratKey = "portfolio";
+  try { localStorage.setItem("botSet", key); } catch (_) { /* storage off */ }
+  renderSetTabs(); renderTop();
+  if (S.view === "overview") renderOverview();
+  await show(S.view);
+  $(`${S.view === "strategies" ? "#stratSets" : "#setTabs"} [data-set="${key}"]`)?.focus();
+}
 
 function kpi(k, v, s = "", vcls = "", extra = "") {
   return `<div class="kpi ${extra}"><div class="k">${esc(k)}</div><div class="v ${vcls}">${v}</div>${s ? `<div class="s">${s}</div>` : ""}</div>`;
@@ -172,10 +209,10 @@ function renderTop() {
   const running = (st?.bots || []).filter((x) => x.running).length;
   const sb = $("#startAllBtn");
   if (sb.getAttribute("aria-busy") !== "true") {
-    $("span", sb).textContent = m.connected ? `Start bots on ${m.type}` : "Start bots";
+    $("span", sb).textContent = `Start ${curSet()?.name || "bots"}`;
     sb.className = "btn " + (m.type === "REAL" ? "danger" : "primary");
-    sb.disabled = !m.connected;
-    sb.title = m.connected ? "" : "Connect MetaTrader 5 first";
+    sb.disabled = !!setBlock();
+    sb.title = setBlock();
   }
   const xb = $("#stopAllBtn");
   if (xb.getAttribute("aria-busy") !== "true") {
@@ -210,14 +247,23 @@ function renderAcctSelect() {
 function renderOverview() {
   const st = S.state;
   if (!st) return;
-  const m = st.mt5 || {}, bots = st.bots || [];
+  const m = st.mt5 || {}, bots = setBots(), block = setBlock();
   const running = bots.filter((b) => b.running).length;
+  renderSetTabs();
+  $("#setNote").textContent = (curSet()?.note || "") + (m.connected && block ? ` ${block}.` : "");
+  const go = $("#setStartBtn");
+  if (go.getAttribute("aria-busy") !== "true") {
+    $("span", go).textContent = running === bots.length ? "All running" : bots.length === 1 ? "Start bot" : `Start all ${bots.length}`;
+    go.className = "btn sm " + (m.type === "REAL" ? "danger" : "primary");
+    go.disabled = !!block || running === bots.length;
+    go.title = block;
+  }
   $("#ovKpis").innerHTML = m.connected ? [
     kpi("Equity", usd(m.equity), `Balance ${usd(m.balance)}`, "", "lead"),
     kpi("Floating P&L", susd(m.profit), `${st.positions.length} open bot position${st.positions.length === 1 ? "" : "s"}`, cls(m.profit)),
     kpi("Today realized", susd(st.today_realized), "Bot trades, server day", cls(st.today_realized)),
     kpi("Free margin", usd(m.free_margin), `${esc(m.company || "")}, leverage 1:${m.leverage ?? "—"}`),
-    kpi("Bots running", `${running} of ${bots.length}`, `${bots.filter((b) => b.tradable).length} can trade at ${usd(st.account?.capital, 0)}`),
+    kpi("Bots running", `${running} of ${bots.length}`, `${esc(curSet()?.name || "")}, ${bots.filter((b) => b.tradable).length} can trade at this balance`),
   ].join("") : kpi("MetaTrader 5", "Offline", esc(m.error || "Open the MT5 terminal and log in."));
 
   $("#botTable").innerHTML = `<thead><tr><th>Strategy</th><th>Style</th><th>Status</th><th class="num">Risk / trade</th>
@@ -228,8 +274,8 @@ function renderOverview() {
       if (b.account_mismatch) status += ` <span class="badge warn">Other account</span>`;
       const act = b.running
         ? `<button class="btn sm" type="button" data-stop="${b.key}">${ic("stop")}<span>Stop</span></button>`
-        : b.tradable ? `<button class="btn sm" type="button" data-start="${b.key}" ${m.connected ? "" : 'disabled title="Connect MetaTrader 5 first"'}>${ic("play")}<span>Start</span></button>`
-          : `<span class="cell-sub">Needs ${usd(b.min_capital, 0)} capital</span>`;
+        : b.tradable ? `<button class="btn sm" type="button" data-start="${b.key}" ${block ? `disabled title="${esc(block)}"` : ""}>${ic("play")}<span>Start</span></button>`
+          : `<span class="cell-sub">Needs ${usd(b.min_capital, 0)}</span>`;
       return `<tr><td><div class="cell-name">${esc(b.name)}</div><div class="cell-sub">${esc(b.symbol)}, ${esc(b.timeframe)}</div></td>
         <td>${esc(b.style)}</td><td>${status}</td><td class="num">${usd(b.risk_per_trade)}</td>
         <td class="num">${b.positions}</td><td class="num ${cls(b.floating)}">${b.positions ? susd(b.floating) : "—"}</td>
@@ -243,7 +289,7 @@ function positionsTable(ps) {
   const head = `<thead><tr><th>Strategy</th><th>Symbol</th><th>Side</th><th class="num">Lots</th><th class="num">Open</th>
     <th class="num">Price</th><th class="num">Stop</th><th class="num">Target</th><th>Opened</th><th class="num">P&L</th></tr></thead>`;
   if (!ps?.length) return head + `<tbody><tr><td colspan="10" class="empty">No open positions. Running bots open trades when their setup appears.</td></tr></tbody>`;
-  const name = (k) => (S.state?.bots || []).find((b) => b.key === k)?.name || k;
+  const name = (k) => { const b = (S.state?.bots || []).find((x) => x.key === k); return b ? `${b.name} (${b.set_name})` : k; };
   return head + "<tbody>" + ps.map((p) => `<tr><td>${esc(name(p.bot))}</td><td>${esc(p.symbol)}</td>
     <td>${side(p.side)}</td><td class="num">${num(p.lots)}</td>
     <td class="num">${num(p.open_price)}</td><td class="num">${num(p.price)}</td><td class="num">${p.sl ? num(p.sl) : "—"}</td>
@@ -264,7 +310,7 @@ function renderOverviewCharts() {
   const bt = S.backtest;
   if (!bt) return;
   const p = bt.portfolio, recent = p.periods.find((x) => x.period === "2025-26");
-  $("#ovExpNote").textContent = `${p.included.length} strategies at ${usd(bt.capital, 0)} capital`;
+  $("#ovExpNote").textContent = `${bt.set_name}, ${p.included.length} bot${p.included.length === 1 ? "" : "s"} at ${usd(bt.capital, 0)}`;
   const rows = bt.strategies.filter((s) => s.tradable).map((s) => ({ name: s.name, v: s.metrics.per_month || 0 }));
   const max = Math.max(1, ...rows.map((x) => Math.abs(x.v)));
   $("#ovExpected").innerHTML = `<div class="exp-row">
@@ -279,10 +325,11 @@ function renderOverviewCharts() {
 
 /* ------------------------------------------------------------------ strategies */
 function renderStrategies() {
+  renderSetTabs();
   if (S.btError) { $("#stratHead").innerHTML = errorState(S.btError, "strategies"); return; }
   const bt = S.backtest;
   if (!bt) return;
-  const tabs = [{ key: "portfolio", name: "Portfolio" }, ...bt.strategies.map((s) => ({ key: s.key, name: s.name, na: !s.tradable }))];
+  const tabs = [{ key: "portfolio", name: "All together" }, ...bt.strategies.map((s) => ({ key: s.key, name: s.name, na: !s.tradable }))];
   $("#stratTabs").innerHTML = tabs.map((t) => `<button type="button" data-strat="${t.key}" aria-pressed="${t.key === S.stratKey}" class="${t.na ? "na" : ""}"
     ${t.na ? 'title="Needs more capital than this simulation"' : ""}>${esc(t.name)}</button>`).join("");
   const isPort = S.stratKey === "portfolio";
@@ -293,9 +340,9 @@ function renderStrategies() {
   if (isPort) {
     const inc = bt.strategies.filter((x) => x.tradable).map((x) => esc(x.name));
     const exc = bt.strategies.filter((x) => !x.tradable).map((x) => `${esc(x.name)} (needs ${usd(x.min_capital, 0)})`);
-    $("#stratHead").innerHTML = `<div><div class="strat-title">All strategies together <span class="badge ok">Portfolio</span></div>
-      <div class="tags"><span class="tag">${inc.length} strategies</span><span class="tag">2% risk each</span><span class="tag">Fixed size, no compounding</span><span class="tag">XM spreads + swaps</span></div>
-      <p>Every strategy that can trade at ${usd(bt.capital, 0)} runs on the same account, each risking 2% of the capital per trade.</p></div>
+    $("#stratHead").innerHTML = `<div><div class="strat-title">${esc(bt.set_name)} <span class="badge ok">All together</span></div>
+      <div class="tags"><span class="tag">${inc.length} bots</span><span class="tag">${num(bt.strategies[0].risk_pct, 1).replace(".0", "")}% risk each</span><span class="tag">Fixed size, no compounding</span><span class="tag">XM spreads + swaps</span></div>
+      <p>Every bot of this set that can trade at ${usd(bt.capital, 0)} runs on the same account, each risking ${num(bt.strategies[0].risk_pct, 1).replace(".0", "")}% per trade.</p></div>
       <div><div class="lbl">Included</div><p>${inc.join(", ") || "None"}</p>${exc.length ? `<div class="lbl">Left out at this capital</div><p>${exc.join(", ")}</p>` : ""}</div>`;
   } else {
     const st = s.status === "Proven" ? "ok" : s.status === "Strong" ? "demo" : "warn";
@@ -324,9 +371,10 @@ function renderStrategies() {
   syncCharts(eq, dd);
   histChart("stratMonthly", d.series.monthly);
 
+  $("#stratPeriodNote").textContent = curSet()?.seen ? "All years were known when this rule was picked, so none is an unseen exam" : "Built on 2017-22, checked on 2023-24, unseen exam 2025-26";
   $("#stratPeriods").innerHTML = `<thead><tr><th>Period</th><th class="num">Trades</th><th class="num">Net</th><th class="num">Per month</th>
     <th class="num">Per trade</th><th class="num">Win rate</th></tr></thead><tbody>` + d.periods.map((p) =>
-    `<tr><td>${esc(p.period)}${p.period === "2025-26" ? ' <span class="cell-sub">unseen</span>' : ""}</td><td class="num">${p.trades}</td>
+    `<tr><td>${esc(p.period)}${p.period === "2025-26" && !curSet()?.seen ? ' <span class="cell-sub">unseen</span>' : ""}</td><td class="num">${p.trades}</td>
      <td class="num ${cls(p.net)}">${susd(p.net, 0)}</td><td class="num ${cls(p.per_month)}">${susd(p.per_month, 0)}</td>
      <td class="num ${cls(p.per_trade)}">${susd(p.per_trade)}</td><td class="num">${pct(p.win_rate)}</td></tr>`).join("") + "</tbody>";
 
@@ -360,7 +408,7 @@ function renderResults() {
     $("#resTrades").innerHTML = `<tbody><tr><td class="empty">Connect MetaTrader 5 to load the trade history.</td></tr></tbody>`;
     return;
   }
-  const m = r.metrics;
+  const m = r.metrics, shown = r.per_bot.filter((b) => b.trades || b.set === S.set);     /* the picked set, plus any bot that has traded */
   $("#resKpis").innerHTML = [
     kpi("Net P&L (bots)", susd(m.net_profit), `${num(m.trades || 0, 0)} closed trades`, cls(m.net_profit), "lead"),
     kpi("Account", esc(r.account?.label || "—"), `${r.mt5.login} ${typeBadge(r.mt5.type)}`, "text"),
@@ -374,7 +422,7 @@ function renderResults() {
 
   $("#resCompare").innerHTML = `<thead><tr><th>Strategy</th><th class="num">Trades</th><th class="num">Live</th>
     <th class="num">Backtest</th><th class="num">Win live</th><th class="num">Win test</th><th class="num">Net</th></tr></thead><tbody>` +
-    (r.per_bot.length ? r.per_bot.map((b) => {
+    (shown.length ? shown.map((b) => {
       const flag = b.trades >= 30 && b.per_trade != null && b.expected_per_trade != null && b.per_trade < b.expected_per_trade * 0.25;
       return `<tr><td>${esc(b.name)} ${flag ? `<span class="badge warn" title="Live per-trade result is under a quarter of the backtest after 30+ trades">${ic("alert")}Below test</span>` : ""}</td><td class="num">${b.trades}</td>
       <td class="num ${cls(b.per_trade)}">${susd(b.per_trade)}</td><td class="num">${susd(b.expected_per_trade)}</td>
@@ -382,9 +430,9 @@ function renderResults() {
     }).join("") : `<tr><td colspan="7" class="empty">No bot has closed a trade on this account yet.</td></tr>`) + `</tbody>`;
 
   const f = $("#resFilter");
-  const sig = r.per_bot.map((b) => b.key).join();
+  const sig = shown.map((b) => b.key).join();
   if (f.dataset.sig !== sig) {
-    f.innerHTML = '<option value="">All bots</option>' + r.per_bot.map((b) => `<option value="${b.key}">${esc(b.name)}</option>`).join("");
+    f.innerHTML = '<option value="">All bots</option>' + shown.map((b) => `<option value="${b.key}">${esc(b.name)}</option>`).join("");
     f.dataset.sig = sig;
   }
   const rows = r.trades.filter((t) => !f.value || t.bot === f.value);
@@ -416,29 +464,34 @@ function renderAccounts() {
 
 /* ------------------------------------------------------------------ actions */
 async function startBots(keys, btn) {
-  const st = S.state, m = st.mt5, cap = st.account?.capital;
+  const st = S.state, m = st.mt5, block = setBlock();
+  if (block) { toast(block + ".", "err"); return; }
   const list = st.bots.filter((b) => keys.includes(b.key) && !b.running && b.tradable);
-  if (!list.length) { toast("Nothing to start: every bot that can trade at this capital is already running."); return; }
+  if (!list.length) { toast("Nothing to start: every bot that can trade at this balance is already running."); return; }
+  const small = st.bots.filter((b) => keys.includes(b.key) && !b.running && !b.tradable);
+  const left = new Set(st.positions.map((p) => st.bots.find((b) => b.key === p.bot)).filter((b) => b && b.set !== S.set && !b.running).map((b) => b.set_name));
   const real = m.type === "REAL";
   const html = `<div class="summary-list"><span>Account</span><span>${esc(st.account?.label || "")} (${m.login}) ${typeBadge(m.type)}</span>
-      <span>Server</span><span>${esc(m.server)}</span><span>Capital</span><span class="mono">${usd(cap, 0)}</span>
-      <span>Risk per trade</span><span><span class="mono">${usd(cap * 0.02)}</span> (2%) per bot</span>
-      <span>Bots</span><span>${list.map((b) => esc(b.name)).join("<br>")}</span></div>
+      <span>Server</span><span>${esc(m.server)}</span><span>Bot set</span><span>${esc(curSet().name)}</span>
+      <span>Risk per trade</span><span><span class="mono">${usd(list[0].risk_per_trade)}</span> (${num(list[0].risk_pct, 1).replace(".0", "")}% of the balance) per bot</span>
+      <span>Bots</span><span>${list.map((b) => esc(b.name)).join("<br>")}</span>
+      ${small.length ? `<span>Left out</span><span>${small.map((b) => `${esc(b.name)}, needs ${usd(b.min_capital, 0)}`).join("<br>")}</span>` : ""}</div>
+      ${left.size ? `<p><b>Trades from ${esc([...left].join(" and "))} are still open.</b> No bot is managing them; only their stop-loss is. They add to the risk of this set.</p>` : ""}
       ${real ? `<p><b>This is a real-money account.</b> The bots will place real trades. Type the account number <b class="mono">${m.login}</b> to confirm.</p>
         <label class="sr-only" for="confirmLogin">Account number</label>
         <input id="confirmLogin" class="confirm-input" inputmode="numeric" autocomplete="off" placeholder="${m.login}">`
       : `<p class="muted">Bots keep running in the background after you close this page. Stop them here at any time; open positions keep their stop-loss on the broker's server.</p>`}`;
-  const ans = await modal({ title: real ? "Start bots on a real account" : "Start bots on demo", html, okText: real ? "Start real trading" : "Start", danger: real, requireText: real ? m.login : null });
+  const ans = await modal({ title: real ? "Start bots on a real account" : keys.length > 1 ? `Start ${curSet().name} on demo?` : `Start ${list[0].name} on demo?`, html, okText: real ? "Start real trading" : "Start", danger: real, requireText: real ? m.login : null });
   if (ans == null) return;
   const confirm = real ? ans : undefined;
   await busy(btn, async () => {
     try {
       if (keys.length > 1) {
-        const r = await api("/api/bots/start-all", { method: "POST", body: { confirm } });
+        const r = await api("/api/bots/start-all", { method: "POST", body: { set: S.set, confirm } });
         const bad = r.results.filter((x) => !x.ok);
         toast(`Started ${r.results.filter((x) => x.ok).length} bot(s)` + (bad.length ? `; ${bad.length} not started` : ""), bad.length ? "err" : "ok");
       } else {
-        const r = await api(`/api/bots/${keys[0]}/start`, { method: "POST", body: { confirm } });
+        const r = await api(`/api/bots/${list[0].key}/start`, { method: "POST", body: { confirm } });
         toast(r.message, "ok");
       }
     } catch (e) { toast(e.message, "err"); }
@@ -492,7 +545,7 @@ async function editAccount(login) {
   const a = S.accounts.find((x) => x.login === Number(login));
   const html = `<div class="form"><label class="field">Name<input id="edLabel" value="${esc(a.label)}" autocomplete="off"></label>
     <label class="field">Capital the bots trade ($)<input id="edCap" type="number" inputmode="numeric" min="1" value="${esc(a.capital)}">
-    <span class="hint">2% of the capital is risked per trade. Stop this account's bots before changing it.</span></label></div>`;
+    <span class="hint">Used for the backtest figures and the daily loss limit. Bots size trades from the live balance. Stop this account's bots before changing it.</span></label></div>`;
   const ok = await modal({ title: `Edit ${a.label}`, html, okText: "Save" });
   if (!ok) return;
   const label = $("#edLabel").value.trim(), capital = Number($("#edCap").value);
@@ -548,7 +601,7 @@ form.addEventListener("submit", async (e) => {
 
 /* ------------------------------------------------------------------ data loading */
 async function refreshState() {
-  try { S.state = await api("/api/state"); S.stateError = null; }
+  try { S.state = await api("/api/state"); S.stateError = null; pickSet(); }
   catch (e) {
     if (!S.state) { $("#ovKpis").innerHTML = `<div class="kpi">${errorState(e.message, "all")}</div>`; }
     else if (S.stateError !== e.message) toast(`Lost contact with the dashboard server: ${e.message}`, "err");
@@ -566,10 +619,10 @@ async function loadAccounts() {
 }
 async function loadBacktest(capital) {
   const cap = capital || S.state?.account?.capital || 0;
-  if (S.backtest && S.btCapital === cap) return;
+  if (S.backtest && S.btCapital === cap && S.btSet === S.set) return;
   try {
-    S.backtest = await api(`/api/backtest?capital=${encodeURIComponent(cap)}`);
-    S.btCapital = cap; S.btError = null;
+    S.backtest = await api(`/api/backtest?capital=${encodeURIComponent(cap)}&set=${encodeURIComponent(S.set || "team")}`);
+    S.btCapital = cap; S.btSet = S.set; S.btError = null;
     if (!$("#simCapital").value || !capital) $("#simCapital").value = Math.round(S.backtest.capital);
   } catch (e) { S.btError = e.message; }
 }
@@ -596,7 +649,7 @@ function paintLoading(view) {
 
 /* ------------------------------------------------------------------ router */
 async function show(view) {
-  if (!["overview", "strategies", "results", "invest", "accounts"].includes(view)) view = "overview";
+  if (!["overview", "strategies", "results", "byhand", "invest", "accounts"].includes(view)) view = "overview";
   S.view = view;
   document.querySelectorAll(".view").forEach((v) => (v.hidden = v.id !== `view-${view}`));
   document.querySelectorAll(".nav a").forEach((a) => {
@@ -617,6 +670,8 @@ async function show(view) {
   } else if (view === "accounts") {
     await loadAccounts();
     renderAccounts();
+  } else if (view === "byhand") {
+    await window.ByHand?.show();
   } else if (view === "invest") {
     await window.Invest?.show();
   }
@@ -626,7 +681,8 @@ async function show(view) {
 document.addEventListener("click", (e) => {
   const t = e.target.closest("button");
   if (!t) return;
-  if (t.dataset.start) startBots([t.dataset.start], t);
+  if (t.dataset.set) chooseSet(t.dataset.set);
+  else if (t.dataset.start) startBots([t.dataset.start], t);
   else if (t.dataset.stop) stopBot(t.dataset.stop, t);
   else if (t.dataset.log) showLog(t.dataset.log);
   else if (t.dataset.strat) { S.stratKey = t.dataset.strat; renderStrategies(); }
@@ -635,7 +691,7 @@ document.addEventListener("click", (e) => {
   else if (t.dataset.remove) removeAccount(t.dataset.remove);
   else if (t.dataset.retry) { S.btError = null; S.backtest = null; t.dataset.retry === "all" ? refreshAll() : show(S.view); }
 });
-$("#startAllBtn").addEventListener("click", (e) => S.state && startBots(S.state.bots.map((b) => b.key), e.currentTarget));
+for (const id of ["#startAllBtn", "#setStartBtn"]) $(id).addEventListener("click", (e) => S.state && startBots(setBots().map((b) => b.key), e.currentTarget));
 $("#stopAllBtn").addEventListener("click", (e) => stopAll(e.currentTarget));
 $("#drawerClose").addEventListener("click", () => $("#drawer").close());
 $("#drawer").addEventListener("click", (e) => { if (e.target === e.currentTarget) e.currentTarget.close(); });

@@ -1,0 +1,65 @@
+/* Trade by hand page: verdict, rules, trade drawing and the month table. */
+.bh-seg { align-self: flex-start; }
+.bh-verdict { display: grid; gap: 6px; }
+.bh-verdict p { margin: 0; max-width: 80ch; font-size: var(--fs-sm); }
+.bh-rules { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px 32px; }
+.bh-rules h4 { margin: 0 0 8px; font-size: var(--fs-sm); font-weight: 600; }
+.bh-rules ol { margin: 0; padding-left: 20px; display: grid; gap: 8px; font-size: var(--fs-sm); max-width: 62ch; }
+.bh-rules li::marker { color: var(--subtle); }
+.bh-scroll { overflow-x: auto; }
+#bhChart { display: block; width: 100%; min-width: 640px; height: auto; }
+#bhChart text { font: 500 12px var(--ff-sans); fill: var(--ink); }
+#bhChart text.q { fill: var(--subtle); }
+#bhLegend { margin-top: 8px; display: flex; flex-wrap: wrap; gap: 6px 18px; font-size: var(--fs-xs); color: var(--subtle); }
+#bhLegend i { display: inline-block; width: 18px; height: 3px; border-radius: 2px; margin-right: 6px; vertical-align: middle; }
+.bh-text { margin: 10px 0 0; font-size: var(--fs-sm); max-width: 80ch; }
+#bhBest { margin: 0 0 10px; }
+.bh-foot { margin: 12px 0 0; }
+.bh-months { min-width: 860px; border-collapse: separate; border-spacing: 2px; }
+.bh-months th { text-align: right; border: 0; padding: 6px 8px; }
+.bh-months tbody th { font-family: var(--ff-mono); position: sticky; left: 0; z-index: 1; }
+.bh-months td { text-align: right; border: 0; padding: 7px 5px; border-radius: var(--radius-sm); font-family: var(--ff-mono); font-size: var(--fs-xs); }
+.bh-months td.up, .bh-months td.down { color: var(--ink); background: color-mix(in srgb, var(--tone) var(--a), var(--surface)); }
+.bh-months td.up { --tone: var(--up); }
+.bh-months td.down { --tone: var(--down); }
+.bh-months tbody tr:hover td.up, .bh-months tbody tr:hover td.down { background: color-mix(in srgb, var(--tone) var(--a), var(--surface)); }
+.bh-months td.total { font-weight: 600; font-size: var(--fs-sm); }
+.bh-months td small { display: block; margin-top: 2px; font: 400 var(--fs-xs) var(--ff-sans); color: var(--subtle); white-space: nowrap; }
+.bh-months td.none { color: var(--subtle); }
+#bhFrameTable tbody th { position: static; color: var(--ink); font-size: var(--fs-sm); font-weight: 600; border-bottom: 1px solid var(--line); }
+#bhFrameTable tbody tr:last-child th { border-bottom: 0; }
+#bhFrameTable .bh-now th { box-shadow: inset 3px 0 0 var(--pop); }
+#bhFrameTable .bh-now th, #bhFrameTable .bh-now td { background: var(--raised); }
+/* "Take it or skip it" of the gold 15m tab */
+#bhPick { display: grid; gap: 10px; margin-bottom: 14px; }
+#bhPick[hidden], #bhMore[hidden] { display: none; }
+.bh-row { display: flex; gap: 12px; align-items: baseline; }
+.bh-k { flex: 0 0 56px; font-size: var(--fs-sm); font-weight: 600; }
+.bh-chips { display: flex; flex-wrap: wrap; gap: 6px; }
+.bh-chips button { min-height: 32px; padding: 5px 11px; border: 1px solid var(--line); border-radius: var(--radius-sm); background: transparent; color: var(--subtle); font: 500 var(--fs-sm) var(--ff-sans); cursor: pointer; }
+.bh-chips button:hover { color: var(--ink); }
+.bh-chips button[aria-pressed="true"] { background: var(--overlay); color: var(--ink); border-color: var(--pop); }
+.bh-why { margin: 4px 0 0; padding: 10px 12px; border-radius: var(--radius-sm); background: color-mix(in srgb, var(--tone) 14%, var(--surface)); color: var(--ink); font-size: var(--fs-sm); max-width: 100ch; }
+.bh-why.up, .bh-check .up { --tone: var(--up); }
+.bh-why.down, .bh-check .down { --tone: var(--down); }
+.bh-why b { color: var(--tone); }
+.bh-two { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px 32px; margin: 18px 0; }
+.bh-one { max-width: 560px; margin: 18px 0; }
+#bhMore h4 { margin: 0 0 8px; font-size: var(--fs-sm); font-weight: 600; }
+#bhMore p { font-size: var(--fs-sm); margin: 8px 0 0; }
+.bh-check { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; font-size: var(--fs-sm); }
+.bh-check li { display: grid; grid-template-columns: 20px 1fr; color: var(--ink); }
+.bh-check li > span:first-child { color: var(--tone, var(--subtle)); font-weight: 700; }
+.bh-check li.none { color: var(--subtle); }
+.bh-c4 { display: block; width: 100%; height: auto; }
+.bh-lg { display: flex; flex-wrap: wrap; gap: 6px 18px; font-size: var(--fs-xs); color: var(--subtle); margin-top: 6px; }
+.bh-lg i { display: inline-block; width: 18px; height: 3px; border-radius: 2px; margin-right: 6px; vertical-align: middle; }
+#bhMore tr.bh-now td { background: var(--raised); font-weight: 600; }
+#bhMore .bh-gap { margin-bottom: 20px; }
+.bh-lines { margin-top: 20px; }
+.bh-lines p { margin: 8px 0 0; font-size: var(--fs-sm); }
+.bh-lines td b { display: inline-block; width: 18px; }
+.bh-lines td b.up { color: var(--up); }
+.bh-lines td b.down { color: var(--down); }
+.bh-hours tr.bh-now td { background: var(--raised); font-weight: 600; }
+.bh-hours .table-wrap { margin-top: 10px; max-width: 760px; }

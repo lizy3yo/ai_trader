@@ -1,0 +1,5 @@
+gold 1m: every period 0, neighbours too 0
+gold 2m: every period 0, neighbours too 0
+gold 3m: every period 123, neighbours too 112
+gold 4m: every period 124, neighbours too 120
+gold 5m: every period 220, neighbours too 208, another market too 183 {'US100Cash': 175, 'BTCUSD': 16}, kinds {('CROSS', 2, 'FLIP'): 175, ('PULL', 2, 5): 7, ('PULL', 2, 3): 1}, on two markets 8; pullbacks: [((5, 20), 5, ['US100Cash']), ((5, 21), 5, ['US100Cash']), ((8, 13), 3, ['US100Cash']), ((8, 13), 5, ['US100Cash']), ((8, 21), 5, ['US100Cash']), ((8, 25), 5, ['US100Cash']), ((8, 30), 5, ['US100Cash']), ((15, 20), 5, ['BTCUSD', 'US100Cash'])]

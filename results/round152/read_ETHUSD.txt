@@ -1,0 +1,8 @@
+== ETHUSD: 3189 versions, 9% make money, average trade -181 | sweep better than the same inverse gap with no sweep in 66%, by +34 a trade | up in all 3 periods 21, of these 5+ per $100: 0
+   best 50 of 2015-22 made 47,013, then 2023-26 -37,709, still up 18%
+1h DAY NOW   ATR with 3-10    5R 0 132 28.0 321.7 281.1 42459.1 12234.5 3.1 31807.4   946.5 9705.1
+1h DAY NOW SWEEP with 3-10    2R 0 142 42.3 164.8 176.5 23402.5  6887.6 3.1 14873.6  4763.9 3765.0
+1h DAY NOW   ATR with 3-10    2R 0 141 41.1 146.2 136.6 20620.1  6188.5 3.0 11981.0  4757.3 3881.8
+1h OWN NOW SWEEP  any 3-10    2R 0 691 37.8  74.7  16.4 51636.4 15587.2 3.0 30422.1 15558.8 5655.5
+1h  H4 NOW SWEEP  any 3-10 SWING 0 212 60.4 114.2 108.1 24218.4  7588.0 2.9 20374.3   546.4 3297.7
+1h DAY NOW   ATR with  all SWING 1 137 46.0 148.0 150.9 20277.0  7497.3 2.4 11285.7  7460.0 1531.4

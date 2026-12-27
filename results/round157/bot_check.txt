@@ -1,0 +1,7 @@
+research 2084 | bot 2081 | both 2080, same side 2080, stop within 2% 2080
+only research ['2018-10-01', '2020-08-03', '2021-03-18', '2026-03-18']
+only bot ['2020-03-09']
+live-size history, different answers: 0
+bot backtest: 2076 trades, 34% won, $303,312 at $750 | research $327,409
+{2016: 11542, 2017: 27553, 2018: 46933, 2019: 36679, 2020: 18647, 2021: 44768, 2022: 52716, 2023: 15409, 2024: 23921, 2025: 16864, 2026: 8279} 
+ {'sl': 1307, 'signal': 624, 'tp': 145} held over midnight New York: 0

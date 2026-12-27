@@ -1,0 +1,75 @@
+# ============================================================
+# BREAKOUT TEAM, window 3 of 6: Breakout, Ethereum. DEMO ONLY.
+# Same rules as config_eth_keltner.yaml; changed: a 2 ATR stop instead of 3 (rounds 124 and 131). Risks 2% of the WHOLE account balance per trade.
+# Do NOT run together with config_eth_keltner.yaml or any other version of this bot: that doubles the bet.
+# Plan + results: results/ROUND131_PLAN.md. Start the team with run_breakout_team.bat.
+# ============================================================
+
+mt5:
+  login: 0
+  password: ""
+  server: ""
+  terminal_path: ""
+  reconnect: true       # attach again by itself after a lost connection (never opens MT5)
+  demo_only: true       # refuses to trade on a real-money account
+
+symbol: "ETHUSD"
+magic: 620163            # unique - never share a magic between configs
+
+capital:
+  allocated: 1650.0
+  hard_max: 1650.0
+  compound: account     # size off the WHOLE account balance
+
+risk:
+  base_risk_pct: 2.0      # about $33 on $1,650 (round 131)
+  max_risk_pct: 2.0
+  step_up_pct: 0.0
+  step_up_after_wins: 3
+  drop_to_base_on_loss: true
+  daily_loss_limit: 100.0      # 6% of $1,650, this bot only
+  close_positions_on_limit: true
+  max_open_positions: 1
+  max_spread_points: 8000
+  min_equity_stop: 100.0
+
+strategy:
+  name: "lt_keltner"
+  params:
+    n: 24                 # EMA(24) middle line
+    k: 2.0                # bands = EMA +/- 2 x ATR(24)
+    side: "long"
+    trend: 0
+    exit: "mid"           # exit after a close below the middle line
+  timeframe: "H4"
+  ema_trend: 200          # unused (trend: 0)
+  atr_period: 24
+  atr_sl_mult: 2.0         # stop-loss = 2 x ATR, as in the by-hand breakout setup
+  atr_tp_mult: 50.0       # effectively no target: the middle-line rule exits
+  cooldown_bars: 0
+
+session:
+  keep_awake: true        # Windows does not go to sleep by itself while the bot runs
+  log_checks: true        # the log shows how fast each closed candle was checked
+  trade_start: "00:00"
+  trade_end: "23:59"
+  friday_close: "23:59"
+  weekends: true          # crypto trades 7 days a week
+  poll_seconds: 10
+
+tracking:
+  db_path: "data/trades_team_eth.db"
+  csv_path: "data/trades_team_eth.csv"
+
+backtest:
+  data_csv: "data/ethusd_h4.csv"
+  bars: 20000
+  spread_points: 300
+  use_bar_spread: true
+  spread_ref_price: 2234.34
+  commission_per_lot: 0.0
+  swap_long_points: -93.43
+  swap_short_points: -62.29
+  swap_triple_weekday: -1
+  swap_ref_price: 2234.34
+  swap_every_day: true

@@ -1,0 +1,8 @@
+== US500Cash: 3240 versions, 38% make money, average trade -4 | sweep better than the same inverse gap with no sweep in 76%, by +41 a trade | up in all 3 periods 192, of these 5+ per $100: 2
+   best 50 of 2015-22 made 75,075, then 2023-26 -12,368, still up 40%
+15m  H1 RETEST   ATR with  all SWING 2 335 33.1 166.8 171.1 55875.1  8266.9 5.7 37221.8 14948.2  3705.2
+15m DAY    NOW   ATR with 3-10   BIG 1 102 34.3 548.5 535.9 55950.9  9258.3 5.1 32107.7  4834.3 19008.9
+15m  H4 RETEST SWEEP  any 3-10 SWING 0 251 50.6 153.1 153.1 38415.9  6606.7 4.9 31081.5   814.4  6520.1
+15m DAY    NOW   ATR with 3-10    5R 0 107 32.7 529.9 506.2 56701.8 10008.3 4.8 39811.0  1240.3 15650.5
+15m DAY    NOW SWEEP with 3-10   BIG 1 100 36.0 449.0 437.1 44899.9  8309.3 4.6 30034.1   138.4 14727.4
+15m OWN RETEST   ATR with 3-10 SWING 2 270 30.4 139.9 137.6 37765.5  7217.4 4.4 31851.7  2459.5  3454.4

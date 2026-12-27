@@ -1,0 +1,16 @@
+gold 1h NOW:   164 trades, wins  21%, $ a month 3 / 21 / 20 (average 10), $ a trade 2.33 / 15.38 / 11.59, losses in a row 13, worst drop $701 | buys $605, sells $578
+    total $1,182, without the best 5 trades $341, best 3 [168, 168, 168] | random pick of NOW as good 78% | years 2017 48, 2018 -77, 2019 -140, 2020 849, 2021 -275, 2022 -194, 2023 62, 2024 445, 2025 107, 2026 357
+gold 1h ONE:    71 trades, wins  32%, $ a month 17 / 9 / 24 (average 17), $ a trade 30.76 / 16.39 / 29.44, losses in a row 8, worst drop $235 | buys $1,296, sells $676
+    total $1,972, without the best 5 trades $1,138, best 3 [167, 167, 166] | random pick of NOW as good 0% | years 2017 -48, 2018 152, 2019 27, 2020 1108, 2021 -73, 2022 35, 2023 245, 2024 -32, 2025 169, 2026 390
+gold 1h SKIPPED:   119 trades, wins  19%, $ a month -6 / 24 / 14 (average 4), $ a trade -6.47 / 22.87 / 12.22, losses in a row 17, worst drop $617 | buys $-340, sells $790
+    total $450, without the best 5 trades $-392, best 3 [168, 168, 168] | random pick of NOW as good 83% | years 2017 62, 2018 -128, 2019 -71, 2020 -105, 2021 -136, 2022 -62, 2023 127, 2024 445, 2025 53, 2026 264
+all 15m NOW:  1535 trades, wins  10%, $ a month 30 / -21 / 172 (average 47), $ a trade 2.63 / -1.43 / 11.56, losses in a row 42, worst drop $5,845 | buys $1,676, sells $3,968
+    total $5,644, without the best 5 trades $-7,325, best 3 [4168, 2616, 2402] | random pick of NOW as good 93% | years 2017 735, 2018 1502, 2019 -1360, 2020 -320, 2021 789, 2022 846, 2023 -2679, 2024 2166, 2025 359, 2026 3607
+all 15m ZERO:  1161 trades, wins  11%, $ a month 229 / 83 / 51 (average 165), $ a trade 26.74 / 7.41 / 4.29, losses in a row 40, worst drop $5,054 | buys $21,453, sells $-1,797
+    total $19,656, without the best 5 trades $-1,683, best 3 [5941, 5790, 4494] | random pick of NOW as good 0% | years 2017 5326, 2018 4310, 2019 -2357, 2020 10559, 2021 77, 2022 -1441, 2023 -1609, 2024 3610, 2025 1042, 2026 138
+gold 15m ZERO:   397 trades, wins  20%, $ a month 5 / 12 / 67 (average 19), $ a trade 1.68 / 3.64 / 18.72, losses in a row 29, worst drop $1,584 | buys $2,358, sells $-135
+    total $2,223, without the best 5 trades $1,381, best 3 [169, 169, 168] | random pick of NOW as good 23% | years 2017 825, 2018 240, 2019 -29, 2020 -181, 2021 -822, 2022 360, 2023 -566, 2024 861, 2025 1520, 2026 15
+gold 5m, $ a trade NOW / ONE / ZERO / SKIPPED: -3.93 / -4.16 / -4.13 / -4.46   2R: -3.91 / -3.09 / -3.47 / -4.52
+gold 15m, $ a trade NOW / ONE / ZERO / SKIPPED: 4.10 / 7.43 / 5.60 / 0.73   2R: 0.59 / 1.95 / 3.52 / -1.75
+gold 30m, $ a trade NOW / ONE / ZERO / SKIPPED: -2.74 / 4.37 / 3.60 / -7.74   2R: -2.34 / -3.21 / -0.86 / -2.43
+gold 1h, $ a trade NOW / ONE / ZERO / SKIPPED: 7.21 / 27.77 / 9.61 / 3.78   2R: 2.14 / 5.68 / 2.69 / 1.79

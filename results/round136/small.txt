@@ -1,0 +1,28 @@
+gold now 3675
+2017: stop at 0.01 lot: middle $2.2, biggest $3.8, trades 21, result $18
+2018: stop at 0.01 lot: middle $2.9, biggest $7.4, trades 22, result $75
+2019: stop at 0.01 lot: middle $2.8, biggest $5.0, trades 21, result $29
+2020: stop at 0.01 lot: middle $5.0, biggest $21.5, trades 21, result $94
+2021: stop at 0.01 lot: middle $4.6, biggest $7.9, trades 6, result $24
+2022: stop at 0.01 lot: middle $4.9, biggest $6.4, trades 10, result $40
+2023: stop at 0.01 lot: middle $4.1, biggest $9.9, trades 18, result $14
+2024: stop at 0.01 lot: middle $5.7, biggest $10.7, trades 17, result $148
+2025: stop at 0.01 lot: middle $11.3, biggest $25.6, trades 20, result $100
+2026: stop at 0.01 lot: middle $15.9, biggest $29.9, trades 13, result $294
+last 13 months: 18 trades, stop middle $15.7, smallest 9.4, biggest 29.9, result $307; one by one: 75 -19 -10 -14 -19 -17 79 -22 -26 -12 68 103 -9 -10 -13 -30 109 76
+stops as % of price now vs whole test x1.49; scaled stop middle $13.6, biggest $78.6, average trade $11.43
+$100: two years (34 trades) at today's stops: blown 34% of real start points, 45% of shuffled orders (1:500 leverage 30%), middle end $263
+$200: two years (34 trades) at today's stops: blown 0% of real start points, 11% of shuffled orders (1:500 leverage 7%), middle end $570
+$300: two years (34 trades) at today's stops: blown 0% of real start points, 2% of shuffled orders (1:500 leverage 1%), middle end $674
+$500: two years (34 trades) at today's stops: blown 0% of real start points, 0% of shuffled orders (1:500 leverage 0%), middle end $872
+$1000: two years (34 trades) at today's stops: blown 0% of real start points, 0% of shuffled orders (1:500 leverage 0%), middle end $1377
+$100 started Jan 2017 at the real prices of the time: ends $936, lowest $96, blown False
+$100 started Jan 2018 at the real prices of the time: ends $918, lowest $97, blown False
+$100 started Jan 2019 at the real prices of the time: ends $843, lowest $74, blown False
+$100 started Jan 2020 at the real prices of the time: ends $814, lowest $100, blown False
+$100 started Jan 2021 at the real prices of the time: ends $720, lowest $96, blown False
+$100 started Jan 2022 at the real prices of the time: ends $696, lowest $95, blown False
+$100 started Jan 2023 at the real prices of the time: ends $657, lowest $65, blown False
+$100 started Jan 2024 at the real prices of the time: ends $642, lowest $93, blown False
+$100 started Jan 2025 at the real prices of the time: ends $494, lowest $62, blown False
+$100 started Jan 2026 at the real prices of the time: ends $394, lowest $83, blown False

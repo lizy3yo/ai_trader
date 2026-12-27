@@ -1,0 +1,4 @@
+GOLD November's TJR code: 9 trades, fast copy 9 | identical 9 | different {}
+US100Cash ICT SB10 1m: 265 trades, second calculation 265 | same minute and stop 265 same side and result 265
+US100Cash TJR2 A: 133 trades, second calculation 133 | same minute 133 same side and result 133
+US500Cash TJR2 A: 134 trades, second calculation 134 | same minute 134 same side and result 134

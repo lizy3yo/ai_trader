@@ -1,0 +1,26 @@
+=== 15m
+BASE              182 trades, wins  30%, avg    569, $  103,537, a month   734 ( 1,172 /    690 /    497 /    701), drop   7,241, per $100  10.1, years up 11
+age<=5             18 trades, wins  22%, avg    214, $    3,856, a month    27 (   289 /    -74 /     -6 /    130), drop   8,409, per $100   0.3, years up 3
+age<=10            30 trades, wins  30%, avg    559, $   16,777, a month   119 (   378 /     47 /    150 /     64), drop   3,072, per $100   3.9, years up 6
+age<=20            45 trades, wins  31%, avg    598, $   26,909, a month   191 (   683 /     78 /    118 /    151), drop   5,432, per $100   3.5, years up 7
+age<=30            63 trades, wins  27%, avg    423, $   26,654, a month   189 (   683 /     -3 /    385 /    115), drop   8,608, per $100   2.2, years up 7
+age<=60           103 trades, wins  34%, avg    738, $   76,050, a month   539 (   881 /    395 /    693 /    503), drop   8,478, per $100   6.4, years up 11
+first 1           103 trades, wins  26%, avg    393, $   40,440, a month   287 (   409 /    138 /    536 /    375), drop   6,275, per $100   4.6, years up 10
+first 2           129 trades, wins  30%, avg    573, $   73,976, a month   525 (   674 /    586 /    472 /    244), drop   7,029, per $100   7.5, years up 10
+first 3           149 trades, wins  30%, avg    571, $   85,124, a month   604 (   674 /    672 /    437 /    496), drop   5,397, per $100  11.2, years up 10
+WALL4              74 trades, wins  30%, avg    548, $   40,563, a month   288 (   580 /     40 /    395 /    671), drop   7,712, per $100   3.7, years up 9
+PULL4 3            63 trades, wins  35%, avg    768, $   48,377, a month   343 (   371 /    485 /   -301 /    545), drop   7,223, per $100   4.7, years up 9
+PULL4 6            88 trades, wins  28%, avg    488, $   42,969, a month   305 (   525 /    398 /   -395 /    533), drop   9,786, per $100   3.1, years up 9
+STACK             160 trades, wins  30%, avg    556, $   89,019, a month   631 ( 1,121 /    505 /    420 /    780), drop   7,241, per $100   8.7, years up 11
+ORDER             168 trades, wins  30%, avg    575, $   96,615, a month   685 ( 1,051 /    682 /    471 /    571), drop   6,501, per $100  10.5, years up 10
+no200             209 trades, wins  29%, avg    496, $  103,720, a month   736 (   959 /    797 /    316 /    768), drop  10,122, per $100   7.3, years up 11
+no200 age<=10      38 trades, wins  24%, avg    279, $   10,588, a month    75 (   343 /     14 /     86 /     -2), drop   4,815, per $100   1.6, years up 6
+no200 age<=20      63 trades, wins  29%, avg    478, $   30,131, a month   214 (   574 /    166 /     -8 /    251), drop   8,058, per $100   2.7, years up 8
+no200 age<=30      86 trades, wins  26%, avg    347, $   29,863, a month   212 (   539 /    103 /    236 /    214), drop  13,234, per $100   1.6, years up 8
+no200 age<=60     129 trades, wins  31%, avg    597, $   77,020, a month   546 (   704 /    502 /    512 /    570), drop  10,087, per $100   5.4, years up 11
+no200 first 1     119 trades, wins  24%, avg    304, $   36,228, a month   257 (   305 /    140 /    387 /    442), drop   7,708, per $100   3.3, years up 9
+no200 first 2     151 trades, wins  28%, avg    457, $   69,019, a month   489 (   532 /    600 /    292 /    311), drop   9,448, per $100   5.2, years up 10
+no200 first 3     173 trades, wins  28%, avg    481, $   83,137, a month   590 (   497 /    738 /    256 /    563), drop  10,994, per $100   5.4, years up 9
+no200 WALL4        89 trades, wins  27%, avg    423, $   37,678, a month   267 (   510 /     53 /    333 /    638), drop   9,619, per $100   2.8, years up 10
+age>30            121 trades, wins  32%, avg    660, $   79,884, a month   567 (   489 /    694 /    112 /    717), drop   9,162, per $100   6.2, years up 11
+age>60             81 trades, wins  25%, avg    320, $   25,934, a month   184 (   290 /    274 /   -196 /    197), drop   7,967, per $100   2.3, years up 6

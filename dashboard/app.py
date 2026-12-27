@@ -31,6 +31,24 @@ def magics() -> dict[int, str]:
     return {registry.base_settings(s["key"])["magic"]: s["key"] for s in registry.STRATEGIES}
 
 
+def sizing_base(key: str, saved: dict | None, acc: dict) -> float | None:
+    """What the bot really sizes from: the live balance (or equity, if lower) when its config says
+    compound: account, else the capital saved for the account. Same rule as RiskManager.bot_equity."""
+    if saved is None:
+        return None
+    if acc.get("connected") and registry.base_settings(key)["whole_account"]:
+        return min(float(acc["balance"]), float(acc["equity"]))
+    return float(saved["capital"])
+
+
+def other_set_running(set_key: str, st: dict) -> str | None:
+    """Name of another set with running bots. Two sets together would double the same bets, except a set marked "beside"."""
+    beside = {k for k, s in registry.SET_BY_KEY.items() if s.get("beside")}
+    if set_key in beside:
+        return None
+    return next((s["set_name"] for s in registry.STRATEGIES if s["set"] not in beside | {set_key} and st[s["key"]]["running"]), None)
+
+
 def local_only(f):
     """Write actions: JSON body + same-origin only (blocks cross-site form posts)."""
     @wraps(f)
@@ -64,14 +82,15 @@ def state():
     st = bots.status()
     mg = magics()
     pos = mt5_service.positions(mg) if acc.get("connected") else []
-    capital = float(saved["capital"]) if saved else None
     rows = []
     for s in registry.STRATEGIES:
         b = st[s["key"]]
         bs = registry.base_settings(s["key"])
         my_pos = [p for p in pos if p["bot"] == s["key"]]
+        capital = sizing_base(s["key"], saved, acc)
         rows.append({
-            "key": s["key"], "name": s["name"], "symbol": s["symbol"], "timeframe": s["timeframe"],
+            "key": s["key"], "set": s["set"], "set_name": s["set_name"],
+            "name": s["name"], "symbol": s["symbol"], "timeframe": s["timeframe"],
             "style": s["style"], "status": s["status"], "min_capital": s["min_capital"],
             "risk_pct": bs["risk_pct"],
             "risk_per_trade": round(capital * bs["risk_pct"] / 100, 2) if capital else None,
@@ -82,7 +101,7 @@ def state():
             "positions": len(my_pos), "floating": round(sum(p["profit"] for p in my_pos), 2),
         })
     return jsonify({
-        "mt5": acc, "account": saved, "bots": rows, "positions": pos,
+        "mt5": acc, "account": saved, "sets": registry.SETS, "bots": rows, "positions": pos,
         "today_realized": mt5_service.today_realized(mg) if acc.get("connected") else 0.0,
         "server_time": mt5_service.server_time() if acc.get("connected") else None,
     })
@@ -162,7 +181,7 @@ def switch(login: int):
 
 # ---------------------------------------------------------------- bot control
 
-def _start_checks(confirm: str | None):
+def _start_checks(confirm: str | None, set_key: str):
     acc = mt5_service.account()
     if not acc.get("connected"):
         return None, None, "MetaTrader 5 is not connected"
@@ -171,6 +190,11 @@ def _start_checks(confirm: str | None):
     saved = accounts.sync_from_terminal(acc)
     if acc["type"] == "REAL" and str(confirm or "").strip() != str(acc["login"]):
         return None, None, "Real-money account: type the account number to confirm"
+    if acc["type"] != "DEMO" and registry.SET_BY_KEY[set_key]["demo_only"]:
+        return None, None, f"{registry.SET_BY_KEY[set_key]['name']} is for demo accounts only"
+    other = other_set_running(set_key, bots.status())
+    if other:
+        return None, None, f"Stop the {other} bots first: two sets together would double the same bets"
     return acc, saved, None
 
 
@@ -179,12 +203,12 @@ def _start_checks(confirm: str | None):
 def start_bot(key: str):
     if key not in registry.BY_KEY:
         return fail("Unknown bot", 404)
-    acc, saved, err = _start_checks((request.get_json(silent=True) or {}).get("confirm"))
+    acc, saved, err = _start_checks((request.get_json(silent=True) or {}).get("confirm"), registry.BY_KEY[key]["set"])
     if err:
         return fail(err)
     cap = float(saved["capital"])
-    if cap < registry.BY_KEY[key]["min_capital"]:
-        return fail(f"Needs at least ${registry.BY_KEY[key]['min_capital']:,} capital for the broker's minimum lot")
+    if sizing_base(key, saved, acc) < registry.BY_KEY[key]["min_capital"]:
+        return fail(f"Needs at least ${registry.BY_KEY[key]['min_capital']:,} for the broker's minimum lot")
     ok, msg = bots.start(key, acc["login"], cap)
     return jsonify({"ok": ok, "message": msg}) if ok else fail(msg)
 
@@ -201,16 +225,21 @@ def stop_bot(key: str):
 @app.post("/api/bots/start-all")
 @local_only
 def start_all():
-    acc, saved, err = _start_checks((request.get_json(silent=True) or {}).get("confirm"))
+    """Start every bot of one set (body: {"set": key})."""
+    d = request.get_json(silent=True) or {}
+    set_key = d.get("set")
+    if set_key not in registry.SET_BY_KEY:
+        return fail("Unknown bot set", 404)
+    acc, saved, err = _start_checks(d.get("confirm"), set_key)
     if err:
         return fail(err)
     cap = float(saved["capital"])
     st = bots.status()
     results = []
-    for s in registry.STRATEGIES:
+    for s in registry.in_set(set_key):
         if st[s["key"]]["running"]:
             results.append({"key": s["key"], "ok": True, "message": "already running"})
-        elif cap < s["min_capital"]:
+        elif sizing_base(s["key"], saved, acc) < s["min_capital"]:
             results.append({"key": s["key"], "ok": False, "message": f"needs ${s['min_capital']:,}"})
         else:
             ok, msg = bots.start(s["key"], acc["login"], cap)
@@ -252,7 +281,10 @@ def backtest():
     if capital <= 0:
         saved = accounts.sync_from_terminal(mt5_service.account())
         capital = float(saved["capital"]) if saved else 1000.0
-    return jsonify(analytics.backtest_report(capital))
+    set_key = request.args.get("set", "income")
+    if set_key not in registry.SET_BY_KEY:
+        return fail("Unknown bot set", 404)
+    return jsonify(analytics.backtest_report(capital, set_key))
 
 
 @app.get("/api/results")
@@ -264,7 +296,7 @@ def results():
     capital = float(saved["capital"])
     mg = magics()
     trades = mt5_service.closed_trades(mg)
-    names = {s["key"]: s["name"] for s in registry.STRATEGIES}
+    names = {s["key"]: f"{s['name']} ({s['set_name']})" for s in registry.STRATEGIES}
     df = pd.DataFrame(trades)
     per_bot = []
     for s in registry.STRATEGIES:
@@ -273,7 +305,7 @@ def results():
         sub = df[df["bot"] == s["key"]] if len(df) else df
         n = len(sub)
         per_bot.append({
-            "key": s["key"], "name": s["name"], "trades": n,
+            "key": s["key"], "set": s["set"], "name": names[s["key"]], "trades": n,
             "net": round(float(sub["pnl"].sum()), 2) if n else 0.0,
             "per_trade": round(float(sub["pnl"].mean()), 2) if n else None,
             "win_rate": round(float((sub["pnl"] > 0).mean() * 100), 1) if n else None,

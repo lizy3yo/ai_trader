@@ -1,0 +1,36 @@
+GOLD last price 3677.43 minutes 4207534
+GOLD 15m 2015-04..2026-11 | after quiet   77 trades  43% $  1158 a trade $   89,177 | after busy  105 trades  21% $   163 a trade $   17,102
+GOLD 30m 2015-04..2026-11 | after quiet   35 trades  17% $  -114 a trade $   -3,990 | after busy   88 trades  16% $   -49 a trade $   -4,280
+GOLD 1h 2015-04..2026-11 | after quiet   37 trades  32% $   589 a trade $   21,797 | after busy   53 trades   8% $  -428 a trade $  -22,689
+EURUSD last price 1.09638 minutes 4428444
+EURUSD 15m 2015-04..2026-08 | after quiet   65 trades  14% $  -129 a trade $   -8,391 | after busy   86 trades   7% $  -456 a trade $  -39,220
+EURUSD 30m 2015-03..2026-11 | after quiet   46 trades  13% $  -146 a trade $   -6,709 | after busy   81 trades  12% $  -190 a trade $  -15,393
+EURUSD 1h 2015-04..2026-07 | after quiet   36 trades  17% $  -189 a trade $   -6,821 | after busy   57 trades  16% $   -90 a trade $   -5,128
+GBPUSD last price 1.31318 minutes 4427020
+GBPUSD 15m 2015-04..2026-11 | after quiet   59 trades  20% $   149 a trade $    8,819 | after busy   77 trades  18% $    20 a trade $    1,576
+GBPUSD 30m 2015-03..2026-11 | after quiet   36 trades  28% $   388 a trade $   13,974 | after busy   75 trades  15% $  -110 a trade $   -8,230
+GBPUSD 1h 2015-05..2026-11 | after quiet   37 trades  19% $   -41 a trade $   -1,518 | after busy   65 trades  15% $  -163 a trade $  -10,593
+USDJPY last price 159.461 minutes 4428338
+USDJPY 15m 2015-04..2026-11 | after quiet   83 trades  13% $  -128 a trade $  -10,652 | after busy   83 trades  18% $    39 a trade $    3,259
+USDJPY 30m 2015-04..2026-11 | after quiet   54 trades  22% $   256 a trade $   13,812 | after busy   64 trades  14% $  -130 a trade $   -8,310
+USDJPY 1h 2015-04..2026-09 | after quiet   26 trades  15% $  -141 a trade $   -3,660 | after busy   51 trades  10% $  -368 a trade $  -18,752
+AUDUSD last price 0.66756 minutes 4425655
+AUDUSD 15m 2015-03..2026-11 | after quiet  103 trades  16% $   -59 a trade $   -6,048 | after busy   77 trades  17% $    -1 a trade $      -48
+AUDUSD 30m 2015-03..2026-11 | after quiet   38 trades  16% $   -41 a trade $   -1,560 | after busy   75 trades  20% $   146 a trade $   10,937
+AUDUSD 1h 2015-05..2026-11 | after quiet   34 trades  18% $    -5 a trade $     -187 | after busy   46 trades  22% $   177 a trade $    8,132
+BTCUSD last price 61557.2 minutes 4187987
+BTCUSD 15m 2017-08..2026-11 | after quiet  114 trades  17% $   -28 a trade $   -3,227 | after busy  109 trades  18% $   143 a trade $   15,551
+BTCUSD 30m 2017-10..2026-11 | after quiet   40 trades  22% $   235 a trade $    9,406 | after busy  101 trades  23% $   253 a trade $   25,598
+BTCUSD 1h 2017-09..2026-11 | after quiet   38 trades  29% $   520 a trade $   19,747 | after busy   45 trades  22% $   139 a trade $    6,268
+ETHUSD last price 1724.53 minutes 4260027
+ETHUSD 15m 2017-08..2026-11 | after quiet  108 trades  18% $   -19 a trade $   -2,102 | after busy   93 trades  18% $    49 a trade $    4,548
+ETHUSD 30m 2017-08..2026-11 | after quiet   46 trades  20% $   100 a trade $    4,611 | after busy  100 trades  14% $  -135 a trade $  -13,486
+ETHUSD 1h 2017-09..2026-10 | after quiet   25 trades  16% $    34 a trade $      851 | after busy   47 trades  19% $   254 a trade $   11,955
+US100Cash last price 26696.05 minutes 3521534
+US100Cash 15m 2016-12..2026-11 | after quiet   90 trades  19% $    84 a trade $    7,547 | after busy  133 trades  17% $    19 a trade $    2,554
+US100Cash 30m 2016-12..2026-09 | after quiet   43 trades  12% $  -229 a trade $   -9,832 | after busy   84 trades  15% $   -66 a trade $   -5,508
+US100Cash 1h 2017-01..2026-10 | after quiet   38 trades  16% $   -75 a trade $   -2,843 | after busy   25 trades  16% $   -47 a trade $   -1,175
+US500Cash last price 7313.15 minutes 3311590
+US500Cash 15m 2017-02..2026-11 | after quiet   81 trades  15% $  -103 a trade $   -8,362 | after busy  123 trades  21% $   132 a trade $   16,184
+US500Cash 30m 2017-05..2026-11 | after quiet   41 trades  12% $  -243 a trade $   -9,956 | after busy   81 trades  12% $  -210 a trade $  -17,042
+US500Cash 1h 2017-01..2026-11 | after quiet   42 trades  17% $   -41 a trade $   -1,717 | after busy   30 trades  27% $   379 a trade $   11,383

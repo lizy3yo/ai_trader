@@ -1,0 +1,8 @@
+== ETHUSD: 72486 versions, 15% make money, average trade -105 (only the candles, any condition: -86); through the money limits 5, of these not mostly 20/50 trades 5
+   best 50 of 2015-22 made 92,744, then 2023-26 -144,778, still up 0%
+tf hours trend             line                  cond  tp   n  win   total    drop  per      p1      p2      p3  own   t   avg
+1h   all   any Bollinger middle     High volume entry   5 200 25.5 65811.8  8680.0  6.8 44213.2  1907.5 19691.1 11.0 2.4 329.1
+1h  3-10   any        SMA 10/20    Yesterday with you   5 123 25.2 48739.0  7568.6  5.8 22242.0 12767.6 13729.4  0.8 2.2 396.3
+1h   all    4h         VWAP day     Big candle before   5 129 27.9 59701.5  9779.8  5.5 25083.0 17430.0 17188.5  5.4 2.6 462.8
+1h   all    4h         VWAP day Past yesterday's high   5 170 25.9 64311.0 10883.0  5.3 53548.6  9963.1   799.3  5.3 2.5 378.3
+1h  3-10   any        SMA 10/20    Above daily 50 EMA   5 102 26.5 45049.8  7627.6  5.3 20200.4  8943.0 15906.5  1.0 2.2 441.7

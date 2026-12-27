@@ -1,0 +1,10 @@
+=== with both: 165 trades, total 3472, avg 29.2, up 39 down 54 none 26, median 0, losing months in a row 5
+ best 2020-01 367 (6 trades, 3 won), 2018-08 335 (2 trades, 2 won), 2024-07 328 (2 trades, 2 won), 2020-11 297 (3 trades, 2 won), 2017-11 278 (3 trades, 2 won)
+ worst 2019-01 -132 (4 trades, 0 won), 2025-05 -125 (2 trades, 0 won), 2025-10 -104 (3 trades, 0 won), 2022-11 -101 (3 trades, 0 won), 2025-12 -101 (3 trades, 0 won)
+ years {2017: 502, 2018: 464, 2019: 115, 2020: 668, 2021: 179, 2022: 257, 2023: 14, 2024: 653, 2025: 58, 2026: 562}
+ avg up month 161, avg down month -52
+=== without: 545 trades, total 2232, avg 18.8, up 65 down 54 none 0, median 33, losing months in a row 5
+ best 2021-02 495 (3 trades, 3 won), 2022-02 462 (4 trades, 3 won), 2023-06 437 (5 trades, 3 won), 2025-03 421 (5 trades, 3 won), 2017-05 394 (6 trades, 3 won)
+ worst 2026-09 -296 (9 trades, 0 won), 2023-08 -264 (8 trades, 0 won), 2019-04 -256 (8 trades, 0 won), 2025-10 -247 (8 trades, 0 won), 2020-09 -234 (7 trades, 0 won)
+ years {2017: 491, 2018: -517, 2019: 198, 2020: -106, 2021: 802, 2022: 524, 2023: -179, 2024: 546, 2025: 191, 2026: 283}
+ avg up month 145, avg down month -134

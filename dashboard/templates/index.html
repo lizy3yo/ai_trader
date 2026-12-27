@@ -10,6 +10,7 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Sora:wght@400;500;600&display=swap">
 <link rel="stylesheet" href="{{ url_for('static', filename='app.css', v=v) }}">
 <link rel="stylesheet" href="{{ url_for('static', filename='invest.css', v=v) }}">
+<link rel="stylesheet" href="{{ url_for('static', filename='byhand.css', v=v) }}">
 <script src="https://unpkg.com/lightweight-charts@4.2.0/dist/lightweight-charts.standalone.production.js"></script>
 </head>
 <body>
@@ -34,6 +35,7 @@
   <symbol id="i-up" viewBox="0 0 24 24"><path d="m5 12 7-7 7 7"/><path d="M12 19V5"/></symbol>
   <symbol id="i-down" viewBox="0 0 24 24"><path d="M12 5v14"/><path d="m19 12-7 7-7-7"/></symbol>
   <symbol id="i-trend" viewBox="0 0 24 24"><path d="M22 7 13.5 15.5 8.5 10.5 2 17"/><path d="M16 7h6v6"/></symbol>
+  <symbol id="i-target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M22 12h-4"/><path d="M6 12H2"/><path d="M12 6V2"/><path d="M12 22v-4"/></symbol>
   <symbol id="i-star" viewBox="0 0 24 24"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"/></symbol>
   <symbol id="i-left" viewBox="0 0 24 24"><path d="m12 19-7-7 7-7"/><path d="M19 12H5"/></symbol>
   <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></symbol>
@@ -47,6 +49,7 @@
       <a href="#overview" data-view="overview" aria-label="Dashboard"><svg class="ic" aria-hidden="true"><use href="#i-dashboard"/></svg><span>Dashboard</span></a>
       <a href="#strategies" data-view="strategies" aria-label="Backtested strategies"><svg class="ic" aria-hidden="true"><use href="#i-chart"/></svg><span>Backtested strategies</span></a>
       <a href="#results" data-view="results" aria-label="Results"><svg class="ic" aria-hidden="true"><use href="#i-history"/></svg><span>Results</span></a>
+      <a href="#byhand" data-view="byhand" aria-label="Trade by hand"><svg class="ic" aria-hidden="true"><use href="#i-target"/></svg><span>Trade by hand</span></a>
       <a href="#invest" data-view="invest" aria-label="Invest"><svg class="ic" aria-hidden="true"><use href="#i-trend"/></svg><span>Invest</span></a>
       <a href="#accounts" data-view="accounts" aria-label="Accounts"><svg class="ic" aria-hidden="true"><use href="#i-wallet"/></svg><span>Accounts</span></a>
     </nav>
@@ -84,7 +87,9 @@
         </div>
       </div>
       <div class="card">
-        <div class="card-head"><h3>Bots</h3><span class="card-note">Each bot risks 2% of the account's capital per trade</span></div>
+        <div class="card-head"><h3>Bots</h3><button id="setStartBtn" class="btn sm primary" type="button"><svg class="ic sm" aria-hidden="true"><use href="#i-play"/></svg><span>Start this set</span></button></div>
+        <div class="seg set-tabs" id="setTabs" role="group" aria-label="Bot set"></div>
+        <p class="set-note" id="setNote"></p>
         <div class="table-wrap"><table class="table" id="botTable"></table></div>
       </div>
       <div class="card">
@@ -96,6 +101,7 @@
     <!-- ===================== STRATEGIES ===================== -->
     <section id="view-strategies" class="view" aria-labelledby="h-strategies" hidden>
       <div class="view-head"><h1 id="h-strategies">Backtested strategies</h1><p>XM spreads and swaps, fixed size, no compounding</p></div>
+      <div class="seg set-tabs" id="stratSets" role="group" aria-label="Bot set"></div>
       <div class="toolbar">
         <div class="seg" id="stratTabs" role="group" aria-label="Strategy"></div>
         <div class="sim">
@@ -117,7 +123,7 @@
           <div class="chart" id="stratMonthly"></div>
         </div>
         <div class="card">
-          <div class="card-head"><h3>By test period</h3><span class="card-note">Built on 2017-22, checked on 2023-24, unseen exam 2025-26</span></div>
+          <div class="card-head"><h3>By test period</h3><span class="card-note" id="stratPeriodNote">Built on 2017-22, checked on 2023-24, unseen exam 2025-26</span></div>
           <div class="table-wrap"><table class="table" id="stratPeriods"></table></div>
           <div class="card-head sub"><h3>By year</h3></div>
           <div class="years" id="stratYears"></div>
@@ -148,6 +154,35 @@
           <label class="sr-only" for="resFilter">Filter by bot</label>
           <select id="resFilter" class="select-sm"><option value="">All bots</option></select></div>
         <div class="table-wrap scroll"><table class="table" id="resTrades"></table></div>
+      </div>
+    </section>
+
+    <!-- ===================== TRADE BY HAND ===================== -->
+    <section id="view-byhand" class="view" aria-labelledby="h-byhand" hidden>
+      <div class="view-head"><h1 id="h-byhand">Trade by hand</h1><p>The rules, real trades and every month of the test. This page places no trades.</p></div>
+      <div class="seg bh-seg" id="bhTabs" role="group" aria-label="Strategy"></div>
+      <div class="card bh-verdict" id="bhVerdict"></div>
+      <div class="card" id="bhFrameCard" hidden>
+        <div class="card-head"><h3>Entry chart size</h3><div class="seg" id="bhFrames" role="group" aria-label="Entry chart size"></div></div>
+        <div class="table-wrap"><table class="table" id="bhFrameTable"></table></div>
+        <p class="card-note bh-foot">Same rules on every size, always with the 4h 200 EMA as the trend. Pick a size to see its trades and months below.</p>
+      </div>
+      <div class="kpis" id="bhKpis"></div>
+      <div class="card">
+        <div class="card-head"><h3>The rules</h3><span class="card-note">Decide only when the candle has closed</span></div>
+        <div class="bh-rules" id="bhRules"></div>
+      </div>
+      <div class="card">
+        <div class="card-head"><h3>Real trades from the test</h3><div class="seg" id="bhTrades" role="group" aria-label="Example trade"></div></div>
+        <div class="bh-scroll"><svg id="bhChart" viewBox="0 0 900 430" role="img" aria-labelledby="bhText"></svg></div>
+        <div class="legend" id="bhLegend"></div>
+        <p class="bh-text" id="bhText" aria-live="polite"></p>
+      </div>
+      <div class="card">
+        <div class="card-head"><h3>Profit by month</h3><div class="seg" id="bhMarkets" role="group" aria-label="Market"></div></div>
+        <p class="bh-text" id="bhBest" aria-live="polite"></p>
+        <div class="table-wrap"><table class="table bh-months" id="bhMonths"></table></div>
+        <p class="card-note bh-foot">Backtest dollars at $750 risk on gold and $250 on crypto, before any prop firm limits or profit share. <span id="bhCovers"></span> A dot means no trade closed that month.</p>
       </div>
     </section>
 
@@ -298,7 +333,7 @@
               <span class="err" hidden></span></label>
             <label class="field">Capital the bots trade ($)
               <input name="capital" type="number" inputmode="numeric" min="1" step="1" required>
-              <span class="hint">Each bot risks 2% of this per trade</span>
+              <span class="hint">Used for the backtest figures and the daily loss limit</span>
               <span class="err" hidden></span></label>
             <div class="form-foot">
               <button class="btn primary" type="submit"><svg class="ic sm" aria-hidden="true"><use href="#i-plus"/></svg><span>Add account</span></button>
@@ -313,7 +348,7 @@
             <li>Demo or real is read from MetaTrader 5 itself, not from the name you type.</li>
             <li>Starting bots on a <b>real-money</b> account asks you to type the account number first.</li>
             <li>Each account keeps its own trade journal, so demo and real results never mix.</li>
-            <li><b>Capital</b> is what the bots size trades from: 2% of it is the risk per trade.</li>
+            <li>Bots size trades from the <b>live balance</b>. <b>Capital</b> is used for the backtest figures and the daily loss limit.</li>
           </ul>
         </div>
       </div>
@@ -338,6 +373,7 @@
 </dialog>
 <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
 <script src="{{ url_for('static', filename='app.js', v=v) }}"></script>
+<script src="{{ url_for('static', filename='byhand.js', v=v) }}"></script>
 <script src="{{ url_for('static', filename='invest.js', v=v) }}"></script>
 </body>
 </html>

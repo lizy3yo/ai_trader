@@ -1,0 +1,16 @@
+OLD: trades 182 wins 55 (30.2%) avg 25.7 avg win 163 avg loss -34 total 4676 month 33.2 drop 304 losses in a row 9 | best month 2020-01 367 worst 2019-01 -165 | months up 45 down 62 none 34 of 141
+A20: trades 97 wins 35 (36.1%) avg 36.6 avg win 163 avg loss -35 total 3552 month 25.2 drop 305 losses in a row 8 | best month 2015-11 334 worst 2018-10 -99 | months up 31 down 34 none 76 of 141
+A: trades 147 wins 47 (32.0%) avg 28.8 avg win 163 avg loss -34 total 4231 month 30.0 drop 399 losses in a row 11 | best month 2024-07 328 worst 2025-12 -101 | months up 41 down 46 none 54 of 141
+t                                          
+2015  11  232  27   4  269  50   7  170  29
+2016  19  927  42   8  513  50  13  745  46
+2017  18  558  33   9  459  44  11  591  45
+2018  19  337  26  15  270  27  17  393  29
+2019  20  115  20   9  293  33  12  193  25
+2020  20  701  35   9  685  56  11  805  55
+2021   6  192  33   2  -66   0  10   60  20
+2022   7  358  43   3  297  67   9  871  67
+2023  15  -79  13   6  -38  17  12 -234   8
+2024  17  620  35  13  557  38  18  589  33
+2025  19  286  26  13  -81  15  15 -147  13
+2026  11  430  36   6  395  50  12  197  25

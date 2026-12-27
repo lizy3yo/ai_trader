@@ -1,0 +1,34 @@
+=== 20m
+20/50            4h 20/50  5R   135 trades, wins  20%, avg   129, $   17,372, a month    123 (   569 /    -15 /   -289 /    560), drop  16,822, per $100   0.7, up 9
+20/50            4h 20/50  3R   135 trades, wins  29%, avg    98, $   13,274, a month     94 (   350 /    -73 /    -41 /    512), drop  13,595, per $100   0.7, up 6
+20/50            4h 20/50  2R   137 trades, wins  36%, avg    42, $    5,789, a month     41 (   213 /    -71 /    -11 /    283), drop  12,687, per $100   0.3, up 8
+13/21            4h 20/50  5R    73 trades, wins  22%, avg   190, $   13,880, a month     98 (  -287 /    259 /   -100 /    173), drop   7,313, per $100   1.3, up 6
+13/21            4h 20/50  3R    73 trades, wins  27%, avg    39, $    2,833, a month     20 (   -11 /    104 /   -225 /     42), drop  13,729, per $100   0.1, up 6
+13/21            4h 20/50  2R    73 trades, wins  34%, avg    -8, $     -598, a month     -4 (    26 /     23 /   -287 /    177), drop  15,437, per $100  -0.0, up 6
+13/21            4h own    5R    67 trades, wins  21%, avg   147, $    9,828, a month     70 (  -287 /    171 /     -5 /    172), drop   6,311, per $100   1.1, up 5
+13/21            4h own    3R    67 trades, wins  25%, avg   -23, $   -1,544, a month    -11 (   -10 /     53 /   -130 /    -89), drop  11,423, per $100  -0.1, up 6
+13/21            4h own    2R    67 trades, wins  33%, avg   -41, $   -2,725, a month    -19 (    27 /     -7 /   -192 /     79), drop  13,132, per $100  -0.1, up 4
+8/13             4h 20/50  5R    48 trades, wins  10%, avg  -319, $  -15,331, a month   -109 (  -177 /    -86 /     24 /   -254), drop  15,331, per $100  -0.7, up 2
+8/13             4h 20/50  3R    48 trades, wins  15%, avg  -343, $  -16,477, a month   -117 (   -38 /   -147 /    -36 /   -182), drop  16,477, per $100  -0.7, up 1
+8/13             4h 20/50  2R    48 trades, wins  17%, avg  -403, $  -19,345, a month   -137 (    30 /   -177 /    -64 /   -248), drop  20,842, per $100  -0.7, up 1
+8/13             4h own    5R    40 trades, wins  12%, avg  -212, $   -8,489, a month    -60 (  -174 /    -39 /     56 /   -138), drop   9,407, per $100  -0.6, up 3
+8/13             4h own    3R    40 trades, wins  15%, avg  -317, $  -12,700, a month    -90 (  -174 /   -101 /     -4 /    -66), drop  13,359, per $100  -0.7, up 1
+8/13             4h own    2R    40 trades, wins  20%, avg  -314, $  -12,568, a month    -89 (    31 /   -131 /    -33 /   -131), drop  14,064, per $100  -0.6, up 1
+8/21             4h 20/50  5R   192 trades, wins  15%, avg   -96, $  -18,449, a month   -131 (  -962 /    -66 /   -144 /    475), drop  31,398, per $100  -0.4, up 6
+8/21             4h 20/50  3R   193 trades, wins  21%, avg  -130, $  -25,179, a month   -179 (  -267 /   -264 /   -388 /    391), drop  35,013, per $100  -0.5, up 4
+8/21             4h 20/50  2R   193 trades, wins  25%, avg  -196, $  -37,736, a month   -268 (  -129 /   -368 /   -513 /    172), drop  45,446, per $100  -0.6, up 2
+8/21             4h own    5R   175 trades, wins  15%, avg   -80, $  -13,944, a month    -99 (  -955 /   -125 /    -82 /    785), drop  34,145, per $100  -0.3, up 6
+8/21             4h own    3R   177 trades, wins  21%, avg  -123, $  -21,753, a month   -154 (  -260 /   -265 /   -327 /    473), drop  33,484, per $100  -0.5, up 3
+8/21             4h own    2R   177 trades, wins  27%, avg  -168, $  -29,787, a month   -211 (   -20 /   -339 /   -452 /    255), drop  39,417, per $100  -0.5, up 2
+8/13/21 door 8   4h 20/50  5R   238 trades, wins  17%, avg   -18, $   -4,352, a month    -31 (  -691 /    -54 /   -214 /    863), drop  30,615, per $100  -0.1, up 4
+8/13/21 door 8   4h 20/50  3R   242 trades, wins  23%, avg   -86, $  -20,789, a month   -147 (  -132 /   -230 /   -550 /    517), drop  37,101, per $100  -0.4, up 4
+8/13/21 door 8   4h 20/50  2R   242 trades, wins  27%, avg  -152, $  -36,814, a month   -261 (   -66 /   -311 /   -704 /    170), drop  48,425, per $100  -0.5, up 3
+8/13/21 door 8   4h own    5R   210 trades, wins  18%, avg    40, $    8,449, a month     60 (  -654 /    -60 /    164 /  1,011), drop  26,585, per $100   0.2, up 6
+8/13/21 door 8   4h own    3R   214 trades, wins  24%, avg   -38, $   -8,161, a month    -58 (   -89 /   -179 /   -235 /    536), drop  26,295, per $100  -0.2, up 5
+8/13/21 door 8   4h own    2R   214 trades, wins  30%, avg   -92, $  -19,686, a month   -140 (    80 /   -228 /   -420 /    221), drop  31,416, per $100  -0.4, up 4
+8/13/21 door 13  4h 20/50  5R   105 trades, wins  19%, avg    67, $    6,985, a month     50 (  -402 /    137 /   -194 /    463), drop  12,050, per $100   0.4, up 6
+8/13/21 door 13  4h 20/50  3R   105 trades, wins  27%, avg    21, $    2,218, a month     16 (    20 /     88 /   -319 /    136), drop  17,093, per $100   0.1, up 5
+8/13/21 door 13  4h 20/50  2R   105 trades, wins  33%, avg   -24, $   -2,552, a month    -18 (    23 /     29 /   -382 /    176), drop  15,318, per $100  -0.1, up 6
+8/13/21 door 13  4h own    5R    94 trades, wins  18%, avg    37, $    3,453, a month     24 (  -402 /    -33 /     88 /    547), drop  14,350, per $100   0.2, up 6
+8/13/21 door 13  4h own    3R    94 trades, wins  26%, avg    -1, $     -123, a month     -1 (    20 /     -4 /    -99 /     91), drop  11,833, per $100  -0.0, up 4
+8/13/21 door 13  4h own    2R    94 trades, wins  33%, avg   -20, $   -1,893, a month    -13 (    23 /    -21 /   -193 /    163), drop  11,052, per $100  -0.1, up 5

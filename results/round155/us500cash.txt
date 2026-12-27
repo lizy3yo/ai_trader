@@ -1,0 +1,24 @@
+US500CASH from 2015-01-01 touches 8777 shifts 3693 VWAP ahead 1807
+== US500CASH 2017-01 on | shifts 3693 | literal: 110 trades, 50% wins, $-7,667, avg $-70, drop $10,992, periods -8,236/-153/722
+   video versions 6912, with 100+ trades 441, making money 39%, middle avg $-20, pass 0 | control versions pass 0 of 2802
+   b4 {'E': (230, 5, 39), 'S': (211, -42, 35)}
+   b30 {'E': (249, 5, 38), 'S': (192, -43, 35)}
+   zone {'SD1h': (53, -4, 41), 'SD30m': (82, -34, 36), 'SD4h': (6, -42, 33), 'SDany': (166, -35, 37), 'SDb1h': (24, 18, 36), 'SDb30m': (28, 31, 37), 'SDbany': (82, -1, 39)}
+   tape {'A': (28, -113, 32), 'AorX': (105, -66, 35), 'none': (308, -6, 39)}
+   hr {'3-10': (32, -3, 33), 'NY': (6, 155, 41), 'all': (403, -22, 38)}
+   stop {'a': (228, -21, 37), 'b': (213, -18, 38)}
+   ex {'1.5': (97, -26, 39), '2': (97, -21, 34), '3': (95, 2, 27), 'VF': (43, -56, 56), 'VM': (43, -38, 57), 'WF': (66, 43, 46)}
+   all incl. controls b4 {'E': -36, 'S': -67, 'against': -54, 'none': -45} b30 {'E': -26, 'S': -43, 'none': -57}
+b4 b30  zone tape   hr stop  ex  need   n  win     usd   avg      dd    mo      p1      p2      p3  per100    ok
+ E   E SDany AorX  all    a  WF     1 108 38.9 36519.8 338.1  6436.6 307.6 20629.2  4874.8 11015.7     4.8 False
+ E   E SDany AorX  all    a  WF     0 173 48.0 34610.0 200.1  6213.8 291.5 18878.5  5388.9 10342.5     4.7 False
+ E   E SDany none  all    b  WF     1 193 44.6 35051.9 181.6  8272.0 295.2 17298.0 10916.0  6838.0     3.6 False
+ E   E SDany AorX  all    b  WF     0 167 59.3 28268.7 169.3  6999.5 238.1 12690.1  8314.1  7264.5     3.4 False
+ E   E SDany none  all    b  WF     0 346 56.4 33512.9  96.9  8742.9 282.3 19118.2 13005.6  1389.2     3.2 False
+ E   E SDany    A  all    a  WF     0 120 50.8 19586.0 163.2  5324.7 165.0 15040.1 -2447.9  6993.8     3.1 False
+ E   E SDany none  all    a  WF     0 364 45.9 39368.3 108.2 12708.1 331.6 26445.1 11710.3  1213.0     2.6 False
+ E   E SDany none  all    a  WF     1 246 35.8 42016.0 170.8 13564.6 353.9 30464.3  9044.6  2507.2     2.6 False
+ S   E SDb1h none  all    b   3     0 109 37.6 22413.4 205.6  7374.2 188.8 21788.3  6499.2 -5874.2     2.6 False
+ E   E SDany    A  all    b  WF     0 117 60.7 11273.7  96.4  3939.5  95.0  7581.3  1443.4  2248.9     2.4 False
+ E   E SDany none   NY    b 1.5     0 110 50.9 17711.9 161.0  6225.3 149.2 12776.3   654.0  4281.6     2.4 False
+ E   E SDany none 3-10    a   3     0 150 30.0 20554.6 137.0  7546.8 173.1  5338.8  7164.0  8051.8     2.3 False

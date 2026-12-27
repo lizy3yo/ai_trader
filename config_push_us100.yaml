@@ -1,0 +1,74 @@
+# ============================================================
+# FIRST PUSH NASDAQ: joins the first strong push after the New York open, one trade a day, closed the same night. DEMO ONLY, a test.
+# Rules: bot/strategies/first_push.py. Research: results/ROUND157_PLAN.md. It earned less in 2025-26 than before.
+# Its own set on the dashboard ("First Push Nasdaq"). It may run beside the Breakout team, but the US100 Breakout bot there
+# often takes the same side on the same night: then two bots lose together.
+# Risks 2% of the WHOLE account balance per trade.
+# ============================================================
+
+mt5:
+  login: 0
+  password: ""
+  server: ""
+  terminal_path: ""
+  reconnect: true       # attach again by itself after a lost connection (never opens MT5)
+  demo_only: true       # refuses to trade on a real-money account
+
+symbol: "US100Cash"
+magic: 620170            # unique - never share a magic between configs
+
+capital:
+  allocated: 1650.0
+  hard_max: 1650.0
+  compound: account     # size off the WHOLE account balance
+
+risk:
+  base_risk_pct: 2.0      # about $33 on $1,650 (round 131)
+  max_risk_pct: 2.0
+  step_up_pct: 0.0
+  step_up_after_wins: 3
+  drop_to_base_on_loss: true
+  daily_loss_limit: 100.0      # 6% of $1,650, this bot only
+  close_positions_on_limit: true
+  max_open_positions: 1
+  max_spread_points: 600      # normal ~290 points (2.9 index points); blocks blowouts
+  min_equity_stop: 100.0
+
+strategy:
+  name: "first_push"    # rules: bot/strategies/first_push.py
+  params:
+    push: 0.35            # a 5-minute close this share of the average daily range away from the 09:30 open
+    avg_days: 14          # sessions in that average
+    stop_atr: 2.0         # stop 2 ATR from the entry
+    target_r: 5.0         # target 5 x the risk; else out at 15:55 New York
+    server_tz: "Europe/Athens"   # XM server time
+  timeframe: "M5"
+  atr_period: 14          # ATR of the 5-minute chart
+  atr_sl_mult: 1.5        # unused: the strategy sets the stop
+  atr_tp_mult: 5.0        # unused: the strategy sets the target
+  cooldown_bars: 0
+
+session:
+  keep_awake: true        # Windows does not go to sleep by itself while the bot runs
+  log_checks: true        # the log shows how fast each closed candle was checked
+  trade_start: "00:00"
+  trade_end: "23:59"
+  friday_close: "22:45"
+  weekends: false
+  poll_seconds: 5
+
+tracking:
+  db_path: "data/trades_push_us100.db"
+  csv_path: "data/trades_push_us100.csv"
+
+backtest:
+  data_csv: "data/us100cash_long_m5.csv"   # 2016-10 to 2026-11, made by tools/push_check.py from the 1-minute history
+  bars: 4000000
+  spread_points: 290
+  use_bar_spread: true
+  spread_ref_price: 26775.0
+  commission_per_lot: 0.0
+  swap_long_points: -4.48
+  swap_short_points: 0.65
+  swap_triple_weekday: 4
+  swap_ref_price: 26775.0

@@ -1,0 +1,96 @@
+# ============================================================
+# 20/50 GOLD: the user's 15-minute 20/50 pullback with two checks. DEMO ONLY, a test.
+# Not proven: it was picked from many tested versions (results/ROUND134_PLAN.md to ROUND136_PLAN.md).
+# Its own set on the dashboard ("20/50 Gold"); it may run beside the Breakout team.
+# Risks 2% of the WHOLE account balance per trade. It can hold a sell while the gold breakout bot holds a buy.
+# ============================================================
+
+mt5:
+  # Leave login/password/server empty to attach to an MT5 terminal
+  # that is already running and logged in (recommended).
+  # Otherwise fill in your DEMO account credentials.
+  login: 0            # 0 = use the account already logged into the terminal
+  password: ""
+  server: ""
+  # Optional: full path to terminal64.exe if you have several terminals.
+  terminal_path: ""
+  reconnect: true       # attach again by itself after a lost connection (never opens MT5)
+  demo_only: true       # refuses to trade on a real-money account
+
+symbol: "GOLD"         # This broker's spot gold vs USD (auto-detected).
+                       # Run:  python main.py find-symbol   to re-detect it.
+
+magic: 620167            # unique - never share a magic between configs
+
+capital:
+  allocated: 1650.0
+                       # (plus its own accumulated profit = compounding),
+                       # never off the full account balance; with compound: account it sizes off the whole balance.
+  hard_max: 1650.0
+  compound: account     # size off the WHOLE account balance
+
+risk:
+  # --- per-trade risk (adaptive, compounding) ---
+  base_risk_pct: 2.0      # about $33 on $1,650
+  max_risk_pct: 2.0
+  step_up_pct: 0.0        # step-up disabled
+  step_up_after_wins: 3    # consecutive wins needed before risk steps up
+  drop_to_base_on_loss: true   # one loss -> back to base_risk_pct (safest)
+
+  # --- daily circuit breaker ---
+  daily_loss_limit: 100.0      # 6% of $1,650, this bot only
+                           # hits -this. NOTE: $200 on a $500 account is 40%/day.
+                           # 25-50 is the sane range. You asked for 200; it's set,
+                           # but you have been warned.
+  close_positions_on_limit: true   # flatten everything when the breaker trips
+
+  # --- account protection ---
+  max_open_positions: 1    # one trade at a time
+  max_spread_points: 90    # skip entries when spread is wider than this (points).
+                           # This broker's normal GOLD spread is ~53pts, so 90
+                           # tolerates a mild spike but blocks news blowouts.
+  min_equity_stop: 100.0   # bot refuses to trade if its equity falls below this
+
+strategy:
+  name: "ema_zone"         # rules: bot/strategies/ema_zone.py
+  params:
+    fast: 20
+    slow: 50
+    ny_from: 3             # the signal candle closes 03:00 to before 10:00 New York
+    ny_to: 10              #   = 4pm to 10:45pm Manila, 3pm to 9:45pm in the US summer
+    stop_atr: 1.0          # stop 1 ATR beyond the signal candle
+    target_r: 5.0          # target 5 x the risk
+    server_tz: "Europe/Athens"
+  timeframe: "M15"
+  atr_period: 14
+  atr_sl_mult: 1.0         # unused: the strategy sets the stop
+  atr_tp_mult: 5.0         # unused: the strategy sets the target
+  cooldown_bars: 0
+  max_hold_bars: 2880      # 30 days
+
+session:
+  keep_awake: true        # Windows does not go to sleep by itself while the bot runs
+  log_checks: true        # the log shows how fast each closed candle was checked
+  trade_start: "00:00"    # the rules themselves only allow 03:00-10:00 New York
+  trade_end: "23:59"
+  friday_close: "23:59"
+  poll_seconds: 10         # main-loop sleep between checks
+
+tracking:
+  db_path: "data/trades_zone_gold.db"
+  csv_path: "data/trades_zone_gold.csv"
+
+backtest:
+  data_csv: "data/gold_long_m15.csv"   # 2016-2026, made by tools/zone_check.py from the 1-minute history
+                                 # (clear this to pull fresh bars from MT5)
+  bars: 20000              # bars of history to pull from MT5 when data_csv is empty
+  spread_points: 55        # simulated spread (points): matches this broker's
+                           # real ~53pt GOLD spread (do not lower it to flatter
+                           # the backtest — costs are where edges die)
+  commission_per_lot: 0.0  # round-turn $ commission per 1.0 lot, if your broker charges it
+  use_bar_spread: true     # also charge the wider spread MT5 recorded on each bar
+  spread_ref_price: 4070.0   # spread floor measured at this price; scaled to the price at the time
+  swap_long_points: -78.59 # real overnight fee: -$78.59 per lot per night held long (2026-11-08)
+  swap_short_points: 16.81 # shorts are paid
+  swap_triple_weekday: 2   # Wednesday rollover charged x3
+  swap_ref_price: 4070.0   # swap quoted at this gold price; scaled to the price at the time

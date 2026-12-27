@@ -1,0 +1,4 @@
+GOLD BREAK1M days 490 both 474 same minute and side 474 same win or loss 474 | only one has a trade 0
+GOLD ENGULF days 490 both 276 same minute and side 276 same win or loss 276 | only one has a trade 0
+US100Cash BREAK1M days 456 both 440 same minute and side 440 same win or loss 440 | only one has a trade 0
+US100Cash ENGULF days 456 both 271 same minute and side 271 same win or loss 271 | only one has a trade 0

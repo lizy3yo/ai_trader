@@ -1,0 +1,47 @@
+same stop on all three
+ATR3                                         avg $92 | +101 / +93 / +60 | drop $565 | per $100 of drop 16.2 (periods 21 / 23 / 15) | win 46% | 11 losses in a row | 4.7 a month | without best 5 +70 / +36 / +3
+ATR2                                         avg $134 | +149 / +124 / +100 | drop $670 | per $100 of drop 20.1 (periods 27 / 32 / 16) | win 41% | 12 losses in a row | 4.9 a month | without best 5 +102 / +37 / +14
+WICK1                                        avg $175 | +226 / +83 / +110 | drop $743 | per $100 of drop 23.5 (periods 37 / 16 / 15) | win 32% | 16 losses in a row | 5.7 a month | without best 5 +127 / +9 / -5
+WICK1-0.5                                    avg $141 | +174 / +104 / +76 | drop $626 | per $100 of drop 22.5 (periods 28 / 34 / 14) | win 38% | 13 losses in a row | 5.1 a month | without best 5 +123 / +27 / -8
+WICK1-1                                      avg $112 | +130 / +83 / +87 | drop $617 | per $100 of drop 18.2 (periods 21 / 28 / 21) | win 42% | 12 losses in a row | 4.9 a month | without best 5 +91 / +25 / +6
+BODY1                                        avg $207 | +276 / +76 / +128 | drop $1,896 | per $100 of drop 10.9 (periods 16 / 17 / 14) | win 27% | 17 losses in a row | 6.2 a month | without best 5 +96 / -2 / -6
+BODY1-0.5                                    avg $148 | +186 / +98 / +82 | drop $633 | per $100 of drop 23.4 (periods 32 / 31 / 13) | win 36% | 14 losses in a row | 5.3 a month | without best 5 +127 / +16 / -10
+BODY1-1                                      avg $119 | +141 / +76 / +95 | drop $683 | per $100 of drop 17.4 (periods 24 / 25 / 22) | win 40% | 12 losses in a row | 5.0 a month | without best 5 +99 / +16 / +1
+best mixes by money for the drop (all years, seen after)
+gold WICK1, BTC WICK1-0.5, ETH WICK1         avg $185 | +232 / +110 / +120 | drop $534 | per $100 of drop 34.7 (periods 44 / 30 / 22) | win 34% | 16 losses in a row | 5.4 a month | without best 5 +136 / +27 / +13
+gold ATR2, BTC ATR2, ETH WICK1               avg $164 | +196 / +121 / +106 | drop $495 | per $100 of drop 33.1 (periods 41 / 36 / 28) | win 38% | 15 losses in a row | 5.2 a month | without best 5 +114 / +35 / +12
+gold ATR2, BTC WICK1-1, ETH WICK1            avg $158 | +194 / +89 / +117 | drop $479 | per $100 of drop 32.9 (periods 41 / 28 / 34) | win 38% | 15 losses in a row | 5.2 a month | without best 5 +113 / +21 / +12
+gold WICK1, BTC WICK1-1, ETH WICK1           avg $175 | +213 / +100 / +133 | drop $534 | per $100 of drop 32.7 (periods 45 / 31 / 25) | win 36% | 16 losses in a row | 5.3 a month | without best 5 +118 / +32 / +16
+gold BODY1-0.5, BTC ATR2, ETH WICK1          avg $167 | +202 / +132 / +96 | drop $514 | per $100 of drop 32.5 (periods 41 / 39 / 20) | win 38% | 16 losses in a row | 5.2 a month | without best 5 +119 / +45 / +1
+gold ATR2, BTC WICK1-0.5, ETH WICK1          avg $168 | +212 / +99 / +103 | drop $524 | per $100 of drop 32.1 (periods 41 / 28 / 28) | win 36% | 15 losses in a row | 5.3 a month | without best 5 +129 / +17 / +5
+gold WICK1, BTC ATR3, ETH WICK1              avg $162 | +196 / +105 / +117 | drop $510 | per $100 of drop 31.8 (periods 48 / 27 / 25) | win 37% | 16 losses in a row | 5.2 a month | without best 5 +100 / +37 / +18
+gold BODY1-0.5, BTC WICK1-0.5, ETH WICK1     avg $172 | +218 / +109 / +93 | drop $542 | per $100 of drop 31.6 (periods 40 / 34 / 20) | win 36% | 16 losses in a row | 5.4 a month | without best 5 +135 / +27 / -5
+best mixes by money
+gold WICK1, BTC BODY1, ETH BODY1             avg $208 | +280 / +81 / +116 | drop $1,656 | per $100 of drop 12.6 (periods 18 / 17 / 12) | win 29% | 17 losses in a row | 6.1 a month | without best 5 +100 / +3 / -15
+gold BODY1, BTC BODY1, ETH BODY1             avg $207 | +276 / +76 / +128 | drop $1,896 | per $100 of drop 10.9 (periods 16 / 17 / 14) | win 27% | 17 losses in a row | 6.2 a month | without best 5 +96 / -2 / -6
+gold WICK1, BTC WICK1-0.5, ETH BODY1         avg $204 | +264 / +105 / +122 | drop $1,369 | per $100 of drop 14.9 (periods 21 / 24 / 17) | win 32% | 16 losses in a row | 5.6 a month | without best 5 +107 / +20 / +6
+gold BODY1, BTC WICK1-0.5, ETH BODY1         avg $203 | +260 / +99 / +134 | drop $1,650 | per $100 of drop 12.3 (periods 17 / 27 / 18) | win 30% | 16 losses in a row | 5.7 a month | without best 5 +103 / +15 / +12
+named: gold wick, BTC 2 ATR, ETH wick
+gold WICK1, BTC ATR2, ETH WICK1              avg $181 | +215 / +132 / +123 | drop $584 | per $100 of drop 30.9 (periods 45 / 38 / 21) | win 36% | 16 losses in a row | 5.2 a month | without best 5 +120 / +45 / +16
+honest check: the mix that was best in 2017-22 only, and how it did after, against 2 ATR
+gold WICK1, BTC ATR3, ETH WICK1              avg $162 | +196 / +105 / +117 | drop $510 | per $100 of drop 31.8 (periods 48 / 27 / 25) | win 37% | 16 losses in a row | 5.2 a month | without best 5 +100 / +37 / +18
+   rank of that mix after 2022 by $: 56 of 512; 2 ATR on all: 51; gold wick, BTC 2 ATR, ETH wick: 4; wick on all: 204
+gold 1h as before (2 ATR) + crypto 4h breakout entered on a small chart
+crypto trigger 5m, stop ATR3                 avg $354 | +416 / +344 / +169 | drop $2,786 | per $100 of drop 12.7 (periods 23 / 14 / 6) | win 18% | 36 losses in a row | 10.6 a month | without best 5 +251 / +20 / -118
+crypto trigger 5m, stop ATR2                 avg $329 | +490 / +105 / +61 | drop $4,785 | per $100 of drop 6.9 (periods 19 / 2 / 2) | win 12% | 59 losses in a row | 14.8 a month | without best 5 +268 / -265 / -287
+crypto trigger 5m, stop WICK1                avg $297 | +387 / +203 / +117 | drop $4,152 | per $100 of drop 7.2 (periods 10 / 5 / 4) | win 14% | 57 losses in a row | 14.1 a month | without best 5 +204 / -121 / -192
+crypto trigger 5m, stop WICK1-0.5            avg $333 | +427 / +227 / +151 | drop $2,841 | per $100 of drop 11.7 (periods 16 / 8 / 7) | win 18% | 45 losses in a row | 11.2 a month | without best 5 +246 / -44 / -113
+crypto trigger 5m, stop WICK1-1              avg $295 | +376 / +203 / +139 | drop $2,154 | per $100 of drop 13.7 (periods 19 / 9 / 7) | win 21% | 35 losses in a row | 9.7 a month | without best 5 +220 / -12 / -92
+crypto trigger 5m, stop BODY1                avg $320 | +445 / +165 / +91 | drop $6,118 | per $100 of drop 5.2 (periods 7 / 3 / 2) | win 12% | 88 losses in a row | 15.6 a month | without best 5 +184 / -199 / -234
+crypto trigger 15m, stop ATR3                avg $284 | +314 / +297 / +179 | drop $1,436 | per $100 of drop 19.8 (periods 30 / 32 / 12) | win 27% | 22 losses in a row | 7.5 a month | without best 5 +206 / +63 / -36
+crypto trigger 15m, stop ATR2                avg $393 | +445 / +397 / +226 | drop $2,047 | per $100 of drop 19.2 (periods 34 / 22 / 11) | win 21% | 25 losses in a row | 9.1 a month | without best 5 +277 / +46 / -68
+crypto trigger 15m, stop WICK1               avg $334 | +463 / +183 / +84 | drop $2,396 | per $100 of drop 13.9 (periods 19 / 8 / 4) | win 19% | 27 losses in a row | 9.7 a month | without best 5 +210 / -54 / -119
+crypto trigger 15m, stop WICK1-0.5           avg $267 | +345 / +183 / +109 | drop $1,805 | per $100 of drop 14.8 (periods 20 / 10 / 7) | win 24% | 24 losses in a row | 8.3 a month | without best 5 +196 / -12 / -82
+crypto trigger 15m, stop WICK1-1             avg $231 | +282 / +175 / +132 | drop $1,682 | per $100 of drop 13.8 (periods 17 / 13 / 9) | win 27% | 22 losses in a row | 7.5 a month | without best 5 +169 / +9 / -38
+crypto trigger 15m, stop BODY1               avg $306 | +428 / +143 / +92 | drop $2,716 | per $100 of drop 11.3 (periods 18 / 5 / 4) | win 17% | 38 losses in a row | 10.8 a month | without best 5 +197 / -103 / -141
+crypto trigger 1h, stop ATR3                 avg $172 | +197 / +141 / +125 | drop $861 | per $100 of drop 20.0 (periods 29 / 28 / 15) | win 37% | 11 losses in a row | 5.5 a month | without best 5 +131 / +16 / +14
+crypto trigger 1h, stop ATR2                 avg $222 | +262 / +168 / +154 | drop $1,263 | per $100 of drop 17.6 (periods 26 / 25 / 12) | win 30% | 21 losses in a row | 6.2 a month | without best 5 +163 / -0 / -20
+crypto trigger 1h, stop WICK1                avg $220 | +308 / +49 / +123 | drop $1,308 | per $100 of drop 16.8 (periods 24 / 4 / 10) | win 27% | 21 losses in a row | 6.7 a month | without best 5 +170 / -58 / -19
+crypto trigger 1h, stop WICK1-0.5            avg $189 | +253 / +84 / +97 | drop $1,223 | per $100 of drop 15.4 (periods 21 / 13 / 9) | win 32% | 20 losses in a row | 6.1 a month | without best 5 +148 / -9 / -10
+crypto trigger 1h, stop WICK1-1              avg $172 | +218 / +100 / +103 | drop $878 | per $100 of drop 19.6 (periods 27 / 25 / 12) | win 35% | 17 losses in a row | 5.7 a month | without best 5 +137 / +8 / -4
+crypto trigger 1h, stop BODY1                avg $248 | +344 / +46 / +162 | drop $2,401 | per $100 of drop 10.3 (periods 15 / 3 / 13) | win 25% | 30 losses in a row | 7.2 a month | without best 5 +156 / -70 / -23

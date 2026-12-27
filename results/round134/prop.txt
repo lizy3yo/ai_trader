@@ -1,0 +1,15 @@
+$500 a trade: 165 trades, total 51,074, average month 429, up 39 down 54 no trade 26, worst drop 5,421
+   best 2020-01 5,486 (6 trades, 3 won), 2018-08 5,051 (2 trades, 2 won), 2024-07 4,956 (2 trades, 2 won) | worst 2019-01 -2,067 (4 trades, 0 won), 2025-05 -1,901 (2 trades, 0 won), 2025-10 -1,590 (3 trades, 0 won)
+   years 2017 7,286, 2018 6,726, 2019 1,479, 2020 9,968, 2021 2,663, 2022 3,805, 2023 65, 2024 9,796, 2025 798, 2026 8,488
+$750 a trade: 165 trades, total 76,611, average month 644, up 39 down 54 no trade 26, worst drop 8,132
+   best 2020-01 8,229 (6 trades, 3 won), 2018-08 7,577 (2 trades, 2 won), 2024-07 7,433 (2 trades, 2 won) | worst 2019-01 -3,100 (4 trades, 0 won), 2025-05 -2,851 (2 trades, 0 won), 2025-10 -2,385 (3 trades, 0 won)
+   years 2017 10,929, 2018 10,089, 2019 2,219, 2020 14,952, 2021 3,994, 2022 5,708, 2023 97, 2024 14,694, 2025 1,197, 2026 12,732
+$900 a trade: 165 trades, total 91,933, average month 773, up 39 down 54 no trade 26, worst drop 9,758
+   best 2020-01 9,875 (6 trades, 3 won), 2018-08 9,092 (2 trades, 2 won), 2024-07 8,920 (2 trades, 2 won) | worst 2019-01 -3,720 (4 trades, 0 won), 2025-05 -3,421 (2 trades, 0 won), 2025-10 -2,861 (3 trades, 0 won)
+   years 2017 13,115, 2018 12,106, 2019 2,663, 2020 17,942, 2021 4,793, 2022 6,850, 2023 116, 2024 17,633, 2025 1,437, 2026 15,278
+$100K 2 Step, $500 a trade, starts 2017-22: passed 11%, failed 0%, 21.2 months | funded $257 a month to the trader, account lost 0% | paid in the first 24 months $127
+$100K 2 Step, $500 a trade, starts 2023-24: passed 17%, failed 0%, 19.4 months | funded $272 a month to the trader, account lost 0% | paid in the first 24 months $0
+$100K 2 Step, $750 a trade, starts 2017-22: passed 53%, failed 0%, 16.4 months | funded $262 a month to the trader, account lost 0% | paid in the first 24 months $371
+$100K 2 Step, $750 a trade, starts 2023-24: passed 67%, failed 0%, 14.7 months | funded $299 a month to the trader, account lost 0% | paid in the first 24 months $521
+$100K 2 Step, $900 a trade, starts 2017-22: passed 60%, failed 0%, 12.9 months | funded $218 a month to the trader, account lost 1% | paid in the first 24 months $920
+$100K 2 Step, $900 a trade, starts 2023-24: passed 67%, failed 0%, 12.6 months | funded $268 a month to the trader, account lost 8% | paid in the first 24 months $625

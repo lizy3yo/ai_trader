@@ -1,0 +1,24 @@
+ first  any  zone  pre  gap1  k1  gapst  newest               Tue(B)               Wed(S)               Thu(B)             FriNQ(S)             FriES(S)        Mon(-)
+     5    5 False  570  True   1  False   False B10:10 B10:24 B10:33                    - B10:26 B10:41 B10:51               S10:45               S10:45             -
+     5    5 False  570  True   2  False   False B10:14 B10:23 B10:33                    - B10:17 B10:26 B10:41               S10:45               S10:45             -
+     5    5 False  570 False   1   True   False               B10:09               B10:17               B10:41               S10:38               S10:38             -
+     5    5 False  570 False   1  False   False               B10:10                    -               B10:41               S10:45               S10:45             -
+     5    5  True  480  True   2  False   False               B10:14        S09:55 S09:59                    -               S10:45               S10:45             -
+     4    5 False  480  True   1  False   False B10:10 B10:24 B10:33 S09:47 S09:55 S09:59 B10:26 B10:41 B10:51 B09:40 B09:57 B10:13 B09:32 B10:13 S10:45             -
+     4    5 False  480  True   2  False   False B10:14 B10:23 B10:33 S09:47 S09:55 S09:59 B10:17 B10:26 B10:41 B09:40 B09:57 B10:13        B10:13 S10:45             -
+     4    5 False  480 False   1   True   False               B10:09               B10:17               B10:41               S10:38 B09:32 B10:13 S10:38             -
+     4    5 False  480 False   1  False   False               B10:10                    -               B10:41               S10:45 B09:32 B10:13 S10:45             -
+     4    5  True  480  True   1  False   False               B10:10        S09:55 S09:59                    -               S10:45        B09:32 S10:45             -
+     4    5  True  480 False   1   True   False               B10:09               B10:17               B10:41               S10:38        B09:32 S10:38             -
+     4    5  True  480 False   1  False   False               B10:10                    -               B10:41               S10:45        B09:32 S10:45             -
+     4    4 False  480 False   2   True   False                    -                    -               B10:41               S10:38               S10:38             -
+     4    4 False  480 False   2  False   False                    -                    -               B10:41               S10:45               S10:45             -
+     4    4 False  570 False   2   True   False                    -                    -               B10:41               S10:38               S10:38             -
+     4    4 False  570 False   2  False   False                    -                    -               B10:41               S10:45               S10:45             -
+     4    4  True  480  True   2   True   False               B10:09 S09:55 S09:59 B10:02        S09:44 S09:55 S10:25 S10:33 S10:36               S10:38        B10:29
+     4    4  True  480 False   2   True   False                    -                    -               B10:41               S10:38               S10:38             -
+     4    4  True  480 False   2  False   False                    -                    -               B10:41               S10:45               S10:45             -
+     4    4  True  570 False   1   True   False               B10:09               B10:17               B10:41                    -               S10:38             -
+     4    4  True  570 False   1  False   False               B10:10                    -               B10:41                    -               S10:45             -
+     3    4 False  570  True   1   True   False B10:09 B10:24 B10:33 B10:02 B10:17 B10:44 S09:45 S09:55 B10:26 S10:25 S10:33 S10:36               S10:38 B09:44 B10:29
+{1: 16, 2: 12, 3: 15, 4: 16, 5: 5}

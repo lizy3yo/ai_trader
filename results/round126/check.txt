@@ -1,0 +1,6 @@
+150 random starts and risks: exam different 0, funded different 0; endings seen {'open': 47, 'alive': 104, 'pass': 82, 'fail day': 21, 'day': 16, 'guard': 30}
+gold 0.50% crypto 0.2%: worst days 3.08% 2019-04-04, 2.85% 2019-05-17, 2.61% 2021-01-11, 2.40% 2024-10-31 (limit 4%) | days with 1% open loss 0 | worst drop from the top $6,718 closed trades | total $119,505
+gold 0.75% crypto 0.2%: worst days 3.21% 2024-10-31, 3.08% 2019-04-04, 2.85% 2019-05-17, 2.61% 2021-01-11 (limit 4%) | days with 1% open loss 1 | worst drop from the top $8,724 closed trades | total $140,255
+gold 0.75% crypto 0.3%: worst days 4.62% 2019-04-04, 4.28% 2019-05-17, 3.91% 2021-01-11, 3.60% 2024-10-31 (limit 4%) | days with 1% open loss 1 | worst drop from the top $10,077 closed trades | total $179,257
+gold 1.00% crypto 0.2%: worst days 4.02% 2024-10-31, 3.08% 2019-04-04, 2.92% 2024-07-08, 2.85% 2019-05-17 (limit 4%) | days with 1% open loss 106 | worst drop from the top $10,730 closed trades | total $161,005
+gold 1.00% crypto 0.3%: worst days 4.62% 2019-04-04, 4.41% 2024-10-31, 4.28% 2019-05-17, 3.91% 2021-01-11 (limit 4%) | days with 1% open loss 107 | worst drop from the top $12,083 closed trades | total $200,007

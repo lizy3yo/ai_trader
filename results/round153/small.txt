@@ -1,0 +1,4 @@
+GOLD: 1724 versions without extra condition, 3 get through (luck 2.2); best per $100 10.2, as good by luck 1%; strongest t 3.7, by luck 6%
+BTCUSD: 1708 versions without extra condition, 9 get through (luck 8.9); best per $100 13.8, as good by luck 2%; strongest t 3.3, by luck 33%
+GOLD: 1724 versions without extra condition, 3 get through (luck 2.2); best per $100 10.1, as good by luck 1%; strongest t 3.7, by luck 6%
+BTCUSD: 1708 versions without extra condition, 5 get through (luck 8.4); best per $100 11.8, as good by luck 5%; strongest t 3.3, by luck 34%

@@ -1,0 +1,3 @@
+GOLD: POC levels 799, wrong 0 | MID 998, wrong 0 | leg low not in the past 0 | price did not reach the level 0 | candles checked 18000, wrong 0
+EURUSD: POC levels 785, wrong 0 | MID 1021, wrong 0 | leg low not in the past 0 | price did not reach the level 0 | candles checked 18000, wrong 0
+BTCUSD: POC levels 879, wrong 0 | MID 1072, wrong 0 | leg low not in the past 0 | price did not reach the level 0 | candles checked 18000, wrong 0

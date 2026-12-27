@@ -1,0 +1,4 @@
+== NZDUSD: 75520 versions, 5% make money, average trade -186 (only the candles, any condition: -175); through the money limits 1, of these not mostly 20/50 trades 1
+   best 50 of 2015-22 made 35,175, then 2023-26 -10,927, still up 14%
+tf hours trend             line                 cond  tp   n  win   total   drop  per      p1     p2     p3  own   t   avg
+1h   all    4h Bollinger middle Yesterday inside day   3 121 33.9 33224.5 4211.7  5.6 19726.5 4520.0 8977.9  9.9 2.1 274.6

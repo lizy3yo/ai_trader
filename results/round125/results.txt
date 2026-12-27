@@ -1,0 +1,72 @@
+=== A 2 ATR on all: 588 trades, $15,993 at $33 a trade (round 124: A 588 trades $15,993)
+  own $1,650, $33 a trade (2%), 2017-22: average $136 a month, middle $134, losing years 11% | falls $825 under the start 0%, account gone 0%
+  own $1,650, $50 a trade (3%), 2017-22: average $206 a month, middle $204, losing years 11% | falls $825 under the start 0%, account gone 0%
+  own $1,650, $75 a trade (5%), 2017-22: average $308 a month, middle $306, losing years 11% | falls $825 under the start 3%, account gone 0%
+  own $1,650, $100 a trade (6%), 2017-22: average $411 a month, middle $407, losing years 11% | falls $825 under the start 8%, account gone 0%
+  own $1,650, $150 a trade (9%), 2017-22: average $617 a month, middle $611, losing years 11% | falls $825 under the start 13%, account gone 3%
+  own $1,650, $33 a trade (2%), 2023-26: average $100 a month, middle $104, losing years 0% | falls $825 under the start 0%, account gone 0%
+  own $1,650, $50 a trade (3%), 2023-26: average $151 a month, middle $157, losing years 0% | falls $825 under the start 0%, account gone 0%
+  own $1,650, $75 a trade (5%), 2023-26: average $227 a month, middle $236, losing years 0% | falls $825 under the start 8%, account gone 0%
+  own $1,650, $100 a trade (6%), 2023-26: average $302 a month, middle $314, losing years 0% | falls $825 under the start 17%, account gone 3%
+  own $1,650, $150 a trade (9%), 2023-26: average $453 a month, middle $471, losing years 0% | falls $825 under the start 28%, account gone 14%
+  hour by hour: worst day 15.4R on 2019-04-04, next 14.3, 13.0, 10.0, 9.4, 8.9 | days that break 4%: 0.10% a trade 0, 0.20% a trade 0, 0.25% a trade 0, 0.30% a trade 2, 0.50% a trade 8 | worst open loss -2.0R | worst drop with open trades 21R
+=== B wick gold + ETH, 2 ATR BTC: 624 trades, $21,506 at $33 a trade (round 124: A 588 trades $15,993)
+  own $1,650, $33 a trade (2%), 2017-22: average $190 a month, middle $183, losing years 8% | falls $825 under the start 0%, account gone 0%
+  own $1,650, $50 a trade (3%), 2017-22: average $288 a month, middle $277, losing years 8% | falls $825 under the start 0%, account gone 0%
+  own $1,650, $75 a trade (5%), 2017-22: average $433 a month, middle $416, losing years 8% | falls $825 under the start 3%, account gone 0%
+  own $1,650, $100 a trade (6%), 2017-22: average $577 a month, middle $554, losing years 8% | falls $825 under the start 13%, account gone 0%
+  own $1,650, $150 a trade (9%), 2017-22: average $865 a month, middle $831, losing years 8% | falls $825 under the start 36%, account gone 8%
+  own $1,650, $33 a trade (2%), 2023-26: average $119 a month, middle $130, losing years 0% | falls $825 under the start 0%, account gone 0%
+  own $1,650, $50 a trade (3%), 2023-26: average $181 a month, middle $197, losing years 0% | falls $825 under the start 0%, account gone 0%
+  own $1,650, $75 a trade (5%), 2023-26: average $271 a month, middle $296, losing years 0% | falls $825 under the start 3%, account gone 0%
+  own $1,650, $100 a trade (6%), 2023-26: average $362 a month, middle $394, losing years 0% | falls $825 under the start 11%, account gone 0%
+  own $1,650, $150 a trade (9%), 2023-26: average $543 a month, middle $592, losing years 0% | falls $825 under the start 25%, account gone 6%
+  hour by hour: worst day 25.2R on 2017-03-18, next 18.5, 18.2, 15.3, 14.8, 13.6 | days that break 4%: 0.10% a trade 0, 0.20% a trade 1, 0.25% a trade 3, 0.30% a trade 7, 0.50% a trade 20 | worst open loss -1.9R | worst drop with open trades 50R
+  A $100,000 exam 0.25% funded 0.2% 2017-22: pass 94% fail 0% unfinished 6%, 17.2 months | paid $219 a month (middle $268), alive 100% | lots ok 588/588 of 588
+  A $100,000 exam 0.25% funded 0.2% 2023-26: pass 69% fail 0% unfinished 31%, 19.7 months | paid $116 a month (middle $0), alive 100% | lots ok 588/588 of 588
+  A $100,000 exam 0.25% funded 0.2% STRESS 2017-22: pass 80% fail 0% unfinished 20%, 17.9 months | paid $241 a month (middle $240), alive 100% | lots ok 588/588 of 588
+  A $100,000 exam 0.25% funded 0.2% STRESS 2023-26: pass 60% fail 0% unfinished 40%, 24.0 months | paid $0 a month (middle $0), alive 100% | lots ok 588/588 of 588
+  A $100,000 exam 0.50% funded 0.2% 2017-22: pass 100% fail 0% unfinished 0%, 10.2 months | paid $298 a month (middle $388), alive 100% | lots ok 588/588 of 588
+  A $100,000 exam 0.50% funded 0.2% 2023-26: pass 80% fail 0% unfinished 20%, 10.4 months | paid $80 a month (middle $0), alive 100% | lots ok 588/588 of 588
+  A $100,000 exam 0.50% funded 0.2% STRESS 2017-22: pass 85% fail 15% unfinished 0%, 9.6 months | paid $276 a month (middle $304), alive 100% | lots ok 588/588 of 588
+  A $100,000 exam 0.50% funded 0.2% STRESS 2023-26: pass 74% fail 12% unfinished 13%, 10.6 months | paid $58 a month (middle $0), alive 100% | lots ok 588/588 of 588
+  A $100,000 exam 0.50% funded 0.3% 2017-22: pass 100% fail 0% unfinished 0%, 10.2 months | paid $583 a month (middle $574), alive 100% | lots ok 588/588 of 588
+  A $100,000 exam 0.50% funded 0.3% 2023-26: pass 80% fail 0% unfinished 20%, 10.4 months | paid $382 a month (middle $412), alive 100% | lots ok 588/588 of 588
+  A $100,000 exam 0.50% funded 0.3% STRESS 2017-22: pass 85% fail 15% unfinished 0%, 9.6 months | paid $528 a month (middle $522), alive 100% | lots ok 588/588 of 588
+  A $100,000 exam 0.50% funded 0.3% STRESS 2023-26: pass 74% fail 12% unfinished 13%, 10.6 months | paid $236 a month (middle $60), alive 100% | lots ok 588/588 of 588
+  A $50,000 exam 0.25% funded 0.2% 2017-22: pass 94% fail 0% unfinished 6%, 17.5 months | paid $114 a month (middle $134), alive 100% | lots ok 588/588 of 588
+  A $50,000 exam 0.25% funded 0.2% 2023-26: pass 69% fail 0% unfinished 31%, 19.4 months | paid $58 a month (middle $0), alive 100% | lots ok 588/588 of 588
+  A $50,000 exam 0.25% funded 0.2% STRESS 2017-22: pass 79% fail 0% unfinished 21%, 17.9 months | paid $136 a month (middle $116), alive 100% | lots ok 588/588 of 588
+  A $50,000 exam 0.25% funded 0.2% STRESS 2023-26: pass 60% fail 0% unfinished 40%, 24.0 months | paid $0 a month (middle $0), alive 100% | lots ok 588/588 of 588
+  A $50,000 exam 0.50% funded 0.2% 2017-22: pass 100% fail 0% unfinished 0%, 10.2 months | paid $129 a month (middle $110), alive 100% | lots ok 588/588 of 588
+  A $50,000 exam 0.50% funded 0.2% 2023-26: pass 80% fail 0% unfinished 20%, 10.4 months | paid $46 a month (middle $0), alive 100% | lots ok 588/588 of 588
+  A $50,000 exam 0.50% funded 0.2% STRESS 2017-22: pass 85% fail 15% unfinished 0%, 9.7 months | paid $124 a month (middle $95), alive 100% | lots ok 588/588 of 588
+  A $50,000 exam 0.50% funded 0.2% STRESS 2023-26: pass 74% fail 12% unfinished 13%, 10.6 months | paid $31 a month (middle $0), alive 100% | lots ok 588/588 of 588
+  A $50,000 exam 0.50% funded 0.3% 2017-22: pass 100% fail 0% unfinished 0%, 10.2 months | paid $288 a month (middle $279), alive 100% | lots ok 588/588 of 588
+  A $50,000 exam 0.50% funded 0.3% 2023-26: pass 80% fail 0% unfinished 20%, 10.4 months | paid $188 a month (middle $202), alive 100% | lots ok 588/588 of 588
+  A $50,000 exam 0.50% funded 0.3% STRESS 2017-22: pass 85% fail 15% unfinished 0%, 9.7 months | paid $260 a month (middle $253), alive 100% | lots ok 588/588 of 588
+  A $50,000 exam 0.50% funded 0.3% STRESS 2023-26: pass 74% fail 12% unfinished 13%, 10.6 months | paid $112 a month (middle $30), alive 100% | lots ok 588/588 of 588
+  B $100,000 exam 0.25% funded 0.2% 2017-22: pass 100% fail 0% unfinished 0%, 13.9 months | paid $264 a month (middle $200), alive 100% | lots ok 624/624 of 624
+  B $100,000 exam 0.25% funded 0.2% 2023-26: pass 74% fail 0% unfinished 26%, 15.7 months | paid $217 a month (middle $280), alive 100% | lots ok 624/624 of 624
+  B $100,000 exam 0.25% funded 0.2% STRESS 2017-22: pass 100% fail 0% unfinished 0%, 14.8 months | paid $307 a month (middle $200), alive 100% | lots ok 624/624 of 624
+  B $100,000 exam 0.25% funded 0.2% STRESS 2023-26: pass 74% fail 0% unfinished 26%, 19.5 months | paid $128 a month (middle $62), alive 100% | lots ok 624/624 of 624
+  B $100,000 exam 0.50% funded 0.2% 2017-22: pass 100% fail 0% unfinished 0%, 10.4 months | paid $340 a month (middle $422), alive 100% | lots ok 624/624 of 624
+  B $100,000 exam 0.50% funded 0.2% 2023-26: pass 81% fail 0% unfinished 19%, 9.2 months | paid $304 a month (middle $326), alive 100% | lots ok 624/624 of 624
+  B $100,000 exam 0.50% funded 0.2% STRESS 2017-22: pass 100% fail 0% unfinished 0%, 11.6 months | paid $332 a month (middle $363), alive 100% | lots ok 624/624 of 624
+  B $100,000 exam 0.50% funded 0.2% STRESS 2023-26: pass 62% fail 20% unfinished 18%, 9.2 months | paid $208 a month (middle $200), alive 100% | lots ok 624/624 of 624
+  B $100,000 exam 0.50% funded 0.3% 2017-22: pass 100% fail 0% unfinished 0%, 10.4 months | paid $509 a month (middle $503), alive 100% | lots ok 624/624 of 624
+  B $100,000 exam 0.50% funded 0.3% 2023-26: pass 81% fail 0% unfinished 19%, 9.2 months | paid $501 a month (middle $507), alive 100% | lots ok 624/624 of 624
+  B $100,000 exam 0.50% funded 0.3% STRESS 2017-22: pass 100% fail 0% unfinished 0%, 11.6 months | paid $436 a month (middle $418), alive 100% | lots ok 624/624 of 624
+  B $100,000 exam 0.50% funded 0.3% STRESS 2023-26: pass 62% fail 20% unfinished 18%, 9.2 months | paid $344 a month (middle $290), alive 100% | lots ok 624/624 of 624
+  B $50,000 exam 0.25% funded 0.2% 2017-22: pass 100% fail 0% unfinished 0%, 13.9 months | paid $144 a month (middle $105), alive 100% | lots ok 624/624 of 624
+  B $50,000 exam 0.25% funded 0.2% 2023-26: pass 74% fail 0% unfinished 26%, 16.0 months | paid $109 a month (middle $142), alive 100% | lots ok 624/624 of 624
+  B $50,000 exam 0.25% funded 0.2% STRESS 2017-22: pass 100% fail 0% unfinished 0%, 15.5 months | paid $154 a month (middle $103), alive 100% | lots ok 624/624 of 624
+  B $50,000 exam 0.25% funded 0.2% STRESS 2023-26: pass 74% fail 0% unfinished 26%, 20.8 months | paid $59 a month (middle $29), alive 100% | lots ok 624/624 of 624
+  B $50,000 exam 0.50% funded 0.2% 2017-22: pass 100% fail 0% unfinished 0%, 10.4 months | paid $170 a month (middle $151), alive 100% | lots ok 624/624 of 624
+  B $50,000 exam 0.50% funded 0.2% 2023-26: pass 81% fail 0% unfinished 19%, 9.2 months | paid $151 a month (middle $163), alive 100% | lots ok 624/624 of 624
+  B $50,000 exam 0.50% funded 0.2% STRESS 2017-22: pass 100% fail 0% unfinished 0%, 11.7 months | paid $156 a month (middle $123), alive 100% | lots ok 624/624 of 624
+  B $50,000 exam 0.50% funded 0.2% STRESS 2023-26: pass 63% fail 19% unfinished 18%, 9.4 months | paid $96 a month (middle $81), alive 100% | lots ok 624/624 of 624
+  B $50,000 exam 0.50% funded 0.3% 2017-22: pass 100% fail 0% unfinished 0%, 10.4 months | paid $246 a month (middle $243), alive 100% | lots ok 624/624 of 624
+  B $50,000 exam 0.50% funded 0.3% 2023-26: pass 81% fail 0% unfinished 19%, 9.2 months | paid $250 a month (middle $253), alive 100% | lots ok 624/624 of 624
+  B $50,000 exam 0.50% funded 0.3% STRESS 2017-22: pass 100% fail 0% unfinished 0%, 11.7 months | paid $211 a month (middle $201), alive 100% | lots ok 624/624 of 624
+  B $50,000 exam 0.50% funded 0.3% STRESS 2023-26: pass 63% fail 19% unfinished 18%, 9.4 months | paid $154 a month (middle $146), alive 100% | lots ok 624/624 of 624

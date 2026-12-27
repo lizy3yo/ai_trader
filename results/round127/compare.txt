@@ -1,0 +1,11 @@
+2017-22 1 Step: first 24 months average $5,480 ($228 a month), middle $3,254, nothing paid 28%, passed 79%, failed 0%
+2017-22 2 Step: first 24 months average $5,084 ($212 a month), middle $3,813, nothing paid 39%, passed 78%, failed 0%
+2023-24 1 Step: first 24 months average $9,736 ($406 a month), middle $11,240, nothing paid 0%, passed 100%, failed 0%
+2023-24 2 Step: first 24 months average $9,969 ($415 a month), middle $9,826, nothing paid 4%, passed 96%, failed 0%
+  1 Step paid more in 43% of the starts, less in 36%
+STRESS 2017-22 1 Step: first 24 months average $4,652 ($194 a month), middle $3,083, nothing paid 33%, passed 76%, failed 10%
+STRESS 2017-22 2 Step: first 24 months average $4,182 ($174 a month), middle $2,341, nothing paid 47%, passed 67%, failed 0%
+STRESS 2023-24 1 Step: first 24 months average $6,814 ($284 a month), middle $7,704, nothing paid 4%, passed 96%, failed 0%
+STRESS 2023-24 2 Step: first 24 months average $6,980 ($291 a month), middle $8,718, nothing paid 4%, passed 96%, failed 0%
+  1 Step paid more in 48% of the starts, less in 26%
+account profit at $600 / $150: average $910 a month, middle $468, best (np.int64(2020), np.int64(8)) $8,779, worst (np.int64(2024), np.int64(7)) $-2,955, up 61%; years 2017 22,029, 2018 2,971, 2019 11,482, 2020 22,603, 2021 6,751, 2022 -2,658, 2023 9,983, 2024 6,538, 2025 22,607, 2026 5,998

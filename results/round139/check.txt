@@ -1,0 +1,16 @@
+Premium $5K $67, closed at 1% open loss: kept average $1,419, middle $1,424, worst 10% $1,050, lost money 0%, first payout 1.8 months, account lost 5% | 40 starts against the fast version: different 0
+Premium $5K $67, closed at 0.8% open loss: kept average $969, middle $1,060, worst 10% $38, lost money 7%, first payout 1.9 months, account lost 68%
+Premium $5K $67 WORSE FILLS, closed at 1% open loss: kept average $764, middle $845, worst 10% $134, lost money 6%, first payout 2.0 months, account lost 28% | 40 starts against the fast version: different 0
+Premium $5K $67 WORSE FILLS, closed at 0.8% open loss: kept average $244, middle $136, worst 10% $-67, lost money 34%, first payout 2.4 months, account lost 94%
+Premium $10K $148, closed at 1% open loss: kept average $2,594, middle $2,674, worst 10% $1,475, lost money 2%, first payout 1.7 months, account lost 21% | 40 starts against the fast version: different 0
+Premium $10K $148, closed at 0.8% open loss: kept average $1,994, middle $2,467, worst 10% $143, lost money 7%, first payout 1.7 months, account lost 40%
+Premium $10K $148 WORSE FILLS, closed at 1% open loss: kept average $1,097, middle $1,252, worst 10% $-105, lost money 15%, first payout 2.0 months, account lost 51% | 40 starts against the fast version: different 0
+Premium $10K $148 WORSE FILLS, closed at 0.8% open loss: kept average $1,082, middle $1,252, worst 10% $-148, lost money 16%, first payout 2.0 months, account lost 51%
+Premium $25K $298, closed at 1% open loss: kept average $6,439, middle $6,789, worst 10% $3,155, lost money 3%, first payout 1.6 months, account lost 26% | 40 starts against the fast version: different 0
+Premium $25K $298, closed at 0.8% open loss: kept average $5,143, middle $6,143, worst 10% $720, lost money 6%, first payout 1.6 months, account lost 45%
+Premium $25K $298 WORSE FILLS, closed at 1% open loss: kept average $2,659, middle $3,086, worst 10% $96, lost money 9%, first payout 1.7 months, account lost 57% | 40 starts against the fast version: different 0
+Premium $25K $298 WORSE FILLS, closed at 0.8% open loss: kept average $2,629, middle $3,086, worst 10% $-137, lost money 11%, first payout 1.8 months, account lost 57%
+Premium $100K $666, closed at 1% open loss: kept average $26,956, middle $28,903, worst 10% $12,758, lost money 2%, first payout 1.5 months, account lost 26% | 40 starts against the fast version: different 27
+Premium $100K $666, closed at 0.8% open loss: kept average $21,592, middle $26,957, worst 10% $3,252, lost money 5%, first payout 1.5 months, account lost 45%
+Premium $100K $666 WORSE FILLS, closed at 1% open loss: kept average $11,396, middle $12,921, worst 10% $383, lost money 9%, first payout 1.6 months, account lost 57% | 40 starts against the fast version: different 13
+Premium $100K $666 WORSE FILLS, closed at 0.8% open loss: kept average $7,596, middle $6,771, worst 10% $-666, lost money 15%, first payout 1.6 months, account lost 89%

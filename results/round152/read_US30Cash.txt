@@ -1,0 +1,8 @@
+== US30Cash: 3238 versions, 24% make money, average trade -38 | sweep better than the same inverse gap with no sweep in 55%, by +5 a trade | up in all 3 periods 106, of these 5+ per $100: 0
+   best 50 of 2015-22 made 45,386, then 2023-26 -4,181, still up 56%
+ 1h DAY    NOW SWEEP     any  all BIG 1 751 31.8  99.3  64.5 74581.8 12888.5 4.9 52523.1 16226.6  5832.1
+ 1h DAY    NOW SWEEP against 3-10  5R 0 196 26.5 269.8 230.3 52879.8  9939.4 4.5 36856.1  3031.6 12992.2
+15m  H1 RETEST   ATR    with 3-10 BIG 2 428 20.8 188.2 197.4 80547.1 17666.3 3.8 24787.3 36638.2 19121.5
+15m  H1 RETEST   ATR    with 3-10 BIG 0 484 23.1 160.0 163.9 77419.2 17061.5 3.8 20786.4 39138.7 17494.0
+15m  H1 RETEST   ATR    with 3-10 BIG 1 471 22.1 163.4 167.3 76945.8 17061.5 3.8 22286.4 37465.3 17194.1
+ 1h DAY    NOW SWEEP against  all BIG 1 447 30.9 132.1 114.7 59034.8 13116.8 3.8 39786.3  8146.6 11101.9

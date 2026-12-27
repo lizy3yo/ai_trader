@@ -139,11 +139,11 @@ def risk_dollars(key: str, capital: float) -> float:
     return capital * registry.base_settings(key)["risk_pct"] / 100.0
 
 
-def backtest_report(capital: float) -> dict:
-    """Every strategy and the combined portfolio, scaled to `capital` (2% risk per trade each)."""
+def backtest_report(capital: float, set_key: str = "income") -> dict:
+    """Every strategy of one bot set and the set together, scaled to `capital` (each at its own risk per trade)."""
     out, parts = [], []
     end = None
-    for s in registry.STRATEGIES:
+    for s in registry.in_set(set_key):
         t = backtest_trades(s["key"])
         risk = risk_dollars(s["key"], capital)
         usd = t["R"] * risk
@@ -152,7 +152,7 @@ def backtest_report(capital: float) -> dict:
             end = max(end, t["close_time"].max()) if end is not None else t["close_time"].max()
         entry = {**{k: s[k] for k in ("key", "name", "symbol", "timeframe", "style", "status",
                                        "rule", "evidence", "min_capital")},
-                 "risk_per_trade": round(risk, 2), "tradable": tradable,
+                 "risk_per_trade": round(risk, 2), "risk_pct": registry.base_settings(s["key"])["risk_pct"], "tradable": tradable,
                  "metrics": metrics(t["close_time"], usd, capital, start=START),
                  "periods": periods(t["close_time"], usd),
                  "series": series(t["close_time"], usd, capital)}
@@ -167,5 +167,5 @@ def backtest_report(capital: float) -> dict:
                 "included": [s["key"] for s in out if s["tradable"]]}
     else:
         port = {"metrics": {"trades": 0}, "periods": [], "series": series([], [], capital), "included": []}
-    return {"capital": capital, "start": START, "end": str(end.date()) if end is not None else None,
+    return {"set": set_key, "set_name": registry.SET_BY_KEY[set_key]["name"], "capital": capital, "start": START, "end": str(end.date()) if end is not None else None,
             "strategies": out, "portfolio": port}

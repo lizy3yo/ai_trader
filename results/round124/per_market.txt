@@ -1,0 +1,36 @@
+GOLD
+  ATR3      avg $  19.5 | +14 / +20 / +36 | win 55% | 6 in a row | drop $423 | 1.4 trades a month | per $100 of drop 4.6 | without best 5 a period +10 / +9 / +24
+  ATR2      avg $  23.5 | +16 / +11 / +60 | win 43% | 8 in a row | drop $385 | 1.6 trades a month | per $100 of drop 6.1 | without best 5 a period +10 / -6 / +42
+  WICK1     avg $  40.4 | +35 / +22 / +76 | win 37% | 9 in a row | drop $518 | 1.6 trades a month | per $100 of drop 7.8 | without best 5 a period +2 / -6 / +16
+  WICK1-0.5 avg $  25.8 | +20 / +23 / +47 | win 45% | 8 in a row | drop $433 | 1.5 trades a month | per $100 of drop 6.0 | without best 5 a period +8 / +3 / +13
+  WICK1-1   avg $  21.6 | +12 / +19 / +53 | win 49% | 6 in a row | drop $422 | 1.5 trades a month | per $100 of drop 5.1 | without best 5 a period +5 / +4 / +30
+  BODY1     avg $  39.3 | +32 / +16 / +88 | win 32% | 10 in a row | drop $834 | 1.7 trades a month | per $100 of drop 4.7 | without best 5 a period -5 / -11 / +11
+  BODY1-0.5 avg $  26.7 | +21 / +22 / +49 | win 41% | 9 in a row | drop $393 | 1.6 trades a month | per $100 of drop 6.8 | without best 5 a period +7 / -1 / +13
+  BODY1-1   avg $  22.1 | +15 / +14 / +54 | win 47% | 9 in a row | drop $480 | 1.5 trades a month | per $100 of drop 4.6 | without best 5 a period +6 / -2 / +27
+BTCUSD
+  ATR3      avg $  32.6 | +35 / +48 / +9 | win 41% | 6 in a row | drop $214 | 1.6 trades a month | per $100 of drop 15.2 | without best 5 a period +11 / -4 / -21
+  ATR2      avg $  51.3 | +55 / +75 / +15 | win 39% | 6 in a row | drop $286 | 1.7 trades a month | per $100 of drop 18.0 | without best 5 a period +19 / -2 / -30
+  WICK1     avg $  45.4 | +66 / +26 / +2 | win 27% | 10 in a row | drop $992 | 2.1 trades a month | per $100 of drop 4.6 | without best 5 a period +16 / -38 / -55
+  WICK1-0.5 avg $  56.0 | +71 / +52 / +12 | win 34% | 8 in a row | drop $407 | 1.8 trades a month | per $100 of drop 13.8 | without best 5 a period +29 / -18 / -39
+  WICK1-1   avg $  45.5 | +53 / +43 / +25 | win 38% | 6 in a row | drop $317 | 1.7 trades a month | per $100 of drop 14.3 | without best 5 a period +23 / -10 / -28
+  BODY1     avg $  59.8 | +87 / +29 / +5 | win 25% | 10 in a row | drop $968 | 2.3 trades a month | per $100 of drop 6.2 | without best 5 a period +13 / -39 / -60
+  BODY1-0.5 avg $  54.7 | +71 / +48 / +11 | win 31% | 8 in a row | drop $668 | 2.0 trades a month | per $100 of drop 8.2 | without best 5 a period +28 / -28 / -44
+  BODY1-1   avg $  46.4 | +55 / +38 / +29 | win 36% | 8 in a row | drop $413 | 1.8 trades a month | per $100 of drop 11.2 | without best 5 a period +24 / -17 / -34
+ETHUSD
+  ATR3      avg $  39.6 | +52 / +25 / +15 | win 42% | 8 in a row | drop $328 | 1.6 trades a month | per $100 of drop 12.0 | without best 5 a period +24 / -6 / -27
+  ATR2      avg $  59.6 | +78 / +37 / +26 | win 40% | 11 in a row | drop $508 | 1.7 trades a month | per $100 of drop 11.7 | without best 5 a period +36 / -10 / -37
+  WICK1     avg $  89.0 | +125 / +35 / +32 | win 33% | 14 in a row | drop $432 | 1.9 trades a month | per $100 of drop 20.6 | without best 5 a period +44 / -11 / -42
+  WICK1-0.5 avg $  59.2 | +83 / +29 / +17 | win 38% | 11 in a row | drop $445 | 1.7 trades a month | per $100 of drop 13.3 | without best 5 a period +39 / -9 / -38
+  WICK1-1   avg $  45.1 | +64 / +21 / +9 | win 40% | 11 in a row | drop $420 | 1.7 trades a month | per $100 of drop 10.7 | without best 5 a period +31 / -10 / -35
+  BODY1     avg $ 107.9 | +157 / +30 / +34 | win 26% | 14 in a row | drop $839 | 2.2 trades a month | per $100 of drop 12.9 | without best 5 a period +19 / -24 / -46
+  BODY1-0.5 avg $  66.7 | +94 / +28 / +22 | win 36% | 12 in a row | drop $450 | 1.8 trades a month | per $100 of drop 14.8 | without best 5 a period +41 / -12 / -40
+  BODY1-1   avg $  50.6 | +72 / +24 / +12 | win 38% | 11 in a row | drop $444 | 1.7 trades a month | per $100 of drop 11.4 | without best 5 a period +35 / -9 / -37
+ALL
+  ATR3      avg $  91.7 | +101 / +93 / +60 | win 46% | 11 in a row | drop $565 | 4.7 trades a month | per $100 of drop 16.2 | without best 5 a period +70 / +36 / +3
+  ATR2      avg $ 134.4 | +149 / +124 / +100 | win 41% | 12 in a row | drop $670 | 4.9 trades a month | per $100 of drop 20.1 | without best 5 a period +102 / +37 / +14
+  WICK1     avg $ 174.8 | +226 / +83 / +110 | win 32% | 16 in a row | drop $743 | 5.7 trades a month | per $100 of drop 23.5 | without best 5 a period +127 / +9 / -5
+  WICK1-0.5 avg $ 141.0 | +174 / +104 / +76 | win 38% | 13 in a row | drop $626 | 5.1 trades a month | per $100 of drop 22.5 | without best 5 a period +123 / +27 / -8
+  WICK1-1   avg $ 112.2 | +130 / +83 / +87 | win 42% | 12 in a row | drop $617 | 4.9 trades a month | per $100 of drop 18.2 | without best 5 a period +91 / +25 / +6
+  BODY1     avg $ 207.1 | +276 / +76 / +128 | win 27% | 17 in a row | drop $1,896 | 6.2 trades a month | per $100 of drop 10.9 | without best 5 a period +96 / -2 / -6
+  BODY1-0.5 avg $ 148.1 | +186 / +98 / +82 | win 36% | 14 in a row | drop $633 | 5.3 trades a month | per $100 of drop 23.4 | without best 5 a period +127 / +16 / -10
+  BODY1-1   avg $ 119.1 | +141 / +76 / +95 | win 40% | 12 in a row | drop $683 | 5.0 trades a month | per $100 of drop 17.4 | without best 5 a period +99 / +16 / +1

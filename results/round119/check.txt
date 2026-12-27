@@ -1,0 +1,3 @@
+GOLD: fast vs plain engine: 0 of 1426 differ | 4h states that change when later bars are removed: 0 of 24210 | lower bars using an unfinished 4h bar: 0
+EURUSD: fast vs plain engine: 0 of 1424 differ | 4h states that change when later bars are removed: 0 of 24444 | lower bars using an unfinished 4h bar: 0
+BTCUSD: fast vs plain engine: 0 of 1423 differ | 4h states that change when later bars are removed: 0 of 26430 | lower bars using an unfinished 4h bar: 0

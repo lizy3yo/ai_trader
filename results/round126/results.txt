@@ -1,0 +1,62 @@
+=== plain: 588 trades, 473R after commission; 107 starts
+  PLAN RULE FAILS: no exam risk passes 90% of the 2017-22 starts; taking the highest pass rate instead (changed after seeing this)
+  check: worst day at 1R a trade each 15.4R (round 125: 15.4R)
+  gold 0.00% crypto 0.1%     exam 2017-22 pass   0% fail   0% (0 day) 99.0 mo | 2023-25 pass   0% fail   0% (0 day) 99.0 mo || funded paid $  130 lost   0% (0/0/0) | $   89 lost   0% (0/0/0), middle $0 / $113
+  gold 0.00% crypto 0.2%     exam 2017-22 pass  44% fail   0% (0 day) 17.4 mo | 2023-25 pass   3% fail   0% (0 day) 16.9 mo || funded paid $  312 lost   0% (0/0/0) | $  237 lost   0% (0/0/0), middle $322 / $241
+  gold 0.00% crypto 0.3%     exam 2017-22 pass  47% fail  33% (33 day) 13.9 mo | 2023-25 pass  14% fail   0% (0 day) 17.6 mo || funded paid $  351 lost  18% (18/0/0) | $  322 lost   0% (0/0/0), middle $221 / $276
+  gold 0.00% crypto 0.5%     exam 2017-22 pass  14% fail  85% (85 day)  7.2 mo | 2023-25 pass  31% fail  49% (40 day) 18.0 mo || funded paid $  353 lost  57% (57/0/0) | $  185 lost  40% (34/6/0), middle $106 / $163
+  gold 0.25% crypto 0.0%     exam 2017-22 pass   0% fail   0% (0 day) 99.0 mo | 2023-25 pass   0% fail   0% (0 day) 99.0 mo || funded paid $   93 lost   0% (0/0/0) | $  221 lost   0% (0/0/0), middle $83 / $122
+  gold 0.25% crypto 0.1%     exam 2017-22 pass  31% fail   0% (0 day) 19.5 mo | 2023-25 pass   9% fail   0% (0 day) 23.9 mo || funded paid $  300 lost   0% (0/0/0) | $  348 lost   0% (0/0/0), middle $286 / $331
+  gold 0.25% crypto 0.2%     exam 2017-22 pass  67% fail   0% (0 day) 16.6 mo | 2023-25 pass  57% fail   0% (0 day) 19.7 mo || funded paid $  475 lost   0% (0/0/0) | $  481 lost   0% (0/0/0), middle $455 / $535
+  gold 0.25% crypto 0.3%     exam 2017-22 pass  51% fail  29% (29 day) 13.4 mo | 2023-25 pass  86% fail   0% (0 day) 15.6 mo || funded paid $  466 lost  18% (18/0/0) | $  594 lost   0% (0/0/0), middle $286 / $695
+  gold 0.25% crypto 0.5%     exam 2017-22 pass  18% fail  81% (81 day)  5.7 mo | 2023-25 pass  49% fail  46% (40 day) 10.7 mo || funded paid $  426 lost  57% (57/0/0) | $  414 lost  40% (34/6/0), middle $213 / $396
+  gold 0.50% crypto 0.0%     exam 2017-22 pass   1% fail   0% (0 day) 23.7 mo | 2023-25 pass  57% fail   0% (0 day) 15.9 mo || funded paid $  190 lost   0% (0/0/0) | $  463 lost   0% (0/0/0), middle $164 / $324
+  gold 0.50% crypto 0.1%     exam 2017-22 pass  43% fail   0% (0 day) 15.3 mo | 2023-25 pass  80% fail   0% (0 day) 16.1 mo || funded paid $  405 lost   0% (0/0/0) | $  577 lost   0% (0/0/0), middle $393 / $498
+  gold 0.50% crypto 0.2%     exam 2017-22 pass  71% fail   0% (0 day) 15.2 mo | 2023-25 pass  91% fail   0% (0 day) 14.6 mo || funded paid $  558 lost   0% (0/0/0) | $  717 lost   0% (0/0/0), middle $538 / $721
+  gold 0.50% crypto 0.3%     exam 2017-22 pass  54% fail  29% (29 day) 10.7 mo | 2023-25 pass  91% fail   0% (0 day) 10.9 mo || funded paid $  555 lost  18% (18/0/0) | $  835 lost   0% (0/0/0), middle $281 / $751
+  gold 0.50% crypto 0.5%     exam 2017-22 pass  25% fail  74% (74 day)  7.0 mo | 2023-25 pass  69% fail  26% (26 day) 10.3 mo || funded paid $  493 lost  57% (57/0/0) | $  524 lost  37% (34/3/0), middle $241 / $454
+  gold 0.75% crypto 0.0%     exam 2017-22 pass  28% fail   0% (0 day) 15.9 mo | 2023-25 pass  83% fail   0% (0 day) 14.8 mo || funded paid $  283 lost   0% (0/0/0) | $  694 lost   0% (0/0/0), middle $247 / $486
+  gold 0.75% crypto 0.1%     exam 2017-22 pass  54% fail   0% (0 day) 13.3 mo | 2023-25 pass  86% fail   0% (0 day) 14.5 mo || funded paid $  500 lost   0% (0/0/0) | $  806 lost   0% (0/0/0), middle $476 / $642
+  gold 0.75% crypto 0.2%     exam 2017-22 pass  78% fail   0% (0 day) 13.3 mo | 2023-25 pass  91% fail   0% (0 day) 10.4 mo || funded paid $  648 lost   0% (0/0/0) | $  924 lost   0% (0/0/0), middle $645 / $870
+  gold 0.75% crypto 0.3%     exam 2017-22 pass  54% fail  28% (28 day)  9.2 mo | 2023-25 pass  97% fail   0% (0 day)  9.4 mo || funded paid $  639 lost  18% (18/0/0) | $1,008 lost   0% (0/0/0), middle $349 / $939
+  gold 0.75% crypto 0.5%     exam 2017-22 pass  31% fail  68% (68 day)  5.5 mo | 2023-25 pass  54% fail  40% (40 day)  6.6 mo || funded paid $  540 lost  57% (57/0/0) | $  590 lost  66% (54/3/9), middle $231 / $421
+  gold 1.00% crypto 0.0%     exam 2017-22 pass  39% fail   6% (0 day) 13.1 mo | 2023-25 pass  89% fail   0% (0 day) 13.5 mo || funded paid $   42 lost 100% (0/0/100) | $  113 lost 100% (0/0/100), middle $0 / $88
+  gold 1.00% crypto 0.1%     exam 2017-22 pass  67% fail   0% (0 day) 13.3 mo | 2023-25 pass  94% fail   0% (0 day) 10.9 mo || funded paid $  103 lost 100% (0/0/100) | $  161 lost 100% (0/0/100), middle $41 / $183
+  gold 1.00% crypto 0.2%     exam 2017-22 pass  78% fail   0% (0 day) 10.0 mo | 2023-25 pass  63% fail  34% (34 day)  7.8 mo || funded paid $  145 lost 100% (0/0/100) | $  209 lost 100% (6/0/94), middle $53 / $194
+  gold 1.00% crypto 0.3%     exam 2017-22 pass  54% fail  28% (28 day)  8.2 mo | 2023-25 pass  63% fail  34% (34 day)  6.6 mo || funded paid $  168 lost 100% (7/0/93) | $  223 lost 100% (6/0/94), middle $67 / $194
+  gold 1.00% crypto 0.5%     exam 2017-22 pass  31% fail  68% (61 day)  5.2 mo | 2023-25 pass  60% fail  37% (37 day)  6.5 mo || funded paid $  136 lost 100% (17/0/83) | $  166 lost 100% (23/0/77), middle $37 / $131
+  PICK on 2017-22: exam gold 1.00% crypto 0.2%, funded gold 0.75% crypto 0.2%; gold only gold 0.75% crypto 0.0%, crypto only gold 0.00% crypto 0.2%
+    exam        gold 1.00% crypto 0.2%: pass 78 / 63%, 10.0 / 7.8 months | funded $145 / $209 a month, lost 100 / 100%
+    funded      gold 0.75% crypto 0.2%: pass 78 / 91%, 13.3 / 10.4 months | funded $648 / $924 a month, lost 0 / 0%
+    gold only   gold 0.75% crypto 0.0%: pass 28 / 83%, 15.9 / 14.8 months | funded $283 / $694 a month, lost 0 / 0%
+    crypto only gold 0.00% crypto 0.2%: pass 44 / 3%, 17.4 / 16.9 months | funded $312 / $237 a month, lost 0 / 0%
+=== STRESS, losers 0.15R worse: 588 trades, 421R after commission; 107 starts
+  gold 0.00% crypto 0.1%     exam 2017-22 pass   0% fail   0% (0 day) 99.0 mo | 2023-25 pass   0% fail   0% (0 day) 99.0 mo || funded paid $  126 lost   0% (0/0/0) | $   76 lost   0% (0/0/0), middle $0 / $80
+  gold 0.00% crypto 0.2%     exam 2017-22 pass  40% fail   0% (0 day) 16.4 mo | 2023-25 pass   3% fail   0% (0 day) 22.6 mo || funded paid $  299 lost   0% (0/0/0) | $  199 lost   0% (0/0/0), middle $298 / $170
+  gold 0.00% crypto 0.3%     exam 2017-22 pass  44% fail  33% (33 day) 13.6 mo | 2023-25 pass   6% fail   0% (0 day) 13.9 mo || funded paid $  328 lost  18% (18/0/0) | $  261 lost   0% (0/0/0), middle $197 / $189
+  gold 0.00% crypto 0.5%     exam 2017-22 pass  12% fail  86% (86 day)  5.6 mo | 2023-25 pass   0% fail  89% (40 day) 99.0 mo || funded paid $  299 lost  67% (53/0/14) | $  126 lost  66% (29/14/23), middle $0 / $89
+  gold 0.25% crypto 0.0%     exam 2017-22 pass   0% fail   0% (0 day) 99.0 mo | 2023-25 pass   0% fail   0% (0 day) 99.0 mo || funded paid $   81 lost   0% (0/0/0) | $  205 lost   0% (0/0/0), middle $59 / $118
+  gold 0.25% crypto 0.1%     exam 2017-22 pass  24% fail   0% (0 day) 19.3 mo | 2023-25 pass   0% fail   0% (0 day) 99.0 mo || funded paid $  275 lost   0% (0/0/0) | $  300 lost   0% (0/0/0), middle $253 / $282
+  gold 0.25% crypto 0.2%     exam 2017-22 pass  49% fail   0% (0 day) 15.4 mo | 2023-25 pass  26% fail   0% (0 day) 22.6 mo || funded paid $  435 lost   0% (0/0/0) | $  409 lost   0% (0/0/0), middle $409 / $385
+  gold 0.25% crypto 0.3%     exam 2017-22 pass  43% fail  33% (33 day) 13.4 mo | 2023-25 pass  57% fail   0% (0 day) 18.7 mo || funded paid $  411 lost  18% (18/0/0) | $  489 lost   0% (0/0/0), middle $216 / $475
+  gold 0.25% crypto 0.5%     exam 2017-22 pass  15% fail  83% (81 day)  5.1 mo | 2023-25 pass  49% fail  49% (40 day) 12.3 mo || funded paid $  373 lost  67% (53/0/14) | $  269 lost  60% (29/9/23), middle $162 / $205
+  gold 0.50% crypto 0.0%     exam 2017-22 pass   0% fail   0% (0 day) 99.0 mo | 2023-25 pass  54% fail   0% (0 day) 14.8 mo || funded paid $  162 lost   0% (0/0/0) | $  424 lost   0% (0/0/0), middle $113 / $279
+  gold 0.50% crypto 0.1%     exam 2017-22 pass  38% fail   0% (0 day) 15.2 mo | 2023-25 pass  71% fail   0% (0 day) 16.0 mo || funded paid $  364 lost   0% (0/0/0) | $  518 lost   0% (0/0/0), middle $338 / $463
+  gold 0.50% crypto 0.2%     exam 2017-22 pass  57% fail   0% (0 day) 14.4 mo | 2023-25 pass  80% fail   0% (0 day) 15.1 mo || funded paid $  503 lost   0% (0/0/0) | $  624 lost   0% (0/0/0), middle $474 / $640
+  gold 0.50% crypto 0.3%     exam 2017-22 pass  46% fail  31% (31 day) 10.4 mo | 2023-25 pass  91% fail   0% (0 day) 12.6 mo || funded paid $  501 lost  18% (18/0/0) | $  691 lost   0% (0/0/0), middle $237 / $609
+  gold 0.50% crypto 0.5%     exam 2017-22 pass  15% fail  85% (74 day)  5.0 mo | 2023-25 pass  49% fail  49% (40 day) 10.2 mo || funded paid $  416 lost  67% (53/0/14) | $  327 lost  69% (29/6/34), middle $190 / $255
+  gold 0.75% crypto 0.0%     exam 2017-22 pass  21% fail   6% (0 day) 18.4 mo | 2023-25 pass  80% fail   0% (0 day) 14.2 mo || funded paid $  240 lost   0% (0/0/0) | $  574 lost   0% (0/0/0), middle $164 / $368
+  gold 0.75% crypto 0.1%     exam 2017-22 pass  49% fail   0% (0 day) 13.5 mo | 2023-25 pass  83% fail   0% (0 day) 15.0 mo || funded paid $  448 lost   0% (0/0/0) | $  640 lost   0% (0/0/0), middle $425 / $551
+  gold 0.75% crypto 0.2%     exam 2017-22 pass  67% fail   0% (0 day) 13.5 mo | 2023-25 pass  91% fail   0% (0 day) 13.6 mo || funded paid $  580 lost   0% (0/0/0) | $  721 lost   0% (0/0/0), middle $597 / $700
+  gold 0.75% crypto 0.3%     exam 2017-22 pass  50% fail  36% (29 day)  9.6 mo | 2023-25 pass  91% fail   0% (0 day)  9.7 mo || funded paid $  512 lost  33% (18/0/15) | $  787 lost   0% (0/0/0), middle $228 / $653
+  gold 0.75% crypto 0.5%     exam 2017-22 pass  28% fail  72% (54 day)  6.1 mo | 2023-25 pass  46% fail  51% (49 day)  7.0 mo || funded paid $  379 lost  72% (40/0/32) | $  317 lost  94% (43/6/46), middle $99 / $160
+  gold 1.00% crypto 0.0%     exam 2017-22 pass  29% fail  18% (0 day) 14.3 mo | 2023-25 pass  86% fail   0% (0 day) 13.6 mo || funded paid $   42 lost 100% (0/0/100) | $  113 lost 100% (0/0/100), middle $0 / $78
+  gold 1.00% crypto 0.1%     exam 2017-22 pass  56% fail   6% (0 day) 12.3 mo | 2023-25 pass  91% fail   0% (0 day) 13.0 mo || funded paid $   99 lost 100% (0/0/100) | $  153 lost 100% (0/0/100), middle $32 / $164
+  gold 1.00% crypto 0.2%     exam 2017-22 pass  75% fail   8% (0 day) 10.0 mo | 2023-25 pass  60% fail  37% (37 day)  8.9 mo || funded paid $  141 lost 100% (0/0/100) | $  197 lost 100% (6/0/94), middle $45 / $194
+  gold 1.00% crypto 0.3%     exam 2017-22 pass  50% fail  42% (29 day)  7.7 mo | 2023-25 pass  63% fail  34% (34 day)  6.9 mo || funded paid $  158 lost 100% (7/0/93) | $  209 lost 100% (6/0/94), middle $49 / $190
+  gold 1.00% crypto 0.5%     exam 2017-22 pass  31% fail  69% (50 day)  5.5 mo | 2023-25 pass  54% fail  46% (37 day)  5.7 mo || funded paid $  114 lost 100% (15/0/85) | $  116 lost 100% (23/0/77), middle $0 / $80
+  PICK on 2017-22: exam gold 1.00% crypto 0.2%, funded gold 0.75% crypto 0.2%; gold only gold 0.75% crypto 0.0%, crypto only gold 0.00% crypto 0.2%
+    exam        gold 1.00% crypto 0.2%: pass 75 / 60%, 10.0 / 8.9 months | funded $141 / $197 a month, lost 100 / 100%
+    funded      gold 0.75% crypto 0.2%: pass 67 / 91%, 13.5 / 13.6 months | funded $580 / $721 a month, lost 0 / 0%
+    gold only   gold 0.75% crypto 0.0%: pass 21 / 80%, 18.4 / 14.2 months | funded $240 / $574 a month, lost 0 / 0%
+    crypto only gold 0.00% crypto 0.2%: pass 40 / 3%, 16.4 / 22.6 months | funded $299 / $199 a month, lost 0 / 0%

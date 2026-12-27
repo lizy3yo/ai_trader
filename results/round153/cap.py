@@ -1,0 +1,10 @@
+"""Bitcoin 1h SMA 50 with every win capped at 5R, dearer spread, and against the team's Bitcoin breakout bot. python results/round153/cap.py"""
+import sys, json, pickle; from pathlib import Path; H = Path(__file__).resolve().parent; sys.path.insert(0, str(H)); import numpy as np, pandas as pd, btc as X
+g = X.run(pd.read_pickle(H / "BTCUSD.pkl"), "SMA 50").copy(); raw = 750 * g.r5; print("wins above 5R:", [(str(a)[:16], round(b)) for a, b in zip(g.t, raw) if b > 3800]); g["r5"] = np.minimum(g.r5, 5.0); print("capped at 5R  ", X.s(g))
+r = pd.read_csv(H.parents[1] / "data/m1/btcusd_m1.csv", usecols=["time", "open"], parse_dates=["time"]); r["ny"] = r.time.dt.tz_localize("Europe/Athens", ambiguous="NaT", nonexistent="NaT").dt.tz_convert("America/New_York").dt.tz_localize(None); p = r.dropna().drop_duplicates("ny").set_index("ny").open.reindex(g.t).to_numpy(); sp = .00065 * p / g.dist.to_numpy(); print("spread is", f"{100 * np.nanmedian(sp):.0f}% of the stop in the middle trade; stop {100 * np.nanmedian(g.dist / p):.1f}% of price")
+for k in (.5, 1): q = g.copy(); q["r5"] = g.r5 - k * np.nan_to_num(sp, nan=np.nanmedian(sp)); print(f"spread x{1 + k}   ", X.s(q))
+u = 750 * g.r5; e = (g.t + pd.Timedelta(hours=7)).dt; h = pd.DataFrame(dict(y=e.year, m=e.month, u=u)); M = h.pivot_table(index="y", columns="m", values="u", aggfunc="sum").reindex(index=range(2017, 2027), columns=range(1, 13)).fillna(0).round().astype(int); print(M.loc[2018].tolist(), M.loc[2018].sum()); z = M.stack(); print("best month", z.idxmax(), z.max(), "best years", M.sum(axis=1).to_dict())
+for n in ("nb", "0.25_nb", "1.0_nb"):
+    T = pd.read_pickle(H / f"BTCUSD_{n}.pkl"); T["r5"] = np.minimum(T.r5, 5.0); [print("  ", n, l, X.s(X.run(T, l))) for l in ("SMA 45", "SMA 50", "SMA 55", "EMA 50")]
+t = pickle.load(open(H.parents[0] / "round131/teams.pkl", "rb")); print(type(t), (list(t)[:12] if hasattr(t, "__iter__") else "")); k = [a for a in t if "BTC" in str(a)] if isinstance(t, dict) else []; print(k[:5])
+for a in k[:2]: print(a, type(t[a])); print(t[a].head(2) if hasattr(t[a], "head") else str(t[a])[:300])

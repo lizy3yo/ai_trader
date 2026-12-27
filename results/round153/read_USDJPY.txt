@@ -1,0 +1,10 @@
+== USDJPY: 75001 versions, 21% make money, average trade -73 (only the candles, any condition: -71); through the money limits 7, of these not mostly 20/50 trades 7
+   best 50 of 2015-22 made 52,493, then 2023-26 -22,563, still up 22%
+ tf hours trend      line                cond  tp   n  win   total   drop  per      p1      p2      p3  own   t   avg
+15m  3-10   any VWAP week   Swept a swing low   2 140 47.1 41219.6 4666.3  6.3 19188.9  9768.4 12262.3  5.7 3.1 294.4
+30m  3-10   any   DEMA 50   Three red candles   5 146 28.8 71148.3 8066.6  6.3 54023.1  6394.2 10731.1 14.4 3.0 487.3
+30m  3-10    4h   VWMA 20        ADX under 20   2 103 45.6 29934.5 3813.1  5.6 11834.5 10066.2  8033.8 13.6 2.6 290.6
+30m  3-10    4h   VWMA 20        ADX under 20   3 102 38.2 40699.3 5299.0  5.5 11575.7 11530.1 17593.5 13.7 2.8 399.0
+ 1h   all    4h    SMA 50 Strong entry candle   2 101 47.5 31110.4 4188.7  5.3 23401.1  4191.8  3517.5 10.9 2.8 308.0
+30m  3-10    4h   DEMA 50     20-day momentum   5 123 26.8 49983.9 6858.9  5.2 26511.1 15459.0  8013.8 13.8 2.3 406.4
+30m  3-10   any    WMA 20         Outside bar   3 139 36.7 46206.6 6455.5  5.1 13012.7 15690.6 17503.3  7.2 2.7 332.4

@@ -19,6 +19,8 @@ class MT5Cfg:
     password: str = ""
     server: str = ""
     terminal_path: str = ""
+    reconnect: bool = False      # True: live loop re-attaches after a lost MT5 connection (never starts MT5 itself)
+    demo_only: bool = False      # True: refuse to run on anything but a DEMO account
 
 
 @dataclass
@@ -72,6 +74,8 @@ class SessionCfg:
     friday_close: str = "19:00"
     poll_seconds: int = 10
     weekends: bool = False       # True for 24/7 symbols (BTC): trade Sat/Sun too
+    keep_awake: bool = False     # True: Windows does not go to sleep by itself while this bot runs
+    log_checks: bool = False     # True: print when each new candle was checked and how many seconds after its close
     flat_at: str = ""            # "HH:MM" = force-close any position at this time (intraday)
 
 

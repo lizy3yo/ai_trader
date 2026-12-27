@@ -1,0 +1,4 @@
+== EURUSD: 76313 versions, 17% make money, average trade -96 (only the candles, any condition: -115); through the money limits 1, of these not mostly 20/50 trades 1
+   best 50 of 2015-22 made 44,128, then 2023-26 -6,344, still up 42%
+tf hours trend      line                cond  tp   n  win   total   drop  per      p1      p2     p3  own   t   avg
+1h   all   any EMA 10/50 Inside bar pullback   3 111 37.8 42158.6 5227.1  5.7 23472.6 12614.4 6071.6 37.8 2.7 379.8

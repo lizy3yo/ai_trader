@@ -1,0 +1,31 @@
+=== 15m
+OLD    182 trades, wins  30%, $ 4,676, a month  33.2 (  53 /   31 /   23 /   31), drop   304, per $100 of drop 10.9, losses in a row 9, years up 11/12 | 232 927 558 337 115 701 192 358 -79 620 286 430
+A      147 trades, wins  32%, $ 4,231, a month  30.0 (  42 /   40 /   15 /    2), drop   399, per $100 of drop  7.5, losses in a row 11, years up 10/12 | 170 745 591 393 193 805 60 871 -234 589 -147 197
+B      177 trades, wins  30%, $ 4,406, a month  31.2 (  43 /   41 /    5 /   16), drop   361, per $100 of drop  8.7, losses in a row 11, years up 11/12 | 104 840 723 360 160 871 60 803 -135 255 104 263
+C      227 trades, wins  26%, $ 3,838, a month  27.2 (  38 /   35 /    8 /   14), drop   366, per $100 of drop  7.4, losses in a row 11, years up 8/12 | -64 904 611 156 -42 958 73 730 -170 352 -65 395
+A20     97 trades, wins  36%, $ 3,552, a month  25.2 (  36 /   27 /   22 /   14), drop   305, per $100 of drop  8.3, losses in a row 8, years up 9/12 | 269 513 459 270 293 685 -66 297 -38 557 -81 395
+N50    317 trades, wins  26%, $ 5,450, a month  38.6 (  54 /   41 /    9 /   48), drop   483, per $100 of drop  8.0, losses in a row 14, years up 9/12 | -35 1224 936 190 -219 853 298 893 -208 418 701 398
+=== 10m
+OLD    252 trades, wins  20%, $ 1,373, a month   9.7 (  17 /    4 /   -1 /   31), drop 1,232, per $100 of drop  0.8, losses in a row 19, years up 8/12 | 102 270 -556 -13 -128 153 316 543 33 -65 370 348
+A      207 trades, wins  20%, $ 1,145, a month   8.1 ( -11 /   12 /   16 /    7), drop   998, per $100 of drop  0.8, losses in a row 15, years up 7/12 | -98 -134 -337 -205 127 58 77 1116 324 59 233 -77
+B      236 trades, wins  20%, $ 1,442, a month  10.2 (  -5 /   14 /   16 /    6), drop   707, per $100 of drop  1.4, losses in a row 14, years up 7/12 | -163 58 -337 -68 256 122 -27 1083 258 125 278 -143
+C      320 trades, wins  20%, $ 1,432, a month  10.2 (   9 /    7 /   16 /   16), drop   879, per $100 of drop  1.2, losses in a row 15, years up 6/12 | -97 290 -58 -306 -168 108 -152 1074 125 254 410 -47
+A20    118 trades, wins  19%, $   383, a month   2.7 (  -4 /    2 /    8 /    7), drop 1,383, per $100 of drop  0.2, losses in a row 26, years up 6/12 | 34 -131 -464 -71 -249 -83 285 707 165 34 202 -46
+N50    458 trades, wins  20%, $ 2,559, a month  18.1 (  45 /   13 /    3 /   25), drop   652, per $100 of drop  2.8, losses in a row 15, years up 7/12 | 301 690 -68 -122 -208 343 -188 1148 -7 89 329 251
+=== 20m
+OLD    135 trades, wins  20%, $   843, a month   6.0 (  26 /   -0 /  -12 /   25), drop   715, per $100 of drop  0.8, losses in a row 17, years up 9/12 | 233 337 79 -311 -299 248 183 96 99 -394 208 363
+A      103 trades, wins  20%, $   712, a month   5.0 (   8 /   -1 /   15 /   11), drop   679, per $100 of drop  0.7, losses in a row 12, years up 8/12 | 12 170 -30 -125 -224 27 215 65 360 -7 149 100
+B      124 trades, wins  18%, $   177, a month   1.3 (  10 /   -3 /    9 /    0), drop   981, per $100 of drop  0.1, losses in a row 15, years up 6/12 | 112 104 -73 -224 -290 -13 215 133 347 -142 -59 67
+C      167 trades, wins  18%, $   286, a month   2.0 (  14 /   -3 /    8 /    1), drop   766, per $100 of drop  0.3, losses in a row 18, years up 7/12 | 243 71 -139 -111 -79 35 17 32 282 -92 60 -33
+A20     59 trades, wins  20%, $   394, a month   2.8 (   5 /   -0 /   -3 /   17), drop   665, per $100 of drop  0.4, losses in a row 20, years up 8/12 | 67 42 0 -179 -231 130 248 1 101 -166 347 34
+N50    252 trades, wins  20%, $ 1,600, a month  11.3 (  25 /   11 /    3 /    8), drop   788, per $100 of drop  1.4, losses in a row 20, years up 9/12 | 210 333 339 -242 84 513 47 71 379 -317 -113 297
+=== 30m
+OLD    123 trades, wins  16%, $  -364, a month  -2.6 (  -5 /   -3 /   -6 /    4), drop   745, per $100 of drop -0.3, losses in a row 21, years up 6/12 | -67 -33 -208 -100 213 242 -399 30 237 -373 33 61
+A       75 trades, wins  16%, $  -295, a month  -2.1 (  -1 /  -11 /   14 /    6), drop   950, per $100 of drop -0.2, losses in a row 28, years up 5/12 | 66 -80 27 -13 -132 -278 -232 -132 277 68 136 -2
+B       88 trades, wins  17%, $  -161, a month  -1.1 (  -5 /   -6 /   14 /    2), drop   723, per $100 of drop -0.2, losses in a row 16, years up 5/12 | 0 -114 -6 -46 34 -150 -265 0 272 68 81 -35
+C      111 trades, wins  14%, $  -743, a month  -5.3 (  -1 /  -12 /   11 /   -5), drop 1,068, per $100 of drop -0.5, losses in a row 21, years up 3/12 | 0 -13 -39 -112 -39 -248 -298 -147 239 35 14 -134
+A20     47 trades, wins  11%, $  -736, a month  -5.2 (  -6 /  -10 /    2 /    3), drop   885, per $100 of drop -0.6, losses in a row 26, years up 3/12 | -66 -66 -99 -76 -66 -212 -133 -132 227 -181 6 63
+N50    203 trades, wins  16%, $  -520, a month  -3.7 (  -1 /   -9 /    1 /    4), drop 1,309, per $100 of drop -0.3, losses in a row 32, years up 4/12 | -1 -13 -13 -169 335 10 -564 -216 307 -290 229 -135
+OLD signals that A throws out: 120, wins 22%, $9.0 a trade
+OLD signals that A keeps: 105, wins 35%, $35.0 a trade
+new signals of A: 57, wins 21%, $7.8 a trade

@@ -1,0 +1,69 @@
+=== 30m, $750 a trade
+NONE, 5R target               123 trades, wins  16%, $   -9,551, a month    -68 (  -113 /    -81 /   -137 /     90), drop  17,358, per $100 of drop  -0.4, years up 6/12
+NONE, no target               113 trades, wins  10%, $   -8,470, a month    -60 (   473 /    -79 /    -39 /   -535), drop  32,609, per $100 of drop  -0.2, years up 5/12
+BE from +1R, 5R target        125 trades, wins  16%, $   -2,622, a month    -19 (  -250 /    -39 /    227 /     11), drop  18,575, per $100 of drop  -0.1, years up 5/12
+BE from +1R, no target        117 trades, wins  12%, $   -2,300, a month    -16 (   503 /   -152 /    259 /   -378), drop  20,254, per $100 of drop  -0.1, years up 3/12
+BE from +2R, 5R target        125 trades, wins  17%, $   -2,426, a month    -17 (  -113 /    -35 /     21 /     90), drop  14,126, per $100 of drop  -0.1, years up 6/12
+BE from +2R, no target        115 trades, wins  12%, $    5,545, a month     39 (   506 /     30 /    125 /   -469), drop  22,014, per $100 of drop   0.2, years up 5/12
+BE from +3R, 5R target        123 trades, wins  17%, $   -3,731, a month    -26 (  -113 /    -18 /    -83 /     90), drop  14,727, per $100 of drop  -0.2, years up 6/12
+BE from +3R, no target        113 trades, wins  12%, $      981, a month      7 (   506 /     -7 /     46 /   -469), drop  26,167, per $100 of drop   0.0, years up 5/12
+R1, 5R target                 132 trades, wins  29%, $  -18,976, a month   -135 (  -263 /   -190 /    118 /   -103), drop  20,772, per $100 of drop  -0.6, years up 3/12
+R1, no target                 132 trades, wins  29%, $  -19,624, a month   -139 (  -263 /   -190 /     88 /   -100), drop  20,772, per $100 of drop  -0.7, years up 3/12
+R1 from +1R, 5R target        129 trades, wins  43%, $  -10,913, a month    -77 (  -381 /    -46 /    254 /   -231), drop  16,399, per $100 of drop  -0.5, years up 3/12
+R1 from +1R, no target        129 trades, wins  43%, $   -9,625, a month    -68 (  -381 /    -46 /    305 /   -228), drop  16,399, per $100 of drop  -0.4, years up 3/12
+R1 from +2R, 5R target        129 trades, wins  29%, $  -14,556, a month   -103 (  -237 /    -58 /     46 /   -273), drop  14,556, per $100 of drop  -0.7, years up 4/12
+R1 from +2R, no target        129 trades, wins  29%, $  -14,673, a month   -104 (  -268 /    -68 /     97 /   -270), drop  14,673, per $100 of drop  -0.7, years up 3/12
+R2, 5R target                 126 trades, wins  25%, $   -9,895, a month    -70 (  -205 /   -175 /    233 /     70), drop  21,238, per $100 of drop  -0.3, years up 4/12
+R2, no target                 125 trades, wins  26%, $   -8,384, a month    -59 (  -267 /   -151 /    333 /     15), drop  20,871, per $100 of drop  -0.3, years up 5/12
+R2 from +1R, 5R target        126 trades, wins  25%, $   -9,895, a month    -70 (  -205 /   -175 /    233 /     70), drop  21,238, per $100 of drop  -0.3, years up 4/12
+R2 from +1R, no target        125 trades, wins  26%, $   -8,384, a month    -59 (  -267 /   -151 /    333 /     15), drop  20,871, per $100 of drop  -0.3, years up 5/12
+R2 from +2R, 5R target        126 trades, wins  28%, $   -6,594, a month    -47 (  -219 /    -76 /    131 /     25), drop  16,221, per $100 of drop  -0.3, years up 4/12
+R2 from +2R, no target        125 trades, wins  28%, $   -4,635, a month    -33 (  -281 /    -50 /    244 /    -30), drop  18,131, per $100 of drop  -0.2, years up 5/12
+R3, 5R target                 125 trades, wins  21%, $   -5,875, a month    -42 (  -113 /    -44 /    -94 /     90), drop  13,742, per $100 of drop  -0.3, years up 6/12
+R3, no target                 123 trades, wins  20%, $    3,452, a month     24 (   148 /     33 /    -44 /    -48), drop  16,947, per $100 of drop   0.1, years up 6/12
+R3 from +1R, 5R target        125 trades, wins  21%, $   -5,875, a month    -42 (  -113 /    -44 /    -94 /     90), drop  13,742, per $100 of drop  -0.3, years up 6/12
+R3 from +1R, no target        123 trades, wins  20%, $    3,452, a month     24 (   148 /     33 /    -44 /    -48), drop  16,947, per $100 of drop   0.1, years up 6/12
+R3 from +2R, 5R target        125 trades, wins  21%, $   -5,875, a month    -42 (  -113 /    -44 /    -94 /     90), drop  13,742, per $100 of drop  -0.3, years up 6/12
+R3 from +2R, no target        123 trades, wins  20%, $    3,452, a month     24 (   148 /     33 /    -44 /    -48), drop  16,947, per $100 of drop   0.1, years up 6/12
+A3, 5R target                 128 trades, wins  31%, $   -5,669, a month    -40 (  -132 /   -152 /    411 /    -73), drop  18,784, per $100 of drop  -0.2, years up 4/12
+A3, no target                 128 trades, wins  31%, $   -3,382, a month    -24 (  -192 /   -122 /    492 /    -94), drop  18,247, per $100 of drop  -0.1, years up 5/12
+A3 from +1R, 5R target        128 trades, wins  37%, $     -199, a month     -1 (  -222 /    -26 /    388 /   -118), drop  13,460, per $100 of drop  -0.0, years up 3/12
+A3 from +1R, no target        128 trades, wins  37%, $    2,087, a month     15 (  -282 /      3 /    470 /   -139), drop  14,783, per $100 of drop   0.1, years up 4/12
+A3 from +2R, 5R target        128 trades, wins  28%, $   -9,135, a month    -65 (  -246 /    -44 /    147 /   -178), drop  15,632, per $100 of drop  -0.4, years up 3/12
+A3 from +2R, no target        128 trades, wins  28%, $   -5,924, a month    -42 (  -306 /     -2 /    229 /   -198), drop  16,955, per $100 of drop  -0.2, years up 4/12
+A5, 5R target                 125 trades, wins  26%, $   -6,261, a month    -44 (  -221 /    -79 /     56 /    128), drop  16,631, per $100 of drop  -0.3, years up 6/12
+A5, no target                 123 trades, wins  25%, $   -5,061, a month    -36 (  -326 /    -24 /    151 /     11), drop  18,714, per $100 of drop  -0.2, years up 5/12
+A5 from +1R, 5R target        125 trades, wins  26%, $   -7,282, a month    -52 (  -221 /    -91 /     56 /    121), drop  17,505, per $100 of drop  -0.3, years up 6/12
+A5 from +1R, no target        123 trades, wins  25%, $   -6,081, a month    -43 (  -326 /    -37 /    151 /      4), drop  18,714, per $100 of drop  -0.2, years up 5/12
+A5 from +2R, 5R target        125 trades, wins  26%, $   -3,729, a month    -26 (  -222 /    -10 /     -8 /     90), drop  13,199, per $100 of drop  -0.2, years up 6/12
+A5 from +2R, no target        123 trades, wins  26%, $   -2,296, a month    -16 (  -327 /     48 /     87 /    -27), drop  16,999, per $100 of drop  -0.1, years up 5/12
+L1, 5R target                 143 trades, wins  24%, $  -10,549, a month    -75 (  -116 /   -123 /    105 /    -71), drop  12,341, per $100 of drop  -0.6, years up 3/12
+L1, no target                 143 trades, wins  24%, $  -10,549, a month    -75 (  -116 /   -123 /    105 /    -71), drop  12,341, per $100 of drop  -0.6, years up 3/12
+L1 from +1R, 5R target        129 trades, wins  41%, $   -7,697, a month    -55 (  -386 /    -45 /    458 /   -302), drop  18,042, per $100 of drop  -0.3, years up 4/12
+L1 from +1R, no target        129 trades, wins  41%, $   -6,816, a month    -48 (  -386 /    -45 /    495 /   -302), drop  18,042, per $100 of drop  -0.3, years up 4/12
+L1 from +2R, 5R target        129 trades, wins  28%, $  -15,692, a month   -111 (  -236 /   -104 /    190 /   -329), drop  16,736, per $100 of drop  -0.7, years up 3/12
+L1 from +2R, no target        129 trades, wins  28%, $  -16,418, a month   -116 (  -309 /   -104 /    227 /   -329), drop  18,343, per $100 of drop  -0.6, years up 3/12
+L3, 5R target                 137 trades, wins  26%, $  -15,635, a month   -111 (  -255 /   -221 /    233 /     15), drop  21,868, per $100 of drop  -0.5, years up 3/12
+L3, no target                 137 trades, wins  26%, $  -15,282, a month   -108 (  -255 /   -221 /    233 /     30), drop  21,868, per $100 of drop  -0.5, years up 3/12
+L3 from +1R, 5R target        129 trades, wins  36%, $   -8,089, a month    -57 (  -396 /   -100 /    490 /   -172), drop  20,513, per $100 of drop  -0.3, years up 4/12
+L3 from +1R, no target        129 trades, wins  36%, $   -6,559, a month    -47 (  -396 /   -100 /    539 /   -156), drop  20,513, per $100 of drop  -0.2, years up 4/12
+L3 from +2R, 5R target        129 trades, wins  28%, $  -14,223, a month   -101 (  -240 /   -105 /    181 /   -250), drop  16,263, per $100 of drop  -0.6, years up 3/12
+L3 from +2R, no target        129 trades, wins  28%, $  -15,198, a month   -108 (  -320 /   -115 /    230 /   -235), drop  18,769, per $100 of drop  -0.6, years up 3/12
+L10, 5R target                134 trades, wins  20%, $  -16,166, a month   -115 (  -158 /   -259 /    429 /   -189), drop  25,034, per $100 of drop  -0.5, years up 5/12
+L10, no target                134 trades, wins  20%, $  -18,013, a month   -128 (  -256 /   -259 /    439 /   -186), drop  27,181, per $100 of drop  -0.5, years up 4/12
+L10 from +1R, 5R target       129 trades, wins  30%, $   -8,835, a month    -63 (  -213 /   -161 /    457 /   -151), drop  21,406, per $100 of drop  -0.3, years up 5/12
+L10 from +1R, no target       129 trades, wins  30%, $   -7,757, a month    -55 (  -311 /   -161 /    531 /    -88), drop  23,554, per $100 of drop  -0.2, years up 5/12
+L10 from +2R, 5R target       129 trades, wins  26%, $  -14,410, a month   -102 (  -228 /   -141 /    210 /   -186), drop  19,316, per $100 of drop  -0.5, years up 4/12
+L10 from +2R, no target       129 trades, wins  26%, $  -13,445, a month    -95 (  -326 /   -143 /    284 /   -123), drop  21,576, per $100 of drop  -0.4, years up 4/12
+E20, 5R target                144 trades, wins  21%, $  -17,594, a month   -125 (   -88 /   -259 /    175 /    -53), drop  21,785, per $100 of drop  -0.6, years up 5/12
+E20, no target                144 trades, wins  21%, $  -21,329, a month   -151 (  -179 /   -259 /    137 /    -88), drop  23,783, per $100 of drop  -0.6, years up 4/12
+E20 from +1R, 5R target       129 trades, wins  34%, $   -7,797, a month    -55 (  -190 /   -144 /    515 /   -244), drop  18,951, per $100 of drop  -0.3, years up 5/12
+E20 from +1R, no target       129 trades, wins  34%, $   -5,881, a month    -42 (  -281 /   -109 /    606 /   -280), drop  20,288, per $100 of drop  -0.2, years up 5/12
+E20 from +2R, 5R target       129 trades, wins  26%, $  -16,609, a month   -118 (  -231 /   -139 /    241 /   -318), drop  18,386, per $100 of drop  -0.6, years up 4/12
+E20 from +2R, no target       129 trades, wins  26%, $  -14,333, a month   -102 (  -322 /    -98 /    332 /   -354), drop  20,774, per $100 of drop  -0.5, years up 4/12
+E50, 5R target                125 trades, wins  24%, $  -12,018, a month    -85 (  -153 /   -223 /    287 /     22), drop  21,642, per $100 of drop  -0.4, years up 3/12
+E50, no target                122 trades, wins  24%, $  -12,048, a month    -85 (  -300 /   -187 /    347 /    -13), drop  22,299, per $100 of drop  -0.4, years up 4/12
+E50 from +1R, 5R target       125 trades, wins  28%, $   -1,469, a month    -10 (  -185 /   -102 /    261 /    161), drop  19,132, per $100 of drop  -0.1, years up 5/12
+E50 from +1R, no target       122 trades, wins  27%, $   -4,171, a month    -30 (  -332 /    -91 /    321 /     86), drop  22,373, per $100 of drop  -0.1, years up 6/12
+E50 from +2R, 5R target       125 trades, wins  25%, $   -4,250, a month    -30 (  -185 /    -82 /    153 /     90), drop  17,892, per $100 of drop  -0.2, years up 5/12
+E50 from +2R, no target       122 trades, wins  24%, $   -7,891, a month    -56 (  -332 /    -84 /    212 /     16), drop  21,614, per $100 of drop  -0.3, years up 5/12

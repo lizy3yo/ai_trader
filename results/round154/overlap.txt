@@ -1,0 +1,9 @@
+since 2016-12, 120 months
+crossover           209 trades $ 1,940, $  16 a month, drop $ 301
+breakout gold       202 trades $ 2,530, $  21 a month, drop $ 417
+20/50 gold          154 trades $ 3,451, $  29 a month, drop $ 302
+all three           565 trades $ 7,921, $  66 a month, drop $ 622
+crossover + 20/50   363 trades $ 5,391, $  45 a month, drop $ 561
+open together with breakout gold: 21 of 209 trades, same side 21, opposite 0 | monthly correlation 0.09
+open together with 20/50 gold: 37 of 209 trades, same side 37, opposite 0 | monthly correlation 0.18
+three open at once: 8

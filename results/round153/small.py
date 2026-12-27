@@ -1,0 +1,7 @@
+"""The fair luck test for the Bitcoin find: only the versions without an extra condition. python results/round153/small.py SYM"""
+import sys; import read as R, numpy as np, pandas as pd
+R.CN = ["C:none"]; wk = ((R.T.t - pd.Timestamp("2015-01-05")).dt.days // 7).to_numpy(); nw = wk.max() + 1; yr = (pd.Timestamp("2015-01-05") + pd.to_timedelta(np.arange(nw) * 7, unit="D")).year.to_numpy(); P = [yr < 2023, (yr == 2023) | (yr == 2024), yr >= 2025]; M, real, t = [], [], []
+for v, g in R.versions(100): u = R.Uu[v["tp"]][g]; y = R.Y[g]; M.append(np.bincount(wk[g], u - u.mean(), nw)); real.append(100 * u.sum() / R.months / R.dd(u) if min(u[y < 2023].sum(), u[(y >= 2023) & (y < 2025)].sum(), u[y >= 2025].sum()) > 0 else 0); t.append(u.sum() / u.std() / len(u) ** .5)
+M = np.array(M); sd = np.sqrt((M ** 2).sum(1)); rng = np.random.default_rng(5); o = []
+for _ in range(400): X = M * rng.choice([-1, 1], nw); c = np.cumsum(X, 1); d = np.maximum((np.maximum.accumulate(np.maximum(c, 0), 1) - c).max(1), 1); p = np.where(np.all([X[:, q].sum(1) > 0 for q in P], 0), 100 * c[:, -1] / R.months / d, 0); o.append((p.max(), (c[:, -1] / sd).max(), (p >= 5).sum()))
+o = np.array(o); real = np.array(real); print(f"{R.S}: {len(M)} versions without extra condition, {(real >= 5).sum()} get through (luck {o[:, 2].mean():.1f}); best per $100 {real.max():.1f}, as good by luck {np.mean(o[:, 0] >= real.max()):.0%}; strongest t {max(t):.1f}, by luck {np.mean(o[:, 1] >= max(t)):.0%}")

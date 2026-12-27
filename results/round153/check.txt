@@ -1,0 +1,4 @@
+entries: engine 186 own 186 the same 184
+only engine [(Timestamp('2017-10-01 19:08:00'), 1), (Timestamp('2017-12-10 17:00:00'), 1)]
+only own [(Timestamp('2017-10-01 19:00:00'), 1), (Timestamp('2017-12-08 17:00:00'), 1)]
+same winner or loser (or closed by the 4h rule): 184 of 184

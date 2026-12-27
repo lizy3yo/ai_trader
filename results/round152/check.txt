@@ -1,0 +1,2 @@
+candle and side checked / same answer / sweeps with inverse gap: {'OWN': [11836, 11836, 313], 'DAY': [11836, 11836, 29]}
+same stop and target: 338 of 342

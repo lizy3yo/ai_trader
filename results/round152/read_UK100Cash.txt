@@ -1,0 +1,8 @@
+== UK100Cash: 3242 versions, 14% make money, average trade -86 | sweep better than the same inverse gap with no sweep in 81%, by +44 a trade | up in all 3 periods 55, of these 5+ per $100: 0
+   best 50 of 2015-22 made 40,195, then 2023-26 -19,847, still up 6%
+15m  H4 NOW   ATR     any 3-10 SWING 0 644 58.4 73.2 69.2 47150.4  8381.9 4.7 37180.1  7152.7  2817.6
+15m  H4 NOW   ATR against 3-10 SWING 0 332 59.6 99.0 92.6 32875.0  6162.8 4.5 25225.9  6615.0  1034.1
+15m DAY NOW   ATR     any 3-10 SWING 0 532 60.0 71.7 70.3 38138.0  9553.7 3.4 13143.0 17388.1  7606.9
+15m DAY NOW   ATR against 3-10 SWING 0 256 60.5 79.5 76.3 20355.0  5686.5 3.0  8568.9  8276.4  3509.7
+15m DAY NOW SWEEP     any 3-10 SWING 0 524 60.9 61.1 59.7 32014.9 10357.8 2.6 10875.0 11853.7  9286.3
+15m  H4 NOW SWEEP against 3-10    2R 0 342 39.8 97.1 92.0 33207.1 11020.5 2.5 11879.4  7569.7 13758.1

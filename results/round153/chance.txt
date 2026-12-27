@@ -1,0 +1,6 @@
+58827 versions with 100+ trades: 93 get through, luck gives 84 on average (middle 66), as many in 31% of worlds; best per $100 12.7, as good by luck 8%; strongest t 3.8, by luck 66%
+not mostly 20/50 trades (55995): 34 get through, luck gives 81 (middle 63), as many in 79%; best 10.4, by luck 28%; strongest t 3.8, by luck 72%
+58020 versions with 100+ trades: 405 get through, luck gives 306 on average (middle 262), as many in 22% of worlds; best per $100 14.3, as good by luck 22%; strongest t 3.8, by luck 60%
+not mostly 20/50 trades (55177): 372 get through, luck gives 291 (middle 255), as many in 23%; best 14.3, by luck 22%; strongest t 3.8, by luck 58%
+54460 versions with 100+ trades: 83 get through, luck gives 181 on average (middle 142), as many in 80% of worlds; best per $100 10.4, as good by luck 67%; strongest t 3.9, by luck 54%
+not mostly 20/50 trades (51777): 82 get through, luck gives 172 (middle 136), as many in 80%; best 10.4, by luck 67%; strongest t 3.9, by luck 53%

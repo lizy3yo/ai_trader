@@ -1,0 +1,101 @@
+=== 20m: 98 versions, more money than now 69, more per $ of drop 72
+-- whole steps
+1:2 -> entry, 1:3 -> 1:1 | target 1:4                       135 trades, wins  29%, $  31,739, a month   225 (   619 /     51 /    178 /    443), drop  11,918, per $100  1.9, years up 10
+1:2 -> entry | target 1:4                                   135 trades, wins  27%, $  30,824, a month   219 (   580 /     41 /    178 /    473), drop  12,350, per $100  1.8, years up 10
+1:3 -> 1:1 | target 1:4                                     135 trades, wins  29%, $  28,739, a month   204 (   550 /     20 /    115 /    541), drop  12,668, per $100  1.6, years up 10
+1:2 -> entry, 1:3 -> 1:1, 1:4 -> 1:2 | target 1:5           135 trades, wins  29%, $  28,622, a month   203 (   791 /     28 /    -41 /    443), drop  12,350, per $100  1.6, years up 8
+1:2 -> entry, 1:4 -> 1:2 | target 1:5                       135 trades, wins  27%, $  28,457, a month   202 (   752 /     18 /    -41 /    505), drop  13,100, per $100  1.5, years up 8
+1:2 -> entry, 1:3 -> 1:1, 1:4 -> 1:3 | target 1:5           135 trades, wins  29%, $  27,258, a month   193 (   755 /     20 /     21 /    378), drop  11,918, per $100  1.6, years up 9
+1:2 -> entry, 1:4 -> 1:3 | target 1:5                       135 trades, wins  27%, $  27,093, a month   192 (   716 /     10 /     21 /    440), drop  12,350, per $100  1.6, years up 9
+1:3 -> entry | target 1:4                                   135 trades, wins  26%, $  27,074, a month   192 (   512 /     -1 /    115 /    570), drop  13,100, per $100  1.5, years up 10
+1:3 -> 1:1, 1:4 -> 1:2 | target 1:5                         135 trades, wins  29%, $  26,372, a month   187 (   722 /     -3 /   -104 /    573), drop  13,100, per $100  1.4, years up 7
+1:2 -> entry, 1:3 -> 1:1 | target 1:5                       135 trades, wins  29%, $  25,586, a month   181 (   757 /     59 /   -166 /    378), drop  13,126, per $100  1.4, years up 8
+1:3 -> entry, 1:4 -> 1:2 | target 1:5                       135 trades, wins  26%, $  25,457, a month   181 (   684 /    -24 /   -104 /    636), drop  13,850, per $100  1.3, years up 7
+1:2 -> entry, 1:4 -> 1:1 | target 1:5                       135 trades, wins  27%, $  25,421, a month   180 (   719 /     48 /   -166 /    440), drop  13,876, per $100  1.3, years up 8
+1:3 -> 1:1, 1:4 -> 1:3 | target 1:5                         135 trades, wins  29%, $  25,008, a month   177 (   687 /    -11 /    -41 /    508), drop  12,668, per $100  1.4, years up 7
+1:3 -> entry, 1:4 -> 1:3 | target 1:5                       135 trades, wins  26%, $  24,093, a month   171 (   648 /    -32 /    -41 /    570), drop  13,100, per $100  1.3, years up 7
+1:1 -> entry, 1:3 -> 1:1 | target 1:4                       137 trades, wins  22%, $  23,898, a month   169 (   318 /     54 /    300 /    252), drop  12,916, per $100  1.3, years up 10
+1:1 -> entry | target 1:4                                   137 trades, wins  20%, $  23,803, a month   169 (   282 /     54 /    300 /    282), drop  12,916, per $100  1.3, years up 10
+stop never moves | target 1:4                               135 trades, wins  25%, $  23,717, a month   168 (   499 /    -22 /    115 /    502), drop  13,850, per $100  1.2, years up 10
+1:2 -> entry, 1:3 -> 1:2 | target 1:4                       135 trades, wins  29%, $  23,554, a month   167 (   586 /     20 /    115 /    280), drop  14,386, per $100  1.2, years up 10
+1:2 -> entry, 1:3 -> 1:2 | target 1:5                       135 trades, wins  29%, $  23,475, a month   166 (   723 /      8 /    -39 /    345), drop  14,386, per $100  1.2, years up 8
+1:3 -> 1:1 | target 1:5                                     135 trades, wins  29%, $  23,336, a month   166 (   689 /     28 /   -229 /    508), drop  13,876, per $100  1.2, years up 8
+1:2 -> 1:1 | target 1:4                                     135 trades, wins  36%, $  22,737, a month   161 (   482 /     20 /    147 /    313), drop  12,230, per $100  1.3, years up 9
+1:3 -> entry, 1:4 -> 1:1 | target 1:5                       135 trades, wins  26%, $  22,421, a month   159 (   650 /      7 /   -229 /    570), drop  14,626, per $100  1.1, years up 8
+1:4 -> 1:2 | target 1:5                                     135 trades, wins  25%, $  22,100, a month   157 (   671 /    -45 /   -104 /    567), drop  14,600, per $100  1.1, years up 7
+1:2 -> entry | target 1:5                                   135 trades, wins  22%, $  21,550, a month   153 (   684 /     17 /   -291 /    531), drop  15,876, per $100  1.0, years up 7
+1:4 -> 1:3 | target 1:5                                     135 trades, wins  25%, $  20,736, a month   147 (   635 /    -53 /    -41 /    502), drop  13,850, per $100  1.1, years up 7
+1:2 -> 1:1, 1:4 -> 1:2 | target 1:5                         135 trades, wins  36%, $  20,335, a month   144 (   687 /     -3 /    -10 /    247), drop  12,980, per $100  1.1, years up 9
+1:3 -> 1:2 | target 1:4                                     135 trades, wins  29%, $  19,804, a month   140 (   517 /     -0 /     53 /    313), drop  15,136, per $100  0.9, years up 10
+1:3 -> 1:2 | target 1:5                                     135 trades, wins  29%, $  19,725, a month   140 (   655 /    -13 /   -102 /    378), drop  15,136, per $100  0.9, years up 7
+1:2 -> 1:1 | target 1:5                                     135 trades, wins  36%, $  19,538, a month   139 (   687 /     38 /   -104 /    182), drop  13,730, per $100  1.0, years up 8
+1:1 -> entry, 1:4 -> 1:3 | target 1:5                       137 trades, wins  20%, $  19,322, a month   137 (   385 /     23 /    143 /    249), drop  13,666, per $100  1.0, years up 10
+1:2 -> entry, 1:3 -> 1:2, 1:4 -> 1:3 | target 1:5           135 trades, wins  29%, $  19,111, a month   136 (   688 /    -11 /     -8 /    215), drop  14,386, per $100  0.9, years up 9
+1:4 -> 1:1 | target 1:5                                     135 trades, wins  25%, $  19,064, a month   135 (   637 /    -14 /   -229 /    502), drop  15,904, per $100  0.9, years up 8
+1:2 -> 1:1, 1:3 -> 1:2 | target 1:5                         135 trades, wins  36%, $  18,939, a month   134 (   620 /    -34 /     -8 /    345), drop  15,190, per $100  0.9, years up 9
+1:1 -> entry, 1:3 -> 1:1, 1:4 -> 1:3 | target 1:5           137 trades, wins  22%, $  18,667, a month   132 (   420 /     23 /    143 /    187), drop  13,666, per $100  1.0, years up 9
+1:1 -> entry, 1:2 -> 1:1 | target 1:4                       137 trades, wins  27%, $  18,600, a month   132 (   249 /     43 /    237 /    187), drop  12,774, per $100  1.0, years up 9
+1:3 -> entry | target 1:5                                   135 trades, wins  21%, $  18,550, a month   132 (   616 /    -24 /   -353 /    661), drop  16,626, per $100  0.8, years up 7
+1:1 -> entry, 1:4 -> 1:2 | target 1:5                       137 trades, wins  20%, $  18,436, a month   131 (   352 /     42 /     81 /    249), drop  14,416, per $100  0.9, years up 10
+1:1 -> entry, 1:3 -> 1:2 | target 1:4                       137 trades, wins  22%, $  17,924, a month   127 (   285 /     33 /    237 /    154), drop  14,416, per $100  0.9, years up 10
+1:1 -> entry, 1:3 -> 1:1, 1:4 -> 1:2 | target 1:5           137 trades, wins  22%, $  17,781, a month   126 (   387 /     42 /     81 /    187), drop  14,416, per $100  0.9, years up 9
+stop never moves | target 1:5                               135 trades, wins  20%, $  17,372, a month   123 (   569 /    -15 /   -289 /    560), drop  16,822, per $100  0.7, years up 9
+1:2 -> 1:1, 1:3 -> 1:2 | target 1:4                         135 trades, wins  36%, $  16,802, a month   119 (   449 /    -21 /     84 /    280), drop  15,190, per $100  0.8, years up 9
+1:2 -> 1:1, 1:4 -> 1:3 | target 1:5                         135 trades, wins  36%, $  16,757, a month   119 (   619 /    -22 /     21 /    182), drop  12,230, per $100  1.0, years up 8
+1:1 -> entry, 1:3 -> 1:2 | target 1:5                       137 trades, wins  22%, $  16,346, a month   116 (   320 /     42 /     83 /    187), drop  14,416, per $100  0.8, years up 10
+1:1 -> entry, 1:4 -> 1:1 | target 1:5                       137 trades, wins  20%, $  16,150, a month   115 (   319 /     83 /    -44 /    184), drop  15,166, per $100  0.8, years up 8
+1:2 -> entry | target 1:3                                   135 trades, wins  29%, $  15,524, a month   110 (   418 /    -62 /     22 /    447), drop  12,845, per $100  0.9, years up 9
+1:1 -> entry, 1:3 -> 1:1 | target 1:5                       137 trades, wins  22%, $  15,495, a month   110 (   354 /     83 /    -44 /    122), drop  15,166, per $100  0.7, years up 8
+1:3 -> 1:2, 1:4 -> 1:3 | target 1:5                         135 trades, wins  29%, $  15,361, a month   109 (   620 /    -31 /    -71 /    247), drop  15,136, per $100  0.7, years up 7
+1:4 -> entry | target 1:5                                   135 trades, wins  21%, $  15,194, a month   108 (   603 /    -45 /   -353 /    593), drop  18,126, per $100  0.6, years up 7
+1:1 -> entry, 1:3 -> 1:2, 1:4 -> 1:3 | target 1:5           137 trades, wins  22%, $  14,232, a month   101 (   353 /     13 /    114 /    122), drop  14,416, per $100  0.7, years up 10
+1:1 -> entry, 1:2 -> 1:1, 1:3 -> 1:2 | target 1:4           137 trades, wins  27%, $  14,126, a month   100 (   217 /     22 /    175 /    154), drop  14,274, per $100  0.7, years up 9
+1:1 -> entry, 1:2 -> 1:1, 1:3 -> 1:2 | target 1:5           137 trades, wins  27%, $  14,013, a month    99 (   319 /     10 /     83 /    187), drop  14,274, per $100  0.7, years up 10
+stop never moves | target 1:3                               135 trades, wins  29%, $  13,274, a month    94 (   350 /    -73 /    -41 /    512), drop  13,595, per $100  0.7, years up 6
+1:1 -> entry, 1:2 -> 1:1, 1:4 -> 1:2 | target 1:5           137 trades, wins  27%, $  13,198, a month    94 (   386 /     10 /     81 /     89), drop  14,274, per $100  0.7, years up 9
+1:1 -> entry | target 1:5                                   137 trades, wins  17%, $  13,029, a month    92 (   284 /     62 /   -169 /    275), drop  16,003, per $100  0.6, years up 7
+1:1 -> entry, 1:2 -> 1:1, 1:4 -> 1:3 | target 1:5           137 trades, wins  27%, $  12,619, a month    89 (   386 /     -9 /    112 /     89), drop  13,524, per $100  0.7, years up 8
+1:1 -> entry, 1:2 -> 1:1 | target 1:5                       137 trades, wins  27%, $  12,400, a month    88 (   386 /     51 /    -13 /     24), drop  15,024, per $100  0.6, years up 8
+1:2 -> 1:1, 1:3 -> 1:2, 1:4 -> 1:3 | target 1:5             135 trades, wins  36%, $  12,360, a month    88 (   551 /    -63 /     -8 /    215), drop  15,190, per $100  0.6, years up 8
+1:1 -> entry | target 1:3                                   137 trades, wins  22%, $  11,242, a month    80 (   216 /    -60 /    144 /    320), drop  13,666, per $100  0.6, years up 10
+1:2 -> 1:1 | target 1:3                                     135 trades, wins  36%, $  11,023, a month    78 (   350 /    -83 /     22 /    382), drop  13,758, per $100  0.6, years up 8
+1:1 -> entry, 1:2 -> 1:1, 1:3 -> 1:2, 1:4 -> 1:3 | target 1:5  137 trades, wins  27%, $  10,434, a month    74 (   319 /    -19 /     83 /    122), drop  14,274, per $100  0.5, years up 8
+1:1 -> entry, 1:2 -> 1:1 | target 1:3                       137 trades, wins  27%, $   9,695, a month    69 (   182 /    -50 /    112 /    287), drop  13,524, per $100  0.5, years up 8
+stop never moves | target 1:2                               137 trades, wins  36%, $   5,789, a month    41 (   213 /    -71 /    -11 /    283), drop  12,687, per $100  0.3, years up 8
+1:1 -> entry | target 1:2                                   138 trades, wins  28%, $   2,252, a month    16 (    79 /    -59 /     50 /    156), drop  12,604, per $100  0.1, years up 9
+stop never moves | target 1:1                               141 trades, wins  50%, $  -1,385, a month   -10 (   148 /   -100 /     52 /     58), drop  10,715, per $100 -0.1, years up 6
+-- half steps
+1:3.5 -> 1:1.5 | target 1:5                                 135 trades, wins  28%, $  27,443, a month   195 (   723 /     28 /   -164 /    587), drop  13,302, per $100  1.5, years up 8
+1:2 -> 1:0.5 | target 1:5                                   135 trades, wins  36%, $  27,312, a month   194 (   755 /     65 /   -197 /    469), drop  13,815, per $100  1.4, years up 8
+1:1.5 -> 1:0.5 | target 1:5                                 136 trades, wins  42%, $  26,673, a month   189 (   669 /     73 /    -80 /    376), drop  12,545, per $100  1.5, years up 8
+1:3.5 -> 1:1 | target 1:5                                   135 trades, wins  28%, $  24,767, a month   176 (   689 /      7 /   -229 /    636), drop  14,404, per $100  1.2, years up 8
+1:3.5 -> 1:2 | target 1:5                                   135 trades, wins  28%, $  24,184, a month   172 (   758 /    -13 /   -102 /    476), drop  12,927, per $100  1.3, years up 7
+1:3 -> 1:1.5 | target 1:5                                   135 trades, wins  29%, $  24,178, a month   171 (   723 /     18 /   -164 /    476), drop  15,886, per $100  1.1, years up 8
+1:2.5 -> 1:1.5 | target 1:5                                 135 trades, wins  32%, $  24,092, a month   171 (   486 /     48 /    -10 /    443), drop  13,700, per $100  1.2, years up 9
+1:1.5 -> entry | target 1:5                                 136 trades, wins  22%, $  23,482, a month   167 (   716 /     51 /   -219 /    406), drop  14,452, per $100  1.2, years up 8
+1:1 -> 1:0.5 | target 1:5                                   138 trades, wins  51%, $  23,120, a month   164 (   507 /     77 /      1 /    278), drop  12,253, per $100  1.3, years up 9
+1:4 -> 1:1.5 | target 1:5                                   135 trades, wins  25%, $  22,803, a month   162 (   654 /      1 /   -166 /    535), drop  14,975, per $100  1.1, years up 8
+1:3.5 -> 1:0.5 | target 1:5                                 135 trades, wins  28%, $  22,684, a month   161 (   653 /    -14 /   -291 /    710), drop  15,904, per $100  1.0, years up 7
+1:4.5 -> 1:4 | target 1:5                                   135 trades, wins  23%, $  22,220, a month   158 (   671 /    -34 /    -39 /    470), drop  16,822, per $100  0.9, years up 9
+1:3.5 -> 1:3 | target 1:5                                   135 trades, wins  28%, $  22,130, a month   157 (   555 /    -32 /    -41 /    573), drop  12,668, per $100  1.2, years up 7
+1:4 -> 1:3.5 | target 1:5                                   135 trades, wins  25%, $  22,037, a month   156 (   567 /    -43 /     30 /    518), drop  13,475, per $100  1.2, years up 8
+1:2.5 -> 1:0.5 | target 1:5                                 135 trades, wins  32%, $  21,705, a month   154 (   653 /     18 /   -197 /    469), drop  13,798, per $100  1.1, years up 8
+1:4 -> 1:2.5 | target 1:5                                   135 trades, wins  25%, $  20,985, a month   149 (   601 /    -70 /    -41 /    600), drop  14,225, per $100  1.0, years up 8
+1:4.5 -> 1:3 | target 1:5                                   135 trades, wins  23%, $  20,742, a month   147 (   705 /    -54 /    -39 /    437), drop  16,822, per $100  0.9, years up 8
+1:2.5 -> 1:1 | target 1:5                                   135 trades, wins  32%, $  20,601, a month   146 (   550 /     53 /   -104 /    313), drop  12,064, per $100  1.2, years up 8
+1:3 -> 1:0.5 | target 1:5                                   135 trades, wins  29%, $  20,502, a month   145 (   653 /      1 /   -291 /    566), drop  15,001, per $100  1.0, years up 8
+1:3.5 -> 1:2.5 | target 1:5                                 135 trades, wins  28%, $  20,209, a month   143 (   536 /    -58 /    -39 /    590), drop  12,668, per $100  1.1, years up 8
+1:2.5 -> 1:2 | target 1:5                                   135 trades, wins  32%, $  20,054, a month   142 (   246 /     23 /     84 /    475), drop  12,575, per $100  1.1, years up 7
+1:4.5 -> 1:1.5 | target 1:5                                 135 trades, wins  23%, $  19,900, a month   141 (   654 /    -24 /   -132 /    454), drop  16,822, per $100  0.8, years up 9
+1:4.5 -> 1:2.5 | target 1:5                                 135 trades, wins  23%, $  18,867, a month   134 (   688 /    -80 /    -70 /    486), drop  16,822, per $100  0.8, years up 8
+1:4.5 -> 1:3.5 | target 1:5                                 135 trades, wins  23%, $  18,845, a month   134 (   671 /    -75 /    -54 /    470), drop  16,822, per $100  0.8, years up 8
+1:4.5 -> 1:0.5 | target 1:5                                 135 trades, wins  23%, $  18,616, a month   132 (   620 /    -45 /   -195 /    560), drop  18,126, per $100  0.7, years up 8
+1:4 -> 1:0.5 | target 1:5                                   135 trades, wins  25%, $  18,529, a month   131 (   620 /    -30 /   -291 /    609), drop  17,029, per $100  0.8, years up 7
+1:2.5 -> entry | target 1:5                                 135 trades, wins  22%, $  17,800, a month   126 (   616 /    -14 /   -291 /    531), drop  15,876, per $100  0.8, years up 7
+1:3.5 -> entry | target 1:5                                 135 trades, wins  21%, $  17,800, a month   126 (   616 /    -35 /   -353 /    661), drop  17,376, per $100  0.7, years up 7
+1:4.5 -> 1:2 | target 1:5                                   135 trades, wins  23%, $  17,698, a month   126 (   671 /    -76 /   -101 /    470), drop  16,822, per $100  0.7, years up 8
+1:4.5 -> 1:1 | target 1:5                                   135 trades, wins  23%, $  17,662, a month   125 (   637 /    -35 /   -164 /    437), drop  17,376, per $100  0.7, years up 9
+1:4.5 -> entry | target 1:5                                 135 trades, wins  20%, $  16,741, a month   119 (   603 /    -55 /   -226 /    560), drop  18,876, per $100  0.6, years up 8
+1:1.5 -> 1:1 | target 1:5                                   137 trades, wins  42%, $  16,359, a month   116 (   618 /     21 /    -65 /    122), drop  12,149, per $100  1.0, years up 9
+1:2 -> 1:1.5 | target 1:5                                   136 trades, wins  36%, $  14,102, a month   100 (   419 /      3 /   -120 /    328), drop  14,387, per $100  0.7, years up 8
+1:3 -> 1:2.5 | target 1:5                                   135 trades, wins  29%, $  13,505, a month    96 (   366 /    -73 /    -41 /    508), drop  14,345, per $100  0.7, years up 8

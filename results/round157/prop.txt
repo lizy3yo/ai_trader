@@ -1,0 +1,79 @@
+biggest one-day loss, R: -1.1
+
+## backtest
+2 Step $250
+    start 2017-22: passed  92% failed   0% | months to pass 12.2, first payout 13.9 | funded: lost   0%, $  721 a month | kept in 24 months $  7,342, nothing paid  11%
+    start 2023-24: passed  35% failed   0% | months to pass 21.3, first payout 22.1 | funded: lost   0%, $  261 a month | kept in 24 months $     -4, nothing paid  78%
+2 Step $375
+    start 2017-22: passed 100% failed   0% | months to pass  8.1, first payout  9.4 | funded: lost   0%, $1,129 a month | kept in 24 months $ 16,478, nothing paid   0%
+    start 2023-24: passed 100% failed   0% | months to pass 16.5, first payout 17.4 | funded: lost   0%, $  530 a month | kept in 24 months $  3,707, nothing paid  13%
+2 Step $500
+    start 2017-22: passed  97% failed   3% | months to pass  5.9, first payout  7.3 | funded: lost  16%, $1,308 a month | kept in 24 months $ 22,431, nothing paid   4%
+    start 2023-24: passed 100% failed   0% | months to pass 12.5, first payout 14.1 | funded: lost   9%, $  755 a month | kept in 24 months $  8,812, nothing paid   0%
+2 Step $750
+    start 2017-22: passed  85% failed  15% | months to pass  3.4, first payout  4.4 | funded: lost  77%, $1,421 a month | kept in 24 months $ 23,925, nothing paid  15%
+    start 2023-24: passed  74% failed  26% | months to pass  6.2, first payout  7.2 | funded: lost 100%, $  347 a month | kept in 24 months $  4,105, nothing paid  39%
+1 Step $250
+    start 2017-22: passed 100% failed   0% | months to pass  8.9, first payout 10.1 | funded: lost   0%, $  756 a month | kept in 24 months $ 10,638, nothing paid   0%
+    start 2023-24: passed  91% failed   0% | months to pass 17.1, first payout 18.3 | funded: lost  10%, $  359 a month | kept in 24 months $  2,007, nothing paid  13%
+1 Step $375
+    start 2017-22: passed  97% failed   3% | months to pass  4.9, first payout  6.1 | funded: lost  59%, $  865 a month | kept in 24 months $ 15,297, nothing paid   3%
+    start 2023-24: passed 100% failed   0% | months to pass 10.1, first payout 12.3 | funded: lost  48%, $  384 a month | kept in 24 months $  5,156, nothing paid   4%
+1 Step $500
+    start 2017-22: passed  89% failed  11% | months to pass  3.4, first payout  4.5 | funded: lost  73%, $  985 a month | kept in 24 months $ 17,225, nothing paid  14%
+    start 2023-24: passed  83% failed  17% | months to pass  7.0, first payout  9.0 | funded: lost 100%, $  356 a month | kept in 24 months $  4,636, nothing paid  17%
+1 Step $750
+    start 2017-22: passed  78% failed  22% | months to pass  1.9, first payout  2.7 | funded: lost  95%, $  737 a month | kept in 24 months $ 12,207, nothing paid  38%
+    start 2023-24: passed  61% failed  39% | months to pass  2.7, first payout  2.9 | funded: lost 100%, $  103 a month | kept in 24 months $  1,050, nothing paid  70%
+
+## every loser 0.05R worse (2 to 5 points)
+2 Step $250
+    start 2017-22: passed  89% failed   0% | months to pass 13.9, first payout 15.7 | funded: lost   0%, $  590 a month | kept in 24 months $  5,090, nothing paid  11%
+    start 2023-24: passed   0% failed   0% | months to pass  nan, first payout  nan | funded: lost nan%, $    0 a month | kept in 24 months $   -261, nothing paid 100%
+2 Step $375
+    start 2017-22: passed  96% failed   0% | months to pass  9.4, first payout 10.6 | funded: lost   0%, $  974 a month | kept in 24 months $ 12,806, nothing paid   7%
+    start 2023-24: passed  70% failed   0% | months to pass 20.2, first payout 20.5 | funded: lost   6%, $  355 a month | kept in 24 months $    767, nothing paid  48%
+2 Step $500
+    start 2017-22: passed 100% failed   0% | months to pass  6.7, first payout  8.1 | funded: lost   7%, $1,253 a month | kept in 24 months $ 20,134, nothing paid   1%
+    start 2023-24: passed  87% failed   0% | months to pass 15.3, first payout 17.3 | funded: lost  20%, $  525 a month | kept in 24 months $  4,187, nothing paid  13%
+2 Step $750
+    start 2017-22: passed  78% failed  22% | months to pass  3.7, first payout  5.0 | funded: lost  79%, $1,213 a month | kept in 24 months $ 18,591, nothing paid  24%
+    start 2023-24: passed  43% failed  57% | months to pass  5.4, first payout  7.1 | funded: lost 100%, $  173 a month | kept in 24 months $  1,048, nothing paid  61%
+1 Step $250
+    start 2017-22: passed  94% failed   0% | months to pass  9.3, first payout 10.7 | funded: lost   0%, $  645 a month | kept in 24 months $  8,244, nothing paid   7%
+    start 2023-24: passed  65% failed   0% | months to pass 20.6, first payout 22.0 | funded: lost   7%, $  193 a month | kept in 24 months $    181, nothing paid  61%
+1 Step $375
+    start 2017-22: passed  92% failed   8% | months to pass  5.9, first payout  7.1 | funded: lost  62%, $  716 a month | kept in 24 months $ 11,035, nothing paid   8%
+    start 2023-24: passed  96% failed   0% | months to pass 14.8, first payout 16.4 | funded: lost  45%, $  290 a month | kept in 24 months $  2,441, nothing paid  26%
+1 Step $500
+    start 2017-22: passed  83% failed  17% | months to pass  3.8, first payout  5.0 | funded: lost  87%, $  739 a month | kept in 24 months $ 11,875, nothing paid  19%
+    start 2023-24: passed  74% failed  26% | months to pass  8.2, first payout 11.3 | funded: lost 100%, $  245 a month | kept in 24 months $  2,549, nothing paid  35%
+1 Step $750
+    start 2017-22: passed  74% failed  26% | months to pass  2.1, first payout  3.0 | funded: lost 100%, $  679 a month | kept in 24 months $ 10,651, nothing paid  43%
+    start 2023-24: passed  48% failed  52% | months to pass  2.9, first payout  2.3 | funded: lost 100%, $   89 a month | kept in 24 months $    590, nothing paid  78%
+
+## every loser 0.15R worse
+2 Step $250
+    start 2017-22: passed  65% failed   0% | months to pass 17.1, first payout 18.6 | funded: lost   0%, $  412 a month | kept in 24 months $  1,665, nothing paid  43%
+    start 2023-24: passed   0% failed   0% | months to pass  nan, first payout  nan | funded: lost nan%, $    0 a month | kept in 24 months $   -261, nothing paid 100%
+2 Step $375
+    start 2017-22: passed  89% failed   7% | months to pass 11.1, first payout 13.3 | funded: lost   0%, $  656 a month | kept in 24 months $  6,864, nothing paid  11%
+    start 2023-24: passed   0% failed  65% | months to pass  nan, first payout  nan | funded: lost nan%, $    0 a month | kept in 24 months $   -261, nothing paid 100%
+2 Step $500
+    start 2017-22: passed  78% failed  22% | months to pass  7.5, first payout  9.2 | funded: lost  57%, $  721 a month | kept in 24 months $  8,588, nothing paid  25%
+    start 2023-24: passed   0% failed  91% | months to pass  nan, first payout  nan | funded: lost nan%, $    0 a month | kept in 24 months $   -261, nothing paid 100%
+2 Step $750
+    start 2017-22: passed  67% failed  33% | months to pass  3.7, first payout  5.3 | funded: lost 100%, $  685 a month | kept in 24 months $  8,866, nothing paid  40%
+    start 2023-24: passed  13% failed  87% | months to pass  2.4, first payout  2.9 | funded: lost 100%, $   93 a month | kept in 24 months $    -59, nothing paid  96%
+1 Step $250
+    start 2017-22: passed  88% failed   1% | months to pass 12.1, first payout 14.2 | funded: lost   8%, $  432 a month | kept in 24 months $  4,033, nothing paid  12%
+    start 2023-24: passed   0% failed  13% | months to pass  nan, first payout  nan | funded: lost nan%, $    0 a month | kept in 24 months $   -287, nothing paid 100%
+1 Step $375
+    start 2017-22: passed  78% failed  18% | months to pass  6.8, first payout  8.4 | funded: lost  57%, $  570 a month | kept in 24 months $  7,027, nothing paid  29%
+    start 2023-24: passed   9% failed  52% | months to pass 12.6, first payout 23.1 | funded: lost  50%, $   13 a month | kept in 24 months $   -274, nothing paid  96%
+1 Step $500
+    start 2017-22: passed  72% failed  28% | months to pass  4.4, first payout  5.7 | funded: lost  98%, $  456 a month | kept in 24 months $  6,072, nothing paid  36%
+    start 2023-24: passed  39% failed  57% | months to pass 19.0, first payout 19.9 | funded: lost  67%, $  138 a month | kept in 24 months $    150, nothing paid  70%
+1 Step $750
+    start 2017-22: passed  61% failed  39% | months to pass  2.1, first payout  3.2 | funded: lost 100%, $  318 a month | kept in 24 months $  3,932, nothing paid  54%
+    start 2023-24: passed  17% failed  83% | months to pass  3.5, first payout  2.0 | funded: lost 100%, $  128 a month | kept in 24 months $    160, nothing paid  91%

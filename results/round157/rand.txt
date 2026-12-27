@@ -1,0 +1,6 @@
+enter 0 min late 327409 [255196, 46768, 25445] t 5.1
+enter 1 min late 317627 [266201, 36793, 14633] t 4.9
+enter 2 min late 325616 [262812, 52838, 9965] t 5.1
+enter 5 min late 293120 [235248, 59929, -2057] t 4.7
+same minute, random side average $100447 best $197817, real $327409 beats 100%
+random minute, side of the move so far average $245696 best $337987, real $327409 beats 98%

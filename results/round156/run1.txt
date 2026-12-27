@@ -1,0 +1,2 @@
+GOLD 1m gaps touched 86180 full 86180 53s
+GOLD 3m gaps touched 25252 full 25252 16s

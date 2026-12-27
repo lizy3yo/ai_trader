@@ -1,0 +1,60 @@
+check 2017-26: old 152 trades $3518, new 152 trades $3518, same entry times 152
+=== A. 15m, 2015-03 to 2016-12 (22 months), never used for this rule
+BASE                                 30 trades, wins  37%, total   1,159, $  52.7 a month, drop    201, losses in a row 6 | random entries middle    -1, as good 1% (pool 235)
+      by year: 2015 232 2016 927
+   BASE, 2015 to Nov 2026           182 trades, wins  30%, total   4,676, $  33.2 a month, drop    304, losses in a row 9
+      30 trades drawn from its 2017-26 ones: middle $706, lose money 9%, this bad or worse 83%
+BASE + F200                          26 trades, wins  35%, total     892, $  40.5 a month, drop    169, losses in a row 5 | random entries middle   -60, as good 2% (pool 235)
+      by year: 2015 -68 2016 960
+   BASE + F200, 2015 to Nov 2026    154 trades, wins  32%, total   4,463, $  31.7 a month, drop    304, losses in a row 9
+      26 trades drawn from its 2017-26 ones: middle $705, lose money 6%, this bad or worse 63%
+LOOSE + F200                        117 trades, wins  25%, total   1,845, $  83.8 a month, drop    457, losses in a row 14 | random entries middle   100, as good 2% (pool 235)
+      by year: 2015 667 2016 1178
+   LOOSE + F200, 2015 to Nov 2026   773 trades, wins  22%, total   7,803, $  55.3 a month, drop  1,402, losses in a row 23
+      117 trades drawn from its 2017-26 ones: middle $1037, lose money 10%, this bad or worse 83%
+--- same rule, other charts, 2015-16
+BASE 10m                             36 trades, wins  22%, total     372, $  16.9 a month, drop    235, losses in a row 7 | random entries middle   -18, as good 19% (pool 248)
+BASE 20m                             25 trades, wins  28%, total     570, $  25.9 a month, drop    221, losses in a row 7 | random entries middle   169, as good 17% (pool 250)
+BASE 30m                             15 trades, wins  13%, total    -100, $  -4.6 a month, drop    200, losses in a row 6 | random entries middle   -15, as good 66% (pool 247)
+BASE 1h                              13 trades, wins  23%, total      10, $   0.5 a month, drop    166, losses in a row 5 | random entries middle     4, as good 50% (pool 238)
+--- every BASE trade 2015-16
+   2015-04-06 09:00 NY buy   1222.21 stop  5.44 away     -33
+   2015-06-16 08:00 NY sell  1183.20 stop  2.27 away     -32
+   2015-07-22 03:00 NY sell  1094.40 stop  3.71 away     -32
+   2015-07-24 04:15 NY sell  1083.53 stop  2.90 away     -33
+   2015-09-18 03:45 NY buy   1130.03 stop  2.71 away     -38
+   2015-10-15 04:00 NY buy   1185.59 stop  3.48 away     -33
+   2015-11-11 08:15 NY sell  1088.75 stop  2.43 away     167
+   2015-11-17 05:15 NY sell  1080.27 stop  2.65 away     -33
+   2015-11-23 04:15 NY sell  1071.81 stop  1.57 away     -33
+   2015-11-25 08:15 NY sell  1072.93 stop  2.82 away     167
+   2015-12-02 07:30 NY sell  1067.07 stop  1.20 away     165
+   2016-01-06 09:15 NY buy   1087.06 stop  5.28 away     -42
+   2016-01-20 05:15 NY buy   1094.54 stop  2.98 away     165
+   2016-01-25 08:30 NY buy   1106.27 stop  4.19 away     162
+   2016-02-01 07:15 NY buy   1122.70 stop  2.07 away     -33
+   2016-02-01 09:00 NY buy   1122.75 stop  2.85 away     160
+   2016-02-08 03:00 NY buy   1165.45 stop  1.46 away     165
+   2016-02-19 09:00 NY buy   1230.01 stop  7.43 away     -34
+   2016-02-25 05:15 NY buy   1239.34 stop  5.28 away     -33
+   2016-03-14 07:15 NY buy   1256.48 stop  2.73 away     -33
+   2016-04-28 08:15 NY buy   1256.49 stop  3.95 away     163
+   2016-04-29 03:00 NY buy   1274.12 stop  4.95 away     163
+   2016-05-23 04:00 NY sell  1251.54 stop  2.21 away     166
+   2016-06-16 07:15 NY buy   1305.52 stop  4.31 away     -33
+   2016-06-24 05:30 NY buy   1311.79 stop 10.16 away     157
+   2016-08-18 03:15 NY buy   1352.38 stop  2.31 away     -33
+   2016-09-15 06:15 NY sell  1320.70 stop  2.45 away     -33
+   2016-10-11 09:45 NY sell  1256.00 stop  2.54 away     -33
+   2016-11-04 08:30 NY buy   1301.37 stop  3.34 away     -33
+   2016-12-05 08:30 NY sell  1166.68 stop  3.94 away     -33
+=== B. 1h chart from the hourly file
+BASE 2013-07 to 2015-01              15 trades, wins   7%, total    -303, $ -16.9 a month, drop    336, losses in a row 10
+BASE 2015-01 to 2017-01              14 trades, wins  21%, total     -23, $  -0.9 a month, drop    193, losses in a row 6
+BASE 2017-01 to 2027-01              76 trades, wins  16%, total    -215, $  -1.8 a month, drop    718, losses in a row 21
+   check: 1h from minutes 2017-26    77 trades, wins  17%, total     -50, $  -0.4 a month, drop    717, losses in a row 21
+=== C. Daily chart
+FRESH BODY 1 2002 to 2017             7 trades, wins  43%, total     310, $   1.8 a month, drop     86, losses in a row 3
+FRESH BODY 1 2017 to 2027             5 trades, wins  40%, total     106, $   0.9 a month, drop     50, losses in a row 2
+AGAIN WICK 3 2002 to 2017            42 trades, wins  33%, total     736, $   4.2 a month, drop    241, losses in a row 6
+AGAIN WICK 3 2017 to 2027            26 trades, wins  31%, total     583, $   4.9 a month, drop    215, losses in a row 7
