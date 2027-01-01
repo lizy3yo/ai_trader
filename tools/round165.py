@@ -55,7 +55,7 @@ EX=[(f"{x}s" if x<60 else f"{x//60}m",x*1000,1e9,1e9) for x in (30,60,180,300,90
 def job(a):
     kind,k,j,s,sp,x=a; T,B,A=data(sp)
     if kind=="acc":
-        g,ad=x; st=np.unique(np.linspace(0,int(len(j)*.8),200).astype(int)); z=np.array([account(T,B,A,j,s,g,ad,266.59,int(q)) for q in st]); l=z[z[:,0]==-1]
+        g,ad=x; st=np.unique(np.linspace(0,int(len(j)*.8),200).astype(int)); z=np.array([account(T,B,A,j,s,g,ad,270.,int(q)) for q in st]); l=z[z[:,0]==-1]
         return (*k,"growing" if g else "0.05 lots","adding" if ad else "3 at once",sp,len(z),round(100*(z[:,0]==1).mean(),1),round(100*(z[:,0]==-1).mean(),1),np.median(l[:,1]) if len(l) else np.nan,round(np.median(l[:,2])*24,2) if len(l) else np.nan)
     lab,tm,tp,sl=x; g,u,i=scalp(T,B,A,j,s,tm,tp,sl); eq=np.r_[0,g.cumsum()]
     return (*k,lab,sp,len(g),round(100*(g>0).mean()),round(5*g.mean(),2),round(5*g.sum()),round(5*(np.maximum.accumulate(eq)-eq).max()),round(5*g.min(),1),round(g.mean()/g.std()*len(g)**.5,1),round(np.median(u)/6e4,1))

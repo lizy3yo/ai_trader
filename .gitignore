@@ -79,3 +79,6 @@ results/export_m1_full.log
 results/yt_hunt/*transcribe*.log
 results/yt_hunt/triage.csv
 results/round163/*.pkl
+results/round165/video_trades.py
+results/round165/video_groups.csv
+results/round165/match.py
