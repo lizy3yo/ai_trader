@@ -1,0 +1,18 @@
+First push: entry hours 9-14 NY | PO10 already said the same side: 178 trades +0.47R; PO10 came later (cannot be known): 345 +1.68R; all 2076 +0.19R
+    2016-2022 with PO10 first: 111 trades +48R
+    2023-2024 with PO10 first: 37 trades +15R
+    2025-2026 with PO10 first: 30 trades +22R
+US100 breakout: entry hours 9-15 NY | PO10 already said the same side: 180 trades +0.38R; PO10 came later (cannot be known): 325 +0.94R; all 1911 +0.11R
+    2016-2022 with PO10 first: 112 trades +41R
+    2023-2024 with PO10 first: 35 trades +12R
+    2025-2026 with PO10 first: 33 trades +15R
+PO10                                           $33: a month 56 / 32 / 60, worst drop $282, total $6563, total per $ of drop 23.2, months up 67%, worst month $-188
+First push                                     $33: a month 139 / 72 / 48, worst drop $891, total $13346, total per $ of drop 15.0, months up 68%, worst month $-427
+US100 breakout                                 $33: a month 59 / 83 / 32, worst drop $689, total $7070, total per $ of drop 10.3, months up 55%, worst month $-303
+PO10 + US100 breakout, half each               $33: a month 58 / 58 / 46, worst drop $325, total $6817, total per $ of drop 20.9, months up 64%, worst month $-177
+First push + US100 breakout, half each         $33: a month 99 / 78 / 40, worst drop $663, total $10208, total per $ of drop 15.4, months up 68%, worst month $-271
+PO10 + First push, half each                   $33: a month 98 / 52 / 54, worst drop $424, total $9954, total per $ of drop 23.5, months up 73%, worst month $-261
+all three, a third each                        $33: a month 85 / 63 / 47, worst drop $429, total $8993, total per $ of drop 21.0, months up 72%, worst month $-205
+stop in points since Dec 2025: middle 133 (10-90% 93-264); smallest lot 0.1 risks $13.27 (Micro at a tenth, not confirmed: $1.33); trades a month 4.7; held: middle 218 min, under 30 min 10%
+losers 0.05R worse: total 185R, 2025-26 39R
+losers 0.15R worse: total 157R, 2025-26 34R

@@ -1,0 +1,11 @@
+A r162GOLD exit 0 24 s
+A r162BTCUSD exit 0 24 s
+A r162EURUSD exit 0 25 s
+A r162GBPUSD exit 0 25 s
+A r162USDJPY exit 0 24 s
+A r162AUDUSD exit 0 23 s
+A r162USDCHF exit 0 24 s
+A r162USDCAD exit 0 25 s
+A r162NZDUSD exit 0 20 s
+A r102 exit 0 608 s
+A r104 exit 0 1769 s

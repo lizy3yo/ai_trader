@@ -1,0 +1,24 @@
+=== GOLD 15m GOLD H 5R
+  EMA (20, 50)  182 trades  30% $ 103,537 drop   7,241 | 75,489 / 11,931 / 16,116 | years up 11/12
+  EMA (18, 45)  188 trades  30% $ 108,569 drop   6,920 | 81,785 / 12,599 / 14,186 | years up 12/12
+  EMA (22, 55)  171 trades  27% $  73,765 drop   7,708 | 53,350 / 7,518 / 12,897 | years up 10/12
+  EMA (20, 45)  164 trades  30% $  95,552 drop   5,849 | 76,721 / 12,690 / 6,140 | years up 10/12
+  EMA (20, 55)  203 trades  29% $ 101,792 drop   9,302 | 69,357 / 13,404 / 19,031 | years up 10/12
+  EMA (15, 50)  264 trades  27% $ 112,768 drop   9,596 | 74,957 / 7,139 / 30,671 | years up 11/12
+  EMA (25, 50)  120 trades  24% $  36,857 drop   7,035 | 19,270 / 7,563 / 10,024 | years up 9/12
+  chart 10m  252 trades  20% $  26,719 drop  30,528 | 11,963 / -1,322 / 16,078 | years up 8/12
+  chart 20m  135 trades  20% $  17,372 drop  16,822 | 11,413 / -6,927 / 12,885 | years up 9/12
+  chart 30m  123 trades  16% $  -9,551 drop  17,358 | -8,339 / -3,285 / 2,073 | years up 6/12
+  random candles on the same side: average $-3,730, as good as the real $103,537 in 0.00%
+=== GOLD 15m GOLD H 3R
+  EMA (20, 50)  190 trades  37% $  63,237 drop   8,566 | 45,805 / 8,344 / 9,088 | years up 11/12
+  EMA (18, 45)  194 trades  37% $  66,283 drop   8,388 | 48,253 / 10,511 / 7,519 | years up 11/12
+  EMA (22, 55)  178 trades  33% $  41,799 drop   9,589 | 31,910 / 2,425 / 7,465 | years up 11/12
+  EMA (20, 45)  170 trades  38% $  60,718 drop   7,109 | 47,714 / 9,103 / 3,901 | years up 10/12
+  EMA (20, 55)  212 trades  35% $  59,201 drop   9,395 | 42,598 / 7,562 / 9,042 | years up 12/12
+  EMA (15, 50)  269 trades  34% $  65,145 drop  12,103 | 42,490 / 6,551 / 16,105 | years up 9/12
+  EMA (25, 50)  122 trades  31% $  20,448 drop  10,524 | 8,194 / 3,193 / 9,061 | years up 9/12
+  chart 10m  256 trades  29% $  22,472 drop  13,597 | 17,423 / -5,822 / 10,871 | years up 7/12
+  chart 20m  135 trades  29% $  13,274 drop  13,595 | 2,482 / -983 / 11,775 | years up 6/12
+  chart 30m  129 trades  23% $ -12,098 drop  14,296 | -7,167 / -1,060 / -3,871 | years up 3/12
+  random candles on the same side: average $-8,551, as good as the real $63,237 in 0.04%

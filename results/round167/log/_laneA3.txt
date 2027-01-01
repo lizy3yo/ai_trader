@@ -1,0 +1,3 @@
+A r156GOLD exit 0 76 s
+A r152GOLD exit 0 65 s
+A r146 exit 1 22 s

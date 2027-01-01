@@ -1,0 +1,6 @@
+"""Same versions, same markets: XM's spread against the cheapest Exness cost."""
+import pandas as pd
+A,X=(pd.read_pickle(f"results/round167/scored_{v}.pkl") for v in("A","XM")); s=pd.read_pickle("results/round167/s3_XM.pkl"); s["all3"]=(s[["p1","p2","p3"]]>0).all(axis=1)&(s.n>=100); X=pd.concat([X,s]); K=["round","ver","sym"]; j=A[A.n>=100].drop_duplicates(K).merge(X.drop_duplicates(K),on=K,suffixes=("","_x"),how="left"); j["has"]=j.n_x>0; tot=[]
+for r,g in j.groupby("round"): h=g[g.has]; print(f"{r:26s} versions {len(g):6d} matched {len(h):6d} | make money XM {100*(h.tot_x>0).mean():.0f}% Exness {100*(h.tot>0).mean():.0f}% | avg trade at $33: XM {33*h.avg_x.median():+.2f} Exness {33*h.avg.median():+.2f} | all periods XM {h.all3_x.sum()} Exness {h.all3.sum()}")
+h=j[j.has]; print("ALL",len(j),"matched",len(h),"XM",round(100*(h.tot_x>0).mean(),1),"Exness",round(100*(h.tot>0).mean(),1)); print("gold",[(round(100*(q.tot_x>0).mean()),round(100*(q.tot>0).mean())) for _,q in h[h.sym=="GOLD"].groupby(lambda _:0)])
+q=A[(A["round"]=="162 20/50")&A.sym.isin(["GOLD","BTCUSD"])&A.ver.str.endswith("5R")&A.ver.str.contains("GOLD H|ALL")].merge(X[K+["tot","n"]],on=K,suffixes=("","_x"),how="left"); pd.set_option("display.width",200); print(q[["ver","sym","n","win","tot","p1","p2","p3","t","tot_x"]].round(1).to_string())

@@ -1,0 +1,2 @@
+GOLD 5m gaps touched 45896 full 14322 25s
+GOLD 15m gaps touched 42438 full 4431 22s

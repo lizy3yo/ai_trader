@@ -1,0 +1,39 @@
+=== 5m
+20/50            4h 20/50  5R   451 trades, wins  16%, avg   -87, $  -39,056, a month   -277 (   197 /   -496 /   -332 /     14), drop  60,592, per $100  -0.5, up 2
+20/50            4h 20/50  3R   458 trades, wins  22%, avg  -115, $  -52,495, a month   -372 (   642 /   -566 /   -690 /   -404), drop  74,336, per $100  -0.5, up 4
+20/50            4h 20/50  2R   470 trades, wins  32%, avg   -48, $  -22,388, a month   -159 (   498 /   -403 /     35 /   -223), drop  39,607, per $100  -0.4, up 4
+13/21            4h 20/50  5R   223 trades, wins  18%, avg    27, $    5,952, a month     42 (  -117 /    -52 /    313 /    207), drop  32,173, per $100   0.1, up 7
+13/21            4h 20/50  3R   225 trades, wins  24%, avg   -58, $  -13,070, a month    -93 (   -50 /   -217 /    194 /    -44), drop  28,161, per $100  -0.3, up 5
+13/21            4h 20/50  2R   226 trades, wins  32%, avg   -51, $  -11,435, a month    -81 (  -118 /   -194 /    131 /     85), drop  24,610, per $100  -0.3, up 7
+13/21            4h own    5R   206 trades, wins  18%, avg    29, $    6,023, a month     43 (  -114 /     -3 /      3 /    379), drop  33,569, per $100   0.1, up 8
+13/21            4h own    3R   208 trades, wins  24%, avg   -56, $  -11,613, a month    -82 (    90 /   -189 /      9 /     -9), drop  30,478, per $100  -0.3, up 6
+13/21            4h own    2R   209 trades, wins  31%, avg   -88, $  -18,405, a month   -131 (  -115 /   -179 /    -85 /    -43), drop  27,281, per $100  -0.5, up 6
+8/13             4h 20/50  5R   202 trades, wins  22%, avg   195, $   39,441, a month    280 (   147 /    366 /     64 /    360), drop  21,012, per $100   1.3, up 7  ALL FOUR
+8/13             4h 20/50  3R   203 trades, wins  32%, avg   184, $   37,331, a month    265 (   453 /    376 /     66 /    -55), drop  18,373, per $100   1.4, up 7
+8/13             4h 20/50  2R   204 trades, wins  37%, avg    50, $   10,123, a month     72 (   214 /    162 /     66 /   -342), drop  16,873, per $100   0.4, up 7
+8/13             4h own    5R   162 trades, wins  19%, avg    78, $   12,574, a month     89 (  -312 /    276 /   -119 /    107), drop  16,049, per $100   0.6, up 5
+8/13             4h own    3R   163 trades, wins  33%, avg   202, $   32,869, a month    233 (   267 /    390 /      6 /    -53), drop   9,584, per $100   2.4, up 7
+8/13             4h own    2R   164 trades, wins  38%, avg    75, $   12,249, a month     87 (    62 /    226 /     69 /   -307), drop   8,758, per $100   1.0, up 6
+8/21             4h 20/50  5R   644 trades, wins  20%, avg    98, $   62,870, a month    446 ( 1,210 /    429 /    449 /   -237), drop  43,595, per $100   1.0, up 8
+8/21             4h 20/50  3R   673 trades, wins  27%, avg    45, $   30,387, a month    216 ( 1,163 /    391 /   -146 /   -862), drop  30,421, per $100   0.7, up 6
+8/21             4h 20/50  2R   690 trades, wins  35%, avg    15, $   10,143, a month     72 (   645 /    204 /    -48 /   -764), drop  23,833, per $100   0.3, up 5
+8/21             4h own    5R   564 trades, wins  20%, avg    98, $   55,224, a month    392 ( 1,194 /    455 /     22 /   -188), drop  34,649, per $100   1.1, up 8
+8/21             4h own    3R   585 trades, wins  28%, avg    63, $   37,045, a month    263 ( 1,221 /    513 /   -293 /   -857), drop  32,676, per $100   0.8, up 7
+8/21             4h own    2R   598 trades, wins  35%, avg    18, $   10,616, a month     75 (   739 /    312 /   -319 /   -889), drop  32,448, per $100   0.2, up 7
+8/13/21 door 8   4h 20/50  5R   763 trades, wins  19%, avg    78, $   59,266, a month    420 ( 1,013 /    375 /     92 /    336), drop  52,342, per $100   0.8, up 8  ALL FOUR
+8/13/21 door 8   4h 20/50  3R   795 trades, wins  27%, avg    18, $   14,538, a month    103 (   931 /    303 /   -565 /   -617), drop  32,156, per $100   0.3, up 5
+8/13/21 door 8   4h 20/50  2R   815 trades, wins  34%, avg    -4, $   -3,413, a month    -24 (   515 /    105 /   -437 /   -514), drop  26,662, per $100  -0.1, up 4
+8/13/21 door 8   4h own    5R   601 trades, wins  19%, avg    81, $   48,660, a month    345 (   675 /    481 /   -476 /    461), drop  34,927, per $100   1.0, up 8
+8/13/21 door 8   4h own    3R   625 trades, wins  26%, avg    16, $    9,856, a month     70 (   939 /    330 /   -796 /   -672), drop  36,809, per $100   0.2, up 4
+8/13/21 door 8   4h own    2R   640 trades, wins  33%, avg   -24, $  -15,065, a month   -107 (   492 /     97 /   -729 /   -667), drop  38,612, per $100  -0.3, up 4
+8/13/21 door 13  4h 20/50  5R   308 trades, wins  19%, avg    79, $   24,339, a month    173 (   138 /     94 /    106 /    523), drop  33,546, per $100   0.5, up 8  ALL FOUR
+8/13/21 door 13  4h 20/50  3R   313 trades, wins  25%, avg   -40, $  -12,497, a month    -89 (   -35 /   -125 /    -64 /    -52), drop  25,281, per $100  -0.4, up 7
+8/13/21 door 13  4h 20/50  2R   316 trades, wins  33%, avg   -44, $  -13,958, a month    -99 (    66 /   -197 /    -64 /     12), drop  25,632, per $100  -0.4, up 5
+8/13/21 door 13  4h own    5R   240 trades, wins  19%, avg    64, $   15,342, a month    109 (   -19 /    113 /   -317 /    663), drop  28,351, per $100   0.4, up 8
+8/13/21 door 13  4h own    3R   245 trades, wins  23%, avg   -91, $  -22,243, a month   -158 (    81 /   -217 /   -367 /     17), drop  36,742, per $100  -0.4, up 5
+8/13/21 door 13  4h own    2R   248 trades, wins  30%, avg  -105, $  -26,131, a month   -185 (   113 /   -280 /   -304 /    -49), drop  39,125, per $100  -0.5, up 3
+Traceback (most recent call last):
+  File "C:\Users\User\AppData\Local\Temp\claude\s\319411414652\scratchpad\r167\A\tools\round146.py", line 98, in <module>
+    assert s["n"] == 182 and round(s["total"]) == 103537, s
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: {'n': 182, 'win': np.float64(31.868131868131865), 'avg': np.float64(645.212291177567), 'total': np.float64(117428.63699431719), 'drop': np.float64(7174.875472051193), 'per': np.float64(11.60754937099362), 'P': [np.float64(1379.0636467810598), np.float64(753.6938933432772), np.float64(497.79879548665326), np.float64(907.6567544668808)], 'up': 11}

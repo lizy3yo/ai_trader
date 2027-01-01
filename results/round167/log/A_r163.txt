@@ -1,0 +1,133 @@
+US100Cash 1.0 121415 13s
+US100Cash 2.0 118997 5s
+US500Cash 1.0 126853 13s
+US500Cash 2.0 121974 8s
+US30Cash 1.0 125203 16s
+US30Cash 2.0 120747 8s
+C:\Users\User\AppData\Local\Temp\claude\s\319411414652\scratchpad\r167\A\tools\round163.py:180: RuntimeWarning: invalid value encountered in divide
+  er = np.abs(np.r_[np.full(15, np.nan), C[15:] - C[:-15]]) / pd.Series(dc).rolling(15).sum().to_numpy()
+GER40Cash 1.0 128247 16s
+C:\Users\User\AppData\Local\Temp\claude\s\319411414652\scratchpad\r167\A\tools\round163.py:180: RuntimeWarning: invalid value encountered in divide
+  er = np.abs(np.r_[np.full(15, np.nan), C[15:] - C[:-15]]) / pd.Series(dc).rolling(15).sum().to_numpy()
+GER40Cash 2.0 122111 9s
+GOLD 1.0 123120 17s
+GOLD 2.0 121690 8s
+C:\Users\User\AppData\Local\Temp\claude\s\319411414652\scratchpad\r167\A\tools\round163.py:180: RuntimeWarning: invalid value encountered in divide
+  er = np.abs(np.r_[np.full(15, np.nan), C[15:] - C[:-15]]) / pd.Series(dc).rolling(15).sum().to_numpy()
+BTCUSD 1.0 145809 20s
+C:\Users\User\AppData\Local\Temp\claude\s\319411414652\scratchpad\r167\A\tools\round163.py:180: RuntimeWarning: invalid value encountered in divide
+  er = np.abs(np.r_[np.full(15, np.nan), C[15:] - C[:-15]]) / pd.Series(dc).rolling(15).sum().to_numpy()
+BTCUSD 2.0 144035 9s
+C:\Users\User\AppData\Local\Temp\claude\s\319411414652\scratchpad\r167\A\tools\round163.py:180: RuntimeWarning: invalid value encountered in divide
+  er = np.abs(np.r_[np.full(15, np.nan), C[15:] - C[:-15]]) / pd.Series(dc).rolling(15).sum().to_numpy()
+ETHUSD 1.0 99439 18s
+C:\Users\User\AppData\Local\Temp\claude\s\319411414652\scratchpad\r167\A\tools\round163.py:180: RuntimeWarning: invalid value encountered in divide
+  er = np.abs(np.r_[np.full(15, np.nan), C[15:] - C[:-15]]) / pd.Series(dc).rolling(15).sum().to_numpy()
+ETHUSD 2.0 71268 8s
+EURUSD 1.0 133197 19s
+EURUSD 2.0 123513 9s
+GBPUSD 1.0 130110 22s
+GBPUSD 2.0 122236 9s
+USDJPY 1.0 131760 22s
+USDJPY 2.0 121951 9s
+
+A PO10: 120 versions, 82 make money, 49 in all periods, 19 pass; average +0.189R a trade
+                                                    n    win   avg     tot      p1     p2     p3     t    pf     dd  cost     bp      x2    ok
+fam    ver                           sym                                                                                                      
+A PO10 no stop, to 11:00             US100Cash  568.0  56.34  0.56  319.32  178.68  61.46  79.18  5.65  1.88  18.16  0.03  17.05  302.73  True
+       stop 3, to 11:00              US100Cash  568.0  51.23  0.35  198.88  133.90  23.50  41.49  5.64  1.89   8.56  0.02  15.96  182.89  True
+       stop 3, no 1m exit, to 11:00  US100Cash  568.0  51.06  0.36  206.60  143.60  17.14  45.87  5.60  1.84  11.18  0.02  16.61  191.77  True
+       stop 3, no 1m exit, to 10:00  US100Cash  297.0  51.85  0.53  158.23   92.81  25.80  39.62  5.15  2.21   8.60  0.02  24.56  147.39  True
+       stop 3, to 10:00              US100Cash  297.0  52.53  0.51  151.66   89.36  26.98  35.33  5.14  2.29   7.43  0.02  23.33  140.51  True
+       no stop, to 10:00             US100Cash  297.0  59.26  0.82  243.13  120.12  59.31  63.70  5.13  2.25  19.06  0.03  24.99  233.45  True
+       no stop, no 1m exit, to 11:00 US100Cash  567.0  59.44  0.55  310.82  183.05  39.41  88.36  4.87  1.73  32.67  0.03  16.94  294.28  True
+
+B1 cascade fade: 60 versions, 0 make money, 0 in all periods, 0 pass; average -0.156R a trade
+                                        n    win   avg     tot      p1    p2      p3     t    pf      dd  cost    bp      x2     ok
+fam             ver        sym                                                                                                     
+B1 cascade fade 5x, 30 min GOLD     655.0  49.01 -0.03  -20.52  -15.97 -0.65   -4.28 -0.95  0.90   45.70  0.03 -1.11  -30.50  False
+                5x, 15 min BTCUSD  1473.0  54.65 -0.03  -47.28   -0.42 -6.04  -40.82 -1.56  0.89   71.11  0.01 -0.98  -81.32  False
+                           GOLD     659.0  49.47 -0.04  -26.77  -16.54 -8.53   -2.35 -1.62  0.84   37.53  0.03 -1.27  -36.82  False
+                3x, 5 min  BTCUSD  3627.0  53.05 -0.04 -157.92  -79.66 -9.77  -68.49 -2.01  0.82  174.72  0.02 -0.56 -255.53  False
+                3x, 15 min BTCUSD  3166.0  54.26 -0.06 -175.42  -88.63 -0.97  -85.82 -2.03  0.84  190.60  0.02 -1.46 -260.71  False
+                3x, 30 min BTCUSD  3016.0  54.24 -0.07 -212.86 -110.07  8.86 -111.65 -2.06  0.85  241.00  0.02 -2.79 -294.15  False
+                5x, 30 min BTCUSD  1442.0  54.23 -0.07 -100.18  -15.83 -9.44  -74.91 -2.31  0.83  131.29  0.01 -3.39 -133.29  False
+
+B2 cascade candle: 40 versions, 1 make money, 0 in all periods, 0 pass; average -0.116R a trade
+                                                n    win   avg    tot     p1     p2     p3     t    pf     dd  cost    bp      x2     ok
+fam               ver            sym                                                                                                    
+B2 cascade candle literal, 2R    GOLD       271.0  35.79  0.04   9.65  28.38 -14.73  -4.00  0.42  1.06  25.73  0.06  0.62    5.45  False
+                                 US30Cash   782.0  33.38 -0.01  -8.16 -14.19  -3.44   9.46 -0.21  0.98  47.03  0.08  0.34  -53.58  False
+                                 GBPUSD     236.0  32.63 -0.04  -9.42  -6.70   3.66  -6.38 -0.45  0.94  15.29  0.08  0.85  -19.50  False
+                  ATR before, 2R GBPUSD     924.0  33.01 -0.03 -32.30   5.84  -6.27 -31.87 -0.75  0.95  49.14  0.09  0.42 -103.94  False
+                  literal, 2R    US100Cash  391.0  30.95 -0.10 -38.53 -34.87  -0.66  -3.00 -1.40  0.86  61.25  0.06 -1.20  -55.97  False
+                  literal, half  US100Cash  228.0  54.82 -0.09 -20.40 -20.25  -0.15   0.00 -1.42  0.80  27.56  0.07 -0.81  -33.60  False
+                                 GOLD       171.0  54.39 -0.11 -19.22 -19.09   0.46  -0.60 -1.65  0.75  26.97  0.07 -1.41  -23.27  False
+
+C dip limit: 40 versions, 0 make money, 0 in all periods, 0 pass; average -0.145R a trade
+                                     n    win   avg     tot      p1     p2     p3     t    pf      dd  cost    bp      x2     ok
+fam         ver      sym                                                                                                        
+C dip limit 5m, buys US100Cash  3648.0  53.51 -0.05 -198.55 -147.95 -23.87 -26.72 -5.10  0.82  201.91  0.03 -1.44 -270.71  False
+            3m, buys US100Cash  6366.0  54.68 -0.05 -319.02 -223.88 -54.73 -40.41 -5.74  0.85  320.21  0.04 -0.87 -553.60  False
+            5m, buys GOLD       3553.0  50.69 -0.07 -238.26 -180.49 -36.65 -19.86 -6.42  0.77  238.26  0.04 -0.99 -281.88  False
+                     GER40Cash  3586.0  52.20 -0.08 -290.09 -200.74 -19.69 -69.66 -7.36  0.75  290.60  0.07 -1.31 -431.99  False
+                     US500Cash  3728.0  51.34 -0.08 -305.76 -207.89 -66.41 -31.46 -7.36  0.75  312.25  0.06 -1.41 -436.85  False
+            5m, both US100Cash  6623.0  50.61 -0.06 -371.15 -252.06 -48.83 -70.25 -7.48  0.80  372.78  0.03 -1.32 -556.85  False
+            5m, buys US30Cash   3359.0  49.69 -0.09 -305.93 -212.82 -58.71 -34.41 -8.12  0.71  319.81  0.06 -1.59 -440.30  False
+
+D VWAP 1 sigma: 10 versions, 0 make money, 0 in all periods, 0 pass; average -0.303R a trade
+                                        n    win   avg       tot        p1       p2       p3      t    pf        dd  cost    bp        x2     ok
+fam            ver     sym                                                                                                                      
+D VWAP 1 sigma literal BTCUSD     76637.0  30.37 -0.01   -762.29    459.55 -1522.26   300.43  -1.04  0.98   3427.01  0.09 -0.21 -10131.24  False
+                       US100Cash  68265.0  27.44 -0.22 -14738.74  -9272.32 -2452.18 -3014.24 -25.66  0.68  14761.57  0.15 -0.78 -22252.88  False
+                       GOLD       69490.0  27.56 -0.26 -18175.67 -13467.81 -2780.26 -1923.42 -31.68  0.61  18186.06  0.21 -0.69 -22759.99  False
+                       US500Cash  64552.0  26.35 -0.29 -18578.03 -10495.17 -4263.08 -3819.78 -31.97  0.59  18602.78  0.24 -0.93 -26720.88  False
+                       US30Cash   67076.0  26.23 -0.30 -20260.59 -12040.06 -4391.25 -3829.28 -33.35  0.56  20272.03  0.26 -0.96 -29091.61  False
+                       GER40Cash  65456.0  25.86 -0.34 -21944.79 -13757.64 -4309.00 -3878.16 -35.79  0.51  21949.11  0.30 -1.01 -30341.55  False
+                       GBPUSD     72912.0  26.58 -0.34 -24813.44 -14986.09 -4708.07 -5115.91 -38.76  0.49  24818.69  0.34 -0.64 -34759.72  False
+
+F Monday short: 60 versions, 16 make money, 1 in all periods, 0 pass; average -0.081R a trade
+                                                   n    win   avg    tot     p1     p2     p3     t    pf     dd  cost    bp     x2     ok
+fam            ver                     sym                                                                                                
+F Monday short 10:00, stop .25 ADR     GOLD    219.0  42.01  0.13  29.41  33.08 -14.07  10.39  1.32  1.25  18.18  0.03  3.35  23.14  False
+               10:30, stop .25 ADR     GOLD    212.0  44.34  0.12  25.36  32.76 -13.02   5.62  1.25  1.24  16.71  0.03  2.81  22.54  False
+               9:30, stop .25 ADR      GOLD    227.0  37.44  0.11  25.14  30.47  -5.82   0.49  1.00  1.18  17.47  0.03  2.10  22.46  False
+               9:30, stop at the high  GOLD    227.0  48.90  0.07  14.95  18.85  -4.89   0.99  0.82  1.18  14.96  0.02  6.63  11.97  False
+               10:30, stop at the high GOLD    212.0  52.36  0.04   9.33  18.97  -7.71  -1.93  0.77  1.16  11.44  0.01  4.11   7.38  False
+               10:00, stop at the high GBPUSD  225.0  44.00  0.10  23.38  36.51  -9.13  -4.00  0.77  1.32  15.65  0.02  0.00   2.16  False
+                                       GOLD    219.0  50.23  0.04   8.08  12.16  -2.81  -1.26  0.56  1.11  12.59  0.01  4.52   5.48  False
+
+G 15m range: 40 versions, 13 make money, 3 in all periods, 0 pass; average -0.025R a trade
+                                                 n    win   avg     tot      p1     p2     p3     t    pf     dd  cost    bp      x2     ok
+fam         ver                  sym                                                                                                       
+G 15m range all days both, close BTCUSD     2835.0  31.04  0.13  376.80  362.15  25.37 -10.72  2.87  1.20  75.32  0.01  6.58  326.21  False
+            weekday rule, close  BTCUSD     2465.0  31.93  0.12  292.10  177.01  74.68  40.40  2.66  1.19  48.92  0.01  6.84  250.02  False
+            all days both, close GOLD       2702.0  39.60  0.06  163.67  159.00 -12.91  17.58  2.02  1.11  52.02  0.03  1.51  128.33  False
+                                 US100Cash  2486.0  41.15  0.04  102.20   75.96  27.90  -1.65  1.51  1.08  43.84  0.02  1.81   58.59  False
+                                 US500Cash  2466.0  37.79  0.04  106.57   85.00   3.66  17.90  1.42  1.08  43.28  0.03  0.92   22.71  False
+                                 GER40Cash  2540.0  37.83  0.04   95.10   11.14  23.51  60.45  1.23  1.07  68.70  0.04  1.01  -17.47  False
+            weekday rule, close  GOLD       2237.0  39.07  0.03   78.21   78.83 -23.84  23.21  1.10  1.06  49.80  0.03  0.79   49.27  False
+
+LITERAL A
+                                 n    win   avg     tot      p1     p2     p3     t    pf     dd  cost     bp      x2     ok
+ver               sym                                                                                                       
+no stop, to 10:00 BTCUSD     128.0  48.44  0.64   82.37   53.94   3.56  24.87  2.24  2.01  20.22  0.01  23.23   80.72  False
+                  ETHUSD     106.0  39.62  0.03    3.12   -6.68   2.04   7.76  0.13  1.04  15.45  0.25  -4.20  -25.93  False
+                  EURUSD      87.0  42.53 -0.12  -10.29   -5.05  -5.40   0.16 -0.73  0.82  22.58  0.05  -1.62  -14.79  False
+                  GBPUSD      82.0  34.15 -0.18  -15.05  -14.24  -0.19  -0.63 -1.10  0.72  18.71  0.04  -1.11  -18.84  False
+                  GER40Cash   70.0  47.14  0.25   17.29   12.69   1.85   2.76  1.11  1.42   8.97  0.03   5.13   14.71  False
+                  GOLD       139.0  45.32  0.13   17.50    7.51   8.12   1.87  0.86  1.21  14.82  0.02   0.79   15.94  False
+                  US100Cash  297.0  59.26  0.82  243.13  120.12  59.31  63.70  5.13  2.25  19.06  0.03  24.99  233.45   True
+                  US30Cash   294.0  40.82 -0.11  -31.97   31.58 -44.09 -19.45 -0.77  0.88  69.79  0.05  -0.01  -48.42  False
+                  US500Cash  224.0  45.98  0.37   83.18   20.32   7.33  55.53  2.00  1.46  27.40  0.05   9.52   70.80  False
+                  USDJPY     119.0  50.42  0.19   22.57   18.38   0.93   3.25  1.37  1.36  11.96  0.05   1.66   15.64  False
+no stop, to 11:00 BTCUSD     302.0  50.33  0.51  155.42   80.78  34.48  40.17  3.47  2.00  22.39  0.01  31.05  151.74   True
+                  ETHUSD     281.0  39.50  0.07   20.84    1.55  -9.18  28.47  0.58  1.10  38.33  0.23   7.48  -51.27  False
+                  EURUSD     227.0  43.17 -0.13  -30.26  -21.67  -2.66  -5.93 -1.50  0.78  33.47  0.05  -2.45  -41.57  False
+                  GBPUSD     239.0  39.33 -0.09  -21.55  -25.75  -6.65  10.11 -1.00  0.84  33.80  0.04  -0.87  -31.81  False
+                  GER40Cash  208.0  42.31  0.05   10.23    3.44  -4.28  11.07  0.48  1.09  31.78  0.03   0.61    2.64  False
+                  GOLD       280.0  49.29  0.15   42.61   19.16  21.31   2.57  1.68  1.31  21.23  0.02   3.67   39.61  False
+                  US100Cash  568.0  56.34  0.56  319.32  178.68  61.46  79.18  5.65  1.88  18.16  0.03  17.05  302.73   True
+                  US30Cash   546.0  41.58 -0.09  -51.65   35.67 -55.83 -31.48 -1.05  0.88  91.87  0.05  -1.30  -78.84  False
+                  US500Cash  473.0  48.20  0.31  145.41   56.88  15.81  72.72  2.87  1.44  21.82  0.04   7.39  122.46  False
+                  USDJPY     284.0  50.70  0.17   49.29   34.06  -1.70  18.95  2.00  1.35  17.51  0.05   2.20   33.66  False

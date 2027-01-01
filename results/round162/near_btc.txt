@@ -1,0 +1,35 @@
+=== BTCUSD 1h ASIA 3R
+  EMA (20, 50)   76 trades  36% $  22,642 drop   5,347 | 14,587 / 4,149 / 3,907 | years up 8/10
+  EMA (18, 45)   80 trades  30% $  10,763 drop   6,806 | 4,941 / 4,149 / 1,673 | years up 7/10
+  EMA (22, 55)   77 trades  34% $  18,996 drop   7,763 | 17,686 / 1,876 / -566 | years up 7/10
+  EMA (20, 45)   71 trades  34% $  17,546 drop   6,806 | 10,200 / 4,149 / 3,198 | years up 9/10
+  EMA (20, 55)   88 trades  33% $  19,543 drop   7,048 | 14,545 / 2,591 / 2,407 | years up 5/10
+  EMA (15, 50)  105 trades  30% $  12,597 drop   6,465 | 9,231 / 1,052 / 2,314 | years up 7/10
+  EMA (25, 50)   45 trades  42% $  21,928 drop   5,409 | 15,246 / 4,972 / 1,710 | years up 8/10
+  chart 30m  122 trades  22% $  -9,350 drop  26,407 | 3,556 / -9,040 / -3,865 | years up 2/10
+  chart 45m   86 trades  28% $   6,046 drop  12,772 | 11,297 / 913 / -6,163 | years up 5/10
+  chart 2h   47 trades  30% $   7,299 drop  10,667 | 334 / 5,232 / 1,733 | years up 6/10
+  random candles on the same side: average $1,536, as good as the real $22,642 in 4.00%
+=== BTCUSD 1h ALL 5R
+  EMA (20, 50)  180 trades  23% $  41,462 drop  13,754 | 13,194 / 7,379 / 20,889 | years up 9/10
+  EMA (18, 45)  184 trades  21% $  26,298 drop  15,097 | 11,307 / 2,904 / 12,088 | years up 7/10
+  EMA (22, 55)  190 trades  26% $  59,066 drop  14,382 | 25,874 / 10,335 / 22,857 | years up 9/10
+  EMA (20, 45)  165 trades  22% $  33,470 drop  14,290 | 17,377 / 4,478 / 11,614 | years up 7/10
+  EMA (20, 55)  204 trades  24% $  46,711 drop  16,467 | 24,210 / 3,511 / 18,991 | years up 7/10
+  EMA (15, 50)  248 trades  21% $  32,701 drop  18,272 | 12,485 / -1,021 / 21,238 | years up 6/10
+  EMA (25, 50)  129 trades  27% $  50,054 drop   7,169 | 19,412 / 9,904 / 20,738 | years up 8/10
+  chart 30m  294 trades  18% $  10,846 drop  33,662 | 14,470 / -5,985 / 2,361 | years up 4/10
+  chart 45m  215 trades  20% $  23,899 drop  15,656 | 8,483 / 684 / 14,731 | years up 7/10
+  chart 2h  101 trades  22% $  16,090 drop  19,255 | -9,679 / 8,360 / 17,408 | years up 6/10
+  random candles on the same side: average $12,059, as good as the real $41,462 in 12.12%
+=== BTCUSD 4h ALL 2R
+  EMA (20, 50)   69 trades  45% $  19,473 drop   3,143 | 14,189 / 5,263 / 21 | years up 8/10
+  EMA (18, 45)   72 trades  49% $  24,291 drop   3,904 | 17,802 / 8,161 / -1,671 | years up 8/10
+  EMA (22, 55)   66 trades  47% $  22,037 drop   2,789 | 12,993 / 6,839 / 2,205 | years up 10/10
+  EMA (20, 45)   65 trades  51% $  24,217 drop   3,122 | 17,911 / 7,069 / -762 | years up 9/10
+  EMA (20, 55)   77 trades  45% $  22,554 drop   3,122 | 16,492 / 5,263 / 800 | years up 10/10
+  EMA (15, 50)   98 trades  41% $  18,311 drop   5,003 | 13,836 / 5,162 / -688 | years up 7/10
+  EMA (25, 50)   45 trades  42% $  11,581 drop   3,354 | 7,685 / 3,877 / 20 | years up 7/9
+  chart 1h  204 trades  40% $  31,502 drop   7,980 | 18,664 / 1,430 / 11,408 | years up 7/10
+  chart 2h  112 trades  42% $  19,942 drop   8,747 | -375 / 9,887 / 10,430 | years up 8/10
+  random candles on the same side: average $5,082, as good as the real $19,473 in 5.94%

@@ -1,0 +1,7 @@
+EURUSD [today] 18s: k 2.0: 3139, k 2.5: 1620
+GBPUSD [today] 18s: k 2.0: 2805, k 2.5: 1451
+USDJPY [today] 17s: k 2.0: 4025, k 2.5: 2378
+USDCHF [today] 14s: k 2.0: 2276, k 2.5: 1006
+USDCAD [today] 18s: k 2.0: 2705, k 2.5: 1272
+AUDUSD [today] 20s: k 2.0: 4103, k 2.5: 2381
+NZDUSD [today] 19s: k 2.0: 3568, k 2.5: 1919

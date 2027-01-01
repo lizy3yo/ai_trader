@@ -1,0 +1,9 @@
+GER40CASH 15m 5R candles 0 min later: 135 trades 25% $46,343 drop 15,684
+GER40CASH 15m 5R candles 1 min later: 122 trades 20% $17,375 drop 14,303
+GER40CASH 15m 5R candles 3 min later: 136 trades 24% $37,375 drop 9,426
+GER40CASH 15m 5R candles 5 min later: 125 trades 19% $10,752 drop 13,079
+GER40CASH 15m 5R candles 7 min later: 126 trades 18% $4,374 drop 18,558
+GER40CASH 15m 5R candles 9 min later: 114 trades 17% $-1,766 drop 24,383
+GER40CASH 15m 5R candles 11 min later: 100 trades 23% $25,058 drop 11,612
+GER40CASH 15m 5R candles 13 min later: 118 trades 16% $-6,987 drop 20,813
+average of the shifted ones 12312 up in 5 of 7

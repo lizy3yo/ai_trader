@@ -1,0 +1,2 @@
+GOLD 1m: 3,709,107 candles, 294s
+GOLD 2m: 1,856,282 candles, 191s

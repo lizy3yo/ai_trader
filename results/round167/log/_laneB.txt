@@ -1,0 +1,11 @@
+B s3GOLD exit 0 54 s
+B s3EURUSD exit 0 56 s
+B s3USDJPY exit 0 54 s
+B s3GBPUSD exit 0 56 s
+B s3USDCHF exit 0 49 s
+B s3USDCAD exit 0 49 s
+B s3AUDUSD exit 0 47 s
+B s3NZDUSD exit 0 47 s
+B s3BTCUSD exit 0 1 s
+B r148GOLD exit 0 148 s
+B r148EURUSD exit 0 152 s

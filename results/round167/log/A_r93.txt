@@ -1,0 +1,155 @@
+Round 93 - AMD (accumulation, manipulation, distribution) / Power of 3 (plan: results/ROUND93_PLAN.md)
+Gold, 7 FX majors, BTC, ETH, 2017-2026, today's XM costs. $ at $33 a trade ($1,650 at 2%).
+
+A. Each entry x exit, 2017-26: trades a year (all markets in the unit) | win% | avg R with costs | no costs |
+   $ a trade | $ a weekday for the whole unit
+  ALL 10:
+    S1 Asian sweep           X1 natural target    2017/yr win 30.9% -0.111R (no costs -0.029R) $ -3.68 a trade, $ -28.42 a day
+    S1 Asian sweep           X2 2R target         2017/yr win 31.0% -0.102R (no costs -0.019R) $ -3.37 a trade, $ -26.08 a day
+    S1 Asian sweep           X3 out 12:00         2017/yr win 20.9% -0.102R (no costs -0.012R) $ -3.35 a trade, $ -25.89 a day
+    S1 Asian sweep           X4 out 16:00         2017/yr win 19.1% -0.096R (no costs -0.008R) $ -3.18 a trade, $ -24.61 a day
+    S2 sweep, tight Asia     X1 natural target    1087/yr win 35.3% -0.102R (no costs -0.021R) $ -3.35 a trade, $ -13.96 a day
+    S2 sweep, tight Asia     X2 2R target         1087/yr win 31.3% -0.094R (no costs -0.008R) $ -3.09 a trade, $ -12.88 a day
+    S2 sweep, tight Asia     X3 out 12:00         1087/yr win 21.6% -0.105R (no costs -0.020R) $ -3.48 a trade, $ -14.48 a day
+    S2 sweep, tight Asia     X4 out 16:00         1087/yr win 19.7% -0.106R (no costs -0.022R) $ -3.49 a trade, $ -14.52 a day
+    S3 sweep, with trend     X1 natural target    1019/yr win 30.9% -0.102R (no costs -0.022R) $ -3.37 a trade, $ -13.16 a day
+    S3 sweep, with trend     X2 2R target         1019/yr win 31.5% -0.086R (no costs +0.000R) $ -2.84 a trade, $ -11.10 a day
+    S3 sweep, with trend     X3 out 12:00         1019/yr win 21.0% -0.100R (no costs -0.013R) $ -3.31 a trade, $ -12.93 a day
+    S3 sweep, with trend     X4 out 16:00         1019/yr win 18.9% -0.105R (no costs -0.019R) $ -3.46 a trade, $ -13.50 a day
+    P1 PO3 limit             X1 natural target    1300/yr win 50.1% -0.046R (no costs -0.024R) $ -1.52 a trade, $  -7.56 a day
+    P1 PO3 limit             X2 2R target         1300/yr win 45.1% -0.045R (no costs -0.022R) $ -1.47 a trade, $  -7.32 a day
+    P1 PO3 limit             X3 out 12:00         1300/yr win 46.2% -0.040R (no costs -0.018R) $ -1.31 a trade, $  -6.53 a day
+    P1 PO3 limit             X4 out 16:00         1300/yr win 44.7% -0.042R (no costs -0.020R) $ -1.39 a trade, $  -6.94 a day
+    P2 PO3 reclaim           X1 natural target     414/yr win 47.3% -0.065R (no costs -0.037R) $ -2.16 a trade, $  -3.42 a day
+    P2 PO3 reclaim           X2 2R target          414/yr win 40.2% -0.056R (no costs -0.028R) $ -1.85 a trade, $  -2.93 a day
+    P2 PO3 reclaim           X3 out 12:00          414/yr win 41.4% -0.055R (no costs -0.027R) $ -1.82 a trade, $  -2.89 a day
+    P2 PO3 reclaim           X4 out 16:00          414/yr win 39.3% -0.042R (no costs -0.015R) $ -1.38 a trade, $  -2.18 a day
+    P3 PO3 reclaim, no trend X1 natural target     844/yr win 46.7% -0.051R (no costs -0.021R) $ -1.69 a trade, $  -5.46 a day
+    P3 PO3 reclaim, no trend X2 2R target          844/yr win 40.5% -0.045R (no costs -0.014R) $ -1.50 a trade, $  -4.84 a day
+    P3 PO3 reclaim, no trend X3 out 12:00          844/yr win 41.3% -0.040R (no costs -0.010R) $ -1.32 a trade, $  -4.26 a day
+    P3 PO3 reclaim, no trend X4 out 16:00          844/yr win 39.4% -0.036R (no costs -0.006R) $ -1.18 a trade, $  -3.81 a day
+  GOLD:
+    S1 Asian sweep           X1 natural target     199/yr win 29.5% -0.098R (no costs -0.078R) $ -3.23 a trade, $  -2.46 a day
+    S1 Asian sweep           X2 2R target          199/yr win 30.8% -0.095R (no costs -0.078R) $ -3.15 a trade, $  -2.40 a day
+    S1 Asian sweep           X3 out 12:00          199/yr win 19.7% -0.150R (no costs -0.127R) $ -4.94 a trade, $  -3.76 a day
+    S1 Asian sweep           X4 out 16:00          199/yr win 17.2% -0.157R (no costs -0.140R) $ -5.18 a trade, $  -3.94 a day
+    S2 sweep, tight Asia     X1 natural target     108/yr win 35.1% -0.058R (no costs -0.044R) $ -1.91 a trade, $  -0.79 a day
+    S2 sweep, tight Asia     X2 2R target          108/yr win 31.7% -0.074R (no costs -0.062R) $ -2.46 a trade, $  -1.01 a day
+    S2 sweep, tight Asia     X3 out 12:00          108/yr win 20.9% -0.129R (no costs -0.119R) $ -4.25 a trade, $  -1.75 a day
+    S2 sweep, tight Asia     X4 out 16:00          108/yr win 18.0% -0.138R (no costs -0.134R) $ -4.54 a trade, $  -1.87 a day
+    S3 sweep, with trend     X1 natural target      99/yr win 29.0% -0.115R (no costs -0.099R) $ -3.81 a trade, $  -1.45 a day
+    S3 sweep, with trend     X2 2R target           99/yr win 30.2% -0.115R (no costs -0.105R) $ -3.79 a trade, $  -1.44 a day
+    S3 sweep, with trend     X3 out 12:00           99/yr win 19.5% -0.155R (no costs -0.145R) $ -5.10 a trade, $  -1.94 a day
+    S3 sweep, with trend     X4 out 16:00           99/yr win 17.6% -0.165R (no costs -0.161R) $ -5.44 a trade, $  -2.07 a day
+    P1 PO3 limit             X1 natural target     123/yr win 53.0% -0.026R (no costs -0.020R) $ -0.86 a trade, $  -0.41 a day
+    P1 PO3 limit             X2 2R target          123/yr win 47.7% -0.030R (no costs -0.024R) $ -0.99 a trade, $  -0.47 a day
+    P1 PO3 limit             X3 out 12:00          123/yr win 47.9% -0.048R (no costs -0.042R) $ -1.57 a trade, $  -0.74 a day
+    P1 PO3 limit             X4 out 16:00          123/yr win 47.3% -0.034R (no costs -0.028R) $ -1.13 a trade, $  -0.53 a day
+    P2 PO3 reclaim           X1 natural target      34/yr win 46.2% -0.024R (no costs -0.018R) $ -0.80 a trade, $  -0.10 a day
+    P2 PO3 reclaim           X2 2R target           34/yr win 40.2% -0.034R (no costs -0.027R) $ -1.11 a trade, $  -0.14 a day
+    P2 PO3 reclaim           X3 out 12:00           34/yr win 40.5% -0.011R (no costs -0.007R) $ -0.38 a trade, $  -0.05 a day
+    P2 PO3 reclaim           X4 out 16:00           34/yr win 39.6% -0.015R (no costs -0.011R) $ -0.48 a trade, $  -0.06 a day
+    P3 PO3 reclaim, no trend X1 natural target      70/yr win 47.3% -0.007R (no costs -0.001R) $ -0.22 a trade, $  -0.06 a day
+    P3 PO3 reclaim, no trend X2 2R target           70/yr win 40.5% -0.018R (no costs -0.013R) $ -0.58 a trade, $  -0.16 a day
+    P3 PO3 reclaim, no trend X3 out 12:00           70/yr win 40.5% +0.021R (no costs +0.026R) $ +0.69 a trade, $  +0.19 a day
+    P3 PO3 reclaim, no trend X4 out 16:00           70/yr win 39.5% +0.003R (no costs +0.007R) $ +0.09 a trade, $  +0.03 a day
+  FX:
+    S1 Asian sweep           X1 natural target    1459/yr win 31.9% -0.085R (no costs -0.010R) $ -2.82 a trade, $ -15.75 a day
+    S1 Asian sweep           X2 2R target         1459/yr win 31.6% -0.076R (no costs -0.001R) $ -2.50 a trade, $ -13.95 a day
+    S1 Asian sweep           X3 out 12:00         1459/yr win 20.5% -0.076R (no costs +0.005R) $ -2.50 a trade, $ -13.98 a day
+    S1 Asian sweep           X4 out 16:00         1459/yr win 18.8% -0.076R (no costs +0.007R) $ -2.49 a trade, $ -13.94 a day
+    S2 sweep, tight Asia     X1 natural target     775/yr win 36.6% -0.073R (no costs +0.001R) $ -2.40 a trade, $  -7.14 a day
+    S2 sweep, tight Asia     X2 2R target          775/yr win 32.1% -0.060R (no costs +0.017R) $ -1.99 a trade, $  -5.91 a day
+    S2 sweep, tight Asia     X3 out 12:00          775/yr win 21.0% -0.078R (no costs -0.000R) $ -2.56 a trade, $  -7.61 a day
+    S2 sweep, tight Asia     X4 out 16:00          775/yr win 19.4% -0.083R (no costs -0.004R) $ -2.75 a trade, $  -8.15 a day
+    S3 sweep, with trend     X1 natural target     742/yr win 32.1% -0.073R (no costs +0.001R) $ -2.41 a trade, $  -6.85 a day
+    S3 sweep, with trend     X2 2R target          742/yr win 32.4% -0.052R (no costs +0.029R) $ -1.70 a trade, $  -4.84 a day
+    S3 sweep, with trend     X3 out 12:00          742/yr win 20.5% -0.069R (no costs +0.014R) $ -2.27 a trade, $  -6.46 a day
+    S3 sweep, with trend     X4 out 16:00          742/yr win 18.6% -0.082R (no costs +0.004R) $ -2.70 a trade, $  -7.68 a day
+    P1 PO3 limit             X1 natural target     935/yr win 49.9% -0.047R (no costs -0.029R) $ -1.54 a trade, $  -5.51 a day
+    P1 PO3 limit             X2 2R target          935/yr win 44.4% -0.050R (no costs -0.031R) $ -1.65 a trade, $  -5.91 a day
+    P1 PO3 limit             X3 out 12:00          935/yr win 46.2% -0.037R (no costs -0.018R) $ -1.21 a trade, $  -4.34 a day
+    P1 PO3 limit             X4 out 16:00          935/yr win 44.2% -0.048R (no costs -0.030R) $ -1.58 a trade, $  -5.68 a day
+    P2 PO3 reclaim           X1 natural target     314/yr win 47.8% -0.076R (no costs -0.050R) $ -2.51 a trade, $  -3.01 a day
+    P2 PO3 reclaim           X2 2R target          314/yr win 40.1% -0.063R (no costs -0.038R) $ -2.07 a trade, $  -2.49 a day
+    P2 PO3 reclaim           X3 out 12:00          314/yr win 41.7% -0.064R (no costs -0.038R) $ -2.10 a trade, $  -2.53 a day
+    P2 PO3 reclaim           X4 out 16:00          314/yr win 39.2% -0.061R (no costs -0.036R) $ -2.01 a trade, $  -2.42 a day
+    P3 PO3 reclaim, no trend X1 natural target     642/yr win 47.1% -0.054R (no costs -0.025R) $ -1.79 a trade, $  -4.41 a day
+    P3 PO3 reclaim, no trend X2 2R target          642/yr win 40.4% -0.047R (no costs -0.018R) $ -1.54 a trade, $  -3.79 a day
+    P3 PO3 reclaim, no trend X3 out 12:00          642/yr win 41.4% -0.044R (no costs -0.016R) $ -1.46 a trade, $  -3.60 a day
+    P3 PO3 reclaim, no trend X4 out 16:00          642/yr win 39.4% -0.042R (no costs -0.013R) $ -1.38 a trade, $  -3.40 a day
+  CRYPTO:
+    S1 Asian sweep           X1 natural target     359/yr win 27.4% -0.225R (no costs -0.078R) $ -7.43 a trade, $ -10.21 a day
+    S1 Asian sweep           X2 2R target          359/yr win 28.4% -0.214R (no costs -0.060R) $ -7.08 a trade, $  -9.73 a day
+    S1 Asian sweep           X3 out 12:00          359/yr win 23.6% -0.180R (no costs -0.020R) $ -5.93 a trade, $  -8.15 a day
+    S1 Asian sweep           X4 out 16:00          359/yr win 21.1% -0.148R (no costs +0.004R) $ -4.89 a trade, $  -6.72 a day
+    S2 sweep, tight Asia     X1 natural target     204/yr win 30.4% -0.234R (no costs -0.090R) $ -7.72 a trade, $  -6.03 a day
+    S2 sweep, tight Asia     X2 2R target          204/yr win 28.1% -0.231R (no costs -0.074R) $ -7.63 a trade, $  -5.96 a day
+    S2 sweep, tight Asia     X3 out 12:00          204/yr win 24.3% -0.198R (no costs -0.042R) $ -6.54 a trade, $  -5.11 a day
+    S2 sweep, tight Asia     X4 out 16:00          204/yr win 21.6% -0.174R (no costs -0.030R) $ -5.75 a trade, $  -4.49 a day
+    S3 sweep, with trend     X1 natural target     178/yr win 27.1% -0.217R (no costs -0.074R) $ -7.15 a trade, $  -4.87 a day
+    S3 sweep, with trend     X2 2R target          178/yr win 28.2% -0.215R (no costs -0.062R) $ -7.08 a trade, $  -4.82 a day
+    S3 sweep, with trend     X3 out 12:00          178/yr win 23.7% -0.201R (no costs -0.052R) $ -6.64 a trade, $  -4.52 a day
+    S3 sweep, with trend     X4 out 16:00          178/yr win 20.9% -0.167R (no costs -0.035R) $ -5.51 a trade, $  -3.75 a day
+    P1 PO3 limit             X1 natural target     242/yr win 49.0% -0.053R (no costs -0.008R) $ -1.76 a trade, $  -1.63 a day
+    P1 PO3 limit             X2 2R target          242/yr win 46.2% -0.031R (no costs +0.014R) $ -1.01 a trade, $  -0.94 a day
+    P1 PO3 limit             X3 out 12:00          242/yr win 45.4% -0.047R (no costs -0.002R) $ -1.56 a trade, $  -1.45 a day
+    P1 PO3 limit             X4 out 16:00          242/yr win 45.6% -0.024R (no costs +0.021R) $ -0.79 a trade, $  -0.73 a day
+    P2 PO3 reclaim           X1 natural target      66/yr win 45.5% -0.037R (no costs +0.013R) $ -1.21 a trade, $  -0.30 a day
+    P2 PO3 reclaim           X2 2R target           66/yr win 40.9% -0.035R (no costs +0.021R) $ -1.17 a trade, $  -0.29 a day
+    P2 PO3 reclaim           X3 out 12:00           66/yr win 40.8% -0.038R (no costs +0.014R) $ -1.24 a trade, $  -0.31 a day
+    P2 PO3 reclaim           X4 out 16:00           66/yr win 39.5% +0.036R (no costs +0.083R) $ +1.19 a trade, $  +0.30 a day
+    P3 PO3 reclaim, no trend X1 natural target     132/yr win 44.5% -0.060R (no costs -0.010R) $ -1.97 a trade, $  -0.99 a day
+    P3 PO3 reclaim, no trend X2 2R target          132/yr win 40.8% -0.054R (no costs +0.001R) $ -1.78 a trade, $  -0.90 a day
+    P3 PO3 reclaim, no trend X3 out 12:00          132/yr win 41.1% -0.051R (no costs +0.003R) $ -1.68 a trade, $  -0.84 a day
+    P3 PO3 reclaim, no trend X4 out 16:00          132/yr win 39.6% -0.026R (no costs +0.024R) $ -0.86 a trade, $  -0.43 a day
+
+B. Per group, avg R BUILD / CHECK / EXAM with costs | no-cost BUILD | 1.5x spread BUILD
+  ALL 10:
+    S1 Asian sweep           X1 -0.10/-0.14/-0.12 g-0.02 x-0.14 | X2 -0.09/-0.11/-0.12 g-0.02 x-0.13 | X3 -0.10/-0.13/-0.07 g-0.02 x-0.14 | X4 -0.10/-0.12/-0.07 g-0.02 x-0.14
+    S2 sweep, tight Asia     X1 -0.10/-0.09/-0.13 g-0.03 x-0.14 | X2 -0.10/-0.06/-0.10 g-0.03 x-0.14 | X3 -0.13/-0.07/-0.09 g-0.05 x-0.17 | X4 -0.13/-0.05/-0.09 g-0.06 x-0.17
+    S3 sweep, with trend     X1 -0.09/-0.15/-0.10 g-0.01 x-0.13 | X2 -0.07/-0.13/-0.08 g+0.01 x-0.11 | X3 -0.11/-0.16/-0.02 g-0.03 x-0.14 | X4 -0.11/-0.17/-0.04 g-0.04 x-0.14
+    P1 PO3 limit             X1 -0.03/-0.07/-0.06 g-0.01 x-0.04 | X2 -0.04/-0.05/-0.05 g-0.02 x-0.05 | X3 -0.04/-0.05/-0.04 g-0.02 x-0.05 | X4 -0.04/-0.05/-0.05 g-0.02 x-0.05
+    P2 PO3 reclaim           X1 -0.06/-0.11/-0.04 g-0.04 x-0.07 | X2 -0.05/-0.11/-0.04 g-0.02 x-0.06 | X3 -0.06/-0.07/-0.02 g-0.04 x-0.07 | X4 -0.04/-0.10/+0.02 g-0.02 x-0.06
+    P3 PO3 reclaim, no trend X1 -0.04/-0.07/-0.06 g-0.01 x-0.05 | X2 -0.03/-0.08/-0.06 g+0.00 x-0.04 | X3 -0.04/-0.05/-0.04 g-0.01 x-0.05 | X4 -0.03/-0.06/-0.03 g-0.00 x-0.04
+  GOLD:
+    S1 Asian sweep           X1 -0.09/-0.12/-0.09 g-0.07 x-0.10 | X2 -0.08/-0.13/-0.09 g-0.06 x-0.10 | X3 -0.16/-0.25/-0.01 g-0.13 x-0.17 | X4 -0.18/-0.21/-0.02 g-0.16 x-0.19
+    S2 sweep, tight Asia     X1 -0.03/-0.13/-0.08 g-0.01 x-0.04 | X2 -0.06/-0.14/-0.05 g-0.04 x-0.08 | X3 -0.09/-0.33/-0.02 g-0.08 x-0.11 | X4 -0.11/-0.29/-0.07 g-0.10 x-0.12
+    S3 sweep, with trend     X1 -0.06/-0.21/-0.19 g-0.04 x-0.08 | X2 -0.06/-0.24/-0.16 g-0.05 x-0.08 | X3 -0.14/-0.33/-0.01 g-0.13 x-0.15 | X4 -0.16/-0.31/-0.03 g-0.15 x-0.17
+    P1 PO3 limit             X1 -0.02/-0.07/-0.00 g-0.01 x-0.02 | X2 -0.04/-0.04/+0.02 g-0.04 x-0.05 | X3 -0.06/-0.08/+0.02 g-0.05 x-0.06 | X4 -0.05/-0.04/+0.03 g-0.04 x-0.05
+    P2 PO3 reclaim           X1 -0.02/-0.30/+0.18 g-0.01 x-0.02 | X2 -0.02/-0.30/+0.15 g-0.01 x-0.03 | X3 -0.03/-0.24/+0.23 g-0.02 x-0.03 | X4 -0.03/-0.30/+0.27 g-0.03 x-0.04
+    P3 PO3 reclaim, no trend X1 +0.00/-0.10/+0.07 g+0.01 x-0.00 | X2 +0.01/-0.17/+0.05 g+0.02 x+0.01 | X3 +0.04/-0.06/+0.05 g+0.05 x+0.04 | X4 +0.00/-0.07/+0.09 g+0.01 x-0.00
+  FX:
+    S1 Asian sweep           X1 -0.09/-0.09/-0.07 g-0.01 x-0.13 | X2 -0.09/-0.05/-0.07 g-0.01 x-0.12 | X3 -0.10/-0.07/-0.01 g-0.02 x-0.14 | X4 -0.10/-0.08/-0.01 g-0.02 x-0.14
+    S2 sweep, tight Asia     X1 -0.09/-0.02/-0.08 g-0.02 x-0.13 | X2 -0.09/+0.01/-0.04 g-0.02 x-0.12 | X3 -0.13/+0.02/-0.01 g-0.06 x-0.17 | X4 -0.14/+0.02/-0.02 g-0.07 x-0.18
+    S3 sweep, with trend     X1 -0.07/-0.09/-0.06 g+0.00 x-0.11 | X2 -0.05/-0.06/-0.03 g+0.02 x-0.10 | X3 -0.11/-0.08/+0.05 g-0.03 x-0.14 | X4 -0.11/-0.10/+0.02 g-0.04 x-0.15
+    P1 PO3 limit             X1 -0.04/-0.05/-0.07 g-0.02 x-0.05 | X2 -0.04/-0.05/-0.07 g-0.03 x-0.05 | X3 -0.03/-0.03/-0.05 g-0.01 x-0.04 | X4 -0.04/-0.05/-0.06 g-0.03 x-0.05
+    P2 PO3 reclaim           X1 -0.07/-0.06/-0.12 g-0.04 x-0.08 | X2 -0.05/-0.08/-0.09 g-0.02 x-0.06 | X3 -0.06/-0.03/-0.10 g-0.04 x-0.07 | X4 -0.05/-0.06/-0.08 g-0.03 x-0.07
+    P3 PO3 reclaim, no trend X1 -0.04/-0.05/-0.10 g-0.02 x-0.06 | X2 -0.03/-0.06/-0.08 g-0.00 x-0.05 | X3 -0.04/-0.03/-0.08 g-0.01 x-0.05 | X4 -0.03/-0.05/-0.07 g-0.01 x-0.04
+  CRYPTO:
+    S1 Asian sweep           X1 -0.17/-0.31/-0.26 g-0.05 x-0.23 | X2 -0.15/-0.27/-0.30 g-0.02 x-0.20 | X3 -0.08/-0.26/-0.31 g+0.05 x-0.14 | X4 -0.05/-0.23/-0.27 g+0.08 x-0.11
+    S2 sweep, tight Asia     X1 -0.18/-0.28/-0.29 g-0.08 x-0.24 | X2 -0.19/-0.25/-0.31 g-0.06 x-0.24 | X3 -0.12/-0.22/-0.34 g+0.00 x-0.18 | X4 -0.11/-0.17/-0.31 g-0.01 x-0.16
+    S3 sweep, with trend     X1 -0.17/-0.33/-0.19 g-0.08 x-0.23 | X2 -0.16/-0.31/-0.23 g-0.05 x-0.19 | X3 -0.09/-0.33/-0.29 g+0.01 x-0.14 | X4 -0.05/-0.34/-0.23 g+0.04 x-0.10
+    P1 PO3 limit             X1 -0.03/-0.12/-0.05 g+0.01 x-0.04 | X2 -0.02/-0.05/-0.04 g+0.01 x-0.04 | X3 -0.04/-0.07/-0.04 g-0.01 x-0.06 | X4 -0.00/-0.08/-0.03 g+0.03 x-0.02
+    P2 PO3 reclaim           X1 -0.06/-0.21/+0.19 g-0.03 x-0.08 | X2 -0.05/-0.14/+0.11 g-0.00 x-0.07 | X3 -0.07/-0.17/+0.17 g-0.03 x-0.09 | X4 +0.01/-0.17/+0.30 g+0.04 x-0.01
+    P3 PO3 reclaim, no trend X1 -0.05/-0.16/+0.00 g-0.01 x-0.07 | X2 -0.04/-0.12/-0.04 g+0.01 x-0.06 | X3 -0.06/-0.13/+0.04 g-0.01 x-0.08 | X4 -0.03/-0.12/+0.07 g+0.01 x-0.05
+
+C. Does the 'manipulation' reverse? After the first sweep of the Asian range in London: other side reached first /
+   1 Asian range further the sweep's way first / neither by 16:00 (a random walk gives about 50 / 50)
+  GOLD     BUILD  1397 days: reverse 40.4% extend 49.0% neither 10.5% | CHECK+EXAM   876 days: reverse 34.8% extend 47.9% neither 17.2%
+  BTCUSD   BUILD  1113 days: reverse 31.6% extend 43.3% neither 25.1% | CHECK+EXAM  1031 days: reverse 34.8% extend 43.7% neither 21.4%
+  ETHUSD   BUILD  1135 days: reverse 30.0% extend 42.9% neither 27.1% | CHECK+EXAM  1032 days: reverse 31.1% extend 49.3% neither 19.6%
+  EURUSD   BUILD  1497 days: reverse 46.5% extend 48.0% neither  5.5% | CHECK+EXAM   973 days: reverse 46.0% extend 47.2% neither  6.8%
+  GBPUSD   BUILD  1507 days: reverse 43.1% extend 53.0% neither  3.9% | CHECK+EXAM   985 days: reverse 44.5% extend 49.8% neither  5.7%
+  USDJPY   BUILD  1265 days: reverse 32.8% extend 42.9% neither 24.3% | CHECK+EXAM   869 days: reverse 31.4% extend 41.5% neither 27.0%
+  USDCHF   BUILD  1503 days: reverse 47.1% extend 48.6% neither  4.3% | CHECK+EXAM   981 days: reverse 46.3% extend 46.2% neither  7.5%
+  USDCAD   BUILD  1461 days: reverse 47.4% extend 47.2% neither  5.4% | CHECK+EXAM   942 days: reverse 47.5% extend 46.9% neither  5.6%
+  AUDUSD   BUILD  1327 days: reverse 33.8% extend 41.4% neither 24.9% | CHECK+EXAM   859 days: reverse 33.3% extend 40.0% neither 26.7%
+  NZDUSD   BUILD  1351 days: reverse 34.4% extend 40.8% neither 24.8% | CHECK+EXAM   874 days: reverse 35.2% extend 37.9% neither 26.9%
+  ALL 10   BUILD 13556 days: reverse 39.3% extend 46.0% neither 14.7% | CHECK+EXAM  9422 days: reverse 38.6% extend 45.2% neither 16.2%
+  FX       BUILD  9911 days: reverse 41.1% extend 46.2% neither 12.7% | CHECK+EXAM  6483 days: reverse 40.9% extend 44.4% neither 14.6%
+  CRYPTO   BUILD  2248 days: reverse 30.8% extend 43.1% neither 26.1% | CHECK+EXAM  2063 days: reverse 33.0% extend 46.5% neither 20.5%
+
+D. Gate (per market and per group): BUILD t>=2 & n>=300 & >0 -> CHECK >0 -> EXAM >0 -> 1.5x spread >0 in all three
+  tried 288, BUILD 0, CHECK 0, EXAM 0, 1.5x spread 0
+  best 8 by BUILD avg R (any n): BTCUSD S3 sweep, with trend X4 out 16:00 +0.164R n439 t1.0; BTCUSD S1 Asian sweep X4 out 16:00 +0.121R n889 t1.2; BTCUSD P2 PO3 reclaim X4 out 16:00 +0.114R n183 t0.7; BTCUSD S3 sweep, with trend X3 out 12:00 +0.094R n439 t0.8; BTCUSD S1 Asian sweep X3 out 12:00 +0.081R n889 t1.1; BTCUSD P3 PO3 reclaim, no trend X4 out 16:00 +0.081R n349 t0.8; BTCUSD S2 sweep, tight Asia X4 out 16:00 +0.073R n503 t0.6; BTCUSD P1 PO3 limit X4 out 16:00 +0.060R n668 t1.3

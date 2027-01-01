@@ -1,0 +1,2 @@
+GBPUSD 5m gaps touched 50763 full 15407 27s
+GBPUSD 15m gaps touched 45798 full 4717 23s

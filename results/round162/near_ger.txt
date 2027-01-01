@@ -1,0 +1,12 @@
+=== GER40CASH 15m GOLD H 5R
+  EMA (20, 50)  135 trades  25% $  46,343 drop  15,684 | -2,614 / 29,133 / 19,824 | years up 7/10
+  EMA (18, 45)  124 trades  23% $  33,733 drop  12,769 | 6,507 / 19,165 / 8,061 | years up 7/10
+  EMA (22, 55)  119 trades  25% $  40,677 drop  19,943 | -4,768 / 29,142 / 16,303 | years up 6/10
+  EMA (20, 45)  106 trades  25% $  34,489 drop  11,594 | 21 / 23,405 / 11,063 | years up 7/10
+  EMA (20, 55)  136 trades  26% $  54,143 drop  19,592 | -3,666 / 38,735 / 19,074 | years up 7/10
+  EMA (15, 50)  191 trades  24% $  56,218 drop  13,909 | 18,695 / 19,406 / 18,117 | years up 8/10
+  EMA (25, 50)   88 trades  26% $  33,784 drop  14,128 | -3,837 / 19,653 / 17,969 | years up 7/10
+  chart 10m  182 trades  14% $ -27,224 drop  32,157 | -15,179 / 5,667 / -17,712 | years up 2/10
+  chart 20m  106 trades  24% $  29,547 drop   9,207 | 24,122 / 632 / 4,794 | years up 8/10
+  chart 30m   82 trades  18% $   4,995 drop   8,894 | 1,024 / 2,500 / 1,471 | years up 4/10
+  random candles on the same side: average $-4,057, as good as the real $46,343 in 0.56%

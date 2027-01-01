@@ -1,0 +1,35 @@
+GOLD: 99 days (2026-06-29 -> 2026-11-12), train<2026-09-18, test>=2026-10-15
+US500Cash: 99 days (2026-06-29 -> 2026-11-12), train<2026-09-18, test>=2026-10-15
+US100Cash: 97 days (2026-07-01 -> 2026-11-12), train<2026-09-21, test>=2026-10-16
+EURUSD: 100 days (2026-06-29 -> 2026-11-12), train<2026-09-21, test>=2026-10-19
+GBPUSD: 100 days (2026-06-29 -> 2026-11-12), train<2026-09-21, test>=2026-10-19
+USDJPY: 100 days (2026-06-29 -> 2026-11-12), train<2026-09-21, test>=2026-10-19
+BTCUSD: 137 days (2026-06-29 -> 2026-11-12), train<2026-09-19, test>=2026-10-16
+
+231 settings tried, 210 with >= 100 trades
+train positive: 33, train AND validation positive: 15
+best 12 by train+validation t:
+   market       idea             params  hold_min  n_tv     tr_R      va_R     tv_R    tv_bp    tv_win     tv_t
+   GBPUSD BURST_FADE   {'k': 2, 'm': 6}      15.0   129 0.141962  0.039067 0.115640 0.701343 58.914729 1.993572
+   GBPUSD BURST_FADE   {'k': 2, 'm': 6}      60.0   118 0.199868 -0.055031 0.135063 0.948791 54.237288 1.484116
+   BTCUSD BURST_FADE {'k': 1.5, 'm': 6}      60.0  3826 0.045206  0.059291 0.048710 0.760963 27.966545 1.270217
+   BTCUSD BURST_FADE   {'k': 2, 'm': 6}      60.0  2263 0.082214 -0.029696 0.052395 0.987318 32.037119 1.201562
+   BTCUSD BURST_FADE {'k': 1.5, 'm': 3}      60.0  4663 0.043653  0.063264 0.048595 0.633567 23.740081 1.177984
+US100Cash BURST_FADE   {'k': 2, 'm': 6}      60.0   107 0.051885  0.721409 0.183287 2.437120 46.728972 1.091605
+   EURUSD BURST_FADE   {'k': 2, 'm': 6}      15.0   162 0.063883  0.077159 0.068554 0.462541 53.086420 1.077585
+     GOLD BURST_FADE {'k': 1.5, 'm': 3}      60.0  2238 0.109295 -0.028785 0.070487 0.041767 20.107239 1.020574
+     GOLD BURST_FADE   {'k': 2, 'm': 3}      60.0   763 0.074402  0.219511 0.111487 0.625429 24.246396 0.996734
+     GOLD BURST_FADE   {'k': 2, 'm': 6}      15.0   811 0.083449 -0.026201 0.054650 0.401549 39.457460 0.961465
+     GOLD BURST_FADE {'k': 1.5, 'm': 3}      15.0  3125 0.029665  0.050966 0.035268 0.047628 30.816000 0.903063
+   GBPUSD BURST_FADE   {'k': 2, 'm': 6}       5.0   142 0.078310 -0.105207 0.034369 0.296592 54.225352 0.801867
+
+by idea (median train+val avg R, share positive):
+                       settings  median_R positive
+idea                                              
+BURST_FADE                   84 -0.044403      26%
+BURST_FOLLOW                 84 -0.147979       4%
+IMBALANCE                    33 -0.644729       9%
+SPREAD_SPIKE_FADE             2 -0.261071       0%
+TIGHT_SPREAD_BREAKOUT         7 -0.112984       0%
+
+FINALISTS: 0

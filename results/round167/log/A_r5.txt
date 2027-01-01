@@ -1,0 +1,79 @@
+EURUSD: 2591 sessions, 27s
+GBPUSD: 2590 sessions, 28s
+USDJPY: 2591 sessions, 28s
+USDCHF: 2591 sessions, 32s
+USDCAD: 2591 sessions, 35s
+AUDUSD: 2590 sessions, 28s
+NZDUSD: 2590 sessions, 28s
+GOLD: 2577 sessions, 31s
+BTCUSD: 2926 sessions, 32s
+US500Cash: 2482 sessions, 21s
+US100Cash: 2484 sessions, 21s
+INTRADAY ROUND 5 (plan results/INTRADAY_R5_PLAN.md) - XM 1-minute bars + recorded spreads, R per trade after costs
+Run 2027-01-01 16:37, 315s. 1R = $33 at 2% of $1,650 ($10 at 2% of $500).
+
+F1 VWAP-band limit fade: 72 tests, BUILD gate 0, BUILD + CHECK 0
+F2 Round numbers: 96 tests, BUILD gate 0, BUILD + CHECK 0
+F3 Intraday periodicity: 108 tests, BUILD gate 0, BUILD + CHECK 0
+All: 276 tests (chance BUILD passes at t>=3: ~0.4); BUILD 0, BUILD+CHECK 0
+
+POOLED (all 11 markets) per config, BUILD 2017-22 | CHECK 2023-24:
+family        config    b_n  b_avg     b_t  b_yrs  b_perday   c_n  c_avg     c_t
+    F1     k1.5_s1.0  64838 -0.165 -27.554      0    39.296 23305 -0.168 -16.453
+    F1     k1.5_s2.0  66349 -0.130 -30.957      0    40.212 23298 -0.122 -16.572
+    F1     k2.0_s1.0  62444 -0.176 -28.236      0    37.845 22756 -0.169 -16.006
+    F1     k2.0_s2.0  62509 -0.130 -29.228      0    37.884 22352 -0.122 -15.107
+    F1     k2.5_s1.0  52901 -0.166 -23.495      0    32.081 19892 -0.155 -13.138
+    F1     k2.5_s2.0  51055 -0.128 -24.996      0    30.961 18877 -0.110 -11.707
+ F1mkt     k1.5_s1.0  64570 -0.140 -23.532      0    39.133 23223 -0.131 -12.828
+ F1mkt     k1.5_s2.0  65888 -0.104 -24.889      0    39.932 23139 -0.089 -12.090
+ F1mkt     k2.0_s1.0  60405 -0.128 -20.311      0    36.631 22108 -0.115 -10.567
+ F1mkt     k2.0_s2.0  59689 -0.095 -21.400      0    36.197 21450 -0.078  -9.801
+ F1mkt     k2.5_s1.0  45236 -0.112 -14.459      0    27.499 17141 -0.092  -7.018
+ F1mkt     k2.5_s2.0  42764 -0.086 -15.331      0    25.996 15963 -0.066  -6.567
+    F2  break_m1_tg1  11822 -0.263 -26.964      0     7.463  4689 -0.224 -14.266
+    F2  break_m1_tg2  11698 -0.254 -20.365      0     7.385  4633 -0.232 -11.522
+    F2  break_m2_tg1  11633 -0.075  -7.994      0     7.344  4601 -0.094  -6.294
+    F2  break_m2_tg2  10978 -0.068  -5.253      1     6.931  4350 -0.074  -3.674
+    F2 reject_m1_tg1  14740 -0.182 -20.094      0     9.294  6233 -0.159 -11.274
+    F2 reject_m1_tg2  14711 -0.193 -16.311      0     9.276  6222 -0.152  -8.394
+    F2 reject_m2_tg1  14495 -0.121 -13.782      0     9.139  6129 -0.102  -7.536
+    F2 reject_m2_tg2  14216 -0.135 -12.355      0     8.963  5979 -0.120  -6.928
+    F3      N20_t0.5 178220 -0.071 -25.044      0   108.012 63251 -0.061 -11.882
+    F3      N20_t1.0  93980 -0.070 -18.920      0    56.958 33826 -0.064  -9.976
+    F3      N20_t2.0  16163 -0.067  -8.735      0    10.014  5772 -0.053  -3.975
+    F3      N40_t0.5 173623 -0.067 -23.078      0   106.387 62036 -0.064 -12.648
+    F3      N40_t1.0  89181 -0.063 -16.508      0    54.645 32079 -0.067  -9.740
+    F3      N40_t2.0  14107 -0.053  -6.790      0     8.861  5028 -0.065  -4.845
+    F3      N60_t0.5 170420 -0.066 -22.851      0   105.720 60866 -0.065 -13.307
+    F3      N60_t1.0  88059 -0.062 -16.214      0    54.627 31013 -0.063  -9.425
+    F3      N60_t2.0  13533 -0.045  -5.732      0     8.664  4734 -0.059  -4.179
+
+Best 15 single-market tests by BUILD luck score (any gate):
+family       config market   b_n  b_avg    b_t  b_yrs  c_n  c_avg    c_t    G1    G2
+    F3     N60_t2.0 BTCUSD  1104  0.039  1.515      4  458 -0.053 -1.684 False False
+    F3     N60_t1.0 BTCUSD  7540  0.013  1.347      4 3699 -0.035 -2.677 False False
+    F3     N40_t2.0 BTCUSD  1089  0.030  1.184      5  509 -0.061 -2.082 False False
+    F3     N60_t2.0   GOLD  1403  0.018  0.908      4  393 -0.053 -1.672 False False
+    F2 break_m2_tg2 NZDUSD   613  0.016  0.299      4  187 -0.192 -2.137 False False
+    F2 break_m2_tg1 BTCUSD  1038  0.007  0.239      3  719 -0.032 -0.928 False False
+    F3     N40_t2.0   GOLD  1447  0.004  0.217      4  418 -0.107 -3.221 False False
+    F2 break_m2_tg2 BTCUSD   972  0.007  0.161      2  695 -0.005 -0.095 False False
+    F3     N40_t1.0 BTCUSD  7839  0.001  0.058      3 3691 -0.047 -3.615 False False
+    F3     N20_t1.0 BTCUSD  8360 -0.001 -0.084      3 4009 -0.043 -3.390 False False
+    F2 break_m2_tg2 USDJPY   777 -0.014 -0.287      2  415 -0.178 -2.942 False False
+    F3     N60_t0.5 BTCUSD 14199 -0.003 -0.410      4 7488 -0.033 -3.554 False False
+    F3     N20_t2.0   GOLD  1567 -0.010 -0.499      3  473 -0.046 -1.371 False False
+    F2 break_m2_tg2   GOLD  1814 -0.025 -0.816      2  782 -0.065 -1.420 False False
+    F3     N40_t2.0 EURUSD  1638 -0.017 -0.863      3  495 -0.095 -2.839 False False
+
+Limit order vs market order (F1, POOLED, BUILD average R):
+  k1.5_s1.0: limit -0.165R (n 64838) | market -0.140R (n 64570)
+  k1.5_s2.0: limit -0.130R (n 66349) | market -0.104R (n 65888)
+  k2.0_s1.0: limit -0.176R (n 62444) | market -0.128R (n 60405)
+  k2.0_s2.0: limit -0.130R (n 62509) | market -0.095R (n 59689)
+  k2.5_s1.0: limit -0.166R (n 52901) | market -0.112R (n 45236)
+  k2.5_s2.0: limit -0.128R (n 51055) | market -0.086R (n 42764)
+
+EXAM 2025-26 (run once; 0 finalists):
+  none reached the exam

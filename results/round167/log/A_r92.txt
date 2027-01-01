@@ -1,0 +1,193 @@
+Round 92 - scalping: which reward-to-risk (RRR) is better? (plan: results/ROUND92_PLAN.md)
+Stop = 1 ATR of the bar size, target = RRR x stop, 48-bar time stop. $ at $33 a trade. 2017-2026 pooled unless said.
+
+A. RRR table - entries E1-E4 together vs random entries (E0); win% / break-even win% / avg R with costs / avg R
+   with NO costs / $ a trade / $ a trading day per market
+  GOLD 1-minute bars:
+    E1-E4   cost  14.4% of the stop a trade, 129.53 trades a day per market
+      1:0.5 win 49.7% (need 58.5%) | avg -0.151R with costs, -0.018R no costs | $ -4.99 a trade, $-646.39 a day per market
+      1:1   win 40.9% (need 47.4%) | avg -0.137R with costs, -0.003R no costs | $ -4.51 a trade, $-584.61 a day per market
+      1:1.5 win 33.9% (need 39.0%) | avg -0.132R with costs, +0.004R no costs | $ -4.35 a trade, $-564.00 a day per market
+      1:2   win 28.8% (need 32.9%) | avg -0.127R with costs, +0.009R no costs | $ -4.21 a trade, $-544.95 a day per market
+      1:3   win 22.1% (need 25.2%) | avg -0.122R with costs, +0.014R no costs | $ -4.02 a trade, $-520.37 a day per market
+    random  cost  14.3% of the stop a trade, 53.57 trades a day per market
+      1:0.5 win 51.7% (need 60.5%) | avg -0.144R with costs, -0.013R no costs | $ -4.77 a trade, $-255.39 a day per market
+      1:1   win 42.2% (need 48.3%) | avg -0.128R with costs, +0.003R no costs | $ -4.22 a trade, $-226.26 a day per market
+      1:1.5 win 34.8% (need 39.5%) | avg -0.119R with costs, +0.013R no costs | $ -3.94 a trade, $-211.20 a day per market
+      1:2   win 29.4% (need 33.2%) | avg -0.115R with costs, +0.019R no costs | $ -3.79 a trade, $-203.19 a day per market
+      1:3   win 22.7% (need 25.4%) | avg -0.107R with costs, +0.029R no costs | $ -3.54 a trade, $-189.53 a day per market
+  GOLD 5-minute bars:
+    E1-E4   cost   5.7% of the stop a trade, 27.68 trades a day per market
+      1:0.5 win 60.8% (need 64.9%) | avg -0.064R with costs, -0.008R no costs | $ -2.11 a trade, $ -58.46 a day per market
+      1:1   win 46.4% (need 49.6%) | avg -0.064R with costs, -0.009R no costs | $ -2.13 a trade, $ -58.82 a day per market
+      1:1.5 win 37.4% (need 39.9%) | avg -0.064R with costs, -0.009R no costs | $ -2.13 a trade, $ -58.87 a day per market
+      1:2   win 31.3% (need 33.5%) | avg -0.064R with costs, -0.008R no costs | $ -2.13 a trade, $ -58.82 a day per market
+      1:3   win 24.4% (need 25.9%) | avg -0.060R with costs, -0.002R no costs | $ -1.97 a trade, $ -54.59 a day per market
+    random  cost   5.6% of the stop a trade, 11.20 trades a day per market
+      1:0.5 win 61.9% (need 65.8%) | avg -0.059R with costs, -0.005R no costs | $ -1.94 a trade, $ -21.76 a day per market
+      1:1   win 47.2% (need 49.9%) | avg -0.054R with costs, -0.001R no costs | $ -1.79 a trade, $ -20.03 a day per market
+      1:1.5 win 38.0% (need 40.1%) | avg -0.051R with costs, +0.004R no costs | $ -1.69 a trade, $ -18.94 a day per market
+      1:2   win 31.8% (need 33.6%) | avg -0.055R with costs, -0.000R no costs | $ -1.83 a trade, $ -20.51 a day per market
+      1:3   win 24.8% (need 26.2%) | avg -0.055R with costs, -0.001R no costs | $ -1.82 a trade, $ -20.41 a day per market
+  GOLD 15-minute bars:
+    E1-E4   cost   3.1% of the stop a trade, 10.64 trades a day per market
+      1:0.5 win 63.5% (need 65.5%) | avg -0.031R with costs, -0.002R no costs | $ -1.01 a trade, $ -10.72 a day per market
+      1:1   win 47.5% (need 49.6%) | avg -0.043R with costs, -0.011R no costs | $ -1.40 a trade, $ -14.94 a day per market
+      1:1.5 win 38.1% (need 39.9%) | avg -0.046R with costs, -0.014R no costs | $ -1.53 a trade, $ -16.24 a day per market
+      1:2   win 31.9% (need 33.5%) | avg -0.050R with costs, -0.019R no costs | $ -1.65 a trade, $ -17.57 a day per market
+      1:3   win 24.8% (need 25.9%) | avg -0.042R with costs, -0.010R no costs | $ -1.40 a trade, $ -14.85 a day per market
+    random  cost   3.1% of the stop a trade,  3.74 trades a day per market
+      1:0.5 win 63.6% (need 66.3%) | avg -0.042R with costs, -0.008R no costs | $ -1.38 a trade, $  -5.15 a day per market
+      1:1   win 48.1% (need 50.1%) | avg -0.041R with costs, -0.006R no costs | $ -1.34 a trade, $  -5.00 a day per market
+      1:1.5 win 38.9% (need 40.3%) | avg -0.037R with costs, -0.004R no costs | $ -1.23 a trade, $  -4.59 a day per market
+      1:2   win 32.9% (need 34.0%) | avg -0.031R with costs, +0.002R no costs | $ -1.03 a trade, $  -3.85 a day per market
+      1:3   win 25.6% (need 26.6%) | avg -0.039R with costs, -0.005R no costs | $ -1.30 a trade, $  -4.84 a day per market
+  FX 1-minute bars:
+    E1-E4   cost  61.9% of the stop a trade, 130.40 trades a day per market
+      1:0.5 win 28.8% (need 62.1%) | avg -0.586R with costs, -0.015R no costs | $-19.34 a trade, $-2521.43 a day per market
+      1:1   win 23.4% (need 49.9%) | avg -0.576R with costs, +0.005R no costs | $-19.01 a trade, $-2479.24 a day per market
+      1:1.5 win 19.4% (need 41.1%) | avg -0.570R with costs, +0.017R no costs | $-18.81 a trade, $-2453.28 a day per market
+      1:2   win 16.5% (need 34.7%) | avg -0.566R with costs, +0.027R no costs | $-18.68 a trade, $-2435.75 a day per market
+      1:3   win 12.7% (need 26.5%) | avg -0.562R with costs, +0.039R no costs | $-18.53 a trade, $-2416.57 a day per market
+    random  cost  61.7% of the stop a trade, 52.17 trades a day per market
+      1:0.5 win 29.8% (need 63.8%) | avg -0.582R with costs, -0.013R no costs | $-19.22 a trade, $-1002.78 a day per market
+      1:1   win 24.1% (need 50.7%) | avg -0.570R with costs, +0.009R no costs | $-18.83 a trade, $-982.14 a day per market
+      1:1.5 win 19.9% (need 41.5%) | avg -0.563R with costs, +0.025R no costs | $-18.59 a trade, $-969.91 a day per market
+      1:2   win 16.8% (need 34.9%) | avg -0.559R with costs, +0.038R no costs | $-18.45 a trade, $-962.28 a day per market
+      1:3   win 13.0% (need 26.7%) | avg -0.553R with costs, +0.053R no costs | $-18.24 a trade, $-951.51 a day per market
+  FX 5-minute bars:
+    E1-E4   cost  23.6% of the stop a trade, 28.09 trades a day per market
+      1:0.5 win 49.7% (need 65.5%) | avg -0.241R with costs, -0.017R no costs | $ -7.97 a trade, $-223.73 a day per market
+      1:1   win 38.0% (need 49.7%) | avg -0.235R with costs, -0.010R no costs | $ -7.77 a trade, $-218.25 a day per market
+      1:1.5 win 30.5% (need 39.9%) | avg -0.235R with costs, -0.007R no costs | $ -7.76 a trade, $-217.90 a day per market
+      1:2   win 25.6% (need 33.4%) | avg -0.235R with costs, -0.008R no costs | $ -7.76 a trade, $-218.01 a day per market
+      1:3   win 19.7% (need 25.8%) | avg -0.236R with costs, -0.008R no costs | $ -7.79 a trade, $-218.91 a day per market
+    random  cost  23.7% of the stop a trade, 11.08 trades a day per market
+      1:0.5 win 50.7% (need 66.0%) | avg -0.233R with costs, -0.009R no costs | $ -7.68 a trade, $ -85.10 a day per market
+      1:1   win 38.7% (need 49.8%) | avg -0.225R with costs, +0.002R no costs | $ -7.42 a trade, $ -82.16 a day per market
+      1:1.5 win 31.2% (need 40.0%) | avg -0.220R with costs, +0.005R no costs | $ -7.26 a trade, $ -80.43 a day per market
+      1:2   win 26.2% (need 33.5%) | avg -0.219R with costs, +0.010R no costs | $ -7.23 a trade, $ -80.11 a day per market
+      1:3   win 20.4% (need 26.0%) | avg -0.219R with costs, +0.010R no costs | $ -7.22 a trade, $ -80.00 a day per market
+  FX 15-minute bars:
+    E1-E4   cost  12.7% of the stop a trade, 10.90 trades a day per market
+      1:0.5 win 56.9% (need 65.6%) | avg -0.133R with costs, -0.010R no costs | $ -4.40 a trade, $ -47.92 a day per market
+      1:1   win 43.1% (need 49.6%) | avg -0.132R with costs, -0.007R no costs | $ -4.36 a trade, $ -47.57 a day per market
+      1:1.5 win 34.5% (need 39.9%) | avg -0.136R with costs, -0.011R no costs | $ -4.50 a trade, $ -49.02 a day per market
+      1:2   win 29.0% (need 33.6%) | avg -0.138R with costs, -0.014R no costs | $ -4.56 a trade, $ -49.76 a day per market
+      1:3   win 22.3% (need 26.1%) | avg -0.145R with costs, -0.021R no costs | $ -4.77 a trade, $ -52.04 a day per market
+    random  cost  12.6% of the stop a trade,  3.80 trades a day per market
+      1:0.5 win 57.8% (need 66.2%) | avg -0.128R with costs, -0.003R no costs | $ -4.24 a trade, $ -16.12 a day per market
+      1:1   win 43.6% (need 49.9%) | avg -0.127R with costs, -0.002R no costs | $ -4.19 a trade, $ -15.94 a day per market
+      1:1.5 win 34.9% (need 40.2%) | avg -0.134R with costs, -0.009R no costs | $ -4.41 a trade, $ -16.76 a day per market
+      1:2   win 29.3% (need 34.0%) | avg -0.140R with costs, -0.016R no costs | $ -4.61 a trade, $ -17.52 a day per market
+      1:3   win 22.8% (need 26.7%) | avg -0.150R with costs, -0.027R no costs | $ -4.95 a trade, $ -18.83 a day per market
+  CRYPTO 1-minute bars:
+    E1-E4   cost 170.2% of the stop a trade, 148.04 trades a day per market
+      1:0.5 win 25.8% (need 75.9%) | avg -1.684R with costs, +0.003R no costs | $-55.59 a trade, $-8229.09 a day per market
+      1:1   win 21.7% (need 67.3%) | avg -1.674R with costs, +0.025R no costs | $-55.23 a trade, $-8176.18 a day per market
+      1:1.5 win 18.4% (need 59.5%) | avg -1.665R with costs, +0.041R no costs | $-54.95 a trade, $-8134.60 a day per market
+      1:2   win 15.9% (need 52.9%) | avg -1.660R with costs, +0.052R no costs | $-54.77 a trade, $-8107.78 a day per market
+      1:3   win 12.4% (need 43.3%) | avg -1.651R with costs, +0.071R no costs | $-54.50 a trade, $-8067.97 a day per market
+    random  cost 170.5% of the stop a trade, 59.51 trades a day per market
+      1:0.5 win 26.9% (need 78.4%) | avg -1.694R with costs, -0.007R no costs | $-55.91 a trade, $-3327.17 a day per market
+      1:1   win 22.4% (need 69.0%) | avg -1.681R with costs, +0.018R no costs | $-55.48 a trade, $-3301.43 a day per market
+      1:1.5 win 18.8% (need 60.6%) | avg -1.670R with costs, +0.040R no costs | $-55.12 a trade, $-3280.13 a day per market
+      1:2   win 16.1% (need 53.7%) | avg -1.665R with costs, +0.053R no costs | $-54.95 a trade, $-3269.82 a day per market
+      1:3   win 12.7% (need 44.0%) | avg -1.653R with costs, +0.077R no costs | $-54.54 a trade, $-3245.37 a day per market
+  CRYPTO 5-minute bars:
+    E1-E4   cost  60.5% of the stop a trade, 31.52 trades a day per market
+      1:0.5 win 37.3% (need 70.0%) | avg -0.607R with costs, -0.013R no costs | $-20.04 a trade, $-631.88 a day per market
+      1:1   win 28.8% (need 55.1%) | avg -0.604R with costs, -0.006R no costs | $-19.92 a trade, $-627.98 a day per market
+      1:1.5 win 23.3% (need 45.0%) | avg -0.602R with costs, -0.004R no costs | $-19.88 a trade, $-626.64 a day per market
+      1:2   win 19.6% (need 38.1%) | avg -0.599R with costs, +0.002R no costs | $-19.77 a trade, $-623.14 a day per market
+      1:3   win 15.1% (need 29.4%) | avg -0.595R with costs, +0.013R no costs | $-19.63 a trade, $-618.82 a day per market
+    random  cost  59.2% of the stop a trade, 12.93 trades a day per market
+      1:0.5 win 38.8% (need 71.2%) | avg -0.589R with costs, -0.009R no costs | $-19.44 a trade, $-251.42 a day per market
+      1:1   win 29.7% (need 55.4%) | avg -0.585R with costs, +0.002R no costs | $-19.29 a trade, $-249.50 a day per market
+      1:1.5 win 24.1% (need 45.1%) | avg -0.577R with costs, +0.009R no costs | $-19.05 a trade, $-246.31 a day per market
+      1:2   win 20.4% (need 38.2%) | avg -0.573R with costs, +0.015R no costs | $-18.90 a trade, $-244.37 a day per market
+      1:3   win 15.9% (need 29.8%) | avg -0.569R with costs, +0.028R no costs | $-18.77 a trade, $-242.68 a day per market
+  CRYPTO 15-minute bars:
+    E1-E4   cost  32.4% of the stop a trade, 12.11 trades a day per market
+      1:0.5 win 46.9% (need 67.1%) | avg -0.320R with costs, +0.005R no costs | $-10.56 a trade, $-127.85 a day per market
+      1:1   win 35.0% (need 50.9%) | avg -0.329R with costs, -0.002R no costs | $-10.86 a trade, $-131.47 a day per market
+      1:1.5 win 28.1% (need 41.0%) | avg -0.330R with costs, -0.008R no costs | $-10.89 a trade, $-131.89 a day per market
+      1:2   win 23.6% (need 34.4%) | avg -0.329R with costs, -0.003R no costs | $-10.86 a trade, $-131.47 a day per market
+      1:3   win 18.5% (need 26.3%) | avg -0.314R with costs, +0.020R no costs | $-10.36 a trade, $-125.42 a day per market
+    random  cost  31.0% of the stop a trade,  4.46 trades a day per market
+      1:0.5 win 47.8% (need 67.7%) | avg -0.312R with costs, +0.001R no costs | $-10.31 a trade, $ -46.00 a day per market
+      1:1   win 36.3% (need 51.1%) | avg -0.307R with costs, +0.002R no costs | $-10.12 a trade, $ -45.17 a day per market
+      1:1.5 win 29.4% (need 41.1%) | avg -0.300R with costs, +0.008R no costs | $ -9.90 a trade, $ -44.17 a day per market
+      1:2   win 24.7% (need 34.6%) | avg -0.300R with costs, +0.011R no costs | $ -9.89 a trade, $ -44.14 a day per market
+      1:3   win 19.4% (need 27.1%) | avg -0.302R with costs, +0.027R no costs | $ -9.95 a trade, $ -44.41 a day per market
+
+B. Each entry x bar size x RRR (stop 1 ATR): avg R BUILD / CHECK / EXAM with costs | no-cost BUILD | 1.5x spread BUILD
+  GOLD:
+     1m E1 trend pullback  1:0.5 -0.17/-0.16/-0.10 g-0.02 x-0.24 | 1:1 -0.16/-0.14/-0.08 g-0.01 x-0.23 | 1:1.5 -0.15/-0.14/-0.08 g-0.00 x-0.23 | 1:2 -0.15/-0.13/-0.07 g-0.00 x-0.23 | 1:3 -0.14/-0.13/-0.06 g+0.01 x-0.21
+     1m E2 breakout        1:0.5 -0.19/-0.18/-0.12 g-0.04 x-0.26 | 1:1 -0.18/-0.16/-0.10 g-0.03 x-0.25 | 1:1.5 -0.17/-0.16/-0.10 g-0.02 x-0.25 | 1:2 -0.17/-0.16/-0.10 g-0.02 x-0.24 | 1:3 -0.17/-0.15/-0.09 g-0.02 x-0.25
+     1m E3 fade            1:0.5 -0.09/-0.12/-0.07 g+0.05 x-0.17 | 1:1 -0.06/-0.10/-0.05 g+0.09 x-0.14 | 1:1.5 -0.05/-0.09/-0.06 g+0.10 x-0.13 | 1:2 -0.04/-0.08/-0.05 g+0.12 x-0.12 | 1:3 -0.02/-0.08/-0.06 g+0.13 x-0.10
+     1m E4 session open    1:0.5 -0.13/-0.13/-0.10 g-0.02 x-0.17 | 1:1 -0.11/-0.11/-0.09 g+0.00 x-0.15 | 1:1.5 -0.09/-0.10/-0.10 g+0.03 x-0.14 | 1:2 -0.08/-0.08/-0.09 g+0.03 x-0.13 | 1:3 -0.10/-0.05/-0.11 g+0.02 x-0.15
+     1m E0 random          1:0.5 -0.16/-0.15/-0.09 g-0.01 x-0.23 | 1:1 -0.14/-0.13/-0.08 g+0.00 x-0.22 | 1:1.5 -0.13/-0.12/-0.07 g+0.01 x-0.21 | 1:2 -0.13/-0.12/-0.06 g+0.02 x-0.20 | 1:3 -0.12/-0.11/-0.05 g+0.03 x-0.20
+     5m E1 trend pullback  1:0.5 -0.08/-0.07/-0.04 g-0.02 x-0.11 | 1:1 -0.08/-0.08/-0.03 g-0.02 x-0.11 | 1:1.5 -0.08/-0.09/-0.02 g-0.01 x-0.11 | 1:2 -0.07/-0.09/-0.01 g-0.00 x-0.10 | 1:3 -0.06/-0.10/-0.00 g+0.01 x-0.09
+     5m E2 breakout        1:0.5 -0.09/-0.08/-0.04 g-0.03 x-0.13 | 1:1 -0.09/-0.09/-0.05 g-0.03 x-0.13 | 1:1.5 -0.10/-0.08/-0.04 g-0.03 x-0.13 | 1:2 -0.11/-0.07/-0.03 g-0.04 x-0.14 | 1:3 -0.12/-0.05/-0.01 g-0.05 x-0.15
+     5m E3 fade            1:0.5 -0.01/-0.05/-0.02 g+0.05 x-0.03 | 1:1 +0.00/-0.06/-0.01 g+0.06 x-0.03 | 1:1.5 -0.01/-0.03/-0.00 g+0.05 x-0.04 | 1:2 -0.02/-0.02/-0.01 g+0.04 x-0.05 | 1:3 -0.01/-0.03/+0.01 g+0.05 x-0.04
+     5m E4 session open    1:0.5 -0.05/-0.03/-0.03 g-0.00 x-0.07 | 1:1 -0.04/-0.01/-0.05 g+0.01 x-0.06 | 1:1.5 -0.05/-0.02/-0.09 g-0.02 x-0.08 | 1:2 -0.07/-0.01/-0.08 g-0.02 x-0.09 | 1:3 -0.05/-0.01/-0.10 g-0.02 x-0.08
+     5m E0 random          1:0.5 -0.06/-0.07/-0.03 g-0.01 x-0.09 | 1:1 -0.05/-0.07/-0.04 g+0.00 x-0.09 | 1:1.5 -0.05/-0.07/-0.04 g+0.01 x-0.08 | 1:2 -0.05/-0.08/-0.03 g+0.01 x-0.09 | 1:3 -0.06/-0.08/-0.02 g+0.00 x-0.08
+    15m E1 trend pullback  1:0.5 -0.05/-0.03/-0.03 g-0.02 x-0.07 | 1:1 -0.06/-0.06/-0.01 g-0.02 x-0.07 | 1:1.5 -0.06/-0.05/-0.03 g-0.02 x-0.07 | 1:2 -0.06/-0.05/-0.02 g-0.03 x-0.08 | 1:3 -0.05/-0.09/+0.00 g-0.01 x-0.07
+    15m E2 breakout        1:0.5 -0.05/-0.05/-0.02 g-0.02 x-0.07 | 1:1 -0.07/-0.07/-0.02 g-0.03 x-0.09 | 1:1.5 -0.09/-0.07/-0.02 g-0.05 x-0.11 | 1:2 -0.10/-0.07/-0.02 g-0.06 x-0.11 | 1:3 -0.08/-0.07/+0.00 g-0.04 x-0.10
+    15m E3 fade            1:0.5 -0.00/+0.01/-0.05 g+0.03 x-0.03 | 1:1 -0.03/+0.02/-0.06 g+0.01 x-0.04 | 1:1.5 -0.03/-0.02/-0.06 g+0.00 x-0.05 | 1:2 -0.05/-0.01/-0.05 g-0.02 x-0.07 | 1:3 -0.06/+0.00/-0.12 g-0.02 x-0.08
+    15m E4 session open    1:0.5 +0.02/+0.02/-0.06 g+0.04 x+0.00 | 1:1 -0.00/+0.00/-0.06 g+0.03 x-0.02 | 1:1.5 -0.00/+0.03/-0.05 g+0.03 x-0.01 | 1:2 -0.03/+0.05/+0.00 g+0.00 x-0.05 | 1:3 +0.00/+0.03/-0.00 g+0.03 x-0.01
+    15m E0 random          1:0.5 -0.04/-0.07/-0.01 g-0.00 x-0.06 | 1:1 -0.04/-0.09/+0.00 g+0.00 x-0.05 | 1:1.5 -0.04/-0.08/+0.00 g+0.00 x-0.05 | 1:2 -0.02/-0.10/+0.02 g+0.01 x-0.04 | 1:3 -0.03/-0.10/-0.01 g+0.01 x-0.04
+  FX:
+     1m E1 trend pullback  1:0.5 -0.59/-0.57/-0.60 g-0.02 x-0.90 | 1:1 -0.58/-0.57/-0.59 g-0.00 x-0.90 | 1:1.5 -0.58/-0.56/-0.58 g+0.01 x-0.89 | 1:2 -0.57/-0.56/-0.57 g+0.02 x-0.89 | 1:3 -0.57/-0.56/-0.57 g+0.03 x-0.88
+     1m E2 breakout        1:0.5 -0.61/-0.58/-0.60 g-0.03 x-0.92 | 1:1 -0.60/-0.57/-0.59 g-0.02 x-0.91 | 1:1.5 -0.59/-0.56/-0.59 g-0.00 x-0.91 | 1:2 -0.59/-0.56/-0.58 g+0.00 x-0.91 | 1:3 -0.59/-0.56/-0.58 g+0.01 x-0.91
+     1m E3 fade            1:0.5 -0.56/-0.57/-0.59 g+0.04 x-0.89 | 1:1 -0.54/-0.55/-0.57 g+0.07 x-0.88 | 1:1.5 -0.53/-0.54/-0.56 g+0.10 x-0.87 | 1:2 -0.52/-0.54/-0.55 g+0.12 x-0.87 | 1:3 -0.51/-0.54/-0.54 g+0.14 x-0.86
+     1m E4 session open    1:0.5 -0.39/-0.37/-0.40 g-0.01 x-0.59 | 1:1 -0.38/-0.35/-0.38 g-0.01 x-0.58 | 1:1.5 -0.37/-0.34/-0.37 g+0.01 x-0.57 | 1:2 -0.37/-0.34/-0.39 g+0.02 x-0.57 | 1:3 -0.36/-0.34/-0.38 g+0.03 x-0.56
+     1m E0 random          1:0.5 -0.58/-0.57/-0.60 g-0.01 x-0.89 | 1:1 -0.57/-0.56/-0.58 g+0.01 x-0.89 | 1:1.5 -0.56/-0.56/-0.58 g+0.03 x-0.88 | 1:2 -0.56/-0.55/-0.57 g+0.04 x-0.88 | 1:3 -0.55/-0.55/-0.56 g+0.06 x-0.88
+     5m E1 trend pullback  1:0.5 -0.25/-0.24/-0.26 g-0.03 x-0.37 | 1:1 -0.25/-0.24/-0.26 g-0.02 x-0.36 | 1:1.5 -0.25/-0.24/-0.25 g-0.02 x-0.36 | 1:2 -0.25/-0.24/-0.25 g-0.02 x-0.36 | 1:3 -0.25/-0.25/-0.25 g-0.02 x-0.36
+     5m E2 breakout        1:0.5 -0.27/-0.25/-0.26 g-0.04 x-0.38 | 1:1 -0.27/-0.24/-0.25 g-0.04 x-0.38 | 1:1.5 -0.27/-0.24/-0.25 g-0.04 x-0.38 | 1:2 -0.27/-0.25/-0.25 g-0.04 x-0.38 | 1:3 -0.27/-0.27/-0.25 g-0.04 x-0.38
+     5m E3 fade            1:0.5 -0.16/-0.20/-0.21 g+0.05 x-0.27 | 1:1 -0.15/-0.19/-0.18 g+0.06 x-0.26 | 1:1.5 -0.14/-0.18/-0.18 g+0.07 x-0.25 | 1:2 -0.14/-0.17/-0.18 g+0.07 x-0.25 | 1:3 -0.14/-0.16/-0.17 g+0.07 x-0.26
+     5m E4 session open    1:0.5 -0.19/-0.15/-0.20 g-0.02 x-0.27 | 1:1 -0.18/-0.14/-0.21 g-0.01 x-0.26 | 1:1.5 -0.18/-0.13/-0.20 g-0.01 x-0.26 | 1:2 -0.19/-0.13/-0.20 g-0.02 x-0.27 | 1:3 -0.18/-0.12/-0.18 g-0.02 x-0.26
+     5m E0 random          1:0.5 -0.23/-0.23/-0.24 g-0.01 x-0.34 | 1:1 -0.22/-0.23/-0.24 g+0.00 x-0.33 | 1:1.5 -0.22/-0.22/-0.23 g+0.01 x-0.33 | 1:2 -0.21/-0.22/-0.23 g+0.01 x-0.33 | 1:3 -0.21/-0.22/-0.23 g+0.01 x-0.33
+    15m E1 trend pullback  1:0.5 -0.15/-0.15/-0.15 g-0.02 x-0.21 | 1:1 -0.15/-0.16/-0.14 g-0.01 x-0.21 | 1:1.5 -0.15/-0.16/-0.15 g-0.02 x-0.21 | 1:2 -0.16/-0.17/-0.15 g-0.03 x-0.22 | 1:3 -0.16/-0.18/-0.17 g-0.04 x-0.22
+    15m E2 breakout        1:0.5 -0.16/-0.15/-0.16 g-0.04 x-0.22 | 1:1 -0.16/-0.18/-0.16 g-0.04 x-0.22 | 1:1.5 -0.16/-0.20/-0.16 g-0.04 x-0.22 | 1:2 -0.17/-0.20/-0.16 g-0.04 x-0.23 | 1:3 -0.17/-0.23/-0.18 g-0.05 x-0.23
+    15m E3 fade            1:0.5 -0.08/-0.07/-0.09 g+0.03 x-0.14 | 1:1 -0.07/-0.05/-0.08 g+0.03 x-0.13 | 1:1.5 -0.07/-0.04/-0.08 g+0.04 x-0.13 | 1:2 -0.08/-0.04/-0.06 g+0.03 x-0.14 | 1:3 -0.08/-0.01/-0.08 g+0.04 x-0.14
+    15m E4 session open    1:0.5 -0.10/-0.06/-0.12 g+0.00 x-0.16 | 1:1 -0.10/-0.05/-0.10 g+0.01 x-0.15 | 1:1.5 -0.10/-0.06/-0.10 g+0.01 x-0.15 | 1:2 -0.09/-0.06/-0.10 g+0.02 x-0.14 | 1:3 -0.08/-0.09/-0.10 g+0.04 x-0.14
+    15m E0 random          1:0.5 -0.12/-0.13/-0.14 g-0.00 x-0.19 | 1:1 -0.13/-0.13/-0.13 g-0.00 x-0.19 | 1:1.5 -0.13/-0.14/-0.14 g-0.01 x-0.19 | 1:2 -0.14/-0.14/-0.14 g-0.01 x-0.20 | 1:3 -0.14/-0.15/-0.16 g-0.02 x-0.20
+  CRYPTO:
+     1m E1 trend pullback  1:0.5 -1.27/-2.17/-1.88 g-0.03 x-1.90 | 1:1 -1.26/-2.16/-1.87 g-0.01 x-1.89 | 1:1.5 -1.25/-2.15/-1.86 g+0.01 x-1.88 | 1:2 -1.24/-2.14/-1.86 g+0.02 x-1.87 | 1:3 -1.23/-2.13/-1.85 g+0.05 x-1.86
+     1m E2 breakout        1:0.5 -1.34/-2.30/-1.91 g+0.02 x-2.02 | 1:1 -1.33/-2.29/-1.90 g+0.04 x-2.01 | 1:1.5 -1.33/-2.29/-1.89 g+0.05 x-2.01 | 1:2 -1.32/-2.29/-1.88 g+0.06 x-2.01 | 1:3 -1.32/-2.28/-1.87 g+0.07 x-2.00
+     1m E3 fade            1:0.5 -1.41/-2.26/-1.75 g+0.02 x-2.14 | 1:1 -1.39/-2.25/-1.74 g+0.06 x-2.12 | 1:1.5 -1.38/-2.23/-1.73 g+0.08 x-2.11 | 1:2 -1.37/-2.23/-1.72 g+0.09 x-2.10 | 1:3 -1.37/-2.23/-1.72 g+0.11 x-2.10
+     1m E4 session open    1:0.5 -1.31/-2.49/-1.94 g+0.07 x-1.99 | 1:1 -1.31/-2.48/-1.93 g+0.09 x-1.99 | 1:1.5 -1.30/-2.47/-1.91 g+0.12 x-1.98 | 1:2 -1.30/-2.47/-1.91 g+0.12 x-1.98 | 1:3 -1.29/-2.48/-1.90 g+0.14 x-1.97
+     1m E0 random          1:0.5 -1.36/-2.23/-1.85 g-0.01 x-2.05 | 1:1 -1.35/-2.22/-1.84 g+0.02 x-2.03 | 1:1.5 -1.34/-2.21/-1.83 g+0.04 x-2.02 | 1:2 -1.33/-2.21/-1.82 g+0.05 x-2.02 | 1:3 -1.32/-2.20/-1.80 g+0.08 x-2.00
+     5m E1 trend pullback  1:0.5 -0.47/-0.83/-0.70 g-0.02 x-0.70 | 1:1 -0.47/-0.82/-0.69 g-0.01 x-0.70 | 1:1.5 -0.47/-0.82/-0.68 g-0.00 x-0.69 | 1:2 -0.46/-0.80/-0.68 g+0.01 x-0.69 | 1:3 -0.45/-0.80/-0.67 g+0.04 x-0.68
+     5m E2 breakout        1:0.5 -0.48/-0.86/-0.68 g-0.03 x-0.71 | 1:1 -0.48/-0.86/-0.68 g-0.02 x-0.71 | 1:1.5 -0.49/-0.86/-0.68 g-0.03 x-0.72 | 1:2 -0.49/-0.87/-0.67 g-0.03 x-0.72 | 1:3 -0.49/-0.86/-0.67 g-0.03 x-0.73
+     5m E3 fade            1:0.5 -0.41/-0.71/-0.56 g+0.01 x-0.64 | 1:1 -0.41/-0.72/-0.55 g+0.01 x-0.64 | 1:1.5 -0.41/-0.73/-0.55 g+0.01 x-0.64 | 1:2 -0.41/-0.72/-0.55 g+0.01 x-0.64 | 1:3 -0.40/-0.72/-0.54 g+0.01 x-0.64
+     5m E4 session open    1:0.5 -0.47/-0.93/-0.74 g-0.00 x-0.71 | 1:1 -0.47/-0.93/-0.74 g+0.02 x-0.70 | 1:1.5 -0.47/-0.93/-0.72 g+0.03 x-0.70 | 1:2 -0.46/-0.92/-0.73 g+0.05 x-0.69 | 1:3 -0.46/-0.92/-0.70 g+0.05 x-0.69
+     5m E0 random          1:0.5 -0.45/-0.80/-0.67 g-0.01 x-0.68 | 1:1 -0.45/-0.80/-0.66 g-0.00 x-0.68 | 1:1.5 -0.44/-0.79/-0.66 g+0.00 x-0.68 | 1:2 -0.44/-0.78/-0.65 g+0.01 x-0.67 | 1:3 -0.44/-0.78/-0.64 g+0.02 x-0.68
+    15m E1 trend pullback  1:0.5 -0.24/-0.45/-0.38 g+0.01 x-0.37 | 1:1 -0.25/-0.46/-0.37 g+0.01 x-0.37 | 1:1.5 -0.24/-0.45/-0.36 g+0.01 x-0.37 | 1:2 -0.23/-0.45/-0.36 g+0.03 x-0.36 | 1:3 -0.19/-0.44/-0.34 g+0.08 x-0.32
+    15m E2 breakout        1:0.5 -0.22/-0.44/-0.36 g+0.03 x-0.35 | 1:1 -0.23/-0.45/-0.37 g+0.02 x-0.35 | 1:1.5 -0.25/-0.45/-0.39 g+0.01 x-0.38 | 1:2 -0.26/-0.47/-0.38 g-0.01 x-0.39 | 1:3 -0.24/-0.47/-0.39 g+0.01 x-0.37
+    15m E3 fade            1:0.5 -0.24/-0.38/-0.35 g-0.02 x-0.36 | 1:1 -0.29/-0.40/-0.36 g-0.06 x-0.39 | 1:1.5 -0.29/-0.37/-0.36 g-0.09 x-0.40 | 1:2 -0.29/-0.39/-0.34 g-0.09 x-0.39 | 1:3 -0.26/-0.37/-0.36 g-0.05 x-0.37
+    15m E4 session open    1:0.5 -0.23/-0.51/-0.41 g+0.02 x-0.36 | 1:1 -0.22/-0.52/-0.43 g+0.03 x-0.36 | 1:1.5 -0.23/-0.54/-0.42 g+0.03 x-0.36 | 1:2 -0.22/-0.53/-0.42 g+0.04 x-0.36 | 1:3 -0.21/-0.54/-0.41 g+0.06 x-0.34
+    15m E0 random          1:0.5 -0.24/-0.42/-0.36 g-0.00 x-0.36 | 1:1 -0.23/-0.41/-0.36 g-0.00 x-0.35 | 1:1.5 -0.23/-0.41/-0.35 g+0.00 x-0.35 | 1:2 -0.23/-0.40/-0.34 g-0.00 x-0.36 | 1:3 -0.23/-0.41/-0.34 g+0.02 x-0.35
+
+C. Stop size (5-minute bars, E1-E4 together, 2017-26): avg R with costs by stop 0.5 / 1 / 2 ATR
+  GOLD 1:0.5 | stop 0.5 ATR: cost 11.4%, win 51.5%, -0.123R | stop 1 ATR: cost  5.7%, win 60.8%, -0.064R | stop 2 ATR: cost  2.8%, win 63.9%, -0.036R
+  GOLD 1:1 | stop 0.5 ATR: cost 11.4%, win 42.0%, -0.113R | stop 1 ATR: cost  5.7%, win 46.4%, -0.064R | stop 2 ATR: cost  2.8%, win 48.0%, -0.039R
+  GOLD 1:1.5 | stop 0.5 ATR: cost 11.4%, win 34.7%, -0.108R | stop 1 ATR: cost  5.7%, win 37.4%, -0.064R | stop 2 ATR: cost  2.8%, win 39.7%, -0.037R
+  GOLD 1:2 | stop 0.5 ATR: cost 11.4%, win 29.4%, -0.105R | stop 1 ATR: cost  5.7%, win 31.3%, -0.064R | stop 2 ATR: cost  2.8%, win 35.2%, -0.035R
+  GOLD 1:3 | stop 0.5 ATR: cost 11.4%, win 22.2%, -0.106R | stop 1 ATR: cost  5.7%, win 24.4%, -0.060R | stop 2 ATR: cost  2.8%, win 31.3%, -0.029R
+  FX 1:0.5 | stop 0.5 ATR: cost 47.2%, win 34.6%, -0.447R | stop 1 ATR: cost 23.6%, win 49.7%, -0.241R | stop 2 ATR: cost 11.8%, win 57.9%, -0.127R
+  FX 1:1 | stop 0.5 ATR: cost 47.2%, win 27.9%, -0.437R | stop 1 ATR: cost 23.6%, win 38.0%, -0.235R | stop 2 ATR: cost 11.8%, win 43.5%, -0.129R
+  FX 1:1.5 | stop 0.5 ATR: cost 47.2%, win 22.9%, -0.431R | stop 1 ATR: cost 23.6%, win 30.5%, -0.235R | stop 2 ATR: cost 11.8%, win 35.8%, -0.132R
+  FX 1:2 | stop 0.5 ATR: cost 47.2%, win 19.4%, -0.427R | stop 1 ATR: cost 23.6%, win 25.6%, -0.235R | stop 2 ATR: cost 11.8%, win 31.5%, -0.134R
+  FX 1:3 | stop 0.5 ATR: cost 47.2%, win 14.7%, -0.426R | stop 1 ATR: cost 23.6%, win 19.7%, -0.236R | stop 2 ATR: cost 11.8%, win 27.8%, -0.139R
+  CRYPTO 1:0.5 | stop 0.5 ATR: cost 121.0%, win 27.3%, -1.211R | stop 1 ATR: cost 60.5%, win 37.3%, -0.607R | stop 2 ATR: cost 30.2%, win 47.9%, -0.307R
+  CRYPTO 1:1 | stop 0.5 ATR: cost 121.0%, win 22.6%, -1.203R | stop 1 ATR: cost 60.5%, win 28.8%, -0.604R | stop 2 ATR: cost 30.2%, win 36.2%, -0.306R
+  CRYPTO 1:1.5 | stop 0.5 ATR: cost 121.0%, win 18.9%, -1.197R | stop 1 ATR: cost 60.5%, win 23.3%, -0.602R | stop 2 ATR: cost 30.2%, win 29.7%, -0.303R
+  CRYPTO 1:2 | stop 0.5 ATR: cost 121.0%, win 16.1%, -1.195R | stop 1 ATR: cost 60.5%, win 19.6%, -0.599R | stop 2 ATR: cost 30.2%, win 26.2%, -0.299R
+  CRYPTO 1:3 | stop 0.5 ATR: cost 121.0%, win 12.4%, -1.190R | stop 1 ATR: cost 60.5%, win 15.1%, -0.595R | stop 2 ATR: cost 30.2%, win 22.9%, -0.293R
+
+D. Gate (stop 1 ATR, E1-E4, per market and per group): BUILD t>=2 & n>=300 & >0 -> CHECK >0 -> EXAM >0 -> 1.5x spread >0 all
+  build pass, check fail: BTCUSD 15m E1 trend pullback 1:3 build +0.051R t2.0 | check -0.037R
+  tried 780, BUILD 1, CHECK 0, EXAM 0, 1.5x spread 0

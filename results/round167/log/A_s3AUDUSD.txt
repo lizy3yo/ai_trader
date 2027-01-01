@@ -1,0 +1,2 @@
+AUDUSD 5m: 252 keys, 1,195,423 trades
+AUDUSD 15m: 252 keys, 754,907 trades

@@ -1,0 +1,191 @@
+102 markets 1755 versions 304 make money 2 money marks 2 also 1.5x spread
+ sym  row  tf      h  r  sx  cost   n  win    usd   dd     a     b     c  per   no2  mon   a_x  b_x   c_x  usd_x  money   ok
+GOLD    1 15m GOLD H  5   1     6 182   30 103537 7241 75489 11931 16116   10 95846  735 66121 7424 16141  89686   True True
+GOLD    1 15m GOLD H  3   1     6 190   37  63237 8566 45805  8344  9088    5 57981  449 42789 8333  9104  60226   True True
+
+Close: up in all periods, 40+ trades, per>=3, not ok
+   sym  row tf    h  r  sx  cost  n  win   usd   dd     a    b    c  per   no2  mon   a_x  b_x   c_x  usd_x  money    ok
+BTCUSD    1 4h  ALL  2   1     2 69   45 19473 3143 14189 5263   21    4 15970  138 11824 3007 -1508  13323  False False
+BTCUSD    1 1h ASIA  3   1     5 76   36 22642 5347 14587 4149 3907    3 18142  161 14590 4161   914  19664  False False
+
+By chart, 5R: versions making money / all, average $ a trade, cost of the spread in % of the stop
+1m GOLD H 1 / 22, $-294, spread 35%
+1m ASIA 0 / 22, $-372, spread 35%
+1m ALL 0 / 22, $-349, spread 35%
+3m GOLD H 0 / 22, $-183, spread 24%
+3m ASIA 1 / 22, $-241, spread 24%
+3m ALL 0 / 22, $-247, spread 24%
+5m GOLD H 2 / 22, $-161, spread 19%
+5m ASIA 3 / 22, $-185, spread 19%
+5m ALL 1 / 22, $-204, spread 19%
+15m GOLD H 10 / 22, $11, spread 12%
+15m ASIA 5 / 22, $-108, spread 12%
+15m ALL 7 / 22, $-90, spread 12%
+30m GOLD H 7 / 22, $-73, spread 8%
+30m ASIA 3 / 22, $-133, spread 8%
+30m ALL 5 / 22, $-112, spread 8%
+1h GOLD H 9 / 51, $-113, spread 7%
+1h ASIA 19 / 51, $-73, spread 7%
+1h ALL 11 / 51, $-124, spread 7%
+4h ALL 30 / 102, $-122, spread 6%
+
+5R, best of hours per market and chart: total $ (GOLD H | ALL)
+GOLD H
+tf              1m     3m     5m    15m   30m    1h  4h
+sym                                                    
+AUDCAD         NaN    NaN    NaN    NaN   NaN -24.0 NaN
+AUDCHF         NaN    NaN    NaN    NaN   NaN -51.0 NaN
+AUDJPY         NaN    NaN    NaN    NaN   NaN  -1.0 NaN
+AUDNZD         NaN    NaN    NaN    NaN   NaN -18.0 NaN
+AUDUSD     -1110.0 -252.0 -132.0   -6.0   9.0   8.0 NaN
+AUS200CASH  -301.0  -92.0  -69.0  -17.0  -6.0 -12.0 NaN
+BRENTCASH      NaN    NaN    NaN    NaN   NaN  -8.0 NaN
+BTCUSD      -612.0  -93.0  -67.0   12.0  35.0  26.0 NaN
+CA60CASH    -150.0  -40.0  -43.0  -11.0  -6.0  -3.0 NaN
+CADCHF         NaN    NaN    NaN    NaN   NaN -19.0 NaN
+CADJPY         NaN    NaN    NaN    NaN   NaN -10.0 NaN
+CHFJPY         NaN    NaN    NaN    NaN   NaN -12.0 NaN
+ETHUSD     -1359.0 -310.0 -164.0    2.0  -9.0  13.0 NaN
+EU50CASH    -195.0  -83.0  -69.0   16.0 -10.0 -19.0 NaN
+EURAUD         NaN    NaN    NaN    NaN   NaN -33.0 NaN
+EURCAD         NaN    NaN    NaN    NaN   NaN   9.0 NaN
+EURCHF         NaN    NaN    NaN    NaN   NaN -34.0 NaN
+EURGBP         NaN    NaN    NaN    NaN   NaN  -4.0 NaN
+EURJPY         NaN    NaN    NaN    NaN   NaN -13.0 NaN
+EURNZD         NaN    NaN    NaN    NaN   NaN  -8.0 NaN
+EURUSD      -678.0 -105.0  -18.0  -48.0 -22.0 -12.0 NaN
+FRA40CASH   -388.0 -147.0  -51.0   -4.0  15.0  -0.0 NaN
+GBPAUD         NaN    NaN    NaN    NaN   NaN -10.0 NaN
+GBPCAD         NaN    NaN    NaN    NaN   NaN  -2.0 NaN
+GBPCHF         NaN    NaN    NaN    NaN   NaN -17.0 NaN
+GBPJPY         NaN    NaN    NaN    NaN   NaN   0.0 NaN
+GBPNZD         NaN    NaN    NaN    NaN   NaN  -6.0 NaN
+GBPUSD      -530.0  -34.0  -35.0   10.0   6.0 -12.0 NaN
+GER40CASH     10.0  -28.0   24.0   46.0   5.0 -12.0 NaN
+GOLD        -450.0 -107.0  -66.0  104.0 -10.0  -2.0 NaN
+HK50CASH    -522.0 -160.0 -142.0  -22.0 -15.0 -10.0 NaN
+JP225CASH   -154.0   -9.0  -15.0    5.0  10.0  16.0 NaN
+NGASCASH       NaN    NaN    NaN    NaN   NaN  10.0 NaN
+NZDCAD         NaN    NaN    NaN    NaN   NaN -20.0 NaN
+NZDCHF         NaN    NaN    NaN    NaN   NaN -23.0 NaN
+NZDJPY         NaN    NaN    NaN    NaN   NaN  -4.0 NaN
+NZDUSD     -1254.0 -320.0 -164.0  -15.0 -47.0 -11.0 NaN
+OILCASH        NaN    NaN    NaN    NaN   NaN  -3.0 NaN
+SILVER         NaN    NaN    NaN    NaN   NaN -14.0 NaN
+UK100CASH   -279.0 -111.0 -107.0   -1.0 -12.0 -19.0 NaN
+US100CASH   -113.0  -41.0  -25.0   10.0 -15.0  -4.0 NaN
+US2000CASH  -377.0  -39.0  -25.0  -22.0 -18.0  -2.0 NaN
+US30CASH    -186.0   -0.0    1.0   13.0 -34.0   1.0 NaN
+US500CASH   -272.0  -54.0  -27.0    8.0 -27.0  10.0 NaN
+USDCAD      -856.0 -187.0  -99.0  -21.0  -8.0  -2.0 NaN
+USDCHF     -1048.0 -211.0 -127.0  -15.0 -15.0 -15.0 NaN
+USDJPY      -465.0 -111.0  -18.0   -7.0   6.0 -22.0 NaN
+XAUEUR         NaN    NaN    NaN    NaN   NaN -14.0 NaN
+XAUJPY         NaN    NaN    NaN    NaN   NaN  -7.0 NaN
+XPDUSD         NaN    NaN    NaN    NaN   NaN -22.0 NaN
+XPTUSD         NaN    NaN    NaN    NaN   NaN -15.0 NaN
+ALL
+tf              1m      3m     5m    15m   30m    1h    4h
+sym                                                       
+1INCHUSD       NaN     NaN    NaN    NaN   NaN   NaN -14.0
+AAVEUSD        NaN     NaN    NaN    NaN   NaN   NaN -11.0
+ADAUSD         NaN     NaN    NaN    NaN   NaN   NaN   1.0
+ALGOUSD        NaN     NaN    NaN    NaN   NaN   NaN -14.0
+APEUSD         NaN     NaN    NaN    NaN   NaN   NaN  -3.0
+APTUSD         NaN     NaN    NaN    NaN   NaN   NaN -17.0
+ARBUSD         NaN     NaN    NaN    NaN   NaN   NaN  -0.0
+ATOMUSD        NaN     NaN    NaN    NaN   NaN   NaN  -8.0
+AUDCAD         NaN     NaN    NaN    NaN   NaN -68.0  -6.0
+AUDCHF         NaN     NaN    NaN    NaN   NaN -79.0  -3.0
+AUDJPY         NaN     NaN    NaN    NaN   NaN -15.0 -10.0
+AUDNZD         NaN     NaN    NaN    NaN   NaN -30.0  16.0
+AUDUSD     -3467.0 -1009.0 -538.0 -110.0 -32.0 -19.0  -1.0
+AUS200CASH  -939.0  -232.0 -162.0  -22.0 -10.0 -16.0 -18.0
+AVAXUSD        NaN     NaN    NaN    NaN   NaN   NaN   0.0
+AXSUSD         NaN     NaN    NaN    NaN   NaN   NaN  -7.0
+BATUSD         NaN     NaN    NaN    NaN   NaN   NaN -13.0
+BCHUSD         NaN     NaN    NaN    NaN   NaN   NaN -20.0
+BRENTCASH      NaN     NaN    NaN    NaN   NaN  -5.0  11.0
+BTCUSD     -2460.0  -307.0 -127.0  -37.0  11.0  41.0  16.0
+BTGUSD         NaN     NaN    NaN    NaN   NaN   NaN -12.0
+CA60CASH    -500.0  -148.0  -91.0  -40.0 -23.0 -21.0  -3.0
+CADCHF         NaN     NaN    NaN    NaN   NaN -61.0 -26.0
+CADJPY         NaN     NaN    NaN    NaN   NaN -38.0  10.0
+CHFJPY         NaN     NaN    NaN    NaN   NaN -36.0  -8.0
+CHZUSD         NaN     NaN    NaN    NaN   NaN   NaN  -2.0
+COMPUSD        NaN     NaN    NaN    NaN   NaN   NaN -16.0
+CRVUSD         NaN     NaN    NaN    NaN   NaN   NaN  -2.0
+DASHUSD        NaN     NaN    NaN    NaN   NaN   NaN -11.0
+DOGEUSD        NaN     NaN    NaN    NaN   NaN   NaN -11.0
+DOTUSD         NaN     NaN    NaN    NaN   NaN   NaN  17.0
+EGLDUSD        NaN     NaN    NaN    NaN   NaN   NaN -11.0
+ENJUSD         NaN     NaN    NaN    NaN   NaN   NaN  -8.0
+EOSUSD         NaN     NaN    NaN    NaN   NaN   NaN -11.0
+ETCUSD         NaN     NaN    NaN    NaN   NaN   NaN  10.0
+ETHUSD     -4285.0 -1060.0 -445.0  -44.0 -20.0  10.0  -9.0
+EU50CASH    -464.0  -216.0  -82.0   18.0  -9.0 -31.0  -4.0
+EURAUD         NaN     NaN    NaN    NaN   NaN -32.0   4.0
+EURCAD         NaN     NaN    NaN    NaN   NaN   9.0 -31.0
+EURCHF         NaN     NaN    NaN    NaN   NaN -69.0 -19.0
+EURGBP         NaN     NaN    NaN    NaN   NaN -17.0 -31.0
+EURJPY         NaN     NaN    NaN    NaN   NaN -40.0  18.0
+EURNZD         NaN     NaN    NaN    NaN   NaN -12.0 -11.0
+EURUSD     -2958.0  -657.0 -416.0 -111.0 -27.0 -14.0  -4.0
+FETUSD         NaN     NaN    NaN    NaN   NaN   NaN -21.0
+FILUSD         NaN     NaN    NaN    NaN   NaN   NaN  -6.0
+FLOWUSD        NaN     NaN    NaN    NaN   NaN   NaN  -9.0
+FRA40CASH   -825.0  -256.0 -157.0  -34.0  11.0  -7.0   6.0
+GBPAUD         NaN     NaN    NaN    NaN   NaN  -5.0   2.0
+GBPCAD         NaN     NaN    NaN    NaN   NaN -31.0 -12.0
+GBPCHF         NaN     NaN    NaN    NaN   NaN -45.0 -11.0
+GBPJPY         NaN     NaN    NaN    NaN   NaN  14.0 -16.0
+GBPNZD         NaN     NaN    NaN    NaN   NaN -29.0   3.0
+GBPUSD     -2519.0  -628.0 -350.0    4.0 -17.0 -11.0  -3.0
+GER40CASH   -632.0  -210.0  -15.0   11.0   2.0 -33.0   2.0
+GOLD       -1675.0  -273.0 -163.0   82.0 -22.0  29.0 -10.0
+GRTUSD         NaN     NaN    NaN    NaN   NaN   NaN  -9.0
+HK50CASH    -861.0  -189.0 -205.0  -14.0   3.0   7.0  -8.0
+ICPUSD         NaN     NaN    NaN    NaN   NaN   NaN -11.0
+IMXUSD         NaN     NaN    NaN    NaN   NaN   NaN   8.0
+JP225CASH   -401.0   -17.0  -71.0    9.0   9.0   4.0  -6.0
+LDOUSD         NaN     NaN    NaN    NaN   NaN   NaN -12.0
+LINKUSD        NaN     NaN    NaN    NaN   NaN   NaN   5.0
+LRCUSD         NaN     NaN    NaN    NaN   NaN   NaN -20.0
+LTCUSD         NaN     NaN    NaN    NaN   NaN   NaN -21.0
+MANAUSD        NaN     NaN    NaN    NaN   NaN   NaN  15.0
+MATICUSD       NaN     NaN    NaN    NaN   NaN   NaN -12.0
+NEARUSD        NaN     NaN    NaN    NaN   NaN   NaN -14.0
+NGASCASH       NaN     NaN    NaN    NaN   NaN -11.0  -1.0
+NZDCAD         NaN     NaN    NaN    NaN   NaN -59.0 -28.0
+NZDCHF         NaN     NaN    NaN    NaN   NaN -72.0 -45.0
+NZDJPY         NaN     NaN    NaN    NaN   NaN -32.0 -18.0
+NZDUSD     -4227.0 -1183.0 -656.0 -118.0 -59.0 -17.0 -18.0
+OILCASH        NaN     NaN    NaN    NaN   NaN   4.0   7.0
+OPUSD          NaN     NaN    NaN    NaN   NaN   NaN   3.0
+SANDUSD        NaN     NaN    NaN    NaN   NaN   NaN   9.0
+SHIBUSD        NaN     NaN    NaN    NaN   NaN   NaN  -9.0
+SILVER         NaN     NaN    NaN    NaN   NaN -20.0   8.0
+SNXUSD         NaN     NaN    NaN    NaN   NaN   NaN -14.0
+SOLUSD         NaN     NaN    NaN    NaN   NaN   NaN   8.0
+STORJUSD       NaN     NaN    NaN    NaN   NaN   NaN -22.0
+STXUSD         NaN     NaN    NaN    NaN   NaN   NaN  -9.0
+SUSHIUSD       NaN     NaN    NaN    NaN   NaN   NaN -17.0
+UK100CASH  -1751.0  -512.0 -326.0  -57.0 -64.0 -41.0 -20.0
+UMAUSD         NaN     NaN    NaN    NaN   NaN   NaN -12.0
+UNIUSD         NaN     NaN    NaN    NaN   NaN   NaN  -5.0
+US100CASH   -415.0   -61.0  -17.0   38.0 -30.0  -9.0  12.0
+US2000CASH -1172.0  -272.0 -135.0  -99.0 -45.0 -26.0   1.0
+US30CASH    -880.0  -101.0   40.0  -22.0 -39.0   5.0  17.0
+US500CASH   -629.0  -155.0   -6.0    5.0 -29.0  -4.0   4.0
+USDCAD     -3260.0  -838.0 -516.0 -122.0 -40.0  15.0 -36.0
+USDCHF     -3783.0 -1108.0 -640.0 -157.0 -91.0 -31.0   3.0
+USDJPY     -2034.0  -608.0 -230.0  -53.0 -68.0 -41.0  -4.0
+XAUEUR         NaN     NaN    NaN    NaN   NaN  -2.0  -8.0
+XAUJPY         NaN     NaN    NaN    NaN   NaN   4.0   0.0
+XLMUSD         NaN     NaN    NaN    NaN   NaN   NaN -17.0
+XPDUSD         NaN     NaN    NaN    NaN   NaN -26.0  -3.0
+XPTUSD         NaN     NaN    NaN    NaN   NaN -28.0   7.0
+XRPUSD         NaN     NaN    NaN    NaN   NaN   NaN  -4.0
+XTZUSD         NaN     NaN    NaN    NaN   NaN   NaN  -1.0
+ZECUSD         NaN     NaN    NaN    NaN   NaN   NaN   3.0
+ZRXUSD         NaN     NaN    NaN    NaN   NaN   NaN -11.0

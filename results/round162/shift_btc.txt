@@ -1,0 +1,9 @@
+BTCUSD 4h 2R candles 0 min later: 69 trades 45% $19,473 drop 3,143
+BTCUSD 4h 2R candles 30 min later: 77 trades 36% $8,140 drop 7,072
+BTCUSD 4h 2R candles 60 min later: 50 trades 34% $1,946 drop 8,289
+BTCUSD 4h 2R candles 90 min later: 71 trades 39% $10,993 drop 8,729
+BTCUSD 4h 2R candles 120 min later: 71 trades 32% $3,098 drop 10,059
+BTCUSD 4h 2R candles 150 min later: 70 trades 37% $8,882 drop 7,240
+BTCUSD 4h 2R candles 180 min later: 61 trades 36% $5,141 drop 9,967
+BTCUSD 4h 2R candles 210 min later: 71 trades 34% $1,523 drop 8,576
+average of the shifted ones 5675 up in 7 of 7

@@ -1,0 +1,42 @@
+
+## FTMO $10K exam 0.03 after 0.0175
+  17-22    3m 17 6m 69 12m 97 fail 3 mid 5.0 first pay 5.6 lost after 0 | kept 6m 166 12m 1185 mid 1139 24m 3303 | none at 12m 4%
+  23-      3m 17 6m 72 12m 100 fail 0 mid 4.9 first pay 6.0 lost after 0 | kept 6m 148 12m 1195 mid 1149 24m 3262 | none at 12m 1%
+  23- .05  3m 14 6m 59 12m 97 fail 1 mid 5.6 first pay 6.5 lost after 0 | kept 6m 60 12m 902 mid 836 24m 2699 | none at 12m 4%
+  23- .15  3m 5 6m 24 12m 64 fail 12 mid 8.5 first pay 9.6 lost after 0 | kept 6m -51 12m 294 mid 84 24m 1212 | none at 12m 39%
+
+## FTMO $25K exam 0.03 after 0.0175
+  17-22    3m 33 6m 83 12m 94 fail 6 mid 3.6 first pay 4.6 lost after 0 | kept 6m 865 12m 3746 mid 3537 24m 9370 | none at 12m 6%
+  23-      3m 33 6m 95 12m 100 fail 0 mid 4.0 first pay 5.0 lost after 0 | kept 6m 783 12m 3714 mid 3393 24m 9364 | none at 12m 0%
+  23- .05  3m 22 6m 83 12m 97 fail 0 mid 4.7 first pay 5.9 lost after 0 | kept 6m 438 12m 2941 mid 2736 24m 7798 | none at 12m 3%
+  23- .15  3m 16 6m 46 12m 87 fail 12 mid 5.9 first pay 7.9 lost after 0 | kept 6m -24 12m 1204 mid 979 24m 4062 | none at 12m 17%
+
+## FTMO $10K, 3% day version exam 0.03 after 0.0175
+  17-22    3m 13 6m 66 12m 96 fail 3 mid 5.1 first pay 5.8 lost after 0 | kept 6m 134 12m 1129 mid 1034 24m 3248 | none at 12m 4%
+  23-      3m 17 6m 61 12m 83 fail 16 mid 4.7 first pay 5.9 lost after 0 | kept 6m 105 12m 944 mid 1030 24m 2423 | none at 12m 18%
+  23- .05  3m 14 6m 54 12m 82 fail 17 mid 5.2 first pay 6.2 lost after 0 | kept 6m 39 12m 717 mid 642 24m 1993 | none at 12m 21%
+  23- .15  3m 5 6m 21 12m 42 fail 43 mid 6.2 first pay 9.0 lost after 0 | kept 6m -60 12m 186 mid -105 24m 340 | none at 12m 66%
+
+## The5ers $10K exam 0.03 after 0.0175
+  17-22    3m 25 6m 80 12m 97 fail 3 mid 4.2 first pay 5.2 lost after 0 | kept 6m 251 12m 1296 mid 1219 24m 3416 | none at 12m 3%
+  23-      3m 25 6m 84 12m 100 fail 0 mid 4.6 first pay 5.5 lost after 0 | kept 6m 208 12m 1289 mid 1177 24m 3364 | none at 12m 0%
+  23- .05  3m 22 6m 68 12m 97 fail 0 mid 5.1 first pay 6.3 lost after 0 | kept 6m 133 12m 986 mid 972 24m 2775 | none at 12m 4%
+  23- .15  3m 16 6m 41 12m 79 fail 5 mid 6.8 first pay 9.2 lost after 0 | kept 6m 1 12m 405 mid 345 24m 1478 | none at 12m 29%
+
+## The5ers $25K exam 0.03 after 0.0175
+  17-22    3m 47 6m 86 12m 94 fail 6 mid 3.0 first pay 4.1 lost after 0 | kept 6m 1098 12m 3990 mid 3756 24m 9554 | none at 12m 6%
+  23-      3m 41 6m 97 12m 100 fail 0 mid 3.3 first pay 4.6 lost after 0 | kept 6m 1063 12m 3936 mid 3790 24m 9609 | none at 12m 0%
+  23- .05  3m 30 6m 91 12m 100 fail 0 mid 4.2 first pay 5.1 lost after 0 | kept 6m 691 12m 3136 mid 2995 24m 7957 | none at 12m 0%
+  23- .15  3m 20 6m 54 12m 87 fail 13 mid 5.3 first pay 6.8 lost after 0 | kept 6m 164 12m 1459 mid 1096 24m 4230 | none at 12m 16%
+
+## FundedNext $15K exam 0.03 after 0.0175
+  17-22    3m 41 6m 87 12m 95 fail 5 mid 3.3 first pay 4.4 lost after 0 | kept 6m 587 12m 2285 mid 2212 24m 5545 | none at 12m 5%
+  23-      3m 32 6m 96 12m 100 fail 0 mid 3.8 first pay 5.0 lost after 0 | kept 6m 564 12m 2336 mid 2094 24m 5865 | none at 12m 0%
+  23- .05  3m 28 6m 87 12m 97 fail 0 mid 4.4 first pay 5.5 lost after 0 | kept 6m 309 12m 1808 mid 1707 24m 4824 | none at 12m 3%
+  23- .15  3m 16 6m 51 12m 87 fail 13 mid 5.5 first pay 7.3 lost after 0 | kept 6m 56 12m 825 mid 583 24m 2566 | none at 12m 17%
+
+## FundedNext $6K exam 0.03 after 0.0175
+  17-22    3m 25 6m 79 12m 97 fail 2 mid 4.3 first pay 5.3 lost after 0 | kept 6m 214 12m 1059 mid 965 24m 2776 | none at 12m 3%
+  23-      3m 24 6m 82 12m 100 fail 0 mid 4.6 first pay 5.5 lost after 0 | kept 6m 184 12m 1055 mid 984 24m 2757 | none at 12m 0%
+  23- .05  3m 17 6m 70 12m 97 fail 0 mid 5.0 first pay 6.0 lost after 0 | kept 6m 120 12m 813 mid 753 24m 2306 | none at 12m 5%
+  23- .15  3m 14 6m 38 12m 84 fail 4 mid 7.6 first pay 9.2 lost after 50 | kept 6m 7 12m 369 mid 267 24m 1320 | none at 12m 30%

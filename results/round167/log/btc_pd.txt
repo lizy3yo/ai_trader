@@ -1,0 +1,35 @@
+yesterday break 15m 1.5/2 $12      n 2281 win 42% avg +0.110R t +3.9 periods +151 +45 +56 drop 32 years up 9/10
+   {2017: 30, 2018: 14, 2019: 35, 2020: 49, 2021: 34, 2022: -11, 2023: 42, 2024: 3, 2025: 39, 2026: 17}
+  $6                               n 2281 win 42% avg +0.124R t +4.4 periods +164 +53 +65 drop 31 years up 9/10
+  $18                              n 2281 win 42% avg +0.096R t +3.4 periods +137 +36 +46 drop 34 years up 8/10
+  XM $40                           n 2281 win 41% avg +0.046R t +1.6 periods +88 +5 +11 drop 39 years up 7/10
+  $12 1 min late                   n 2280 win 40% avg +0.068R t +2.4 periods +101 +14 +40 drop 41 years up 9/10
+  $12 5 min late                   n 2280 win 40% avg +0.069R t +2.5 periods +80 +38 +40 drop 46 years up 8/10
+yesterday break 15m 1/2 $12        n 2281 win 39% avg +0.092R t +3.1 periods +172 +12 +26 drop 34 years up 8/10
+   {2017: 2, 2018: 16, 2019: 53, 2020: 33, 2021: 55, 2022: 13, 2023: 15, 2024: -2, 2025: 32, 2026: -7}
+  $6                               n 2281 win 39% avg +0.113R t +3.7 periods +192 +25 +40 drop 32 years up 10/10
+  $18                              n 2281 win 39% avg +0.071R t +2.4 periods +151 -0 +11 drop 35 years up 7/10
+  XM $40                           n 2281 win 39% avg -0.005R t -0.2 periods +77 -47 -42 drop 110 years up 3/10
+  $12 1 min late                   n 2280 win 37% avg +0.034R t +1.1 periods +105 -28 +1 drop 64 years up 7/10
+  $12 5 min late                   n 2280 win 37% avg +0.041R t +1.4 periods +101 -7 -1 drop 58 years up 6/10
+yesterday break 5m 1.5/2 $12       n 2364 win 37% avg +0.031R t +1.0 periods +111 +18 -56 drop 92 years up 5/10
+   {2017: 9, 2018: 26, 2019: -2, 2020: 34, 2021: 49, 2022: -6, 2023: 41, 2024: -23, 2025: -24, 2026: -31}
+  $6                               n 2364 win 37% avg +0.054R t +1.8 periods +134 +32 -39 drop 72 years up 6/10
+  $18                              n 2364 win 37% avg +0.008R t +0.3 periods +88 +4 -73 drop 112 years up 5/10
+  XM $40                           n 2364 win 37% avg -0.076R t -2.5 periods +2 -48 -135 drop 223 years up 4/10
+  $12 1 min late                   n 2362 win 36% avg +0.008R t +0.3 periods +89 -28 -43 drop 98 years up 5/10
+  $12 5 min late                   n 2362 win 38% avg +0.052R t +1.8 periods +152 -4 -26 drop 57 years up 5/10
+evening range 60 fade 4/1.5 $12    n 1890 win 52% avg +0.035R t +2.5 periods +38 +15 +12 drop 11 years up 8/10
+   {2017: 8, 2018: -2, 2019: 18, 2020: -5, 2021: 13, 2022: 6, 2023: 4, 2024: 11, 2025: 7, 2026: 5}
+  $6                               n 1890 win 52% avg +0.041R t +3.0 periods +42 +19 +16 drop 10 years up 8/10
+  $18                              n 1890 win 52% avg +0.028R t +2.1 periods +34 +11 +9 drop 12 years up 8/10
+  XM $40                           n 1890 win 49% avg +0.006R t +0.4 periods +19 -2 -6 drop 20 years up 5/10
+  $12 1 min late                   n 1891 win 52% avg +0.034R t +2.5 periods +39 +15 +10 drop 11 years up 8/10
+  $12 5 min late                   n 1889 win 52% avg +0.029R t +2.1 periods +34 +11 +10 drop 10 years up 9/10
+evening range 15 fade 5m 4/1.5 $12 n 2524 win 48% avg +0.026R t +1.4 periods +92 +5 -30 drop 59 years up 6/10
+   {2017: 8, 2018: -5, 2019: 24, 2020: 25, 2021: 33, 2022: 7, 2023: -7, 2024: 11, 2025: -15, 2026: -16}
+  $6                               n 2524 win 48% avg +0.038R t +2.0 periods +102 +14 -21 drop 53 years up 6/10
+  $18                              n 2524 win 48% avg +0.014R t +0.8 periods +81 -4 -40 drop 66 years up 6/10
+  XM $40                           n 2524 win 46% avg -0.029R t -1.5 periods +42 -39 -76 drop 132 years up 4/10
+  $12 1 min late                   n 2524 win 48% avg +0.020R t +1.0 periods +92 +0 -42 drop 68 years up 5/10
+  $12 5 min late                   n 2520 win 49% avg +0.021R t +1.1 periods +87 +7 -41 drop 64 years up 5/10

@@ -1,0 +1,40 @@
+A 4m 20/50                   n  2639 win 17% avg -0.014R tot -36 periods -13 +34 -57 t -0.3 drop 103R years up 3/10
+A 4m 8/13                    n  5064 win 18% avg +0.046R tot +235 periods +177 -69 +127 t 1.4 drop 108R years up 6/10
+A 4m 8/21                    n  4498 win 18% avg +0.057R tot +258 periods +152 +19 +87 t 1.7 drop 71R years up 6/10
+A 4m 13/21                   n  4135 win 17% avg +0.026R tot +108 periods +72 +19 +17 t 0.7 drop 115R years up 7/10
+A 4m 3/34                    n  4405 win 18% avg +0.078R tot +344 periods +276 +17 +51 t 2.3 drop 64R years up 7/10
+A 4m 9/21                    n  4405 win 18% avg +0.053R tot +234 periods +157 +46 +30 t 1.5 drop 84R years up 6/10
+   4m, 175 pairs one at a time: up 86%, all periods 19%, median avg +0.030R, median t 0.8, best t 2.2
+   random entries, same checks: n 1875 avg 0.008 t middle 0.2 best of 200 2.5
+A 4m 20/50 2x cost           n  2641 win 16% avg -0.046R tot -122 periods -66 +20 -76 t -1.1 drop 149R years up 3/10
+A 4m 8/13 2x cost            n  5113 win 17% avg +0.016R tot +83 periods +77 -104 +110 t 0.5 drop 143R years up 6/10
+A 4m 8/21 2x cost            n  4540 win 17% avg +0.029R tot +132 periods +54 -0 +78 t 0.9 drop 128R years up 5/10
+A 4m 13/21 2x cost           n  4170 win 17% avg -0.015R tot -64 periods -12 -45 -7 t -0.4 drop 156R years up 3/10
+A 4m 3/34 2x cost            n  4477 win 18% avg +0.050R tot +225 periods +207 -6 +24 t 1.5 drop 73R years up 7/10
+A 4m 9/21 2x cost            n  4439 win 17% avg +0.025R tot +110 periods +87 +13 +10 t 0.7 drop 112R years up 5/10
+A 4m 20/50 1 min late        n  2595 win 17% avg +0.004R tot +11 periods +16 +45 -49 t 0.1 drop 93R years up 4/10
+A 4m 8/13 1 min late         n  5002 win 18% avg +0.037R tot +185 periods +204 -82 +63 t 1.2 drop 126R years up 6/10
+A 4m 8/21 1 min late         n  4443 win 18% avg +0.045R tot +200 periods +135 +15 +49 t 1.3 drop 75R years up 7/10
+A 4m 13/21 1 min late        n  4087 win 17% avg +0.014R tot +59 periods +91 -30 -2 t 0.4 drop 83R years up 6/10
+A 4m 3/34 1 min late         n  4377 win 18% avg +0.060R tot +264 periods +220 -8 +51 t 1.7 drop 88R years up 8/10
+A 4m 9/21 1 min late         n  4322 win 18% avg +0.046R tot +198 periods +125 +40 +33 t 1.3 drop 94R years up 7/10
+A 5m 20/50                   n  2053 win 17% avg +0.009R tot +18 periods +7 +35 -24 t 0.2 drop 117R years up 6/10
+A 5m 8/13                    n  4054 win 18% avg +0.077R tot +314 periods +242 +15 +57 t 2.1 drop 63R years up 10/10
+A 5m 8/21                    n  3653 win 18% avg +0.047R tot +170 periods +100 +67 +3 t 1.2 drop 66R years up 8/10
+A 5m 13/21                   n  3284 win 18% avg +0.033R tot +107 periods +136 -5 -24 t 0.8 drop 66R years up 7/10
+A 5m 3/34                    n  3673 win 18% avg +0.067R tot +247 periods +184 +23 +41 t 1.8 drop 66R years up 8/10
+A 5m 9/21                    n  3591 win 17% avg +0.029R tot +103 periods +72 +29 +2 t 0.8 drop 69R years up 6/10
+   5m, 175 pairs one at a time: up 98%, all periods 23%, median avg +0.040R, median t 0.9, best t 2.4
+   random entries, same checks: n 1819 avg 0.027 t middle 0.6 best of 200 3.2
+A 5m 20/50 2x cost           n  2061 win 17% avg -0.013R tot -26 periods -38 +35 -24 t -0.3 drop 132R years up 6/10
+A 5m 8/13 2x cost            n  4086 win 18% avg +0.043R tot +174 periods +150 -23 +48 t 1.2 drop 71R years up 8/10
+A 5m 8/21 2x cost            n  3690 win 17% avg +0.015R tot +55 periods +35 +43 -23 t 0.4 drop 94R years up 6/10
+A 5m 13/21 2x cost           n  3307 win 17% avg +0.001R tot +3 periods +56 -13 -41 t 0.0 drop 79R years up 7/10
+A 5m 3/34 2x cost            n  3739 win 18% avg +0.035R tot +133 periods +100 +8 +24 t 1.0 drop 72R years up 6/10
+A 5m 9/21 2x cost            n  3635 win 17% avg -0.006R tot -23 periods -6 +4 -20 t -0.2 drop 123R years up 5/10
+A 5m 20/50 1 min late        n  2033 win 17% avg +0.028R tot +56 periods +41 +48 -32 t 0.6 drop 88R years up 5/10
+A 5m 8/13 1 min late         n  4014 win 18% avg +0.044R tot +176 periods +178 -68 +66 t 1.2 drop 107R years up 7/10
+A 5m 8/21 1 min late         n  3643 win 17% avg +0.031R tot +113 periods +120 +35 -42 t 0.8 drop 88R years up 6/10
+A 5m 13/21 1 min late        n  3280 win 17% avg +0.022R tot +71 periods +98 +19 -47 t 0.5 drop 88R years up 7/10
+A 5m 3/34 1 min late         n  3637 win 18% avg +0.061R tot +221 periods +154 +21 +45 t 1.6 drop 61R years up 7/10
+A 5m 9/21 1 min late         n  3590 win 17% avg +0.031R tot +111 periods +97 +10 +5 t 0.8 drop 70R years up 7/10

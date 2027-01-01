@@ -1,0 +1,9 @@
+GOLD 15m 5R candles 0 min later: 182 trades 30% $103,537 drop 7,241
+GOLD 15m 5R candles 1 min later: 188 trades 23% $43,901 drop 14,921
+GOLD 15m 5R candles 3 min later: 181 trades 27% $75,012 drop 11,924
+GOLD 15m 5R candles 5 min later: 154 trades 21% $29,051 drop 14,159
+GOLD 15m 5R candles 7 min later: 167 trades 22% $33,019 drop 8,507
+GOLD 15m 5R candles 9 min later: 160 trades 20% $20,483 drop 9,473
+GOLD 15m 5R candles 11 min later: 174 trades 22% $34,761 drop 12,966
+GOLD 15m 5R candles 13 min later: 166 trades 23% $40,269 drop 16,725
+average of the shifted ones 39500 up in 7 of 7

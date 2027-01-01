@@ -1,0 +1,143 @@
+  GOLD 5m: 330350 signals so far
+  GOLD 15m: 441535 signals so far
+  GOLD 1h: 467927 signals so far
+  BTCUSD 5m: 360009 signals so far
+  BTCUSD 15m: 482454 signals so far
+  BTCUSD 1h: 512954 signals so far
+  ETHUSD 5m: 29114 signals so far
+  ETHUSD 15m: 57940 signals so far
+  ETHUSD 1h: 76352 signals so far
+  EURUSD 5m: 223576 signals so far
+  EURUSD 15m: 329455 signals so far
+  EURUSD 1h: 357723 signals so far
+  GBPUSD 5m: 255130 signals so far
+  GBPUSD 15m: 366591 signals so far
+  GBPUSD 1h: 395428 signals so far
+  USDJPY 5m: 241398 signals so far
+  USDJPY 15m: 352078 signals so far
+  USDJPY 1h: 381496 signals so far
+  USDCHF 5m: 241648 signals so far
+  USDCHF 15m: 352952 signals so far
+  USDCHF 1h: 383018 signals so far
+  USDCAD 5m: 211913 signals so far
+  USDCAD 15m: 319001 signals so far
+  USDCAD 1h: 347177 signals so far
+  AUDUSD 5m: 294151 signals so far
+  AUDUSD 15m: 408674 signals so far
+  AUDUSD 1h: 437239 signals so far
+  NZDUSD 5m: 293102 signals so far
+  NZDUSD 15m: 408527 signals so far
+  NZDUSD 1h: 437000 signals so far
+Round 104: the video trader's EMA rejection entry + trailing stops - today's XM costs, $ = R x $33 a trade
+Signals: 3,597,884. B = 2017-22, C = 2023-24, E = 2025-26. Tables pool everything else.
+
+=================== by exit (does a trailing stop help?)
+  FX     T1   swing trail (hers)               B $ -7.24  C $ -6.98  E $ -7.42  win 20%
+  FX     T2   close back over EMA              B $ -7.63  C $ -7.35  E $ -7.59  win 20%
+  FX     T3   ATR trail 3x                     B $ -7.34  C $ -7.26  E $ -7.51  win 20%
+  FX     T4   fixed 2R, no trail               B $ -7.05  C $ -6.41  E $ -7.04  win 27%
+  FX     T5   break-even at 1R + swing trail   B $ -6.80  C $ -6.62  E $ -6.98  win 15%
+
+  GOLD   T1   swing trail (hers)               B $ -2.76  C $ -2.38  E $ +0.98  win 20%
+  GOLD   T2   close back over EMA              B $ -3.46  C $ -2.80  E $ -0.63  win 22%
+  GOLD   T3   ATR trail 3x                     B $ -3.24  C $ -2.74  E $ +0.13  win 21%
+  GOLD   T4   fixed 2R, no trail               B $ -3.09  C $ -2.14  E $ -1.74  win 31%
+  GOLD   T5   break-even at 1R + swing trail   B $ -2.64  C $ -2.20  E $ +0.91  win 15%
+
+  CRYPTO T1   swing trail (hers)               B $ -0.79  C $ -1.29  E $ -0.58  win 20%
+  CRYPTO T2   close back over EMA              B $ -2.11  C $ -2.39  E $ -1.63  win 21%
+  CRYPTO T3   ATR trail 3x                     B $ -1.57  C $ -1.13  E $ -1.07  win 20%
+  CRYPTO T4   fixed 2R, no trail               B $ -2.78  C $ -2.15  E $ -2.82  win 31%
+  CRYPTO T5   break-even at 1R + swing trail   B $ -1.00  C $ -0.88  E $ -0.68  win 15%
+
+=================== by EMA length
+  FX     5    EMA 5                            B $ -7.42  C $ -7.20  E $ -7.71  win 20%
+  FX     8    EMA 8                            B $ -7.39  C $ -7.09  E $ -7.49  win 20%
+  FX     9    EMA 9                            B $ -7.36  C $ -6.96  E $ -7.37  win 20%
+  FX     10   EMA 10                           B $ -7.36  C $ -6.90  E $ -7.21  win 20%
+  FX     13   EMA 13                           B $ -7.45  C $ -6.96  E $ -7.30  win 20%
+  FX     20   EMA 20                           B $ -7.18  C $ -7.08  E $ -7.34  win 20%
+  FX     21   EMA 21                           B $ -7.07  C $ -7.04  E $ -7.37  win 20%
+  FX     34   EMA 34                           B $ -6.77  C $ -6.59  E $ -7.01  win 20%
+  FX     50   EMA 50                           B $ -6.77  C $ -6.56  E $ -6.79  win 20%
+  FX     89   EMA 89                           B $ -6.68  C $ -5.99  E $ -6.75  win 19%
+  FX     100  EMA 100                          B $ -6.40  C $ -5.73  E $ -6.76  win 19%
+  FX     200  EMA 200                          B $ -5.98  C $ -7.25  E $ -6.26  win 19%
+
+  GOLD   5    EMA 5                            B $ -3.52  C $ -2.69  E $ +0.52  win 22%
+  GOLD   8    EMA 8                            B $ -3.38  C $ -2.68  E $ +0.70  win 22%
+  GOLD   9    EMA 9                            B $ -3.16  C $ -1.98  E $ +0.33  win 22%
+  GOLD   10   EMA 10                           B $ -2.90  C $ -2.10  E $ +0.07  win 22%
+  GOLD   13   EMA 13                           B $ -2.87  C $ -2.34  E $ -0.03  win 22%
+  GOLD   20   EMA 20                           B $ -2.54  C $ -2.90  E $ -0.91  win 22%
+  GOLD   21   EMA 21                           B $ -2.58  C $ -2.73  E $ -0.98  win 22%
+  GOLD   34   EMA 34                           B $ -2.14  C $ -1.70  E $ -1.24  win 22%
+  GOLD   50   EMA 50                           B $ -2.79  C $ -2.35  E $ -0.27  win 21%
+  GOLD   89   EMA 89                           B $ -3.60  C $ -2.25  E $ -0.81  win 20%
+  GOLD   100  EMA 100                          B $ -3.36  C $ -3.36  E $ -0.78  win 20%
+  GOLD   200  EMA 200                          B $ -3.27  C $ -3.33  E $ -1.21  win 20%
+
+  CRYPTO 5    EMA 5                            B $ -3.03  C $ -2.71  E $ -2.11  win 21%
+  CRYPTO 8    EMA 8                            B $ -2.68  C $ -1.89  E $ -1.15  win 21%
+  CRYPTO 9    EMA 9                            B $ -2.00  C $ -1.48  E $ -1.24  win 21%
+  CRYPTO 10   EMA 10                           B $ -1.83  C $ -1.86  E $ -1.12  win 21%
+  CRYPTO 13   EMA 13                           B $ -1.27  C $ -0.98  E $ -1.67  win 21%
+  CRYPTO 20   EMA 20                           B $ -1.22  C $ -1.08  E $ -1.74  win 21%
+  CRYPTO 21   EMA 21                           B $ -1.38  C $ -0.67  E $ -1.02  win 21%
+  CRYPTO 34   EMA 34                           B $ -0.15  C $ -0.64  E $ -0.16  win 21%
+  CRYPTO 50   EMA 50                           B $ +0.77  C $ -0.89  E $ -0.85  win 21%
+  CRYPTO 89   EMA 89                           B $ +0.41  C $ -0.89  E $ +0.28  win 21%
+  CRYPTO 100  EMA 100                          B $ +0.64  C $ -1.75  E $ -2.06  win 21%
+  CRYPTO 200  EMA 200                          B $ -1.31  C $ -2.21  E $ -3.03  win 20%
+
+=================== by bar size
+  FX     5m   5m                               B $ -7.76  C $ -7.23  E $ -7.65  win 20%
+  FX     15m  15m                              B $ -6.89  C $ -6.96  E $ -7.59  win 20%
+  FX     1h   1h                               B $ -3.61  C $ -4.28  E $ -3.39  win 21%
+
+  GOLD   5m   5m                               B $ -3.70  C $ -2.55  E $ -0.30  win 22%
+  GOLD   15m  15m                              B $ -1.79  C $ -1.99  E $ +0.01  win 22%
+  GOLD   1h   1h                               B $ -0.11  C $ -3.25  E $ +2.43  win 23%
+
+  CRYPTO 5m   5m                               B $ -1.69  C $ -1.08  E $ -1.36  win 21%
+  CRYPTO 15m  15m                              B $ -2.61  C $ -2.21  E $ -1.07  win 21%
+  CRYPTO 1h   1h                               B $ +1.78  C $ -3.65  E $ -2.19  win 21%
+
+=================== by confluence ($ a trade)
+  FX     Q0 none                     B $ -7.21  C $ -6.93  E $ -7.31  (100% of trades)
+  FX     Q1 psychological level      B $ -6.59  C $ -5.54  E $ -6.60  (7% of trades)
+  FX     Q2 EMA200 side              B $ -6.94  C $ -6.91  E $ -7.27  (62% of trades)
+  FX     Q3 London+NY hours          B $ -4.64  C $ -4.72  E $ -5.87  (44% of trades)
+  FX     Q4 EMA200 + London/NY       B $ -4.67  C $ -4.82  E $ -5.89  (28% of trades)
+
+  GOLD   Q0 none                     B $ -3.04  C $ -2.45  E $ -0.07  (100% of trades)
+  GOLD   Q1 psychological level      B $ -3.77  C $ -3.09  E $ +0.13  (13% of trades)
+  GOLD   Q2 EMA200 side              B $ -2.34  C $ -1.49  E $ +1.92  (62% of trades)
+  GOLD   Q3 London+NY hours          B $ -1.16  C $ -0.89  E $ -1.49  (41% of trades)
+  GOLD   Q4 EMA200 + London/NY       B $ -0.57  C $ -0.41  E $ -0.32  (26% of trades)
+
+  CRYPTO Q0 none                     B $ -1.65  C $ -1.57  E $ -1.36  (100% of trades)
+  CRYPTO Q1 psychological level      B $ -4.56  C $ -3.03  E $ -2.81  (8% of trades)
+  CRYPTO Q2 EMA200 side              B $ -0.24  C $ -1.04  E $ -0.27  (61% of trades)
+  CRYPTO Q3 London+NY hours          B $ -1.13  C $ -2.01  E $ -0.75  (38% of trades)
+  CRYPTO Q4 EMA200 + London/NY       B $ +0.64  C $ -1.26  E $ +0.71  (24% of trades)
+
+=================== FX: positive in all three periods 0 of 900; gate passes 0
+
+=================== GOLD: positive in all three periods 50 of 900; gate passes 0
+
+=================== CRYPTO: positive in all three periods 58 of 900; gate passes 0
+
+=================== per market, all tries pooled ($ a trade)
+  GOLD    B $ -3.04  C $ -2.45  E $ -0.07
+  BTCUSD  B $ -0.34  C $ -1.27  E $ -0.91
+  ETHUSD  B $ -7.48  C $ -7.48  E $ -7.19
+  EURUSD  B $ -8.31  C $ -7.96  E $ -7.49
+  GBPUSD  B $ -7.14  C $ -7.69  E $ -7.59
+  USDJPY  B $ -5.28  C $ -3.75  E $ -7.27
+  USDCHF  B $ -8.87  C $ -8.36  E $ -7.90
+  USDCAD  B $ -7.92  C $ -7.34  E $ -8.39
+  AUDUSD  B $ -6.78  C $ -7.02  E $ -7.57
+  NZDUSD  B $ -6.41  C $ -6.65  E $ -5.39
+
+=================== random control for the 0 gate passes
